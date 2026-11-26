@@ -1,15 +1,20 @@
 # Oknos in Docker
 
 The web app only: no agent (coach) and no local speech recognition (faster-whisper) inside the container.
-Your record lives in `./data` next to the compose file, so the container can be rebuilt freely.
+Your record lives in `./data` next to the compose file, so the container can be replaced freely.
+
+The image is built by GitHub Actions (`.github/workflows/docker-image.yml`) on every push to the
+`docker` branch and published as `ghcr.io/drboyoz/oknos:latest`.
 
 ## First run
 
+On the server you need only `docker-compose.yml` from this branch:
+
 ```
-git clone -b docker https://github.com/drboyoz/oknos
-cd oknos
+mkdir -p ~/oknos && cd ~/oknos
+curl -fsSLO https://raw.githubusercontent.com/drboyoz/oknos/docker/docker-compose.yml
 mkdir -p data cache          # create them yourself, so they belong to you and not to root
-docker compose up -d --build
+docker compose up -d
 docker compose logs -f       # "Oknos is running" means it is up
 ```
 
@@ -21,12 +26,16 @@ The container runs as uid 1000. If your user on the server has another uid (`id 
 ## Update
 
 ```
-git pull
-docker compose up -d --build
+docker compose pull
+docker compose up -d
 ```
 
-To take in the original repository's changes: `git remote add upstream https://github.com/soulipaco/oknos`
-(once), then `git pull upstream main` on this branch.
+To take in the original repository's changes, merge `soulipaco/oknos` `main` into the `docker` branch
+and push; the workflow publishes a new image.
+
+## Building on the server instead
+
+Clone the branch, swap `image:` for `build: .` in `docker-compose.yml`, and run `docker compose up -d --build`.
 
 ## Notes
 

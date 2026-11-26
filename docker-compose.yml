@@ -1,7 +1,7 @@
 services:
   oknos:
-    build: .
-    image: oknos:local
+    image: ghcr.io/drboyoz/oknos:latest   # built by .github/workflows/docker-image.yml
+    # build: .                            # or build it on the server instead
     container_name: oknos
     restart: unless-stopped
     ports:
