@@ -18,7 +18,6 @@ FILMS_DIR = REPO_ROOT / "docs" / "brand" / "animations"  # the three films, serv
 MIGRATIONS_DIR = Path(__file__).resolve().parent / "migrations"
 
 DEFAULT_PORT = 8642
-HOST = "127.0.0.1"
 
 
 # The app was called Greek Coach until 2026-11-21. Old environment variables, the old database
@@ -33,6 +32,11 @@ def env(name: str, default: str | None = None) -> str | None:
     if value is None:
         value = os.environ.get(OLD_ENV_PREFIX + name)
     return default if value is None else value
+
+
+# The address the server listens on. Local only by default; a container sets OKNOS_HOST=0.0.0.0
+# so that the port Docker publishes reaches it (docker/README.md).
+HOST = env("HOST", "127.0.0.1")
 
 
 def _rename_old(old: Path, new: Path) -> None:

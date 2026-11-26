@@ -1,0 +1,13 @@
+.git
+.github
+.githooks
+.venv
+.cache
+.pytest_cache
+**/__pycache__
+learner
+content/private
+tests
+scripts
+Dockerfile
+docker-compose.yml
