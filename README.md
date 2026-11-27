@@ -1,3 +1,27 @@
+> [!NOTE]
+> **This fork adds Docker.** It is [soulipaco/oknos](https://github.com/soulipaco/oknos) plus a ready-made container image, so the web app can run on a home server and be opened from any device on the home network.
+>
+> - Image: `ghcr.io/drboyoz/oknos:latest`, built by GitHub Actions on every push to this branch (`docker`).
+> - The app alone: no agent (coach) and no local speech recognition (faster-whisper) inside the container.
+> - One code change: the address the server listens on can be set with `OKNOS_HOST` (the default stays `127.0.0.1`; the image sets `0.0.0.0`).
+> - The app has no login. Keep it on the home network or behind Tailscale; never forward its port on the router.
+>
+> ```yaml
+> services:
+>   oknos:
+>     image: ghcr.io/drboyoz/oknos:latest
+>     container_name: oknos
+>     user: "1000:1000"
+>     volumes:
+>       - ./data:/data
+>       - ./cache:/app/.cache
+>     ports:
+>       - "8642:8642"
+>     restart: unless-stopped
+> ```
+>
+> Create `data` and `cache` first (`mkdir -p data cache`), then `docker compose up -d` and open `http://<server-ip>:8642`. More in [docker/README.md](docker/README.md).
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/brand/oknos-lockup-dark.svg">
