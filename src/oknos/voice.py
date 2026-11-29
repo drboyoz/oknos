@@ -717,6 +717,12 @@ def _collect(catalog) -> list[tuple[str, str]]:
         current["own"] = from_learner(pack)
         for line in chapter.greek_lines():
             add(line["el"], role_of(line.get("who")))
+    for pack, it in entries:  # the Greek options of choice cards, which can be heard before answering
+        current["own"] = from_learner(pack)
+        options = getattr(it, "options", None) or []
+        for text in ([o for opts in options.values() for o in opts] if isinstance(options, dict) else options):
+            if isinstance(text, str):
+                add(text)
     for pack, it in entries:
         current["own"] = from_learner(pack)
         for w in wordscan.tappable(wordscan.item_texts(it)):

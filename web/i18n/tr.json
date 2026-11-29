@@ -99,7 +99,7 @@
   "done": "Bitti",
   "nothing": "Henüz alıştırma yok. Ajanından içeriği kurmasını iste.",
   "error": "Uygulamayla bağlantıda bir sorun oldu. Sayfayı yenilemeyi dene.",
-  "keys_hint": "İpucu: 1–4 tuşları cevap seçer, Enter devam eder. Anlamını görmek için herhangi bir Yunanca kelimeye dokun.",
+  "keys_hint": "İpucu: 1–4 tuşları cevap seçer, Shift ile 1–4 o seçeneği okur, Enter devam eder. Anlamını görmek için herhangi bir Yunanca kelimeye dokun.",
   "run_failed": "{date} tarihindeki zamanlanmış {skill} çalışması başarısız oldu. Koçun bir dahaki açışında bakacak; hiçbir şey kaybolmadı.",
   "run_missing": "Zamanlanmış {skill} çalışması {date} tarihinden beri olmadı. Bilgisayar o saatte kapalı mı?",
   "coach_note_from": "Koçun, {date}",
@@ -529,5 +529,6 @@
   "demo_write_done": "Tamam",
   "demo_open_task": "Demoda yazdığın ya da söylediğin hiçbir şey saklanmaz. Kendi Oknos'unda koçun (bir yapay zekâ ajanı) bunu sınavın ölçütlerine göre değerlendirir.",
   "demo_no_record": "Demo kayıt almaz: cevabını yüksek sesle söyle, sonra aşağıdaki düğmeye bas.",
-  "demo_write_send": "Yazdım"
+  "demo_write_send": "Yazdım",
+  "listen_option": "{n}. seçeneği dinle"
 }

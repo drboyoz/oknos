@@ -99,7 +99,7 @@
   "done": "Done",
   "nothing": "There are no exercises yet. Ask your agent to set up the content.",
   "error": "Something went wrong talking to the app. Try reloading the page.",
-  "keys_hint": "Tip: keys 1–4 choose an answer, Enter goes on. Tap any Greek word to see what it means.",
+  "keys_hint": "Tip: keys 1–4 choose an answer, Shift with 1–4 plays that option, Enter goes on. Tap any Greek word to see what it means.",
   "run_failed": "The scheduled {skill} run failed on {date}. Your coach will look at it next time you open it; nothing is lost.",
   "run_missing": "The scheduled {skill} run has not happened since {date}. Is the computer off at that time?",
   "coach_note_from": "Your coach, {date}",
@@ -529,5 +529,6 @@
   "demo_write_done": "Done",
   "demo_open_task": "In the demo nothing you write or say is kept. In your own Oknos, your coach (an AI agent) marks it against the exam's criteria.",
   "demo_no_record": "The demo records nothing: say your answer aloud, then press the button below.",
-  "demo_write_send": "I have written it"
+  "demo_write_send": "I have written it",
+  "listen_option": "Listen to option {n}"
 }

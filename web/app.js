@@ -897,14 +897,38 @@ function renderCard() {
 }
 
 function optionList(options, greek, onPick) {
-  return h("div", { class: "options" },
-    options.map((text, i) => h("button", {
-      class: greek ? "option el" : "option",
-      type: "button",
-      lang: greek ? "el" : null,
-      "data-index": i,
-      onclick: () => onPick(i),
-    }, h("span", { class: "key", "aria-hidden": "true" }, String(i + 1)), text)));
+  const button = (text, i) => h("button", {
+    class: greek ? "option el" : "option",
+    type: "button",
+    lang: greek ? "el" : null,
+    "data-index": i,
+    onclick: () => onPick(i),
+  }, h("span", { class: "key", "aria-hidden": "true" }, String(i + 1)), text);
+  // Greek options can be heard before answering (not in a mock exam, as in the real one). The speaker
+  // is its own button in its own column beside the option, never inside it: a tap on it only plays,
+  // and however long the option is, the grid keeps the two apart.
+  if (!greek || state.mock || !canSpeak()) return h("div", { class: "options" }, options.map(button));
+  return h("div", { class: "options with-speak" },
+    options.map((text, i) => {
+      const row = h("div", { class: "opt-row" }, button(text, i));
+      row.append(h("button", {
+        class: "speak opt-speak", type: "button", "data-index": i,
+        title: t("listen_option", { n: i + 1 }), "aria-label": t("listen_option", { n: i + 1 }),
+        onclick: (e) => { e.stopPropagation(); sayOption(text, row); },
+      }));
+      row.lastChild.innerHTML = SPEAKER_SVG;
+      return row;
+    }));
+}
+
+function sayOption(text, row) {
+  // Plays one option, and marks its row while it plays (the next one, or any other sound, stops it).
+  document.querySelectorAll(".opt-row.playing").forEach(r => r.classList.remove("playing"));
+  if (!canSpeak()) return;
+  stopSpeaking();
+  if (state.card) state.card.audioPlays += 1;
+  row.classList.add("playing");
+  say(text, 0.9, "f", speakRun).finally(() => row.classList.remove("playing"));
 }
 
 function pictureOptions(urls, onPick) {
@@ -2721,7 +2745,10 @@ function mockSectionResult(view) {
 document.addEventListener("keydown", (e) => {
   if (!state.card || e.altKey || e.ctrlKey || e.metaKey) return;
   if (e.target.matches?.("input, textarea")) return;
-  if (!state.card.answered && /^[1-9]$/.test(e.key)) {
+  if (e.shiftKey && /^Digit[1-9]$/.test(e.code)) {  // Shift+1–4: hear that option, before or after answering
+    const s = cardRoot().querySelector(`.opt-speak[data-index="${Number(e.code.slice(5)) - 1}"]`);
+    if (s) { e.preventDefault(); s.click(); }
+  } else if (!state.card.answered && /^[1-9]$/.test(e.key)) {
     const b = cardRoot().querySelector(`.option[data-index="${Number(e.key) - 1}"]`);
     if (b && !b.disabled) { e.preventDefault(); b.click(); }
   } else if (state.card.answered && e.key === "Enter") {

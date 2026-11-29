@@ -89,6 +89,7 @@ What works now:
   - Coach-written packs go in `learner/generated/` (gitignored).
 - **Exercise types:**
   - `vocab`, `form`, `mcq`, `true_false`, `match`, `gap_bank`, `categorise` and `table_fill`, plus listening variants (audio ranges with `start`/`end`). These are checked by the app: accent-tolerant, with an on-screen Greek keyboard.
+  - Greek options can be heard before or after answering (2026-11-30): each has its own speaker in a column beside it, never inside it, so a tap on the speaker never picks the answer and a long option never runs under it; Shift+1–4 plays an option, 1–4 still answers; not in a mock exam. The options' texts are among the shipped clips (`voice.texts`; 852 made with Chirp 3 HD the same day).
   - `write` and `speak`. These are saved as submissions and marked by the coach; speaking is recorded in the browser.
 - **Study loop.**
   - SM-2 spaced repetition.

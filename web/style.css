@@ -179,6 +179,13 @@ button:disabled { cursor: default; }
 .option.right { border-color: var(--good); background: var(--good-soft); }
 .option.wrong { border-color: var(--bad); background: var(--bad-soft); }
 .option:disabled:not(.right):not(.wrong) { opacity: .6; }
+/* Greek options with a speaker beside them (optionList): two columns, so a long option wraps in its
+   own column and never runs under the speaker, and a tap on the speaker can never pick the answer. */
+.opt-row { display: grid; grid-template-columns: minmax(0, 1fr) 44px; gap: 10px; align-items: center; }
+.opt-row .option { width: 100%; min-width: 0; }
+.speak.opt-speak { width: 44px; height: 44px; }
+.opt-row.playing .option { border-color: var(--accent); }
+.opt-row.playing .opt-speak { background: var(--accent-soft); border-color: var(--accent); }
 
 .notice {
   background: var(--paper);
