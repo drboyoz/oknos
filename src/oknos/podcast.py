@@ -357,8 +357,21 @@ def _silence(seconds: float) -> bytes:
     return b"\x00\x00" * int(round(seconds * RATE))
 
 
+def _sha(data: bytes) -> str:
+    return hashlib.sha1(data).hexdigest()[:12]
+
+
 def script_hash(pid: str, folder: Path | None = None) -> str:
-    return hashlib.sha1(((folder or episode_dir(pid)) / "script.json").read_bytes()).hexdigest()[:12]
+    """The script's fingerprint, kept in episode.json. Over the text with LF line endings, so a Windows
+    checkout (git turns LF into CRLF there) and a Linux one (the demo, a fork, CI) agree."""
+    return _sha(((folder or episode_dir(pid)) / "script.json").read_bytes().replace(b"\r\n", b"\n"))
+
+
+def same_script(stored: str | None, pid: str, folder: Path | None = None) -> bool:
+    """True when episode.json's fingerprint names this script. Episodes rendered before 2026-11-30 hashed
+    the raw bytes of a Windows copy, so the CRLF form counts too."""
+    lf = ((folder or episode_dir(pid)) / "script.json").read_bytes().replace(b"\r\n", b"\n")
+    return stored in (_sha(lf), _sha(lf.replace(b"\n", b"\r\n")))
 
 
 def render(pid: str, *, wait: bool = False, progress: Callable[[str, int, int], None] | None = None) -> dict:
@@ -880,7 +893,7 @@ def episode(pid: str) -> dict | None:
     except (FileNotFoundError, json.JSONDecodeError):
         return None
     try:
-        meta["stale"] = meta.get("script") != script_hash(pid, d)
+        meta["stale"] = not same_script(meta.get("script"), pid, d)
     except FileNotFoundError:
         meta["stale"] = False
     meta["shipped"] = d.parent == shipped_dir()

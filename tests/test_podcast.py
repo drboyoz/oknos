@@ -593,6 +593,23 @@ def test_a_shipped_episode_plays_until_the_learner_renders_their_own(client, lea
     assert [e["id"] for e in client.get("/api/podcasts").json()["episodes"]] == ["open.first-words.tr"]
 
 
+def test_line_endings_do_not_make_an_episode_stale(learner, tmp_path):
+    # git turns a script's LF into CRLF in a Windows checkout and back on Linux (the demo, a fork, CI):
+    # the same script, so the same episode, not "the script changed since".
+    folder = tmp_path / "ep"
+    folder.mkdir()
+    text = json.dumps(script(), ensure_ascii=False, indent=1).encode("utf-8")
+    crlf = text.replace(b"\n", b"\r\n")
+    (folder / "script.json").write_bytes(crlf)
+    lf_hash = podcast.script_hash("x", folder)
+    old_hash = podcast._sha(crlf)  # how episodes before 2026-11-30 were fingerprinted on Windows
+    (folder / "script.json").write_bytes(text)
+    assert podcast.script_hash("x", folder) == lf_hash
+    assert podcast.same_script(lf_hash, "x", folder) and podcast.same_script(old_hash, "x", folder)
+    (folder / "script.json").write_bytes(text.replace(b'"tr"', b'"en"', 1))  # a real change
+    assert not podcast.same_script(lf_hash, "x", folder) and not podcast.same_script(old_hash, "x", folder)
+
+
 def test_the_podcast_has_its_own_list_and_only_google_may_be_published(learner):
     # Since 2026-11-26 Gemini and ElevenLabs make the app's clips too, when the learner lists them.
     assert {"gemini", "elevenlabs"} <= set(voice.providers())
