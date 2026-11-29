@@ -1,4 +1,4 @@
-"""The public demo's mode (OKNOS_DEMO, deploy/huggingface/): one shared learner, nothing a visitor types kept."""
+"""The public demo's mode (OKNOS_DEMO, deploy/demo/): one shared learner, nothing a visitor types kept."""
 
 import json
 

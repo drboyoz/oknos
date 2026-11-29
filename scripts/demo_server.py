@@ -1,16 +1,19 @@
-"""Run the public demo (deploy/huggingface/): the app in demo mode with a fresh demo learner every day.
+"""Run the public demo (deploy/demo/, on Render): the app in demo mode with a demo learner.
 
-    python scripts/demo_space.py [--data /data] [--port 7860] [--hours 24]
+    python scripts/demo_server.py --make-seed <folder>          # make a demo learner, then stop (the image's build)
+    python scripts/demo_server.py [--seed <folder>] [--data /demo] [--port $PORT or 7860] [--hours 24]
 
-What it does, over and over:
-1. makes a new demo learner in a new folder under --data (scripts/demo_learner.py: 24 days of simulated
-   practice with the open content only, ending today, and first tries at the exam-format items);
-2. starts the app on --port with OKNOS_DEMO=1 (one shared learner; nothing a visitor types is kept,
+A demo learner (scripts/demo_learner.py) has 24 days of simulated practice with the open content only,
+ending the day it is made, and first tries at the exam-format items. Serving:
+1. starts from a copy of --seed when given (a start takes seconds, which matters on a free plan that
+   sleeps when nobody visits), else makes a new learner first;
+2. runs the app with OKNOS_DEMO=1 (one shared learner; nothing a visitor types is kept,
    src/oknos/server.py) and OKNOS_HOST=0.0.0.0 (so the container's port reaches it);
-3. after --hours, makes the next day's learner first, then swaps the app over to it (a few seconds
-   down) and deletes the old folder.
+3. after --hours, makes a fresh learner first, then swaps the app over to it (a few seconds down)
+   and deletes the old folder; if making one fails, it keeps the old one.
 
-It never touches learner/: every folder it uses is under --data. Never run it on a learner's own install.
+It refuses to run while content/private/ holds anything, and it never touches learner/: every folder it
+uses is under --data or --make-seed. Never run it on a learner's own install.
 """
 
 from __future__ import annotations
@@ -34,9 +37,8 @@ def free_port() -> int:
         return s.getsockname()[1]
 
 
-def new_learner(data: Path) -> Path:
-    """A fresh demo learner in its own folder (its first tries are made through a private app run)."""
-    folder = data / datetime.now().strftime("learner-%Y%m%d-%H%M%S")
+def fill(folder: Path) -> Path:
+    """Make a demo learner in this (new) folder; its first tries go through a private run of the app."""
     folder.mkdir(parents=True)
     os.environ["OKNOS_LEARNER_DIR"] = str(folder)  # the packs this process reads are the demo learner's
     make_learner(folder)
@@ -52,6 +54,10 @@ def new_learner(data: Path) -> Path:
     return folder
 
 
+def stamped(data: Path) -> Path:
+    return data / datetime.now().strftime("learner-%Y%m%d-%H%M%S")
+
+
 def serve(folder: Path, port: int) -> subprocess.Popen:
     env = {**os.environ, "OKNOS_LEARNER_DIR": str(folder), "OKNOS_DEMO": "1", "OKNOS_HOST": "0.0.0.0",
            "PYTHONIOENCODING": "utf-8"}
@@ -61,19 +67,29 @@ def serve(folder: Path, port: int) -> subprocess.Popen:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data", default="/data", help="where the demo learners live (never learner/)")
-    ap.add_argument("--port", type=int, default=7860)
+    ap.add_argument("--make-seed", type=Path, help="make a demo learner in this folder and stop")
+    ap.add_argument("--seed", type=Path, help="start from a copy of this demo learner")
+    ap.add_argument("--data", type=Path, default=Path("/demo"), help="where the demo learners live (never learner/)")
+    ap.add_argument("--port", type=int, default=int(os.environ.get("PORT") or 7860))
     ap.add_argument("--hours", type=float, default=24, help="how long a demo learner lasts")
     args = ap.parse_args()
     private = ROOT / "content" / "private"
     if private.is_dir() and any(private.iterdir()):
         raise SystemExit("content/private/ holds material: the public demo runs from a fresh clone only, "
                          "so no private content can reach it.")
-    data = Path(args.data).resolve()
+    if args.make_seed:
+        fill(args.make_seed.resolve())
+        log(f"the demo learner is in {args.make_seed}")
+        return 0
+
+    data = args.data.resolve()
     data.mkdir(parents=True, exist_ok=True)
     for old in data.glob("learner-*"):  # whatever a previous run left
         shutil.rmtree(old, ignore_errors=True)
-    folder = new_learner(data)
+    if args.seed and args.seed.is_dir():
+        folder = Path(shutil.copytree(args.seed, stamped(data)))
+    else:
+        folder = fill(stamped(data))
     while True:
         log(f"the demo runs on port {args.port} with {folder.name}")
         proc = serve(folder, args.port)
@@ -81,7 +97,7 @@ def main() -> int:
         while time.monotonic() < until and proc.poll() is None:
             time.sleep(30)
         try:
-            nxt = new_learner(data)  # ready before the swap, so the demo is down only for a moment
+            nxt = fill(stamped(data))  # ready before the swap, so the demo is down only for a moment
         except Exception as e:  # keep the old learner rather than no demo
             log(f"could not make a new demo learner ({e}); keeping {folder.name}")
             nxt = folder

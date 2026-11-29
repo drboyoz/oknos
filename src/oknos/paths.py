@@ -35,10 +35,10 @@ def env(name: str, default: str | None = None) -> str | None:
 
 
 # The address the server listens on: this computer only. A container sets OKNOS_HOST=0.0.0.0 so that
-# the port it publishes reaches the app (the public demo, deploy/huggingface/).
+# the port it publishes reaches the app (the public demo, deploy/demo/).
 HOST = env("HOST", "127.0.0.1") or "127.0.0.1"
 
-# The public demo (deploy/huggingface/): one shared demo learner that every visitor uses, so the app
+# The public demo (deploy/demo/, render.yaml): one shared demo learner that every visitor uses, so the app
 # keeps nothing a visitor types (writing, recordings, flags, settings) and each visitor has their own
 # language. Never set on a learner's own install.
 DEMO = (env("DEMO") or "").lower() in ("1", "true", "yes")

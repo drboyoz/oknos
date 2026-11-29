@@ -1,7 +1,7 @@
 """The demo learner: 24 days of simulated practice with the open content only, a profile, a coach's note,
 and first tries at the open exam-format items, so every screen has something to show.
 
-Used by scripts/readme_images.py (the README's pictures) and scripts/demo_space.py (the public demo).
+Used by scripts/readme_images.py (the README's pictures) and scripts/demo_server.py (the public demo).
 It never touches learner/: the folder is always given.
 """
 

@@ -1,0 +1,11 @@
+# The public demo's image (deploy/demo/Dockerfile) gets the open content only: never a learner's data
+# or private material.
+learner/
+content/private/
+launch/
+.git/
+.venv/
+.cache/
+.pytest_cache/
+**/__pycache__/
+.claude/

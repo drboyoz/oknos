@@ -68,10 +68,10 @@ It refuses to run while `content/private/` holds anything, and it never touches 
 
 ## The public demo
 
-A live demo runs on Hugging Face Spaces (Docker SDK). The Space holds only the two files in `deploy/huggingface/`: its `Dockerfile` clones this repository's `main` from GitHub when the Space builds, and runs `scripts/demo_space.py`. To take in a new `main`, use "Factory rebuild" in the Space's settings.
+A live demo runs on Render's free plan. `render.yaml` at the repository's root describes it: Render builds `deploy/demo/Dockerfile` from this repository (`.dockerignore` leaves `learner/` and `content/private/` out) and rebuilds it on every push to `main`. To set it up once: on render.com, New → Blueprint, pick this repository, Apply.
 
-`scripts/demo_space.py` makes a demo learner (`scripts/demo_learner.py`, the same one the README's screenshots use: 24 days of simulated practice with the open content only, ending today), then runs the app with `OKNOS_DEMO=1` and `OKNOS_HOST=0.0.0.0`. Every 24 hours it makes the next day's learner first, then swaps the app over to it, so the demo is down only for a moment. It refuses to run while `content/private/` holds anything, and it never touches `learner/`.
+The image runs `scripts/demo_server.py`. While the image builds, it makes a demo learner (`--make-seed`; `scripts/demo_learner.py`, the same one the README's screenshots use: 24 days of simulated practice with the open content only, ending the day it is made). At start it serves a copy of that learner, so a start takes seconds (the free plan sleeps after 15 minutes without visitors), with `OKNOS_DEMO=1` and `OKNOS_HOST=0.0.0.0`, on Render's `PORT`. After 24 hours up it makes a fresh learner first, then swaps the app over to it. It refuses to run while `content/private/` holds anything, and it never touches `learner/`.
 
 `OKNOS_DEMO` (`paths.DEMO`) is for the demo only, never a learner's own install. Every visitor shares one learner, so the app keeps nothing a visitor types: writing is not saved (only that it was done), recordings, flags and `reload` are refused or ignored, the shared profile is never changed, each visitor's language travels with their requests (the `X-Oknos-Lang` header) and stays in their browser, and so does "welcome film seen". A line at the top of every screen says it is a demo and links to GitHub. `tests/test_demo.py` covers it.
 
-To try it locally, in a fresh clone: `uv run python scripts/demo_space.py --data <a scratch folder> --port 8661`.
+To try it locally, in a fresh clone: `uv run python scripts/demo_server.py --data <a scratch folder> --port 8661`.
