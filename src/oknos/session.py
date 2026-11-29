@@ -115,6 +115,8 @@ class Distractors:
         self.by_pack_pos: dict[tuple[str, str | None], list[VocabItem]] = defaultdict(list)
         self.by_pack: dict[str, list[VocabItem]] = defaultdict(list)
         for _, pack, item in words:
+            if item.status != "ok":  # a doubtful word is never shown, not even as a wrong option
+                continue
             self.by_pack_pos[(pack.id, item.pos)].append(item)
             self.by_pack[pack.id].append(item)
 
@@ -131,6 +133,13 @@ class Distractors:
             if len(out) >= OPTIONS_PER_CARD - 1:
                 break
         return out
+
+
+def listenable(item) -> bool:
+    """Whether a card can be "hear it, pick the meaning": only when what is heard is what is asked. An
+    alphabet card's voice reads an example word (σούπα for ου), so hearing it does not say which sound
+    the card means (flag of 2026-11-26)."""
+    return "alphabet" not in (getattr(item, "topics", None) or [])
 
 
 def vocab_direction(state: scheduler.State | None, has_voice: bool, rng: random.Random) -> str:
@@ -562,7 +571,8 @@ def plan(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, minutes: int,
     cards: list[dict] = []
     for k in review_keys:
         pack, item = by_key[k]
-        cards.append({**vocab_card(k, pack, item, ui_lang, vocab_direction(states.get(k), has_voice, rng),
+        cards.append({**vocab_card(k, pack, item, ui_lang,
+                                   vocab_direction(states.get(k), has_voice and listenable(item), rng),
                                    distract, rng, states.get(k)), "segment": "review"})
     for k in verb_keys:
         cards.append({**form_card(k, by_key[k][1], states.get(k), rng), "segment": "verbs"})
@@ -912,8 +922,8 @@ def chosen(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, what: str, 
             break
         budget -= cost
         if isinstance(item, VocabItem):
-            card = vocab_card(k, pack, item, ui_lang, vocab_direction(states.get(k), has_voice, rng), distract, rng,
-                              states.get(k), catalog)
+            card = vocab_card(k, pack, item, ui_lang, vocab_direction(states.get(k), has_voice and listenable(item), rng),
+                              distract, rng, states.get(k), catalog)
         elif isinstance(item, FormItem):
             card = form_card(k, item, states.get(k), rng)
         else:

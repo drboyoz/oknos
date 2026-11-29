@@ -5001,8 +5001,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "doubt": "a description, not a Greek word: as an option among single words it confused (flag of 2026-11-24)"
+  },
+  "status": "needs_review"
  },
  {
   "id": "v-pigi",

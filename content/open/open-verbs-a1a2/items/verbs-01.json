@@ -181,7 +181,7 @@
   },
   "options": {
    "1": [
-    "πάει",
+    "πηγαίνει",
     "θα πάει",
     "πήγε",
     "πάω"
@@ -196,8 +196,8 @@
    "tr": "Her gün Nikos semt pazarına gidiyor."
   },
   "explain": {
-   "en": "πηγαίνω (go), present, αυτός: πάει",
-   "tr": "πηγαίνω (gitmek), şimdiki/geniş zaman, αυτός: πάει"
+   "en": "πηγαίνω (go), present, αυτός: πηγαίνει (= πάει)",
+   "tr": "πηγαίνω (gitmek), şimdiki/geniş zaman, αυτός: πηγαίνει (= πάει)"
   }
  },
  {
@@ -224,7 +224,7 @@
   },
   "options": {
    "1": [
-    "πάνε",
+    "πηγαίνουν",
     "θα πάνε",
     "πήγαν",
     "πάω"
@@ -239,8 +239,8 @@
    "tr": "Her gün çocuklar semt pazarına gidiyor."
   },
   "explain": {
-   "en": "πηγαίνω (go), present, αυτοί: πάνε",
-   "tr": "πηγαίνω (gitmek), şimdiki/geniş zaman, αυτοί: πάνε"
+   "en": "πηγαίνω (go), present, αυτοί: πηγαίνουν (= πάνε)",
+   "tr": "πηγαίνω (gitmek), şimdiki/geniş zaman, αυτοί: πηγαίνουν (= πάνε)"
   }
  },
  {

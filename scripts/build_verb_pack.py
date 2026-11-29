@@ -171,7 +171,15 @@ def main() -> int:
                             alt = cell(index, lemma, t2, person)
                             if alt and alt[0] not in forms and alt[0] not in others:
                                 others.insert(0, alt[0])
-                    options = [forms[0]] + others[:3]
+                    # The option shown is the first form, unless that is a short one (πάνε) for a long cue
+                    # (πηγαίνω): then the long one the cue leads to (πηγαίνουν), so the right answer looks
+                    # like its verb (flag of 2026-11-28); the explanation names both.
+                    shown = forms[0]
+                    stem = greek.fold(lemma)[:-1]
+                    if real_tense == "present" and not greek.fold(shown).startswith(stem):  # a past form's augment (έκαναν) is not a short form
+                        shown = next((f for f in forms if greek.fold(f).startswith(stem)), shown)
+                    options = [shown] + others[:3]
+                    also = f" (= {forms[0]})" if shown != forms[0] else ""
                     adv, adv_en = ADVERB[tense]
                     subject = SUBJECT[person]
                     text = f"{adv} {subject} {{1}} {comp}."
@@ -192,8 +200,8 @@ def main() -> int:
                         "options": {"1": options},
                         "grammar": tags,
                         "translation": {"en": en, "tr": TR_SENTENCES.get(f"f-{ascii_slug}-{real_tense}-{person}")},
-                        "explain": {"en": f"{lemma} ({verb_en[0]}), {real_tense}, {PERSON_LABEL[person]}: {forms[0]}",
-                                    "tr": f"{lemma} ({verb_tr}), {TENSE_TR[real_tense]}, {PERSON_LABEL[person]}: {forms[0]}"},
+                        "explain": {"en": f"{lemma} ({verb_en[0]}), {real_tense}, {PERSON_LABEL[person]}: {shown}{also}",
+                                    "tr": f"{lemma} ({verb_tr}), {TENSE_TR[real_tense]}, {PERSON_LABEL[person]}: {shown}{also}"},
                     })
     (PACK / "items").mkdir(parents=True, exist_ok=True)
     for old in (PACK / "items").glob("*.json"):
