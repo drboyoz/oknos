@@ -68,7 +68,7 @@ It refuses to run while `content/private/` holds anything, and it never touches 
 
 ## The public demo
 
-A live demo runs on Render's free plan. `render.yaml` at the repository's root describes it: Render builds `deploy/demo/Dockerfile` from this repository (`.dockerignore` leaves `learner/` and `content/private/` out) and rebuilds it on every push to `main`. To set it up once: on render.com, New → Blueprint, pick this repository, Apply.
+A live demo runs on Render's free plan, at https://oknos-demo.onrender.com (linked from the README). `render.yaml` at the repository's root describes it: Render builds `deploy/demo/Dockerfile` from this repository (`.dockerignore` leaves `learner/` and `content/private/` out) and rebuilds it on every push to `main`. To set it up once: on render.com, New → Blueprint, pick this repository, Apply.
 
 The image runs `scripts/demo_server.py`. While the image builds, it makes a demo learner (`--make-seed`; `scripts/demo_learner.py`, the same one the README's screenshots use: 24 days of simulated practice with the open content only, ending the day it is made). At start it serves a copy of that learner, so a start takes seconds (the free plan sleeps after 15 minutes without visitors), with `OKNOS_DEMO=1` and `OKNOS_HOST=0.0.0.0`, on Render's `PORT`. After 24 hours up it makes a fresh learner first, then swaps the app over to it. It refuses to run while `content/private/` holds anything, and it never touches `learner/`.
 

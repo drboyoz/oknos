@@ -17,6 +17,8 @@
 
 <p align="center"><a href="#get-started"><b>I want to learn Greek</b></a> &nbsp;·&nbsp; <a href="#built-and-run-by-agents"><b>I want to see how agents build it</b></a></p>
 
+<p align="center"><a href="https://oknos-demo.onrender.com"><b>▶ Try the live demo</b></a> (nothing to install; it may take a minute to wake up)</p>
+
 <p align="center">
   <a href="#the-stack"><img src="https://img.shields.io/badge/built_with-Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white&labelColor=1e2a32" alt="Built with Claude Code"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-1f5f8b?style=flat-square&labelColor=1e2a32" alt="Code: MIT licence"></a>
@@ -29,6 +31,8 @@
 > **Türkçe:** Uygulama Türkçe ve İngilizce. Bu sayfayı Türkçe okumak için ajanına "README'yi Türkçeye çevir" demen yeterli.
 
 ## Get started
+
+**Just want to look first?** Open the [live demo](https://oknos-demo.onrender.com). It is the whole app with a demo learner who has practised for 24 days: the book, the practice, the podcasts and the films. Everyone shares that learner and nothing you type is kept, and it starts afresh every day. The free server sleeps when nobody visits, so the first visit can take a minute. What the demo leaves out is the coach.
 
 The easiest way: install an agent such as the Claude desktop app (Claude Code) or Codex, sign in, and say (no agent? see [Without an agent](#without-an-agent)):
 
