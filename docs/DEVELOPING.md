@@ -65,3 +65,13 @@ uv run --with playwright --with pillow python scripts/readme_images.py
 ```
 
 It refuses to run while `content/private/` holds anything, and it never touches `learner/`. It makes a throwaway learner folder with 24 days of simulated practice (`scripts/simulate.py`), an English profile and a coach's note; adds a demo coach pack (copies of the open exam-format items, answered once, about half right) so the exam screen has evidence to show; runs the app on port 8690 with that folder; photographs the screens in light and dark with headless Chrome or Edge; makes film 1's preview from the film's own player; composes the hero and the social preview from the screenshots; then stops the app and deletes the folder (`--keep` keeps it, `--port` picks another port). Playwright and Pillow are used only here, through `uv run --with`. The diagrams (`docs/img/*.svg`) and the brand files come from `scripts/make_brand.py`; its developer diagrams (`by-the-numbers`, `harness`, `who-made-what`, `how-it-is-built`) count chapters, pictures, clips, skills, tests and commits from the checkout itself, so remake them (`make_brand.py developer`) when those change. Never take screenshots from a real learner folder.
+
+## The public demo
+
+A live demo runs on Hugging Face Spaces (Docker SDK). The Space holds only the two files in `deploy/huggingface/`: its `Dockerfile` clones this repository's `main` from GitHub when the Space builds, and runs `scripts/demo_space.py`. To take in a new `main`, use "Factory rebuild" in the Space's settings.
+
+`scripts/demo_space.py` makes a demo learner (`scripts/demo_learner.py`, the same one the README's screenshots use: 24 days of simulated practice with the open content only, ending today), then runs the app with `OKNOS_DEMO=1` and `OKNOS_HOST=0.0.0.0`. Every 24 hours it makes the next day's learner first, then swaps the app over to it, so the demo is down only for a moment. It refuses to run while `content/private/` holds anything, and it never touches `learner/`.
+
+`OKNOS_DEMO` (`paths.DEMO`) is for the demo only, never a learner's own install. Every visitor shares one learner, so the app keeps nothing a visitor types: writing is not saved (only that it was done), recordings, flags and `reload` are refused or ignored, the shared profile is never changed, each visitor's language travels with their requests (the `X-Oknos-Lang` header) and stays in their browser, and so does "welcome film seen". A line at the top of every screen says it is a demo and links to GitHub. `tests/test_demo.py` covers it.
+
+To try it locally, in a fresh clone: `uv run python scripts/demo_space.py --data <a scratch folder> --port 8661`.

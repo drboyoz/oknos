@@ -34,7 +34,9 @@ def _utf8_console() -> None:
 
 
 def _url(port: int) -> str:
-    return f"http://{paths.HOST}:{port}/"
+    # Listening on every address (a container) still means talking to it on this machine.
+    host = "127.0.0.1" if paths.HOST in ("0.0.0.0", "::") else paths.HOST
+    return f"http://{host}:{port}/"
 
 
 def fetch_health(port: int, timeout: float = 2.0) -> dict | None:

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import contextvars
 import json
 import logging
 import mimetypes
@@ -68,9 +69,19 @@ def write_profile(changes: dict) -> dict:
     return profile
 
 
+# In the public demo the visitors share one learner but not one language: each request says its own
+# (the X-Oknos-Lang header), and that wins over the profile.
+_DEMO_LANG: contextvars.ContextVar[str | None] = contextvars.ContextVar("demo_lang", default=None)
+
+
 def _lang(profile: dict, fallback: str = "en") -> str:
-    lang = profile.get("ui_lang")
+    lang = _DEMO_LANG.get() or profile.get("ui_lang")
     return lang if lang in UI_LANGS else fallback
+
+
+def _not_in_demo() -> None:
+    if paths.DEMO:
+        raise HTTPException(403, "not in the demo: run your own Oknos (github.com/soulipaco/oknos)")
 
 
 def _minutes(profile: dict) -> int:
@@ -200,6 +211,14 @@ def create_app() -> FastAPI:
         return fresh
 
     @app.middleware("http")
+    async def demo_language(request: Request, call_next):
+        if paths.DEMO:
+            lang = request.headers.get("x-oknos-lang")
+            if lang in UI_LANGS:
+                _DEMO_LANG.set(lang)
+        return await call_next(request)
+
+    @app.middleware("http")
     async def no_cache(request: Request, call_next):
         response = await call_next(request)
         response.headers["Cache-Control"] = "no-cache"
@@ -243,7 +262,8 @@ def create_app() -> FastAPI:
                 log.exception("readiness")
                 ready_brief = None
             try:
-                welcome = films.welcome_due(conn, profile)
+                # In the demo every visitor may see it once: their browser remembers, not the profile.
+                welcome = films.welcome_due(conn, profile) or paths.DEMO
             except Exception:  # the home screen must open even if this breaks
                 log.exception("welcome film")
                 welcome = False
@@ -256,7 +276,8 @@ def create_app() -> FastAPI:
             "words": words,
             "next_action": next_action,
             "target_exam": profile.get("target_exam"),
-            "ui_lang": profile.get("ui_lang") if profile.get("ui_lang") in UI_LANGS else None,
+            "ui_lang": profile.get("ui_lang") if profile.get("ui_lang") in UI_LANGS and not paths.DEMO else None,
+            "demo": paths.DEMO,
             "minutes": _minutes(profile),
             "packs": [{"id": p.id, "title": p.manifest.title.model_dump(), "items": len(p.items)}
                       for p in app.state.catalog.packs],
@@ -296,6 +317,9 @@ def create_app() -> FastAPI:
 
     @app.post("/api/profile")
     def set_profile(body: ProfileIn):
+        if paths.DEMO:  # the visitor's language stays in their browser; the shared profile is not changed
+            profile = read_profile()
+            return {"ui_lang": body.ui_lang or _lang(profile), "minutes": _minutes(profile)}
         changes: dict[str, Any] = {}
         if body.ui_lang:
             changes["ui_lang"] = body.ui_lang
@@ -342,6 +366,9 @@ def create_app() -> FastAPI:
         except CheckError as e:
             raise HTTPException(422, str(e))
         record = {"card": {k: v for k, v in body.card.items() if k != "item_key"}, "response": body.response}
+        if paths.DEMO and isinstance(item, OPEN_TASKS):
+            # A visitor's writing is not kept, nor shown to the next visitor: only that it was done.
+            record = {"card": record["card"], "response": {"demo": True}}
         recording = None
         if isinstance(item, SpeakItem) and body.response.get("recording"):
             recording = _recording_file(body.response["recording"])
@@ -380,7 +407,8 @@ def create_app() -> FastAPI:
                 state = None
                 submission_id = None
                 if isinstance(item, OPEN_TASKS):
-                    submission_id = _save_submission(conn, item, body, cur.lastrowid, recording)
+                    if not paths.DEMO:
+                        submission_id = _save_submission(conn, item, body, cur.lastrowid, recording)
                 else:
                     state = scheduler.record(conn, body.item_key, item.type, result.correct, result.score,
                                              lookups=max(0, body.lookups), accent_note=bool(result.accent_note),
@@ -397,6 +425,7 @@ def create_app() -> FastAPI:
             "accent_note": result.accent_note,
             "explain": item.explain.model_dump() if item.explain else None,
             "next_due": state.due_at if state else None,
+            "demo": paths.DEMO,
         }
         if isinstance(item, VocabItem) and item.example:
             out["example"] = item.example.model_dump()
@@ -436,6 +465,7 @@ def create_app() -> FastAPI:
     @app.post("/api/recording")
     async def upload_recording(request: Request):
         """A speaking recording, sent as the raw request body (no form encoding)."""
+        _not_in_demo()
         kind = (request.headers.get("content-type") or "").split(";")[0].strip().lower()
         ext = RECORDING_TYPES.get(kind)
         if ext is None:
@@ -624,6 +654,8 @@ def create_app() -> FastAPI:
 
     @app.post("/api/chapters/{stage_id}/flag")
     def chapter_flag(stage_id: str, body: ChapterFlagIn):
+        if paths.DEMO:  # there is no coach to read it
+            return {"flag_id": None, "demo": True}
         conn = db.open_db()
         try:
             cur, ch = _chapter_or_404(conn, stage_id)
@@ -775,6 +807,8 @@ def create_app() -> FastAPI:
     def flag(body: FlagIn):
         if body.item_key not in app.state.catalog.items:
             raise HTTPException(404, f"unknown item {body.item_key}")
+        if paths.DEMO:  # there is no coach to read it
+            return {"flag_id": None, "demo": True}
         conn = db.open_db()
         try:
             with conn:
@@ -787,6 +821,7 @@ def create_app() -> FastAPI:
     @app.post("/api/reload")
     def reload():
         """Reload content packs (the coach calls this after writing a pack)."""
+        _not_in_demo()
         fresh = reload_content()
         return {"packs": len(fresh.packs), "items": len(fresh.items), "problems": fresh.problems[:50]}
 
@@ -843,6 +878,7 @@ def create_app() -> FastAPI:
     @app.post("/api/voice/sample")
     def voice_sample(body: VoiceSampleIn):
         """Make the test sentences now with one provider (sends only those two sentences to it)."""
+        _not_in_demo()
         if body.provider not in voice.providers():
             raise HTTPException(404, "unknown provider")
         try:
@@ -853,6 +889,8 @@ def create_app() -> FastAPI:
 
     @app.post("/api/voice/order")
     def voice_order(body: VoiceOrderIn):
+        if paths.DEMO:
+            return voice.status(app.state.catalog)
         known = voice.providers()
         chosen = [p for p in dict.fromkeys(body.providers) if p in known]
         profile = read_profile()
@@ -878,6 +916,8 @@ def create_app() -> FastAPI:
     @app.post("/api/films/welcome")
     def films_welcome_seen(body: WelcomeIn):
         """The welcome film ended or was skipped: it is not shown again."""
+        if paths.DEMO:  # the visitor's browser remembers it
+            return {films.PROFILE_KEY: None, "how": body.how}
         profile = read_profile()
         if not profile.get(films.PROFILE_KEY):
             profile = write_profile({films.PROFILE_KEY: db.today().isoformat()})

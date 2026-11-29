@@ -523,5 +523,11 @@
   "pod_show_text": "Metni göster",
   "pod_hide_text": "Metni gizle",
   "pod_close": "Kapat",
-  "pod_text_error": "Metin açılamadı; sayfayı yenilemeyi dene."
+  "pod_text_error": "Metin açılamadı; sayfayı yenilemeyi dene.",
+  "demo_strip": "Bu bir demo: herkes aynı öğrenciyi kullanıyor ve yazdığın hiçbir şey saklanmıyor. Her gün baştan başlıyor.",
+  "demo_get": "Kendi Oknos'unu edin (ücretsiz) →",
+  "demo_write_done": "Tamam",
+  "demo_open_task": "Demoda yazdığın ya da söylediğin hiçbir şey saklanmaz. Kendi Oknos'unda koçun (bir yapay zekâ ajanı) bunu sınavın ölçütlerine göre değerlendirir.",
+  "demo_no_record": "Demo kayıt almaz: cevabını yüksek sesle söyle, sonra aşağıdaki düğmeye bas.",
+  "demo_write_send": "Yazdım"
 }

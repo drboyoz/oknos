@@ -46,6 +46,8 @@ async function api(path, body) {
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(body),
   };
+  // The language goes with every call: in the public demo the visitors share one learner, not one language.
+  opts.headers = { ...(opts.headers || {}), "X-Oknos-Lang": state.lang };
   const res = await fetch(path, opts);
   if (!res.ok) throw new Error(`${path}: ${res.status}`);
   return res.json();
@@ -433,6 +435,8 @@ function langSwitch() {
         onclick: async () => {
           if (state.lang === code) return;
           await loadStrings(code);
+          try { localStorage.setItem("oknos-lang", code); } catch { /* the demo forgets it */ }
+          document.querySelector(".demo-strip")?.replaceWith(demoStrip());
           api("/api/profile", { ui_lang: code }).catch(() => {});
           rerender();
         },
@@ -1281,7 +1285,7 @@ RENDERERS.write = (card) => {
   const { input, board } = greekInput(() => {}, t("write_label"), { multiline: true });
   const counter = h("p", { class: "muted small word-count" }, t("word_count", { n: 0, lo, hi }));
   const save = h("button", { class: "primary", type: "button", disabled: true,
-    onclick: () => submit({ text: input.value }, { typed: input }) }, t("write_save"));
+    onclick: () => submit({ text: input.value }, { typed: input }) }, t(state.demo ? "demo_write_send" : "write_save"));
   if (state.mock) {
     // In a mock, the text is saved as a draft while it is written, so an interruption loses nothing.
     let timer = null;
@@ -1364,6 +1368,10 @@ RENDERERS.speak = (card) => {
     ? h("div", { class: "useful" }, h("p", { class: "small" }, t("speak_useful")),
         h("ul", {}, card.useful.map(u => h("li", {}, greekText(u, { cls: "el" })))))
     : null;
+  if (state.demo) {  // the demo keeps no recordings: say it aloud instead
+    recordBtn.hidden = true;
+    note.textContent = t("demo_no_record");
+  }
   return h("article", { class: "card speak-card" }, rubricLine(card.rubric, card.ask), openTaskPrompt(card), useful, note,
     h("div", { class: "actions" }, recordBtn, useBtn), player,
     h("div", { class: "actions check-row" }, aloud, skipButton()), h("div", { class: "slot" }));
@@ -1375,10 +1383,12 @@ function openTaskFeedback(card, result, ui) {
   if (ui.skipped) {
     parts.push(h("p", {}, t("skipped_line")));
   } else if (card.type === "write") {
-    parts.push(h("p", { class: "verdict" }, t("write_saved")), h("p", {}, t("write_saved_line")));
+    parts.push(h("p", { class: "verdict" }, t(result.demo ? "demo_write_done" : "write_saved")),
+      h("p", {}, t(result.demo ? "demo_open_task" : "write_saved_line")));
   } else {
     parts.push(h("p", { class: "verdict" }, t("speak_done")));
     if (result.submission_id) parts.push(h("p", {}, t("speak_saved_line")));
+    if (result.demo) parts.push(h("p", { class: "small muted" }, t("demo_open_task")));
     if (card.model?.el) {
       parts.push(h("p", { class: "small" }, t("speak_model")),
         h("div", { class: "example" }, speakButton(card.model.el, true),
@@ -3154,7 +3164,12 @@ async function showWelcome() {
   const film = data.films?.[0];
   if (!film?.available || document.querySelector(".welcome")) return;
   let ended = false, told = false;
-  const remember = (how) => { if (!told) { told = true; api("/api/films/welcome", { how }).catch(() => {}); } };
+  const remember = (how) => {
+    if (told) return;
+    told = true;
+    try { localStorage.setItem("oknos-welcome-seen", "1"); } catch { /* shown again next time */ }
+    api("/api/films/welcome", { how }).catch(() => {});
+  };
   const onKey = (e) => { if (e.key === "Escape") close(); };
   const close = () => {
     remember(ended ? "ended" : "skipped");
@@ -3188,6 +3203,13 @@ async function showWelcome() {
 
 // ---------- boot ----------
 
+function demoStrip() {
+  // Only in the public demo (OKNOS_DEMO): what this is, and where to get your own.
+  return h("div", { class: "demo-strip", role: "note" },
+    h("span", {}, t("demo_strip")), " ",
+    h("a", { href: "https://github.com/soulipaco/oknos", target: "_blank", rel: "noopener" }, t("demo_get")));
+}
+
 (async function boot() {
   applyTheme(currentTheme());
   let lang = navigator.language?.toLowerCase().startsWith("tr") ? "tr" : "en";
@@ -3196,8 +3218,15 @@ async function showWelcome() {
     const home = await api("/api/home");
     homeAtBoot = home;
     if (LANGS.includes(home.ui_lang)) lang = home.ui_lang;
+    state.demo = !!home.demo;
   } catch { /* renderHome reports it */ }
+  if (state.demo) {
+    // The public demo: this browser's own language, and a line saying what this is.
+    try { const kept = localStorage.getItem("oknos-lang"); if (LANGS.includes(kept)) lang = kept; } catch { /* none kept */ }
+  }
+  state.lang = lang;
   await loadStrings(lang);
+  if (state.demo) document.body.prepend(demoStrip());
   // ?practice=pack/item,pack/item opens a practice session of those items (used by the coach).
   const params = new URLSearchParams(location.search);
   const practice = params.get("practice");
@@ -3205,7 +3234,9 @@ async function showWelcome() {
   // Every other screen has its own address: ?book, ?lesson=<stage>, ?stage=<id>, ?practise,
   // ?words, ?verbs, ?exam, ?writing, ?submission=<id>, ?mock=<run id> (the coach links to them).
   const r = parseRoute();
-  const welcome = params.has("welcome") || (r.name === "home" && homeAtBoot?.welcome_film);
+  let seen = false;
+  try { seen = state.demo && localStorage.getItem("oknos-welcome-seen") === "1"; } catch { /* not seen */ }
+  const welcome = params.has("welcome") || (r.name === "home" && homeAtBoot?.welcome_film && !seen);
   history.replaceState(r, "", location.search ? urlFor(r.name, r.arg) : location.pathname);
   state.route = r;
   await rerender();

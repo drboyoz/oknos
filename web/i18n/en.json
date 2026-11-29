@@ -523,5 +523,11 @@
   "pod_show_text": "Show the text",
   "pod_hide_text": "Hide the text",
   "pod_close": "Close",
-  "pod_text_error": "The text could not be opened; try reloading the page."
+  "pod_text_error": "The text could not be opened; try reloading the page.",
+  "demo_strip": "This is a demo: everyone shares one learner, and nothing you type is kept. It starts afresh every day.",
+  "demo_get": "Get your own Oknos (free) →",
+  "demo_write_done": "Done",
+  "demo_open_task": "In the demo nothing you write or say is kept. In your own Oknos, your coach (an AI agent) marks it against the exam's criteria.",
+  "demo_no_record": "The demo records nothing: say your answer aloud, then press the button below.",
+  "demo_write_send": "I have written it"
 }

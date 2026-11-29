@@ -1001,3 +1001,8 @@ body.pod-docked { padding-bottom: 110px; }
 .pod-card .eyebrow { white-space: normal; }
 .pod-after { margin: 4px 0 8px; }
 .reader .ch-pod { margin: -4px 0 14px; }
+
+/* the public demo's line at the top (OKNOS_DEMO) */
+.demo-strip { background: var(--accent); color: var(--accent-ink); font-size: 14px; line-height: 1.4; text-align: center;
+  padding: 7px max(16px, env(safe-area-inset-right, 0px)) 7px max(16px, env(safe-area-inset-left, 0px)); }
+.demo-strip a { color: inherit; font-weight: 600; white-space: nowrap; }

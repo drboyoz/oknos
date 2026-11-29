@@ -18,7 +18,6 @@ FILMS_DIR = REPO_ROOT / "docs" / "brand" / "animations"  # the three films, serv
 MIGRATIONS_DIR = Path(__file__).resolve().parent / "migrations"
 
 DEFAULT_PORT = 8642
-HOST = "127.0.0.1"
 
 
 # The app was called Greek Coach until 2026-11-21. Old environment variables, the old database
@@ -33,6 +32,16 @@ def env(name: str, default: str | None = None) -> str | None:
     if value is None:
         value = os.environ.get(OLD_ENV_PREFIX + name)
     return default if value is None else value
+
+
+# The address the server listens on: this computer only. A container sets OKNOS_HOST=0.0.0.0 so that
+# the port it publishes reaches the app (the public demo, deploy/huggingface/).
+HOST = env("HOST", "127.0.0.1") or "127.0.0.1"
+
+# The public demo (deploy/huggingface/): one shared demo learner that every visitor uses, so the app
+# keeps nothing a visitor types (writing, recordings, flags, settings) and each visitor has their own
+# language. Never set on a learner's own install.
+DEMO = (env("DEMO") or "").lower() in ("1", "true", "yes")
 
 
 def _rename_old(old: Path, new: Path) -> None:
