@@ -11,9 +11,9 @@
  "version": 3,
  "written": "2026-11-26",
  "date": null,
- "rendered": "2026-11-28T11:01:20",
- "seconds": 835.6,
- "script": "2ba01dbf7980",
+ "rendered": "2026-11-30T02:24:50",
+ "seconds": 835.2,
+ "script": "a710b1e7ce82",
  "parts": [
   {
    "t": 3.0,
@@ -40,39 +40,39 @@
    "title": "Bana dedi ki"
   },
   {
-   "t": 424.69,
+   "t": 424.27,
    "title": "Arabam olsa"
   },
   {
-   "t": 478.27,
+   "t": 477.85,
    "title": "Cümleleri bağla"
   },
   {
-   "t": 553.03,
+   "t": 552.61,
    "title": "Sıra sende"
   },
   {
-   "t": 625.02,
+   "t": 624.6,
    "title": "Mert'in hatası"
   },
   {
-   "t": 654.94,
+   "t": 654.52,
    "title": "Oyun: edilgen mi?"
   },
   {
-   "t": 694.56,
+   "t": 694.14,
    "title": "Sahne yeniden"
   },
   {
-   "t": 723.46,
+   "t": 723.04,
    "title": "Kelime köşesi"
   },
   {
-   "t": 748.7,
+   "t": 748.28,
    "title": "Son söz"
   },
   {
-   "t": 772.02,
+   "t": 771.6,
    "title": "Katerina anlatıyor"
   }
  ],
@@ -480,439 +480,439 @@
    "who": "mert"
   },
   {
-   "t": 390.52,
+   "t": 390.33,
    "lang": "tr",
-   "say": "Σωστά. Bir soruyu aktarırken αν gelir. Ama bu αν eğer değil, -ip -mediğini demek. O yüzden arkasından θα gelebilir.",
+   "say": "Σωστά. Bir soruyu aktarırken αν gelir. Ama bu αν eğer değil, 'olup olmadığını' demek. O yüzden arkasından θα gelebilir.",
    "who": "ada"
   },
   {
-   "t": 400.5,
+   "t": 400.08,
    "lang": "el",
    "say": "Ρώτησα τον υπάλληλο αν θα υπάρχει στάση λεωφορείου.",
    "who": "eleni"
   },
   {
-   "t": 409.0,
+   "t": 408.58,
    "lang": "tr",
    "say": "Bir ricayı aktarırken να gelir. Görevli στείλτε dedi:",
    "who": "ada"
   },
   {
-   "t": 413.34,
+   "t": 412.92,
    "lang": "el",
    "say": "Μου είπε να στείλω ένα μήνυμα στον δήμαρχο.",
    "who": "eleni"
   },
   {
-   "t": 424.69,
+   "t": 424.27,
    "lang": "tr",
    "say": "Şimdi açılıştaki sır. Αν είχα αυτοκίνητο.",
    "who": "mert"
   },
   {
-   "t": 427.43,
+   "t": 427.01,
    "lang": "tr",
    "say": "Hayal edilen bir durum için Yunanca iki tarafta da sürekli geçmişi kullanır, παρατατικός. Biçim geçmiş, anlam şimdi. Türkçe de öyle: arabam olsa giderdim. Giderdim'de bir geçmiş eki var, ama şimdiyi anlatıyorsun.",
    "who": "ada"
   },
   {
-   "t": 442.17,
+   "t": 441.75,
    "lang": "el",
    "say": "Αν είχα αυτοκίνητο, θα πήγαινα στο πάρκο.",
    "who": "katerina"
   },
   {
-   "t": 449.91,
+   "t": 449.49,
    "lang": "tr",
    "say": "Θα πήγα diyebilir miyim?",
    "who": "mert"
   },
   {
-   "t": 452.05,
+   "t": 451.63,
    "lang": "tr",
    "say": "Hayır. Πήγα bir kez olan geçmiş; burada πήγαινα lazım. Παίρνω için de έπαιρνα. Ve αν sözcüğünden sonra θα gelmez.",
    "who": "ada"
   },
   {
-   "t": 462.72,
+   "t": 462.3,
    "lang": "el",
    "say": "Αν μπορούσα, θα έπαιρνα ταξί.",
    "who": "katerina"
   },
   {
-   "t": 468.65,
+   "t": 468.23,
    "lang": "el",
    "say": "Μερτ, αν είχες πολλά λεφτά, τι θα έκανες;",
    "who": "ada"
   },
   {
-   "t": 472.21,
+   "t": 471.78,
    "lang": "el",
    "say": "Αν είχα πολλά λεφτά, δε θα δούλευα. Θα ταξίδευα!",
    "who": "mert"
   },
   {
-   "t": 478.27,
+   "t": 477.85,
    "lang": "tr",
    "say": "Son araç, bağlaçlar. Sınavda puanı bunlar getirir: her paragrafta en az bir tane. Mert, Eleni'nin mektubunda kaç tane yakaladın?",
    "who": "ada"
   },
   {
-   "t": 488.94,
+   "t": 488.52,
    "lang": "tr",
    "say": "Αν και, olsa da. Επειδή, çünkü. Bir de καθώς.",
    "who": "mert"
   },
   {
-   "t": 492.69,
+   "t": 492.27,
    "lang": "tr",
    "say": "Καθώς da -dığı için, ama resmî: takım elbiseli bir επειδή. Karşıtlık için ενώ, oysa.",
    "who": "ada"
   },
   {
-   "t": 500.29,
+   "t": 499.87,
    "lang": "el",
    "say": "Το πάρκο είναι μακριά από το μετρό, ενώ η οδός Αθηνάς είναι κοντά.",
    "who": "katerina"
   },
   {
-   "t": 513.27,
+   "t": 512.85,
    "lang": "el",
    "say": "Και μετά; Τι γράφει η Ελένη;",
    "who": "ada"
   },
   {
-   "t": 516.63,
+   "t": 516.21,
    "lang": "el",
    "say": "Επομένως, οι συνταξιούχοι δε θα μπορούν να πάνε στην αγορά.",
    "who": "mert"
   },
   {
-   "t": 523.69,
+   "t": 523.27,
    "lang": "tr",
    "say": "Επομένως, bu nedenle; gündelik hâli γι' αυτό. Ekleme için επιπλέον, ayrıca. Son nokta için τέλος, son olarak. Açılış kalıp: Αξιότιμε κύριε Δήμαρχε. Kapanış da: Με εκτίμηση, ve uydurma bir ad. Yüz otuz ile yüz yetmiş kelime arası.",
    "who": "ada"
   },
   {
-   "t": 553.03,
+   "t": 552.61,
    "lang": "tr",
    "say": "Sıra sende. Ben Türkçe söylüyorum, sen Yunancasını söyle. Karar dün belediye tarafından duyuruldu.",
    "who": "ada"
   },
   {
-   "t": 564.89,
+   "t": 564.47,
    "lang": "el",
    "say": "Η απόφαση ανακοινώθηκε χθες από τον δήμο.",
    "who": "mert"
   },
   {
-   "t": 569.17,
+   "t": 568.75,
    "lang": "el",
    "say": "Η απόφαση ανακοινώθηκε χθες από τον δήμο.",
    "who": "katerina"
   },
   {
-   "t": 580.03,
+   "t": 579.61,
    "lang": "tr",
    "say": "Bana nerede oturduğumu sordu.",
    "who": "ada"
   },
   {
-   "t": 587.02,
+   "t": 586.6,
    "lang": "el",
    "say": "Με ρώτησε αν μένω.",
    "who": "mert"
   },
   {
-   "t": 588.48,
+   "t": 588.06,
    "lang": "tr",
    "say": "Bu, oturup oturmadığımı sordu oldu. Soru kelimesi kalır.",
    "who": "ada"
   },
   {
-   "t": 593.61,
+   "t": 593.19,
    "lang": "el",
    "say": "Με ρώτησε πού μένω.",
    "who": "katerina"
   },
   {
-   "t": 601.33,
+   "t": 600.91,
    "lang": "tr",
    "say": "Pazar yakın olsa alışverişimi orada yapardım.",
    "who": "ada"
   },
   {
-   "t": 608.87,
+   "t": 608.45,
    "lang": "el",
    "say": "Αν η αγορά ήταν κοντά, θα έκανα εκεί τα ψώνια μου.",
    "who": "mert"
   },
   {
-   "t": 612.77,
+   "t": 612.35,
    "lang": "el",
    "say": "Αν η αγορά ήταν κοντά, θα έκανα εκεί τα ψώνια μου.",
    "who": "katerina"
   },
   {
-   "t": 625.02,
+   "t": 624.6,
    "lang": "tr",
    "say": "Mert, hızlı: başvurular elektronik olarak yapılır.",
    "who": "ada"
   },
   {
-   "t": 628.72,
+   "t": 628.3,
    "lang": "el",
    "say": "Οι αιτήσεις υποβάλλεται ηλεκτρονικά.",
    "who": "mert"
   },
   {
-   "t": 631.39,
+   "t": 630.97,
    "lang": "tr",
    "say": "Kaç başvuru var?",
    "who": "ada"
   },
   {
-   "t": 632.58,
+   "t": 632.15,
    "lang": "tr",
    "say": "Çok. Ama Türkçede de başvurular yapılır deriz, yapılırlar demeyiz.",
    "who": "mert"
   },
   {
-   "t": 637.46,
+   "t": 637.04,
    "lang": "tr",
    "say": "Hatanın kaynağı bu. Türkçede çoğul bir şeyin fiili çoğu zaman tekil kalır. Yunancada özne çoğulsa fiil de çoğul.",
    "who": "ada"
   },
   {
-   "t": 646.36,
+   "t": 645.94,
    "lang": "el",
    "say": "Οι αιτήσεις υποβάλλονται ηλεκτρονικά.",
    "who": "katerina"
   },
   {
-   "t": 654.94,
+   "t": 654.52,
    "lang": "tr",
    "say": "Küçük bir oyun. Katerina bir cümle söyleyecek. Fiil edilgen mi, değil mi?",
    "who": "ada"
   },
   {
-   "t": 660.47,
+   "t": 660.05,
    "lang": "el",
    "say": "Ο Νίκος έρχεται αύριο.",
    "who": "katerina"
   },
   {
-   "t": 666.13,
+   "t": 665.71,
    "lang": "tr",
    "say": "Değil. Sadece edilgen gibi görünüyor.",
    "who": "mert"
   },
   {
-   "t": 668.66,
+   "t": 668.24,
    "lang": "el",
    "say": "Το γραφείο κλείνει στις τρεις.",
    "who": "katerina"
   },
   {
-   "t": 674.71,
+   "t": 674.29,
    "lang": "tr",
    "say": "Ofis kapanır… Edilgen!",
    "who": "mert"
   },
   {
-   "t": 676.92,
+   "t": 676.5,
    "lang": "el",
    "say": "Όχι, Μερτ.",
    "who": "ada"
   },
   {
-   "t": 677.93,
+   "t": 677.51,
    "lang": "tr",
    "say": "Κλείνει etken: ofis kendi kendine kapanır.",
    "who": "ada"
   },
   {
-   "t": 682.75,
+   "t": 682.33,
    "lang": "el",
    "say": "Οι κάτοικοι δε ρωτήθηκαν.",
    "who": "katerina"
   },
   {
-   "t": 688.49,
+   "t": 688.07,
    "lang": "tr",
    "say": "Edilgen ve çoğul. Sakinlere sorulmadı.",
    "who": "mert"
   },
   {
-   "t": 692.01,
+   "t": 691.59,
    "lang": "el",
    "say": "Μπράβο!",
    "who": "ada"
   },
   {
-   "t": 694.56,
+   "t": 694.14,
    "lang": "tr",
    "say": "Açılıştaki sahne bir kez daha. Bu sefer her kelimeyi anlayacaksın.",
    "who": "ada"
   },
   {
-   "t": 699.24,
+   "t": 698.82,
    "lang": "el",
    "say": "Καλημέρα. Διάβασα την ανακοίνωση για τη λαϊκή αγορά.",
    "who": "eleni"
   },
   {
-   "t": 703.23,
+   "t": 702.81,
    "lang": "el",
    "say": "Ναι. Από τις πέντε Μαρτίου η αγορά μεταφέρεται στο πάρκο.",
    "who": "town-hall-clerk"
   },
   {
-   "t": 707.19,
+   "t": 706.76,
    "lang": "el",
    "say": "Η απόφαση πάρθηκε από το δημοτικό συμβούλιο.",
    "who": "town-hall-clerk"
   },
   {
-   "t": 710.24,
+   "t": 709.82,
    "lang": "el",
    "say": "Θα υπάρχει στάση λεωφορείου στο πάρκο;",
    "who": "eleni"
   },
   {
-   "t": 712.88,
+   "t": 712.46,
    "lang": "el",
    "say": "Όχι, δε θα υπάρχει στάση λεωφορείου.",
    "who": "town-hall-clerk"
   },
   {
-   "t": 715.38,
+   "t": 714.96,
    "lang": "el",
    "say": "Αν είχα αυτοκίνητο, θα πήγαινα εύκολα. Αλλά δεν έχω.",
    "who": "eleni"
   },
   {
-   "t": 718.99,
+   "t": 718.57,
    "lang": "el",
    "say": "Τότε στείλτε ένα μήνυμα στον δήμαρχο.",
    "who": "town-hall-clerk"
   },
   {
-   "t": 723.46,
+   "t": 723.04,
    "lang": "tr",
    "say": "Δήμος kelimesi tanıdık geliyor mu?",
    "who": "ada"
   },
   {
-   "t": 726.4,
+   "t": 725.98,
    "lang": "tr",
    "say": "Demokrasi! Δημοκρατία.",
    "who": "mert"
   },
   {
-   "t": 728.3,
+   "t": 727.88,
    "lang": "tr",
    "say": "Evet. Antik Yunancada δήμος halk demekti, κράτος da güç. Demokrasi, halkın yönetimi. Λαϊκή αγορά'daki λαός da halk: halk pazarı, bizim semt pazarı gibi. Αγορά ise antik kentte hem pazar yeriydi hem buluşma meydanı.",
    "who": "ada"
   },
   {
-   "t": 748.7,
+   "t": 748.28,
    "lang": "tr",
    "say": "Kitabın son bölümüydü bu. Bundan sonrası senin: uygulamada kendi mektubunu yaz, koç sınav ölçütlerine göre değerlendirsin.",
    "who": "ada"
   },
   {
-   "t": 757.87,
+   "t": 757.45,
    "lang": "el",
    "say": "Αν είχα χρόνο, θα έγραφα δέκα μηνύματα!",
    "who": "mert"
   },
   {
-   "t": 760.8,
+   "t": 760.38,
    "lang": "el",
    "say": "Έχεις χρόνο, Μερτ.",
    "who": "ada"
   },
   {
-   "t": 762.15,
+   "t": 761.73,
    "lang": "tr",
    "say": "Son söz Katerina'nın: Eleni'nin hikâyesi, sonuyla, sadece Yunanca. Sadece dinle. Görüşmek üzere!",
    "who": "ada"
   },
   {
-   "t": 769.37,
+   "t": 768.95,
    "lang": "tr",
    "say": "Görüşürüz!",
    "who": "mert"
   },
   {
-   "t": 772.02,
+   "t": 771.6,
    "lang": "el",
    "say": "Κάθε Τετάρτη στη γειτονιά της Ελένης υπάρχει λαϊκή αγορά, στην οδό Αθηνάς.",
    "who": "katerina"
   },
   {
-   "t": 777.9,
+   "t": 777.48,
    "lang": "el",
    "say": "Ένα πρωί η Ελένη διαβάζει μια ανακοίνωση: η αγορά μεταφέρεται στο πάρκο.",
    "who": "katerina"
   },
   {
-   "t": 783.63,
+   "t": 783.21,
    "lang": "el",
    "say": "Αλλά το πάρκο είναι μακριά από το μετρό, και η Ελένη δεν έχει αυτοκίνητο.",
    "who": "katerina"
   },
   {
-   "t": 789.44,
+   "t": 789.02,
    "lang": "el",
    "say": "Ρωτάει έναν υπάλληλο του δήμου αν θα υπάρχει στάση λεωφορείου.",
    "who": "katerina"
   },
   {
-   "t": 794.37,
+   "t": 793.95,
    "lang": "el",
    "say": "Ο υπάλληλος λέει ότι δε θα υπάρχει, και της λέει να στείλει ένα μήνυμα στον δήμαρχο.",
    "who": "katerina"
   },
   {
-   "t": 801.05,
+   "t": 800.63,
    "lang": "el",
    "say": "Το βράδυ η Ελένη γράφει το μήνυμα.",
    "who": "katerina"
   },
   {
-   "t": 803.75,
+   "t": 803.33,
    "lang": "el",
    "say": "Μια εβδομάδα μετά, παίρνει μια απάντηση από τον δήμο.",
    "who": "katerina"
   },
   {
-   "t": 807.97,
+   "t": 807.55,
    "lang": "el",
    "say": "Η αγορά θα μεταφερθεί στο πάρκο. Αλλά κοντά στο πάρκο θα δημιουργηθεί μια καινούρια στάση λεωφορείου.",
    "who": "katerina"
   },
   {
-   "t": 816.0,
+   "t": 815.58,
    "lang": "el",
    "say": "Την πρώτη Τετάρτη η Ελένη παίρνει το λεωφορείο και πηγαίνει στην αγορά.",
    "who": "katerina"
   },
   {
-   "t": 821.65,
+   "t": 821.23,
    "lang": "el",
    "say": "Εκεί βλέπει πολλούς συνταξιούχους. Όλοι είναι ευχαριστημένοι.",
    "who": "katerina"
   },
   {
-   "t": 826.5,
+   "t": 826.08,
    "lang": "el",
    "say": "Η Ελένη χαμογελάει. Ένα καλό μήνυμα μπορεί να αλλάξει πολλά.",
    "who": "katerina"
   },
   {
-   "t": 831.27,
+   "t": 830.85,
    "lang": "el",
    "say": "Γεια σας!",
    "who": "katerina"

@@ -11,9 +11,9 @@
  "version": 2,
  "written": "2026-11-26",
  "date": null,
- "rendered": "2026-11-28T11:01:05",
- "seconds": 829.3,
- "script": "ef6868212759",
+ "rendered": "2026-11-30T02:26:01",
+ "seconds": 828.5,
+ "script": "711df59ecdea",
  "parts": [
   {
    "t": 3.0,
@@ -24,43 +24,43 @@
    "title": "Hoş geldin"
   },
   {
-   "t": 80.64,
+   "t": 79.84,
    "title": "Kafede iki teklif"
   },
   {
-   "t": 222.68,
+   "t": 221.88,
    "title": "Çünkü mü, için mi?"
   },
   {
-   "t": 320.0,
+   "t": 319.2,
    "title": "Olsa da"
   },
   {
-   "t": 408.94,
+   "t": 408.15,
    "title": "Daha iyi, en iyi"
   },
   {
-   "t": 505.7,
+   "t": 504.91,
    "title": "Sıra sende"
   },
   {
-   "t": 598.92,
+   "t": 598.12,
    "title": "Mert'in hatası"
   },
   {
-   "t": 640.11,
+   "t": 639.32,
    "title": "Oyun: neden mi, amaç mı?"
   },
   {
-   "t": 697.12,
+   "t": 696.33,
    "title": "Kelime köşesi: katlanmış kâğıt"
   },
   {
-   "t": 730.36,
+   "t": 729.56,
    "title": "Gelecek bölüm"
   },
   {
-   "t": 768.12,
+   "t": 767.33,
    "title": "Katerina anlatıyor"
   }
  ],
@@ -114,701 +114,701 @@
    "who": "ada"
   },
   {
-   "t": 49.47,
+   "t": 49.29,
    "lang": "tr",
    "say": "Ben de Mert. Ada anlatıyor, ben deniyorum. Bazen de yanlış yapıyorum.",
    "who": "mert"
   },
   {
-   "t": 54.48,
+   "t": 54.14,
    "lang": "tr",
-   "say": "Bugün iki şeyi karşılaştıracaksın, bir karar verecek ve nedenini söyleyeceksin. Ne için yaptığını, neden yaptığını, bir de neye rağmen yaptığını.",
+   "say": "Bugün iki şeyi karşılaştıracaksın, bir karar vereceksin ve nedenini söyleyeceksin. Ne için yaptığını, neden yaptığını, bir de neye rağmen yaptığını.",
    "who": "ada"
   },
   {
-   "t": 65.0,
+   "t": 64.53,
    "lang": "el",
    "say": "Μερτ, εσύ δουλεύεις πολλές ώρες;",
    "who": "ada"
   },
   {
-   "t": 67.33,
+   "t": 66.78,
    "lang": "el",
    "say": "Όχι πολλές. Μου αρέσουν τα ρεπό!",
    "who": "mert"
   },
   {
-   "t": 69.65,
+   "t": 69.03,
    "lang": "tr",
    "say": "Ρεπό, izin günü. Mert bu kelimeyi şimdiden sevdi. Stüdyoda Katerina da var.",
    "who": "ada"
   },
   {
-   "t": 75.69,
+   "t": 74.9,
    "lang": "el",
    "say": "Γεια σας! Σήμερα μιλάμε για δουλειά.",
    "who": "katerina"
   },
   {
-   "t": 80.64,
+   "t": 79.84,
    "lang": "tr",
    "say": "Sahne. Ayşe, arkadaşı Eleni'yle bir kafede. Önünde iki iş teklifi var. Bir şeye kulak ver: hangi işte daha çok izin var?",
    "who": "ada"
   },
   {
-   "t": 90.22,
+   "t": 89.43,
    "lang": "el",
    "say": "Καλημέρα, Αϊσέ! Τι νέα;",
    "who": "eleni"
   },
   {
-   "t": 92.36,
+   "t": 91.56,
    "lang": "el",
    "say": "Καλημέρα! Τη Δευτέρα αρχίζω ένα σεμινάριο στο πανεπιστήμιο, για να μάθω καλύτερα ελληνικά.",
    "who": "ayse"
   },
   {
-   "t": 98.63,
+   "t": 97.84,
    "lang": "el",
    "say": "Ωραία! Και δουλειά; Βρήκες;",
    "who": "eleni"
   },
   {
-   "t": 100.51,
+   "t": 99.72,
    "lang": "el",
    "say": "Έχω δύο προτάσεις, αλλά δεν ξέρω ποια να πάρω. Η πρώτη εταιρεία είναι στο κέντρο. Ο μισθός είναι καλός, αλλά το ωράριο είναι μεγάλο: εννιά ώρες τη μέρα.",
    "who": "ayse"
   },
   {
-   "t": 111.1,
+   "t": 110.31,
    "lang": "el",
    "say": "Και η δεύτερη;",
    "who": "eleni"
   },
   {
-   "t": 112.08,
+   "t": 111.28,
    "lang": "el",
    "say": "Είναι ένα μικρό γραφείο κοντά στο σπίτι μου, με καλές συνθήκες. Ο μισθός είναι χειρότερος, αλλά το ωράριο είναι καλύτερο: οκτώ ώρες, και ρεπό τα Σαββατοκύριακα.",
    "who": "ayse"
   },
   {
-   "t": 123.23,
+   "t": 122.43,
    "lang": "el",
    "say": "Και άδεια; Πόσες μέρες;",
    "who": "eleni"
   },
   {
-   "t": 124.83,
+   "t": 124.04,
    "lang": "el",
    "say": "Η πρώτη είκοσι, η δεύτερη είκοσι πέντε.",
    "who": "ayse"
   },
   {
-   "t": 127.55,
+   "t": 126.75,
    "lang": "el",
    "say": "Ποια θα πάρεις; Και γιατί;",
    "who": "eleni"
   },
   {
-   "t": 129.36,
+   "t": 128.57,
    "lang": "el",
    "say": "Τη δεύτερη, επειδή είναι κοντά στο σπίτι και το ωράριο είναι καλύτερο. Αν δουλεύω εννιά ώρες τη μέρα, δε θα έχω χρόνο για το σεμινάριο.",
    "who": "ayse"
   },
   {
-   "t": 138.77,
+   "t": 137.97,
    "lang": "el",
    "say": "Αν και ο μισθός είναι χειρότερος;",
    "who": "eleni"
   },
   {
-   "t": 141.07,
+   "t": 140.27,
    "lang": "el",
    "say": "Ναι. Παρόλο που ο μισθός είναι χειρότερος, είναι η καλύτερη λύση για μένα.",
    "who": "ayse"
   },
   {
-   "t": 146.22,
+   "t": 145.43,
    "lang": "el",
    "say": "Αυτή είναι η δουλειά που χρειάζεσαι! Και όταν τελειώσεις το σεμινάριο, θα βρεις πιο εύκολα καλύτερη δουλειά.",
    "who": "eleni"
   },
   {
-   "t": 153.75,
+   "t": 152.95,
    "lang": "el",
    "say": "Σωστά! Ευχαριστώ, Ελένη!",
    "who": "ayse"
   },
   {
-   "t": 156.02,
+   "t": 155.23,
    "lang": "tr",
    "say": "Hangi işte daha çok izin var? Sen de söyle.",
    "who": "ada"
   },
   {
-   "t": 163.02,
+   "t": 162.22,
    "lang": "tr",
    "say": "Birincisinde. Merkezdeki büyük şirket, izni de büyüktür herhalde.",
    "who": "mert"
   },
   {
-   "t": 168.22,
+   "t": 167.43,
    "lang": "tr",
    "say": "Tersi. Birincide yirmi gün, ikincide yirmi beş: η πρώτη είκοσι, η δεύτερη είκοσι πέντε. Küçük ofis maaş dışında her şeyde daha iyi.",
    "who": "ada"
   },
   {
-   "t": 178.71,
+   "t": 177.91,
    "lang": "tr",
    "say": "Şimdi Ayşe'nin iki teklifi anlattığı yer, biraz yavaş. Ayşe seminere ne için başlıyor?",
    "who": "ada"
   },
   {
-   "t": 186.19,
+   "t": 185.4,
    "lang": "el",
    "say": "Καλημέρα! Τη Δευτέρα αρχίζω ένα σεμινάριο στο πανεπιστήμιο, για να μάθω καλύτερα ελληνικά.",
    "who": "ayse",
    "speed": 0.85
   },
   {
-   "t": 193.88,
+   "t": 193.09,
    "lang": "el",
    "say": "Ωραία! Και δουλειά; Βρήκες;",
    "who": "eleni",
    "speed": 0.85
   },
   {
-   "t": 196.19,
+   "t": 195.39,
    "lang": "el",
    "say": "Έχω δύο προτάσεις, αλλά δεν ξέρω ποια να πάρω. Η πρώτη εταιρεία είναι στο κέντρο. Ο μισθός είναι καλός, αλλά το ωράριο είναι μεγάλο: εννιά ώρες τη μέρα.",
    "who": "ayse",
    "speed": 0.85
   },
   {
-   "t": 209.77,
+   "t": 208.97,
    "lang": "tr",
    "say": "Ayşe seminere ne için başlıyor? Sen de söyle.",
    "who": "ada"
   },
   {
-   "t": 216.6,
+   "t": 215.8,
    "lang": "tr",
    "say": "Yunancayı daha iyi öğrenmek için. Για να μάθω καλύτερα ελληνικά.",
    "who": "mert"
   },
   {
-   "t": 222.68,
+   "t": 221.88,
    "lang": "tr",
    "say": "Bir şey kafamı karıştırdı. Eleni γιατί diye sordu, Ayşe για να dedi. İkisi de aynı sesle başlıyor. Aynı kelime mi?",
    "who": "mert"
   },
   {
-   "t": 231.39,
+   "t": 230.6,
    "lang": "tr",
    "say": "Kulağa benziyorlar, ama işleri ayrı. Γιατί, neden ya da çünkü. Για να ise -mek için.",
    "who": "ada"
   },
   {
-   "t": 237.81,
+   "t": 237.02,
    "lang": "tr",
    "say": "Ama Türkçede ikisi de için değil mi? Geldiğim için, gelmek için.",
    "who": "mert"
   },
   {
-   "t": 242.71,
+   "t": 241.91,
    "lang": "tr",
    "say": "İşte en güzel yer burası. Türkçede için iki iş görür. Yunanistan'da oturduğum için: bu bir neden. İş bulmak için: bu bir amaç. Yunanca bu ikisini ayırır. Katerina, önce neden:",
    "who": "ada"
   },
   {
-   "t": 256.68,
+   "t": 255.89,
    "lang": "el",
    "say": "Μαθαίνω ελληνικά γιατί μένω στην Ελλάδα.",
    "who": "katerina"
   },
   {
-   "t": 263.78,
+   "t": 262.98,
    "lang": "tr",
    "say": "Şimdi amaç:",
    "who": "ada"
   },
   {
-   "t": 264.78,
+   "t": 263.98,
    "lang": "el",
    "say": "Μαθαίνω ελληνικά για να βρω δουλειά.",
    "who": "katerina"
   },
   {
-   "t": 272.97,
+   "t": 272.17,
    "lang": "tr",
    "say": "Fiile de dikkat. Γιατί ve επειδή kelimelerinden sonra normal bir fiil gelir: μένω. Για να kalıbından sonra ise on yedinci dersteki bir kerelik kök: βρίσκω, ama για να βρω.",
    "who": "ada"
   },
   {
-   "t": 287.19,
+   "t": 286.4,
    "lang": "el",
    "say": "Μερτ, γιατί μαθαίνεις ελληνικά;",
    "who": "ada"
   },
   {
-   "t": 289.77,
+   "t": 288.98,
    "lang": "el",
    "say": "Γιατί μου αρέσει η Ελλάδα. Και για να μιλάω με την Κατερίνα!",
    "who": "mert"
   },
   {
-   "t": 294.76,
+   "t": 293.97,
    "lang": "tr",
    "say": "Bir neden, bir amaç. Ve μιλάω dedin, şimdiki kök, çünkü Katerina'yla her hafta konuşuyorsun. Tekrar eden bir şey için şimdiki kök gelir.",
    "who": "ada"
   },
   {
-   "t": 306.07,
+   "t": 305.28,
    "lang": "tr",
    "say": "Peki olumsuzu? Geç kalmamak için?",
    "who": "mert"
   },
   {
-   "t": 308.82,
+   "t": 308.02,
    "lang": "tr",
    "say": "Araya μην girer: για να μην.",
    "who": "ada"
   },
   {
-   "t": 311.75,
+   "t": 310.95,
    "lang": "el",
    "say": "Φεύγω νωρίς για να μην αργήσω.",
    "who": "katerina"
   },
   {
-   "t": 320.0,
+   "t": 319.2,
    "lang": "tr",
    "say": "Şimdi açılıştaki soru. Eleni αν και dedi. Mert, sen eğer ve diye çevirdin.",
    "who": "ada"
   },
   {
-   "t": 327.08,
+   "t": 326.29,
    "lang": "tr",
    "say": "Evet. Αν eğer, και ve. Basit matematik.",
    "who": "mert"
   },
   {
-   "t": 330.82,
+   "t": 330.03,
    "lang": "tr",
    "say": "Matematik doğru, sonuç yanlış. Türkçede Ayşe şöyle der: maaş daha kötü olsa da, en iyi çözüm bu. Şimdi olsa da kelimesini parçala.",
    "who": "ada"
   },
   {
-   "t": 343.28,
+   "t": 342.48,
    "lang": "tr",
    "say": "Olsa, yani eğer olursa. Da, yani ve. Dur! Olsa da da eğer ve demek!",
    "who": "mert"
   },
   {
-   "t": 349.69,
+   "t": 348.9,
    "lang": "tr",
    "say": "İşte. Türkçede eğer ile de bir araya gelince rağmen çıkar. Yunancada da tam böyle: αν και, -e rağmen. Tek bir birim. Katerina:",
    "who": "ada"
   },
   {
-   "t": 362.37,
+   "t": 361.57,
    "lang": "el",
    "say": "Αν και η δουλειά είναι μακριά, ο μισθός είναι καλός.",
    "who": "katerina"
   },
   {
-   "t": 370.47,
+   "t": 369.68,
    "lang": "tr",
    "say": "Ayşe ise başka bir şey dedi: παρόλο που. Bu daha mı güçlü?",
    "who": "mert"
   },
   {
-   "t": 374.71,
+   "t": 373.91,
    "lang": "tr",
    "say": "Hayır, anlamı aynı. İkisini de kullanabilirsin. Katerina, aynı cümle iki türlü:",
    "who": "ada"
   },
   {
-   "t": 381.07,
+   "t": 380.28,
    "lang": "el",
    "say": "Αν και κάνει κρύο, πάμε στη θάλασσα. Παρόλο που κάνει κρύο, πάμε στη θάλασσα.",
    "who": "katerina"
   },
   {
-   "t": 393.86,
+   "t": 393.07,
    "lang": "tr",
    "say": "Soğuk olmasına rağmen denize gidiyoruz. Ama ile de olur: κάνει κρύο, αλλά πάμε. Αλλά iki cümleyi bağlar; αν και ise rağmen kısmını kendi cümlesine koyar, çoğu zaman başa.",
    "who": "ada"
   },
   {
-   "t": 408.94,
+   "t": 408.15,
    "lang": "tr",
    "say": "Ayşe'nin son cümlesinde χειρότερος daha kötü, καλύτερη daha iyi. Ama η καλύτερη λύση en iyi çözüm diye çevrildi. Nasıl hem daha hem en?",
    "who": "mert"
   },
   {
-   "t": 420.96,
+   "t": 420.17,
    "lang": "tr",
    "say": "Artikel yüzünden. Türkçede en ayrı bir kelime; Yunancada karşılaştırmanın önüne artikel gelir. Καλύτερη, daha iyi. Η καλύτερη, en iyi.",
    "who": "ada"
   },
   {
-   "t": 433.5,
+   "t": 432.7,
    "lang": "el",
    "say": "Είναι η καλύτερη λύση για μένα.",
    "who": "katerina"
   },
   {
-   "t": 438.72,
+   "t": 437.92,
    "lang": "tr",
    "say": "Çoğu sıfatta daha için πιο gelir: πιο ακριβός, daha pahalı. Ο πιο ακριβός, en pahalı. Πιο hiç değişmez, sıfat ismine uyar.",
    "who": "ada"
   },
   {
-   "t": 450.26,
+   "t": 449.47,
    "lang": "el",
    "say": "Η Αθήνα είναι η πιο μεγάλη πόλη της Ελλάδας.",
    "who": "katerina"
   },
   {
-   "t": 460.42,
+   "t": 459.63,
    "lang": "tr",
    "say": "Peki -den? Otobüsten daha hızlı nasıl olur?",
    "who": "mert"
   },
   {
-   "t": 464.16,
+   "t": 463.36,
    "lang": "tr",
    "say": "-den ekinin yerine ismin önüne από gelir, isim de -i hâlinde: από τον μισθό.",
    "who": "ada"
   },
   {
-   "t": 471.35,
+   "t": 470.56,
    "lang": "el",
    "say": "Το μετρό πάει πιο γρήγορα από το λεωφορείο.",
    "who": "katerina"
   },
   {
-   "t": 475.62,
+   "t": 474.83,
    "lang": "tr",
    "say": "Dört sık sıfatın tek kelimelik biçimini kelime gibi öğren: iyi, kötü, büyük, küçük. Katerina, yavaşça:",
    "who": "ada"
   },
   {
-   "t": 485.76,
+   "t": 484.96,
    "lang": "el",
    "say": "καλός, καλύτερος. κακός, χειρότερος. μεγάλος, μεγαλύτερος. μικρός, μικρότερος.",
    "who": "katerina",
    "speed": 0.85
   },
   {
-   "t": 505.7,
+   "t": 504.91,
    "lang": "tr",
    "say": "Şimdi sıra sende. Ben Türkçe söyleyeceğim, sen Yunancasını yüksek sesle söyle. Sonra Mert, en son Katerina. Birincisi: diploma almak için üniversitede okuyorum.",
    "who": "ada"
   },
   {
-   "t": 522.17,
+   "t": 521.37,
    "lang": "el",
    "say": "Σπουδάζω στο πανεπιστήμιο για να πάρω πτυχίο.",
    "who": "mert"
   },
   {
-   "t": 525.73,
+   "t": 524.94,
    "lang": "el",
    "say": "Σπουδάζω στο πανεπιστήμιο για να πάρω πτυχίο.",
    "who": "katerina"
   },
   {
-   "t": 534.56,
+   "t": 533.77,
    "lang": "tr",
    "say": "Gelmiyorum, çünkü işim var.",
    "who": "ada"
   },
   {
-   "t": 540.41,
+   "t": 539.61,
    "lang": "el",
    "say": "Δεν έρχομαι, γιατί έχω δουλειά.",
    "who": "mert"
   },
   {
-   "t": 543.21,
+   "t": 542.41,
    "lang": "el",
    "say": "Δεν έρχομαι, γιατί έχω δουλειά.",
    "who": "katerina"
   },
   {
-   "t": 550.64,
+   "t": 549.84,
    "lang": "tr",
    "say": "Soğuk olmasına rağmen denize gidiyoruz.",
    "who": "ada"
   },
   {
-   "t": 558.42,
+   "t": 557.62,
    "lang": "el",
    "say": "Αν κάνει κρύο, πάμε στη θάλασσα.",
    "who": "mert"
   },
   {
-   "t": 560.84,
+   "t": 560.04,
    "lang": "tr",
    "say": "Dur Mert. Bu, soğuksa denize gidiyoruz oldu. Bir kelime eksik.",
    "who": "ada"
   },
   {
-   "t": 565.52,
+   "t": 564.73,
    "lang": "tr",
    "say": "Και! Olsa da.",
    "who": "mert"
   },
   {
-   "t": 567.1,
+   "t": 566.31,
    "lang": "el",
    "say": "Αν και κάνει κρύο, πάμε στη θάλασσα.",
    "who": "katerina"
   },
   {
-   "t": 574.84,
+   "t": 574.04,
    "lang": "tr",
    "say": "Son olarak: bu, bildiğim en iyi şirket.",
    "who": "ada"
   },
   {
-   "t": 583.55,
+   "t": 582.75,
    "lang": "el",
    "say": "Αυτή είναι η καλύτερη εταιρεία που ξέρω.",
    "who": "mert"
   },
   {
-   "t": 586.32,
+   "t": 585.53,
    "lang": "tr",
    "say": "Mükemmel. Η καλύτερη, arkasından da που ile bir cümle.",
    "who": "ada"
   },
   {
-   "t": 590.68,
+   "t": 589.88,
    "lang": "el",
    "say": "Αυτή είναι η καλύτερη εταιρεία που ξέρω.",
    "who": "katerina"
   },
   {
-   "t": 598.92,
+   "t": 598.12,
    "lang": "tr",
    "say": "Mert, şimdi hızlı ol. Düşünmeden söyle: ikinci iş daha iyi.",
    "who": "ada"
   },
   {
-   "t": 603.43,
+   "t": 602.64,
    "lang": "el",
    "say": "Η δεύτερη δουλειά είναι πιο καλύτερη.",
    "who": "mert"
   },
   {
-   "t": 606.26,
+   "t": 605.47,
    "lang": "tr",
    "say": "Bir daha fazla oldu.",
    "who": "ada"
   },
   {
-   "t": 607.79,
+   "t": 607.0,
    "lang": "tr",
    "say": "Ne fazla? Daha iyi dedim: πιο daha, καλύτερη iyi.",
    "who": "mert"
   },
   {
-   "t": 611.55,
+   "t": 610.75,
    "lang": "tr",
    "say": "Hata tam orada. Καλύτερη zaten daha iyi demek. Önüne πιο koyunca daha daha iyi olur. Türkçede daha hep ayrı bir kelime, o yüzden Türkçe konuşanlar bunu sık yapar. Ya καλύτερη, ya πιο καλή. Katerina:",
    "who": "ada"
   },
   {
-   "t": 627.3,
+   "t": 626.51,
    "lang": "el",
    "say": "Η δεύτερη δουλειά είναι καλύτερη. Η δεύτερη δουλειά είναι πιο καλή.",
    "who": "katerina"
   },
   {
-   "t": 640.11,
+   "t": 639.32,
    "lang": "tr",
    "say": "Küçük bir oyun. İçinde için olan bir cümle söyleyeceğim. Sen karar ver: neden mi, amaç mı? Birincisi: erken varmak için metroya biniyorum.",
    "who": "ada"
   },
   {
-   "t": 655.09,
+   "t": 654.29,
    "lang": "tr",
    "say": "Amaç! Για να.",
    "who": "mert"
   },
   {
-   "t": 656.52,
+   "t": 655.73,
    "lang": "el",
    "say": "Παίρνω το μετρό για να φτάσω νωρίς.",
    "who": "katerina"
   },
   {
-   "t": 666.03,
+   "t": 665.23,
    "lang": "tr",
    "say": "İkincisi biraz tuzaklı. Geç kaldığım için taksiye biniyorum. Ama Yunancada neden kısmıyla başla.",
    "who": "ada"
   },
   {
-   "t": 677.59,
+   "t": 676.79,
    "lang": "el",
    "say": "Γιατί αργώ, παίρνω ταξί.",
    "who": "mert"
   },
   {
-   "t": 679.23,
+   "t": 678.43,
    "lang": "tr",
    "say": "Bunu duyan biri soru sanar: neden geç kalıyorum? Cümlenin en başındaki γιατί soru gibi duyulur. Neden kısmı başa gelecekse επειδή kullan.",
    "who": "ada"
   },
   {
-   "t": 689.21,
+   "t": 688.41,
    "lang": "el",
    "say": "Επειδή αργώ, παίρνω ταξί.",
    "who": "katerina"
   },
   {
-   "t": 697.12,
+   "t": 696.33,
    "lang": "tr",
    "say": "Kelime köşesi. Diploma kelimesi nereden geliyor, biliyor musun?",
    "who": "ada"
   },
   {
-   "t": 701.98,
+   "t": 701.19,
    "lang": "tr",
    "say": "Fransızcadan?",
    "who": "mert"
   },
   {
-   "t": 702.99,
+   "t": 702.19,
    "lang": "tr",
    "say": "Türkçeye Fransızcadan geldi, ama aslı Yunanca: δίπλωμα, ikiye katlanmış belge. Bugün Yunanlar üniversite diploması için το πτυχίο der. O da bir kıvrım kelimesinden geliyor: η πτυχή.",
    "who": "ada"
   },
   {
-   "t": 716.96,
+   "t": 716.16,
    "lang": "tr",
    "say": "Peki ρεπό? O da Yunanca mı?",
    "who": "mert"
   },
   {
-   "t": 719.04,
+   "t": 718.25,
    "lang": "tr",
    "say": "O ters yoldan geldi: Fransızca repos, dinlenme. Yunanca onu çalışmadığın gün için almış.",
    "who": "ada"
   },
   {
-   "t": 725.83,
+   "t": 725.04,
    "lang": "tr",
    "say": "En sevdiğim Fransızca kelime oldu.",
    "who": "mert"
   },
   {
-   "t": 730.36,
+   "t": 729.56,
    "lang": "tr",
    "say": "Gelecek bölüm bir tekrar bölümü. Bir yıl geçmiş. Ayşe, Eleni'ye uzun bir e-posta yazıyor: Naksos'ta bir tatil, doktor, banka, bir de Paskalya.",
    "who": "ada"
   },
   {
-   "t": 741.08,
+   "t": 740.28,
    "lang": "tr",
    "say": "Ya iş? Hâlâ küçük ofiste mi?",
    "who": "mert"
   },
   {
-   "t": 743.19,
+   "t": 742.4,
    "lang": "tr",
    "say": "Sürpriz: yine yeni bir iş teklifi var. Bu sefer maaş daha iyi, ama şirket daha uzak. Bakalım Ayşe ne seçecek, ve neden.",
    "who": "ada"
   },
   {
-   "t": 752.18,
+   "t": 751.38,
    "lang": "tr",
    "say": "Επειδή… dinleyince öğreniriz.",
    "who": "mert"
   },
   {
-   "t": 754.37,
+   "t": 753.57,
    "lang": "tr",
    "say": "Bu arada bölümü uygulamada oku, sonra alıştırmaları yap. Şimdi son söz Katerina'nın: Ayşe'nin kararı, sadece Yunanca. Sadece dinle. Görüşmek üzere!",
    "who": "ada"
   },
   {
-   "t": 765.47,
+   "t": 764.67,
    "lang": "tr",
    "say": "Görüşürüz!",
    "who": "mert"
   },
   {
-   "t": 768.12,
+   "t": 767.33,
    "lang": "el",
    "say": "Είναι πρωί. Η Αϊσέ πίνει καφέ με τη φίλη της, την Ελένη.",
    "who": "katerina"
   },
   {
-   "t": 771.86,
+   "t": 771.07,
    "lang": "el",
    "say": "Τη Δευτέρα η Αϊσέ αρχίζει ένα σεμινάριο στο πανεπιστήμιο, για να μάθει καλύτερα ελληνικά. Χρειάζεται και δουλειά, και έχει δύο προτάσεις.",
    "who": "katerina"
   },
   {
-   "t": 781.0,
+   "t": 780.21,
    "lang": "el",
    "say": "Η πρώτη εταιρεία είναι στο κέντρο. Ο μισθός είναι καλός, αλλά το ωράριο είναι μεγάλο: εννιά ώρες τη μέρα.",
    "who": "katerina"
   },
   {
-   "t": 788.01,
+   "t": 787.22,
    "lang": "el",
    "say": "Η δεύτερη είναι ένα μικρό γραφείο, κοντά στο σπίτι της.",
    "who": "katerina"
   },
   {
-   "t": 791.68,
+   "t": 790.89,
    "lang": "el",
    "say": "Εκεί ο μισθός είναι χειρότερος, αλλά το ωράριο είναι καλύτερο: οκτώ ώρες, και ρεπό τα Σαββατοκύριακα.",
    "who": "katerina"
   },
   {
-   "t": 798.42,
+   "t": 797.63,
    "lang": "el",
    "say": "Η Αϊσέ θα πάρει τη δεύτερη, επειδή είναι πιο κοντά στο σπίτι της και το ωράριο είναι καλύτερο.",
    "who": "katerina"
   },
   {
-   "t": 804.69,
+   "t": 803.9,
    "lang": "el",
    "say": "Παρόλο που ο μισθός είναι χειρότερος, για την Αϊσέ είναι η καλύτερη λύση.",
    "who": "katerina"
   },
   {
-   "t": 809.57,
+   "t": 808.77,
    "lang": "el",
    "say": "Η Ελένη λέει: «Αυτή είναι η δουλειά που χρειάζεσαι!»",
    "who": "katerina"
   },
   {
-   "t": 813.04,
+   "t": 812.24,
    "lang": "el",
    "say": "Το απόγευμα η Αϊσέ τηλεφωνεί στο μικρό γραφείο: «Καλησπέρα! Θα πάρω τη δουλειά!»",
    "who": "katerina"
   },
   {
-   "t": 818.37,
+   "t": 817.58,
    "lang": "el",
    "say": "Τη Δευτέρα το σεμινάριο, την Τρίτη η καινούρια δουλειά.",
    "who": "katerina"
   },
   {
-   "t": 822.05,
+   "t": 821.25,
    "lang": "el",
    "say": "Για την Αϊσέ, αυτή είναι η πιο ωραία εβδομάδα!",
    "who": "katerina"
   },
   {
-   "t": 825.11,
+   "t": 824.32,
    "lang": "el",
    "say": "Γεια σας!",
    "who": "katerina"

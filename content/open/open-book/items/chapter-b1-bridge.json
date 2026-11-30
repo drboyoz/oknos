@@ -214,7 +214,7 @@
   "example": {
    "el": "Ενοικιάζεται δωμάτιο στην Καλαμαριά.",
    "en": "Room to let in Kalamaria.",
-   "tr": "Kalamaris'te kiralık oda."
+   "tr": "Kalamaria'da kiralık oda."
   },
   "source": {
    "doc": "chapter",
@@ -505,7 +505,7 @@
   "example": {
    "el": "Το διαμέρισμα είναι στην Καλαμαριά.",
    "en": "The flat is in Kalamaria.",
-   "tr": "Daire Kalamaris'te."
+   "tr": "Daire Kalamaria'da."
   },
   "source": {
    "doc": "chapter",

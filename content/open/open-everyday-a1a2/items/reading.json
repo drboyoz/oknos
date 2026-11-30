@@ -79,7 +79,7 @@
    "answer": [0, 1, 0, 1, 0, 1]},
 
   {"id": "r-cat-time", "type": "categorise", "skill": "grammar", "level": "A2", "topics": ["verbs"],
-   "rubric": {"el": "Παρελθόν, παρόν ή μέλλον; Βάλτε κάθε πρόταση στη σωστή ομάδα.", "en": "Past, present or future? Put each sentence in the right group.", "tr": "Geçmiş, şimdi mi gelecek mi? Her cümleyi doğru gruba koyun."},
+   "rubric": {"el": "Παρελθόν, παρόν ή μέλλον; Βάλτε κάθε πρόταση στη σωστή ομάδα.", "en": "Past, present or future? Put each sentence in the right group.", "tr": "Geçmiş mi, şimdi mi, gelecek mi? Her cümleyi doğru gruba koyun."},
    "categories": ["χθες", "κάθε μέρα", "αύριο"],
    "items": ["Πήγα στη λαϊκή.", "Θα φάμε στην ταβέρνα.", "Πίνω καφέ με γάλα.", "Ήρθαν οι φίλοι μας.", "Θα πάρω το λεωφορείο.", "Δουλεύει μέχρι τις πέντε."],
    "answer": [0, 2, 1, 0, 2, 1]},

@@ -253,8 +253,8 @@
   },
   "prompt": {
    "el": "ΚΑΦΕΣ",
-   "en": "COFFEES (on a sign)",
-   "tr": "KAHVELER (tabelada)"
+   "en": "COFFEE (on a sign)",
+   "tr": "KAHVE (tabelada)"
   },
   "options": [
    "kafés",

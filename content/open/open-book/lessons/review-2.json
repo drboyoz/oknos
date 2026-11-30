@@ -115,7 +115,7 @@
               "who": "Ελίφ",
               "el": "Τι ωραία! Εγώ είμαι καλά, αλλά δουλεύω πολύ στη Σμύρνη και δεν κάνω εκδρομές. Πήγες στον γιατρό! Πώς είσαι τώρα; Πώς πέρασες στη Χαλκιδική; Τι έφαγες; Το σπίτι σου είναι κοντά στο κέντρο;",
               "tr": "Ne güzel! Ben iyiyim ama İzmir'de çok çalışıyorum ve geziye çıkmıyorum. Doktora gitmişsin! Şimdi nasılsın? Halkidiki'de nasıl geçti? Ne yedin? Evin merkeze yakın mı?",
-              "en": "How nice! I'm fine, but I work a lot in Izmir and I have no trips. You went to the doctor! How are you now? How was Halkidiki? What did you eat? Is your flat near the centre?"
+              "en": "How nice! I'm fine, but I work a lot in Izmir and I don't go on trips. You went to the doctor! How are you now? How was Halkidiki? What did you eat? Is your flat near the centre?"
             },
             {
               "who": "Ελίφ",
@@ -433,7 +433,7 @@
       "blocks": [
         {
           "type": "prose",
-          "tr": "Bu bölümde yeni kelime yok. Aşağıda future ve past bölümlerinden tekrar etmeye değer 23 kelime var. Bu liste hiçbir kelimeyi yeni bir yere koymaz; kelimeler zaten kendi bölümlerinde açıldı.",
+          "tr": "Bu bölümde yeni kelime yok. Aşağıda gelecek zaman ve geçmiş zaman bölümlerinden tekrar etmeye değer 23 kelime var. Bu liste hiçbir kelimeyi yeni bir yere koymaz; kelimeler zaten kendi bölümlerinde açıldı.",
           "en": "There are no new words in this chapter. Below are 23 words from the future and past chapters that are worth revising. This list places no word anywhere new; each word already opened in its own chapter."
         },
         {

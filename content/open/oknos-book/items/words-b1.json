@@ -136,7 +136,7 @@
   "lemma": "ακατοίκητος",
   "pos": "adj",
   "en": "uninhabited",
-  "tr": "ıssız; yaşanmayan",
+  "tr": "ıssız; kimsenin yaşamadığı",
   "topics": [],
   "source": {
    "doc": "oknos-words",
@@ -152,7 +152,7 @@
   "lemma": "ακμάζων",
   "pos": "adj",
   "en": "thriving; flourishing",
-  "tr": "gelişen; parlak dönemde",
+  "tr": "gelişen; parlak dönemini yaşayan",
   "topics": [],
   "source": {
    "doc": "oknos-words",
@@ -11728,7 +11728,7 @@
   "pos": "noun",
   "gender": "n",
   "en": "footwear; shoe",
-  "tr": "ayak giyeceği",
+  "tr": "ayakkabı (resmî dilde)",
   "topics": [],
   "source": {
    "doc": "oknos-words",
@@ -12111,7 +12111,7 @@
   "lemma": "τσιμπάω",
   "pos": "verb",
   "en": "sting; pinch",
-  "tr": "sokmak; çimdiklemek",
+  "tr": "(böcek) sokmak; çimdiklemek",
   "topics": [],
   "source": {
    "doc": "oknos-words",

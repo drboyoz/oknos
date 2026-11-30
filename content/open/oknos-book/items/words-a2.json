@@ -2078,7 +2078,7 @@
   "lemma": "επίπονος",
   "pos": "adj",
   "en": "laborious; painful",
-  "tr": "zahmetli; sıkıcı",
+  "tr": "zahmetli; yorucu",
   "topics": [],
   "source": {
    "doc": "oknos-words",
@@ -7463,7 +7463,7 @@
   "pos": "noun",
   "gender": "m",
   "en": "fever",
-  "tr": "ateş; hummâ",
+  "tr": "ateş (hastalıkta)",
   "topics": [],
   "source": {
    "doc": "oknos-words",
@@ -9021,7 +9021,7 @@
   "lemma": "προσιτός οικονομικά",
   "pos": "adj",
   "en": "affordable",
-  "tr": "ekonomik olarak uygun fiyatlı",
+  "tr": "uygun fiyatlı",
   "topics": [],
   "source": {
    "doc": "oknos-words",
