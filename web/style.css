@@ -424,6 +424,9 @@ mark.ins { background: var(--good-soft); color: inherit; }
 
 /* ---------- table_fill ---------- */
 .table-wrap { overflow-x: auto; margin: 8px 0; }
+.table-wrap.more-right { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 48px), rgba(0, 0, 0, .3)); mask-image: linear-gradient(to right, #000 calc(100% - 48px), rgba(0, 0, 0, .3)); }
+.table-wrap.more-left { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 48px), rgba(0, 0, 0, .3)); mask-image: linear-gradient(to left, #000 calc(100% - 48px), rgba(0, 0, 0, .3)); }
+.table-wrap.more-left.more-right { -webkit-mask-image: linear-gradient(to right, rgba(0, 0, 0, .3), #000 48px, #000 calc(100% - 48px), rgba(0, 0, 0, .3)); mask-image: linear-gradient(to right, rgba(0, 0, 0, .3), #000 48px, #000 calc(100% - 48px), rgba(0, 0, 0, .3)); }
 .fill-table { border-collapse: collapse; width: 100%; font-size: 16px; }
 .fill-table th, .fill-table td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: middle; }
 .fill-table thead th { background: var(--paper); }

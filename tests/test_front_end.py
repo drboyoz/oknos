@@ -53,3 +53,16 @@ def test_answered_cards_drop_their_keyboards():
     feedback = js[js.index("function showFeedback("):]
     feedback = feedback[:feedback.index("\n}\n")]
     assert '.querySelectorAll(".keyboard").forEach(k => k.remove())' in feedback
+
+
+def test_wide_tables_fade_where_they_scroll_on():
+    # A chapter's table wider than a phone scrolls in its box; the side it can scroll towards fades.
+    js = _js()
+    assert js.count('{ class: "table-wrap" }') == 1 and js.count("tableWrap(") >= 4  # only inside tableWrap()
+    css = (paths.WEB_DIR / "style.css").read_text(encoding="utf-8")
+    assert ".table-wrap.more-right" in css and ".table-wrap.more-left" in css
+
+
+def test_the_table_hint_goes_once_the_table_is_answered():
+    src = _renderer(_js(), "table_fill")
+    assert "hint.remove()" in src

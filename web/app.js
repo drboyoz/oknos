@@ -1317,13 +1317,28 @@ RENDERERS.table_fill = (card) => {
       input.classList.add(parts[k] ? "right" : "wrong");
       if (!parts[k]) input.after(h("span", { class: "fix el", lang: "el" }, `→ ${answer[k]}`));
     });
+    hint.remove();  // "type in each empty cell" has nothing left to say
   };
+  const hint = h("p", { class: "muted small" }, t("table_hint"));
   return h("article", { class: "card" }, rubricLine(card.rubric, card.ask), stimulusBlock(card),
     card.prompt?.el ? greekText(card.prompt.el, { tag: "p", cls: "prompt-greek" }) : null,
-    h("div", { class: "table-wrap" }, h("table", { class: "fill-table" }, h("thead", {}, head), h("tbody", {}, body))),
-    h("p", { class: "muted small" }, t("table_hint")),
-    inputs.length ? sharedKeyboard(inputs) : null, row, h("div", { class: "slot" }));
+    tableWrap(h("table", { class: "fill-table" }, h("thead", {}, head), h("tbody", {}, body))),
+    hint, inputs.length ? sharedKeyboard(inputs) : null, row, h("div", { class: "slot" }));
 };
+
+function tableWrap(table) {
+  // A table that may be wider than a phone scrolls sideways in its box; the edge it can still
+  // scroll towards fades out, so a cut-off column reads as "there is more".
+  const wrap = h("div", { class: "table-wrap" }, table);
+  const fade = () => {
+    const rest = wrap.scrollWidth - wrap.clientWidth;
+    wrap.classList.toggle("more-right", rest - wrap.scrollLeft > 2);
+    wrap.classList.toggle("more-left", rest > 2 && wrap.scrollLeft > 2);
+  };
+  wrap.addEventListener("scroll", fade, { passive: true });
+  if ("ResizeObserver" in window) new ResizeObserver(fade).observe(wrap);
+  return wrap;
+}
 
 function countWords(text) {
   return text.split(/\s+/).filter(w => /[\p{L}\p{N}]/u.test(w)).length;
@@ -2112,7 +2127,7 @@ async function renderVerbs() {
     return h("details", { class: `verb${v.open ? "" : " locked"}` },
       h("summary", {}, h("span", { class: "el", lang: "el" }, v.lemma), " ",
         h("span", { class: "muted small" }, v.open ? t("v_known", { n: v.known, total: v.forms.length }) : t("w_locked"))),
-      h("div", { class: "table-wrap" }, table), practise);
+      tableWrap(table), practise);
   });
   // Lesson by lesson: the lessons reached come first, each under its name; the verbs of later
   // lessons wait in one folded group, so the page is not a long list of greyed-out rows.
@@ -2197,7 +2212,7 @@ const CHAPTER_BLOCKS = {
 
   table: (b) => h("figure", { class: "ch-table" },
     b.caption ? h("figcaption", {}, inlineText(tr(b.caption), "span")) : null,
-    h("div", { class: "table-wrap" }, h("table", {},
+    tableWrap(h("table", {},
       // a cell is Greek (a string) or an explanation in both languages ({tr, en})
       h("thead", {}, h("tr", {}, b.head.map(c => h("th", {}, typeof c === "string" ? greekText(c, { tappable: false }) : inlineText(tr(c), "span"))))),
       // a row headed in Greek has a ▶ (`says`: a letter is read as its alphabet card says it, "άλφα. ταξί")
