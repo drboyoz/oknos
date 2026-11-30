@@ -252,3 +252,33 @@ def test_a_missing_or_stale_shipped_clip_is_a_warning(catalog, monkeypatch):
     monkeypatch.setattr(packs, "load_all", lambda roots=None: catalog)
     notes = cli.shipped_voice_notes()
     assert len(notes) == 2 and "ship_voice.py" in notes[0] and "--prune" in notes[1]
+
+
+def test_greek_sentences_are_cut_at_their_ends_not_at_abbreviations():
+    assert voice.sentences("Στις έντεκα και μισή. Θα είμαι στον σταθμό με τον Νίκο.") == [
+        "Στις έντεκα και μισή.", "Θα είμαι στον σταθμό με τον Νίκο."]
+    assert voice.sentences("Γεια σου! Τι κάνεις;") == ["Γεια σου!", "Τι κάνεις;"]
+    assert voice.sentences("Ο κ. Παπαδόπουλος είναι εδώ.") == ["Ο κ. Παπαδόπουλος είναι εδώ."]
+    assert voice.sentences("π.χ. το σπίτι.") == ["π.χ. το σπίτι."]
+    assert voice.sentences("Καλημέρα") == ["Καλημέρα"]
+
+
+def test_chirp_reads_two_greek_sentences_one_by_one_with_a_pause(monkeypatch):
+    # Chirp reads them in one breath, too fast for a learner (2026-11-30): one request a sentence,
+    # joined with a silence into one WAV clip; one sentence, or another language, stays one mp3 request.
+    google = voice.providers()["google"]
+    asked = []
+
+    def synth(text, name, lang, keys, cfg):
+        asked.append((text, cfg["audioEncoding"]))
+        return voice.pcm_to_wav(b"\x01\x00" * 2400) if cfg["audioEncoding"] == "LINEAR16" else b"ID3mp3"
+
+    monkeypatch.setattr(google, "_synth", synth)
+    data = google.make("Στις έντεκα και μισή. Θα είμαι στον σταθμό.", "f", {})
+    assert asked == [("Στις έντεκα και μισή.", "LINEAR16"), ("Θα είμαι στον σταθμό.", "LINEAR16")]
+    pcm = voice.wav_pcm(data)
+    assert data[:4] == b"RIFF" and len(pcm) == 2 * (2400 * 2) + 2 * int(24000 * google.PAUSE_S)
+    asked.clear()
+    assert google.make("Καλημέρα.", "f", {}) == b"ID3mp3" and asked == [("Καλημέρα.", "MP3")]
+    asked.clear()
+    assert google.make("Merhaba. Nasılsın?", "f", {}, lang="tr") == b"ID3mp3" and len(asked) == 1

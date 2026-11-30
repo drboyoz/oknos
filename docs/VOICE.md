@@ -29,6 +29,8 @@ uv run python scripts/ship_voice.py --secrets learner/secrets.env --prune  # and
 
 Chirp 3 HD now and then sends back silence for a short word (92 of the first 2,206 clips, all short words or letter pairs). The script checks every clip, by its loudness with ffmpeg or else by its length, and asks again, then as `word.`, `«word»` or `word!`, which sound the same (24 clips; `said` in `index.json`); `--recheck` finds silent clips among those already made. What stays silent is listed under `browser` in `index.json` and read by the browser's voice (none today; κι came out on a later try). A test fails on a clip too short to hold speech.
 
+**Two or more Greek sentences are read one by one (2026-11-30).** Chirp 3 HD read a clip such as "Στις έντεκα και μισή. Θα είμαι στον σταθμό με τον Νίκο." in one breath, in 3.5 seconds, too fast for a learner, and it takes no pause marks for `el-GR`. So `Google.make` cuts a Greek text into its sentences (`voice.sentences`: at `.`, `;`, `!`, `…`, never after an abbreviation such as `κ.` or `π.χ.`), makes each at pace 0.9, and joins them with 0.55 s of silence into one clip; the maintainer chose this by ear over the old clip and over Gemini TTS. It holds for every Google clip of Greek: shipped, a learner's own, a podcast's Greek line. `--redo-sentences` made the 469 shipped clips of two or more sentences again.
+
 Never the private book (`content/private/`) or the coach's packs (`learner/generated/`): those are never shipped.
 
 ## The services

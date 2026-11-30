@@ -344,10 +344,26 @@ class Google(Provider):
     def ready(self, keys, profile):
         return None if keys.get("GOOGLE_TTS_API_KEY") else "needs GOOGLE_TTS_API_KEY"
 
+    PAUSE_S = 0.55  # the silence between two sentences of one Greek clip
+    SENTENCE_RATE = 0.9  # and their pace, chosen by ear (2026-11-30)
+
     def make(self, text, role, keys, lang="el", voice_name=None, style=None):
         name = f"{LOCALES[lang]}-Chirp3-HD-{voice_name}" if voice_name else self.voice(role, lang)
+        parts = sentences(text) if lang == "el" else [text]
+        if len(parts) < 2:
+            return self._synth(text, name, lang, keys, {"audioEncoding": "MP3"})
+        # Chirp reads two Greek sentences in one breath, too fast for a learner, and it takes no pause
+        # marks for el-GR: each sentence is made alone, then joined with a short silence (a WAV clip;
+        # every caller turns WAV into mp3, as it does Gemini's).
+        rate = 24000
+        silence = b"\0\0" * int(rate * self.PAUSE_S)
+        cfg = {"audioEncoding": "LINEAR16", "sampleRateHertz": rate, "speakingRate": self.SENTENCE_RATE}
+        pcm = silence.join(wav_pcm(self._synth(s, name, lang, keys, cfg)) for s in parts)
+        return pcm_to_wav(pcm, rate)
+
+    def _synth(self, text, name, lang, keys, audio_config) -> bytes:
         body = json.dumps({"input": {"text": text}, "voice": {"languageCode": LOCALES[lang], "name": name},
-                           "audioConfig": {"audioEncoding": "MP3"}}).encode("utf-8")
+                           "audioConfig": audio_config}).encode("utf-8")
         r = json.loads(_post("https://texttospeech.googleapis.com/v1/text:synthesize", body,
                              {"Content-Type": "application/json", "X-Goog-Api-Key": keys["GOOGLE_TTS_API_KEY"]}))
         return base64.b64decode(r["audioContent"])
@@ -507,6 +523,33 @@ class ElevenLabs(Provider):
             return int(sub["character_limit"]) - int(sub["character_count"])
         except Exception:
             return None
+
+
+_SENTENCE_END = re.compile(r"(?<=[.;!…])\s+(?=\S)")
+
+
+def sentences(text: str) -> list[str]:
+    """A Greek text cut into its sentences (";" is the Greek question mark). A cut after a short
+    abbreviation (ο κ. Νίκος, π.χ.) is undone, and a piece with no letters joins the one before."""
+    out: list[str] = []
+    for piece in _SENTENCE_END.split(text.strip()):
+        if out:
+            words = out[-1].rstrip(".;!…").split()
+            abbreviation = bool(words) and (len(words[-1]) == 1 or "." in words[-1])  # κ. / π.χ.
+            if abbreviation or not any(c.isalpha() for c in piece):
+                out[-1] = f"{out[-1]} {piece}"
+                continue
+        out.append(piece)
+    return [s for s in out if s]
+
+
+def wav_pcm(wav: bytes) -> bytes:
+    """The samples of a WAV file (Google's LINEAR16 answer has a header)."""
+    if wav[:4] != b"RIFF":
+        return wav
+    i = wav.find(b"data", 12)
+    size = int.from_bytes(wav[i + 4:i + 8], "little")
+    return wav[i + 8:i + 8 + size]
 
 
 def pcm_to_wav(pcm: bytes, rate: int = 24000) -> bytes:
