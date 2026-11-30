@@ -632,6 +632,8 @@ def cmd_podcast(args) -> int:
                      if r["rendered"] else f"not rendered (about {r['minutes']} min)")
             print(f"  {r['id']:32} {r['kind']:8} {r['lang']}  {state}")
         return 0
+    if args.action == "queue":
+        return _podcast_queue(podcast, args.id or "list", args.episode)
     if args.action == "prune":
         gone = podcast.prune()
         print(f"Removed {len(gone['episodes'])} old personal episodes and {gone['clips']} clips no script speaks."
@@ -705,6 +707,63 @@ def cmd_podcast(args) -> int:
             spent += f" ({meta['tokens']:,} audio tokens)"
         print(f"{meta['id']}: {meta['seconds'] / 60:.1f} minutes, {len(meta['parts'])} parts. Spent: {spent}.")
         print(f"File: {podcast.episode_dir(args.id) / 'episode.mp3'}")
+        return 0
+    except podcast.PodcastError as e:
+        print(str(e))
+        return 1
+
+
+def _podcast_queue(podcast, what: str, pid: str | None) -> int:
+    """oknos podcast queue [list | add <id> | first <id> | drop <id> | run]: the ElevenLabs queue."""
+    from oknos import voice
+
+    try:
+        if what in ("add", "first", "drop"):
+            if not pid:
+                print(f"Which episode? e.g. oknos podcast queue {what} book.lesson-02.tr")
+                return 1
+            if what == "drop":
+                print(f"{pid}: {'off the queue' if podcast.queue_drop(pid) else 'was not on the queue'}.")
+            else:
+                added = podcast.queue_add(pid, "added by hand", first=what == "first")
+                print(f"{pid}: {'on the queue' if added else 'already on the queue'}.")
+            return 0
+        if what == "run":
+            def progress(stage, n, total):
+                if n == total or n % 25 == 0:
+                    print(f"  {'voicing' if stage == 'clips' else 'joining'} {n}/{total}", flush=True)
+
+            r = podcast.queue_run(progress)
+            for x in r["done"]:
+                print(f"{x['id']}: made with ElevenLabs (reckoned {x['credits']:,} credits).")
+            if r["stopped"]:
+                s = r["stopped"]
+                left = "unknown" if s["credits_left"] is None else f"{s['credits_left']:,}"
+                print(f"Stopped at {s['id']}: it needs about {s['credits']:,} credits, {left} are left this month.")
+            elif not r["done"]:
+                print("The queue is empty.")
+            return 0
+        if what != "list":
+            print("oknos podcast queue [list | add <id> | first <id> | drop <id> | run]")
+            return 1
+        st = podcast.queue_status()
+        on = podcast.queued_only(voice.read_profile())
+        left = "unknown" if st["credits_left"] is None else f"{st['credits_left']:,}"
+        print(f"ElevenLabs credits left this month: {left}. The queue is "
+              f"{'on: renders leave ElevenLabs out' if on else 'off (podcast.elevenlabs_queue in profile.json)'}.")
+        if not st["items"]:
+            print("The queue is empty.")
+        total = 0
+        for i, x in enumerate(st["items"], 1):
+            if "error" in x:
+                print(f"  {i:2}. {x['id']}: {x['error']}")
+                continue
+            total += x["credits"]
+            mark = "fits now" if x["fits"] else "waits"
+            print(f"  {i:2}. {x['id']:24} {x['requests']:3} requests, about {x['credits']:6,} credits  {mark}"
+                  + (f"  ({x['why']})" if x.get("why") else ""))
+        if st["items"]:
+            print(f"In all about {total:,} credits.")
         return 0
     except podcast.PodcastError as e:
         print(str(e))
@@ -862,10 +921,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--redo", default=None, help="build: remake the clips this provider made, with the others")
     p.set_defaults(func=cmd_voice)
 
-    p = sub.add_parser("podcast", help="podcast lessons: list, check, render, material, prune (docs/PODCASTS.md)")
-    p.add_argument("action", choices=["list", "check", "render", "material", "prune"])
+    p = sub.add_parser("podcast", help="podcast lessons: list, check, render, material, prune, queue (docs/PODCASTS.md)")
+    p.add_argument("action", choices=["list", "check", "render", "material", "prune", "queue"])
     p.add_argument("id", nargs="?", help="for check and render: the episode id (its folder in learner/podcasts/); "
-                                        "for material: daily or weekly")
+                                        "for material: daily or weekly; for queue: list, add, first, drop or run")
+    p.add_argument("episode", nargs="?", help="queue add/first/drop: the episode id")
     p.add_argument("--date", default=None, help="material: the day the episode is for (default: tomorrow)")
     p.add_argument("--wait", action="store_true", help="render: wait for a busy voice service instead of using the next one")
     p.set_defaults(func=cmd_podcast)
