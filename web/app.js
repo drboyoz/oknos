@@ -833,12 +833,13 @@ function sessionFrame(body, label = null) {
   ];
 }
 
-function flagButton() {
+function flagButton(itemKey = null) {
+  // itemKey: for a card with no state.card behind it (the learn card of a new word)
   const menu = h("div", { class: "flag-menu", hidden: true },
     ...["wrong", "confusing", "audio"].map(reason => h("button", { type: "button", onclick: async () => {
       menu.hidden = true;
       try {
-        await api("/api/flag", { item_key: state.card.data.item_key, reason });
+        await api("/api/flag", { item_key: itemKey || state.card.data.item_key, reason });
         btn.textContent = t("flag_thanks");
         btn.disabled = true;
       } catch { /* the flag is optional */ }
@@ -868,6 +869,7 @@ function renderLearn(card) {
     h("p", { class: "learn-meaning" }, meaningText(L.meaning, L.meaning_lang)),
     example ? h("div", { class: "learn-example" }, h("p", { class: "muted small" }, t("learn_example")), example) : null,
     h("div", { class: "actions" }, go));
+  body.prepend(flagButton(card.item_key));  // a wrong meaning, picture or voice can be flagged before the test too
   app.replaceChildren(...sessionFrame(body, t("segment_learn")));
   setTimeout(() => speak(L.say || L.el, 0.85), 200);
   go.focus();
