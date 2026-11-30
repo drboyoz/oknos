@@ -1088,14 +1088,27 @@ RENDERERS.form = (card) => {
   btn.disabled = false;
   const blocks = [rubricLine(card.rubric, card.ask), cueLine, ...translatable(sentence, tr(card.translation))];
   const gapWithOptions = Object.keys(card.options || {});
-  if (gapWithOptions.length) {
-    const gap = gapWithOptions[0];
-    blocks.push(optionList(card.options[gap], true, (i) => {
-      inputs[gap].value = card.options[gap][i];
-      inputs[gap].el.textContent = card.options[gap][i];
-      inputs[gap].el.classList.remove("empty");
-      submit({ answers: { [gap]: card.options[gap][i] } }, { formInputs: inputs, pickedIndex: i });
-    }));
+  if (gapWithOptions.length && gapWithOptions.length === Object.keys(inputs).length) {
+    // The gaps are filled in order: the options of the first empty gap are shown (it is marked), and
+    // the card is answered once the last one is filled. (Until 2026-11-30 only the first gap's options
+    // were shown and only that gap was sent, so a card with two gaps ended in an error.)
+    const holder = h("div", { class: "gap-options" });
+    let at = 0;
+    const show = () => {
+      const gap = gapWithOptions[at];
+      for (const [g, x] of Object.entries(inputs)) x.el.classList.toggle("active", g === gap && gapWithOptions.length > 1);
+      holder.replaceChildren(optionList(card.options[gap], true, (i) => {
+        inputs[gap].value = card.options[gap][i];
+        inputs[gap].el.textContent = card.options[gap][i];
+        inputs[gap].el.classList.remove("empty", "active");
+        at += 1;
+        if (at < gapWithOptions.length) return show();
+        submit({ answers: Object.fromEntries(gapWithOptions.map(g => [g, inputs[g].value])) },
+               { formInputs: inputs, pickedIndex: i });
+      }));
+    };
+    show();
+    blocks.push(holder);
   } else {
     blocks.push(keyboard, row);
   }
