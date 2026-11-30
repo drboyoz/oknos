@@ -324,7 +324,7 @@
         "η ταυτότητα", "τα γενέθλια", "το πάρτι", "καλώ", "μου αρέσει", "περιμένω"
       ],
       "scenario": {
-        "tr": "Bir hafta, üç metin: yöneticinin asansördeki duyurusu (perşembe su yok), Zeynep'in ateşlendiği gün doktorun muayenehanesine telefonu, ve Katerina Hanım'ın torununun doğum günü partisine davet mesajı.",
+        "tr": "Bir hafta, üç metin: yöneticinin asansördeki duyurusu (perşembe su yok), Zeynep'in ateşi çıktığı gün doktorun muayenehanesini araması, ve Katerina Hanım'ın torununun doğum günü partisine davet mesajı.",
         "en": "One week, three texts: the building manager's notice in the lift (no water on Thursday), Zeynep's phone call to the doctor's office the day she has a fever, and Mrs Katerina's message inviting her to her grandson's birthday party."
       },
       "exam_task": "a2ltr.reading.notices_tf",

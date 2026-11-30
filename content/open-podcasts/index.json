@@ -14,7 +14,7 @@
   "book.intro.tr": {
    "p": "google",
    "rendered": "2026-11-30",
-   "seconds": 974.0,
+   "seconds": 971.1,
    "version": 3
   },
   "book.lesson-01.tr": {
@@ -43,8 +43,8 @@
   },
   "book.lesson-05.tr": {
    "p": "google",
-   "rendered": "2026-11-26",
-   "seconds": 860.4,
+   "rendered": "2026-11-30",
+   "seconds": 857.3,
    "version": 2
   },
   "book.lesson-06.tr": {
@@ -73,8 +73,8 @@
   },
   "book.lesson-10.tr": {
    "p": "google",
-   "rendered": "2026-11-26",
-   "seconds": 894.0,
+   "rendered": "2026-11-30",
+   "seconds": 895.8,
    "version": 4
   },
   "book.lesson-11.tr": {
@@ -91,8 +91,8 @@
   },
   "book.lesson-13.tr": {
    "p": "google",
-   "rendered": "2026-11-26",
-   "seconds": 861.8,
+   "rendered": "2026-11-30",
+   "seconds": 872.2,
    "version": 3
   },
   "book.lesson-14.tr": {
@@ -127,8 +127,8 @@
   },
   "book.lesson-19.tr": {
    "p": "google",
-   "rendered": "2026-11-26",
-   "seconds": 922.2,
+   "rendered": "2026-11-30",
+   "seconds": 913.4,
    "version": 4
   },
   "book.lesson-20.tr": {
@@ -152,7 +152,7 @@
   "book.lesson-23.tr": {
    "p": "gemini",
    "rendered": "2026-11-30",
-   "seconds": 828.5,
+   "seconds": 831.1,
    "version": 2
   },
   "book.lesson-24.tr": {

@@ -11,9 +11,9 @@
  "version": 2,
  "written": "2026-11-26",
  "date": null,
- "rendered": "2026-11-30T02:26:01",
- "seconds": 828.5,
- "script": "711df59ecdea",
+ "rendered": "2026-11-30T02:57:00",
+ "seconds": 831.1,
+ "script": "0ae5115e5083",
  "parts": [
   {
    "t": 3.0,
@@ -48,19 +48,19 @@
    "title": "Mert'in hatası"
   },
   {
-   "t": 639.32,
+   "t": 641.87,
    "title": "Oyun: neden mi, amaç mı?"
   },
   {
-   "t": 696.33,
+   "t": 698.88,
    "title": "Kelime köşesi: katlanmış kâğıt"
   },
   {
-   "t": 729.56,
+   "t": 732.11,
    "title": "Gelecek bölüm"
   },
   {
-   "t": 767.33,
+   "t": 769.88,
    "title": "Katerina anlatıyor"
   }
  ],
@@ -598,217 +598,217 @@
    "who": "ada"
   },
   {
-   "t": 602.64,
+   "t": 602.85,
    "lang": "el",
    "say": "Η δεύτερη δουλειά είναι πιο καλύτερη.",
    "who": "mert"
   },
   {
-   "t": 605.47,
+   "t": 605.82,
    "lang": "tr",
-   "say": "Bir daha fazla oldu.",
+   "say": "Cümlede fazladan bir daha var: πιο.",
    "who": "ada"
   },
   {
-   "t": 607.0,
+   "t": 608.63,
    "lang": "tr",
    "say": "Ne fazla? Daha iyi dedim: πιο daha, καλύτερη iyi.",
    "who": "mert"
   },
   {
-   "t": 610.75,
+   "t": 612.57,
    "lang": "tr",
    "say": "Hata tam orada. Καλύτερη zaten daha iyi demek. Önüne πιο koyunca daha daha iyi olur. Türkçede daha hep ayrı bir kelime, o yüzden Türkçe konuşanlar bunu sık yapar. Ya καλύτερη, ya πιο καλή. Katerina:",
    "who": "ada"
   },
   {
-   "t": 626.51,
+   "t": 629.05,
    "lang": "el",
    "say": "Η δεύτερη δουλειά είναι καλύτερη. Η δεύτερη δουλειά είναι πιο καλή.",
    "who": "katerina"
   },
   {
-   "t": 639.32,
+   "t": 641.87,
    "lang": "tr",
    "say": "Küçük bir oyun. İçinde için olan bir cümle söyleyeceğim. Sen karar ver: neden mi, amaç mı? Birincisi: erken varmak için metroya biniyorum.",
    "who": "ada"
   },
   {
-   "t": 654.29,
+   "t": 656.84,
    "lang": "tr",
    "say": "Amaç! Για να.",
    "who": "mert"
   },
   {
-   "t": 655.73,
+   "t": 658.28,
    "lang": "el",
    "say": "Παίρνω το μετρό για να φτάσω νωρίς.",
    "who": "katerina"
   },
   {
-   "t": 665.23,
+   "t": 667.78,
    "lang": "tr",
    "say": "İkincisi biraz tuzaklı. Geç kaldığım için taksiye biniyorum. Ama Yunancada neden kısmıyla başla.",
    "who": "ada"
   },
   {
-   "t": 676.79,
+   "t": 679.34,
    "lang": "el",
    "say": "Γιατί αργώ, παίρνω ταξί.",
    "who": "mert"
   },
   {
-   "t": 678.43,
+   "t": 680.98,
    "lang": "tr",
    "say": "Bunu duyan biri soru sanar: neden geç kalıyorum? Cümlenin en başındaki γιατί soru gibi duyulur. Neden kısmı başa gelecekse επειδή kullan.",
    "who": "ada"
   },
   {
-   "t": 688.41,
+   "t": 690.96,
    "lang": "el",
    "say": "Επειδή αργώ, παίρνω ταξί.",
    "who": "katerina"
   },
   {
-   "t": 696.33,
+   "t": 698.88,
    "lang": "tr",
    "say": "Kelime köşesi. Diploma kelimesi nereden geliyor, biliyor musun?",
    "who": "ada"
   },
   {
-   "t": 701.19,
+   "t": 703.74,
    "lang": "tr",
    "say": "Fransızcadan?",
    "who": "mert"
   },
   {
-   "t": 702.19,
+   "t": 704.74,
    "lang": "tr",
    "say": "Türkçeye Fransızcadan geldi, ama aslı Yunanca: δίπλωμα, ikiye katlanmış belge. Bugün Yunanlar üniversite diploması için το πτυχίο der. O da bir kıvrım kelimesinden geliyor: η πτυχή.",
    "who": "ada"
   },
   {
-   "t": 716.16,
+   "t": 718.71,
    "lang": "tr",
    "say": "Peki ρεπό? O da Yunanca mı?",
    "who": "mert"
   },
   {
-   "t": 718.25,
+   "t": 720.79,
    "lang": "tr",
    "say": "O ters yoldan geldi: Fransızca repos, dinlenme. Yunanca onu çalışmadığın gün için almış.",
    "who": "ada"
   },
   {
-   "t": 725.04,
+   "t": 727.59,
    "lang": "tr",
    "say": "En sevdiğim Fransızca kelime oldu.",
    "who": "mert"
   },
   {
-   "t": 729.56,
+   "t": 732.11,
    "lang": "tr",
    "say": "Gelecek bölüm bir tekrar bölümü. Bir yıl geçmiş. Ayşe, Eleni'ye uzun bir e-posta yazıyor: Naksos'ta bir tatil, doktor, banka, bir de Paskalya.",
    "who": "ada"
   },
   {
-   "t": 740.28,
+   "t": 742.83,
    "lang": "tr",
    "say": "Ya iş? Hâlâ küçük ofiste mi?",
    "who": "mert"
   },
   {
-   "t": 742.4,
+   "t": 744.95,
    "lang": "tr",
    "say": "Sürpriz: yine yeni bir iş teklifi var. Bu sefer maaş daha iyi, ama şirket daha uzak. Bakalım Ayşe ne seçecek, ve neden.",
    "who": "ada"
   },
   {
-   "t": 751.38,
+   "t": 753.93,
    "lang": "tr",
    "say": "Επειδή… dinleyince öğreniriz.",
    "who": "mert"
   },
   {
-   "t": 753.57,
+   "t": 756.12,
    "lang": "tr",
    "say": "Bu arada bölümü uygulamada oku, sonra alıştırmaları yap. Şimdi son söz Katerina'nın: Ayşe'nin kararı, sadece Yunanca. Sadece dinle. Görüşmek üzere!",
    "who": "ada"
   },
   {
-   "t": 764.67,
+   "t": 767.22,
    "lang": "tr",
    "say": "Görüşürüz!",
    "who": "mert"
   },
   {
-   "t": 767.33,
+   "t": 769.88,
    "lang": "el",
    "say": "Είναι πρωί. Η Αϊσέ πίνει καφέ με τη φίλη της, την Ελένη.",
    "who": "katerina"
   },
   {
-   "t": 771.07,
+   "t": 773.62,
    "lang": "el",
    "say": "Τη Δευτέρα η Αϊσέ αρχίζει ένα σεμινάριο στο πανεπιστήμιο, για να μάθει καλύτερα ελληνικά. Χρειάζεται και δουλειά, και έχει δύο προτάσεις.",
    "who": "katerina"
   },
   {
-   "t": 780.21,
+   "t": 782.76,
    "lang": "el",
    "say": "Η πρώτη εταιρεία είναι στο κέντρο. Ο μισθός είναι καλός, αλλά το ωράριο είναι μεγάλο: εννιά ώρες τη μέρα.",
    "who": "katerina"
   },
   {
-   "t": 787.22,
+   "t": 789.76,
    "lang": "el",
    "say": "Η δεύτερη είναι ένα μικρό γραφείο, κοντά στο σπίτι της.",
    "who": "katerina"
   },
   {
-   "t": 790.89,
+   "t": 793.44,
    "lang": "el",
    "say": "Εκεί ο μισθός είναι χειρότερος, αλλά το ωράριο είναι καλύτερο: οκτώ ώρες, και ρεπό τα Σαββατοκύριακα.",
    "who": "katerina"
   },
   {
-   "t": 797.63,
+   "t": 800.18,
    "lang": "el",
    "say": "Η Αϊσέ θα πάρει τη δεύτερη, επειδή είναι πιο κοντά στο σπίτι της και το ωράριο είναι καλύτερο.",
    "who": "katerina"
   },
   {
-   "t": 803.9,
+   "t": 806.45,
    "lang": "el",
    "say": "Παρόλο που ο μισθός είναι χειρότερος, για την Αϊσέ είναι η καλύτερη λύση.",
    "who": "katerina"
   },
   {
-   "t": 808.77,
+   "t": 811.32,
    "lang": "el",
    "say": "Η Ελένη λέει: «Αυτή είναι η δουλειά που χρειάζεσαι!»",
    "who": "katerina"
   },
   {
-   "t": 812.24,
+   "t": 814.79,
    "lang": "el",
    "say": "Το απόγευμα η Αϊσέ τηλεφωνεί στο μικρό γραφείο: «Καλησπέρα! Θα πάρω τη δουλειά!»",
    "who": "katerina"
   },
   {
-   "t": 817.58,
+   "t": 820.13,
    "lang": "el",
    "say": "Τη Δευτέρα το σεμινάριο, την Τρίτη η καινούρια δουλειά.",
    "who": "katerina"
   },
   {
-   "t": 821.25,
+   "t": 823.8,
    "lang": "el",
    "say": "Για την Αϊσέ, αυτή είναι η πιο ωραία εβδομάδα!",
    "who": "katerina"
   },
   {
-   "t": 824.32,
+   "t": 826.87,
    "lang": "el",
    "say": "Γεια σας!",
    "who": "katerina"

@@ -15,7 +15,7 @@
    "blocks": [
     {
      "type": "prose",
-     "tr": "Bu bölümde **büfeden ve fırından alışveriş yapmayı** ve **kahve ısmarlamayı** öğreneceksin; fiyatı, avro ile senti, kilo ile gramı da.\n\nAnahtar nokta: istediğin şey fiilin **nesnesi** olunca artikel değişir: *ο καφές* ama **θέλω τον καφέ**; *η τυρόπιτα* ama **θέλω την τυρόπιτα**. Eril isim de sondaki *-ς*'yi atar.",
+     "tr": "Bu bölümde **büfeden ve fırından alışveriş yapmayı** ve **kahve ısmarlamayı** öğreneceksin; fiyatı, avro ile senti, kilo ile gramı da.\n\nAnahtar nokta: istediğin şey fiilin **nesnesi** olunca artikel değişir: *ο καφές* ama **θέλω τον καφέ**; *η τυρόπιτα* ama **θέλω την τυρόπιτα**. Eril isim de sondaki *-ς*'yi düşürür.",
      "en": "In this chapter you learn to **buy at a kiosk and a bakery** and to **order coffee**, with prices, euros and cents, kilos and grams.\n\nThe key point: when the thing you want is the **object** of the verb, the article changes: *ο καφές* but **θέλω τον καφέ**; *η τυρόπιτα* but **θέλω την τυρόπιτα**. A masculine noun also drops its final *-ς*."
     }
    ]
@@ -156,7 +156,7 @@
       {
        "who": "Αϊσέ",
        "el": "Καλημέρα, Νίκο! Πήγα στο περίπτερο και στον φούρνο. Πάω για καφέ. Θέλεις κι εσύ;",
-       "tr": "Günaydın Nikos! Büfeye ve fırına gittim. Kahveye gidiyorum. Sen de ister misin?",
+       "tr": "Günaydın Nikos! Büfeye ve fırına gittim. Kahve içmeye gidiyorum. Sen de ister misin?",
        "en": "Good morning, Nikos! I went to the kiosk and the bakery. I'm going for a coffee. Do you want one too?"
       },
       {
@@ -362,7 +362,7 @@
       ]
      ],
      "note": {
-      "tr": "Eril en çok değişir: *ο → τον, ένας → έναν*, isim de sondaki *-ς*'yi atar (*καφές → καφέ*). Dişilde yalnızca artikel değişir: *η → την* (ya da *τη*, -ν kuralı); *μια* ve isim aynı kalır. Nötr hiç değişmez.",
+      "tr": "Eril en çok değişir: *ο → τον, ένας → έναν*, isim de sondaki *-ς*'yi düşürür (*καφές → καφέ*). Dişilde yalnızca artikel değişir: *η → την* (ya da *τη*, -ν kuralı); *μια* ve isim aynı kalır. Nötr hiç değişmez.",
       "en": "The masculine changes most: *ο → τον, ένας → έναν*, and the noun drops its final *-ς* (*καφές → καφέ*). In the feminine only the article changes: *η → την* (or *τη*, by the -ν rule); *μια* and the noun stay the same. The neuter does not change at all."
      }
     },
@@ -644,7 +644,7 @@
       ]
      ],
      "note": {
-      "tr": "Çok kişi *ένα φραπέ* de der: o zaman *φραπέ* nötrdür ve hiç değişmez. İkisi de anlaşılır; bu kitap *ο φραπές, έναν φραπέ* kullanıyor.",
+      "tr": "Birçok kişi *ένα φραπέ* de der: o zaman *φραπέ* nötrdür ve hiç değişmez. İkisi de anlaşılır; bu kitap *ο φραπές, έναν φραπέ* kullanıyor.",
       "en": "Many people also say *ένα φραπέ*: then *φραπέ* is neuter and never changes. Both are understood; this book uses *ο φραπές, έναν φραπέ*."
      }
     },

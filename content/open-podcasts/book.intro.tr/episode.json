@@ -11,9 +11,9 @@
  "version": 3,
  "written": "2026-11-26",
  "date": null,
- "rendered": "2026-11-30T00:57:26",
- "seconds": 974.0,
- "script": "ff723a4b6ec1",
+ "rendered": "2026-11-30T02:46:41",
+ "seconds": 971.1,
+ "script": "9052c023be38",
  "parts": [
   {
    "t": 3.0,
@@ -48,31 +48,31 @@
    "title": "Hangi hece güçlü?"
   },
   {
-   "t": 661.04,
+   "t": 658.21,
    "title": "Sıra sende"
   },
   {
-   "t": 730.28,
+   "t": 727.46,
    "title": "Mert'in hatası"
   },
   {
-   "t": 762.21,
+   "t": 759.39,
    "title": "Oyun: Türkçesi ne?"
   },
   {
-   "t": 806.76,
+   "t": 803.94,
    "title": "Sahne yeniden"
   },
   {
-   "t": 844.05,
+   "t": 841.23,
    "title": "Kelime köşesi: alfabe"
   },
   {
-   "t": 894.99,
+   "t": 892.17,
    "title": "Gelecek bölüm"
   },
   {
-   "t": 927.03,
+   "t": 924.21,
    "title": "Tekrar köşesi"
   }
  ],
@@ -628,430 +628,430 @@
   {
    "t": 586.36,
    "lang": "tr",
-   "say": "Bazen başka bir kelime olur. Türkçede de olur: İstanbul'daki Bebek semtinde vurgu baştadır, kucaktaki bebekte sondadır. Yunancada da işte iki kelime. Biri ne zaman demek, öbürü hiç demek. Tek fark vurgu.",
+   "say": "Bazen başka bir kelime olur. Türkçede de olur: İstanbul'daki Bebek semtinde vurgu baştadır, kucaktaki bebekte sondadır. Yunancada da böyle iki kelime var. Biri ne zaman demek, öbürü hiç demek. Tek fark vurgu.",
    "who": "ada"
   },
   {
-   "t": 601.57,
+   "t": 600.96,
    "lang": "el",
    "say": "Πότε; Ποτέ.",
    "who": "katerina"
   },
   {
-   "t": 606.01,
+   "t": 605.4,
    "lang": "tr",
    "say": "Hangisi ne zaman? Sen de söyle.",
    "who": "ada"
   },
   {
-   "t": 613.09,
+   "t": 612.48,
    "lang": "tr",
    "say": "İlki ne zaman, ikincisi hiç.",
    "who": "mert"
   },
   {
-   "t": 615.53,
+   "t": 614.92,
    "lang": "tr",
-   "say": "Doğru. Póte: ne zaman. Poté: hiç. Bir sürpriz daha: çay Türkçede tek hece, Yunancada iki. Neden? a ile i yan yana normalde e okunur, ve demek gibi. Ama vurgu a'nın üstüne gelince çift bozulur, ikisi ayrı okunur.",
+   "say": "Doğru. Póte: ne zaman. Poté: hiç. Bir sürpriz daha: çay Türkçede tek hece, Yunancada iki. Neden? a ile i yan yana normalde e okunur; ve demek olan και kelimesindeki gibi. Ama vurgu a'nın üstüne gelince çift bozulur, ikisi ayrı okunur.",
    "who": "ada"
   },
   {
-   "t": 635.72,
+   "t": 632.9,
    "lang": "el",
    "say": "και, τσάι",
    "who": "katerina"
   },
   {
-   "t": 639.46,
+   "t": 636.64,
    "lang": "tr",
    "say": "Biri tek hece, öbürü iki hece. Peki tabelalarda vurgu işareti var mıydı?",
    "who": "mert"
   },
   {
-   "t": 644.33,
+   "t": 641.5,
    "lang": "tr",
    "say": "İyi yakaladın, yoktu. Büyük harfle yazınca işaret konmaz. Vurguyu kelimeyi tanıyarak bilirsin: tavérna. Bir de bir göz notu: s harfinin kelime sonunda ayrı bir biçimi var. Ses aynı, uygulamada görürsün.",
    "who": "ada"
   },
   {
-   "t": 661.04,
+   "t": 658.21,
    "lang": "tr",
    "say": "Şimdi sıra sende. Ben Türkçe söyleyeceğim, sen Yunancasını yüksek sesle söyle. Sonra Mert deneyecek, en son Katerina doğrusunu söyleyecek. Birincisi: kafede kibarca bir çay iste.",
    "who": "ada"
   },
   {
-   "t": 677.87,
+   "t": 675.05,
    "lang": "el",
    "say": "Ένα τσάι, παρακαλώ.",
    "who": "mert"
   },
   {
-   "t": 679.43,
+   "t": 676.61,
    "lang": "el",
    "say": "Ένα τσάι, παρακαλώ.",
    "who": "katerina"
   },
   {
-   "t": 684.06,
+   "t": 681.24,
    "lang": "tr",
    "say": "Garson helva ister misin diye soruyor. Hayır, teşekkürler de.",
    "who": "ada"
   },
   {
-   "t": 693.19,
+   "t": 690.37,
    "lang": "el",
    "say": "Όχι, ευχαριστώ.",
    "who": "mert"
   },
   {
-   "t": 694.4,
+   "t": 691.58,
    "lang": "el",
    "say": "Όχι, ευχαριστώ.",
    "who": "katerina"
   },
   {
-   "t": 697.78,
+   "t": 694.96,
    "lang": "tr",
    "say": "Bir arkadaşına ne zaman diye sor.",
    "who": "ada"
   },
   {
-   "t": 703.97,
+   "t": 701.15,
    "lang": "el",
    "say": "Ποτέ;",
    "who": "mert"
   },
   {
-   "t": 705.03,
+   "t": 702.21,
    "lang": "tr",
    "say": "Hiç mi? Vurguyu nereye koydun, Mert?",
    "who": "ada"
   },
   {
-   "t": 708.12,
+   "t": 705.3,
    "lang": "tr",
    "say": "Ah, sona koydum. Başta olacaktı.",
    "who": "mert"
   },
   {
-   "t": 711.05,
+   "t": 708.23,
    "lang": "el",
    "say": "Πότε;",
    "who": "katerina"
   },
   {
-   "t": 713.43,
+   "t": 710.61,
    "lang": "tr",
    "say": "Son olarak, bir yoğurt iste, lütfen diyerek.",
    "who": "ada"
   },
   {
-   "t": 721.52,
+   "t": 718.7,
    "lang": "el",
    "say": "Ένα γιαούρτι, παρακαλώ.",
    "who": "mert"
   },
   {
-   "t": 723.23,
+   "t": 720.41,
    "lang": "el",
    "say": "Ένα γιαούρτι, παρακαλώ.",
    "who": "katerina"
   },
   {
-   "t": 730.28,
+   "t": 727.46,
    "lang": "tr",
    "say": "Mert, menüye bakıyorsun. X harfine benzeyen bir harfle başlayan bir tatlı var. Düşünmeden oku.",
    "who": "ada"
   },
   {
-   "t": 736.93,
+   "t": 734.11,
    "lang": "tr",
    "say": "Ksalvas!",
    "who": "mert"
   },
   {
-   "t": 738.13,
+   "t": 735.31,
    "lang": "tr",
    "say": "Ksalvas mı? Sahnede ne duymuştun?",
    "who": "ada"
   },
   {
-   "t": 741.15,
+   "t": 738.33,
    "lang": "tr",
    "say": "Ah. Helva. O harf x değil, boğazdan bir h.",
    "who": "mert"
   },
   {
-   "t": 745.85,
+   "t": 743.03,
    "lang": "tr",
    "say": "Türkçe konuşanların en sık hatası bu. Göz Latin harfini görür, ağız da onu okur. Gözüne değil, kulağına güven. Doğrusunu Katerina'dan dinle ve tekrar et:",
    "who": "ada"
   },
   {
-   "t": 756.85,
+   "t": 754.02,
    "lang": "el",
    "say": "ο χαλβάς",
    "who": "katerina"
   },
   {
-   "t": 762.21,
+   "t": 759.39,
    "lang": "tr",
    "say": "Şimdi oyun. Katerina bir kelime söyleyecek. Hepsi Türkçede de var. Sen Türkçesini bul, sonra Mert söyleyecek.",
    "who": "ada"
   },
   {
-   "t": 771.23,
+   "t": 768.41,
    "lang": "el",
    "say": "ο μεζές",
    "who": "katerina"
   },
   {
-   "t": 776.37,
+   "t": 773.55,
    "lang": "tr",
    "say": "Meze! Kolay.",
    "who": "mert"
   },
   {
-   "t": 778.28,
+   "t": 775.46,
    "lang": "el",
    "say": "το φλιτζάνι",
    "who": "katerina"
   },
   {
-   "t": 783.41,
+   "t": 780.59,
    "lang": "tr",
    "say": "Fincan! Ortada bizim c'ye benzeyen o çift var.",
    "who": "mert"
   },
   {
-   "t": 787.86,
+   "t": 785.04,
    "lang": "el",
    "say": "ο κεφτές",
    "who": "katerina"
   },
   {
-   "t": 792.85,
+   "t": 790.03,
    "lang": "tr",
    "say": "Keyif mi?",
    "who": "mert"
   },
   {
-   "t": 793.93,
+   "t": 791.11,
    "lang": "tr",
    "say": "Yakın, ama değil. Keyif başka bir kelime, κέφι. Bu köfte.",
    "who": "ada"
   },
   {
-   "t": 800.46,
+   "t": 797.63,
    "lang": "tr",
    "say": "Köfte. Masaya keyif gelmedi, köfte geldi. Fena değil.",
    "who": "mert"
   },
   {
-   "t": 806.76,
+   "t": 803.94,
    "lang": "tr",
    "say": "Şimdi sahne bir kez daha, normal hızda. Bu sefer her kelimeyi tanıyacaksın.",
    "who": "ada"
   },
   {
-   "t": 812.48,
+   "t": 809.66,
    "lang": "el",
    "say": "Στάση. Μετρό. Σινεμά. Ταβέρνα.",
    "who": "ayse"
   },
   {
-   "t": 817.18,
+   "t": 814.36,
    "lang": "el",
    "say": "Γεια σου! Παρακαλώ;",
    "who": "waiter"
   },
   {
-   "t": 819.87,
+   "t": 817.05,
    "lang": "el",
    "say": "Γεια σου! Ένα τσάι, παρακαλώ.",
    "who": "ayse"
   },
   {
-   "t": 823.32,
+   "t": 820.5,
    "lang": "el",
    "say": "Ένα τσάι. Και γιαούρτι;",
    "who": "waiter"
   },
   {
-   "t": 825.77,
+   "t": 822.95,
    "lang": "el",
    "say": "Ναι, ένα γιαούρτι. Ευχαριστώ!",
    "who": "ayse"
   },
   {
-   "t": 828.71,
+   "t": 825.89,
    "lang": "el",
    "say": "Και χαλβάς;",
    "who": "waiter"
   },
   {
-   "t": 829.87,
+   "t": 827.05,
    "lang": "el",
    "say": "Όχι, ευχαριστώ.",
    "who": "ayse"
   },
   {
-   "t": 831.56,
+   "t": 828.74,
    "lang": "el",
    "say": "Ένα τσάι, ένα γιαούρτι. Παρακαλώ!",
    "who": "waiter"
   },
   {
-   "t": 834.93,
+   "t": 832.11,
    "lang": "tr",
    "say": "Durak, metro, sinema, taverna. Çay, yoğurt, helva. Hepsini anladım. Bir de efharistó, teşekkürler.",
    "who": "mert"
   },
   {
-   "t": 844.05,
+   "t": 841.23,
    "lang": "tr",
    "say": "Kelime köşesi. Alfabe kelimesi nereden geliyor, biliyor musun?",
    "who": "ada"
   },
   {
-   "t": 848.41,
+   "t": 845.59,
    "lang": "tr",
    "say": "Tahmin edeyim: ilk iki harften. Alfa, beta.",
    "who": "mert"
   },
   {
-   "t": 852.76,
+   "t": 849.94,
    "lang": "tr",
    "say": "Aynen. Ama bugünkü Yunancada ikinci harfin adı beta değil. Katerina, ilk iki harfin adını söyler misin?",
    "who": "ada"
   },
   {
-   "t": 861.91,
+   "t": 859.09,
    "lang": "el",
    "say": "άλφα, βήτα",
    "who": "katerina"
   },
   {
-   "t": 863.93,
+   "t": 861.11,
    "lang": "tr",
    "say": "Vita! Tabii. B'ye benzeyen harf v okunuyordu.",
    "who": "mert"
   },
   {
-   "t": 867.82,
+   "t": 865.0,
    "lang": "tr",
    "say": "O yüzden Yunanlı alfabe demez. Şöyle der:",
    "who": "ada"
   },
   {
-   "t": 871.74,
+   "t": 868.92,
    "lang": "el",
    "say": "το αλφάβητο",
    "who": "katerina"
   },
   {
-   "t": 873.5,
+   "t": 870.68,
    "lang": "tr",
    "say": "Bir hikâye daha. Bugünkü Yunancada o sesi veren iki harf var, hatırla. Adlarını Katerina söylesin:",
    "who": "ada"
   },
   {
-   "t": 880.66,
+   "t": 877.84,
    "lang": "el",
    "say": "όμικρον, ωμέγα",
    "who": "katerina"
   },
   {
-   "t": 882.8,
+   "t": 879.98,
    "lang": "tr",
    "say": "Mikro ve mega mı? Küçük o, büyük o!",
    "who": "mert"
   },
   {
-   "t": 885.69,
+   "t": 882.86,
    "lang": "tr",
    "say": "Tam olarak. Eskiden biri kısa bir o, öbürü uzun bir o idi. Bugün ikisi de aynı o. Fark yalnızca adlarında kaldı.",
    "who": "ada"
   },
   {
-   "t": 894.99,
+   "t": 892.17,
    "lang": "tr",
    "say": "Gelecek bölümde artık konuşuyoruz. Bir dil kursunun ilk günü. Eleni ile Mehmet yan yana oturuyor ve tanışıyorlar. Adını ve nereli olduğunu söylemeyi öğreneceksin.",
    "who": "ada"
   },
   {
-   "t": 906.45,
+   "t": 903.63,
    "lang": "tr",
    "say": "Merhaba demeyi zaten biliyorum: γεια σου.",
    "who": "mert"
   },
   {
-   "t": 909.4,
+   "t": 906.57,
    "lang": "tr",
    "say": "Biliyorsun. Bir de resmî merhabayı öğreneceğiz. Bu arada bölümü uygulamada oku, harfleri gözünle de gör. Görüşmek üzere!",
    "who": "ada"
   },
   {
-   "t": 917.13,
+   "t": 914.31,
    "lang": "tr",
    "say": "Görüşürüz!",
    "who": "mert"
   },
   {
-   "t": 918.51,
+   "t": 915.68,
    "lang": "el",
    "say": "Γεια σας!",
    "who": "katerina"
   },
   {
-   "t": 919.94,
+   "t": 917.11,
    "lang": "tr",
    "say": "Biraz daha tekrar istersen, hemen ardından kısa bir tekrar köşesi var.",
    "who": "ada"
   },
   {
-   "t": 927.03,
+   "t": 924.21,
    "lang": "tr",
    "say": "Tekrar köşesi. Bugünün anahtar kelimeleri ve cümleleri, yavaşça. Katerina'dan sonra tekrar et.",
    "who": "ada"
   },
   {
-   "t": 934.35,
+   "t": 931.53,
    "lang": "el",
    "say": "Ένα τσάι, παρακαλώ.",
    "who": "katerina",
    "speed": 0.8
   },
   {
-   "t": 940.25,
+   "t": 937.43,
    "lang": "el",
    "say": "Όχι, ευχαριστώ.",
    "who": "katerina",
    "speed": 0.8
   },
   {
-   "t": 944.43,
+   "t": 941.6,
    "lang": "el",
    "say": "η σούπα, η ντομάτα, ο καφές",
    "who": "katerina",
    "speed": 0.8
   },
   {
-   "t": 954.91,
+   "t": 952.09,
    "lang": "el",
    "say": "Πότε; Ποτέ.",
    "who": "katerina",
    "speed": 0.8
   },
   {
-   "t": 960.55,
+   "t": 957.73,
    "lang": "el",
    "say": "το γιαούρτι, ο χαλβάς",
    "who": "katerina",
    "speed": 0.8
   },
   {
-   "t": 967.61,
+   "t": 964.79,
    "lang": "tr",
    "say": "Bu kadar. Haftaya görüşürüz.",
    "who": "ada"
