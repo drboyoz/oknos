@@ -275,7 +275,9 @@ function accentLast(input, table) {
   }
 }
 
-function greekInput(onEnter, label, { multiline = false } = {}) {
+function greekInput(onEnter, label, { multiline = false, keyboard = true } = {}) {
+  // A typed answer with its own on-screen keyboard. Several inputs that share one keyboard
+  // (a table, a sentence with several gaps) pass keyboard: false and use sharedKeyboard().
   const input = multiline
     ? h("textarea", { class: "typed el long", lang: "el", rows: "7", autocomplete: "off", autocapitalize: "sentences",
         spellcheck: "false", "aria-label": label || t("type_answer") })
@@ -308,24 +310,48 @@ function greekInput(onEnter, label, { multiline = false } = {}) {
     if (multiline) return;
     if (e.key === "Enter" && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); onEnter(); }
   });
+  return { input, board: keyboard ? greekKeyboard(() => input, { multiline }) : null };
+}
+
+function greekKeyboard(target, { multiline = false } = {}) {
+  // The on-screen Greek keys; target() is the input they type into.
   const key = (label, onclick, cls = "") => h("button", { type: "button", class: `k ${cls}`, tabindex: "-1",
-    onmousedown: (e) => e.preventDefault(), onclick: () => { onclick(); input.focus(); } }, label);
-  const board = h("div", { class: "keyboard", "aria-hidden": "true" },
-    ...KEY_ROWS.map(row => h("div", { class: "krow" }, row.map(ch => key(ch, () => insertAtCursor(input, ch))))),
+    onmousedown: (e) => e.preventDefault(), onclick: () => {
+      const input = target();
+      if (!input || input.disabled || input.readOnly) return;
+      onclick(input);
+      input.focus();
+    } }, label);
+  return h("div", { class: "keyboard", "aria-hidden": "true" },
+    ...KEY_ROWS.map(row => h("div", { class: "krow" }, row.map(ch => key(ch, (input) => insertAtCursor(input, ch))))),
     h("div", { class: "krow" },
-      key("´", () => accentLast(input, ACCENTED), "wide"),
-      key("¨", () => accentLast(input, DIAERESIS)),
-      key(t("space"), () => insertAtCursor(input, " "), "space"),
-      key("⌫", () => {
+      key("´", (input) => accentLast(input, ACCENTED), "wide"),
+      key("¨", (input) => accentLast(input, DIAERESIS)),
+      key(t("space"), (input) => insertAtCursor(input, " "), "space"),
+      key("⌫", (input) => {
         const s = input.selectionStart ?? input.value.length;
-        if (s > 0) {
-          input.value = input.value.slice(0, s - 1) + input.value.slice(input.selectionEnd ?? s);
+        const e = input.selectionEnd ?? s;
+        if (e > s) {
+          input.value = input.value.slice(0, s) + input.value.slice(e);
+          input.selectionStart = input.selectionEnd = s;
+          input.dispatchEvent(new Event("input"));
+        } else if (s > 0) {
+          input.value = input.value.slice(0, s - 1) + input.value.slice(s);
           input.selectionStart = input.selectionEnd = s - 1;
           input.dispatchEvent(new Event("input"));
         }
       }, "wide"),
-      multiline ? key("↵", () => insertAtCursor(input, "\n"), "wide") : null));
-  return { input, board };
+      multiline ? key("↵", (input) => insertAtCursor(input, "\n"), "wide") : null));
+}
+
+function sharedKeyboard(inputs) {
+  // One keyboard for several inputs: it types into the one that last had the focus.
+  let current = inputs[0] || null;
+  for (const input of inputs) input.addEventListener("focus", () => { current = input; });
+  return greekKeyboard(() => {
+    if (inputs.includes(document.activeElement)) current = document.activeElement;
+    return current;
+  });
 }
 
 // ---------- navigation: one URL per screen, an app bar on every screen (phase 5c) ----------
@@ -1062,7 +1088,7 @@ RENDERERS.form = (card) => {
     cue.person ? h("span", { class: "chip" }, t(`person_${cue.person}`)) : null);
   const parts = card.text.split(/(\{\w+\})/);
   const inputs = {};
-  let keyboard = null;
+  const typed = [];
   const sentence = h("p", { class: "sentence el", lang: "el" });
   const send = () => {
     if (Object.values(inputs).some(i => !i.value.trim())) return;
@@ -1077,10 +1103,11 @@ RENDERERS.form = (card) => {
       inputs[gap] = { value: "", el: slot };
       sentence.append(slot);
     } else {
-      const { input, board } = greekInput(send, t("type_form"));
+      // Every typed gap types with the one keyboard under the sentence.
+      const { input } = greekInput(send, t("type_form"), { keyboard: false });
       input.classList.add("inline");
       inputs[gap] = input;
-      keyboard = keyboard || board;
+      typed.push(input);
       sentence.append(input);
     }
   }
@@ -1110,7 +1137,7 @@ RENDERERS.form = (card) => {
     show();
     blocks.push(holder);
   } else {
-    blocks.push(keyboard, row);
+    blocks.push(typed.length ? sharedKeyboard(typed) : null, row);
   }
   return h("article", { class: "card" }, ...blocks, h("div", { class: "slot" }));
 };
@@ -1262,10 +1289,9 @@ RENDERERS.categorise = (card) => {
 };
 
 RENDERERS.table_fill = (card) => {
-  // A table with typed cells (B1 comparison and note-taking). Each cell has its own Greek
-  // keyboard, shown while that cell has the focus.
+  // A table with typed cells (B1 comparison and note-taking). One Greek keyboard under the
+  // table types into whichever cell has (or last had) the focus.
   const inputs = [];
-  const boards = [];
   const send = () => {
     if (inputs.some(i => !i.value.trim())) return;
     submit({ answers: inputs.map(i => i.value) }, { tableInputs: inputs });
@@ -1277,16 +1303,13 @@ RENDERERS.table_fill = (card) => {
     h("th", { scope: "row", lang: "el" }, greekText(label)),
     card.columns.map((_, j) => {
       if (!card.cells[i][j]) return h("td", { class: "given el", lang: "el" }, card.given?.[i]?.[j] ?? "");
-      const { input, board } = greekInput(() => {
+      const { input } = greekInput(() => {
         const next = inputs[inputs.indexOf(input) + 1];
         if (next) next.focus(); else send();
-      }, `${label} · ${card.columns[j]}`);
+      }, `${label} · ${card.columns[j]}`, { keyboard: false });
       input.classList.add("cell-input");
       input.addEventListener("input", refresh);
-      input.addEventListener("focus", () => boards.forEach(b => { b.hidden = b !== board; }));
-      board.hidden = true;
       inputs.push(input);
-      boards.push(board);
       return h("td", {}, input);
     })));
   state.card.paintTable = (answer, parts) => {
@@ -1294,14 +1317,12 @@ RENDERERS.table_fill = (card) => {
       input.classList.add(parts[k] ? "right" : "wrong");
       if (!parts[k]) input.after(h("span", { class: "fix el", lang: "el" }, `→ ${answer[k]}`));
     });
-    boards.forEach(b => { b.hidden = true; });
   };
-  if (boards[0]) boards[0].hidden = false;
   return h("article", { class: "card" }, rubricLine(card.rubric, card.ask), stimulusBlock(card),
     card.prompt?.el ? greekText(card.prompt.el, { tag: "p", cls: "prompt-greek" }) : null,
     h("div", { class: "table-wrap" }, h("table", { class: "fill-table" }, h("thead", {}, head), h("tbody", {}, body))),
     h("p", { class: "muted small" }, t("table_hint")),
-    ...boards, row, h("div", { class: "slot" }));
+    inputs.length ? sharedKeyboard(inputs) : null, row, h("div", { class: "slot" }));
 };
 
 function countWords(text) {
@@ -1466,6 +1487,8 @@ function showFeedback(result, ui) {
   const slot = cardRoot().querySelector(".slot");
   const parts = [];
   if (state.card.revealTranscript) state.card.revealTranscript();
+  // Once answered, the on-screen keys have nothing left to type into.
+  cardRoot().querySelectorAll(".keyboard").forEach(k => k.remove());
 
   if (card.type === "write" || card.type === "speak") {
     cardRoot().querySelector(".check-row")?.remove();
