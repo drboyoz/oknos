@@ -10,10 +10,11 @@ import secrets
 from typing import Any, Literal
 
 from fastapi import FastAPI, HTTPException, Request
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
+from oknos import chat as chat_mod
 from oknos import (coachfiles, curriculum, db, exams, films, health, lookup, mock, packs, paths, plan, podcast,
                    readiness, scheduler, session, voice)
 from oknos.checking import CheckError, check
@@ -126,7 +127,7 @@ class ChapterPracticeIn(BaseModel):
 
 class ChapterFlagIn(BaseModel):
     section: int
-    reason: Literal["wrong", "confusing", "audio"] = "wrong"
+    reason: Literal["wrong", "confusing", "audio", "other"] = "wrong"
     note: str | None = None
 
 
@@ -141,8 +142,18 @@ class VoiceOrderIn(BaseModel):
 
 class FlagIn(BaseModel):
     item_key: str
-    reason: Literal["wrong", "confusing", "audio"] = "wrong"
+    reason: Literal["wrong", "confusing", "audio", "other"] = "wrong"
     note: str | None = None
+
+
+class ChatIn(BaseModel):
+    message: str
+    thread_id: str | None = None
+    context: dict[str, Any] | None = None
+
+
+class ChatStopIn(BaseModel):
+    thread_id: str
 
 
 class LookupIn(BaseModel):
@@ -817,6 +828,68 @@ def create_app() -> FastAPI:
         finally:
             conn.close()
         return {"flag_id": cur.lastrowid}
+
+    # ---------- the chat beside the app (src/oknos/chat.py) ----------
+
+    def _same_origin(request: Request) -> None:
+        # The chat starts a program on this computer: only the app's own page may ask for it.
+        origin = request.headers.get("origin")
+        if origin and origin.split("://", 1)[-1] != request.headers.get("host"):
+            raise HTTPException(403, "the chat answers the app's own page only")
+
+    @app.get("/api/chat/status")
+    def chat_status():
+        return chat_mod.status(read_profile())
+
+    @app.get("/api/chat/threads")
+    def chat_threads():
+        _not_in_demo()
+        return {"threads": chat_mod.threads()}
+
+    @app.get("/api/chat/threads/{thread_id}")
+    def chat_thread(thread_id: str):
+        _not_in_demo()
+        try:
+            return chat_mod.load(thread_id)
+        except KeyError:
+            raise HTTPException(404, "no such conversation") from None
+
+    @app.delete("/api/chat/threads/{thread_id}")
+    def chat_delete(thread_id: str, request: Request):
+        _not_in_demo()
+        _same_origin(request)
+        try:
+            chat_mod.delete(thread_id)
+        except KeyError:
+            raise HTTPException(404, "no such conversation") from None
+        return {"deleted": thread_id}
+
+    @app.post("/api/chat")
+    def chat_send(body: ChatIn, request: Request):
+        _not_in_demo()
+        _same_origin(request)
+        message = body.message.strip()
+        if not message or len(message) > 4000:
+            raise HTTPException(422, "the message is empty or too long")
+        profile = read_profile()
+        lang = _lang(profile)
+        if body.thread_id:
+            try:
+                thread = chat_mod.load(body.thread_id)
+            except KeyError:
+                raise HTTPException(404, "no such conversation") from None
+        else:
+            agent, _ = chat_mod.pick(profile)
+            thread = chat_mod.new_thread(agent or "claude")
+        stream = chat_mod.turn(thread, message, body.context or {}, catalog=app.state.catalog,
+                               profile=profile, lang=lang)
+        return StreamingResponse(stream, media_type="application/x-ndjson",
+                                 headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
+
+    @app.post("/api/chat/stop")
+    def chat_stop(body: ChatStopIn, request: Request):
+        _same_origin(request)
+        return {"stopped": chat_mod.stop(body.thread_id)}
 
     @app.post("/api/reload")
     def reload():

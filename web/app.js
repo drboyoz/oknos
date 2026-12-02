@@ -395,7 +395,9 @@ function go(name, arg = null, { replace = false } = {}) {
   if (replace) history.replaceState({ name, arg }, "", url);
   else if (!here) history.pushState({ name, arg }, "", url);
   state.route = { name, arg };
-  return SCREENS[name](arg);
+  const shown = SCREENS[name](arg);
+  Promise.resolve(shown).finally(screenChanged);
+  return shown;
 }
 
 function rerender() {
@@ -586,6 +588,15 @@ const ICONS = {  // one line style: a 24 grid, 2 px, round ends
   pause: '<path d="M8 5v14M16 5v14"/>',
   lines: '<path d="M4 6h16M4 12h16M4 18h10"/>',
   close: '<path d="M6 6l12 12M18 6 6 18"/>',
+  chat: '<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  history: '<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v4h4"/><path d="M12 8v4l3 2"/>',
+  expand: '<path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/>',
+  shrink: '<path d="M4 14h6v6M20 10h-6V4M10 14l-7 7M14 10l7-7"/>',
+  stop: '<rect x="6" y="6" width="12" height="12" rx="2"/>',
+  eye: '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+  trash: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>',
+  send: '<path d="M5 12h13M12 5l7 7-7 7"/>',
 };
 
 function icon(name) {
@@ -726,8 +737,11 @@ function resetScreens() {
   state.card = null;
   state.cardRoot = null;
   state.inline = null;
+  state.chapter = null;
+  state.pickedLine = null;
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   closePopover();
+  closeReport();
 }
 
 function topActions() {
@@ -859,20 +873,156 @@ function sessionFrame(body, label = null) {
   ];
 }
 
+// ---------- what the chat beside the app sees (web/chat.js, src/oknos/chat.py) ----------
+
+function screenChanged() {
+  document.body.classList.toggle("in-mock", !!state.mock);
+  document.dispatchEvent(new Event("oknos:screen"));
+}
+
+function visibleSection() {
+  // The chapter section the learner is reading: the last one whose top is above 40% of the window.
+  let index = null;
+  for (const sec of document.querySelectorAll(".ch-sec")) {
+    if (sec.getBoundingClientRect().top < window.innerHeight * 0.4) index = Number(sec.dataset.i);
+  }
+  return index ?? (document.querySelector(".ch-sec") ? 0 : null);
+}
+
+function chatContext() {
+  // What a chat message is about, taken when it is sent: the card and the answer given, or the chapter
+  // section in view and the line picked. The server adds the item or section in full from the catalog.
+  const r = state.route || parseRoute();
+  const ctx = { screen: r.name };
+  const label = [];
+  const key = state.card?.data?.item_key || state.learning;
+  if (state.chapter) {
+    ctx.stage = state.chapter.stage;
+    ctx.section = visibleSection();
+    label.push(state.chapter.title);
+    if (ctx.section !== null) label.push(t("chat_ctx_section", { n: ctx.section + 1 }));
+    if (state.pickedLine) { ctx.line = state.pickedLine; label.push(`“${state.pickedLine.el.slice(0, 40)}”`); }
+  } else if (r.name !== "home") {
+    label.push(t(`nav_${r.name}`) !== `nav_${r.name}` ? t(`nav_${r.name}`) : r.name);
+  }
+  if (key) {
+    ctx.item_key = key;
+    const s = state.session;
+    if (s && !state.inline) label.push(t("chat_ctx_card", { n: s.index + 1, total: s.cards.length }));
+    else if (state.inline) label.push(t("chat_ctx_check"));
+    if (state.learning) label.push(t("chat_ctx_learn"));
+    const a = state.lastAnswer;
+    if (a && a.item_key === key && state.card?.answered) {
+      ctx.answer = a;
+      label.push(a.correct ? t("chat_ctx_right") : t("chat_ctx_wrong"));
+    }
+    const root = state.inline ? state.cardRoot : app.querySelector("article.card");
+    if (root) ctx.text = root.innerText.replace(/[ \t]*\n\s*/g, "\n").slice(0, 1500);
+  }
+  const sel = String(window.getSelection?.() || "").trim();
+  if (sel && !document.querySelector(".chat-panel")?.contains(window.getSelection().anchorNode)) {
+    ctx.selection = sel.slice(0, 400);
+    label.push(`“${sel.slice(0, 30)}${sel.length > 30 ? "…" : ""}”`);
+  }
+  if (!label.length) label.push(t("nav_home"));
+  ctx.label = label.join(" · ");
+  ctx.mock = !!state.mock;
+  return ctx;
+}
+
+// ---------- reporting a problem (the ⚑ button): a reason, the learner's own words, or both ----------
+
+const REPORT_REASONS = ["wrong", "confusing", "audio", "other"];
+let report = null;  // the open form: {box, back}
+
+function closeReport() {
+  if (!report) return;
+  const { box, back, inline } = report;
+  report = null;
+  if (inline) box.replaceWith(inline);
+  else box.remove();
+  if (back?.isConnected) back.focus({ preventScroll: true });
+}
+
+function openReport(anchor, target, { reason = null, note = "", into = null, onSent = null } = {}) {
+  // target: {item_key} for a card, or {stage, section} for a chapter section. Nothing is saved until Send.
+  // into: an element to show the form in place of (the chat's card) instead of a box under the anchor.
+  closeReport();
+  closePopover();
+  let picked = REPORT_REASONS.includes(reason) ? reason : null;
+  const chips = REPORT_REASONS.map(r => h("button", { type: "button", class: "rep-chip", "aria-pressed": String(r === picked),
+    onclick: () => {
+      picked = picked === r ? null : r;
+      chips.forEach((c, i) => c.setAttribute("aria-pressed", String(REPORT_REASONS[i] === picked)));
+      sync();
+      text.focus();
+    } }, t(`flag_${r}`)));
+  const text = h("textarea", { class: "rep-note", rows: "3", maxlength: "500", placeholder: t("rep_note_ph"), "aria-label": t("rep_note_label") });
+  text.value = note || "";
+  const msg = h("p", { class: "rep-msg", role: "status" });
+  const send = h("button", { type: "submit", class: "primary rep-send" }, t("rep_send"));
+  const cancel = h("button", { type: "button", class: "link-button rep-cancel", onclick: closeReport }, t("rep_cancel"));
+  const sync = () => { send.disabled = !picked && text.value.trim().length < 3; };
+  text.addEventListener("input", sync);
+  const box = h("form", { class: `report-box${into ? " inline" : ""}`, role: "dialog", "aria-label": t("rep_title") },
+    h("div", { class: "rep-head" }, icon("flag"), h("strong", {}, t("rep_title")),
+      h("button", { type: "button", class: "rep-x", "aria-label": t("rep_cancel"), onclick: closeReport }, icon("close"))),
+    h("div", { class: "rep-chips", role: "group", "aria-label": t("rep_reason") }, chips),
+    text, msg, h("div", { class: "rep-actions" }, cancel, send));
+  box.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (send.disabled) return;
+    send.disabled = true;
+    msg.textContent = t("rep_sending");
+    const body = { reason: picked || "other", note: text.value.trim() || null };
+    try {
+      const res = target.item_key
+        ? await api("/api/flag", { item_key: target.item_key, ...body })
+        : await api(`/api/chapters/${encodeURIComponent(target.stage)}/flag`, { section: target.section, ...body });
+      msg.textContent = res.demo ? t("rep_demo") : t("rep_thanks");
+      box.classList.add("sent");
+      [...box.elements].forEach(el => { el.disabled = true; });
+      onSent?.(res);
+      setTimeout(() => { if (report?.box === box) closeReport(); }, 1600);
+    } catch {
+      msg.textContent = t("rep_failed");
+      send.disabled = false;
+    }
+  });
+  box.addEventListener("keydown", (e) => { if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); closeReport(); } });
+  if (into) {
+    into.replaceWith(box);
+    report = { box, back: anchor, inline: into };
+  } else {
+    document.body.append(box);
+    report = { box, back: anchor };
+    if (anchor && window.matchMedia("(min-width: 641px)").matches) {
+      const r = anchor.getBoundingClientRect();
+      const width = Math.min(340, document.documentElement.clientWidth - 16);
+      box.style.left = `${Math.max(8, Math.min(window.scrollX + r.right - width, window.scrollX + document.documentElement.clientWidth - width - 8))}px`;
+      box.style.top = `${window.scrollY + r.bottom + 6}px`;
+    } else {
+      box.classList.add("sheet");
+    }
+  }
+  sync();
+  (picked || text.value ? text : chips[0]).focus({ preventScroll: !!into });
+  return box;
+}
+
+document.addEventListener("mousedown", (e) => {
+  if (report && !report.inline && !report.box.contains(e.target) && !report.back?.contains(e.target)) closeReport();
+});
+
 function flagButton(itemKey = null) {
   // itemKey: for a card with no state.card behind it (the learn card of a new word)
-  const menu = h("div", { class: "flag-menu", hidden: true },
-    ...["wrong", "confusing", "audio"].map(reason => h("button", { type: "button", onclick: async () => {
-      menu.hidden = true;
-      try {
-        await api("/api/flag", { item_key: itemKey || state.card.data.item_key, reason });
-        btn.textContent = t("flag_thanks");
-        btn.disabled = true;
-      } catch { /* the flag is optional */ }
-    } }, t(`flag_${reason}`))));
-  const btn = h("button", { class: "flag", type: "button", title: t("flag_title"), "aria-label": t("flag_title"),
-    onclick: () => { menu.hidden = !menu.hidden; } }, icon("flag"));
-  return h("div", { class: "flag-wrap" }, btn, menu);
+  const btn = h("button", { class: "flag", type: "button", title: t("flag_title"), "aria-label": t("flag_title"), "aria-haspopup": "dialog" }, icon("flag"));
+  const sent = () => { btn.classList.add("sent"); btn.disabled = true; btn.title = t("flag_thanks"); btn.setAttribute("aria-label", t("flag_thanks")); };
+  btn.addEventListener("click", () => {
+    if (report?.back === btn) return closeReport();
+    openReport(btn, { item_key: itemKey || state.card.data.item_key }, { onSent: sent });
+  });
+  return h("div", { class: "flag-wrap" }, btn);
 }
 
 const RENDERERS = {};
@@ -881,6 +1031,8 @@ function renderLearn(card) {
   // Teach before testing (phase 5c): a word never seen is shown first, ungraded.
   const L = card.learn;
   state.card = null;
+  state.learning = card.item_key;
+  queueMicrotask(screenChanged);
   const go = h("button", { class: "primary", type: "button", id: "next", onclick: () => {
     state.session.learned.add(card.item_key);
     renderCard();
@@ -908,6 +1060,8 @@ function renderCard() {
   s.learned ||= new Set();
   if (card.learn && !state.mock && s.kind !== "check" && !s.learned.has(card.item_key)) return renderLearn(card);
   state.card = { data: card, answered: false, started: performance.now(), audioPlays: 0, lookups: 0, tf: [], picks: {} };
+  state.learning = null;
+  queueMicrotask(screenChanged);
   const body = (RENDERERS[card.type] || RENDERERS.mcq)(card);
   if (state.mock) {
     app.replaceChildren(...mockFrame(body));
@@ -1494,7 +1648,9 @@ async function submit(response, ui = {}) {
       lookups: c.lookups,
     });
   } catch { return showError(); }
+  state.lastAnswer = { item_key: c.data.item_key, given: response, correct: result.correct, expected: result.answer };
   showFeedback(result, ui);
+  screenChanged();
 }
 
 function showFeedback(result, ui) {
@@ -2190,7 +2346,7 @@ const CHAPTER_BLOCKS = {
   prose: (b) => h("div", { class: "ch-prose" }, paragraphs(tr(b))),
 
   dialogue: (b) => {
-    const lines = b.lines.map(ln => h("div", { class: "ch-line" },
+    const lines = b.lines.map(ln => h("div", { class: "ch-line", onclick: (e) => pickLine(e.currentTarget, ln) },
       h("span", { class: "who", lang: "el" }, ln.who),
       h("div", { class: "said" },
         h("div", { class: "said-el" }, greekText(ln.el, { cls: "el" }), speakButton(ln.el, true, ln.role)),
@@ -2244,17 +2400,21 @@ const CHAPTER_BLOCKS = {
   },
 };
 
+function pickLine(row, ln) {
+  // A line the learner tapped is what "this sentence" means to the chat.
+  document.querySelectorAll(".ch-line.picked").forEach(r => r.classList.remove("picked"));
+  row.classList.add("picked");
+  state.pickedLine = { who: ln.who || "", el: ln.el, tr: tr(ln) || "" };
+  screenChanged();
+}
+
 function sectionFlag(stage, index) {
-  const btn = h("button", { class: "flag ch-flag", type: "button", title: t("ch_flag"), "aria-label": t("ch_flag") }, icon("flag"));
-  btn.addEventListener("click", async () => {
-    const note = window.prompt(t("ch_flag"));
-    if (note === null) return;
-    try {
-      await api(`/api/chapters/${encodeURIComponent(stage)}/flag`, { section: index, note });
-      btn.textContent = "✓";
-      btn.title = t("ch_flag_thanks");
-      btn.disabled = true;
-    } catch { /* the flag is optional */ }
+  const btn = h("button", { class: "flag ch-flag", type: "button", title: t("ch_flag"), "aria-label": t("ch_flag"), "aria-haspopup": "dialog" }, icon("flag"));
+  btn.addEventListener("click", () => {
+    if (report?.back === btn) return closeReport();
+    openReport(btn, { stage, section: index }, { onSent: () => {
+      btn.classList.add("sent"); btn.disabled = true; btn.title = t("ch_flag_thanks"); btn.setAttribute("aria-label", t("ch_flag_thanks"));
+    } });
   });
   return btn;
 }
@@ -2267,6 +2427,7 @@ async function renderChapter(stageId) {
     app.replaceChildren(...appBar("book"), h("div", { class: "center-note" }, t("ch_none")));
     return;
   }
+  state.chapter = { stage: stageId, title: tr(ch.title) };
   const seen = new Set(ch.read?.sections || []);
   const bar = h("span", { style: `width:${Math.round((seen.size / ch.sections.length) * 100)}%` });
   const ctx = { stage: stageId };
@@ -3307,6 +3468,9 @@ function demoStrip() {
   state.lang = lang;
   await loadStrings(lang);
   if (state.demo) document.body.prepend(demoStrip());
+  // The chat beside the app: a small button at the bottom right (not in the demo, not in a mock exam).
+  window.oknos = { state, t, tr, h, icon, donkey, go, greekText, openReport, chatContext };
+  import("./chat.js").then(m => m.mountChat(window.oknos)).catch(() => { /* the app works without it */ });
   // ?practice=pack/item,pack/item opens a practice session of those items (used by the coach).
   const params = new URLSearchParams(location.search);
   const practice = params.get("practice");

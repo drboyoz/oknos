@@ -234,7 +234,7 @@ To let them try items right now, give them `<app_url>?practice=<pack>/<id>,<pack
 
 ## 6. Flagged items
 
-Every item in `open_flags` is something the learner said is `wrong`, `confusing` or has bad `audio`. The app keeps items flagged `wrong` or `confusing` out of sessions until you rule on them. For each one:
+Every item in `open_flags` is something the learner said is `wrong`, `confusing`, has bad `audio`, or `other` (a problem the preset reasons do not name). The ⚑ form lets them pick a reason, write in their own words (`note`), or both; read the note first, since it often says exactly what is wrong. A report can also come from the chat beside the app, which fills the form in, but only the learner's Send makes one. The app keeps items flagged `wrong` or `confusing` out of sessions until you rule on them. For each one:
 
 1. Read the item critically, as if it were someone else's work.
 2. Decide on one of these:
