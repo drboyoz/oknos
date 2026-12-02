@@ -772,6 +772,8 @@
   "set_not_found": "not found",
   "set_ffmpeg": "Podcast tools",
   "set_ffmpeg_help": "ffmpeg joins the clips of a new episode.",
+  "set_version": "Version",
+  "set_version_help": "The release of Oknos on this computer. What each release changed is in CHANGELOG.md.",
   "nav_coach": "Coach",
   "chat_open_writing": "Open my writing",
   "chat_open_progress": "Open my progress",

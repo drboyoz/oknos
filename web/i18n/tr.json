@@ -772,6 +772,8 @@
   "set_not_found": "bulunamadı",
   "set_ffmpeg": "Podcast araçları",
   "set_ffmpeg_help": "ffmpeg yeni bir bölümün kliplerini birleştirir.",
+  "set_version": "Sürüm",
+  "set_version_help": "Bu bilgisayardaki Oknos sürümü. Her sürümde neyin değiştiği CHANGELOG.md dosyasında.",
   "nav_coach": "Koç",
   "chat_open_writing": "Yazılarımı aç",
   "chat_open_progress": "İlerlememi aç",

@@ -1,0 +1,98 @@
+# Changelog
+
+What changed in Oknos, release by release. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html): while the version starts with 0, a minor release (0.5 → 0.6) can change how things work, and a patch release (0.5.0 → 0.5.1) only fixes. How a release is made: [docs/DEVELOPING.md](docs/DEVELOPING.md#making-a-release).
+
+Every change lands on `main` as a commit with its reasons; this file is the short version. The milestones before 0.5.0 were never released as versions: they are listed by date, from the git history and `AGENTS.md`.
+
+## [Unreleased]
+
+Nothing yet.
+
+## [0.5.0] - 2026-12-03
+
+The first versioned release. It gathers what arrived after the repository went public on 2026-11-26: the app gains a shell, a chat with the learner's own agent, a screen for the coach's work, a record of progress and a design system of its own.
+
+### Added
+
+- **The chat beside the app.** A small "Sohbet" button on every screen opens a panel where the learner talks to their own agent on this computer: Claude Code, Codex or Antigravity. Each message carries what is on screen (the card and the answer given, the chapter section in view, the line tapped, selected text), so "why is this wrong?" needs no copying. The agent only reads; what it can do in the app it offers as buttons, and only the learner's tap acts. Conversations stay in `learner/chats/`, and a Claude Code or Antigravity one can be continued in a terminal.
+- **The voice chat (experimental).** A spoken conversation with a Greek tutor through Codex's realtime voice, on the learner's own Codex sign-in. Off until the learner says yes, because their voice goes to OpenAI. The tutor speaks slow A1 Greek with help in Turkish or English; the transcript is saved, no audio is kept, and the app counts the minutes and Codex's usage meter, since Codex gives no figure of its own. Codex marks this interface experimental, and a full conversation through a real microphone has not been tried yet.
+- **The Coach screen** (`?coach`, "Koç"). Everything the agent can do for the learner, as a list: a check-in, marking writing and speaking, preparing tomorrow, bringing something from life, a plan, a mock exam, exam dates, a chapter's podcast script. Each starts with a tap after a sheet that says its time and cost; a working card shows the agent's current step, with Stop, and the result card its summary. Runs are fenced: with Claude Code a run may write only in the learner folder and `content/private/`; Codex runs in its own sandbox in the learner folder, and the app does the `oknos` steps around it.
+- **An agent per feature.** Settings → Agents chooses the chat's agent and model, the agent of the Coach screen's runs, and the voice chat. Antigravity can answer in the chat (read-only) and, labelled experimental, run the coach's work, fenced by deny rules and a check of `git status` after the run; the sheet shows its weekly Gemini quota before and after.
+- **Files from the app, read locally.** Photos, PDF, Word, Excel, PowerPoint, text and CSV can be dropped on the coach's capture card. `oknos extract` reads their text on this computer (PDF text, Office tables, CSV, and Tesseract OCR when it is installed), so an agent spends tokens only on what it cannot read.
+- **The Progress screen** (`?progress`). The learner's record as a dashboard: the streak and the longest, this week's minutes against the plan, words learned, answers and accuracy, a six-month calendar of study days, week-by-week charts, every lesson's ring, reviews due in the next 14 days, accuracy by area, readiness per exam unit over the last eight weeks, and the words missed most with "practise your mistakes". Charts are inline SVG, with no library.
+- **The app shell.** A sidebar on a wide screen (Study, Your record, Settings), which shrinks to its icons by choice or below 1024 px, and a tab bar with a "More" sheet on a phone. A study session and a mock exam have no shell.
+- **Settings** (`?settings`). What a learner may change without the agent, each with a line of explanation, saved at once: study (language, theme, minutes, days, course, exam, level, name, goal, interests), voice, podcast, agents, and a read-only "This computer" (which keys are present, scheduled runs, Tailscale, the agents and ffmpeg found, and the version).
+- **The report form.** The ⚑ button on a card, a learn card or a chapter section opens a small form: preset reasons (wrong answer, confusing, bad audio, something else) and a box for the learner's own words, saved only on Send.
+- **Pictures for numbers and colours.** 30 pictures show a quantity without a digit (dot tiles for 0–9, counting rods and hundred-blocks for 10–900), 10 brushstroke pictures cover the 12 colour words, and "pick the picture" offers a number among numbers and a colour among colours. 72 more A1 words got pictures (animals, food, clothes, the house, the body, family, jobs). 1,067 pictures in all.
+- **Greek answer options can be heard.** Each Greek option has its own speaker beside it, never inside it, so a tap on the speaker never answers; Shift+1–4 plays an option. 852 new shipped clips voice the options.
+- **Podcast cards play in place.** Every episode card has Play, which plays it in a bar fixed to the bottom of the window while other pages open, and "Show the text", which unfolds the script with times to play from.
+- **The ElevenLabs queue.** With `podcast.elevenlabs_queue` on, renders leave ElevenLabs out and its chapter episodes wait in a queue that `oknos podcast queue run` makes in order while the month's credits last.
+- **Item status `retired`.** A word a learner does not need as a card is never served, but still explained when tapped. 264 of the book's words are retired and 235 moved to a later level, each with the reason in its source.
+- **Versioning.** This changelog; the version in `pyproject.toml`, at `/health` and in Settings → This computer; the release steps in `docs/DEVELOPING.md`.
+
+### Changed
+
+- **The design system "Defter"** (the notebook). Tokens at the top of `web/style.css` for type, space, radius, elevation and colour, light and dark: paper and ink, one Aegean accent for the one thing to do, olive and terracotta only for right and wrong. Headings in Noto Serif, which now ships with the app (`web/fonts/noto-serif.woff2`, 56 KB, Latin and Greek, SIL Open Font Licence); the interface in the system sans; icons in one 1.5 px line. One set of components: sheet, raised panel, buttons that are never pills, one badge, chip, segmented control, switch, field and table.
+- **The home is a "today" dashboard.** The Aegean today tile (the greeting, the new words waiting with their pictures, the one next action) beside the current lesson; a row of three numbers (streak, words learned, this week's minutes); the coach's note beside a short "would you pass today?" and the coming dates.
+- **Koç as a list.** The Coach screen in the Defter look: the suggestion as its one panel, a group per kind of work, a row per action with its time and cost in words.
+- **The exam screen** keeps readiness and coverage; its 28-day grid and the areas moved to Progress, which it links to.
+- **Greek clips of two or more sentences** are read one sentence at a time with a short pause, as the maintainer chose by ear; the shipped clips of more than one sentence were made again.
+- **Coach runs default to Claude Code**, then Codex. Codex runs no longer use `--full-auto`, which Codex removed.
+- **Wording.** The Turkish screens all say "sen"; crude, garbled or wrong Turkish and English were fixed across both books, the items and the podcast scripts, in two passes.
+- **An `ask` can carry `el`**, the question in simple Greek, with the learner's language behind "Translate".
+
+### Fixed
+
+- The maintainer's flags of 2026-11-30 and 2026-12-02: alphabet listening, verb forms, a doubtful word; each gap of a verb card coloured by its own result; the answer shown is the form the card offered; options in Latin letters get no Greek speaker.
+- A verb card with two or more gaps to choose no longer ends in an error, and a table or a sentence with several gaps gets one Greek keyboard, not a stack.
+- The learn card of a new word can be flagged too.
+- A podcast no longer shows a false "script changed" banner on Linux.
+- The speech model already on this computer is used without asking again.
+- The chat keeps the text selected on the page when its box is clicked.
+- Dark text on small primary buttons, a chapter's sideways scroll at 375 px, and the chat button covering the end of a page.
+
+## Milestones before versioning
+
+### 2026-11-29 to 30: the public demo
+
+- A live demo on Render's free plan, at https://oknos-demo.onrender.com: the whole app with a simulated demo learner and the open content only, one shared learner, nothing a visitor types kept, a fresh learner every day (`OKNOS_DEMO`, `deploy/demo/`, `render.yaml`).
+
+### 2026-11-26: the open book and the public repository
+
+- The maintainer's 26-chapter book became open content (`content/open/oknos-book/`, CC BY-SA 4.0) and the default course, with 2,780 words whose meanings were written new; passages close to the commercial textbook it once followed were rewritten. A learner's history moves to the open items by itself (`src/oknos/moves.py`).
+- The book's 26 podcast episodes ship with the repository (`content/open-podcasts/`), voiced by Google only, and the shipped voice clips cover the open book.
+- The repository went public on 2026-11-26, after a check that nothing private was ever committed and a history rewrite of e-mail addresses and paths. Contributions are welcome: `CONTRIBUTING.md`, issue forms, a code of conduct, `SECURITY.md`.
+- The README got its developer side ("Built and run by agents"), brand badges, and a way to set Oknos up without an agent (`docs/MANUAL.md`).
+
+### 2026-11-22 to 25: the voice, the films and the podcasts
+
+- The Greek voice (phase 10): every Greek text is made ahead of time as a clip by the learner's chosen service, with the learner's own keys; the open content ships with Google Chirp 3 HD clips, so a fresh clone sounds right with no key.
+- Three short painted films of the Oknos myth, with Greek captions, a Greek voice and a background made from numbers; the films page and a one-time welcome.
+- Podcast lessons (phase 11): an episode is a script first, checked, cast with a voice per person and joined into one mp3 for the Podcast page; personal daily and weekly episodes from the learner's record.
+- Tailscale Serve chosen for the learner's own phone, on a private network only (`docs/HOSTING.md`).
+
+### 2026-11-21 to 24: Oknos, its look and its pictures
+
+- Greek Coach was renamed Oknos, after the figure of sloth in a painting at Delphi, with a rope ring, an icon and a donkey.
+- The app wears the brand: every progress bar a plaited rope, a lesson's ring that closes as it is learned, line icons.
+- Pictures for words (phase 9), drawn through Codex and reviewed one by one, and "pick the picture"; scenes of the story above the open book's dialogues.
+- A guard that keeps private things private, and CI on Ubuntu and Windows (phase 7).
+- The README's first GitHub face, with screenshots made from a demo learner (`scripts/readme_images.py`).
+
+### 2026-11-19 to 20: the book and tap-a-word
+
+- The book (phase 5c): a chapter to read before each stage's practice, with dialogues spoken aloud and inline checks; a stage's new words wait until its chapter is read. All 26 chapters of the book curriculum were written: Sonnet drafted, Opus reviewed.
+- Every tappable Greek word has a meaning, and no question hides behind "Translate" (phase 5d).
+- The open course's book: 12 chapters with a story running through it (`content/open/open-book/`).
+- Every screen got its own URL, so the browser's back and forward work.
+
+### 2026-11-15 to 17: the study loop
+
+- The design, the specification and the phased build prompts.
+- The walking skeleton and the study loop (phases 2 and 3): FastAPI, SQLite, spaced repetition and a daily session sized to the learner's time.
+- The coach (phase 4): the agent reads `oknos report` and writes files the app takes in, never the database.
+- Exam mode (phase 5): the exam blueprints, readiness per unit against each exam's real pass rule, coverage, and timed mock exams.
+- Progression (phase 5b): a curriculum the learner moves through, and screens to see and choose what to practise.
+
+[Unreleased]: https://github.com/soulipaco/oknos/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/soulipaco/oknos/releases/tag/v0.5.0

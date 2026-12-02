@@ -62,6 +62,7 @@ CI runs the guard, the tests and `validate content/open` on Ubuntu and Windows f
 - `docs/MANUAL.md`: running Oknos by hand, with no agent.
 - `docs/brand/README.md`: the name and the look.
 - `docs/BUILT-WITH-AGENTS.md`: how agents build and run Oknos, who made what, and what no person has checked.
+- `CHANGELOG.md`: what each release changed, and the milestones before versioning.
 - `docs/prompts/`: the phased prompts used to build the app.
 
 ## The README's screenshots
@@ -73,6 +74,26 @@ uv run --with playwright --with pillow python scripts/readme_images.py
 ```
 
 It refuses to run while `content/private/` holds anything, and it never touches `learner/`. It makes a throwaway learner folder with 24 days of simulated practice (`scripts/simulate.py`), an English profile and a coach's note; adds a demo coach pack (copies of the open exam-format items, answered once, about half right) so the exam screen has evidence to show; runs the app on port 8690 with that folder; photographs the screens in light and dark with headless Chrome or Edge; makes film 1's preview from the film's own player; composes the hero and the social preview from the screenshots; then stops the app and deletes the folder (`--keep` keeps it, `--port` picks another port). Playwright and Pillow are used only here, through `uv run --with`. The diagrams (`docs/img/*.svg`) and the brand files come from `scripts/make_brand.py`; its developer diagrams (`by-the-numbers`, `harness`, `who-made-what`, `how-it-is-built`) count chapters, pictures, clips, skills, tests and commits from the checkout itself, so remake them (`make_brand.py developer`) when those change. Never take screenshots from a real learner folder.
+
+## Making a release
+
+Oknos uses [semantic versioning](https://semver.org/): `MAJOR.MINOR.PATCH`, and while it starts with 0 a minor release may change how things work and a patch release only fixes. The first release is 0.5.0 (2026-12-03). The version is written in two places, `pyproject.toml` and `__version__` in `src/oknos/__init__.py` (and `uv.lock` follows); `tests/test_health.py` fails if the two differ or if `CHANGELOG.md`'s newest release is another one. The running app shows it at `/health`, in `oknos health` and in Settings → This computer.
+
+Changes land on `main` as they always did. A release is a point on `main` with a name:
+
+1. **Collect.** Move what is under `## [Unreleased]` in `CHANGELOG.md` into a new `## [X.Y.Z] - YYYY-MM-DD` entry (Added, Changed, Fixed; plain words, what a learner or a contributor notices), and leave `[Unreleased]` empty. Update the compare links at the foot.
+2. **Bump.** Set `version` in `pyproject.toml` and `__version__` in `src/oknos/__init__.py`, then `uv lock` so `uv.lock` agrees.
+3. **Check.** `uv run oknos guard`, `uv run pytest`, `uv run oknos validate content/open`. When the screens changed, remake the README's pictures (below) and the developer diagrams (`make_brand.py developer`), so the numbers match the release.
+4. **Commit** on a short branch (`Release X.Y.Z`), fast-forward `main`.
+5. **Only with the maintainer's yes:** push `main`, tag it and publish the GitHub Release, whose notes are the changelog entry:
+
+   ```
+   git tag -a vX.Y.Z -m "Oknos X.Y.Z"
+   git push origin main vX.Y.Z
+   gh release create vX.Y.Z --title "Oknos X.Y.Z" --notes-file <the entry as a file>
+   ```
+
+   A release is public and announced to everyone watching the repository, so an agent never pushes a tag or publishes a release on its own.
 
 ## The public demo
 

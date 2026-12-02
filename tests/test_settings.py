@@ -33,6 +33,8 @@ def test_status_says_which_keys_are_there_never_their_values(client, learner):
     assert "secret-value-123" not in r.text
     assert st["tailscale"]["installed"] is False and st["schedule"] == []
     assert set(st["agents"]) == {"claude", "codex", "antigravity"}
+    from oknos import __version__
+    assert st["version"] == __version__
 
 
 def test_post_writes_nested_keys_and_keeps_the_coachs_own(client, learner):

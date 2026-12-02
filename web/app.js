@@ -4296,7 +4296,8 @@ const SETTINGS_BODY = {
         fact("phone", "tailscale", h("p", { class: ts.funnel ? "set-ts warn" : "set-ts" }, ts.funnel ? t("set_ts_funnel") : tsLine)),
         fact("chat", "agents", h("ul", { class: "set-facts" }, Object.entries(st.agents).map(([a, ok]) =>
           h("li", {}, h("span", {}, { claude: "Claude Code", codex: "Codex", antigravity: "Antigravity" }[a] || a), yes(ok, "set_found", "set_not_found"))))),
-        fact("headphones", "ffmpeg", h("ul", { class: "set-facts" }, h("li", {}, h("code", {}, "ffmpeg"), yes(st.ffmpeg, "set_found", "set_not_found"))))));
+        fact("headphones", "ffmpeg", h("ul", { class: "set-facts" }, h("li", {}, h("code", {}, "ffmpeg"), yes(st.ffmpeg, "set_found", "set_not_found")))),
+        fact("gear", "version", h("ul", { class: "set-facts" }, h("li", {}, h("span", {}, "Oknos"), h("code", {}, st.version))))));
   },
 };
 

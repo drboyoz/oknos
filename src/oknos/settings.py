@@ -13,7 +13,7 @@ import shutil
 from dataclasses import dataclass, field
 from typing import Any
 
-from oknos import chat, coachfiles, curriculum, paths, tailnet, voice, voicechat
+from oknos import __version__, chat, coachfiles, curriculum, paths, tailnet, voice, voicechat
 from oknos.packs import Catalog
 
 LEVELS = ("A1", "A2", "B1")
@@ -205,6 +205,7 @@ def status(port: int | None) -> dict:
             for skill, task in sched.tasks.items()] if sched else []
     ts = tailnet.check(port)
     return {
+        "version": __version__,  # this install's release (semver, CHANGELOG.md)
         "keys": {name: bool(keys.get(name)) for name in KEY_NAMES},  # present or not, never the value
         "agents": {a: chat.find(a) is not None for a in chat.AGENTS},
         "schedule": runs,
