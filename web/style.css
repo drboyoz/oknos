@@ -1279,6 +1279,8 @@ main:has(.pg-grid) { max-width: 1040px; }
   .pg-area-row { grid-template-columns: minmax(0, 1fr) 4.2em 2.6em; gap: 4px 8px; }
   .pg-area-row .area-bar { grid-column: 1 / -1; grid-row: 2; }
   .pg-head > .donkey { display: none; }
+}
+
 /* ---------- the app shell: sidebar, phone tab bar, the More sheet (2026-12-02, appBar in app.js) ---------- */
 :root { --side-w: 236px; --side-w-icons: 72px; --tab-h: 64px; }
 .side, .tabbar, .mtop { display: none; }
