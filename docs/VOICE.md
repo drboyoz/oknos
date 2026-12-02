@@ -1,6 +1,6 @@
 # The Greek voice
 
-Oknos reads Greek aloud from **clips made ahead of time**. The app knows what it will say (words, example sentences, dialogue lines, listening passages, every word you can tap), so each text is made once, by the first voice service in your list that works, and kept in `learner/voice/`. Anything without a clip (a word the coach added today) is read by your browser's own voice, as before. In the app, the speaker icon at the top opens **Voice**, where you can hear each service, see what it costs and change the order.
+Oknos reads Greek aloud from **clips made ahead of time**. The app knows what it will say (words, example sentences, dialogue lines, listening passages, every word you can tap), so each text is made once, by the first voice service in your list that works, and kept in `learner/voice/`. Anything without a clip (a word the coach added today) is read by your browser's own voice, as before. In the app, **Settings → Voice** (`?settings=voice`) is where you can hear each service, see what it costs and change the order.
 
 The open content comes with its clips already made (below), so a fresh clone sounds good with no key at all. The private book and the coach's own items are spoken by your own service, on your own computer. Only the Greek text goes to a voice service, never your answers, your writing or your progress.
 

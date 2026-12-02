@@ -370,7 +370,8 @@ const SCREENS = {
   writing: () => renderWriting(),
   submission: (id) => renderSubmission(Number(id)),
   mock: (id) => renderMockRun(Number(id)),
-  voice: () => renderVoice(),
+  voice: () => go("settings", "voice", { replace: true }),  // the Voice screen is a tab of Settings since 2026-12-02
+  settings: (tab) => renderSettings(tab),
   films: (n) => renderFilms(n),
   podcast: (id) => renderPodcast(id),
 };
@@ -413,10 +414,6 @@ window.addEventListener("popstate", () => {
   rerender();
 });
 
-const NAV_ITEMS = [["home", "nav_home"], ["book", "nav_book"], ["practise", "nav_practise_short"],
-                   ["words", "nav_words_short"], ["verbs", "nav_verbs_short"], ["podcast", "nav_podcast"],
-                   ["exam", "nav_exam"]];
-
 function navLink(name, label, arg = null, cls = "") {
   // A real link (it opens in a new tab with a middle click), routed in place on a normal click.
   return h("a", { href: urlFor(name, arg), class: cls, onclick: (e) => {
@@ -426,22 +423,112 @@ function navLink(name, label, arg = null, cls = "") {
   } }, label);
 }
 
-function appBar(active) {
-  // The top of every screen outside a session: the name, theme and language, and the main sections.
-  const nav = h("nav", { class: "app-nav", "aria-label": t("nav_label") },
-    NAV_ITEMS.map(([name, key]) => {
-      const a = navLink(name, t(key), null, name === active ? "on" : "");
-      if (name === active) a.setAttribute("aria-current", "page");
-      return a;
-    }));
-  // On a phone the bar scrolls sideways: bring the current section into view.
-  setTimeout(() => {  // once the bar is on the page (not requestAnimationFrame: a hidden tab never runs it)
-    const on = nav.querySelector(".on");
-    if (!on || nav.scrollWidth <= nav.clientWidth) return;
-    const box = nav.getBoundingClientRect(), it = on.getBoundingClientRect();
-    nav.scrollLeft += (it.left + it.width / 2) - (box.left + box.width / 2);
-  });
-  return [h("header", { class: "topbar" }, navLink("home", wordmark(), null, "home-link"), topActions()), nav];
+// ---------- the app shell: a sidebar on a wide screen, a tab bar on a phone (2026-12-02) ----------
+// The chrome lives outside #app (body > .side, .tabbar, .more-sheet), built again by every appBar().
+// A screen that calls appBar() gets it; one that does not (a study session, a mock exam) is drawn
+// alone. The chapter reader asks for focus: the sidebar shrinks to its icons and a phone hides the tabs.
+
+const NAV_GROUPS = [
+  ["nav_group_study", [["home", "nav_home", "home"], ["book", "nav_book", "book"], ["practise", "nav_practise_short", "cards"],
+                       ["podcast", "nav_podcast", "headphones"], ["exam", "nav_exam", "clipboard"]]],
+  ["nav_group_record", [["words", "nav_words_short", "letters"], ["verbs", "nav_verbs_short", "verb"],
+                        ["progress", "nav_progress", "chart"]]],
+];
+const TAB_ITEMS = ["home", "book", "practise", "podcast"];  // the phone's tab bar; the rest are under "More"
+const SETTINGS_ITEM = ["settings", "nav_settings", "gear"];
+const navItems = () => NAV_GROUPS.flatMap(([, items]) => items).filter(([name]) => name in SCREENS);
+const NARROW = window.matchMedia("(max-width: 1023px)");  // a small laptop or a tablet: the sidebar shows icons
+const PHONE = window.matchMedia("(max-width: 760px)");
+const shell = { active: null, side: null, tabs: null, sheet: null, scrim: null };
+
+function navIcons() {
+  try { return localStorage.getItem("oknos-nav") === "icons"; } catch { return false; }
+}
+
+function appBar(active, { focus = false } = {}) {
+  // Every screen outside a session: the sidebar (a phone: the tab bar) with this section lit, and the
+  // phone's slim top line, which is what this returns (it also tells the shell to show: syncShell).
+  mountShell(active);
+  return [h("header", { class: "mtop shell-mark", "data-focus": focus ? "1" : null },
+    navLink("home", wordmark(), null, "home-link"))];
+}
+
+function shellLink([name, key, ic], active, cls) {
+  const a = navLink(name, [icon(ic), h("span", { class: "nav-label" }, t(key))], null, `${cls}${name === active ? " on" : ""}`);
+  a.title = t(key);
+  if (name === active) a.setAttribute("aria-current", "page");
+  return a;
+}
+
+function mountShell(active) {
+  shell.active = active;
+  if (!shell.side) {
+    shell.side = h("aside", { class: "side" });
+    shell.tabs = h("nav", { class: "tabbar" });
+    shell.scrim = h("div", { class: "sheet-scrim", hidden: true, onclick: closeMore });
+    shell.sheet = h("div", { class: "more-sheet", role: "dialog", "aria-modal": "true", hidden: true });
+    document.body.append(shell.side, shell.tabs, shell.scrim, shell.sheet);
+    new MutationObserver(syncShell).observe(app, { childList: true });
+    NARROW.addEventListener("change", syncShell);
+    PHONE.addEventListener("change", () => closeMore());
+  }
+  const collapse = h("button", { class: "side-collapse", type: "button", "aria-pressed": String(navIcons()),
+    title: t(navIcons() ? "nav_expand" : "nav_collapse"), "aria-label": t(navIcons() ? "nav_expand" : "nav_collapse"),
+    onclick: () => {
+      try { localStorage.setItem("oknos-nav", navIcons() ? "full" : "icons"); } catch { /* this page only */ }
+      mountShell(shell.active); syncShell();
+    } }, icon("panel"));
+  shell.side.setAttribute("aria-label", t("nav_label"));
+  shell.side.replaceChildren(
+    h("div", { class: "side-top" }, navLink("home", wordmark(), null, "home-link side-brand"), collapse),
+    h("nav", { class: "side-nav", "aria-label": t("nav_label") },
+      NAV_GROUPS.map(([gk, items]) => h("div", { class: "side-group" }, h("p", { class: "side-head" }, t(gk)),
+        items.filter(([name]) => name in SCREENS).map(it => shellLink(it, active, "side-link"))))),
+    h("div", { class: "side-foot" }, shellLink(SETTINGS_ITEM, active, "side-link"),
+      h("div", { class: "side-tools" }, themeSwitch(), langSwitch())));
+  const rest = [...navItems().filter(([name]) => !TAB_ITEMS.includes(name)), SETTINGS_ITEM];
+  const inMore = rest.some(([name]) => name === active);
+  shell.tabs.setAttribute("aria-label", t("nav_label"));
+  shell.tabs.replaceChildren(
+    ...navItems().filter(([name]) => TAB_ITEMS.includes(name)).map(it => shellLink(it, active, "tab")),
+    h("button", { class: `tab${inMore ? " on" : ""}`, type: "button", "aria-haspopup": "dialog", onclick: openMore },
+      icon("dots"), h("span", { class: "nav-label" }, t("nav_more"))));
+  shell.sheet.setAttribute("aria-label", t("nav_more"));
+  shell.sheet.replaceChildren(
+    h("div", { class: "sheet-head" }, h("strong", {}, t("nav_more")),
+      h("button", { class: "icon-btn", type: "button", "aria-label": t("nav_close"), title: t("nav_close"), onclick: closeMore }, icon("close"))),
+    h("nav", { class: "sheet-links" }, rest.map(it => shellLink(it, active, "sheet-link"))),
+    h("div", { class: "sheet-tools" }, themeSwitch(), langSwitch()));
+  closeMore();
+}
+
+function syncShell() {
+  // Show the shell when the screen on #app asked for it (its .shell-mark), and how wide.
+  const mark = app.querySelector(":scope > .shell-mark");
+  const focus = !!mark?.dataset.focus;
+  document.body.classList.toggle("shell", !!mark);
+  document.body.classList.toggle("shell-focus", focus);
+  document.body.classList.toggle("side-narrow", !!mark && (focus || navIcons() || NARROW.matches));
+  if (!mark) closeMore();
+}
+
+function onMoreKey(e) {
+  if (e.key === "Escape") closeMore();
+}
+
+function openMore() {
+  if (!shell.sheet) return;
+  shell.sheet.hidden = shell.scrim.hidden = false;
+  document.body.classList.add("sheet-open");
+  document.addEventListener("keydown", onMoreKey);
+  shell.sheet.querySelector("a, button")?.focus();
+}
+
+function closeMore() {
+  if (!shell.sheet || shell.sheet.hidden) return;
+  shell.sheet.hidden = shell.scrim.hidden = true;
+  document.body.classList.remove("sheet-open");
+  document.removeEventListener("keydown", onMoreKey);
 }
 
 function crumb(name, label, arg = null) {
@@ -461,16 +548,19 @@ function langSwitch() {
       h("button", {
         type: "button",
         "aria-pressed": String(state.lang === code),
-        onclick: async () => {
-          if (state.lang === code) return;
-          await loadStrings(code);
-          try { localStorage.setItem("oknos-lang", code); } catch { /* the demo forgets it */ }
-          document.querySelector(".demo-strip")?.replaceWith(demoStrip());
-          api("/api/profile", { ui_lang: code }).catch(() => {});
-          rerender();
-        },
+        onclick: () => setLanguage(code),
         "aria-label": label,
       }, h("span", { class: "lang-long" }, label), h("span", { class: "lang-short", "aria-hidden": "true" }, code.toUpperCase()))));
+}
+
+async function setLanguage(code) {
+  // The language switch and the Settings screen: the app's words, and the profile (not in the demo).
+  if (state.lang === code) return;
+  await loadStrings(code);
+  try { localStorage.setItem("oknos-lang", code); } catch { /* the demo forgets it */ }
+  document.querySelector(".demo-strip")?.replaceWith(demoStrip());
+  await api("/api/profile", { ui_lang: code }).catch(() => {});
+  return rerender();
 }
 
 function wordmark() {
@@ -598,6 +688,20 @@ const ICONS = {  // one line style: a 24 grid, 2 px, round ends
   eye: '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
   trash: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>',
   send: '<path d="M5 12h13M12 5l7 7-7 7"/>',
+  // the shell's sections (2026-12-02)
+  home: '<path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/>',
+  cards: '<rect x="3" y="7" width="13" height="13" rx="2"/><path d="M8 4h11a2 2 0 0 1 2 2v11"/>',
+  clipboard: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9z"/><path d="M9 12l2 2 4-4"/>',
+  letters: '<path d="M3 18 7.5 6 12 18M4.7 14h5.6"/><path d="M15 12.5a3 3 0 1 1 0 4.5"/><path d="M20.5 10v8"/>',
+  verb: '<path d="M4 7h11l-3-3M20 17H9l3 3"/>',
+  chart: '<path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/>',
+  gear: '<circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/>',
+  dots: '<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>',
+  panel: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/>',
+  key: '<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M14 9l2 2"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  phone: '<rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18h2"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7"/>',
 };
 
 function icon(name) {
@@ -697,12 +801,6 @@ function resetScreens() {
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   closePopover();
   closeReport();
-}
-
-function topActions() {
-  const voiceLink = navLink("voice", icon("voice"), null, "theme-switch voice-link");
-  voiceLink.title = t("voice_title"); voiceLink.setAttribute("aria-label", t("voice_title"));
-  return h("div", { class: "top-actions" }, voiceLink, themeSwitch(), langSwitch());
 }
 
 async function renderHome() {
@@ -2436,7 +2534,7 @@ async function renderChapter(stageId) {
   const pods = await podsP;
   const podLine = pods[stageId] ? h("p", { class: "ch-pod" }, podListenLink(pods[stageId])) : null;
   app.replaceChildren(
-    ...appBar("book"),
+    ...appBar("book", { focus: true }),
     h("div", { class: "reader-progress", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": 100 }, bar),
     crumb("book", t("nav_book")),
     h("article", { class: "reader" },
@@ -3796,17 +3894,17 @@ const VOICE_INFO = {  // what each one costs, from the listening test of 2026-11
   },
 };
 
-async function renderVoice() {
-  resetScreens();
+async function voicePanel(refresh) {
+  // Which services read the Greek, in which order, each with samples: the Voice tab of Settings.
   let st;
-  try { st = await api("/api/voice"); } catch { return showError(); }
+  try { st = await api("/api/voice"); } catch { return h("p", { class: "warn" }, t("error")); }
   const lang = state.lang;
   const num = (n) => n.toLocaleString(lang === "tr" ? "tr-TR" : "en-GB");
   const order = [...st.order];
   const rows = [...st.providers].sort((a, b) => (a.position ?? 99) - (b.position ?? 99));
   const save = async (next) => {
     try { await api("/api/voice/order", { providers: next }); } catch { /* the list stays as it was */ }
-    renderVoice();
+    refresh();
   };
   const move = (name, d) => {
     const i = order.indexOf(name), j = i + d;
@@ -3860,11 +3958,8 @@ async function renderVoice() {
   });
   const total = st.texts || 0, made = total - (st.missing || 0);
   const covered = total ? Math.round(100 * made / total) : 0;
-  app.replaceChildren(
-    ...appBar(null),
-    crumb("home", t("nav_home")),
-    h("section", { class: "voice-page" },
-      h("h1", {}, t("voice_title")),
+  return h("section", { class: "voice-page" },
+      h("h2", {}, t("voice_title")),
       h("p", { class: "lede" }, t("voice_lede")),
       h("div", { class: "voice-cover" }, ropeBar(made, total || 1),
         h("span", { class: "small muted" }, t("voice_covered", { pct: covered, made: num(made), total: num(total) }))),
@@ -3872,5 +3967,247 @@ async function renderVoice() {
       h("article", { class: "voice-card browser" },
         h("div", { class: "voice-head" }, h("div", { class: "voice-name" }, h("strong", {}, t("voice_browser")), h("span", { class: "pill" }, t("voice_always")))),
         h("p", { class: "small muted" }, t("voice_browser_text"))),
-      h("p", { class: "small muted voice-foot" }, t("voice_foot"))));
+      h("p", { class: "small muted voice-foot" }, t("voice_foot")));
+}
+
+
+// ---------- Settings (?settings, ?settings=<tab>; 2026-12-02, src/oknos/settings.py) ----------
+// What a learner changes in learner/profile.json without the agent, each with one plain line; what
+// needs the agent or the learner's own yes outside the app is shown, not changed (This computer).
+
+const SETTINGS_TABS = ["study", "voice", "podcast", "chat", "computer"];
+
+async function renderSettings(tab) {
+  resetScreens();
+  tab = SETTINGS_TABS.includes(tab) ? tab : "study";
+  let data;
+  // The first call looks for the agents on this computer (a second or two): say so if it takes a while.
+  const slow = setTimeout(() => app.replaceChildren(...appBar("settings"), h("div", { class: "center-note" }, t("loading"))), 300);
+  try { data = await api("/api/settings"); } catch { return showError(); } finally { clearTimeout(slow); }
+  const tabs = SETTINGS_TABS.filter(x => x !== "computer" || data.status);
+  const nav = h("nav", { class: "set-tabs", "aria-label": t("set_title") },
+    tabs.map(x => {
+      const a = navLink("settings", t(`set_tab_${x}`), x === "study" ? null : x, `set-tab${x === tab ? " on" : ""}`);
+      if (x === tab) a.setAttribute("aria-current", "page");
+      return a;
+    }));
+  const flash = h("p", { class: "set-flash", role: "status" });
+  const ui = { data, flash, editable: data.editable, refresh: () => renderSettings(tab) };
+  const body = await SETTINGS_BODY[tab](ui);
+  app.replaceChildren(...appBar("settings"),
+    h("section", { class: "set-page" },
+      h("header", { class: "set-head" }, h("h1", {}, t("set_title")), h("p", { class: "lede" }, t("set_lede"))),
+      data.demo ? h("p", { class: "set-note" }, t("set_demo")) : null,
+      nav, flash, body));
+}
+
+async function saveSetting(ui, changes) {
+  // One change, written at once; the screen keeps its place. False if the server refused it.
+  ui.flash.className = "set-flash";
+  try {
+    ui.data = await api("/api/settings", { changes });
+    ui.flash.textContent = t("set_saved");
+    ui.flash.classList.add("ok");
+    clearTimeout(ui.flashTimer);
+    ui.flashTimer = setTimeout(() => { ui.flash.textContent = ""; }, 2200);
+    return true;
+  } catch {
+    ui.flash.textContent = t("set_failed");
+    ui.flash.classList.add("bad");
+    return false;
+  }
+}
+
+const setSlug = (key) => key.replace(/\./g, "_");
+
+function setRow(key, control, { label = null, help = null } = {}) {
+  const id = `set-${setSlug(key)}`;
+  if (control instanceof HTMLElement && !control.id && /^(INPUT|SELECT|TEXTAREA)$/.test(control.tagName)) control.id = id;
+  return h("div", { class: "set-row" },
+    h("div", { class: "set-text" },
+      h(control?.id === id ? "label" : "p", { class: "set-label", for: control?.id === id ? id : null }, label || t(`set_${setSlug(key)}`)),
+      h("p", { class: "small muted" }, help || t(`set_${setSlug(key)}_help`))),
+    h("div", { class: "set-control" }, control));
+}
+
+function setGroup(titleKey, ...rows) {
+  return h("section", { class: "set-group" }, titleKey ? h("h2", {}, t(titleKey)) : null, ...rows);
+}
+
+function setSelect(ui, key, options, { onpick = null } = {}) {
+  // options: [value, label]; "" stands for "not set" (the key is removed and the default applies).
+  const f = ui.data.fields[key];
+  const now = f.value ?? "";
+  const sel = h("select", { class: "set-select", disabled: !ui.editable && !onpick },
+    options.map(([v, label]) => h("option", { value: String(v), selected: String(v) === String(now) }, label)));
+  sel.addEventListener("change", async () => {
+    const raw = sel.value;
+    const value = raw === "" ? null : f.kind === "int" ? Number(raw) : raw;
+    if (onpick) return onpick(value);
+    if (!await saveSetting(ui, { [key]: value })) sel.value = String(now);
+  });
+  return sel;
+}
+
+function setSegments(options, now, onpick, { disabled = false, label = "" } = {}) {
+  const box = h("div", { class: "set-seg", role: "group", "aria-label": label });
+  const paint = (v) => box.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === String(v))));
+  for (const [v, text] of options) {
+    box.append(h("button", { type: "button", "data-v": String(v), disabled, onclick: async () => {
+      if (await onpick(v) !== false) paint(v);
+    } }, text));
+  }
+  paint(now);
+  return box;
+}
+
+function setToggle(ui, key, after = null) {
+  const f = ui.data.fields[key];
+  const input = h("input", { type: "checkbox", role: "switch", class: "set-switch", disabled: !ui.editable });
+  input.checked = !!(f.value ?? f.default);
+  input.addEventListener("change", async () => {
+    if (!await saveSetting(ui, { [key]: input.checked })) input.checked = !input.checked;
+    else if (after) after();
+  });
+  return input;
+}
+
+function setText(ui, key, { list = false, placeholder = "" } = {}) {
+  const f = ui.data.fields[key];
+  const shown = list ? (f.value || []).join(", ") : (f.value || "");
+  const input = h("input", { type: "text", class: "set-input", value: shown, placeholder, maxlength: list ? 400 : 200, disabled: !ui.editable });
+  let last = shown;
+  const save = async () => {
+    if (input.value === last) return;
+    const value = list ? input.value.split(",").map(x => x.trim()).filter(Boolean) : input.value.trim();
+    if (await saveSetting(ui, { [key]: list ? (value.length ? value : null) : (value || null) })) last = input.value;
+  };
+  input.addEventListener("change", save);
+  input.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); input.blur(); } });
+  return input;
+}
+
+const SETTINGS_BODY = {
+  study: async (ui) => {
+    const f = ui.data.fields;
+    const minuteOpts = [...new Set([5, 10, 15, 20, 25, 30, 45, 60, f.minutes.value ?? f.minutes.default])].sort((a, b) => a - b);
+    const cur = f.curriculum;
+    const autoName = cur.active && cur.titles[cur.active] ? tr(cur.titles[cur.active]) : "";
+    const exams = { "b1-keg": "Ελληνομάθεια B1", a2ltr: t("set_exam_a2ltr"), undecided: t("set_exam_undecided") };
+    return h("div", { class: "set-body" },
+      setGroup("set_group_app",
+        setRow("ui_lang", setSegments([["tr", "Türkçe"], ["en", "English"]], state.lang, (v) => setLanguage(v), { label: t("set_ui_lang") })),
+        setRow("theme", setSegments(THEMES.map(x => [x, t(`set_theme_${x}`)]), currentTheme(), (v) => {
+          try { localStorage.setItem("gc-theme", v); } catch { /* this page only */ }
+          applyTheme(v);
+          mountShell(shell.active);
+        }, { label: t("set_theme") }))),
+      setGroup("set_group_study",
+        setRow("minutes", setSelect(ui, "minutes", minuteOpts.map(n => [n, t("set_minutes_n", { n })]))),
+        setRow("days_per_week", setSelect(ui, "days_per_week",
+          [["", t("set_days_all")], ...[1, 2, 3, 4, 5, 6, 7].map(n => [n, t(n === 1 ? "set_days_1" : "set_days_n", { n })])])),
+        setRow("curriculum", setSelect(ui, "curriculum", [
+          ["", autoName ? t("set_curriculum_auto", { name: autoName }) : t("set_auto")],
+          ...cur.options.filter(x => x !== "off").map(id => [id, cur.titles[id] ? tr(cur.titles[id]) : id]),
+          ["off", t("set_curriculum_off")]])),
+        setRow("target_exam", setSelect(ui, "target_exam", [["", t("set_unset")], ...f.target_exam.options.map(x => [x, exams[x] || x])])),
+        setRow("level", setSelect(ui, "level", [["", t("set_level_default")], ...f.level.options.map(x => [x, x])]))),
+      setGroup("set_group_you",
+        setRow("name", setText(ui, "name")),
+        setRow("goal", setText(ui, "goal", { placeholder: t("set_goal_placeholder") })),
+        setRow("interests", setText(ui, "interests", { list: true, placeholder: t("set_interests_placeholder") }))));
+  },
+
+  voice: async (ui) => {
+    // The voice's status counts every text the first time (seconds): the page does not wait for it.
+    const holder = h("div", {}, h("p", { class: "center-note" }, t("loading")));
+    const fill = async () => holder.replaceChildren(await voicePanel(fill));
+    fill();
+    return h("div", { class: "set-body" },
+      setGroup(null, setRow("edge_tts_ok", setToggle(ui, "edge_tts_ok", fill))),  // the edge card says whether it may be used
+      holder);
+  },
+
+  podcast: async (ui) => {
+    const f = ui.data.fields;
+    const st = ui.data.status;
+    return h("div", { class: "set-body" },
+      setGroup(null,
+        setRow("podcast.lang", setSelect(ui, "podcast.lang", [["", t("set_follow_app")], ["tr", "Türkçe"], ["en", "English"]])),
+        setRow("podcast.personal", setToggle(ui, "podcast.personal")),
+        setRow("podcast.elevenlabs_queue", setToggle(ui, "podcast.elevenlabs_queue")),
+        setRow("podcast.providers", orderControl(ui, "podcast.providers", f["podcast.providers"]))),
+      st && !st.ffmpeg ? h("p", { class: "set-note" }, t("set_ffmpeg_missing")) : null,
+      h("p", { class: "small" }, navLink("podcast", [t("set_to_podcasts"), icon("arrow")], null, "tile-link")));
+  },
+
+  chat: async (ui) => {
+    const found = ui.data.status?.agents || {};
+    const names = { claude: "Claude Code", codex: "Codex" };
+    const agentLabel = (a) => found[a] === false ? `${names[a]} · ${t("set_not_found")}` : names[a];
+    const models = { sonnet: t("set_model_sonnet"), opus: t("set_model_opus"), haiku: t("set_model_haiku") };
+    return h("div", { class: "set-body" },
+      setGroup(null,
+        setRow("chat.agent", setSelect(ui, "chat.agent", [["", t("set_auto_agent")], ...ui.data.fields["chat.agent"].options.map(a => [a, agentLabel(a)])])),
+        setRow("chat.model", setSelect(ui, "chat.model", ui.data.fields["chat.model"].options.map(m => [m, models[m] || m])))),
+      h("p", { class: "small muted" }, t("set_chat_note")));
+  },
+
+  computer: async (ui) => {
+    const st = ui.data.status;
+    const yes = (ok, good = "set_present", bad = "set_absent") => h("span", { class: `pill${ok ? " ok" : ""}` }, t(ok ? good : bad));
+    const keys = h("ul", { class: "set-facts" }, Object.entries(st.keys).map(([name, ok]) => h("li", {}, h("code", {}, name), yes(ok))));
+    const day = (code) => {
+      const i = ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"].indexOf(code || "SUN");
+      return new Date(2026, 10, 30 + i).toLocaleDateString(state.lang === "tr" ? "tr-TR" : "en-GB", { weekday: "long" });
+    };
+    const runs = st.schedule.length
+      ? h("ul", { class: "set-facts" }, st.schedule.map(r => h("li", {}, h("code", {}, r.skill),
+          h("span", {}, r.every === "day" ? t("set_run_day", { at: r.at }) : t("set_run_week", { day: day(r.day), at: r.at })))))
+      : h("p", { class: "small muted" }, t("set_schedule_none"));
+    const ts = st.tailscale;
+    const tsLine = !ts.installed ? t("set_ts_none") : ts.serving ? t("set_ts_serving")
+      : ts.ports.length ? t("set_ts_other", { ports: ts.ports.join(", ") }) : t("set_ts_off");
+    const fact = (ic, key, ...content) => h("article", { class: "set-fact" }, h("div", { class: "set-fact-icon" }, icon(ic)),
+      h("div", {}, h("h3", {}, t(`set_${key}`)), h("p", { class: "small muted" }, t(`set_${key}_help`)), ...content));
+    return h("div", { class: "set-body" },
+      h("p", { class: "lede" }, t("set_computer_lede")),
+      h("div", { class: "set-facts-grid" },
+        fact("key", "keys", keys),
+        fact("clock", "schedule", runs),
+        fact("phone", "tailscale", h("p", { class: ts.funnel ? "set-ts warn" : "set-ts" }, ts.funnel ? t("set_ts_funnel") : tsLine)),
+        fact("chat", "agents", h("ul", { class: "set-facts" }, Object.entries(st.agents).map(([a, ok]) =>
+          h("li", {}, h("span", {}, a === "claude" ? "Claude Code" : "Codex"), yes(ok, "set_found", "set_not_found"))))),
+        fact("headphones", "ffmpeg", h("ul", { class: "set-facts" }, h("li", {}, h("code", {}, "ffmpeg"), yes(st.ffmpeg, "set_found", "set_not_found"))))));
+  },
+};
+
+function orderControl(ui, key, f) {
+  // An ordered list of services (podcast.providers): unset, it follows the voice order.
+  const box = h("div", { class: "set-order" });
+  const label = (n) => f.labels[n] || n;
+  const paint = () => {
+    const field = ui.data.fields[key];
+    const own = Array.isArray(field.value) && field.value.length ? [...field.value] : null;
+    const save = async (next) => { if (await saveSetting(ui, { [key]: next })) paint(); };
+    if (!own) {
+      box.replaceChildren(
+        h("p", { class: "small" }, t("set_follows_voice", { list: field.follows.map(label).join(" → ") || "—" })),
+        ui.editable ? h("button", { class: "secondary small-btn", type: "button", onclick: () => save(field.follows.length ? field.follows : [field.options[0]]) }, t("set_own_order")) : null);
+      return;
+    }
+    const move = (i, d) => { const next = [...own]; [next[i], next[i + d]] = [next[i + d], next[i]]; save(next); };
+    box.replaceChildren(
+      h("ol", { class: "set-order-list" }, own.map((n, i) => h("li", {},
+        h("span", { class: "set-order-name" }, `${i + 1}. ${label(n)}`),
+        h("span", { class: "voice-tools" },
+          h("button", { class: "icon-btn", type: "button", "aria-label": t("voice_up"), title: t("voice_up"), disabled: !ui.editable || i === 0, onclick: () => move(i, -1) }, icon("up")),
+          h("button", { class: "icon-btn", type: "button", "aria-label": t("voice_down"), title: t("voice_down"), disabled: !ui.editable || i === own.length - 1, onclick: () => move(i, 1) }, icon("down")),
+          h("button", { class: "icon-btn", type: "button", "aria-label": t("voice_remove"), title: t("voice_remove"), disabled: !ui.editable || own.length === 1, onclick: () => save(own.filter(x => x !== n)) }, icon("close")))))),
+      h("div", { class: "set-order-add" },
+        field.options.filter(n => !own.includes(n)).map(n => h("button", { class: "pod-act", type: "button", disabled: !ui.editable, onclick: () => save([...own, n]) }, icon("plus"), label(n)))),
+      ui.editable ? h("button", { class: "link-button", type: "button", onclick: () => save(null) }, t("set_use_voice_order")) : null);
+  };
+  paint();
+  return box;
 }

@@ -37,6 +37,7 @@ CI runs the guard, the tests and `validate content/open` on Ubuntu and Windows f
   - Exam mode: `exams.py` (blueprints and pass rules), `readiness.py`, `mock.py` and `plan.py`.
   - Progression and the book: `curriculum.py` and `chapters.py`, with the open course in `curricula/`.
   - The Progress screen (`?progress`): `progress.py` reads the record for `GET /api/progress` (and the home's strip, `progress.strip`); its charts are drawn in `web/app.js` (`renderProgress`, the `pg*` functions) as inline SVG, styled in the last section of `web/style.css`.
+  - The Settings screen: `settings.py` (the profile keys the app may change, each checked; read-only facts such as which keys are present). The shell around every screen (sidebar, phone tab bar, the More sheet) is `appBar`/`mountShell` in `web/app.js`: a screen that calls `appBar()` gets it, a study session or a mock exam does not.
   - The chat beside the app: `chat.py` (which agent, the screen described from the catalog, one streamed turn with `claude -p` or `codex exec`, the reply's `<<oknos {...}>>` actions, conversations in `learner/chats/`) and `web/chat.js` (the panel, loaded by `app.js`, which gives it `chatContext` and the report form). `OKNOS_CHAT_CMD` (a JSON list) stands in for the agent in the tests.
 - `exams/`: the exam blueprints, facts about the two public exams with links to the official sources.
 - `web/`: plain HTML/CSS/JS with no build step, plus `i18n/` for the English and Turkish UI strings.

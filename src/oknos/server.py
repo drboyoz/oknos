@@ -15,6 +15,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
 from oknos import chat as chat_mod
+from oknos import settings as settings_mod
 from oknos import (coachfiles, curriculum, db, exams, films, health, lookup, mock, packs, paths, plan, podcast,
                    progress, readiness, scheduler, session, voice)
 from oknos.checking import CheckError, check
@@ -138,6 +139,10 @@ class VoiceSampleIn(BaseModel):
 
 class VoiceOrderIn(BaseModel):
     providers: list[str]
+
+
+class SettingsIn(BaseModel):
+    changes: dict[str, Any]
 
 
 class FlagIn(BaseModel):
@@ -346,6 +351,21 @@ def create_app() -> FastAPI:
             changes["minutes"] = body.minutes
         profile = write_profile(changes) if changes else read_profile()
         return {"ui_lang": profile.get("ui_lang"), "minutes": _minutes(profile)}
+
+    # ---------- the Settings screen (src/oknos/settings.py) ----------
+
+    @app.get("/api/settings")
+    def settings_get(request: Request):
+        return settings_mod.current(app.state.catalog, request.url.port)
+
+    @app.post("/api/settings")
+    def settings_set(body: SettingsIn, request: Request):
+        _not_in_demo()
+        try:
+            settings_mod.apply(body.changes, app.state.catalog)
+        except settings_mod.Invalid as e:
+            raise HTTPException(422, str(e))
+        return settings_mod.current(app.state.catalog, request.url.port)
 
     @app.post("/api/session")
     def new_session(body: SessionIn):

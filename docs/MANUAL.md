@@ -19,7 +19,7 @@ The first `start` downloads Python and the packages, which takes a minute or two
 
 ## 2. Your settings: `learner/profile.json`
 
-The app creates the `learner/` folder on its first start. The language switch and the session length are in the app itself. Everything else lives in this file (UTF-8 JSON). Keep any keys you find there that you do not know:
+The app creates the `learner/` folder on its first start. The keys below can also be changed on the app's Settings screen (`?settings`), which writes this file and applies the change at once. Everything lives in this file (UTF-8 JSON). Keep any keys you find there that you do not know:
 
 ```json
 {
@@ -41,7 +41,7 @@ The app creates the `learner/` folder on its first start. The language switch an
 | `target_exam` | `"a2ltr"` (A2 + history), `"b1-keg"` (Ελληνομάθεια B1) or `"undecided"` |
 | `level` | `A1`, `A2` or `B1`: daily sessions never serve an item above it (default A1); raise it as you progress |
 | `curriculum` | `"oknos-book"` (26 lessons, the default) or `"open-a1-b1"` (the shorter 12-chapter course) |
-| `voice.providers` | the order of the voice services that make your clips (also on the Voice screen) |
+| `voice.providers` | the order of the voice services that make your clips (also in Settings → Voice) |
 | `podcast.providers` | the same, for podcast episodes |
 | `edge_tts_ok` | `true` lets edge-tts, Microsoft's unofficial read-aloud service, voice the content (your own use only) |
 
