@@ -406,7 +406,9 @@ function go(name, arg = null, { replace = false } = {}) {
 function rerender() {
   // The same screen again (after a language change, say).
   const r = state.route || parseRoute();
-  return SCREENS[r.name](r.arg);
+  const shown = SCREENS[r.name](r.arg);
+  Promise.resolve(shown).finally(screenChanged);  // the chat sees the screen once it is drawn (also at start-up)
+  return shown;
 }
 
 window.addEventListener("popstate", () => {
@@ -972,8 +974,40 @@ function voiceWeek(w) {
 
 function screenChanged() {
   document.body.classList.toggle("in-mock", !!state.mock);
+  // A selection belongs to its screen and card: another screen or card drops it.
+  const where = `${state.route?.name}|${state.route?.arg}|${state.card?.data?.item_key || state.learning || ""}`;
+  if (where !== keptWhere) { keptWhere = where; keepSelection(null); }
   document.dispatchEvent(new Event("oknos:screen"));
 }
+
+// Text the learner selects on the page is what "this" means to the chat. Clicking into the chat's box would
+// clear the browser's selection, so it is kept (and still drawn as selected) until the learner selects
+// something else, clicks elsewhere on the page, or moves to another screen or card.
+let keptSelection = null;  // {text, range}
+let keptWhere = null;
+
+function keepSelection(kept) {
+  keptSelection = kept;
+  if (window.Highlight && CSS.highlights) {
+    if (kept) CSS.highlights.set("oknos-kept", new Highlight(kept.range));
+    else CSS.highlights.delete("oknos-kept");
+  }
+}
+
+document.addEventListener("selectionchange", () => {
+  const sel = window.getSelection?.();
+  const chat = document.querySelector(".chat-panel");
+  const text = String(sel || "").trim();
+  if (text && sel.rangeCount && !chat?.contains(sel.anchorNode)) {
+    keepSelection({ text: text.slice(0, 400), range: sel.getRangeAt(0).cloneRange() });
+    return;
+  }
+  if (text || !keptSelection) return;
+  // The selection went empty: keep it if the focus moved into the chat, drop it if the learner clicked the page.
+  const active = document.activeElement;
+  if (chat && (chat.contains(active) || chat.contains(sel?.anchorNode))) return;
+  keepSelection(null);
+});
 
 function visibleSection() {
   // The chapter section the learner is reading: the last one whose top is above 40% of the window.
@@ -1014,9 +1048,9 @@ function chatContext() {
     const root = state.inline ? state.cardRoot : app.querySelector("article.card");
     if (root) ctx.text = root.innerText.replace(/[ \t]*\n\s*/g, "\n").slice(0, 1500);
   }
-  const sel = String(window.getSelection?.() || "").trim();
-  if (sel && !document.querySelector(".chat-panel")?.contains(window.getSelection().anchorNode)) {
-    ctx.selection = sel.slice(0, 400);
+  const sel = keptSelection?.text;
+  if (sel) {
+    ctx.selection = sel;
     label.push(`“${sel.slice(0, 30)}${sel.length > 30 ? "…" : ""}”`);
   }
   if (!label.length) label.push(t("nav_home"));

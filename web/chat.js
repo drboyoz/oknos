@@ -129,6 +129,7 @@ export async function mountChat(O) {
     let list = asks;
     if (!list) {
       if (!info.available) list = [];
+      else if (c.selection) list = [t("chat_s_meaning"), t("chat_s_grammar")];
       else if (c.answer) list = c.answer.correct ? [t("chat_s_explain"), t("chat_s_similar")] : [t("chat_s_why"), t("chat_s_mine"), t("chat_s_similar")];
       else if (c.item_key) list = [t("chat_s_hint"), t("chat_s_meaning")];
       else if (c.line) list = [t("chat_s_line"), t("chat_s_grammar")];

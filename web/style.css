@@ -1592,3 +1592,5 @@ body[data-coach-new="1"] a[href="?coach"]::after, body[data-coach-busy="1"] a[hr
   box-shadow: 0 0 0 2px var(--surface); }
 body[data-coach-busy="1"] a[href="?coach"]::after { background: var(--accent); animation: co-pulse 1.4s ease-in-out infinite; }
 .co-card button:disabled, .co-sched button:disabled { opacity: .45; cursor: not-allowed; }
+/* The page text kept for the chat while the learner types (app.js keepSelection). */
+::highlight(oknos-kept) { background-color: var(--accent-soft); color: inherit; }
