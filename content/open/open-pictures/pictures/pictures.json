@@ -80,6 +80,118 @@
    "made": "image model via Codex, reviewed 2026-11-23"
   },
   {
+   "word": "μηδέν",
+   "file": "ch02-num-0.webp",
+   "item": "oknos-book/ch02-num-0",
+   "prompt": "Flat vector-style illustration of a single flat square tile with softly rounded corners, seen straight from the front (not a 3D cube, no sides visible), a white face inside a narrow light-blue (#e2ecf3) border band, with a thick dark-navy outline; the white face is completely empty: no dots, no marks, nothing at all. Nothing else around it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, seen straight from the front, perfectly flat. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "numbers"
+  },
+  {
+   "word": "ένα",
+   "file": "ch02-num-1.webp",
+   "item": "oknos-book/ch02-num-1",
+   "prompt": "Flat vector-style illustration of a single flat square tile with softly rounded corners, seen straight from the front (not a 3D cube, no sides visible), a white face inside a narrow light-blue (#e2ecf3) border band, with a thick dark-navy outline; on the face, exactly ONE round Aegean-blue (#1f5f8b) dot in the exact centre. Nothing else on the tile or around it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, seen straight from the front, perfectly flat. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "numbers"
+  },
+  {
+   "word": "δέκα",
+   "file": "ch02-num-10.webp",
+   "item": "oknos-book/ch02-num-10",
+   "prompt": "Flat vector-style illustration of a single upright counting rod, as used to teach numbers in school: one tall narrow column made of exactly TEN identical small flat squares stacked one on top of another, each square terracotta (#b0503a) with a thick dark-navy outline, seen straight from the front, no 3D sides. Exactly ten squares, no more, no less. Nothing else around it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, seen straight from the front, perfectly flat. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture. Make the rod ten times as tall as it is wide. Each coloured cell has equal width and height from top to bottom. Draw nine evenly spaced thin interior dividers so the ten square faces have identical proportions.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "numbers"
+  },
+  {
+   "word": "δύο",
+   "file": "ch02-num-2.webp",
+   "item": "oknos-book/ch02-num-2",
+   "prompt": "Flat vector-style illustration of a single flat square tile with softly rounded corners, seen straight from the front (not a 3D cube, no sides visible), a white face inside a narrow light-blue (#e2ecf3) border band, with a thick dark-navy outline; on the face, exactly TWO round Aegean-blue (#1f5f8b) dots, all exactly the same size, evenly spaced: one near the top-left corner and one near the bottom-right corner, as on a die. Nothing else on the tile or around it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, seen straight from the front, perfectly flat. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "numbers"
+  },
+  {
+   "word": "τρία",
+   "file": "ch02-num-3.webp",
+   "item": "oknos-book/ch02-num-3",
+   "prompt": "Flat vector-style illustration of a single flat square tile with softly rounded corners, seen straight from the front (not a 3D cube, no sides visible), a white face inside a narrow light-blue (#e2ecf3) border band, with a thick dark-navy outline; on the face, exactly THREE round Aegean-blue (#1f5f8b) dots, all exactly the same size, evenly spaced, in a diagonal line from the top-left corner through the centre to the bottom-right corner, as on a die. Nothing else on the tile or around it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, seen straight from the front, perfectly flat. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "numbers"
+  },
+  {
+   "word": "τέσσερα",
+   "file": "ch02-num-4.webp",
+   "item": "oknos-book/ch02-num-4",
+   "prompt": "Flat vector-style illustration of a single flat square tile with softly rounded corners, seen straight from the front (not a 3D cube, no sides visible), a white face inside a narrow light-blue (#e2ecf3) border band, with a thick dark-navy outline; on the face, exactly FOUR round Aegean-blue (#1f5f8b) dots, all exactly the same size, evenly spaced, one near each corner, the centre empty, as on a die. Nothing else on the tile or around it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, seen straight from the front, perfectly flat. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "numbers"
+  },
+  {
+   "word": "πέντε",
+   "file": "ch02-num-5.webp",
+   "item": "oknos-book/ch02-num-5",
+   "prompt": "Flat vector-style illustration of a single flat square tile with softly rounded corners, seen straight from the front (not a 3D cube, no sides visible), a white face inside a narrow light-blue (#e2ecf3) border band, with a thick dark-navy outline; on the face, exactly FIVE round Aegean-blue (#1f5f8b) dots, all exactly the same size, evenly spaced: one near each of the four corners and one in the centre, as on a die. Nothing else on the tile or around it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, seen straight from the front, perfectly flat. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "numbers"
+  },
+  {
+   "word": "έξι",
+   "file": "ch02-num-6.webp",
+   "item": "oknos-book/ch02-num-6",
+   "prompt": "Flat vector-style illustration of a single flat square tile with softly rounded corners, seen straight from the front (not a 3D cube, no sides visible), a white face inside a narrow light-blue (#e2ecf3) border band, with a thick dark-navy outline; on the face, exactly SIX round Aegean-blue (#1f5f8b) dots, all exactly the same size, evenly spaced, in two vertical columns of three (left column three, right column three), as on a die. Nothing else on the tile or around it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, seen straight from the front, perfectly flat. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "numbers"
+  },
+  {
+   "word": "εφτά",
+   "file": "ch02-num-7.webp",
+   "item": "oknos-book/ch02-num-7",
+   "prompt": "Flat vector-style illustration of a single flat square tile with softly rounded corners, seen straight from the front (not a 3D cube, no sides visible), a white face inside a narrow light-blue (#e2ecf3) border band, with a thick dark-navy outline; on the face, exactly SEVEN round Aegean-blue (#1f5f8b) dots, all exactly the same size, evenly spaced: two vertical columns of three (left and right) plus one single dot in the exact centre between them, as on a domino. Nothing else on the tile or around it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, seen straight from the front, perfectly flat. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "numbers"
+  },
+  {
+   "word": "επτά",
+   "file": "ch02-num-7.webp",
+   "item": "open-book/ch01-epta",
+   "prompt": "Flat vector-style illustration of a single flat square tile with softly rounded corners, seen straight from the front (not a 3D cube, no sides visible), a white face inside a narrow light-blue (#e2ecf3) border band, with a thick dark-navy outline; on the face, exactly SEVEN round Aegean-blue (#1f5f8b) dots, all exactly the same size, evenly spaced: two vertical columns of three (left and right) plus one single dot in the exact centre between them, as on a domino. Nothing else on the tile or around it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, seen straight from the front, perfectly flat. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture.",
+   "made": "the picture of εφτά (same number, another spelling), reviewed 2026-12-02",
+   "group": "numbers"
+  },
+  {
+   "word": "οχτώ",
+   "file": "ch02-num-8.webp",
+   "item": "oknos-book/ch02-num-8",
+   "prompt": "Flat vector-style illustration of a single flat square tile with softly rounded corners, seen straight from the front (not a 3D cube, no sides visible), a white face inside a narrow light-blue (#e2ecf3) border band, with a thick dark-navy outline; on the face, exactly EIGHT round Aegean-blue (#1f5f8b) dots, all exactly the same size, evenly spaced, arranged as a three-by-three grid with the centre position left empty (three on top, two in the middle row at left and right, three on the bottom), as on a domino. Nothing else on the tile or around it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, seen straight from the front, perfectly flat. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "numbers"
+  },
+  {
+   "word": "οκτώ",
+   "file": "ch02-num-8.webp",
+   "item": "open-book/ch01-okto",
+   "prompt": "Flat vector-style illustration of a single flat square tile with softly rounded corners, seen straight from the front (not a 3D cube, no sides visible), a white face inside a narrow light-blue (#e2ecf3) border band, with a thick dark-navy outline; on the face, exactly EIGHT round Aegean-blue (#1f5f8b) dots, all exactly the same size, evenly spaced, arranged as a three-by-three grid with the centre position left empty (three on top, two in the middle row at left and right, three on the bottom), as on a domino. Nothing else on the tile or around it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, seen straight from the front, perfectly flat. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture.",
+   "made": "the picture of οχτώ (same number, another spelling), reviewed 2026-12-02",
+   "group": "numbers"
+  },
+  {
+   "word": "εννιά",
+   "file": "ch02-num-9.webp",
+   "item": "oknos-book/ch02-num-9",
+   "prompt": "Flat vector-style illustration of a single flat square tile with softly rounded corners, seen straight from the front (not a 3D cube, no sides visible), a white face inside a narrow light-blue (#e2ecf3) border band, with a thick dark-navy outline; on the face, exactly NINE round Aegean-blue (#1f5f8b) dots, all exactly the same size, evenly spaced, in a neat three-by-three grid (three rows of three). Nothing else on the tile or around it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, seen straight from the front, perfectly flat. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "numbers"
+  },
+  {
+   "word": "εννέα",
+   "file": "ch02-num-9.webp",
+   "item": "open-book/ch01-ennea",
+   "prompt": "Flat vector-style illustration of a single flat square tile with softly rounded corners, seen straight from the front (not a 3D cube, no sides visible), a white face inside a narrow light-blue (#e2ecf3) border band, with a thick dark-navy outline; on the face, exactly NINE round Aegean-blue (#1f5f8b) dots, all exactly the same size, evenly spaced, in a neat three-by-three grid (three rows of three). Nothing else on the tile or around it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, seen straight from the front, perfectly flat. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture.",
+   "made": "the picture of εννιά (same number, another spelling), reviewed 2026-12-02",
+   "group": "numbers"
+  },
+  {
    "word": "το πάτωμα",
    "file": "ch02-patoma.webp",
    "item": "open-book/ch02-patoma",
@@ -155,6 +267,14 @@
    "item": "open-book/ch03-mousiki",
    "prompt": "Flat vector-style illustration of a Greek bouzouki with a few musical notes floating above it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app.",
    "made": "image model via Codex, reviewed 2026-11-22"
+  },
+  {
+   "word": "είκοσι",
+   "file": "ch03-num-20.webp",
+   "item": "oknos-book/ch03-num-20",
+   "prompt": "Flat vector-style illustration of exactly TWO identical upright counting rods standing side by side with a clear gap between them, as used to teach numbers in school: each rod is one tall narrow column made of exactly TEN small flat squares stacked one on top of another, terracotta (#b0503a) with a thick dark-navy outline, seen straight from the front, no 3D sides. Two rods, ten squares in each. Nothing else around them. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, seen straight from the front, perfectly flat. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "numbers"
   },
   {
    "word": "πίνω",

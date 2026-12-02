@@ -44,8 +44,11 @@ def take(requests_file: Path) -> int:
             with Image.open(folder / r["file"]) as im:
                 im.convert("RGB").resize((SIZE, SIZE), Image.LANCZOS).save(target, "WEBP", quality=82, method=6)
             added += 1
-        by_word[r["el"]] = {"word": r["el"], "file": name, "item": r["item"], "prompt": r.get("prompt"),
-                            "made": f"image model via Codex, reviewed {r.get('reviewed') or date.today().isoformat()}"}
+        entry = {"word": r["el"], "file": name, "item": r["item"], "prompt": r.get("prompt"),
+                 "made": f"image model via Codex, reviewed {r.get('reviewed') or date.today().isoformat()}"}
+        if r.get("group"):  # pictures that only make sense among each other ("numbers")
+            entry["group"] = r["group"]
+        by_word[r["el"]] = entry
     index["pictures"] = sorted(by_word.values(), key=lambda p: p["file"])
     index_file.write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return added

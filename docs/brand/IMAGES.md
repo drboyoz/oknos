@@ -32,6 +32,12 @@ Some words need a person: an action (τρώω, κολυμπάω, μαγειρε�
 - **Varied people** across the set: women and men, different ages and skin tones (warm browns and beiges, outlined like everything else).
 - The props of a job say what it is (a white coat and a stethoscope, a butcher's apron and a counter), never a name tag or a sign.
 
+## Numbers and colours (from 2026-12-02)
+
+- **Numbers** show a quantity, never a digit: 0–9 are one flat white tile seen straight from the front with that many Aegean-blue dots in the layout of a die or a domino (0 is the empty tile), and the tens are terracotta counting rods of ten squares (10 one rod, 20 two rods). The prompt asks for "seen straight from the front, perfectly flat" instead of the three-quarter view, and the review counts every dot and square.
+- **Colours** are one blob of paint in that colour. The blob's colour is the one exception to the palette; the outline and the background stay as always.
+- Both carry a `group` (`numbers`, `colours`) in `pictures.json`: "pick the picture" offers a number's tile among other numbers and a colour among other colours, since among apples and buses the only tile would give the answer away.
+
 ## Files
 
 - Square PNG at 1024×1024 from the model. The app uses a 512×512 WebP made from it once accepted.

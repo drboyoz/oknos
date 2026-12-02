@@ -40,6 +40,7 @@ from oknos.packs import (
     VocabItem,
     all_picture_urls,
     chapter_text,
+    picture_group,
     picture_url,
     WriteItem,
     servable,
@@ -202,7 +203,12 @@ def vocab_card(item_key: str, pack: Pack, item: VocabItem, lang: str, direction:
         card["learn"] = learn_part(item, lang, catalog)
         if picture:
             card["learn"]["picture"] = picture
-    others = [u for u in all_picture_urls() if u != picture] if picture else []
+    # a picture of a group (a number's dots) is picked among its group: among apples and buses, the dots alone
+    # would give the answer away; a group too small for four falls back to every picture
+    group = picture_group(picture)
+    others = [u for u in all_picture_urls(group) if u != picture] if picture else []
+    if group and len(others) < OPTIONS_PER_CARD - 1:
+        others = [u for u in all_picture_urls() if u != picture]
     if (picture and state is not None and len(others) >= OPTIONS_PER_CARD - 1
             and direction in ("el_meaning", "audio_meaning") and rng.random() < PICTURE_SHARE):
         # pick the picture: the Greek word, and four pictures to choose from
