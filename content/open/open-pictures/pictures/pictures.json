@@ -1081,11 +1081,35 @@
    "made": "the picture of ο υπάλληλος / η υπάλληλος (same thing, another word or form), reviewed 2026-11-23"
   },
   {
+   "word": "άσπρος / άσπρη / άσπρο",
+   "file": "ch13-aspros.webp",
+   "item": "oknos-book/ch13-aspros",
+   "prompt": "Flat vector-style illustration of a single wide, short horizontal brushstroke of thick paint, as if painted with one sweep of a broad brush, slightly ragged at both ends where the brush lifted, lying flat across the middle of the square; the whole stroke one flat colour: pure white (#ffffff). No brush, no drops, no curl or pointed tip, nothing else. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. The stroke fill is the exact hex colour specified in the subject, an exception to the palette. Render a single continuous solid silhouette with broad slightly bristled ends, enclosed by one even #1e2a32 outline. Only three perfectly uniform solid fills (stroke, outline, paper). No interior marks, highlights, shading, gradients or texture. Square 1024 × 1024.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "colours"
+  },
+  {
+   "word": "λευκό",
+   "file": "ch13-aspros.webp",
+   "item": "oknos-book/v-leyko-adj",
+   "prompt": "Flat vector-style illustration of a single wide, short horizontal brushstroke of thick paint, as if painted with one sweep of a broad brush, slightly ragged at both ends where the brush lifted, lying flat across the middle of the square; the whole stroke one flat colour: pure white (#ffffff). No brush, no drops, no curl or pointed tip, nothing else. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. The stroke fill is the exact hex colour specified in the subject, an exception to the palette. Render a single continuous solid silhouette with broad slightly bristled ends, enclosed by one even #1e2a32 outline. Only three perfectly uniform solid fills (stroke, outline, paper). No interior marks, highlights, shading, gradients or texture. Square 1024 × 1024.",
+   "made": "the picture of άσπρος / άσπρη / άσπρο (same colour, another word), reviewed 2026-12-02",
+   "group": "colours"
+  },
+  {
    "word": "το μαγαζί",
    "file": "ch13-magazi.webp",
    "item": "oknos-book/ch13-magazi",
    "prompt": "Flat vector-style illustration of a small shop front with an awning, a door and goods displayed in the window, no lettering. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024 image. Perfectly uniform solid fills only: no gradients, no shading, no highlights, no texture. Render as a clean SVG-style digital icon with exactly uniform colour within each shape and an edge-to-edge uniform paper-colour background. No grain, mottling, vignette, cast shadows, lighting or reflections. Use yellow only for naturally yellow things. Output exactly 1024 by 1024 pixels. Retry correction: replace every textured or shaded area with a completely flat, single solid colour. No lighting model. The large roof is a single solid #1f5f8b polygon; walls single solid #b0503a polygons; background single solid #f6f2ea. Door hardware uses navy or blue, never yellow. Simplify all details into crisp vector shapes.",
    "made": "image model via Codex, reviewed 2026-11-23"
+  },
+  {
+   "word": "μωβ",
+   "file": "ch13-mov.webp",
+   "item": "oknos-book/ch13-mov",
+   "prompt": "Flat vector-style illustration of a single wide, short horizontal brushstroke of thick paint, as if painted with one sweep of a broad brush, slightly ragged at both ends where the brush lifted, lying flat across the middle of the square; the whole stroke one flat colour: purple (#7d4ea3). No brush, no drops, no curl or pointed tip, nothing else. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. The stroke fill is the exact hex colour specified in the subject, an exception to the palette. Render a single continuous solid silhouette with broad slightly bristled ends, enclosed by one even #1e2a32 outline. Only three perfectly uniform solid fills (stroke, outline, paper). No interior marks, highlights, shading, gradients or texture. Square 1024 × 1024.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "colours"
   },
   {
    "word": "η πωλήτρια",
@@ -1324,6 +1348,13 @@
    "item": "oknos-book/ch21-stomachi",
    "prompt": "Flat vector-style illustration of a simple icon-like drawing of a human stomach organ, soft terracotta pink. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024 by 1024 pixels. Perfectly uniform solid fills, no gradients, no shading, no highlights, no texture, no cast shadows. Strict flat icon construction as though rendered from SVG paths: every bounded region is exactly one constant RGB colour, completely smooth and uniform, including the paper background. Absolutely no mottling, grain, lighting, gradients or tonal variations. No flags, no decorative additions beyond the specified subject. Correction: flat light-terracotta #f5e2da stomach silhouette only with no yellow tube interiors, no light spots, no shading and absolutely no paper grain. The organ is a clean simplified anatomical pictogram, not a realistic organ.",
    "made": "image model via Codex, reviewed 2026-11-23"
+  },
+  {
+   "word": "βήχω",
+   "file": "ch21-vicho.webp",
+   "item": "oknos-book/ch21-vicho",
+   "prompt": "Flat vector-style illustration of a person coughing into the crook of their elbow, eyes shut. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024. Perfectly uniform solid fills from edge to edge within each shape and across the paper background. No gradients, shading, highlights or texture.",
+   "made": "image model via Codex, reviewed 2026-12-02"
   },
   {
    "word": "τα Χριστούγεννα",
@@ -2919,6 +2950,14 @@
    "made": "image model via Codex, reviewed 2026-11-23"
   },
   {
+   "word": "γκρι",
+   "file": "v-gkri-adj.webp",
+   "item": "oknos-book/v-gkri-adj",
+   "prompt": "Flat vector-style illustration of a single wide, short horizontal brushstroke of thick paint, as if painted with one sweep of a broad brush, slightly ragged at both ends where the brush lifted, lying flat across the middle of the square; the whole stroke one flat colour: mid grey (#9b9b9b). No brush, no drops, no curl or pointed tip, nothing else. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. The stroke fill is the exact hex colour specified in the subject, an exception to the palette. Render a single continuous solid silhouette with broad slightly bristled ends, enclosed by one even #1e2a32 outline. Only three perfectly uniform solid fills (stroke, outline, paper). No interior marks, highlights, shading, gradients or texture. Square 1024 × 1024.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "colours"
+  },
+  {
    "word": "το γόνατο",
    "file": "v-gonato.webp",
    "item": "oknos-book/v-gonato",
@@ -3165,6 +3204,22 @@
    "file": "v-kadro.webp",
    "prompt": "Flat vector-style illustration of an empty wooden picture frame hanging on a plain wall from a nail. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024x1024 PNG. Perfectly uniform solid fills: each bounded colour area is a single unvarying colour; no gradients, shading, highlights, texture, grain, shadows, lighting effects or vignette. Plain solid #f6f2ea background. Use yellow only for things that are naturally yellow. Solid terracotta wood frame with no wood grain or shading. Empty inner opening shows exactly the same plain paper background as outside. Simple nail and short hanging cord, no picture inside. Correction: Remove all uneven terracotta colouring, shadow, bevel shading and paper grain. Frame is four simple mitered solid terracotta bars with an even navy outline. One uniform opaque fill for every region. Empty centre and entire background share exactly the same solid paper colour.",
    "made": "image model via Codex, reviewed 2026-11-23"
+  },
+  {
+   "word": "καφέ",
+   "file": "v-kafe-adj.webp",
+   "item": "oknos-book/v-kafe-adj",
+   "prompt": "Flat vector-style illustration of a single wide, short horizontal brushstroke of thick paint, as if painted with one sweep of a broad brush, slightly ragged at both ends where the brush lifted, lying flat across the middle of the square; the whole stroke one flat colour: brown (#7a4a2b). No brush, no drops, no curl or pointed tip, nothing else. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. The stroke fill is the exact hex colour specified in the subject, an exception to the palette. Render a single continuous solid silhouette with broad slightly bristled ends, enclosed by one even #1e2a32 outline. Only three perfectly uniform solid fills (stroke, outline, paper). No interior marks, highlights, shading, gradients or texture. Square 1024 × 1024.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "colours"
+  },
+  {
+   "word": "καστανός",
+   "file": "v-kafe-adj.webp",
+   "item": "oknos-book/w-kastanos",
+   "prompt": "Flat vector-style illustration of a single wide, short horizontal brushstroke of thick paint, as if painted with one sweep of a broad brush, slightly ragged at both ends where the brush lifted, lying flat across the middle of the square; the whole stroke one flat colour: brown (#7a4a2b). No brush, no drops, no curl or pointed tip, nothing else. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. The stroke fill is the exact hex colour specified in the subject, an exception to the palette. Render a single continuous solid silhouette with broad slightly bristled ends, enclosed by one even #1e2a32 outline. Only three perfectly uniform solid fills (stroke, outline, paper). No interior marks, highlights, shading, gradients or texture. Square 1024 × 1024.",
+   "made": "the picture of καφέ (same colour, the word for hair and eyes), reviewed 2026-12-02",
+   "group": "colours"
   },
   {
    "word": "ο καφές",
@@ -3588,6 +3643,14 @@
    "made": "image model via Codex, reviewed 2026-11-22"
   },
   {
+   "word": "κίτρινο",
+   "file": "v-kitrino-adj.webp",
+   "item": "oknos-book/v-kitrino-adj",
+   "prompt": "Flat vector-style illustration of a single wide, short horizontal brushstroke of thick paint, as if painted with one sweep of a broad brush, slightly ragged at both ends where the brush lifted, lying flat across the middle of the square; the whole stroke one flat colour: pure bright yellow (#f3c623). No brush, no drops, no curl or pointed tip, nothing else. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. The stroke fill is the exact hex colour specified in the subject, an exception to the palette. Render a single continuous solid silhouette with broad slightly bristled ends, enclosed by one even #1e2a32 outline. Only three perfectly uniform solid fills (stroke, outline, paper). No interior marks, highlights, shading, gradients or texture. Square 1024 × 1024.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "colours"
+  },
+  {
    "word": "κλογκ",
    "file": "v-klogk.webp",
    "prompt": "Flat vector-style illustration of a pair of wooden clogs. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024x1024 image. Perfectly uniform solid fills; no gradients, no shading, no highlights, no texture. Strict flat print artwork: each enclosed region is exactly one unchanging solid palette colour. Paper background is one solid #f6f2ea colour. No lighting effects, grain, mottling, shadows or dimensional rendering. Plain undecorated wooden clogs, no painted floral motifs. Wood is represented by one flat warm-yellow fill and a few navy contour lines, without wood grain, highlights or tonal changes.",
@@ -3624,6 +3687,14 @@
    "file": "v-koiti-potamoy.webp",
    "prompt": "Flat vector-style illustration of a dry riverbed with smooth stones and a thin trickle of water. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024x1024 image. Perfectly uniform solid fills; no gradients, no shading, no highlights, no texture. Strict flat print artwork: each enclosed region is exactly one unchanging solid palette colour. Paper background is one solid #f6f2ea colour. No lighting effects, grain, mottling, shadows or dimensional rendering. Isolated cropped patch of riverbed only, a few smooth stones and a very narrow water trickle, no trees, no mountains, no distant landscape. Pure flat digital pictogram, SVG-like solid colour shapes without any surface variation.",
    "made": "image model via Codex, reviewed 2026-11-24"
+  },
+  {
+   "word": "κόκκινο",
+   "file": "v-kokkino-adj.webp",
+   "item": "oknos-book/v-kokkino-adj",
+   "prompt": "Flat vector-style illustration of a single wide, short horizontal brushstroke of thick paint, as if painted with one sweep of a broad brush, slightly ragged at both ends where the brush lifted, lying flat across the middle of the square; the whole stroke one flat colour: pure bright red (#d7332a). No brush, no drops, no curl or pointed tip, nothing else. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. The stroke fill is the exact hex colour specified in the subject, an exception to the palette. Render a single continuous solid silhouette with broad slightly bristled ends, enclosed by one even #1e2a32 outline. Only three perfectly uniform solid fills (stroke, outline, paper). No interior marks, highlights, shading, gradients or texture. Square 1024 × 1024.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "colours"
   },
   {
    "word": "κολάρο -πομπός",
@@ -4071,6 +4142,14 @@
    "made": "image model via Codex, reviewed 2026-11-24"
   },
   {
+   "word": "μαύρο",
+   "file": "v-mayro-adj.webp",
+   "item": "oknos-book/v-mayro-adj",
+   "prompt": "Flat vector-style illustration of a single wide, short horizontal brushstroke of thick paint, as if painted with one sweep of a broad brush, slightly ragged at both ends where the brush lifted, lying flat across the middle of the square; the whole stroke one flat colour: pure black (#151515). No brush, no drops, no curl or pointed tip, nothing else. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. The stroke fill is the exact hex colour specified in the subject, an exception to the palette. Render a single continuous solid silhouette with broad slightly bristled ends, enclosed by one even #1e2a32 outline. Only three perfectly uniform solid fills (stroke, outline, paper). No interior marks, highlights, shading, gradients or texture. Square 1024 × 1024.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "colours"
+  },
+  {
    "word": "το μελάνι",
    "file": "v-melani.webp",
    "prompt": "Flat vector-style illustration of a small glass inkwell with a feather quill pen beside it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Use strictly uniform solid colour fills: no gradients, no shading, no lighting effects, no texture.",
@@ -4377,6 +4456,14 @@
    "item": "oknos-book/v-mpeizmpol",
    "prompt": "Flat vector-style illustration of a wooden baseball bat, a white baseball and a leather baseball glove. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024 PNG. Perfectly uniform solid fills: no gradients, shading, highlights or texture. Strict flat screen-print appearance: every region is exactly one solid hex colour, including the background and all objects; no lighting, no shadows, no glow, no edge highlights, no grain, no vignette. This is a flat digital pictogram. Render the paper background as an exactly constant #f6f2ea without any simulated paper material. Treat all listed colours as solid vector fills with no tonal variation inside each shape. Do not inherit any gradients or texture from earlier images. Retry correction: absolutely solid colour blocks, no lighter edges on the bat or glove, no colour changes within any filled region, perfectly plain background.",
    "made": "image model via Codex, reviewed 2026-11-23"
+  },
+  {
+   "word": "μπλε",
+   "file": "v-mple-adj.webp",
+   "item": "oknos-book/v-mple-adj",
+   "prompt": "Flat vector-style illustration of a single wide, short horizontal brushstroke of thick paint, as if painted with one sweep of a broad brush, slightly ragged at both ends where the brush lifted, lying flat across the middle of the square; the whole stroke one flat colour: pure blue (#1f5f8b). No brush, no drops, no curl or pointed tip, nothing else. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. The stroke fill is the exact hex colour specified in the subject, an exception to the palette. Render a single continuous solid silhouette with broad slightly bristled ends, enclosed by one even #1e2a32 outline. Only three perfectly uniform solid fills (stroke, outline, paper). No interior marks, highlights, shading, gradients or texture. Square 1024 × 1024.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "colours"
   },
   {
    "word": "η μπλούζα",
@@ -5304,6 +5391,14 @@
    "made": "image model via Codex, reviewed 2026-11-22"
   },
   {
+   "word": "πράσινο",
+   "file": "v-prasino-adj.webp",
+   "item": "oknos-book/v-prasino-adj",
+   "prompt": "Flat vector-style illustration of a single wide, short horizontal brushstroke of thick paint, as if painted with one sweep of a broad brush, slightly ragged at both ends where the brush lifted, lying flat across the middle of the square; the whole stroke one flat colour: pure fresh green (#3c9a43). No brush, no drops, no curl or pointed tip, nothing else. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. The stroke fill is the exact hex colour specified in the subject, an exception to the palette. Render a single continuous solid silhouette with broad slightly bristled ends, enclosed by one even #1e2a32 outline. Only three perfectly uniform solid fills (stroke, outline, paper). No interior marks, highlights, shading, gradients or texture. Square 1024 × 1024.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "colours"
+  },
+  {
    "word": "ο προφυλακτήρας",
    "file": "v-profylaktiras.webp",
    "prompt": "Flat vector-style illustration of the front of a car with its bumper. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024 PNG. Every region is a perfectly uniform solid fill, including the plain #f6f2ea background. Absolutely no gradients, shading, highlights, texture, grain, lighting, cast shadows, 3D effects or tonal variation. Crisp flat 2D shapes only; generous blank margins. A close view of a simple blue car's front lower body. The broad projecting front bumper is clearly distinguished by a terracotta solid fill and thick outline. Plain white headlights, empty grille, absolutely no registration plate, badge, letters or numbers. No road, people or tools. No yellow. Retry correction: crop the depicted subject to the car FRONT rather than the whole car: broad terracotta bumper across the bottom, blue bonnet and plain headlights above, ink tyres partially visible. Keep all of it inside the central 70% of canvas. Uniform exact solid fills only, no grain or colour variation, no side-view emphasis.",
@@ -5553,6 +5648,14 @@
    "item": "oknos-book/v-roycha",
    "prompt": "Flat vector-style illustration of a clothes rail with a shirt, a dress, a jacket and trousers hanging on hangers. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024 PNG. Perfectly uniform solid fills only. No gradients, shading, highlights, texture, paper grain or lighting effects. Each shape has exactly one solid colour. All outlines are matte, uniform #1e2a32. Background is an absolutely solid #f6f2ea, not textured paper. Clean vector-export appearance. Include only the requested subject and necessary props. Corrective pass: use a solid dark-ink metal clothes rail instead of a yellow rail. No yellow anywhere. Each of the four garments must have perfectly uniform solid fills with no shading or texture. Keep the rail fully within the central 70% of the square.",
    "made": "image model via Codex, reviewed 2026-11-23"
+  },
+  {
+   "word": "ροζ",
+   "file": "v-roz-adj.webp",
+   "item": "oknos-book/v-roz-adj",
+   "prompt": "Flat vector-style illustration of a single wide, short horizontal brushstroke of thick paint, as if painted with one sweep of a broad brush, slightly ragged at both ends where the brush lifted, lying flat across the middle of the square; the whole stroke one flat colour: pink (#f29ab5). No brush, no drops, no curl or pointed tip, nothing else. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. The stroke fill is the exact hex colour specified in the subject, an exception to the palette. Render a single continuous solid silhouette with broad slightly bristled ends, enclosed by one even #1e2a32 outline. Only three perfectly uniform solid fills (stroke, outline, paper). No interior marks, highlights, shading, gradients or texture. Square 1024 × 1024.",
+   "made": "image model via Codex, reviewed 2026-12-02",
+   "group": "colours"
   },
   {
    "word": "η ρύπανση",
@@ -7090,6 +7193,13 @@
    "made": "image model via Codex, reviewed 2026-12-02"
   },
   {
+   "word": "τα χρήματα",
+   "file": "w-chrimata.webp",
+   "item": "oknos-book/w-chrimata",
+   "prompt": "Flat vector-style illustration of a small pile of money: a few folded banknotes in green and blue with plain wavy patterns and no numbers or writing, and several round coins. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024. Perfectly uniform solid fills from edge to edge within each shape and across the paper background. No gradients, shading, highlights or texture. Show thin rectangular paper bills loosely fanned, the corner of the top bill folded over. Give each bill an inset rectangular border and a narrow wavy guilloche band, so the banknotes are readily recognizable. Put three small gold and copper coins partly overlapping at their lower edge. Use a single solid swatch per shape and generous paper margins on all sides.",
+   "made": "image model via Codex, reviewed 2026-12-02"
+  },
+  {
    "word": "το δάχτυλο",
    "file": "w-dachtylo.webp",
    "item": "oknos-book/w-dachtylo",
@@ -7146,6 +7256,13 @@
    "made": "image model via Codex, reviewed 2026-12-02"
   },
   {
+   "word": "η γεωγραφία",
+   "file": "w-geografia.webp",
+   "item": "oknos-book/w-geografia",
+   "prompt": "Flat vector-style illustration of a desk globe on a curved stand, blue oceans and olive-green continents, no lines of writing. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024. Perfectly uniform solid fills from edge to edge within each shape and across the paper background. No gradients, shading, highlights or texture. Scale the entire desk globe including its pedestal to 70 percent of the square's height, with a full 15 percent of empty paper above and below it. Use a simple terracotta stand. Use completely even solid colour across land, sea, stand and paper, like an exported SVG.",
+   "made": "image model via Codex, reviewed 2026-12-02"
+  },
+  {
    "word": "ο γλύπτης",
    "file": "w-glyptis.webp",
    "item": "oknos-book/w-glyptis",
@@ -7178,6 +7295,13 @@
    "file": "w-kamilopardali.webp",
    "item": "oknos-book/w-kamilopardali",
    "prompt": "Flat vector-style illustration of a giraffe standing in side view, very long neck, warm yellow coat with terracotta patches, small horns. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024?1024 canvas, leave 15% empty paper around the subject on every side. Use perfectly uniform solid fills throughout, including the paper background. Each shape has one solid swatch of colour from edge to edge, like a vector path. No gradients, shading, highlights, cast shadow or texture. Show the whole giraffe in profile, framed comfortably from horns to feet. Use ink-navy for the tail tuft, hooves and single solid eye.",
+   "made": "image model via Codex, reviewed 2026-12-02"
+  },
+  {
+   "word": "ο κινηματογράφος",
+   "file": "w-kinimatografos.webp",
+   "item": "oknos-book/w-kinimatografos",
+   "prompt": "Flat vector-style illustration of a cinema hall: rows of red seats facing a large blank white screen, dark-navy walls and curtains at both sides, nobody there. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024. Perfectly uniform solid fills from edge to edge within each shape and across the paper background. No gradients, shading, highlights or texture. The entire wall behind the blank white screen and both side walls are solid ink dark navy #1e2a32. Use terracotta red for seats and curtains. Make every fill one unvarying solid swatch, like an exported SVG, including the paper margin around the hall.",
    "made": "image model via Codex, reviewed 2026-12-02"
   },
   {
