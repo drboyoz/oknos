@@ -701,7 +701,9 @@ export async function mountChat(O) {
           O.openAction?.("tutor-save", thread, { from: "chat" });
         } }, t("voice_save")),
         h("p", { class: "muted small" }, t("voice_save_note"))) : null,
-      usage ? h("p", { class: "muted small" }, usage) : null));
+      usage ? h("p", { class: "muted small" }, usage) : null,
+      out.week && out.week.sessions ? h("p", { class: "muted small" },
+        t("voice_week", { n: out.week.sessions, min: out.week.minutes, usd: out.week.usd })) : null));
     scrollDown();
   }
 

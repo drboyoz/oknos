@@ -30,6 +30,7 @@ import subprocess
 import threading
 import time
 from collections.abc import Iterator
+from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import chat, db, paths, scheduling
@@ -42,7 +43,8 @@ VOICES = ("marin", "cedar", "alloy", "ash", "ballad", "coral", "echo", "sage", "
 DEFAULT_VOICE = "marin"
 REPLY_TIMEOUT_S = 30
 SAMPLE_RATE = 24000         # what the browser sends: mono PCM16
-MAX_MINUTES = 30            # a session ends by itself after this long
+MAX_MINUTES = 30
+USD_PER_MINUTE = 0.05       # OpenAI: "Voice … uses your existing Codex usage budget at $0.05 per minute"            # a session ends by itself after this long
 
 _lock = threading.Lock()
 _session: "Session | None" = None
@@ -239,6 +241,8 @@ class Session:
             self.thread.setdefault("voice", {})["usage_after"] = after
             self.thread["voice"]["minutes"] = round((time.monotonic() - self.started) / 60, 1)
             self.save()
+            if self.thread["voice"].get("started"):  # a start that failed costs nothing to count
+                _log(self.thread)
         if not self.thread["messages"]:  # a session that never got a word in leaves no empty chat behind
             chat.delete(self.thread["id"])
         try:
@@ -255,6 +259,51 @@ def _voices(s: "Session") -> set[str]:
     except VoiceError:
         return set(VOICES)
     return set(v.get("v2") or VOICES)
+
+
+# ---------- what voice costs: a line per session, summed by week ----------
+# Codex gives no figure for a realtime session (`account/usage/read` has no thread usage for it) and its meter
+# moves in whole percents, so Oknos keeps its own count: the minutes, and the meter before and after.
+
+def usage_log() -> Path:
+    return paths.learner_dir() / "voice-chat" / "usage.jsonl"
+
+
+def _log(thread: dict) -> None:
+    v = thread.get("voice") or {}
+    row = {"date": db.now(), "thread": thread["id"], "minutes": v.get("minutes") or 0,
+           "lines": len(thread.get("messages") or []), "before": v.get("usage_before"), "after": v.get("usage_after")}
+    try:
+        usage_log().parent.mkdir(parents=True, exist_ok=True)
+        with usage_log().open("a", encoding="utf-8") as f:
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+    except OSError:
+        pass  # the count is a help, never a reason for the chat to fail
+
+
+def usage_summary(days: int = 7, now: datetime | None = None) -> dict:
+    """The last `days` of voice chat: sessions, minutes, the estimate at OpenAI's price, and Codex's meter as
+    the last session left it."""
+    now = now or datetime.now().astimezone()
+    since = now - timedelta(days=days)
+    sessions, minutes, last = 0, 0.0, None
+    try:
+        lines = usage_log().read_text(encoding="utf-8").splitlines()
+    except OSError:
+        lines = []
+    for line in lines:
+        try:
+            row = json.loads(line)
+            when = datetime.fromisoformat(row["date"])
+        except (ValueError, KeyError, TypeError):
+            continue
+        if when < since:
+            continue
+        sessions += 1
+        minutes += float(row.get("minutes") or 0)
+        last = row.get("after") or last
+    return {"days": days, "sessions": sessions, "minutes": round(minutes, 1),
+            "usd": round(minutes * USD_PER_MINUTE, 2), "meter": last}
 
 
 def _role(role) -> str:
@@ -394,4 +443,4 @@ def stop() -> dict | None:
     s.stop()
     v = s.thread.get("voice") or {}
     return {"thread": s.thread["id"], "lines": len(s.thread["messages"]), "minutes": v.get("minutes"),
-            "usage_before": v.get("usage_before"), "usage_after": v.get("usage_after")}
+            "usage_before": v.get("usage_before"), "usage_after": v.get("usage_after"), "week": usage_summary()}

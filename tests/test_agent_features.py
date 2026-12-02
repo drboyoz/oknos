@@ -330,7 +330,7 @@ def test_the_runs_agent_follows_the_learners_choice(learner, monkeypatch):
     (learner / "profile.json").write_text(json.dumps({"chat": {"agent": "claude"}, "runs": {"agent": "claude"}}), encoding="utf-8")
     assert scheduling.runs_agent() == "claude"
     (learner / "profile.json").write_text(json.dumps({"chat": {"agent": "claude"}}), encoding="utf-8")
-    assert scheduling.runs_agent() == "codex"  # no choice: Codex when it is installed, whatever the chat uses
+    assert scheduling.runs_agent() == "claude"  # no choice: Claude Code, whatever the chat uses
     (learner / "profile.json").write_text(json.dumps({"runs": {"agent": "codex"}}), encoding="utf-8")
     monkeypatch.setattr(scheduling, "find_agent", lambda agent: "claude.exe" if agent == "claude" else None)
     assert scheduling.runs_agent() == "claude"  # the chosen one is not installed: the next found

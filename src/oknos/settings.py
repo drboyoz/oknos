@@ -211,4 +211,5 @@ def status(port: int | None) -> dict:
         "tailscale": {"installed": ts["installed"], "serving": port in ts["serve_ports"] if port else bool(ts["serve_ports"]),
                       "ports": ts["serve_ports"], "funnel": ts["funnel"]},
         "ffmpeg": shutil.which("ffmpeg") is not None,
+        "voice_week": voicechat.usage_summary(),  # the voice chat's last 7 days, to weigh against the Codex budget
     }

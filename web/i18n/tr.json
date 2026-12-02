@@ -988,12 +988,15 @@
   "set_group_runs": "Koç çalıştırmaları",
   "set_group_voice": "Sesli sohbet",
   "set_runs_agent": "Çalıştırmalardaki ajan",
-  "set_runs_agent_help": "Koç ekranındaki ve zamanlanmış işleri (değerlendirme, yarının hazırlığı, tekrar kartları) kimin yaptığı. Codex seçilirse bu uzun işler Claude planından değil Codex planından düşer. Otomatik: Codex varsa o, yoksa Claude Code.",
-  "set_auto_runs": "Otomatik: önce Codex",
+  "set_runs_agent_help": "Koç ekranındaki ve zamanlanmış işleri (değerlendirme, yarının hazırlığı, tekrar kartları) kimin yaptığı. Codex seçilirse bu uzun işler Claude planından değil Codex planından düşer. Otomatik: Claude Code, o yoksa Codex.",
+  "set_auto_runs": "Otomatik: önce Claude Code",
   "set_voice_chat_enabled": "Sesli sohbet (deneysel)",
   "set_voice_chat_enabled_help": "Sohbet panelindeki mikrofon düğmesi: Codex'in gerçek zamanlı sesiyle Yunanca konuşma. Sesin OpenAI'a gider; kayıt saklanmaz; Codex bütçesinden düşer. Deneysel.",
   "set_voice_chat_voice": "Öğretmenin sesi",
   "set_voice_chat_voice_help": "OpenAI'ın sesleri. Yeni seçim bir sonraki sesli sohbette geçerli olur.",
   "set_voice_needs_codex": "Sesli sohbet için Codex gerekir; bu bilgisayarda bulunamadı.",
-  "voicechat_title": "Sesli sohbet: Yunanca öğretmenle konuş. Önce sen selam ver (Γεια σου!); bitirince “Bitir”e dokun."
+  "voicechat_title": "Sesli sohbet: Yunanca öğretmenle konuş. Önce sen selam ver (Γεια σου!); bitirince “Bitir”e dokun.",
+  "voice_week": "Son 7 gün: {n} sesli sohbet, {min} dk · OpenAI'ın fiyatıyla Codex bütçesinden ≈ {usd} $",
+  "voice_week_none": "Son 7 günde sesli sohbet yok.",
+  "voice_week_meter": "Codex sayacı son sohbetten sonra: 5 saatlik pencere %{a}, hafta %{b}."
 }

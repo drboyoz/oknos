@@ -174,3 +174,22 @@ def test_a_session_codex_refuses_fails_at_once_with_its_reason(fake_codex):
         voicechat.start("LIMIT-REACHED", profile=profile, lesson=None, lang="en")
     assert e.value.code == "limit" and time.monotonic() - began < 10
     assert not voicechat.status(profile)["active"]
+
+
+def test_each_session_is_counted_for_the_week(fake_codex):
+    from datetime import datetime, timedelta
+    profile = {"voice_chat": {"enabled": True}}
+    assert voicechat.usage_summary()["sessions"] == 0
+    out = voicechat.start("screen", profile=profile, lesson=None, lang="en")
+    _wait_lines(out["thread"], 2)
+    done = voicechat.stop()
+    week = done["week"]
+    assert week["sessions"] == 1 and week["meter"]["five_hours"] == 12
+    assert week["usd"] == round(week["minutes"] * voicechat.USD_PER_MINUTE, 2)
+    # an old session is left out of the week; a start that failed is never counted
+    with voicechat.usage_log().open("a", encoding="utf-8") as f:
+        f.write(json.dumps({"date": (datetime.now().astimezone() - timedelta(days=9)).isoformat(), "minutes": 20}) + "\n")
+    with pytest.raises(voicechat.VoiceError):
+        voicechat.start("LIMIT-REACHED", profile=profile, lesson=None, lang="en")
+    assert voicechat.usage_summary()["sessions"] == 1
+    assert voicechat.usage_summary(days=30)["minutes"] >= 20

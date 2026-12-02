@@ -124,12 +124,13 @@ def _profile() -> dict:
 
 def runs_agent(explicit: str | None = None, profile: dict | None = None) -> str | None:
     """The agent a run uses: the one asked for, else the learner's choice for runs (Settings → Agents,
-    `runs.agent`), else Codex when it is installed (its runs are narrowed to the learner folder and spend the
-    ChatGPT plan, not Claude's; the maintainer's choice of 2026-12-02), else Claude Code."""
+    `runs.agent`), else Claude Code, else Codex. Claude Code stays the default because Codex's quota is not
+    always there (the maintainer, 2026-12-02); a learner who wants the ChatGPT plan to carry the long runs
+    chooses Codex."""
     if explicit:
         return explicit
     profile = _profile() if profile is None else profile
-    order = [(profile.get("runs") or {}).get("agent"), "codex", "claude"]
+    order = [(profile.get("runs") or {}).get("agent"), "claude", "codex"]
     for agent in order:
         if agent in ("claude", "codex") and find_agent(agent):
             return agent

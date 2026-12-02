@@ -988,12 +988,15 @@
   "set_group_runs": "Coach runs",
   "set_group_voice": "Voice chat",
   "set_runs_agent": "The agent for runs",
-  "set_runs_agent_help": "Who does the Coach screen's and the scheduled work (marking, tomorrow's prep, review cards). With Codex, these long jobs come out of the Codex plan instead of the Claude plan. Automatic: Codex if it is installed, else Claude Code.",
-  "set_auto_runs": "Automatic: Codex first",
+  "set_runs_agent_help": "Who does the Coach screen's and the scheduled work (marking, tomorrow's prep, review cards). With Codex, these long jobs come out of the Codex plan instead of the Claude plan. Automatic: Claude Code, else Codex.",
+  "set_auto_runs": "Automatic: Claude Code first",
   "set_voice_chat_enabled": "Voice chat (experimental)",
   "set_voice_chat_enabled_help": "The mic button in the chat panel: speak Greek with Codex's realtime voice. Your voice goes to OpenAI; no recording is kept; it uses the Codex budget. Experimental.",
   "set_voice_chat_voice": "The tutor's voice",
   "set_voice_chat_voice_help": "OpenAI's voices. A new choice applies from the next voice chat.",
   "set_voice_needs_codex": "The voice chat needs Codex, which was not found on this computer.",
-  "voicechat_title": "Voice chat: talk with a Greek tutor. You start: say hello (Γεια σου!); when you're done, tap “End”."
+  "voicechat_title": "Voice chat: talk with a Greek tutor. You start: say hello (Γεια σου!); when you're done, tap “End”.",
+  "voice_week": "Last 7 days: {n} voice chats, {min} min · at OpenAI's price, ≈ ${usd} of the Codex budget",
+  "voice_week_none": "No voice chats in the last 7 days.",
+  "voice_week_meter": "Codex's meter after the last chat: 5-hour window {a}%, week {b}%."
 }

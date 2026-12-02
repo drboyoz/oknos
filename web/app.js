@@ -960,6 +960,14 @@ function sessionFrame(body, label = null) {
   ];
 }
 
+function voiceWeek(w) {
+  // The voice chat's last 7 days, to weigh against the Codex budget (src/oknos/voicechat.py usage_summary).
+  if (!w) return null;
+  const num = (x) => Number(x).toLocaleString(state.lang === "tr" ? "tr-TR" : "en-GB");
+  return h("div", { class: "set-note" },
+    h("p", {}, w.sessions ? t("voice_week", { n: w.sessions, min: num(w.minutes), usd: num(w.usd) }) : t("voice_week_none")),
+    w.meter && w.meter.five_hours != null ? h("p", { class: "muted small" }, t("voice_week_meter", { a: w.meter.five_hours, b: w.meter.week ?? "?" })) : null);
+}
 // ---------- what the chat beside the app sees (web/chat.js, src/oknos/chat.py) ----------
 
 function screenChanged() {
@@ -4207,7 +4215,7 @@ const SETTINGS_BODY = {
       setGroup("set_group_voice",
         setRow("voice_chat.enabled", setToggle(ui, "voice_chat.enabled")),
         setRow("voice_chat.voice", setSelect(ui, "voice_chat.voice", f["voice_chat.voice"].options.map(v => [v, title(v)])))),
-      found.codex === false ? h("p", { class: "set-note" }, t("set_voice_needs_codex")) : null,
+      found.codex === false ? h("p", { class: "set-note" }, t("set_voice_needs_codex")) : voiceWeek(ui.data.status?.voice_week),
       h("p", { class: "small muted" }, t("set_chat_note")));
   },
 
