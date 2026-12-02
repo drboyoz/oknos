@@ -23,7 +23,7 @@ function minutesLine(O, row) {
 function costBadges(O, cost, agent) {
   return O.h("span", { class: "co-costs" }, cost.map(c => O.h("span", { class: `co-cost ${c === "plan" ? "plan" : c}` },
     O.icon({ plan: "key", online: "search", credits: "voice", download: "down", computer: "clock" }[c] || "check"),
-    O.t(`cost_${c}`, { agent: agent || "Claude Code" }))));
+    O.t(c === "plan" && agent === "Antigravity" ? "cost_plan_agy" : `cost_${c}`, { agent: agent || "Claude Code" }))));
 }
 
 function elapsed(O, since) {
@@ -34,7 +34,21 @@ function elapsed(O, since) {
 
 function errorText(O, job, agent) {
   const kind = job.error || "failed";
-  return O.t(`co_err_${kind}`, { agent: agent || job.agent || "Claude Code" });
+  return O.t(`co_err_${kind}`, { agent: agent || job.agent || "Claude Code", files: (job.outside || []).slice(0, 5).join(", ") });
+}
+
+function pct(O, q) {
+  if (!q || typeof q.left !== "number") return "?";
+  const n = Math.round(q.left * 100);
+  return O.state.lang === "tr" ? `%${n}` : `${n}%`;
+}
+
+function quotaLine(O, before, after) {
+  // Antigravity's weekly Gemini quota, read before and after a run (agy -p /usage): what this run took.
+  if (!before && !after) return null;
+  return O.h("p", { class: "small muted co-quota" }, after
+    ? O.t("co_quota_run", { before: pct(O, before), after: pct(O, after) })
+    : O.t("co_quota_now", { left: pct(O, before) }));
 }
 
 function resultButtons(O, job) {
@@ -128,7 +142,11 @@ export async function confirmAction(O, id, input = null, { from = "app" } = {}) 
   const timeLine = id === "podcast-render" && f.episode ? O.t("cf_minutes_ep", { n: f.episode.minutes }) : minutesLine(O, f);
   facts.push(fact(O, "clock", O.t("cf_time"), O.h("p", {}, timeLine || "–")));
   const costs = [];
-  if (f.cost.includes("plan")) costs.push(O.h("p", {}, O.t("cf_plan", { agent: agent || "Claude Code" })));
+  const agy = f.agent_id === "antigravity";
+  if (f.cost.includes("plan")) costs.push(O.h("p", {}, O.t(agy ? "cf_plan_agy" : "cf_plan", { agent: agent || "Claude Code" })));
+  if (agy) costs.push(O.h("p", { class: "small co-quota" }, f.quota
+    ? O.t("cf_quota_left", { left: pct(O, f.quota), reset: f.quota.reset ? O.fmtDate(f.quota.reset) : "?" })
+    : O.t("cf_quota_unknown")));
   if (f.online) costs.push(O.h("p", {}, O.t(`cf_online_${id}`)));
   if (id === "podcast-render" && f.episode) {
     costs.push(O.h("p", {}, O.t("cf_credits_intro", { chars: f.episode.chars.toLocaleString(), clips: f.episode.clips })), ...creditLines(O, f.episode));
@@ -137,7 +155,9 @@ export async function confirmAction(O, id, input = null, { from = "app" } = {}) 
   if (id === "speech") costs.push(O.h("p", {}, O.t("cf_download")));
   facts.push(fact(O, "key", O.t("cf_cost"), ...costs));
   if (f.shows) facts.push(fact(O, "arrow", O.t("cf_where"), O.h("p", {}, O.t(`cf_where_${f.shows}`))));
-  facts.push(fact(O, "lock", O.t("cf_safe"), O.h("p", { class: "small" }, O.t(f.agent ? "cf_safe_agent" : "cf_safe_program"))));
+  facts.push(fact(O, "lock", O.t("cf_safe"), agy
+    ? O.h("p", { class: "small warn" }, O.t("cf_safe_agy"))
+    : O.h("p", { class: "small" }, O.t(f.agent ? "cf_safe_agent" : "cf_safe_program"))));
   const msg = O.h("p", { class: "co-sheet-msg", role: "status" }, f.busy ? O.t("cf_busy") : "");
   const start = O.h("button", { class: "primary", type: "button", disabled: !!f.busy, onclick: async () => {
     start.disabled = true;
@@ -280,6 +300,9 @@ function jobCard(O, job, agent) {
   if (!ok && job.state === "failed") body.push(O.h("p", { class: "warn small" }, errorText(O, job, agent)));
   if (job.state === "stopped") body.push(O.h("p", { class: "small muted" }, O.t("co_stopped")));
   if (job.denied) body.push(O.h("p", { class: "small muted" }, O.t(job.denied === 1 ? "co_denied_one" : "co_denied", { n: job.denied })));
+  if (job.outside?.length && ok) body.push(O.h("p", { class: "warn small" }, O.t("co_err_outside", { files: job.outside.slice(0, 5).join(", ") })));
+  const q = quotaLine(O, job.quota_before, job.quota_after);
+  if (q) body.push(q);
   const buttons = resultButtons(O, job);
   return O.h("article", { class: `co-run ${job.state}` }, head, ...body, buttons.length ? O.h("div", { class: "tile-actions" }, buttons) : null);
 }
@@ -418,6 +441,7 @@ export async function renderCoach(O) {
     h("section", { class: "co-head" },
       h("div", {}, h("p", { class: "eyebrow" }, t("nav_coach")), h("h1", {}, t("co_title")),
         h("p", { class: "lede" }, data.demo ? t("co_lede_demo") : agent ? t("co_lede", { agent }) : t("co_lede_none")),
+        data.agent?.experimental && !data.demo ? h("p", { class: "small warn" }, t("co_agy_note")) : null,
         h("p", { class: "small muted" }, t("co_rule"))),
       O.donkey(data.running ? "ready" : "resting", 72)),
     now,

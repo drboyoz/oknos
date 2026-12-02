@@ -1413,6 +1413,8 @@ main:has(.set-page) { max-width: 860px; }
 .set-flash.ok { color: var(--good); }
 .set-flash.bad { color: var(--bad); }
 .set-note { margin: 0; padding: 10px 14px; border-radius: 12px; background: var(--accent-soft); font-size: 15px; }
+.set-note.warn-note { background: var(--bad-soft); }
+.co-quota { font-variant-numeric: tabular-nums; }
 .set-body { display: grid; gap: 18px; }
 .set-group { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 18px; box-shadow: var(--shadow); }
 .set-group h2 { margin: 14px 0 2px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }

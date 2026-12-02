@@ -4201,8 +4201,11 @@ const SETTINGS_BODY = {
 
   chat: async (ui) => {
     const found = ui.data.status?.agents || {};
-    const names = { claude: "Claude Code", codex: "Codex" };
-    const agentLabel = (a) => found[a] === false ? `${names[a]} · ${t("set_not_found")}` : names[a];
+    const names = { claude: "Claude Code", codex: "Codex", antigravity: "Antigravity" };
+    const agentLabel = (a, runs = false) => {
+      const name = runs && a === "antigravity" ? `${names[a]} (${t("set_experimental")})` : names[a] || a;
+      return found[a] === false ? `${name} · ${t("set_not_found")}` : name;
+    };
     const models = { sonnet: t("set_model_sonnet"), opus: t("set_model_opus"), haiku: t("set_model_haiku") };
     const f = ui.data.fields;
     const title = (v) => v.charAt(0).toUpperCase() + v.slice(1);
@@ -4211,7 +4214,8 @@ const SETTINGS_BODY = {
         setRow("chat.agent", setSelect(ui, "chat.agent", [["", t("set_auto_agent")], ...f["chat.agent"].options.map(a => [a, agentLabel(a)])])),
         setRow("chat.model", setSelect(ui, "chat.model", f["chat.model"].options.map(m => [m, models[m] || m])))),
       setGroup("set_group_runs",
-        setRow("runs.agent", setSelect(ui, "runs.agent", [["", t("set_auto_runs")], ...f["runs.agent"].options.map(a => [a, agentLabel(a)])]))),
+        setRow("runs.agent", setSelect(ui, "runs.agent", [["", t("set_auto_runs")], ...f["runs.agent"].options.map(a => [a, agentLabel(a, true)])])),
+        found.antigravity || f["runs.agent"].value === "antigravity" ? h("p", { class: "set-note warn-note" }, t("set_runs_agy_note")) : null),
       setGroup("set_group_voice",
         setRow("voice_chat.enabled", setToggle(ui, "voice_chat.enabled")),
         setRow("voice_chat.voice", setSelect(ui, "voice_chat.voice", f["voice_chat.voice"].options.map(v => [v, title(v)])))),
@@ -4243,7 +4247,7 @@ const SETTINGS_BODY = {
         fact("clock", "schedule", runs),
         fact("phone", "tailscale", h("p", { class: ts.funnel ? "set-ts warn" : "set-ts" }, ts.funnel ? t("set_ts_funnel") : tsLine)),
         fact("chat", "agents", h("ul", { class: "set-facts" }, Object.entries(st.agents).map(([a, ok]) =>
-          h("li", {}, h("span", {}, a === "claude" ? "Claude Code" : "Codex"), yes(ok, "set_found", "set_not_found"))))),
+          h("li", {}, h("span", {}, { claude: "Claude Code", codex: "Codex", antigravity: "Antigravity" }[a] || a), yes(ok, "set_found", "set_not_found"))))),
         fact("headphones", "ffmpeg", h("ul", { class: "set-facts" }, h("li", {}, h("code", {}, "ffmpeg"), yes(st.ffmpeg, "set_found", "set_not_found"))))));
   },
 };

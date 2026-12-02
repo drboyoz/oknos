@@ -334,3 +334,141 @@ def test_the_runs_agent_follows_the_learners_choice(learner, monkeypatch):
     (learner / "profile.json").write_text(json.dumps({"runs": {"agent": "codex"}}), encoding="utf-8")
     monkeypatch.setattr(scheduling, "find_agent", lambda agent: "claude.exe" if agent == "claude" else None)
     assert scheduling.runs_agent() == "claude"  # the chosen one is not installed: the next found
+
+
+# ---------- Antigravity runs (experimental: deny rules, no commands, a check of the repository afterwards) ----------
+
+def _settings(cmd):
+    return json.loads(cmd[cmd.index("--settings") + 1])["permissions"]["deny"]
+
+
+def test_an_antigravity_run_is_fenced_by_deny_rules(learner, monkeypatch):
+    from oknos import paths
+
+    monkeypatch.delenv("OKNOS_AGENT_CMD", raising=False)
+    monkeypatch.setattr(scheduling, "find_agent", lambda agent: "agy.exe")
+    cmd = scheduling.agent_command("antigravity", "mark", "x")
+    assert cmd[:3] == ["agy.exe", "-p", "x"] and cmd[cmd.index("--output-format") + 1] == "stream-json"
+    deny = _settings(cmd)
+    root = paths.REPO_ROOT.resolve()
+    assert "command(*)" in deny and "read_url(*)" in deny  # no shell at all; no web for marking
+    assert f"read_file({(learner.resolve() / 'secrets.env').as_posix()})" in deny
+    for entry in ("src", "web", "docs", ".git", "AGENTS.md"):
+        assert f"write_file({(root / entry).as_posix()})" in deny
+    assert f"write_file({(root / 'content' / 'open').as_posix()})" in deny
+    assert not any(r.startswith("write_file(") and "content/private" in r for r in deny)
+    assert not any(r == f"write_file({learner.resolve().as_posix()})" for r in deny)
+    assert "read_url(*)" not in _settings(scheduling.agent_command("antigravity", "watch", "x"))  # watch reads the web
+
+
+def test_an_antigravity_run_gets_its_steps_done_a_fix_round_and_the_quota(learner, monkeypatch):
+    monkeypatch.delenv("OKNOS_AGENT_CMD", raising=False)
+    monkeypatch.setenv("GEMINI_API_KEY", "would-bill-the-api")
+    monkeypatch.setattr(scheduling, "find_agent", lambda agent: "agy.exe")
+    quota = iter([{"left": 0.7, "reset": "2026-12-09T09:52:12Z"}, {"left": 0.62, "reset": "2026-12-09T09:52:12Z"}])
+    monkeypatch.setattr(scheduling, "agy_usage", lambda exe=None: next(quota))
+    monkeypatch.setattr(scheduling, "_git_state", lambda: {})
+    calls = []
+
+    def fake_call(cmd, env, log, timeout, cwd=None):  # stands in for agy.exe
+        calls.append((cmd, env, cwd))
+        coach = learner / "coach"
+        coach.mkdir(parents=True, exist_ok=True)
+        if "--conversation" in cmd:
+            (coach / "message.json").unlink()
+            log.write(json.dumps({"event": "result", "result": {"status": "SUCCESS", "response": "Düzelttim."}}) + "\n")
+        else:
+            log.write(json.dumps({"event": "init", "conversation_id": "c-42"}) + "\n")
+            log.write(json.dumps({"event": "step_update", "step_update": {"state": "ACTIVE", "step_type": "tool",
+                      "tool_name": "write_file", "tool_info": {"parameters": {"Path": str(coach / "message.json")}}}}) + "\n")
+            log.write(json.dumps({"event": "step_update", "step_update": {"state": "ERROR", "step_type": "tool",
+                      "tool_name": "write_file", "tool_info": {"parameters": {"Path": "C:/repo/src/x.py"},
+                      "error": {"message": "Permission denied for write_file(C:/repo/src/x.py). Matches user-configured deny rule."}}}}) + "\n")
+            (coach / "message.json").write_text("{not json", encoding="utf-8")
+            log.write(json.dumps({"event": "result", "result": {"status": "SUCCESS", "response": "Notunu yazdım."}}) + "\n")
+        log.flush()
+        return 0
+
+    monkeypatch.setattr(scheduling, "_call", fake_call)
+    res = scheduling.execute("mark", "antigravity", text="Run the mark skill.", wait_lock=0)
+    assert res["ok"], res
+    (first, env, cwd), (again, _, _) = calls
+    assert cwd == learner and "GEMINI_API_KEY" not in env
+    assert "may not run any command" in first[2] and "report.json" in first[2]
+    assert again[again.index("--conversation") + 1] == "c-42" and "message.json" in again[2]
+    assert res["summary"] == "Düzelttim."
+    assert res["quota_before"]["left"] == 0.7 and res["quota_after"]["left"] == 0.62
+    assert res["denied"] == ["write_file: C:/repo/src/x.py"] and res["outside"] == []
+    assert scheduling.activity(learner / res["log"], res["offset"]) == "Write: message.json"
+
+
+def test_an_antigravity_run_that_writes_in_the_repository_fails(learner, monkeypatch):
+    monkeypatch.delenv("OKNOS_AGENT_CMD", raising=False)
+    monkeypatch.setattr(scheduling, "find_agent", lambda agent: "agy.exe")
+    monkeypatch.setattr(scheduling, "agy_usage", lambda exe=None: None)
+    states = iter([{"README.md": (1, 10)}, {"README.md": (2, 11), "src/oknos/x.py": (3, 1)}])
+    monkeypatch.setattr(scheduling, "_git_state", lambda: next(states))
+
+    def fake_call(cmd, env, log, timeout, cwd=None):
+        log.write(json.dumps({"event": "result", "result": {"status": "SUCCESS", "response": "Tamam."}}) + "\n")
+        return 0
+
+    monkeypatch.setattr(scheduling, "_call", fake_call)
+    res = scheduling.execute("mark", "antigravity", text="x", wait_lock=0)
+    assert not res["ok"] and res["outside"] == ["README.md", "src/oknos/x.py"]
+    assert "wrote outside" in res["detail"] and jobs._why(res["detail"]) == "outside"
+
+
+def test_the_repository_check_ignores_the_private_content_and_unchanged_files(learner):
+    before = {"web/app.js": (1, 1)}
+    after = {"web/app.js": (1, 1), "content/private/greek-helper/x.json": (2, 2)}
+    assert scheduling.outside_writes(before, after) == []
+    assert scheduling.outside_writes(before, {"web/app.js": (5, 1)}) == ["web/app.js"]
+    assert scheduling.outside_writes(None, after) == []  # git not there: nothing to say
+
+
+def test_scheduled_runs_do_not_use_antigravity_unless_named(learner, monkeypatch):
+    monkeypatch.delenv("OKNOS_AGENT_CMD", raising=False)
+    monkeypatch.setattr(scheduling, "find_agent", lambda agent: f"{agent}.exe")
+    learner.mkdir(parents=True, exist_ok=True)
+    (learner / "profile.json").write_text(json.dumps({"runs": {"agent": "antigravity"}}), encoding="utf-8")
+    assert scheduling.runs_agent() == "antigravity" and actions.agent_name() == "antigravity"
+    assert scheduling.runs_agent(scheduled=True) == "claude"
+    assert scheduling.runs_agent("antigravity", scheduled=True) == "antigravity"
+
+
+def test_switching_a_schedule_on_never_picks_antigravity(client, learner, monkeypatch):
+    monkeypatch.delenv("OKNOS_AGENT_CMD", raising=False)
+    monkeypatch.setattr(scheduling, "find_agent", lambda agent: f"{agent}.exe")
+    seen = []
+    monkeypatch.setattr(scheduling, "add", lambda skill, every, at, day, agent: seen.append(agent) or "ok")
+    learner.mkdir(parents=True, exist_ok=True)
+    (learner / "profile.json").write_text(json.dumps({"runs": {"agent": "antigravity"}}), encoding="utf-8")
+    assert client.post("/api/schedules/daily-prep", json={"on": True}).status_code == 200
+    assert seen == ["claude"]
+
+
+def test_the_weekly_quota_is_read_without_a_turn(learner, monkeypatch):
+    seen = {}
+
+    class Done:
+        stdout = json.dumps({"command": {"data": {"groups": [{"buckets": [
+            {"remaining_fraction": 0.702995, "reset_time": "2026-12-09T09:52:12Z"}]}]}}}).encode()
+
+    def fake_run(cmd, **kw):
+        seen["cmd"], seen["env"] = cmd, kw.get("env") or {}
+        return Done()
+
+    monkeypatch.setenv("GEMINI_API_KEY", "x")
+    monkeypatch.setattr(scheduling.subprocess, "run", fake_run)
+    assert scheduling.agy_usage("agy.exe") == {"left": 0.703, "reset": "2026-12-09T09:52:12Z"}
+    assert seen["cmd"][:3] == ["agy.exe", "-p", "/usage"] and "GEMINI_API_KEY" not in seen["env"]
+
+
+def test_the_confirm_sheet_says_antigravity_is_experimental(client, learner, monkeypatch):
+    monkeypatch.delenv("OKNOS_AGENT_CMD", raising=False)
+    monkeypatch.setattr(actions, "agent_name", lambda profile=None: "antigravity")
+    monkeypatch.setattr(scheduling, "agy_usage", lambda exe=None: {"left": 0.7, "reset": "2026-12-09T09:52:12Z"})
+    f = client.post("/api/coach/prep/preview", json={"input": None}).json()
+    assert f["agent"] == "Antigravity" and f["agent_id"] == "antigravity" and f["quota"]["left"] == 0.7
+    assert client.get("/api/coach").json()["agent"]["experimental"] is True

@@ -136,3 +136,52 @@ def test_a_report_can_say_something_else_in_the_learners_words(client, learner):
     finally:
         conn.close()
     assert (row["reason"], row["note"]) == ("other", "Ses iki kere okunuyor")
+
+
+# ---------- Antigravity (agy -p … --output-format stream-json): read-only, one conversation per thread ----------
+
+AGY = textwrap.dedent('''
+    import json, os, sys
+    args = sys.argv[1:]
+    with open(os.environ["AGY_LOG"], "a", encoding="utf-8") as f:
+        f.write(json.dumps({"args": args, "cwd": os.getcwd(), "gemini_key": "GEMINI_API_KEY" in os.environ}) + "\\n")
+    conv = args[args.index("--conversation") + 1] if "--conversation" in args else "conv-1"
+    def out(o):
+        sys.stdout.buffer.write((json.dumps(o, ensure_ascii=False) + "\\n").encode("utf-8"))
+        sys.stdout.flush()
+    out({"event": "init", "conversation_id": conv, "init": {"permission_mode": "request-review"}})
+    out({"event": "step_update", "step_update": {"conversation_id": conv, "state": "ACTIVE", "step_type": "tool",
+         "tool_name": "read_file", "tool_info": {"name": "read_file", "parameters": {"Path": "C:/repo/content/x/lesson-01.json"}}}})
+    out({"event": "step_update", "step_update": {"conversation_id": conv, "state": "ACTIVE", "step_type": "agent_response",
+         "text_delta": "Καλημέρα "}})
+    out({"event": "result", "result": {"conversation_id": conv, "status": "SUCCESS",
+         "response": "Καλημέρα demek günaydın.\\n<<oknos {\\"do\\":\\"ask\\",\\"text\\":\\"Bir örnek daha?\\"}>>"}})
+''')
+
+
+def test_antigravity_answers_read_only_and_keeps_its_conversation(client, learner, tmp_path, monkeypatch):
+    script = tmp_path / "fake_agy.py"
+    script.write_text(AGY, encoding="utf-8")
+    log = tmp_path / "agy.log"
+    monkeypatch.delenv("OKNOS_CHAT_CMD", raising=False)
+    monkeypatch.setenv("AGY_LOG", str(log))
+    monkeypatch.setenv("GEMINI_API_KEY", "would-bill-the-api")
+    monkeypatch.setattr(chat, "pick", lambda profile: ("antigravity", [sys.executable, str(script)]))
+    evs = send(client, "Καλημέρα ne demek?")
+    assert [e["type"] for e in evs][0] == "start" and evs[-1]["type"] == "done", evs
+    assert evs[0]["agent"] == "Antigravity"
+    assert next(e for e in evs if e["type"] == "tool")["text"] == "read_file: lesson-01.json"
+    assert "<<oknos" not in evs[-1]["text"] and evs[-1]["actions"] == [{"do": "ask", "text": "Bir örnek daha?"}]
+    thread = evs[-1]["thread"]
+    send(client, "Bir örnek daha?", thread=thread)
+    first, second = (json.loads(line) for line in log.read_text(encoding="utf-8").splitlines())
+    rules = json.loads(first["args"][first["args"].index("--settings") + 1])["permissions"]["deny"]
+    assert {"write_file(*)", "command(*)", "mcp(*)", "read_url(*)"} <= set(rules)
+    assert any(r.startswith("read_file(") and r.endswith("secrets.env)") for r in rules)
+    assert "--conversation" not in first["args"] and "Oknos" in first["args"][first["args"].index("-p") + 1]
+    assert second["args"][second["args"].index("--conversation") + 1] == "conv-1"
+    assert not first["gemini_key"]  # the learner's sign-in, never the paid API
+    assert "oknos-chat-antigravity" in first["cwd"]  # outside the repository: no AGENTS.md read into every turn
+    listed = client.get("/api/chat/threads").json()
+    rows = listed["threads"] if isinstance(listed, dict) else listed
+    assert rows[0]["resume"] == "agy -r conv-1"

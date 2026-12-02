@@ -1110,7 +1110,8 @@ def create_app() -> FastAPI:
             raise HTTPException(404, "only daily-prep and watch can be scheduled")
         try:
             if body.on:
-                agent = actions_mod.agent_name()
+                # A scheduled run never uses Antigravity unless named on the command line (its weekly quota is small).
+                agent = "claude" if paths.env("AGENT_CMD") else scheduling.runs_agent(None, scheduled=True)
                 if not agent:
                     raise HTTPException(422, "no agent (Claude Code or Codex) on this computer")
                 every = "week" if skill == "watch" else "day"

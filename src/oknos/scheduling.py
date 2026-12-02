@@ -34,6 +34,10 @@ READ_TOOLS = ("Read", "Glob", "Grep")
 RUN_COMMANDS = ("Bash(uv run oknos:*)", "Bash(uv run --no-sync oknos:*)", "Bash(uv run python scripts/:*)",
                 "Bash(uv run --group speech oknos:*)")
 NEVER = ("Read(./learner/secrets.env)", "Read(learner/secrets.env)")
+AGENTS = ("claude", "codex", "antigravity")
+EXES = {"antigravity": "agy"}          # the agent's command-line program, where it is not the agent's own name
+# Keys that would switch Antigravity from the learner's Google sign-in to the paid Gemini API: never passed on.
+PAID_KEYS = ("GEMINI_API_KEY", "GOOGLE_API_KEY")
 
 
 def _lang_name(lang: str | None) -> str:
@@ -85,12 +89,14 @@ def find_agent(agent: str) -> str | None:
     (Windows Store) keeps its command-line program inside the app's own folder."""
     if agent in _found:
         return _found[agent]
-    exe = shutil.which(agent)
+    name = EXES.get(agent, agent)
+    exe = shutil.which(name)
     if not exe:
         home = Path.home()
-        names = [f"{agent}.exe", f"{agent}.cmd", agent] if os.name == "nt" else [agent]
+        names = [f"{name}.exe", f"{name}.cmd", name] if os.name == "nt" else [name]
         folders = [home / ".local" / "bin", home / ".claude" / "local", Path(os.environ.get("APPDATA", home)) / "npm",
-                   home / ".npm-global" / "bin", Path("/usr/local/bin"), Path("/opt/homebrew/bin")]
+                   home / ".npm-global" / "bin", Path("/usr/local/bin"), Path("/opt/homebrew/bin"),
+                   Path(os.environ.get("LOCALAPPDATA", home)) / "agy" / "bin"]  # Antigravity's installer (Windows)
         exe = next((str(folder / name) for folder in folders for name in names if (folder / name).is_file()), None)
     if not exe and agent == "codex" and os.name == "nt":
         exe = _codex_store_app()
@@ -122,17 +128,20 @@ def _profile() -> dict:
         return {}
 
 
-def runs_agent(explicit: str | None = None, profile: dict | None = None) -> str | None:
+def runs_agent(explicit: str | None = None, profile: dict | None = None, *, scheduled: bool = False) -> str | None:
     """The agent a run uses: the one asked for, else the learner's choice for runs (Settings → Agents,
     `runs.agent`), else Claude Code, else Codex. Claude Code stays the default because Codex's quota is not
     always there (the maintainer, 2026-12-02); a learner who wants the ChatGPT plan to carry the long runs
-    chooses Codex."""
+    chooses Codex. Antigravity (experimental) runs only when chosen, and never for a scheduled run unless asked
+    for by name: its weekly quota is small (docs/DEVELOPING.md, "Antigravity")."""
     if explicit:
         return explicit
     profile = _profile() if profile is None else profile
-    order = [(profile.get("runs") or {}).get("agent"), "claude", "codex"]
-    for agent in order:
-        if agent in ("claude", "codex") and find_agent(agent):
+    chosen = (profile.get("runs") or {}).get("agent")
+    if scheduled and chosen == "antigravity":
+        chosen = None
+    for agent in [chosen, "claude", "codex"]:
+        if agent in AGENTS and find_agent(agent):
             return agent
     return None
 
@@ -156,6 +165,9 @@ def agent_command(agent: str, skill: str, text: str | None = None, *, online: bo
     if agent == "codex":
         online = skill in ONLINE if online is None else online
         return [exe, "exec", *codex_flags(online), *(["-o", str(result_file)] if result_file else []), text]
+    if agent == "antigravity":
+        online = skill in ONLINE if online is None else online
+        return [exe, "-p", text, *agy_flags(online)]
     return None
 
 
@@ -171,6 +183,129 @@ def codex_flags(online: bool) -> list[str]:
     if private.is_dir():
         flags += ["--add-dir", str(private)]
     return flags
+
+
+def agy_settings(online: bool) -> dict:
+    """Antigravity's rules for a run, given with --settings (they are never saved). Its own fences do not keep a
+    headless run in its working folder: checked on 2026-12-02 (agy 1.5.17), it wrote next to the folder and in
+    the repository in auto, accept-edits and default modes, and its terminal sandbox let a command write outside.
+    Deny rules hold in every mode but name paths only (no regex, and deny outranks allow), so they list every
+    entry of the repository except the learner folder and content/private/. No commands at all: the app runs the
+    oknos steps, as for Codex. A new file outside the repository cannot be refused in advance; the app's check
+    after the run (outside_writes) catches what lands in the repository."""
+    learner = paths.learner_dir().resolve()
+    deny = [f"read_file({(learner / 'secrets.env').as_posix()})", "command(*)", "mcp(*)", "execute_url(*)"]
+    deny += [f"write_file({p.as_posix()})" for p in fenced_paths()]
+    if not online:
+        deny.append("read_url(*)")
+    return {"permissions": {"deny": deny}}
+
+
+def fenced_paths() -> list[Path]:
+    """The repository's entries a run may not write: all but the way to the learner folder and content/private/."""
+    root = paths.REPO_ROOT.resolve()
+    learner = paths.learner_dir().resolve()
+    keep = {root / "content" / "private"}
+    try:
+        learner.relative_to(root)
+        keep.add(learner)
+    except ValueError:
+        pass
+    out: list[Path] = []
+
+    def walk(folder: Path) -> None:
+        try:
+            entries = sorted(folder.iterdir())
+        except OSError:
+            return
+        for p in entries:
+            if p in keep:
+                continue
+            if any(k.is_relative_to(p) for k in keep) and p.is_dir():
+                walk(p)  # a folder on the way to an allowed one: fence its other entries
+            else:
+                out.append(p)
+
+    walk(root)
+    return out
+
+
+def agy_flags(online: bool) -> list[str]:
+    flags = ["--output-format", "stream-json", "--settings", json.dumps(agy_settings(online), ensure_ascii=False)]
+    private = paths.REPO_ROOT / "content" / "private"
+    if private.is_dir():
+        flags += ["--add-dir", str(private)]
+    return flags
+
+
+def agy_env(env: dict | None = None) -> dict:
+    """The environment for Antigravity: never a Gemini API key, so it uses the learner's own sign-in, not the paid API."""
+    env = dict(os.environ if env is None else env)
+    for key in PAID_KEYS:
+        env.pop(key, None)
+    return env
+
+
+def agy_usage(exe: str | None = None) -> dict | None:
+    """Antigravity's weekly quota now ({"left": 0.7, "reset": "…"}), read without a turn (`agy -p /usage`)."""
+    exe = exe or find_agent("antigravity")
+    if not exe:
+        return None
+    try:
+        flags = subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0
+        proc = subprocess.run([exe, "-p", "/usage", "--output-format", "json"], capture_output=True, timeout=60,
+                              env=agy_env(), cwd=str(paths.learner_dir()) if paths.learner_dir().is_dir() else None,
+                              stdin=subprocess.DEVNULL, creationflags=flags)
+        data = json.loads(proc.stdout.decode("utf-8", "replace"))
+        for group in ((data.get("command") or {}).get("data") or {}).get("groups") or []:
+            for bucket in group.get("buckets") or []:
+                if isinstance(bucket.get("remaining_fraction"), (int, float)):
+                    return {"left": round(float(bucket["remaining_fraction"]), 3), "reset": bucket.get("reset_time")}
+    except (OSError, subprocess.SubprocessError, json.JSONDecodeError, AttributeError):
+        pass
+    return None
+
+
+# ---------- the check after an Antigravity run ----------
+
+def _git_state() -> dict[str, tuple[int, int]] | None:
+    """What git sees as changed in the repository now (path -> mtime, size), or None if it cannot tell."""
+    try:
+        proc = subprocess.run(["git", "status", "--porcelain", "-z", "--untracked-files=all"], cwd=paths.REPO_ROOT,
+                              capture_output=True, timeout=60,
+                              creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
+    except (OSError, subprocess.SubprocessError):
+        return None
+    if proc.returncode != 0:
+        return None
+    state: dict[str, tuple[int, int]] = {}
+    parts = proc.stdout.decode("utf-8", "replace").split("\0")
+    i = 0
+    while i < len(parts):
+        entry = parts[i]
+        i += 1
+        if len(entry) < 4:
+            continue
+        if entry[0] in "RC":
+            i += 1  # a rename's old name follows
+        rel = entry[3:]
+        try:
+            st = (paths.REPO_ROOT / rel).stat()
+            state[rel] = (st.st_mtime_ns, st.st_size)
+        except OSError:
+            state[rel] = (0, -1)  # deleted
+    return state
+
+
+def outside_writes(before: dict | None, after: dict | None) -> list[str]:
+    """The repository's files a run changed outside the learner folder and content/private/ (both gitignored,
+    so normally git never lists them): what git lists now that it did not, or lists with another time or size."""
+    if before is None or after is None:
+        return []
+    root = paths.REPO_ROOT.resolve()
+    allowed = [root / "content" / "private", paths.learner_dir().resolve()]
+    changed = [rel for rel, stamp in after.items() if before.get(rel) != stamp] + [rel for rel in before if rel not in after]
+    return sorted({rel for rel in changed if not any((root / rel).is_relative_to(a) for a in allowed)})
 
 
 # ---------- one agent run at a time ----------
@@ -285,7 +420,23 @@ def activity(log_file: Path, offset: int = 0) -> str | None:
                     label = f"{name}: {str(target)[:80]}".rstrip(": ")
         elif ev.get("type") == "item.started":  # Codex (--json)
             label = _codex_label(ev.get("item") or {}) or label
+        elif ev.get("event") == "step_update":  # Antigravity (stream-json)
+            label = _agy_label(ev.get("step_update") or {}) or label
     return label
+
+
+def _agy_label(step: dict) -> str | None:
+    if step.get("step_type") != "tool" or step.get("state") != "ACTIVE":
+        return None
+    name = str(step.get("tool_name") or "")
+    params = (step.get("tool_info") or {}).get("parameters") or {}
+    target = params.get("Path") or params.get("AbsolutePath") or params.get("TargetFile") or params.get("Query") or ""
+    verb = {"read_file": "Read", "view_file": "Read", "write_file": "Write", "write_to_file": "Write", "edit_file": "Edit",
+            "replace_file_content": "Edit", "multi_replace_file_content": "Edit", "search_web": "Web",
+            "list_dir": "List", "grep_search": "Search", "find_by_name": "Search"}.get(name, name)
+    if verb in ("Read", "Write", "Edit", "List") and target:
+        target = Path(str(target)).name
+    return f"{verb}: {str(target)[:80]}".rstrip(": ") or None
 
 
 def _codex_label(item: dict) -> str | None:
@@ -319,9 +470,12 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
     rel = log_file.relative_to(paths.learner_dir()).as_posix()
     result_file = log_dir / f".{job or skill}.last.txt"
     codex = agent == "codex" and not paths.env("AGENT_CMD")
+    agy = agent == "antigravity" and not paths.env("AGENT_CMD")
     text = text or prompt(skill, lang=_profile_lang())
     cmd = agent_command(agent, skill, text, online=online, deny=deny, result_file=result_file)
     out = {"ok": False, "detail": "", "summary": None, "denied": [], "log": rel, "offset": 0, "agent": agent}
+    if agent == "antigravity":
+        out["outside"] = []
     if cmd is None:
         out["detail"] = f"the agent '{agent}' was not found on this computer"
         coachfiles.append_run(skill, False, out["detail"])
@@ -345,8 +499,33 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
                 on_start(rel, out["offset"])
             if codex:  # its sandbox cannot start uv or Python: the app runs the oknos steps around it
                 cmd[-1] = codex_prompt(skill, cmd[-1], codex_prepare(skill, log))
+            if agy:  # no commands at all: the app runs the oknos steps around it, as for Codex
+                cmd[2] = codex_prompt(skill, cmd[2], codex_prepare(skill, log), agent="antigravity")
+                env = agy_env(env)
+                out["quota_before"] = agy_usage(cmd[0])
+                before = _git_state()
             run_start = time.time()
-            code = _call(cmd, env, log, timeout)
+            code = (_call(cmd, env, log, timeout, cwd=paths.learner_dir()) if agent == "antigravity"
+                    else _call(cmd, env, log, timeout))
+            if agy and code == 0:
+                problems = codex_check(skill, run_start, log)
+                session = _agy_conversation(log_file, out["offset"])
+                if problems and session:
+                    log.write(f"\n--- the app's checks found problems: one more round ---\n{problems}\n")
+                    log.flush()
+                    net = skill in ONLINE if online is None else online
+                    again = [cmd[0], "-p", codex_fix_prompt(problems), "--conversation", session, *agy_flags(net)]
+                    code = _call(again, env, log, timeout, cwd=paths.learner_dir())
+                    problems = codex_check(skill, run_start, log) if code == 0 else problems
+                if problems:
+                    out["problems"] = problems
+            if agy:
+                out["outside"] = outside_writes(before, _git_state())
+                if out["outside"]:
+                    log.write("\n--- written outside the learner folder (left as it is, for you to look at) ---\n"
+                              + "\n".join(out["outside"]) + "\n")
+                out["quota_after"] = agy_usage(cmd[0])
+                _oknos(["reload"], log)
             if codex and code == 0:
                 problems = codex_check(skill, run_start, log)
                 session = _codex_session(log_file, out["offset"])
@@ -381,6 +560,19 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
             for d in ev.get("permission_denials") or []:
                 target = (d.get("tool_input") or {}).get("file_path") or (d.get("tool_input") or {}).get("command") or ""
                 out["denied"].append(f"{d.get('tool_name')}: {str(target)[:160]}")
+        if ev.get("event") == "result":  # Antigravity (the last one wins: a fix round comes after the first)
+            res = ev.get("result") or {}
+            if res.get("status") == "SUCCESS":
+                final, failure = res.get("response") or "", None
+            else:
+                failure = str(res.get("error") or res.get("status") or "the turn failed")
+        if ev.get("event") == "step_update":
+            step = ev.get("step_update") or {}
+            message = str(((step.get("tool_info") or {}).get("error") or {}).get("message") or "")
+            if step.get("state") == "ERROR" and "deny rule" in message:
+                target = ((step.get("tool_info") or {}).get("parameters") or {})
+                target = target.get("Path") or target.get("CommandLine") or target.get("Url") or ""
+                out["denied"].append(f"{step.get('tool_name')}: {str(target)[:160]}")
     if final is None and result_file.is_file():  # Codex: its last message
         final = result_file.read_text(encoding="utf-8", errors="replace").strip() or None
         result_file.unlink(missing_ok=True)
@@ -388,6 +580,8 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
         final = last_plain_line(log_file, out["offset"])
     if failure is None and out.get("problems"):
         failure = "the app's checks still found problems: " + out["problems"].splitlines()[0]
+    if failure is None and out.get("outside"):
+        failure = "wrote outside the learner folder: " + ", ".join(out["outside"][:5])
     ok = code == 0 and failure is None
     detail = f"exit={code} {minutes}min log={rel}"
     if not ok:
@@ -399,10 +593,12 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
     return out
 
 
-def _call(cmd: list[str], env: dict, log, timeout: int):
+def _call(cmd: list[str], env: dict, log, timeout: int, cwd: Path | None = None):
     try:
         flags = subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0
-        return subprocess.run(cmd, cwd=paths.REPO_ROOT, env=env, stdin=subprocess.DEVNULL, stdout=log,
+        if cwd is not None:
+            cwd.mkdir(parents=True, exist_ok=True)
+        return subprocess.run(cmd, cwd=cwd or paths.REPO_ROOT, env=env, stdin=subprocess.DEVNULL, stdout=log,
                               stderr=subprocess.STDOUT, timeout=timeout, creationflags=flags).returncode
     except subprocess.TimeoutExpired:
         return "timeout"
@@ -456,13 +652,19 @@ def codex_prepare(skill: str, log) -> list[str]:
     return made
 
 
-def codex_prompt(skill: str, text: str, made: list[str]) -> str:
+def codex_prompt(skill: str, text: str, made: list[str], agent: str = "codex") -> str:
     repo = paths.REPO_ROOT.as_posix()
     ready = "\n".join(f"- {m}" for m in made) or "- (nothing needed)"
-    return (f"{text}\n\nHOW THIS RUN WORKS (Codex). The repository is {repo}: every path in the skill and above is "
+    no_run = ("Your sandbox cannot start uv or Python, so never run `uv run …` or `python …`: the app does those steps. "
+              if agent == "codex" else
+              "You may not run any command in this run (no shell, no `uv run …`, no `python …`): the app does those "
+              "steps. Never create or change a file outside the learner folder and content/private/, not even a "
+              "scratch file: the app checks the repository afterwards and fails the run if you did. ")
+    name = "Codex" if agent == "codex" else "Antigravity"
+    return (f"{text}\n\nHOW THIS RUN WORKS ({name}). The repository is {repo}: every path in the skill and above is "
             f"relative to it (this skill's file: {repo}/.agents/skills/{skill}/SKILL.md). Your working folder is the "
             f"learner folder, {paths.learner_dir().as_posix()}, the only place you can write, besides content/private/. "
-            "Your sandbox cannot start uv or Python, so never run `uv run …` or `python …`: the app does those steps. "
+            + no_run +
             f"It has already run these for you; read the files:\n{ready}\n"
             "Where the skill says to run `oknos validate` or `oknos reload`, skip it: the app validates and reloads "
             "when you finish, and sends you any problems it finds. It also runs `oknos podcast check` on a script you "
@@ -490,6 +692,13 @@ def codex_check(skill: str, since: float, log) -> str:
             if code != 0:
                 problems.append(f"`oknos podcast check {script.parent.name}`:\n" + text.strip()[-3000:])
     return "\n\n".join(problems)
+
+
+def _agy_conversation(log_file: Path, offset: int) -> str | None:
+    for ev in read_events(log_file, offset):
+        if ev.get("event") == "init" and ev.get("conversation_id"):
+            return str(ev["conversation_id"])
+    return None
 
 
 def _codex_session(log_file: Path, offset: int) -> str | None:

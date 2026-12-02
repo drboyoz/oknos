@@ -1,4 +1,4 @@
-"""The chat beside the app: the learner talks to their own agent (Claude Code or Codex) on this computer.
+"""The chat beside the app: the learner talks to their own agent (Claude Code, Codex or Antigravity) on this computer.
 
 Each message goes with a picture of the screen it was sent from (the exercise and the answer given, the
 chapter section and the line picked), so "why is this wrong?" needs no copying. The agent only reads: it may
@@ -7,7 +7,8 @@ anything. What it can do in the app it offers as actions at the end of its reply
 form for the item on screen, a screen to open), and only the learner's tap acts on them.
 
 Conversations are kept in `learner/chats/` (never tracked). With Claude Code each conversation is one Claude
-Code session, so the learner can go on with it in a terminal (`claude --resume <id>`).
+Code session, so the learner can go on with it in a terminal (`claude --resume <id>`); with Antigravity one
+Antigravity conversation (`agy -r <id>`).
 """
 from __future__ import annotations
 
@@ -24,8 +25,9 @@ from pathlib import Path
 
 from . import db, paths, scheduling
 
-AGENTS = ("claude", "codex")
-NAMES = {"claude": "Claude Code", "codex": "Codex"}
+AGENTS = scheduling.AGENTS   # claude, codex, antigravity
+NAMES = {"claude": "Claude Code", "codex": "Codex", "antigravity": "Antigravity"}
+RESUME = {"claude": "claude --resume {id}", "antigravity": "agy -r {id}"}   # go on in a terminal
 DEFAULT_MODEL = "sonnet"     # Claude Code's model for the chat: quick enough to talk to
 TURN_TIMEOUT_S = 180
 MAX_THREADS = 40
@@ -46,7 +48,7 @@ _turns = threading.BoundedSemaphore(2)
 
 TEXT = {
     "tr": {
-        "none": "Bu bilgisayarda Claude Code ya da Codex bulunamadı.",
+        "none": "Bu bilgisayarda Claude Code, Codex ya da Antigravity bulunamadı.",
         "busy": "Ajan başka bir mesajı yanıtlıyor. Biraz sonra tekrar gönder.",
         "timeout": "Ajan zamanında yanıt vermedi. Mesajını tekrar gönderebilirsin.",
         "failed": "{agent} yanıt veremedi. Oturumunun açık olduğunu kontrol edip tekrar dene.",
@@ -55,7 +57,7 @@ TEXT = {
         "stopped": "Durduruldu.",
     },
     "en": {
-        "none": "Neither Claude Code nor Codex was found on this computer.",
+        "none": "None of Claude Code, Codex or Antigravity was found on this computer.",
         "busy": "The agent is answering another message. Send it again in a moment.",
         "timeout": "The agent took too long. You can send your message again.",
         "failed": "{agent} could not answer. Check that it is signed in and try again.",
@@ -142,7 +144,9 @@ def threads() -> list[dict]:
             continue
         out.append({"id": t["id"], "title": t.get("title") or "", "updated": t.get("updated"),
                     "agent": t.get("agent"), "messages": len(t.get("messages", [])),
-                    "session": t.get("session") if t.get("agent") == "claude" else None})
+                    "session": t.get("session") if t.get("agent") in RESUME and t.get("started", True) else None,
+                    "resume": RESUME[t["agent"]].format(id=t["session"])
+                    if t.get("agent") in RESUME and t.get("session") and t.get("started", True) else None})
     return sorted(out, key=lambda t: t["updated"] or "", reverse=True)
 
 
@@ -432,6 +436,96 @@ def _codex(base: list[str], thread: dict, system: str, prompt: str, lang: str) -
         yield {"error": _t(lang, _error_kind(err.decode("utf-8", "replace")), agent=NAMES["codex"], cmd="codex login")}
 
 
+# Antigravity only reads: every write, command, MCP tool and web page is refused by its deny rules (they hold in
+# every mode; checked 2026-12-02), and so is the learner's keys file. Its `search_web` tool has no rule to turn it
+# off. It runs outside the repository, so the maintainer's AGENTS.md is not read into every turn (it would spend
+# the weekly quota); it can still read the repository's files by their full path.
+AGY_CHAT_EFFORT = "low"
+
+
+def agy_chat_settings() -> dict:
+    secrets = (paths.learner_dir().resolve() / "secrets.env").as_posix()
+    return {"permissions": {"deny": [f"read_file({secrets})", "write_file(*)", "command(*)", "mcp(*)",
+                                     "read_url(*)", "execute_url(*)"]}}
+
+
+def _agy_folder() -> Path:
+    folder = Path(tempfile.gettempdir()) / "oknos-chat-antigravity"
+    folder.mkdir(parents=True, exist_ok=True)
+    return folder
+
+
+def _agy_tool(step: dict) -> str | None:
+    params = (step.get("tool_info") or {}).get("parameters") or {}
+    target = params.get("Path") or params.get("AbsolutePath") or params.get("Query") or params.get("SearchPath") or ""
+    name = step.get("tool_name") or ""
+    if not target:
+        return name or None
+    return f"{name}: {Path(str(target)).name if 'file' in name else _clip(str(target), 60)}"
+
+
+def _antigravity(base: list[str], thread: dict, system: str, prompt: str, lang: str) -> Iterator[bytes | dict]:
+    """One Antigravity turn (`agy -p … --output-format stream-json`). The first turn carries the rules; later turns
+    resume the same Antigravity conversation (`--conversation`), which keeps them."""
+    started = bool(thread.get("started"))
+    text = prompt if started else f"{system}\n\nREPO: {paths.REPO_ROOT.as_posix()} (read its content/ and docs/ by full path)\n\n{prompt}"
+    cmd = [*base, "-p", text, "--output-format", "stream-json", "--effort", AGY_CHAT_EFFORT,
+           "--settings", json.dumps(agy_chat_settings(), ensure_ascii=False)]
+    if started:
+        cmd += ["--conversation", thread["session"]]
+    env = scheduling.agy_env(dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8", OKNOS_CHAT="1"))
+    proc = subprocess.Popen(cmd, cwd=_agy_folder(), env=env, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
+                            stderr=subprocess.PIPE, creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
+    _running[thread["id"]] = proc
+    timer = _watchdog(proc, TURN_TIMEOUT_S)
+    final, failure, t0 = None, None, time.monotonic()
+    try:
+        for raw in proc.stdout:
+            try:
+                ev = json.loads(raw.decode("utf-8", "replace"))
+            except json.JSONDecodeError:
+                continue
+            kind = ev.get("event")
+            if kind == "init" and ev.get("conversation_id") and not started:
+                thread["session"] = str(ev["conversation_id"])
+            elif kind == "step_update":
+                step = ev.get("step_update") or {}
+                if step.get("step_type") == "agent_response" and step.get("text_delta"):
+                    yield _event("text", text=step["text_delta"])
+                elif step.get("step_type") == "tool" and step.get("state") == "ACTIVE":
+                    label = _agy_tool(step)
+                    if label:
+                        yield _event("tool", text=label)
+            elif kind == "result":
+                res = ev.get("result") or {}
+                if res.get("status") == "SUCCESS":
+                    final = res.get("response") or ""
+                else:
+                    failure = str(res.get("error") or res.get("status") or "")
+        proc.wait(timeout=10)
+    finally:
+        timer.cancel()
+        _running.pop(thread["id"], None)
+        if proc.poll() is None:
+            proc.kill()
+    err = (proc.stderr.read() or b"").decode("utf-8", "replace")
+    if thread["id"] in _stopped:
+        _stopped.discard(thread["id"])
+        yield {"stopped": True}
+        return
+    if final is not None:
+        yield {"final": final}
+        return
+    if time.monotonic() - t0 >= TURN_TIMEOUT_S - 1:
+        yield {"error": _t(lang, "timeout")}
+        return
+    detail = (failure or "") + "\n" + err
+    if "not found" in detail.lower() and "conversation" in detail.lower():
+        yield {"lost": True}
+        return
+    yield {"error": _t(lang, _error_kind(detail), agent=NAMES["antigravity"], cmd="agy")}
+
+
 def turn(thread: dict, message: str, context: dict, *, catalog, profile: dict, lang: str) -> Iterator[bytes]:
     """Stream one turn as NDJSON events: start, text (deltas), tool, then done or error. The thread is saved
     with the learner's message and the reply."""
@@ -461,6 +555,7 @@ def turn(thread: dict, message: str, context: dict, *, catalog, profile: dict, l
         result = None
         for attempt in range(2):
             run = (_claude(base, thread, system, prompt, model, lang) if agent == "claude"
+                   else _antigravity(base, thread, system, prompt, lang) if agent == "antigravity"
                    else _codex(base, thread, system, prompt, lang))
             for ev in run:
                 if isinstance(ev, bytes):
@@ -468,7 +563,7 @@ def turn(thread: dict, message: str, context: dict, *, catalog, profile: dict, l
                 else:
                     result = ev
             if result and result.get("lost") and attempt == 0:
-                # Claude Code no longer has the session (cleaned up): start a new one with the conversation so far.
+                # The agent no longer has the session (cleaned up): start a new one with the conversation so far.
                 past = "\n\n".join(f"{m['role'].upper()}: {m['text']}" for m in thread["messages"][-HISTORY_TURNS:])
                 prompt = f"CONVERSATION SO FAR\n{past}\n\n{prompt}"
                 thread["session"], thread["started"] = str(uuid.uuid4()), False

@@ -213,7 +213,8 @@ def catalogue(conn, catalog) -> dict:
                             "at": task.at if task else ("18:00" if skill == "watch" else "18:30"),
                             "day": (task.day if task else None) or ("MON" if skill == "watch" else None),
                             "last": _past(skill)}
-    return {"actions": out, "agent": {"name": chat.NAMES.get(agent or "", None), "id": agent},
+    return {"actions": out, "agent": {"name": chat.NAMES.get(agent or "", None), "id": agent,
+                                      "experimental": agent == "antigravity"},
             "running": running, "jobs": jobs.recent(20), "schedules": schedules, "inbox": inbox,
             "pending": pending, "suggest": suggest(out, inbox, plan, watch, running),
             "tools": extract.tools() if inbox else None, "explain": list(EXPLAIN),
@@ -291,9 +292,12 @@ def preview(a: Action, value, conn, catalog) -> dict:
     if a.kind == "agent":
         agent = agent_name()
         if not agent:
-            raise ActionError("no agent (Claude Code or Codex) on this computer")
+            raise ActionError("no agent (Claude Code, Codex or Antigravity) on this computer")
         facts["agent"] = chat.NAMES.get(agent, agent)
+        facts["agent_id"] = agent
         facts["online"] = a.skill in scheduling.ONLINE
+        if agent == "antigravity":  # experimental: the sheet says what it cannot fence, and the week's quota
+            facts["quota"] = scheduling.agy_usage()
     if a.id == "mark":
         facts["count"] = _pending(conn)
     if a.id == "capture":

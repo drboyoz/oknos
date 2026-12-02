@@ -1,4 +1,4 @@
-// The chat beside the app: the learner talks to their own agent (Claude Code or Codex) on this computer,
+// The chat beside the app: the learner talks to their own agent (Claude Code, Codex or Antigravity) on this computer,
 // without leaving the exercise or the chapter. Each message carries what is on screen when it is sent
 // (app.js chatContext), so "why is this wrong?" needs no copying. The server side is src/oknos/chat.py.
 //
@@ -192,7 +192,7 @@ export async function mountChat(O) {
             ui.thread = th.id; keep(KEEP.thread, th.id); historyBox.hidden = true; ui.loading = loadThread();
           } }, h("span", {}, th.title || "…"), h("span", { class: "muted small" }, when(th.updated))),
           th.session ? h("button", { type: "button", class: "chat-icon-btn", title: t("chat_resume_title"), "aria-label": t("chat_resume_title"),
-            onclick: (e) => copyResume(e.currentTarget, th.session) }, icon("lines")) : null,
+            onclick: (e) => copyResume(e.currentTarget, th.resume || `claude --resume ${th.session}`) }, icon("lines")) : null,
           h("button", { type: "button", class: "chat-icon-btn", title: t("chat_delete"), "aria-label": t("chat_delete"),
             onclick: async () => {
               try { await fetch(`/api/chat/threads/${th.id}`, { method: "DELETE" }); } catch { return; }
@@ -203,8 +203,7 @@ export async function mountChat(O) {
       }));
   }
 
-  async function copyResume(button, session) {
-    const cmd = `claude --resume ${session}`;
+  async function copyResume(button, cmd) {
     try { await navigator.clipboard.writeText(cmd); button.title = t("chat_resume_copied", { cmd }); }
     catch { window.prompt(t("chat_resume_title"), cmd); }
     status.textContent = t("chat_resume_copied", { cmd });

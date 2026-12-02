@@ -83,7 +83,8 @@ def _fresh(job: dict) -> dict:
 def public(job: dict) -> dict:
     """What the app shows: no paths, no process ids; the live activity while it runs."""
     out = {k: job.get(k) for k in ("id", "action", "skill", "kind", "input", "origin", "state", "created", "started",
-                                   "finished", "minutes", "summary", "links", "next", "error", "agent")}
+                                   "finished", "minutes", "summary", "links", "next", "error", "agent",
+                                   "outside", "quota_before", "quota_after")}
     if job.get("state") == "running" and job.get("log"):
         out["activity"] = scheduling.activity(paths.learner_dir() / job["log"], job.get("offset") or 0)
     if job.get("denied"):
@@ -224,7 +225,7 @@ def execute(job_id: str) -> int:
                                      on_start=lambda log, offset: _note(job, log, offset))
             ok, summary = res["ok"], res["summary"]
             job |= {"log": res["log"], "offset": res["offset"], "denied": res["denied"], "agent": res.get("agent"),
-                    "minutes": res.get("minutes"), "detail": res["detail"]}
+                    "minutes": res.get("minutes"), "detail": res["detail"], **_agy_facts(res)}
             if not ok:
                 error = _why(res["detail"])
         else:
@@ -247,8 +248,15 @@ def _note(job: dict, log: str, offset: int) -> None:
     save(job)
 
 
+def _agy_facts(res: dict) -> dict:
+    """An Antigravity run's own facts: the weekly quota before and after, and what it wrote outside its places."""
+    return {k: res[k] for k in ("outside", "quota_before", "quota_after") if res.get(k) is not None}
+
+
 def _why(detail: str) -> str:
     low = detail.lower()
+    if "wrote outside" in low:
+        return "outside"
     if "not found" in low:
         return "no_agent"
     if "another run" in low:
@@ -312,12 +320,13 @@ def scheduled(skill: str, agent: str | None = None) -> tuple[bool, str]:
         job = create(by_skill[skill], None, origin="schedule")
         job |= {"state": "running", "started": db.now(), "pid": os.getpid()}
         save(job)
+    agent = agent or scheduling.runs_agent(None, scheduled=True)  # Antigravity only when asked for by name
     res = scheduling.execute(skill, agent, text=scheduling.prompt(skill, lang=_lang()), job=job["id"] if job else None,
                              on_start=(lambda log, offset: _note(job, log, offset)) if job else None)
     if job:
         text, links = _links(res["summary"])
         job |= {"state": "ok" if res["ok"] else "failed", "finished": db.now(), "summary": text, "links": links,
                 "log": res["log"], "offset": res["offset"], "minutes": res.get("minutes"), "agent": res.get("agent"),
-                "error": None if res["ok"] else _why(res["detail"]), "detail": res["detail"]}
+                "error": None if res["ok"] else _why(res["detail"]), "detail": res["detail"], **_agy_facts(res)}
         save(job)
     return res["ok"], res["detail"]
