@@ -34,8 +34,8 @@ Some words need a person: an action (τρώω, κολυμπάω, μαγειρε�
 
 ## Numbers and colours (from 2026-12-02)
 
-- **Numbers** show a quantity, never a digit: 0–9 are one flat white tile seen straight from the front with that many Aegean-blue dots in the layout of a die or a domino (0 is the empty tile), and the tens are terracotta counting rods of ten squares (10 one rod, 20 two rods). The prompt asks for "seen straight from the front, perfectly flat" instead of the three-quarter view, and the review counts every dot and square.
-- **Colours** are one blob of paint in that colour. The blob's colour is the one exception to the palette; the outline and the background stay as always.
+- **Numbers** show a quantity, never a digit: 0–9 are one flat white tile seen straight from the front with that many Aegean-blue dots in the layout of a die or a domino (0 is the empty tile), and from 10 up the school's blocks: terracotta counting rods of ten squares (10 one rod, 11 and 12 a rod and one or two loose squares, 20–90 two to nine rods, from six on as five, a gap, then the rest), a flat ten-by-ten square for 100 and two to nine flats for the hundreds (a thousand-cube for 1000 is written but not yet drawn). The million has no picture. The prompt asks for "seen straight from the front, perfectly flat" instead of the three-quarter view, and the review counts every dot and square.
+- **Colours** (asked for on 2026-12-02, not yet drawn) are one blob of paint in that colour. The blob's colour is the one exception to the palette; the outline and the background stay as always.
 - Both carry a `group` (`numbers`, `colours`) in `pictures.json`: "pick the picture" offers a number's tile among other numbers and a colour among other colours, since among apples and buses the only tile would give the answer away.
 
 ## Files
