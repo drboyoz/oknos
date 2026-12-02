@@ -323,7 +323,7 @@ The app reads it, and it changes `ui_lang` and `minutes` itself when the learner
 | `interests` | A list of short strings: their life, work, places, hobbies |
 | `work` | One line |
 | `course` | `{"status": "looking", "condition": "after 17:00"}` or similar |
-| `edge_tts_ok`, `whisper_ok` | The learner's yes to the online voice and to the speech-model download. Only set these after they said yes in chat. |
+| `edge_tts_ok`, `whisper_ok` | The learner's yes to the online voice and to the speech-model download. Only set these after they said yes in chat. `whisper_ok` is about the download only: a model already on this computer is used without it. |
 | `welcome_film_seen` | Set by the app: the date the first-launch welcome film ended or was skipped. Leave it alone. |
 | `star_asked` | The date you asked, once, for a GitHub star (§7.9), whatever they answered. Never remove it. |
 
@@ -354,7 +354,7 @@ Oknos is free and collects nothing about the learner, so nobody can tell whether
   - `edge` (natural, online) is allowed only when `profile.edge_tts_ok` is true, and only for packs outside `learner/`. Coach packs live under `learner/` and may hold captured material, so the script refuses edge for them.
   - For coach packs, use `--engine windows` (the offline Windows voice) on Windows. Elsewhere, skip it: the browser voice reads the `tts` text.
 - `uv run --group speech oknos transcribe`: transcribes speaking recordings locally.
-  - The `small` model is about 0.5 GB. Download it only after the learner's yes (`whisper_ok`). Then add `--download` once.
+  - The `small` model is about 0.5 GB. If it is already downloaded (in `.cache/oknos/whisper/`), use it without asking. Download it only after the learner's yes (`whisper_ok`), then add `--download` once.
 - **Wiktionary data** (CC BY-SA), if it was downloaded during import: `.cache/oknos/kaikki-el-index.json` has noun genders and verb conjugations. Use it to check a form you are unsure of.
 
 ## 9. Personal data

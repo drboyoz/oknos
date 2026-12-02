@@ -43,7 +43,7 @@ Write the answers into `profile.json` (COACHING §7.6: read it, change your keys
 Do these in this order. Each step is short.
 
 - **Pending writing and speaking** (`submissions.pending`): follow `.agents/skills/mark/SKILL.md` for each.
-  - Speaking with no transcript needs the speech model. If `profile.whisper_ok` is not true, ask once (the `mark` skill says how); if they say no, give feedback from the task alone.
+  - Speaking with no transcript needs the speech model. Try `uv run --group speech oknos transcribe` first: if the model is already on this computer, it just works and needs no yes. Only if it says the model is not downloaded and `profile.whisper_ok` is not true, ask once (the `mark` skill says how); if they say no, give feedback from the task alone.
 - **Flagged items** (`open_flags`): rule on each one (COACHING §6).
 - **Scheduled runs** (`coach.run_problems`):
   - If a run failed, read its log (the path is in `detail`, under `learner_dir`) and fix the cause if you can.

@@ -60,7 +60,7 @@ For each piece:
 ## 3. Speaking
 
 1. **Get a transcript.** If `transcribed` is false:
-   - If `profile.whisper_ok` is not true, ask once, in their language: "To listen to your recordings I need a free speech-recognition model, about 0.5 GB. It runs only on this computer; nothing is sent anywhere. Shall I download it?" On a yes, set `"whisper_ok": true` in `profile.json`. On a no, give feedback on the task and the model answer only, and say you could not listen.
+   - First run `uv run --group speech oknos transcribe` (no `--download`). If the model is already on this computer it works, and no yes is needed: nothing is downloaded and nothing leaves the computer. Only if it says the model is not downloaded and `profile.whisper_ok` is not true, ask once, in their language: "To listen to your recordings I need a free speech-recognition model, about 0.5 GB. It runs only on this computer; nothing is sent anywhere. Shall I download it?" On a yes, set `"whisper_ok": true` in `profile.json`. On a no, give feedback on the task and the model answer only, and say you could not listen.
    - Run `uv run --group speech oknos transcribe`. If it says the model is not downloaded and they said yes, run it again with `--download`. The first run also installs the speech package, which takes a few minutes.
 2. **Remember what a transcript is.** It is what a machine heard, and beginners' Greek is hard for it. An odd word may be the recogniser's mistake, not theirs. Treat a word as their error only when the transcript makes sense otherwise and the error is a typical learner error (a wrong ending, a wrong article).
 3. **Write the feedback** with `kind: "speaking"`:

@@ -16,7 +16,7 @@ Fresh content every day, without the learner having to open you. This skill runs
 
 1. Run `uv run oknos report`. Read `coach/notes.md`.
 2. **Mark pending writing** with `.agents/skills/mark/SKILL.md`.
-   - In a scheduled run, transcribe speaking only if `profile.whisper_ok` is true and the model is already downloaded (no `--download`). Otherwise leave it for the check-in.
+   - In a scheduled run, transcribe speaking whenever the model is already downloaded: run `uv run --group speech oknos transcribe` without `--download` (no yes is needed to use what is already on this computer). Only if it says the model is not downloaded, leave it for the check-in, where the learner can be asked.
 3. **Decide how much to write:**
    - `generated_stock` shows more than about 40 unseen items in coach packs: write nothing new today. It would only pile up. Note it and skip to steps 5b and 5a (the podcast), then stop.
    - The learner has not practised for 3 days or more (`activity.days_since_last_practice`): write at most 5 items. A big pile is the last thing they need.

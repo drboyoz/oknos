@@ -45,9 +45,9 @@ ACTIONS: dict[str, Action] = {a.id: a for a in [
                 "something, say in one line of the summary that Settings → Study has it. Never ask for a star. "
                 "Your summary replaces step 6's message, so keep it to 4 lines; still write coach/message.json."),
     Action("mark", "feedback", "agent", "mark", ("plan",), (2, 6), shows="writing",
-           task="Mark every pending submission. Transcribe speaking only if profile.whisper_ok is true and the "
-                "speech model is already downloaded (never --download); otherwise give feedback on the task alone "
-                "and say so."),
+           task="Mark every pending submission. Transcribe speaking whenever the speech model is already "
+                "downloaded (`uv run --group speech oknos transcribe`, never --download); only if it is not, give "
+                "feedback on the task alone and say so."),
     Action("prep", "practice", "agent", "daily-prep", ("plan", "online"), (3, 10), shows="home"),
     Action("capture", "practice", "agent", "capture", ("plan",), (3, 8), input="text", shows="practise",
            task="Capture what the learner brought: every file in inbox/ and the learner's note below, if any. For "
@@ -180,7 +180,7 @@ def catalogue(conn, catalog) -> dict:
             row["count"] = n
             if not n:
                 row["ready"], row["note"] = False, "nothing_waiting"
-            elif pending.get("speaking") and not profile.get("whisper_ok"):
+            elif pending.get("speaking") and not profile.get("whisper_ok") and not _speech_model_here():
                 row["note"] = "speech_model"
         elif a.id == "capture":
             row["count"] = len(inbox)
@@ -371,3 +371,9 @@ def cli_steps(a: Action, value: str | None) -> list[str]:
 
 def path_ok(p: Path) -> bool:
     return p.resolve().is_relative_to(paths.learner_dir())
+
+
+def _speech_model_here() -> bool:
+    """The speech model is already on this computer: using it needs no yes (whisper_ok is about the download)."""
+    from . import transcribe
+    return transcribe.model_cached()
