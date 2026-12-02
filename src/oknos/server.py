@@ -16,7 +16,7 @@ from pydantic import BaseModel
 
 from oknos import chat as chat_mod
 from oknos import (coachfiles, curriculum, db, exams, films, health, lookup, mock, packs, paths, plan, podcast,
-                   readiness, scheduler, session, voice)
+                   progress, readiness, scheduler, session, voice)
 from oknos.checking import CheckError, check
 from oknos.packs import OPEN_TASKS, FormItem, SpeakItem, VocabItem, WriteItem
 
@@ -273,6 +273,11 @@ def create_app() -> FastAPI:
                 log.exception("readiness")
                 ready_brief = None
             try:
+                strip = progress.strip(conn, app.state.catalog, lang)
+            except Exception:  # the home screen must open even if this breaks
+                log.exception("progress strip")
+                strip = None
+            try:
                 # In the demo every visitor may see it once: their browser remembers, not the profile.
                 welcome = films.welcome_due(conn, profile) or paths.DEMO
             except Exception:  # the home screen must open even if this breaks
@@ -293,6 +298,7 @@ def create_app() -> FastAPI:
             "packs": [{"id": p.id, "title": p.manifest.title.model_dump(), "items": len(p.items)}
                       for p in app.state.catalog.packs],
             "stats": stats,
+            "progress": strip,
             "today": db.today().isoformat(),
             "welcome_film": welcome,
             "podcasts": _podcast_count(),
@@ -697,6 +703,20 @@ def create_app() -> FastAPI:
             return session.verb_table(conn, app.state.catalog, lang)
         finally:
             conn.close()
+
+    # ---------- the Progress screen ----------
+
+    @app.get("/api/progress")
+    def progress_view():
+        """The learner's record as a dashboard (src/oknos/progress.py)."""
+        profile = read_profile()
+        conn = db.open_db()
+        try:
+            out = progress.view(conn, app.state.catalog, _lang(profile), profile)
+            out["stats"] = session.home_stats(conn, app.state.catalog, _lang(profile))
+        finally:
+            conn.close()
+        return out
 
     # ---------- exam mode ----------
 

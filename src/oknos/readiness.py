@@ -23,7 +23,7 @@ from __future__ import annotations
 import math
 import sqlite3
 from collections import defaultdict
-from datetime import timedelta
+from datetime import date, timedelta
 from typing import Any
 
 from oknos import coachfiles, db, exams
@@ -170,25 +170,29 @@ def verdict(bp: exams.Blueprint, units: list[dict]) -> dict:
 
 
 def for_blueprint(conn: sqlite3.Connection, catalog: Catalog, bp: exams.Blueprint,
-                  firsts: dict[str, dict] | None = None) -> dict:
-    today = db.today()
+                  firsts: dict[str, dict] | None = None, as_of: date | None = None) -> dict:
+    """Readiness today, or as it stood at the end of the day `as_of` (the Progress screen's trend:
+    only evidence from before that day's end counts, and a mock's result is left out)."""
+    today = as_of or db.today()
     since = (today - timedelta(days=EVIDENCE_DAYS - 1)).isoformat()
+    until = today.isoformat()
     firsts = firsts if firsts is not None else first_attempts(conn)
     tagged = _evidence_items(catalog, bp)
     per_task: dict[str, list[dict]] = defaultdict(list)
     for key, task in tagged.items():
         f = firsts.get(key)
         # an item first met inside a chapter ("try it") was seen with its explanation: not a cold attempt
-        if f and f["ts"][:10] >= since and f["kind"] != "lesson":
+        if f and since <= f["ts"][:10] <= until and f["kind"] != "lesson":
             per_task[task].append({"ts": f["ts"], "share": f["score"], "timed": f["kind"] == "mock"})
     for task, marks in coach_marks(conn, catalog, bp, since).items():
-        per_task[task].extend({"ts": m["ts"], "share": m["share"], "timed": m["mock"]} for m in marks)
+        per_task[task].extend({"ts": m["ts"], "share": m["share"], "timed": m["mock"]} for m in marks
+                              if m["ts"][:10] <= until)
     for ev in per_task.values():
         ev.sort(key=lambda e: e["ts"], reverse=True)
     units = [unit_readiness(bp, u, per_task) for u in bp.units]
     try:
         from oknos import mock
-        latest = mock.latest_unit_results(conn, bp.id)
+        latest = {} if as_of else mock.latest_unit_results(conn, bp.id)
     except Exception:  # no mock tables yet, or a broken mock file: readiness still works
         latest = {}
     for u in units:
