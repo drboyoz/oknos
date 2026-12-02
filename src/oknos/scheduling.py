@@ -76,20 +76,63 @@ def claude_tools(online: bool) -> list[str]:
     return tools + (["WebFetch", "WebSearch"] if online else [])
 
 
+_found: dict[str, str | None] = {}
+
+
 def find_agent(agent: str) -> str | None:
     """The agent's executable. The official installers put it in ~/.local/bin (Claude Code) or the
-    npm folder, which a scheduled task's PATH often lacks, so those are checked too."""
+    npm folder, which a scheduled task's PATH often lacks, so those are checked too; the Codex desktop app
+    (Windows Store) keeps its command-line program inside the app's own folder."""
+    if agent in _found:
+        return _found[agent]
     exe = shutil.which(agent)
+    if not exe:
+        home = Path.home()
+        names = [f"{agent}.exe", f"{agent}.cmd", agent] if os.name == "nt" else [agent]
+        folders = [home / ".local" / "bin", home / ".claude" / "local", Path(os.environ.get("APPDATA", home)) / "npm",
+                   home / ".npm-global" / "bin", Path("/usr/local/bin"), Path("/opt/homebrew/bin")]
+        exe = next((str(folder / name) for folder in folders for name in names if (folder / name).is_file()), None)
+    if not exe and agent == "codex" and os.name == "nt":
+        exe = _codex_store_app()
     if exe:
-        return exe
-    home = Path.home()
-    names = [f"{agent}.exe", f"{agent}.cmd", agent] if os.name == "nt" else [agent]
-    folders = [home / ".local" / "bin", home / ".claude" / "local", Path(os.environ.get("APPDATA", home)) / "npm",
-               home / ".npm-global" / "bin", Path("/usr/local/bin"), Path("/opt/homebrew/bin")]
-    for folder in folders:
-        for name in names:
-            if (folder / name).is_file():
-                return str(folder / name)
+        _found[agent] = exe  # a missing agent is looked for again next time (it may be installed meanwhile)
+    return exe
+
+
+def _codex_store_app() -> str | None:
+    try:
+        out = subprocess.run(
+            ["powershell.exe", "-NoProfile", "-NonInteractive", "-Command",
+             "(Get-AppxPackage -Name OpenAI.Codex | Select-Object -First 1).InstallLocation"],
+            capture_output=True, text=True, timeout=8, creationflags=subprocess.CREATE_NO_WINDOW)
+        place = out.stdout.strip()
+        exe_path = Path(place) / "app" / "resources" / "codex.exe"
+        if place and exe_path.is_file():
+            return str(exe_path)
+    except (OSError, subprocess.SubprocessError):
+        pass
+    return None
+
+
+def _profile() -> dict:
+    try:
+        data = json.loads(paths.profile_path().read_text(encoding="utf-8-sig"))
+        return data if isinstance(data, dict) else {}
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
+def runs_agent(explicit: str | None = None, profile: dict | None = None) -> str | None:
+    """The agent a run uses: the one asked for, else the learner's choice for runs (Settings → Agents,
+    `runs.agent`), else Codex when it is installed (its runs are narrowed to the learner folder and spend the
+    ChatGPT plan, not Claude's; the maintainer's choice of 2026-12-02), else Claude Code."""
+    if explicit:
+        return explicit
+    profile = _profile() if profile is None else profile
+    order = [(profile.get("runs") or {}).get("agent"), "codex", "claude"]
+    for agent in order:
+        if agent in ("claude", "codex") and find_agent(agent):
+            return agent
     return None
 
 
@@ -110,9 +153,23 @@ def agent_command(agent: str, skill: str, text: str | None = None, *, online: bo
         return [exe, "-p", text, "--output-format", "stream-json", "--verbose",
                 "--allowedTools", *claude_tools(online), "--disallowedTools", *NEVER, *deny]
     if agent == "codex":
-        # Codex has no per-folder rule: its sandbox lets it write in the repository (untested narrower).
-        return [exe, "exec", "--full-auto", *(["-o", str(result_file)] if result_file else []), text]
+        online = skill in ONLINE if online is None else online
+        return [exe, "exec", *codex_flags(online), *(["-o", str(result_file)] if result_file else []), text]
     return None
+
+
+def codex_flags(online: bool) -> list[str]:
+    """Codex's sandbox narrowed like Claude's rules: the learner folder is the working folder and the only
+    place it may write, with content/private/ added; the rest of the disk is readable. The network (and web
+    search) only for the skills that read the web. Checked on Windows on 2026-12-02: a write next to the
+    working folder is refused. (`--full-auto` is gone from Codex; it exits with "unexpected argument".)"""
+    flags = ["--sandbox", "workspace-write", "-C", str(paths.learner_dir()), "--skip-git-repo-check", "--json",
+             "-c", f"sandbox_workspace_write.network_access={'true' if online else 'false'}",
+             "-c", f'web_search="{"live" if online else "disabled"}"']
+    private = paths.REPO_ROOT / "content" / "private"
+    if private.is_dir():
+        flags += ["--add-dir", str(private)]
+    return flags
 
 
 # ---------- one agent run at a time ----------
@@ -225,7 +282,26 @@ def activity(log_file: Path, offset: int = 0) -> str | None:
                     if name in ("Read", "Write", "Edit") and target:
                         target = Path(str(target)).name
                     label = f"{name}: {str(target)[:80]}".rstrip(": ")
+        elif ev.get("type") == "item.started":  # Codex (--json)
+            label = _codex_label(ev.get("item") or {}) or label
     return label
+
+
+def _codex_label(item: dict) -> str | None:
+    kind = item.get("type")
+    if kind == "command_execution":
+        command = " ".join(str(item.get("command") or "").split())
+        if " -Command " in command:  # Codex on Windows wraps each command in PowerShell
+            command = command.split(" -Command ", 1)[1].strip("'\" ")
+        return f"Run: {command[:80]}"
+    if kind == "file_change":
+        names = [Path(str(c.get("path") or "")).name for c in item.get("changes") or []]
+        return f"Write: {', '.join(n for n in names if n)[:80]}".rstrip(": ")
+    if kind == "web_search":
+        return f"Web: {str(item.get('query') or '')[:80]}".rstrip(": ")
+    if kind == "mcp_tool_call":
+        return f"{item.get('server') or ''} {item.get('tool') or ''}".strip() or None
+    return None
 
 
 # ---------- a run ----------
@@ -235,13 +311,14 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
             wait_lock: int = LOCK_WAIT_S, on_start=None) -> dict:
     """Run one skill headless and log it (runs.log, the run's log file). Returns ok, detail, summary (the agent's
     last message), denied (writes the permission rules refused), log (relative) and offset."""
-    sched = coachfiles.schedule()
-    agent = agent or (sched.agent if sched else "claude")
+    agent = runs_agent(agent) or "claude"
     log_dir = paths.log_dir() / "runs"
     log_dir.mkdir(parents=True, exist_ok=True)
     log_file = log_dir / f"{db.today().isoformat()}-{skill}.log"
     rel = log_file.relative_to(paths.learner_dir()).as_posix()
     result_file = log_dir / f".{job or skill}.last.txt"
+    codex = agent == "codex" and not paths.env("AGENT_CMD")
+    text = text or prompt(skill, lang=_profile_lang())
     cmd = agent_command(agent, skill, text, online=online, deny=deny, result_file=result_file)
     out = {"ok": False, "detail": "", "summary": None, "denied": [], "log": rel, "offset": 0, "agent": agent}
     if cmd is None:
@@ -265,20 +342,36 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
             out["offset"] = log.tell()
             if on_start:
                 on_start(rel, out["offset"])
-            try:
-                flags = subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0
-                proc = subprocess.run(cmd, cwd=paths.REPO_ROOT, env=env, stdin=subprocess.DEVNULL, stdout=log,
-                                      stderr=subprocess.STDOUT, timeout=timeout, creationflags=flags)
-                code = proc.returncode
-            except subprocess.TimeoutExpired:
-                code = "timeout"
-            except OSError as e:
-                code = f"could not start: {e}"
+            if codex:  # its sandbox cannot start uv or Python: the app runs the oknos steps around it
+                cmd[-1] = codex_prompt(skill, cmd[-1], codex_prepare(skill, log))
+            run_start = time.time()
+            code = _call(cmd, env, log, timeout)
+            if codex and code == 0:
+                problems = codex_check(skill, run_start, log)
+                session = _codex_session(log_file, out["offset"])
+                if problems and session:
+                    log.write(f"\n--- the app's checks found problems: one more round ---\n{problems}\n")
+                    log.flush()
+                    # A resumed session keeps its working folder and sandbox; only the per-call settings again.
+                    net = skill in ONLINE if online is None else online
+                    again = [cmd[0], "exec", "resume", session, *codex_flags(net)[4:10], "-o", str(result_file),
+                             codex_fix_prompt(problems)]
+                    code = _call(again, env, log, timeout)
+                    problems = codex_check(skill, run_start, log) if code == 0 else problems
+                if problems:
+                    out["problems"] = problems
+                _oknos(["reload"], log)
     finally:
         release()
     minutes = round((time.monotonic() - started) / 60, 1)
     final, failure = None, None
     for ev in read_events(log_file, out["offset"]):
+        if ev.get("type") == "turn.failed":  # Codex
+            failure = str((ev.get("error") or {}).get("message") or "the turn failed")
+        elif ev.get("type") == "error" and ev.get("message"):
+            failure = str(ev["message"])
+        elif ev.get("type") == "turn.completed" and failure and failure.startswith("Reconnecting"):
+            failure = None  # Codex retried and went on
         if ev.get("type") == "result":
             if ev.get("is_error") or ev.get("subtype") != "success":
                 failure = str(ev.get("result") or ev.get("subtype") or "")
@@ -292,6 +385,8 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
         result_file.unlink(missing_ok=True)
     if final is None and code == 0:
         final = last_plain_line(log_file, out["offset"])
+    if failure is None and out.get("problems"):
+        failure = "the app's checks still found problems: " + out["problems"].splitlines()[0]
     ok = code == 0 and failure is None
     detail = f"exit={code} {minutes}min log={rel}"
     if not ok:
@@ -301,6 +396,106 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
     coachfiles.append_run(skill, ok, detail)
     out |= {"ok": ok, "detail": detail, "summary": final, "minutes": minutes}
     return out
+
+
+def _call(cmd: list[str], env: dict, log, timeout: int):
+    try:
+        flags = subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0
+        return subprocess.run(cmd, cwd=paths.REPO_ROOT, env=env, stdin=subprocess.DEVNULL, stdout=log,
+                              stderr=subprocess.STDOUT, timeout=timeout, creationflags=flags).returncode
+    except subprocess.TimeoutExpired:
+        return "timeout"
+    except OSError as e:
+        return f"could not start: {e}"
+
+
+# ---------- the oknos steps of a Codex run ----------
+
+def _oknos(args: list[str], log, out_file: Path | None = None) -> tuple[int, str]:
+    """Run one of the app's own commands for a Codex run; its output to out_file (or returned)."""
+    env = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8")
+    flags = subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0
+    try:
+        proc = subprocess.run([sys.executable, "-m", "oknos", *args], cwd=paths.REPO_ROOT, env=env, capture_output=True,
+                              timeout=600, creationflags=flags)
+    except (OSError, subprocess.SubprocessError) as e:
+        log.write(f"[oknos {' '.join(args)}] could not run: {e}\n")
+        return 1, ""
+    text = proc.stdout.decode("utf-8", "replace")
+    if out_file is not None:
+        out_file.write_text(text, encoding="utf-8")
+    log.write(f"[oknos {' '.join(args)}] exit={proc.returncode}{f' -> {out_file.name}' if out_file else ''}\n")
+    log.flush()
+    return proc.returncode, text + proc.stderr.decode("utf-8", "replace")
+
+
+def run_dir() -> Path:
+    return coachfiles.coach_dir() / "run"
+
+
+def codex_prepare(skill: str, log) -> list[str]:
+    """Before a Codex run: what the skill would ask `uv run oknos` for, written into the learner folder."""
+    folder = run_dir()
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob("*"):
+        old.unlink(missing_ok=True)
+    made = []
+    if skill != "watch":
+        _oknos(["report"], log, folder / "report.json")
+        made.append(f"`uv run oknos report` -> {(folder / 'report.json').as_posix()}")
+        if skill in ("coach", "tutor", "daily-prep"):
+            _oknos(["report", "--words"], log, folder / "report-words.json")
+            made.append(f"`uv run oknos report --words` -> {(folder / 'report-words.json').as_posix()}")
+    if skill == "capture":
+        _oknos(["extract"], log, folder / "extract.txt")
+        made.append(f"`uv run oknos extract` -> {(folder / 'extract.txt').as_posix()}")
+    if skill == "daily-prep" and (_profile().get("podcast") or {}).get("personal"):
+        _oknos(["podcast", "material", "daily"], log, folder / "podcast-material.json")
+        made.append(f"`uv run oknos podcast material daily` -> {(folder / 'podcast-material.json').as_posix()}")
+    return made
+
+
+def codex_prompt(skill: str, text: str, made: list[str]) -> str:
+    repo = paths.REPO_ROOT.as_posix()
+    ready = "\n".join(f"- {m}" for m in made) or "- (nothing needed)"
+    return (f"{text}\n\nHOW THIS RUN WORKS (Codex). The repository is {repo}: every path in the skill and above is "
+            f"relative to it (this skill's file: {repo}/.agents/skills/{skill}/SKILL.md). Your working folder is the "
+            f"learner folder, {paths.learner_dir().as_posix()}, the only place you can write, besides content/private/. "
+            "Your sandbox cannot start uv or Python, so never run `uv run …` or `python …`: the app does those steps. "
+            f"It has already run these for you; read the files:\n{ready}\n"
+            "Where the skill says to run `oknos validate` or `oknos reload`, skip it: the app validates and reloads "
+            "when you finish, and sends you any problems it finds. It also runs `oknos podcast check` on a script you "
+            "write. Steps that need other oknos commands (voice build, podcast render, transcribe, schedule, health) "
+            "are skipped; say so in the summary only if it matters to the learner. "
+            "Never read learner/secrets.env.")
+
+
+def codex_fix_prompt(problems: str) -> str:
+    return ("The app checked what you wrote and found these problems. Fix them in the files (same rules as before), "
+            "then finish again with the short summary for the learner.\n\n" + problems[:6000])
+
+
+def codex_check(skill: str, since: float, log) -> str:
+    """After a Codex run: the checks the skill would have run itself. Returns the problems, or ""."""
+    problems = []
+    code, text = _oknos(["validate", str(paths.learner_dir())], log)
+    if code != 0:
+        problems.append("`oknos validate` of the learner folder:\n" + text.strip()[-3000:])
+    if skill == "podcast":
+        root = paths.learner_dir() / "podcasts"
+        fresh = [p for p in root.glob("*/script.json") if p.stat().st_mtime >= since] if root.is_dir() else []
+        for script in fresh:
+            code, text = _oknos(["podcast", "check", script.parent.name], log)
+            if code != 0:
+                problems.append(f"`oknos podcast check {script.parent.name}`:\n" + text.strip()[-3000:])
+    return "\n\n".join(problems)
+
+
+def _codex_session(log_file: Path, offset: int) -> str | None:
+    for ev in read_events(log_file, offset):
+        if ev.get("type") == "thread.started" and ev.get("thread_id"):
+            return str(ev["thread_id"])
+    return None
 
 
 def run(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S) -> tuple[bool, str]:

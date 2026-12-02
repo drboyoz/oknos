@@ -72,32 +72,8 @@ def _t(lang: str, key: str, **kw) -> str:
 
 # ---------- which agent ----------
 
-def _codex_exe() -> str | None:
-    exe = scheduling.find_agent("codex")
-    if exe or os.name != "nt":
-        return exe
-    # The Codex desktop app keeps its command-line program inside the app's own folder.
-    try:
-        out = subprocess.run(
-            ["powershell.exe", "-NoProfile", "-NonInteractive", "-Command",
-             "(Get-AppxPackage -Name OpenAI.Codex | Select-Object -First 1).InstallLocation"],
-            capture_output=True, text=True, timeout=8, creationflags=subprocess.CREATE_NO_WINDOW)
-        place = out.stdout.strip()
-        exe_path = Path(place) / "app" / "resources" / "codex.exe"
-        if place and exe_path.is_file():
-            return str(exe_path)
-    except (OSError, subprocess.SubprocessError):
-        pass
-    return None
-
-
-_found: dict[str, str | None] = {}
-
-
 def find(agent: str) -> str | None:
-    if agent not in _found:
-        _found[agent] = scheduling.find_agent("claude") if agent == "claude" else _codex_exe()
-    return _found[agent]
+    return scheduling.find_agent(agent)
 
 
 def pick(profile: dict) -> tuple[str | None, list[str] | None]:
@@ -136,10 +112,14 @@ def _path(thread_id: str) -> Path:
 
 
 def load(thread_id: str) -> dict:
-    try:
-        return json.loads(_path(thread_id).read_text(encoding="utf-8"))
-    except (FileNotFoundError, json.JSONDecodeError):
-        raise KeyError(thread_id) from None
+    for attempt in range(5):
+        try:
+            return json.loads(_path(thread_id).read_text(encoding="utf-8"))
+        except (FileNotFoundError, json.JSONDecodeError):
+            raise KeyError(thread_id) from None
+        except PermissionError:  # Windows, while a save replaces the file (the voice chat saves line by line)
+            time.sleep(0.05 * (attempt + 1))
+    raise KeyError(thread_id)
 
 
 def save(thread: dict) -> None:

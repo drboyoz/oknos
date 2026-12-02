@@ -4196,10 +4196,18 @@ const SETTINGS_BODY = {
     const names = { claude: "Claude Code", codex: "Codex" };
     const agentLabel = (a) => found[a] === false ? `${names[a]} · ${t("set_not_found")}` : names[a];
     const models = { sonnet: t("set_model_sonnet"), opus: t("set_model_opus"), haiku: t("set_model_haiku") };
+    const f = ui.data.fields;
+    const title = (v) => v.charAt(0).toUpperCase() + v.slice(1);
     return h("div", { class: "set-body" },
-      setGroup(null,
-        setRow("chat.agent", setSelect(ui, "chat.agent", [["", t("set_auto_agent")], ...ui.data.fields["chat.agent"].options.map(a => [a, agentLabel(a)])])),
-        setRow("chat.model", setSelect(ui, "chat.model", ui.data.fields["chat.model"].options.map(m => [m, models[m] || m])))),
+      setGroup("set_group_chat",
+        setRow("chat.agent", setSelect(ui, "chat.agent", [["", t("set_auto_agent")], ...f["chat.agent"].options.map(a => [a, agentLabel(a)])])),
+        setRow("chat.model", setSelect(ui, "chat.model", f["chat.model"].options.map(m => [m, models[m] || m])))),
+      setGroup("set_group_runs",
+        setRow("runs.agent", setSelect(ui, "runs.agent", [["", t("set_auto_runs")], ...f["runs.agent"].options.map(a => [a, agentLabel(a)])]))),
+      setGroup("set_group_voice",
+        setRow("voice_chat.enabled", setToggle(ui, "voice_chat.enabled")),
+        setRow("voice_chat.voice", setSelect(ui, "voice_chat.voice", f["voice_chat.voice"].options.map(v => [v, title(v)])))),
+      found.codex === false ? h("p", { class: "set-note" }, t("set_voice_needs_codex")) : null,
       h("p", { class: "small muted" }, t("set_chat_note")));
   },
 

@@ -105,14 +105,10 @@ def _profile() -> dict:
 
 
 def agent_name(profile: dict | None = None) -> str | None:
-    """The agent a run would use: the schedule's, else the chat's choice, else the first found."""
+    """The agent a run would use: the learner's choice for runs, else the schedule's, the chat's, the first found."""
     if paths.env("AGENT_CMD"):
         return "claude"
-    sched = coachfiles.schedule()
-    if sched and scheduling.find_agent(sched.agent):
-        return sched.agent
-    agent, _ = chat.pick(profile if profile is not None else _profile())
-    return agent
+    return scheduling.runs_agent(None, profile if profile is not None else _profile())
 
 
 def _pending(conn) -> dict:

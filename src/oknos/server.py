@@ -21,6 +21,7 @@ from oknos import chat as chat_mod
 from oknos import extract as extract_mod
 from oknos import jobs as jobs_mod
 from oknos import settings as settings_mod
+from oknos import voicechat as voicechat_mod
 from oknos import (coachfiles, curriculum, db, exams, films, health, lookup, mock, packs, paths, plan, podcast,
                    progress, readiness, scheduler, scheduling, session, voice)
 from oknos.checking import CheckError, check
@@ -164,6 +165,15 @@ class ChatIn(BaseModel):
 
 class ChatStopIn(BaseModel):
     thread_id: str
+
+
+class VoiceStartIn(BaseModel):
+    thread_id: str | None = None
+    context: dict[str, Any] | None = None
+
+
+class VoiceContextIn(BaseModel):
+    context: dict[str, Any] | None = None
 
 
 class ActionIn(BaseModel):
@@ -910,7 +920,9 @@ def create_app() -> FastAPI:
 
     @app.get("/api/chat/status")
     def chat_status():
-        return chat_mod.status(read_profile())
+        profile = read_profile()
+        out = chat_mod.status(profile)
+        return out if paths.DEMO else out | {"voice": voicechat_mod.status(profile)}
 
     @app.get("/api/chat/threads")
     def chat_threads():
@@ -961,6 +973,62 @@ def create_app() -> FastAPI:
     def chat_stop(body: ChatStopIn, request: Request):
         _same_origin(request)
         return {"stopped": chat_mod.stop(body.thread_id)}
+
+    # ---------- the voice chat: Codex's realtime voice (src/oknos/voicechat.py) ----------
+
+    def _screen(context: dict | None, lang: str) -> str:
+        conn = db.open_db()
+        try:
+            return chat_mod.describe(context or {}, app.state.catalog, conn, lang)
+        finally:
+            conn.close()
+
+    @app.post("/api/voicechat/start")
+    def voice_start(body: VoiceStartIn, request: Request):
+        _not_in_demo()
+        _same_origin(request)
+        profile = read_profile()
+        lang = _lang(profile)
+        conn = db.open_db()
+        try:
+            lesson = chat_mod.lesson_title(conn, app.state.catalog, lang)
+        finally:
+            conn.close()
+        ctx = body.context or {}
+        try:
+            return voicechat_mod.start(_screen(ctx, lang), profile=profile, lesson=lesson, lang=lang,
+                                       thread_id=body.thread_id, label=str(ctx.get("label") or "")[:120])
+        except voicechat_mod.VoiceError as e:
+            logging.getLogger("oknos").warning("voice chat did not start: %s", e)
+            raise HTTPException(409 if e.code in ("busy", "consent") else 503, e.code) from None
+
+    @app.get("/api/voicechat/events")
+    def voice_events():
+        _not_in_demo()
+        return StreamingResponse(voicechat_mod.events(), media_type="application/x-ndjson",
+                                 headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
+
+    @app.post("/api/voicechat/audio", status_code=204)
+    async def voice_audio(request: Request):
+        # the microphone, a tenth of a second at a time: 24 kHz mono PCM16, sent on to Codex
+        _not_in_demo()
+        _same_origin(request)
+        data = await request.body()
+        if not data or len(data) > 96_000 or len(data) % 2:
+            raise HTTPException(422, "send 16-bit mono audio, at most two seconds a time")
+        if not voicechat_mod.hear(data):
+            raise HTTPException(409, "no voice chat is running")
+
+    @app.post("/api/voicechat/context")
+    def voice_context(body: VoiceContextIn, request: Request):
+        _not_in_demo()
+        _same_origin(request)
+        return {"told": voicechat_mod.tell(_screen(body.context, _lang(read_profile())))}
+
+    @app.post("/api/voicechat/stop")
+    def voice_stop(request: Request):
+        _same_origin(request)
+        return voicechat_mod.stop() or {}
 
     # ---------- the coach's runs: the Koç screen (src/oknos/actions.py, jobs.py) ----------
 

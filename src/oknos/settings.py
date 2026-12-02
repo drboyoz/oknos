@@ -13,7 +13,7 @@ import shutil
 from dataclasses import dataclass, field
 from typing import Any
 
-from oknos import chat, coachfiles, curriculum, paths, tailnet, voice
+from oknos import chat, coachfiles, curriculum, paths, tailnet, voice, voicechat
 from oknos.packs import Catalog
 
 LEVELS = ("A1", "A2", "B1")
@@ -61,6 +61,9 @@ def _fields(catalog: Catalog | None, profile: dict) -> dict[str, Field]:
         Field("podcast.elevenlabs_queue", "bool", default=False),
         Field("chat.agent", "choice", chat.AGENTS, unset=True),
         Field("chat.model", "choice", models, default=chat.DEFAULT_MODEL, unset=True),
+        Field("runs.agent", "choice", chat.AGENTS, unset=True),
+        Field("voice_chat.enabled", "bool", default=False),
+        Field("voice_chat.voice", "choice", voicechat.VOICES, default=voicechat.DEFAULT_VOICE, unset=True),
     ]}
 
 

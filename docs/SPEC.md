@@ -940,7 +940,7 @@ Phase 4 additions (2026-11-16):
   - The group pins `av>=16,<17`: faster-whisper 1.2 crashes with av 17 and later (`metadata_errors`).
   - Tested on a 17-second recording made with the offline Greek voice. The transcript kept the learner's errors (`σε το πάρκο`, `Χθες πηγαίνω`) and misheard only a place name.
 - **Scheduled runs:**
-  - `oknos run <skill>` runs `claude -p` with a fixed tool allow-list (or `codex exec --full-auto`), writes its output to `learner/logs/runs/`, and always appends to `coach/runs.log`;
+  - `oknos run <skill>` runs `claude -p` with a fixed tool allow-list (or `codex exec` in its `workspace-write` sandbox on the learner folder, the app doing the `oknos` steps around it), writes its output to `learner/logs/runs/`, and always appends to `coach/runs.log`;
   - `oknos schedule add|list|remove` writes the OS entry (Windows `schtasks` with `pythonw`, launchd, cron) and `coach/schedule.json`;
   - the home screen shows a failed run, or one missing for two periods;
   - the agent is found on PATH or in its installer's default folder (`~/.local/bin`, the npm folder), because a scheduled task's PATH often lacks them;

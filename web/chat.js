@@ -53,10 +53,21 @@ export async function mountChat(O) {
   input.value = kept(KEEP.draft, "");
   const sendBtn = h("button", { class: "chat-send", type: "submit", title: t("chat_send"), "aria-label": t("chat_send") }, icon("send"));
   const status = h("p", { class: "chat-status", role: "status" });
+  // The voice chat (src/oknos/voicechat.py): Codex's realtime voice, started from the mic button.
+  const voice = info.voice || { available: false };
+  const vs = { on: false, ctx: null, stream: null, tap: null, abort: null, live: {}, thread: null, muted: false };
+  const micBtn = h("button", { class: "chat-mic", type: "button", title: t("voice_start"), "aria-label": t("voice_start"),
+    hidden: !voice.available, onclick: () => voiceStart() }, icon("mic"));
+  const voiceDot = h("span", { class: "chat-voice-dot", "aria-hidden": "true" });
+  const voiceLabel = h("span", { class: "chat-voice-label", role: "status" });
+  const muteBtn = h("button", { type: "button", class: "chat-icon-btn", title: t("voice_mute"), "aria-label": t("voice_mute"),
+    onclick: () => voiceMute() }, icon("mic"));
+  const endBtn = h("button", { type: "button", class: "chat-voice-end-btn", onclick: () => voiceEnd() }, icon("stop"), " ", t("voice_end"));
+  const voiceBar = h("div", { class: "chat-voice", hidden: true }, voiceDot, voiceLabel, muteBtn, endBtn);
   const form = h("form", { class: "chat-compose" },
-    ctxToggle, h("div", { class: "chat-row" }, input, sendBtn), status);
+    ctxToggle, h("div", { class: "chat-row" }, micBtn, input, sendBtn), status);
   const panel = h("section", { class: `chat-panel size-${ui.size}`, role: "dialog", "aria-labelledby": "chat-title", hidden: true },
-    head, historyBox, log, chips, form);
+    head, historyBox, log, chips, voiceBar, form);
   document.body.append(launcher, panel);
 
   sub.textContent = info.available ? t("chat_via", { agent: info.name }) : t("chat_unavailable_short");
@@ -75,6 +86,7 @@ export async function mountChat(O) {
       scrollDown();
     } else {
       historyBox.hidden = true;
+      if (vs.on) voiceEnd();  // closing the panel ends a voice chat
       launcher.focus({ preventScroll: true });
     }
   }
@@ -108,6 +120,7 @@ export async function mountChat(O) {
     launcher.hidden = !panel.hidden || !!state.mock;
     if (state.mock && !panel.hidden) setOpen(false);
     refreshContext();
+    if (vs.on && vs.thread && ui.attach) voiceTell();
   });
   document.addEventListener("selectionchange", () => { if (!panel.hidden && !ui.busy) refreshContext(); });
   window.addEventListener("scroll", () => { if (!panel.hidden && state.chapter) refreshContext(); }, { passive: true });
@@ -421,6 +434,276 @@ export async function mountChat(O) {
     if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); send(); }
   });
   form.addEventListener("submit", (e) => { e.preventDefault(); send(); });
+
+  // ---------- the voice chat ----------
+  function post(url, body) {
+    return fetch(url, { method: "POST", headers: { "Content-Type": "application/json", "X-Oknos-Lang": state.lang },
+      body: JSON.stringify(body || {}) });
+  }
+
+  function setVoice(mode) {
+    // mode: off | connecting | live | hearing
+    const on = mode !== "off";
+    voiceBar.hidden = !on;
+    form.hidden = on;
+    voiceBar.dataset.mode = mode;
+    panel.classList.toggle("voice-on", on);  // no follow-up chips while talking
+    sub.textContent = on ? t("chat_via", { agent: "Codex" }) // the voice is Codex's, whatever the text chat uses
+      : info.available ? t("chat_via", { agent: info.name }) : t("chat_unavailable_short");
+    voiceLabel.textContent = mode === "connecting" ? t("voice_connecting") : vs.muted ? t("voice_muted")
+      : mode === "hearing" ? t("voice_hearing") : on ? t("voice_live") : "";
+    newBtn.disabled = on;
+    historyBtn.disabled = on;
+  }
+
+  function consentCard() {
+    log.querySelector(".chat-intro")?.remove();
+    log.querySelector(".chat-voice-consent")?.remove();
+    const card = h("div", { class: "chat-msg agent chat-voice-consent" },
+      h("p", {}, h("strong", {}, t("voice_consent_title"))),
+      h("p", { class: "small" }, t("voice_consent_text")),
+      h("div", { class: "chat-voice-actions" },
+        h("button", { type: "button", onclick: async () => {
+          try {
+            const res = await post("/api/settings", { changes: { "voice_chat.enabled": true } });
+            if (!res.ok) throw new Error(String(res.status));
+          } catch { status.textContent = t("chat_failed"); return; }
+          voice.enabled = true;
+          card.remove();
+          voiceStart();
+        } }, t("voice_consent_yes")),
+        h("button", { type: "button", class: "secondary", onclick: () => card.remove() }, t("voice_consent_no"))));
+    log.append(card);
+    scrollDown();
+  }
+
+  // The microphone goes to the server as 24 kHz mono PCM16, a tenth of a second at a time, in order; the
+  // tutor's voice comes back on the event stream and is played gaplessly. While it plays, the microphone
+  // sends silence: with no echo cancellation of our own playback, the tutor would hear itself.
+  const TAP = "class Tap extends AudioWorkletProcessor { process(inputs) { const ch = inputs[0] && inputs[0][0];"
+    + " if (ch) this.port.postMessage(ch.slice(0)); return true; } } registerProcessor('oknos-tap', Tap);";
+
+  async function voiceStart() {
+    if (ui.busy || vs.on || !voice.available) return;
+    if (!voice.enabled) return consentCard();
+    if (!navigator.mediaDevices?.getUserMedia || !window.AudioWorkletNode) return voiceFail("voice_err_browser");
+    vs.on = true;
+    vs.live = {};
+    vs.muted = false;
+    setVoice("connecting");
+    startNew();
+    log.querySelector(".chat-intro")?.remove();
+    log.append(h("p", { class: "chat-voice-note muted small" }, icon("mic"), " ", t("voicechat_title")));
+    try {
+      vs.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
+    } catch { return voiceFail("voice_err_mic"); }
+    try {
+      vs.ctx = new AudioContext();
+      await vs.ctx.resume();
+      vs.playHead = 0;
+      vs.sources = new Set();
+      const c = ui.attach ? context() : { screen: "none", label: "" };
+      const res = await post("/api/voicechat/start", { context: c });
+      if (!res.ok) {
+        let code = "failed";
+        try { code = (await res.json()).detail || code; } catch { /* the generic message */ }
+        return voiceFail(`voice_err_${code}`);
+      }
+      const ans = await res.json();
+      if (!vs.on) { post("/api/voicechat/stop"); return; }  // ended while connecting
+      vs.thread = ans.thread;
+      ui.thread = ans.thread;
+      keep(KEEP.thread, ans.thread);
+      vs.rate = ans.rate || 24000;
+      await micOn();
+      setVoice("live");
+      voiceListen();
+    } catch {
+      voiceFail("voice_err_failed");
+    }
+  }
+
+  async function micOn() {
+    const ctx = vs.ctx;
+    const url = URL.createObjectURL(new Blob([TAP], { type: "text/javascript" }));
+    try { await ctx.audioWorklet.addModule(url); } finally { URL.revokeObjectURL(url); }
+    const src = ctx.createMediaStreamSource(vs.stream);
+    const tap = new AudioWorkletNode(ctx, "oknos-tap");
+    const quiet = ctx.createGain();
+    quiet.gain.value = 0;  // the tap must be in the graph to run; nothing of it is heard
+    src.connect(tap).connect(quiet).connect(ctx.destination);
+    vs.tap = tap;
+    const step = ctx.sampleRate / vs.rate;
+    const chunk = Math.round(vs.rate / 10);
+    let carry = new Float32Array(0), pos = 0, pending = [];
+    tap.port.onmessage = (e) => {
+      if (!vs.on) return;
+      const input = new Float32Array(carry.length + e.data.length);
+      input.set(carry); input.set(e.data, carry.length);
+      const silent = vs.muted || ctx.currentTime < vs.playHead + 0.3;
+      while (pos < input.length - 1) {
+        const i = Math.floor(pos), f = pos - i;
+        const v = silent ? 0 : input[i] * (1 - f) + input[i + 1] * f;
+        pending.push(Math.max(-32768, Math.min(32767, Math.round(v * 32767))));
+        pos += step;
+      }
+      pos -= input.length - 1;
+      carry = input.slice(input.length - 1);
+      while (pending.length >= chunk) {
+        ship(Int16Array.from(pending.slice(0, chunk)));
+        pending = pending.slice(chunk);
+      }
+    };
+  }
+
+  function ship(pcm) {
+    vs.sending = (vs.sending || Promise.resolve()).then(() => !vs.on ? null
+      : fetch("/api/voicechat/audio", { method: "POST", headers: { "Content-Type": "application/octet-stream" }, body: pcm.buffer })
+        .then(r => { if (r.status === 409 && vs.on) voiceEnd("voice_err_cut"); })
+        .catch(() => {}));
+  }
+
+  function play(b64, rate) {
+    const ctx = vs.ctx;
+    if (!ctx) return;
+    const bin = atob(b64);
+    const n = bin.length >> 1;
+    if (!n) return;
+    const buf = ctx.createBuffer(1, n, rate || vs.rate);
+    const ch = buf.getChannelData(0);
+    for (let i = 0; i < n; i++) {
+      let v = bin.charCodeAt(2 * i) | (bin.charCodeAt(2 * i + 1) << 8);
+      if (v >= 0x8000) v -= 0x10000;
+      ch[i] = v / 32768;
+    }
+    const src = ctx.createBufferSource();
+    src.buffer = buf;
+    src.connect(ctx.destination);
+    const at = Math.max(ctx.currentTime + 0.05, vs.playHead);
+    src.start(at);
+    vs.playHead = at + buf.duration;
+    vs.sources.add(src);
+    src.onended = () => vs.sources?.delete(src);
+  }
+
+  function voiceBubble(role) {
+    // The line being spoken now: one per side, filled as the transcript comes.
+    if (!vs.live[role]) {
+      const body = h("div", { class: "chat-body streaming" });
+      const box = role === "user" ? h("div", { class: "chat-msg user" }, h("div", { class: "chat-bubble" }, body))
+        : h("div", { class: "chat-msg agent" }, body);
+      vs.live[role] = { box, body, text: "" };
+      log.append(box);
+    }
+    return vs.live[role];
+  }
+
+  async function voiceListen() {
+    vs.abort = new AbortController();
+    try {
+      const res = await fetch("/api/voicechat/events", { signal: vs.abort.signal });
+      const reader = res.body.getReader();
+      const decoder = new TextDecoder();
+      let buf = "";
+      for (;;) {
+        const { value, done } = await reader.read();
+        if (done) break;
+        buf += decoder.decode(value, { stream: true });
+        let nl;
+        while ((nl = buf.indexOf("\n")) >= 0) {
+          const line = buf.slice(0, nl).trim();
+          buf = buf.slice(nl + 1);
+          if (!line) continue;
+          let ev;
+          try { ev = JSON.parse(line); } catch { continue; }
+          if (ev.type === "audio") {
+            play(ev.data, ev.rate);
+            continue;
+          } else if (ev.type === "hearing") {
+            voiceBubble("user");
+            setVoice("hearing");
+          } else if (ev.type === "delta") {
+            const b = voiceBubble(ev.role);
+            b.text += ev.text;
+            b.body.textContent = b.text;
+            if (ev.role === "assistant") setVoice("live");
+          } else if (ev.type === "line") {
+            const b = voiceBubble(ev.role);
+            const final = ev.role === "user" ? userMsg(ev.text, "") : agentMsg(ev.text, [], null);
+            b.box.replaceWith(final);
+            delete vs.live[ev.role];
+            if (ev.role === "user") setVoice("live");
+          } else if (ev.type === "error") {
+            status.textContent = ev.text || t("voice_err_failed");
+          } else if (ev.type === "closed") {
+            if (vs.on) voiceEnd();
+            return;
+          }
+          scrollDown();
+        }
+      }
+    } catch { /* ended */ }
+  }
+
+  function voiceMute() {
+    vs.muted = !vs.muted;
+    vs.stream?.getAudioTracks().forEach(tr => { tr.enabled = !vs.muted; });
+    const label = vs.muted ? t("voice_unmute") : t("voice_mute");
+    muteBtn.title = label; muteBtn.setAttribute("aria-label", label);
+    muteBtn.classList.toggle("off", vs.muted);
+    setVoice(voiceBar.dataset.mode === "connecting" ? "connecting" : "live");
+  }
+
+  let tellTimer = null;
+  function voiceTell() {
+    clearTimeout(tellTimer);
+    tellTimer = setTimeout(() => { post("/api/voicechat/context", { context: context() }).catch(() => {}); }, 1500);
+  }
+
+  function voiceTeardown() {
+    vs.on = false;
+    vs.abort?.abort();
+    vs.stream?.getTracks().forEach(tr => tr.stop());
+    if (vs.tap) vs.tap.port.onmessage = null;
+    try { vs.ctx?.close(); } catch { /* gone */ }
+    vs.stream = vs.ctx = vs.tap = vs.sources = vs.sending = null;
+    for (const role of Object.keys(vs.live)) vs.live[role].box.remove();
+    vs.live = {};
+    setVoice("off");
+  }
+
+  function voiceFail(key) {
+    const started = !!vs.thread;
+    voiceTeardown();
+    if (started) post("/api/voicechat/stop").catch(() => {});
+    vs.thread = null;
+    log.append(h("div", { class: "chat-msg agent chat-error" }, h("p", {}, t(key) || t("voice_err_failed"))));
+    scrollDown();
+  }
+
+  async function voiceEnd(reason = null) {
+    if (!vs.on && !vs.thread) return;
+    const thread = vs.thread;
+    voiceTeardown();
+    vs.thread = null;
+    let out = {};
+    try { out = await (await post("/api/voicechat/stop")).json(); } catch { /* the thread is saved as it went */ }
+    if (reason) log.append(h("div", { class: "chat-msg agent chat-error" }, h("p", {}, t(reason))));
+    if (!thread) return;
+    const b = out.usage_before, a = out.usage_after;
+    const usage = b && a && b.five_hours !== undefined && a.five_hours !== undefined
+      ? t("voice_usage", { a: b.five_hours, b: a.five_hours, c: b.week, d: a.week }) : null;
+    log.append(h("div", { class: "chat-msg agent chat-voice-done" },
+      h("p", {}, t("voice_ended", { min: out.minutes ?? "?" })),
+      (out.lines || 0) > 1 ? h("div", { class: "chat-action chat-run" },
+        h("button", { type: "button", class: "secondary", onclick: () => {
+          if (ui.size === "full") setOpen(false);
+          O.openAction?.("tutor-save", thread, { from: "chat" });
+        } }, t("voice_save")),
+        h("p", { class: "muted small" }, t("voice_save_note"))) : null,
+      usage ? h("p", { class: "muted small" }, usage) : null));
+    scrollDown();
+  }
 
   if (kept(KEEP.open) === "1" && !state.mock) setOpen(true);
   // The Koç screen's "talk" card opens the chat with a first line ready to send (the learner sends it).

@@ -253,3 +253,84 @@ def test_a_scheduled_run_is_listed_with_the_others(agent, learner):
     job = jobs.recent(1)[0]
     assert job["action"] == "prep" and job["origin"] == "schedule" and job["state"] == "ok"
     assert "exit=0" in (learner / "coach" / "runs.log").read_text(encoding="utf-8")
+
+
+# ---------- Codex runs (its sandbox cannot start uv or Python: the app runs the oknos steps) ----------
+
+def test_a_codex_run_is_narrowed_to_the_learner_folder(learner, monkeypatch):
+    monkeypatch.delenv("OKNOS_AGENT_CMD", raising=False)
+    monkeypatch.setattr(scheduling, "find_agent", lambda agent: "codex.exe")
+    cmd = scheduling.agent_command("codex", "mark", "x")
+    assert "--full-auto" not in cmd  # gone from Codex: it exits with "unexpected argument"
+    assert cmd[cmd.index("--sandbox") + 1] == "workspace-write"
+    assert cmd[cmd.index("-C") + 1] == str(learner)
+    assert "sandbox_workspace_write.network_access=false" in cmd and 'web_search="disabled"' in cmd
+    online = scheduling.agent_command("codex", "watch", "x")
+    assert "sandbox_workspace_write.network_access=true" in online
+
+
+def test_a_codex_run_gets_its_oknos_steps_done_and_one_round_of_fixes(learner, monkeypatch):
+    monkeypatch.delenv("OKNOS_AGENT_CMD", raising=False)
+    monkeypatch.setattr(scheduling, "find_agent", lambda agent: "codex.exe")
+    calls = []
+
+    def fake_call(cmd, env, log, timeout):  # stands in for codex.exe
+        calls.append(cmd)
+        coach = learner / "coach"
+        coach.mkdir(parents=True, exist_ok=True)
+        out = cmd[cmd.index("-o") + 1]
+        if "resume" in cmd:
+            (coach / "message.json").unlink()        # the fix: the broken file is gone
+            open(out, "w", encoding="utf-8").write("Düzelttim.")
+        else:
+            log.write(json.dumps({"type": "thread.started", "thread_id": "t-123"}) + "\n")
+            log.write(json.dumps({"type": "item.started", "item": {"type": "file_change",
+                                  "changes": [{"path": str(coach / "message.json"), "kind": "add"}]}}) + "\n")
+            (coach / "message.json").write_text("{not json", encoding="utf-8")
+            open(out, "w", encoding="utf-8").write("Notunu yazdım.")
+        log.flush()
+        return 0
+
+    monkeypatch.setattr(scheduling, "_call", fake_call)
+    res = scheduling.execute("mark", "codex", text="Run the mark skill.", wait_lock=0)
+    assert res["ok"], res
+    first, again = calls
+    prompt = first[-1]
+    assert "never run `uv run" in prompt and "report.json" in prompt and "secrets.env" in prompt
+    assert (learner / "coach" / "run" / "report.json").stat().st_size > 0  # the app ran `oknos report`
+    assert again[:4] == ["codex.exe", "exec", "resume", "t-123"] and "message.json" in again[-1]
+    assert res["summary"] == "Düzelttim."
+    log = (learner / res["log"]).read_text(encoding="utf-8")
+    assert "one more round" in log
+    assert scheduling.activity(learner / res["log"], res["offset"]) == "Write: message.json"
+
+
+def test_a_codex_run_that_leaves_problems_fails(learner, monkeypatch):
+    monkeypatch.delenv("OKNOS_AGENT_CMD", raising=False)
+    monkeypatch.setattr(scheduling, "find_agent", lambda agent: "codex.exe")
+
+    def fake_call(cmd, env, log, timeout):
+        (learner / "coach").mkdir(parents=True, exist_ok=True)
+        (learner / "coach" / "message.json").write_text("{not json", encoding="utf-8")
+        if "resume" not in cmd:
+            log.write(json.dumps({"type": "thread.started", "thread_id": "t-9"}) + "\n")
+        return 0
+
+    monkeypatch.setattr(scheduling, "_call", fake_call)
+    res = scheduling.execute("mark", "codex", text="x", wait_lock=0)
+    assert not res["ok"] and "still found problems" in res["detail"]
+
+
+def test_the_runs_agent_follows_the_learners_choice(learner, monkeypatch):
+    monkeypatch.delenv("OKNOS_AGENT_CMD", raising=False)
+    monkeypatch.setattr(scheduling, "find_agent", lambda agent: f"{agent}.exe")
+    learner.mkdir(parents=True, exist_ok=True)
+    (learner / "profile.json").write_text(json.dumps({"chat": {"agent": "claude"}, "runs": {"agent": "codex"}}), encoding="utf-8")
+    assert scheduling.runs_agent() == "codex" and actions.agent_name() == "codex"
+    (learner / "profile.json").write_text(json.dumps({"chat": {"agent": "claude"}, "runs": {"agent": "claude"}}), encoding="utf-8")
+    assert scheduling.runs_agent() == "claude"
+    (learner / "profile.json").write_text(json.dumps({"chat": {"agent": "claude"}}), encoding="utf-8")
+    assert scheduling.runs_agent() == "codex"  # no choice: Codex when it is installed, whatever the chat uses
+    (learner / "profile.json").write_text(json.dumps({"runs": {"agent": "codex"}}), encoding="utf-8")
+    monkeypatch.setattr(scheduling, "find_agent", lambda agent: "claude.exe" if agent == "claude" else None)
+    assert scheduling.runs_agent() == "claude"  # the chosen one is not installed: the next found
