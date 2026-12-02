@@ -755,33 +755,34 @@ function coachTile(coach) {
       { skill: p.skill, date: fmtDate(p.since) })));
   }
   const text = coach.message ? (coach.message[state.lang] || coach.message.en || coach.message.tr) : null;
-  blocks.push(h("div", { class: "tile-head" }, donkey(text ? "ready" : "resting", 44),
-    h("div", {}, h("p", { class: "eyebrow" }, t("home_coach")),
-      coach.message ? h("p", { class: "small muted" }, fmtDate(coach.message.date)) : null)));
-  blocks.push(h("p", {}, text || t("home_coach_none")));
+  blocks.push(h("p", { class: "eyebrow" }, t("home_coach"), coach.message ? h("span", { class: "muted" }, ` · ${fmtDate(coach.message.date)}`) : null));
+  blocks.push(h("div", { class: "quote" }, donkey(text ? "ready" : "resting", 52), h("blockquote", {}, text || t("home_coach_none"))));
+  const indent = [];
   if (coach.running) {
-    blocks.push(h("p", { class: "co-home-run" }, h("span", { class: "co-pulse", "aria-hidden": "true" }),
+    indent.push(h("p", { class: "co-home-run" }, h("span", { class: "co-pulse", "aria-hidden": "true" }),
       t("home_coach_running", { what: coach.running.action ? t(`act_${coach.running.action}_title`) : coach.running.skill || "" })));
   } else if (coach.suggest) {
     const sg = coach.suggest;
-    blocks.push(h("div", { class: "co-home-suggest" }, h("p", { class: "small" }, t(`home_suggest_${sg.action}`, { n: sg.count || 0 })),
+    indent.push(h("div", { class: "co-home-suggest" }, h("p", {}, t(`home_suggest_${sg.action}`, { n: sg.count || 0 })),
       h("button", { class: "secondary small-btn", type: "button", onclick: () => window.oknos.openAction?.(sg.action, null) },
         t(`act_${sg.action}_btn`))));
   }
   if (coach.feedback_ready?.length) {
     const first = coach.feedback_ready[0];
-    blocks.push(h("button", { class: "secondary small-btn feedback-ready", type: "button", onclick: () => go("submission", first.id) },
+    indent.push(h("button", { class: "secondary small-btn feedback-ready", type: "button", onclick: () => go("submission", first.id) },
       t(first.kind === "speaking" ? "feedback_ready_speaking" : "feedback_ready_writing")));
   }
-  blocks.push(h("p", { class: "small muted" }, t("tutor_line")));
-  blocks.push(navLink("coach", [icon("coach"), t("home_coach_all")], null, "tile-link films-link"));
-  if (coach.submissions_total) blocks.push(navLink("writing", t("your_writing"), null, "tile-link"));
+  indent.push(h("p", { class: "small muted" }, t("tutor_line")));
+  const links = [navLink("coach", [icon("coach"), t("home_coach_all")])];
+  if (coach.submissions_total) links.push(navLink("writing", [icon("pen"), t("your_writing")]));
   const today = state.home?.podcast_today;
-  if (today) blocks.push(navLink("podcast", [icon("headphones"), t(today.kind === "weekly" ? "pod_link_week" : "pod_link_today",
-    { n: Math.max(1, Math.round((today.seconds || 0) / 60)) })], today.id, "tile-link films-link"));
-  if (state.home?.podcasts) blocks.push(navLink("podcast", [icon("headphones"), t("pod_link_home", { n: state.home.podcasts })], null, "tile-link films-link"));
-  blocks.push(navLink("films", [icon("film"), t("films_link_coach")], null, "tile-link films-link"));
-  return h("section", { class: "tile coach-tile" }, ...blocks);
+  if (today) links.push(navLink("podcast", [icon("headphones"), t(today.kind === "weekly" ? "pod_link_week" : "pod_link_today",
+    { n: Math.max(1, Math.round((today.seconds || 0) / 60)) })], today.id));
+  if (state.home?.podcasts) links.push(navLink("podcast", [icon("headphones"), t("pod_link_home", { n: state.home.podcasts })]));
+  links.push(navLink("films", [icon("film"), t("films_link_coach")]));
+  indent.push(h("ul", { class: "links" }, links.map(l => h("li", {}, l))));
+  blocks.push(h("div", { class: "coach-indent" }, indent));
+  return h("section", { class: "home-block coach-block" }, ...blocks);
 }
 
 function datesTile(coach) {
@@ -797,7 +798,7 @@ function datesTile(coach) {
     else { date = e.date; line = what; }
     return h("li", {}, h("span", { class: "date-chip" }, shortDate(date)), h("span", {}, line));
   });
-  return h("section", { class: "tile" }, h("p", { class: "eyebrow" }, icon("calendar"), t("home_dates")), h("ul", { class: "dates" }, rows));
+  return h("section", { class: "home-block dates-block" }, h("p", { class: "eyebrow" }, t("home_dates")), h("ul", { class: "dates" }, rows));
 }
 
 function shortDate(iso) {
@@ -850,42 +851,43 @@ async function renderHome() {
   const rope = status === "resume" && today.planned ? h("div", { class: "today-rope" },
     ropeBar(today.planned - today.left, today.planned),
     h("span", { class: "small muted" }, t("home_rope_line", { done: today.planned - today.left, total: today.planned }))) : null;
-  const hero = h("section", { class: "hero" },
+  const hero = h("section", { class: "hero today-tile" },
     h("p", { class: "eyebrow" }, `${t("home_today")} · ${fmtDate(state.home.today)}`),
     h("h1", { class: "greeting", lang: "el" }, hello),
     h("p", { class: "greeting-tr" }, `${helloT} · ${t("tagline")}`),
     status === "done" && na.kind !== "read" ? h("p", { class: "done-today" }, t("done_today")) : null,
     na.kind !== "read" && words?.new?.length && status !== "done"
       ? [h("p", { class: "eyebrow strip-head" }, t("home_new_words", { n: words.new_count })), wordStrip(words.new)] : null,
-    primary, ...second, rope,
-    first || !state.home.progress ? null : h("div", { class: "hs-wrap" }, homeStrip(state.home.progress)));
-  // The home as a "today" dashboard (2026-12-02): today and the lesson side by side, then the coach beside
-  // a stack of the exam and the dates. Cards in a row stretch to the same height, so no hole is left.
-  const side = [examTile(state.home), datesTile(state.home.coach)].filter(Boolean);
+    h("div", { class: "today-go" }, primary, ...second), rope);
+  // The home (2026-12-02, "Defter"): today's Aegean tile beside the lesson, a row of numbers, then the coach's
+  // note beside the exam and the dates. Columns are split by hairlines; the today tile is the one raised panel.
+  const lesson = lessonTile(state.home.curriculum, words);
   const coach = coachTile(state.home.coach);
+  const side = [examTile(state.home), datesTile(state.home.coach)].filter(Boolean);
   app.replaceChildren(
     ...appBar("home"),
-    h("div", { class: "home-dash" },
-      h("div", { class: "hd-row hd-top" }, hero, lessonTile(state.home.curriculum, words)),
-      coach || side.length ? h("div", { class: `hd-row hd-more${coach && side.length ? "" : " one"}` },
-        coach, side.length ? h("div", { class: "hd-stack" }, side) : null) : null),
+    h("div", { class: "home-a" },
+      h("div", { class: `cols${lesson ? "" : " one"}` }, hero, lesson),
+      first ? null : statsRow(state.home.progress),
+      coach || side.length ? h("div", { class: `cols rule${coach && side.length ? "" : " one"}` },
+        coach, side.length ? h("div", { class: "home-side" }, side) : null) : null),
   );
   document.getElementById("start").focus();
 }
 
-function homeStrip(pg) {
-  // A small strip of progress at the foot of today's card: the streak, words learned, this week's minutes,
-  // and the week's days; it opens the Progress screen.
+function statsRow(pg) {
+  // A row of three numbers under today, like a newspaper's: the streak, words learned, this week's minutes with
+  // the week's days. The row opens the Progress screen.
   if (!pg) return null;
   const s = pg.streak;
-  const dots = h("span", { class: "hs-week", "aria-hidden": "true" }, pg.week_days.map(d =>
+  const dots = h("span", { class: "week", "aria-hidden": "true" }, pg.week_days.map(d =>
     h("i", { class: `${d.studied ? "on" : ""}${d.date === state.home.today ? " today" : ""}`, title: shortDate(d.date) })));
-  const item = (n, label) => h("span", { class: "hs-item" }, h("strong", {}, n), h("span", { class: "small muted" }, label));
+  const stat = (n, label, extra = null) => h("span", { class: "stat" }, h("b", {}, n), h("span", {}, label), extra);
   return navLink("progress", [
-    item(String(s.current), t(s.current === 1 ? "hs_streak_one" : "hs_streak")),
-    item(intl(pg.words_learned), t("hs_words")),
-    item(String(pg.week_minutes), t("hs_minutes")),
-    dots, icon("arrow")], null, "home-strip");
+    stat(String(s.current), t(s.current === 1 ? "hs_streak_one" : "hs_streak")),
+    stat(intl(pg.words_learned), t("hs_words")),
+    stat(String(pg.week_minutes), t("hs_minutes"), dots),
+    h("span", { class: "go" }, t("nav_progress"), icon("arrow"))], null, "stats");
 }
 
 // ---------- theme: system, light or dark (phase 5c) ----------
@@ -2110,10 +2112,10 @@ function lessonTile(cur, words) {
     actions.push(h("button", { class: "secondary small-btn", type: "button",
       onclick: () => startSession("choose", [], { what: "all", stage: st.id, minutes: 10 }) }, t("stage_practise")));
   }
-  return h("section", { class: "tile lesson-tile" },
+  return h("section", { class: "home-block lesson-tile" },
     h("p", { class: "eyebrow" }, t("home_lesson", { n: cur.stages_done + 1, total: cur.stages_total })),
     h("button", { class: "lesson-head", type: "button", onclick: () => go("stage", st.id) },
-      ropeRing(st.core ? st.learned / st.core : 0, ringLabel(stageName(st), cur.stages_done + 1), 56),
+      ropeRing(st.core ? st.learned / st.core : 0, ringLabel(stageName(st), cur.stages_done + 1), 64),
       h("span", {}, h("strong", { class: "lesson-name" }, stageName(st)),
         st.theme ? h("span", { class: "muted lesson-theme" }, tr(st.theme)) : null)),
     progressBar(st.learned, st.core),
@@ -2121,7 +2123,7 @@ function lessonTile(cur, words) {
       st.chapter?.read ? ` · ✓ ${t("ch_was_read")}` : ""].join("")),
     words?.lesson?.length ? [h("p", { class: "eyebrow strip-head" }, t("home_in_lesson")), wordStrip(words.lesson)] : null,
     cur.next ? h("p", { class: "small muted" }, t("stage_next", { name: stageName(cur.next) })) : null,
-    h("div", { class: "tile-actions" }, actions));
+    h("div", { class: "row-btn" }, actions));
 }
 
 const LEVEL_NAMES = { A1: "lvl_a1", A2: "lvl_a2", B1: "lvl_b1" };
@@ -2727,6 +2729,12 @@ function readinessBar(u) {
   return bar;
 }
 
+function stateMark(st, text) {
+  // A state in a table's row: a small dot and its words, muted (olive above the line, terracotta below, Aegean close).
+  const dot = { above: "good", below: "bad", unclear: "accent" }[st] || "";
+  return h("span", { class: "st" }, h("i", { class: `dot ${dot}`, "aria-hidden": "true" }), text);
+}
+
 function unitLine(u) {
   if (u.state === "no_evidence") {
     return u.marked_by === "coach" && u.evidence === 0 ? t("r_not_scored")
@@ -2737,14 +2745,18 @@ function unitLine(u) {
 }
 
 function verdictText(v, short) {
+  return verdictParts(v, short).join(" ");
+}
+
+function verdictParts(v, short) {
   // The verdict, then which units decide it: below the line, too close, or without evidence.
   const parts = [t(`verdict_${v.state}`, { exam: short })];
-  if (v.state === "no_evidence") return parts[0];
+  if (v.state === "no_evidence") return parts;
   const list = (units) => (units || []).map(unitName).join(", ");
   if (v.below?.length) parts.push(t("verdict_below", { units: list(v.below) }));
   if (v.unclear?.length) parts.push(t("verdict_close", { units: list(v.unclear) }));
   if (v.no_evidence?.length) parts.push(t("verdict_none", { units: list(v.no_evidence) }));
-  return parts.join(" ");
+  return parts;
 }
 
 function examTile(home) {
@@ -2760,13 +2772,15 @@ function examTile(home) {
       try { localStorage.setItem("gc-exam", id); } catch { /* fine */ }
       rerender();
     } }, brief[id].short)));
-  const rows = r.units.map(u => h("div", { class: "area runit mini" },
-    h("span", { class: "area-name" }, unitName(u.unit)), readinessBar(u)));
-  return h("section", { class: "tile exam-tile" },
-    h("div", { class: "tile-top" }, h("p", { class: "eyebrow" }, icon("target"), t("exam_today")), sw),
-    h("p", { class: "weakest" }, verdictText({ state: r.verdict, ...Object.fromEntries(["below", "unclear", "no_evidence"].map(st => [st, r.units.filter(u => u.state === st).map(u => u.unit)])) }, r.short)),
-    h("div", { class: "areas" }, rows),
-    navLink("exam", [t("home_exam_link"), icon("arrow")], null, "tile-link"));
+  const rows = r.units.map(u => h("div", { class: "unit" },
+    h("span", {}, unitName(u.unit)), readinessBar(u),
+    h("span", { class: "num" }, u.state === "no_evidence" ? "—" : `${num(u.estimate)}/${num(u.points)}`)));
+  const [verdict, ...why] = verdictParts({ state: r.verdict, ...Object.fromEntries(["below", "unclear", "no_evidence"].map(st => [st, r.units.filter(u => u.state === st).map(u => u.unit)])) }, r.short);
+  return h("section", { class: "home-block exam-block" },
+    h("div", { class: "label-row" }, h("p", { class: "eyebrow" }, t("exam_today")), sw),
+    h("p", { class: "verdict" }, h("strong", {}, verdict), why.length ? why.join(" ") : null),
+    h("div", { class: "units" }, rows),
+    navLink("exam", [t("home_exam_link"), icon("arrow")], null, "more"));
 }
 
 function techniqueBlock(u) {
@@ -2856,7 +2870,7 @@ async function renderExam() {
         : t("r_untimed");
       return h("div", { class: `exam-unit ${u.state}` },
         h("div", { class: "area runit" }, h("span", { class: "area-name" }, unitName(u.unit)), readinessBar(u),
-          h("span", { class: `chip state-${u.state}` }, t(`state_${u.state}`))),
+          stateMark(u.state, t(`state_${u.state}`))),
         h("p", { class: "small" }, unitLine(u)),
         h("p", { class: "muted small" }, u.state === "no_evidence" ? "" : t("r_evidence", { n: u.evidence, timed: u.timed, date: u.last ? fmtDate(u.last) : "–" }), " ", mockLine),
         h("details", { class: "coverage" }, h("summary", { class: "small" }, t("coverage_title")),
@@ -3118,7 +3132,7 @@ function pgReadiness(p) {
         h("span", { class: "area-name" }, unitName(u.unit)),
         readinessBar(u),
         pgSpark(u),
-        h("span", { class: `chip state-${u.state}` }, t(`state_${u.state}`))))),
+        stateMark(u.state, t(`state_${u.state}`))))),
       h("p", { class: "small muted" }, t("pg_trend_line")),
       navLink("exam", [t("home_exam_link"), icon("arrow")], null, "tile-link"));
   };
@@ -3131,7 +3145,7 @@ function pgWeak(p) {
   return [h("ul", { class: "pg-weak" }, p.weak.map(w => h("li", {},
       h("span", { class: "pg-weak-el", lang: "el" }, w.el),
       h("span", { class: "muted small" }, w.meaning || ""),
-      h("span", { class: `chip ${w.last_right ? "st-learning" : "state-below"}` }, t("pg_wrong_n", { n: w.wrong, tries: w.tries }))))),
+      stateMark(w.last_right ? "unclear" : "below", t("pg_wrong_n", { n: w.wrong, tries: w.tries }))))),
     h("button", { class: "secondary small-btn", type: "button", onclick: () => startSession("choose", [], { what: "review", minutes: 10 }) },
       t("pg_weak_practise"))];
 }

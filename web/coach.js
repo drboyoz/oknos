@@ -7,6 +7,7 @@ const GROUPS = ["feedback", "practice", "exam", "listen", "talk"];
 const ICON_OF = { checkin: "chat", mark: "pen", prep: "calendar", capture: "upload", plan: "target", mock: "clipboard",
                   dates: "calendar", podcast: "headphones", "podcast-render": "headphones", speech: "mic", talk: "chat",
                   "tutor-save": "cards" };
+const COST_ICON = { plan: "key", online: "search", credits: "voice", download: "down", computer: "clock" };
 const ACCEPT = "image/*,.pdf,.docx,.xlsx,.pptx,.txt,.md,.csv,.tsv,.json,.html,.htm";
 const live = { running: null, timer: null, last: null, O: null, sheet: null };
 
@@ -20,10 +21,8 @@ function minutesLine(O, row) {
   return (lo ? O.t("co_minutes", { lo, hi }) : "") + typical;
 }
 
-function costBadges(O, cost, agent) {
-  return O.h("span", { class: "co-costs" }, cost.map(c => O.h("span", { class: `co-cost ${c === "plan" ? "plan" : c}` },
-    O.icon({ plan: "key", online: "search", credits: "voice", download: "down", computer: "clock" }[c] || "check"),
-    O.t(c === "plan" && agent === "Antigravity" ? "cost_plan_agy" : `cost_${c}`, { agent: agent || "Claude Code" }))));
+function costText(O, c, agent) {
+  return O.t(c === "plan" && agent === "Antigravity" ? "cost_plan_agy" : `cost_${c}`, { agent: agent || "Claude Code" });
 }
 
 function elapsed(O, since) {
@@ -269,6 +268,7 @@ function paintRunning(O, job) {
 }
 
 function runningCard(O, job) {
+  // While a run goes it takes the place of the suggestion: the screen's one panel.
   const what = job.action ? title(O, job.action) : O.t("co_scheduled_run", { skill: job.skill || "" });
   const stop = job.id ? O.h("button", { class: "secondary small-btn", type: "button", onclick: async (e) => {
     e.currentTarget.disabled = true;
@@ -277,25 +277,23 @@ function runningCard(O, job) {
     live.running = null;
     renderCoach(O);
   } }, O.icon("stop"), O.t("co_stop")) : null;
-  return O.h("article", { class: "co-run running" },
-    O.h("div", { class: "co-run-head" }, O.donkey("ready", 40),
-      O.h("div", {}, O.h("p", { class: "eyebrow" }, O.t("co_now")), O.h("h3", {}, `${what}…`),
-        O.h("p", { class: "small muted" }, elapsed(O, job.started || job.created),
-          job.origin === "schedule" ? ` · ${O.t("co_from_schedule")}` : ""))),
-    O.h("div", { class: "co-rope", "aria-hidden": "true" }, O.ropeBar(1, 1, "thin")),
-    job.activity ? O.h("p", { class: "small muted co-activity" }, job.activity) : null,
-    O.h("div", { class: "tile-actions" }, stop));
+  return O.h("article", { class: "proposal co-run running" },
+    O.donkey("ready", 44),
+    O.h("div", { class: "proposal-text" }, O.h("p", { class: "eyebrow" }, O.t("co_now")), O.h("h2", {}, `${what}…`),
+      O.h("p", { class: "small muted" }, elapsed(O, job.started || job.created),
+        job.origin === "schedule" ? ` · ${O.t("co_from_schedule")}` : ""),
+      O.h("div", { class: "co-rope", "aria-hidden": "true" }, O.ropeBar(1, 1, "thin")),
+      job.activity ? O.h("p", { class: "small muted co-activity" }, job.activity) : null),
+    stop);
 }
 
 function jobCard(O, job, agent) {
+  // A finished run as a row: its state, what it was, when, the agent's summary and where the result is.
   const ok = job.state === "ok";
-  const head = O.h("div", { class: "co-run-head" },
-    O.h("span", { class: `co-state ${job.state}` }, O.icon(ok ? "check" : job.state === "stopped" ? "stop" : "close")),
-    O.h("div", {}, O.h("h3", {}, title(O, job.action)),
-      O.h("p", { class: "small muted" }, O.fmtDate(job.finished || job.created),
-        job.minutes ? ` · ${O.t("co_took", { n: Math.max(1, Math.round(job.minutes)) })}` : "",
-        job.origin === "schedule" ? ` · ${O.t("co_from_schedule")}` : job.origin === "chat" ? ` · ${O.t("co_from_chat")}` : "")));
-  const body = [];
+  const body = [O.h("h3", {}, title(O, job.action)),
+    O.h("p", { class: "small muted" }, O.fmtDate(job.finished || job.created),
+      job.minutes ? ` · ${O.t("co_took", { n: Math.max(1, Math.round(job.minutes)) })}` : "",
+      job.origin === "schedule" ? ` · ${O.t("co_from_schedule")}` : job.origin === "chat" ? ` · ${O.t("co_from_chat")}` : "")];
   if (job.summary) body.push(O.h("p", { class: "co-summary" }, job.summary));
   if (!ok && job.state === "failed") body.push(O.h("p", { class: "warn small" }, errorText(O, job, agent)));
   if (job.state === "stopped") body.push(O.h("p", { class: "small muted" }, O.t("co_stopped")));
@@ -304,7 +302,10 @@ function jobCard(O, job, agent) {
   const q = quotaLine(O, job.quota_before, job.quota_after);
   if (q) body.push(q);
   const buttons = resultButtons(O, job);
-  return O.h("article", { class: `co-run ${job.state}` }, head, ...body, buttons.length ? O.h("div", { class: "tile-actions" }, buttons) : null);
+  if (buttons.length) body.push(O.h("div", { class: "row-btn" }, buttons));
+  return O.h("article", { class: `co-run ${job.state}` },
+    O.h("span", { class: `co-state ${job.state}` }, O.icon(ok ? "check" : job.state === "stopped" ? "stop" : "close")),
+    O.h("div", {}, body));
 }
 
 function inboxBox(O, data, refresh) {
@@ -341,8 +342,8 @@ function inboxBox(O, data, refresh) {
       msg.textContent = "";
       refresh(1500);
     } });
-  const drop = O.h("label", { class: "co-drop", for: "co-file" }, O.icon("upload"),
-    O.h("span", {}, O.h("strong", {}, O.t("co_drop")), O.h("span", { class: "small muted" }, O.t("co_drop_help"))));
+  const drop = O.h("label", { class: "co-drop", for: "co-file", title: O.t("co_drop_help") }, O.icon("upload"),
+    O.h("span", {}, O.h("strong", {}, O.t("co_drop")), O.h("span", { class: "sr-only" }, O.t("co_drop_help"))));
   drop.addEventListener("dragover", (e) => { e.preventDefault(); drop.classList.add("over"); });
   drop.addEventListener("dragleave", () => drop.classList.remove("over"));
   drop.addEventListener("drop", (e) => {
@@ -354,19 +355,34 @@ function inboxBox(O, data, refresh) {
     picker.dispatchEvent(new Event("change"));
   });
   const note = O.h("textarea", { class: "co-note", rows: "2", maxlength: "1000", placeholder: O.t("co_note_ph"), "aria-label": O.t("co_note_label") });
+  // The note folds away, so the capture row stays short.
   return { box: O.h("div", { class: "co-inbox" }, picker, drop, data.inbox.length ? list : null, msg,
-    O.h("label", { class: "small co-note-label" }, O.t("co_note_label"), note)), note };
+    O.h("details", { class: "co-note-box" }, O.h("summary", { class: "small" }, O.t("co_note_label")), note)), note };
+}
+
+function metaLine(O, row, agent, facts = []) {
+  // How long, what it costs (the confirm sheet spells each cost out before anything starts), and when it last ran.
+  const items = [];
+  const mins = minutesLine(O, row);
+  if (mins) items.push(O.h("span", {}, O.icon("clock"), mins));
+  for (const c of row.cost || []) items.push(O.h("span", {}, O.icon(COST_ICON[c] || "check"), costText(O, c, agent)));
+  for (const f of facts) items.push(O.h("span", {}, f));
+  return items.length ? O.h("p", { class: "meta" }, items) : null;
 }
 
 function actionCard(O, row, data) {
+  // One shape for every action, a row of the list: its icon, what it does, what it costs, one button.
+  if (row.id === "speech") return null;
   const agent = data.agent?.name;
+  const suggested = row.id === data.suggest?.action;
   const desc = O.t(`act_${row.id}_desc`, { lesson: row.stage_title ? (row.stage_title[O.state.lang] || row.stage_title.en) : "" });
-  const meta = [minutesLine(O, row)];
-  if (row.last) meta.push(O.t(row.last.ok ? "co_last_ok" : "co_last_failed", { date: O.fmtDate(row.last.ts) }));
-  if (row.checked) meta.push(O.t("act_dates_checked", { date: O.fmtDate(row.checked) }));
-  if (row.made) meta.push(O.t("act_plan_made", { date: O.fmtDate(row.made) }));
+  const facts = [];
+  if (row.id === "mark" && row.count) facts.push(O.t("act_mark_count", { n: row.count }));
+  if (row.last) facts.push(O.t(row.last.ok ? "co_last_ok" : "co_last_failed", { date: O.fmtDate(row.last.ts) }));
+  if (row.checked) facts.push(O.t("act_dates_checked", { date: O.fmtDate(row.checked) }));
+  if (row.made) facts.push(O.t("act_plan_made", { date: O.fmtDate(row.made) }));
   const notes = [];
-  if (row.note) notes.push(O.h("p", { class: "small co-note-line" }, O.t(`co_note_${row.note}`)));
+  if (row.note) notes.push(O.h("p", { class: "note" }, O.t(`co_note_${row.note}`)));
   for (const m of row.missing) notes.push(O.h("p", { class: "small warn-text" }, O.t(`co_missing_${m}`)));
   let extra = null;
   let input = () => (row.input === "stage" ? row.stage : null);
@@ -376,28 +392,43 @@ function actionCard(O, row, data) {
     input = () => ib.note.value.trim() || null;
   }
   const blocked = !row.ready || row.missing.length > 0 || !!data.running;
-  let button;
-  if (row.kind === "chat") {
-    button = O.h("button", { class: "primary small-btn", type: "button", disabled: !!data.demo,
-      onclick: () => O.openChat ? O.openChat(O.t("act_talk_starter")) : null }, O.icon("chat"), O.t("act_talk_btn"));
-  } else {
-    button = O.h("button", { class: row.id === data.suggest?.action ? "primary small-btn" : "secondary small-btn", type: "button",
-      disabled: blocked,
+  const cls = `${suggested ? "primary" : "secondary"} small-btn`;
+  const button = row.kind === "chat"
+    ? O.h("button", { class: cls, type: "button", disabled: !!data.demo,
+      onclick: () => O.openChat ? O.openChat(O.t("act_talk_starter")) : null }, O.icon("chat"), O.t("act_talk_btn"))
+    : O.h("button", { class: cls, type: "button", disabled: blocked,
       onclick: () => confirmAction(O, row.id, input()) }, O.t(`act_${row.id}_btn`));
-  }
-  if (row.id === "mark" && row.count) meta.unshift(O.t("act_mark_count", { n: row.count }));
-  if (row.id === "speech") return null;
-  return O.h("article", { class: `co-card${row.id === data.suggest?.action ? " suggested" : ""}`, id: `act-${row.id}` },
-    O.h("div", { class: "co-card-head" }, O.h("span", { class: "co-card-icon" }, O.icon(ICON_OF[row.id] || "check")),
-      O.h("div", {}, O.h("h3", {}, title(O, row.id)), costBadges(O, row.cost, agent))),
-    O.h("p", { class: "co-desc" }, desc), extra, ...notes,
-    O.h("div", { class: "co-card-foot" }, O.h("span", { class: "small muted" }, meta.filter(Boolean).join(" · ")), button));
+  return O.h("article", { class: `act${suggested ? " suggested" : ""}`, id: `act-${row.id}` },
+    O.h("span", { class: "act-icon" }, O.icon(ICON_OF[row.id] || "check")),
+    O.h("div", { class: "act-body" },
+      O.h("h3", {}, title(O, row.id), suggested ? O.h("span", { class: "tag" }, O.t("co_suggested")) : null),
+      O.h("p", { class: "desc" }, desc), extra, ...notes, metaLine(O, row, agent, facts)),
+    O.h("div", { class: "act-btn" }, button));
+}
+
+function suggestionTile(O, data) {
+  // The one thing worth doing now, as the screen's one panel: what, why, how long, one button.
+  const sg = data.suggest;
+  const row = sg && data.actions.find(a => a.id === sg.action);
+  if (!row || data.running) return null;
+  return O.h("article", { class: "proposal co-suggest" },
+    O.donkey("ready", 44),
+    O.h("div", { class: "proposal-text" },
+      O.h("p", { class: "eyebrow" }, O.t("co_suggested")),
+      O.h("h2", {}, title(O, row.id)),
+      O.h("p", { class: "muted" }, O.t(`home_suggest_${sg.action}`, { n: sg.count || 0 })),
+      metaLine(O, row, data.agent?.name)),
+    O.h("button", { class: "primary", type: "button", disabled: !row.ready || row.missing.length > 0,
+      onclick: () => row.id === "capture" ? document.getElementById("act-capture")?.scrollIntoView({ block: "center", behavior: "smooth" })
+        : confirmAction(O, row.id, row.input === "stage" ? row.stage : null) }, O.t(`act_${row.id}_btn`)));
 }
 
 function schedulesBlock(O, data) {
   const rows = Object.entries(data.schedules).map(([skill, row]) => {
-    const at = O.h("input", { type: "time", value: row.at, class: "co-time", "aria-label": O.t("sch_at"), disabled: row.on || !!data.demo,
-      onchange: (e) => { row.at = e.target.value || row.at; } });
+    // A list of times, so the clock reads 18:30 in both languages (a time input follows the system: "06:30 PM").
+    const times = [...new Set([...Array.from({ length: 48 }, (_, i) => `${String(Math.floor(i / 2)).padStart(2, "0")}:${i % 2 ? "30" : "00"}`), row.at])].sort();
+    const at = O.h("select", { class: "co-time", "aria-label": O.t("sch_at"), disabled: row.on || !!data.demo,
+      onchange: (e) => { row.at = e.target.value || row.at; } }, times.map(v => O.h("option", { value: v, selected: v === row.at ? "" : null }, v)));
     const day = skill === "watch" ? O.h("select", { class: "co-day", "aria-label": O.t("sch_day"), disabled: row.on || !!data.demo,
       onchange: (e) => { row.day = e.target.value; } },
       ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"].map(d => O.h("option", { value: d, selected: d === row.day ? "" : null }, dayName(O, d)))) : null;
@@ -408,13 +439,13 @@ function schedulesBlock(O, data) {
     const test = row.on ? O.h("button", { class: "link-button", type: "button", disabled: !!data.running,
       onclick: () => confirmAction(O, skill === "watch" ? "dates" : "prep") }, O.t("sch_test")) : null;
     return O.h("div", { class: "co-sched" },
-      O.h("div", { class: "co-sched-text" }, O.h("strong", {}, O.t(`sch_${skill}`)),
-        O.h("span", { class: "small muted" }, row.on ? (skill === "watch" ? O.t("sch_when_week", { day: dayName(O, row.day), at: row.at }) : O.t("sch_when_day", { at: row.at })) : O.t("sch_off"),
-          " · ", last)),
-      O.h("div", { class: "co-sched-tools" }, day, at, toggle), test);
+      O.h("div", { class: "co-sched-text" }, O.h("h3", {}, O.t(`sch_${skill}`)),
+        O.h("p", { class: "small muted" }, row.on ? (skill === "watch" ? O.t("sch_when_week", { day: dayName(O, row.day), at: row.at }) : O.t("sch_when_day", { at: row.at })) : O.t("sch_off"),
+          " · ", last), test),
+      O.h("div", { class: "co-sched-tools" }, day, at, toggle));
   });
-  return O.h("section", { class: "co-section" },
-    O.h("h2", {}, O.t("co_auto")), O.h("p", { class: "small muted" }, O.t("co_auto_lede")), O.h("div", { class: "co-scheds" }, rows));
+  return O.h("section", { class: "co-group" },
+    O.h("h2", {}, O.t("co_auto")), O.h("p", { class: "sub small muted" }, O.t("co_auto_lede")), rows);
 }
 
 export async function renderCoach(O) {
@@ -425,30 +456,28 @@ export async function renderCoach(O) {
   delete document.body.dataset.coachNew;
   live.running = data.running;
   const agent = data.agent?.name;
-  const byGroup = Object.fromEntries(GROUPS.map(g => [g, data.actions.filter(a => a.group === g && a.catalogue)]));
+  // A list, kind by kind: what the coach can do, each a row with its one button (the "Defter" look, 2026-12-02).
+  const byGroup = Object.fromEntries(GROUPS.map(g => [g, data.actions.filter(a => a.group === g && a.catalogue && a.id !== "speech")]));
+  const suggestion = suggestionTile(O, data);
   const now = h("div", { id: "co-now" }, data.running ? runningCard(O, data.running) : null);
   const recent = data.jobs.filter(j => !["starting", "running"].includes(j.state));
-  const latest = recent.slice(0, 2);
-  const groups = GROUPS.map(g => byGroup[g].length ? h("section", { class: "co-section" },
-    h("h2", {}, t(`co_group_${g}`)),
-    h("div", { class: "co-grid" }, byGroup[g].map(row => actionCard(O, row, data)).filter(Boolean))) : null);
-  const history = recent.length > 2 ? h("details", { class: "co-history" },
-    h("summary", {}, t("co_history"), ` (${recent.length})`), h("div", { class: "co-runs" }, recent.slice(2).map(j => jobCard(O, j, agent)))) : null;
-  const explain = h("section", { class: "co-section co-explain" },
-    h("h2", {}, t("co_explain")), h("p", { class: "small muted" }, t("co_explain_lede")),
-    h("ul", {}, data.explain.map(k => h("li", {}, h("strong", {}, t(`ex_${k}`)), " ", h("span", { class: "muted" }, t(`ex_${k}_say`))))));
+  const runs = recent.length ? h("section", { class: "co-group" }, h("h2", {}, t("co_latest")), jobCard(O, recent[0], agent),
+    recent.length > 1 ? h("details", { class: "co-history" }, h("summary", {}, t("co_history"), ` (${recent.length - 1})`),
+      recent.slice(1).map(j => jobCard(O, j, agent))) : null) : null;
+  const groups = GROUPS.map(g => byGroup[g].length ? h("section", { class: "co-group" },
+    h("h2", {}, t(`co_group_${g}`)), byGroup[g].map(row => actionCard(O, row, data)).filter(Boolean)) : null);
+  const explain = h("section", { class: "co-group co-explain" },
+    h("h2", {}, t("co_explain")), h("p", { class: "sub small muted" }, t("co_explain_lede")),
+    h("dl", { class: "say" }, data.explain.flatMap(k => [h("dt", {}, t(`ex_${k}`)),
+      h("dd", {}, t(`ex_${k}_say`).replace(/^[“"]|[”"]$/g, ""))])));
   O.app.replaceChildren(...[...O.appBar("coach"),
-    h("section", { class: "co-head" },
+    h("header", { class: "page-head co-head" },
       h("div", {}, h("p", { class: "eyebrow" }, t("nav_coach")), h("h1", {}, t("co_title")),
         h("p", { class: "lede" }, data.demo ? t("co_lede_demo") : agent ? t("co_lede", { agent }) : t("co_lede_none")),
         data.agent?.experimental && !data.demo ? h("p", { class: "small warn" }, t("co_agy_note")) : null,
         h("p", { class: "small muted" }, t("co_rule"))),
-      O.donkey(data.running ? "ready" : "resting", 72)),
-    now,
-    latest.length ? h("section", { class: "co-section" }, h("h2", {}, t("co_latest")), h("div", { class: "co-runs" }, latest.map(j => jobCard(O, j, agent)))) : null,
-    ...groups.filter(Boolean),
-    data.demo ? null : schedulesBlock(O, data),
-    history, explain].filter(Boolean));
+      suggestion || data.running ? null : O.donkey("resting", 72)),
+    h("div", { class: "co-list" }, now, suggestion, runs, ...groups.filter(Boolean), data.demo ? null : schedulesBlock(O, data), explain)].filter(Boolean));
   if (data.running) schedulePoll(O);
   const want = new URLSearchParams(location.search).get("coach");
   if (want) document.getElementById(`act-${want}`)?.scrollIntoView({ block: "center" });
