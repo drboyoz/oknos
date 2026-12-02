@@ -374,6 +374,7 @@ const SCREENS = {
   settings: (tab) => renderSettings(tab),
   films: (n) => renderFilms(n),
   podcast: (id) => renderPodcast(id),
+  coach: () => import("./coach.js").then(m => m.renderCoach(window.oknos)),  // what the coach can do (2026-12-02)
 };
 const SCREEN_ALIASES = { map: "book" };  // older links
 
@@ -430,7 +431,7 @@ function navLink(name, label, arg = null, cls = "") {
 
 const NAV_GROUPS = [
   ["nav_group_study", [["home", "nav_home", "home"], ["book", "nav_book", "book"], ["practise", "nav_practise_short", "cards"],
-                       ["podcast", "nav_podcast", "headphones"], ["exam", "nav_exam", "clipboard"]]],
+                       ["podcast", "nav_podcast", "headphones"], ["exam", "nav_exam", "clipboard"], ["coach", "nav_coach", "coach"]]],
   ["nav_group_record", [["words", "nav_words_short", "letters"], ["verbs", "nav_verbs_short", "verb"],
                         ["progress", "nav_progress", "chart"]]],
 ];
@@ -702,6 +703,9 @@ const ICONS = {  // one line style: a 24 grid, 2 px, round ends
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   phone: '<rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18h2"/>',
   check: '<path d="M5 12.5l4.5 4.5L19 7"/>',
+  // the Koç screen (2026-12-02): the donkey's ears and head, a file coming up
+  coach: '<path d="M8.5 9.5 6.5 3.5 10 8M15.5 9.5l2-6L14 8"/><path d="M7 12.5c0-2.5 2.2-4.5 5-4.5s5 2 5 4.5v3.5a4.5 4.5 0 0 1-4.5 4.5h-1A4.5 4.5 0 0 1 7 16z"/><circle cx="10" cy="13.5" r=".6"/><circle cx="14" cy="13.5" r=".6"/>',
+  upload: '<path d="M12 15V4M7.5 8.5 12 4l4.5 4.5"/><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/>',
 };
 
 function icon(name) {
@@ -753,12 +757,22 @@ function coachTile(coach) {
     h("div", {}, h("p", { class: "eyebrow" }, t("home_coach")),
       coach.message ? h("p", { class: "small muted" }, fmtDate(coach.message.date)) : null)));
   blocks.push(h("p", {}, text || t("home_coach_none")));
+  if (coach.running) {
+    blocks.push(h("p", { class: "co-home-run" }, h("span", { class: "co-pulse", "aria-hidden": "true" }),
+      t("home_coach_running", { what: coach.running.action ? t(`act_${coach.running.action}_title`) : coach.running.skill || "" })));
+  } else if (coach.suggest) {
+    const sg = coach.suggest;
+    blocks.push(h("div", { class: "co-home-suggest" }, h("p", { class: "small" }, t(`home_suggest_${sg.action}`, { n: sg.count || 0 })),
+      h("button", { class: "secondary small-btn", type: "button", onclick: () => window.oknos.openAction?.(sg.action, null) },
+        t(`act_${sg.action}_btn`))));
+  }
   if (coach.feedback_ready?.length) {
     const first = coach.feedback_ready[0];
     blocks.push(h("button", { class: "secondary small-btn feedback-ready", type: "button", onclick: () => go("submission", first.id) },
       t(first.kind === "speaking" ? "feedback_ready_speaking" : "feedback_ready_writing")));
   }
   blocks.push(h("p", { class: "small muted" }, t("tutor_line")));
+  blocks.push(navLink("coach", [icon("coach"), t("home_coach_all")], null, "tile-link films-link"));
   if (coach.submissions_total) blocks.push(navLink("writing", t("your_writing"), null, "tile-link"));
   const today = state.home?.podcast_today;
   if (today) blocks.push(navLink("podcast", [icon("headphones"), t(today.kind === "weekly" ? "pod_link_week" : "pod_link_today",
@@ -1934,8 +1948,11 @@ async function renderWriting() {
       h("span", { class: "muted small" }, `${fmtDate(s.ts)} · ${t(s.kind === "speaking" ? "kind_speaking" : "kind_writing")}`),
       h("span", { class: "el", lang: "el" }, (s.prompt?.el || "").slice(0, 90) + ((s.prompt?.el || "").length > 90 ? "…" : "")),
       h("span", { class: `badge ${s.status}` }, s.status === "marked" ? t("status_marked") : t("status_waiting")))));
+  const waiting = res.submissions.filter(s => s.status !== "marked").length;
+  const markNow = waiting && !state.demo ? h("p", {}, h("button", { class: "secondary small-btn", type: "button",
+    onclick: () => window.oknos.openAction?.("mark", null) }, icon("coach"), t("wr_mark_now", { n: waiting }))) : null;
   app.replaceChildren(...appBar(null),
-    h("section", { class: "summary writing" }, h("h1", {}, t("your_writing")),
+    h("section", { class: "summary writing" }, h("h1", {}, t("your_writing")), markNow,
       rows.length ? h("ul", { class: "sub-list" }, rows) : h("p", { class: "muted" }, t("no_writing"))));
 }
 
@@ -2821,7 +2838,11 @@ async function renderExam() {
     h("section", { class: "ex-head" },
       h("div", {}, h("p", { class: "eyebrow" }, t("nav_exam")), h("h1", {}, t("exam_title")), h("p", { class: "muted" }, t("exam_honest"))),
       exSwitch),
-    ...examCards, progress, planSection(data), mocksSection(data),
+    ...examCards, progress,
+    state.demo ? null : h("div", { class: "tile-actions ex-coach" },
+      h("button", { class: "secondary small-btn", type: "button", onclick: () => window.oknos.openAction?.("plan", null) }, icon("coach"), t("ex_coach_plan")),
+      h("button", { class: "secondary small-btn", type: "button", onclick: () => window.oknos.openAction?.("mock", null) }, icon("coach"), t("ex_coach_mock"))),
+    planSection(data), mocksSection(data),
     h("p", { class: "muted small" }, t("exam_legal")));
 }
 
@@ -3822,8 +3843,12 @@ function demoStrip() {
   await loadStrings(lang);
   if (state.demo) document.body.prepend(demoStrip());
   // The chat beside the app: a small button at the bottom right (not in the demo, not in a mock exam).
-  window.oknos = { state, t, tr, h, icon, donkey, go, greekText, openReport, chatContext };
+  window.oknos = { state, t, tr, h, icon, donkey, go, greekText, openReport, chatContext, api, app, appBar, ropeBar,
+                   fmtDate, navLink, showError, rerender, closePopover,
+                   openAction: (id, input, opts) => import("./coach.js").then(m => m.confirmAction(window.oknos, id, input, opts)) };
   import("./chat.js").then(m => m.mountChat(window.oknos)).catch(() => { /* the app works without it */ });
+  // The coach's runs: follow one that is going, say when it is done (web/coach.js). Not in the demo.
+  if (!state.demo) import("./coach.js").then(m => m.mountCoach(window.oknos)).catch(() => { /* the app works without it */ });
   // ?practice=pack/item,pack/item opens a practice session of those items (used by the coach).
   const params = new URLSearchParams(location.search);
   const practice = params.get("practice");

@@ -1,5 +1,5 @@
 """Command line: oknos start | stop | health | report | validate | reload | import | raw | schema |
-shortcut | transcribe | run | schedule."""
+shortcut | transcribe | run | schedule | extract | job."""
 
 from __future__ import annotations
 
@@ -791,11 +791,56 @@ def cmd_reload(args) -> int:
 
 
 def cmd_run(args) -> int:
-    from oknos import scheduling
+    from oknos import jobs
 
-    ok, detail = scheduling.run(args.skill, args.agent)
+    paths.ensure_learner_dir()
+    ok, detail = jobs.scheduled(args.skill, args.agent)
     print(f"{args.skill}: {'ok' if ok else 'failed'} ({detail})")
     return 0 if ok else 1
+
+
+def cmd_job(args) -> int:
+    """One run the learner started in the app (the server starts this; src/oknos/jobs.py)."""
+    from oknos import jobs
+
+    try:
+        return jobs.execute(args.id)
+    except KeyError:
+        print(f"No such run: {args.id}", file=sys.stderr)
+        return 2
+
+
+def cmd_extract(args) -> int:
+    """Text out of the files the learner brought, for the agent to read first (src/oknos/extract.py)."""
+    from oknos import extract
+
+    files = []
+    for name in args.files or []:
+        p = Path(name)
+        if not p.is_absolute() and not p.exists():
+            p = paths.learner_dir() / name
+        if not p.is_file():
+            print(f"No such file: {name}", file=sys.stderr)
+            return 2
+        files.append(p)
+    if not args.files:
+        files = extract.inbox_files()
+        if not files:
+            print(f"The inbox is empty ({paths.learner_dir() / 'inbox'}).")
+            return 0
+    results = []
+    for f in files:
+        meta = extract.extract(f, force=args.force)
+        results.append(meta)
+        if not args.json:
+            print(extract.describe(meta))
+            if args.print:
+                print((paths.learner_dir() / meta["text_file"]).read_text(encoding="utf-8"))
+    if args.json:
+        print(json.dumps({"tools": extract.tools(), "files": results}, ensure_ascii=False, indent=1))
+    elif any(m["needs_vision"] for m in results):
+        print("\nRead the text files first. Look yourself only at the parts marked LOOK YOURSELF.")
+    return 0
 
 
 def cmd_schedule(args) -> int:
@@ -937,6 +982,18 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("skill", choices=["daily-prep", "watch"])
     p.add_argument("--agent", choices=["claude", "codex"], default=None)
     p.set_defaults(func=cmd_run)
+
+    p = sub.add_parser("job", help="one run the learner started in the app (started by the server)")
+    p.add_argument("id")
+    p.set_defaults(func=cmd_job)
+
+    p = sub.add_parser("extract", help="text out of the learner's inbox files (photos, PDFs, Word, Excel, CSV), cached; "
+                                       "says which parts an agent must look at itself")
+    p.add_argument("files", nargs="*", help="files (default: everything in learner/inbox/)")
+    p.add_argument("--json", action="store_true", help="print what was done as JSON")
+    p.add_argument("--print", action="store_true", help="also print the text")
+    p.add_argument("--force", action="store_true", help="extract again even if cached")
+    p.set_defaults(func=cmd_extract)
 
     p = sub.add_parser("schedule", help="list, add or remove scheduled coach runs (ask the learner first)")
     p.add_argument("action", choices=["list", "add", "remove"])

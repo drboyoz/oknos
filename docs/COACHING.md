@@ -335,6 +335,8 @@ Written by `tutor`. The skill describes it.
 
 `coach/runs.log` and `coach/schedule.json` are written by `oknos run` and `oknos schedule`. Do not edit them. The report shows them under `coach`.
 
+The learner can also start a run from the app's Coach screen (`?coach`): a check-in, marking, tomorrow's prep, capture, a plan, a mock, exam dates, a podcast script, saving a chat. Each is a headless run of the same skill, one at a time, recorded in `coach/jobs/<id>.json` (scheduled runs too). Such a run has no person to answer questions: work from the files, use the defaults the action's instructions give, and end with a 2–4 line summary in the learner's language, which the screen shows. It may write only in the learner folder and `content/private/` (with Claude Code a write elsewhere is refused). The chat beside the app never runs anything; it may offer a run as a `run` action line, which the learner starts with a tap.
+
 ### 7.9 The one star ask
 
 Oknos is free and collects nothing about the learner, so nobody can tell whether it helps anyone. A GitHub star is one of the few signs. You may ask for one **once in the learner's whole life with Oknos**, and only after it has really helped them.
@@ -345,6 +347,7 @@ Oknos is free and collects nothing about the learner, so nobody can tell whether
 
 ## 8. Tools you can use
 
+- `uv run oknos extract [<file>…] [--json] [--print] [--force]`: the text of the inbox files (or the files named), read on this computer: PDF, Word, Excel, PowerPoint, CSV, HTML, and photos through Tesseract OCR when installed. Cached by content in `learner/extract/`. Use it before reading a file yourself; look yourself only where it says `LOOK YOURSELF` (`capture` skill, step 1).
 - `uv run oknos raw <pack> --unit lesson-05`: the raw imported exercises of one lesson (for `rebuild-imported`).
 - `uv run python scripts/make_audio.py --engine <edge|windows> --pack <id>`: pre-generates listening audio for `stimulus.tts` passages of 8 words or more.
   - The app plays the file instead of the browser voice, which also makes listening work on a phone.

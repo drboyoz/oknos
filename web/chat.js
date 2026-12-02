@@ -266,6 +266,16 @@ export async function mountChat(O) {
       return h("div", { class: "chat-action" }, h("button", { type: "button", class: "secondary chat-go",
         onclick: () => { if (ui.size === "full") setOpen(false); O.go(a.screen, a.arg || null); } }, `${label} →`));
     }
+    if (a.do === "run") {
+      // The agent offers a run of the coach (it writes files): the same confirm sheet as the Koç screen.
+      return h("div", { class: "chat-action chat-run" },
+        h("p", { class: "small" }, icon("coach"), " ", t("chat_run_offer")),
+        h("p", {}, h("strong", {}, t(`act_${a.action}_title`))),
+        h("button", { type: "button", class: "secondary", onclick: () => {
+          if (ui.size === "full") setOpen(false);
+          O.openAction?.(a.action, a.input || null, { from: "chat" });
+        } }, t("chat_run_open")));
+    }
     if (a.do === "report") {
       const where = target?.item_key ? target : target?.stage && target.section !== null && target.section !== undefined ? target : null;
       if (!where) return null;
@@ -413,4 +423,10 @@ export async function mountChat(O) {
   form.addEventListener("submit", (e) => { e.preventDefault(); send(); });
 
   if (kept(KEEP.open) === "1" && !state.mock) setOpen(true);
+  // The Koç screen's "talk" card opens the chat with a first line ready to send (the learner sends it).
+  O.openChat = (text = "") => {
+    setOpen(true);
+    if (text && !input.value.trim()) { input.value = text; keep(KEEP.draft, text); }
+    setTimeout(() => { autosize(); input.focus(); });
+  };
 }

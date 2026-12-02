@@ -131,4 +131,6 @@ These are files too, but writing them means doing the coach's thinking yourself:
 - **the home screen's note** (`learner/coach/message.json`, [§7.1](COACHING.md));
 - **exam dates** (`learner/coach/watch.json`): the official pages are linked in `exams/*.json`.
 
-`oknos run` and `oknos schedule` start an agent, so leave them out. If you later want the coaching done for you, open an agent in this folder and say "coach". It reads the same files and carries on from where you are.
+`oknos run` and `oknos schedule` start an agent, so leave them out. So does the Coach screen (`?coach`), which starts the same runs from the app when an agent is installed; without one it still lists what a coach would do.
+
+`uv run oknos extract` needs no agent: it reads the files in `learner/inbox/` (a photo of a letter, a PDF, a Word or Excel file) into text in `learner/extract/`, with local OCR for photos if Tesseract is installed. If you later want the coaching done for you, open an agent in this folder and say "coach". It reads the same files and carries on from where you are.

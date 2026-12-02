@@ -2,7 +2,9 @@
 
 `run` starts the learner's agent headless on one skill and always records the outcome in
 learner/coach/runs.log, so a failed or crashed run shows on the home screen instead of
-disappearing. `schedule` writes the operating system's entry that calls `run`, plus
+disappearing. `execute` is the same run for the app's Coach screen (src/oknos/jobs.py): one run at a time
+(a lock in learner/coach/), writes limited to the learner folder and content/private/, the agent's last message
+kept as the run's summary. `schedule` writes the operating system's entry that calls `run`, plus
 learner/coach/schedule.json, which the app uses to notice runs that stopped happening.
 
 The schedule is standing configuration on the learner's machine: the skills create it only
@@ -21,18 +23,57 @@ from pathlib import Path
 
 from oknos import coachfiles, db, paths
 
-SKILLS = ("daily-prep", "watch")
+SKILLS = ("daily-prep", "watch")          # the skills that can be scheduled
+# The skills that can run headless (scheduled, or tapped on the app's Coach screen: src/oknos/actions.py).
+RUNNABLE = ("daily-prep", "watch", "coach", "mark", "plan", "mock-exam", "capture", "podcast", "tutor")
+ONLINE = ("daily-prep", "watch", "coach", "plan", "podcast")   # may read the web (exam pages, headlines, ideas)
 TASK_PREFIX = "Oknos"
 RUN_TIMEOUT_S = 45 * 60
-CLAUDE_TOOLS = ("Read", "Write", "Edit", "Glob", "Grep", "WebFetch", "WebSearch",
-                "Bash(uv run oknos:*)", "Bash(uv run python scripts/:*)",
+LOCK_WAIT_S = 30 * 60
+READ_TOOLS = ("Read", "Glob", "Grep")
+RUN_COMMANDS = ("Bash(uv run oknos:*)", "Bash(uv run --no-sync oknos:*)", "Bash(uv run python scripts/:*)",
                 "Bash(uv run --group speech oknos:*)")
+NEVER = ("Read(./learner/secrets.env)", "Read(learner/secrets.env)")
 
 
-def prompt(skill: str) -> str:
-    return (f"Run the {skill} skill: read .agents/skills/{skill}/SKILL.md and follow it. "
-            "This is a scheduled run and nobody is watching: never ask a question, skip anything that "
-            "needs the learner's answer, and finish with a short summary of what you wrote.")
+def _lang_name(lang: str | None) -> str:
+    return "Turkish (address the learner as 'sen')" if lang == "tr" else "English"
+
+
+def prompt(skill: str, *, extra: str = "", lang: str | None = None, tapped: bool = False) -> str:
+    who = ("The learner started this run by tapping a button on the app's Coach screen and is not watching it: never "
+           "ask a question; anything that needs their answer goes into your summary as one line saying what is missing. "
+           if tapped else
+           "This is a scheduled run and nobody is watching: never ask a question, skip anything that needs the "
+           "learner's answer. ")
+    return (f"Run the {skill} skill: read .agents/skills/{skill}/SKILL.md and follow it. {who}"
+            f"Write files only inside the learner folder ({learner_pattern()[0]}) and content/private/; never change "
+            "anything else in the repository. "
+            + (extra.strip() + " " if extra.strip() else "")
+            + f"Finish with a short summary for the learner in {_lang_name(lang)}: 2 to 4 short lines of plain text, "
+            "what you did and where they find it in the app, with no file paths or commands. After it you may add up "
+            "to two lines, each exactly <<oknos {\"do\":\"open\",\"screen\":\"…\",\"arg\":null}>>, naming the app "
+            "screen where the result is (home, book, lesson, practise, words, verbs, podcast, exam, writing, "
+            "submission, progress; arg: a stage id, a submission id or an episode id, or null).")
+
+
+def learner_pattern() -> tuple[str, str]:
+    """The learner folder as Claude Code permission patterns: (for the prompt, for the rule)."""
+    learner = paths.learner_dir()
+    try:
+        rel = learner.relative_to(paths.REPO_ROOT.resolve()).as_posix()
+        return rel + "/", f"./{rel}/**"
+    except ValueError:
+        return str(learner), "//" + learner.as_posix().lstrip("/") + "/**"
+
+
+def claude_tools(online: bool) -> list[str]:
+    """What a headless run may do: read the repository, write only in the learner folder and the private
+    content (both gitignored), run the app's own commands, and read the web only when the skill needs it."""
+    _, mine = learner_pattern()
+    tools = [*READ_TOOLS, f"Write({mine})", f"Edit({mine})", "Write(./content/private/**)", "Edit(./content/private/**)",
+             *RUN_COMMANDS]
+    return tools + (["WebFetch", "WebSearch"] if online else [])
 
 
 def find_agent(agent: str) -> str | None:
@@ -52,61 +93,227 @@ def find_agent(agent: str) -> str | None:
     return None
 
 
-def agent_command(agent: str, skill: str) -> list[str] | None:
+def agent_command(agent: str, skill: str, text: str | None = None, *, online: bool | None = None,
+                  deny: tuple[str, ...] = (), result_file: Path | None = None) -> list[str] | None:
     """The headless command line for an agent, or None if it is not installed."""
+    text = text or prompt(skill)
     override = paths.env("AGENT_CMD")  # tests and unusual installs: a JSON list
     if override:
-        return [*json.loads(override), prompt(skill)]
+        return [*json.loads(override), text]
     exe = find_agent(agent)
     if not exe:
         return None
     if agent == "claude":
-        return [exe, "-p", prompt(skill), "--permission-mode", "acceptEdits", "--allowedTools", *CLAUDE_TOOLS]
+        online = skill in ONLINE if online is None else online
+        # No --permission-mode acceptEdits: it would allow edits anywhere in the folder. In print mode a tool
+        # that is not allowed is refused, so the Write/Edit patterns below are the limit (checked 2026-12-02).
+        return [exe, "-p", text, "--output-format", "stream-json", "--verbose",
+                "--allowedTools", *claude_tools(online), "--disallowedTools", *NEVER, *deny]
     if agent == "codex":
-        return [exe, "exec", "--full-auto", prompt(skill)]
+        # Codex has no per-folder rule: its sandbox lets it write in the repository (untested narrower).
+        return [exe, "exec", "--full-auto", *(["-o", str(result_file)] if result_file else []), text]
     return None
 
 
-def run(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S) -> tuple[bool, str]:
-    """Run one skill headless. Always appends a line to runs.log. Returns (ok, detail)."""
+# ---------- one agent run at a time ----------
+
+def lock_file() -> Path:
+    return coachfiles.coach_dir() / ".agent-run.lock"
+
+
+def alive(pid: int | None) -> bool:
+    if not isinstance(pid, int) or pid <= 0:
+        return False
+    if os.name == "nt":  # os.kill(pid, 0) would end the process on Windows
+        import ctypes
+        k32 = ctypes.windll.kernel32
+        handle = k32.OpenProcess(0x1000, False, pid)  # PROCESS_QUERY_LIMITED_INFORMATION
+        if not handle:
+            return False
+        try:
+            code = ctypes.c_ulong()
+            return bool(k32.GetExitCodeProcess(handle, ctypes.byref(code))) and code.value == 259  # STILL_ACTIVE
+        finally:
+            k32.CloseHandle(handle)
+    try:
+        os.kill(pid, 0)
+    except ProcessLookupError:
+        return False
+    except PermissionError:
+        return True
+    return True
+
+
+def lock_holder() -> dict | None:
+    """Who runs now ({pid, skill, job, since}), or None. A lock left by a dead process does not count."""
+    try:
+        held = json.loads(lock_file().read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    return held if alive(held.get("pid")) else None
+
+
+def acquire(skill: str, job: str | None = None, wait_s: int = 0) -> bool:
+    coachfiles.coach_dir().mkdir(parents=True, exist_ok=True)
+    deadline = time.monotonic() + wait_s
+    while True:
+        if lock_holder() is None:
+            lock_file().unlink(missing_ok=True)
+            try:
+                fd = os.open(lock_file(), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            except FileExistsError:
+                fd = None
+            if fd is not None:
+                with os.fdopen(fd, "w", encoding="utf-8") as f:
+                    json.dump({"pid": os.getpid(), "skill": skill, "job": job, "since": db.now()}, f)
+                return True
+        if time.monotonic() >= deadline:
+            return False
+        time.sleep(10)
+
+
+def release() -> None:
+    try:
+        held = json.loads(lock_file().read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return
+    if held.get("pid") == os.getpid():
+        lock_file().unlink(missing_ok=True)
+
+
+# ---------- reading the log ----------
+
+def read_events(log_file: Path, offset: int = 0) -> list[dict]:
+    """The stream-json events Claude Code wrote into the log since `offset` (other lines are skipped)."""
+    out = []
+    try:
+        with log_file.open("rb") as f:
+            f.seek(offset)
+            for raw in f:
+                line = raw.decode("utf-8", "replace").strip()
+                if line.startswith("{"):
+                    try:
+                        out.append(json.loads(line))
+                    except json.JSONDecodeError:
+                        pass
+    except OSError:
+        pass
+    return out
+
+
+def last_plain_line(log_file: Path, offset: int = 0) -> str | None:
+    try:
+        with log_file.open("rb") as f:
+            f.seek(offset)
+            lines = [l.decode("utf-8", "replace").strip() for l in f]
+    except OSError:
+        return None
+    lines = [l for l in lines if l and not l.startswith("{") and not l.startswith("---")]
+    return lines[-1] if lines else None
+
+
+def activity(log_file: Path, offset: int = 0) -> str | None:
+    """What the agent is doing now, from the last tool it used ("Read: COACHING.md")."""
+    label = None
+    for ev in read_events(log_file, offset):
+        if ev.get("type") == "assistant":
+            for block in (ev.get("message") or {}).get("content") or []:
+                if block.get("type") == "tool_use":
+                    inp = block.get("input") or {}
+                    target = inp.get("file_path") or inp.get("command") or inp.get("pattern") or inp.get("url") or ""
+                    name = block.get("name") or ""
+                    if name in ("Read", "Write", "Edit") and target:
+                        target = Path(str(target)).name
+                    label = f"{name}: {str(target)[:80]}".rstrip(": ")
+    return label
+
+
+# ---------- a run ----------
+
+def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, *, text: str | None = None,
+            online: bool | None = None, deny: tuple[str, ...] = (), job: str | None = None,
+            wait_lock: int = LOCK_WAIT_S, on_start=None) -> dict:
+    """Run one skill headless and log it (runs.log, the run's log file). Returns ok, detail, summary (the agent's
+    last message), denied (writes the permission rules refused), log (relative) and offset."""
     sched = coachfiles.schedule()
     agent = agent or (sched.agent if sched else "claude")
     log_dir = paths.log_dir() / "runs"
     log_dir.mkdir(parents=True, exist_ok=True)
     log_file = log_dir / f"{db.today().isoformat()}-{skill}.log"
-    cmd = agent_command(agent, skill)
-    if cmd is None:
-        detail = f"the agent '{agent}' was not found on this computer"
-        coachfiles.append_run(skill, False, detail)
-        return False, detail
-    started = time.monotonic()
-    env = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8", OKNOS_SCHEDULED_RUN=skill)
-    with log_file.open("a", encoding="utf-8") as log:
-        log.write(f"\n--- {db.now()} {skill} with {agent} ---\n")
-        log.flush()
-        try:
-            flags = subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0
-            proc = subprocess.run(cmd, cwd=paths.REPO_ROOT, env=env, stdin=subprocess.DEVNULL, stdout=log,
-                                  stderr=subprocess.STDOUT, timeout=timeout, creationflags=flags)
-            code = proc.returncode
-        except subprocess.TimeoutExpired:
-            code = "timeout"
-        except OSError as e:
-            code = f"could not start: {e}"
-    minutes = round((time.monotonic() - started) / 60, 1)
     rel = log_file.relative_to(paths.learner_dir()).as_posix()
-    ok = code == 0
+    result_file = log_dir / f".{job or skill}.last.txt"
+    cmd = agent_command(agent, skill, text, online=online, deny=deny, result_file=result_file)
+    out = {"ok": False, "detail": "", "summary": None, "denied": [], "log": rel, "offset": 0, "agent": agent}
+    if cmd is None:
+        out["detail"] = f"the agent '{agent}' was not found on this computer"
+        coachfiles.append_run(skill, False, out["detail"])
+        return out
+    if not acquire(skill, job, wait_lock):
+        held = lock_holder() or {}
+        out["detail"] = f"another run was still going ({held.get('skill', '?')})"
+        coachfiles.append_run(skill, False, out["detail"])
+        return out
+    try:
+        started = time.monotonic()
+        env = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8", OKNOS_SCHEDULED_RUN=skill)
+        if job:
+            env["OKNOS_JOB"] = job
+        result_file.unlink(missing_ok=True)
+        with log_file.open("a", encoding="utf-8") as log:
+            log.write(f"\n--- {db.now()} {skill} with {agent}{f' (job {job})' if job else ''} ---\n")
+            log.flush()
+            out["offset"] = log.tell()
+            if on_start:
+                on_start(rel, out["offset"])
+            try:
+                flags = subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0
+                proc = subprocess.run(cmd, cwd=paths.REPO_ROOT, env=env, stdin=subprocess.DEVNULL, stdout=log,
+                                      stderr=subprocess.STDOUT, timeout=timeout, creationflags=flags)
+                code = proc.returncode
+            except subprocess.TimeoutExpired:
+                code = "timeout"
+            except OSError as e:
+                code = f"could not start: {e}"
+    finally:
+        release()
+    minutes = round((time.monotonic() - started) / 60, 1)
+    final, failure = None, None
+    for ev in read_events(log_file, out["offset"]):
+        if ev.get("type") == "result":
+            if ev.get("is_error") or ev.get("subtype") != "success":
+                failure = str(ev.get("result") or ev.get("subtype") or "")
+            else:
+                final = ev.get("result")
+            for d in ev.get("permission_denials") or []:
+                target = (d.get("tool_input") or {}).get("file_path") or (d.get("tool_input") or {}).get("command") or ""
+                out["denied"].append(f"{d.get('tool_name')}: {str(target)[:160]}")
+    if final is None and result_file.is_file():  # Codex: its last message
+        final = result_file.read_text(encoding="utf-8", errors="replace").strip() or None
+        result_file.unlink(missing_ok=True)
+    if final is None and code == 0:
+        final = last_plain_line(log_file, out["offset"])
+    ok = code == 0 and failure is None
     detail = f"exit={code} {minutes}min log={rel}"
     if not ok:
-        # The agent's last words usually say why ("Not logged in · Please run /login").
-        try:
-            tail = [l.strip() for l in log_file.read_text(encoding="utf-8", errors="replace").splitlines() if l.strip()]
-            if tail and not tail[-1].startswith("---"):
-                detail += f" last={tail[-1][:120]}"
-        except OSError:
-            pass
+        last = failure or last_plain_line(log_file, out["offset"])  # usually says why ("Not logged in")
+        if last:
+            detail += f" last={' '.join(last.split())[:120]}"
     coachfiles.append_run(skill, ok, detail)
-    return ok, detail
+    out |= {"ok": ok, "detail": detail, "summary": final, "minutes": minutes}
+    return out
+
+
+def run(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S) -> tuple[bool, str]:
+    """A scheduled run (`oknos run <skill>`): waits for a run that is still going, then runs. Returns (ok, detail)."""
+    res = execute(skill, agent, timeout, text=prompt(skill, lang=_profile_lang()))
+    return res["ok"], res["detail"]
+
+
+def _profile_lang() -> str | None:
+    try:
+        return json.loads(paths.profile_path().read_text(encoding="utf-8")).get("ui_lang")
+    except (OSError, json.JSONDecodeError, AttributeError):
+        return None
 
 
 # ---------- the operating system's scheduler ----------

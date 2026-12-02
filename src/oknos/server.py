@@ -7,6 +7,8 @@ import json
 import logging
 import mimetypes
 import secrets
+import threading
+from pathlib import Path
 from typing import Any, Literal
 
 from fastapi import FastAPI, HTTPException, Request
@@ -14,10 +16,13 @@ from fastapi.responses import FileResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
+from oknos import actions as actions_mod
 from oknos import chat as chat_mod
+from oknos import extract as extract_mod
+from oknos import jobs as jobs_mod
 from oknos import settings as settings_mod
 from oknos import (coachfiles, curriculum, db, exams, films, health, lookup, mock, packs, paths, plan, podcast,
-                   progress, readiness, scheduler, session, voice)
+                   progress, readiness, scheduler, scheduling, session, voice)
 from oknos.checking import CheckError, check
 from oknos.packs import OPEN_TASKS, FormItem, SpeakItem, VocabItem, WriteItem
 
@@ -159,6 +164,19 @@ class ChatIn(BaseModel):
 
 class ChatStopIn(BaseModel):
     thread_id: str
+
+
+class ActionIn(BaseModel):
+    input: str | None = None
+
+
+class ScheduleIn(BaseModel):
+    on: bool
+    at: str | None = None
+    day: Literal["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"] | None = None
+
+
+INBOX_MAX_BYTES = 25_000_000
 
 
 class LookupIn(BaseModel):
@@ -328,7 +346,20 @@ def create_app() -> FastAPI:
         except Exception:
             log.exception("coach files")
             problems, dates, message = [], None, None
+        try:
+            if paths.DEMO:
+                running, suggest = None, None
+            else:
+                cat = actions_mod.catalogue(conn, app.state.catalog)
+                running, suggest = cat["running"], cat["suggest"]
+                if suggest and not cat["agent"]["id"]:
+                    suggest = None
+        except Exception:
+            log.exception("coach actions")
+            running, suggest = None, None
         return {
+            "running": running,
+            "suggest": suggest,
             "message": message,
             "dates": dates,
             "feedback_ready": [{"id": r["id"], "kind": r["kind"]} for r in ready],
@@ -930,6 +961,149 @@ def create_app() -> FastAPI:
     def chat_stop(body: ChatStopIn, request: Request):
         _same_origin(request)
         return {"stopped": chat_mod.stop(body.thread_id)}
+
+    # ---------- the coach's runs: the Koç screen (src/oknos/actions.py, jobs.py) ----------
+
+    @app.get("/api/coach")
+    def coach_catalogue():
+        conn = db.open_db()
+        try:
+            data = actions_mod.catalogue(conn, app.state.catalog)
+        finally:
+            conn.close()
+        if paths.DEMO:  # the demo shows what the coach can do; nothing runs
+            data |= {"demo": True, "running": None, "jobs": [], "inbox": [], "suggest": None}
+            for row in data["actions"]:
+                row |= {"ready": False, "missing": ["demo"], "last": None}
+        return data
+
+    def _action_error(e: actions_mod.ActionError):
+        msg = str(e)
+        raise HTTPException(409 if msg == "busy" else 422, msg)
+
+    @app.post("/api/coach/{action_id}/preview")
+    def coach_preview(action_id: str, body: ActionIn, request: Request):
+        _not_in_demo()
+        _same_origin(request)
+        conn = db.open_db()
+        try:
+            facts = actions_mod.preview(actions_mod.get(action_id), body.input, conn, app.state.catalog)
+        except actions_mod.ActionError as e:
+            _action_error(e)
+        except podcast.PodcastError as e:
+            raise HTTPException(422, str(e)) from None
+        finally:
+            conn.close()
+        facts["busy"] = jobs_mod.busy()
+        return facts
+
+    @app.post("/api/coach/{action_id}/start")
+    def coach_start(action_id: str, body: ActionIn, request: Request):
+        """Start a run. Only the app's own page, after the learner's tap on the confirm sheet."""
+        _not_in_demo()
+        _same_origin(request)
+        try:
+            a = actions_mod.get(action_id)
+            if a.kind == "agent" and not actions_mod.agent_name():
+                raise actions_mod.ActionError("no agent (Claude Code or Codex) on this computer")
+            return jobs_mod.start(action_id, body.input, origin=request.headers.get("x-oknos-from") or "app")
+        except actions_mod.ActionError as e:
+            _action_error(e)
+
+    @app.get("/api/jobs")
+    def jobs_list():
+        if paths.DEMO:
+            return {"running": None, "jobs": []}
+        return {"running": jobs_mod.busy(), "jobs": jobs_mod.recent(20)}
+
+    @app.get("/api/jobs/{job_id}")
+    def job_one(job_id: str):
+        _not_in_demo()
+        try:
+            return jobs_mod.public(jobs_mod._fresh(jobs_mod.load(job_id)))
+        except KeyError:
+            raise HTTPException(404, "no such run") from None
+
+    @app.post("/api/jobs/{job_id}/stop")
+    def job_stop(job_id: str, request: Request):
+        _not_in_demo()
+        _same_origin(request)
+        try:
+            return {"stopped": jobs_mod.stop(job_id)}
+        except KeyError:
+            raise HTTPException(404, "no such run") from None
+
+    @app.post("/api/schedules/{skill}")
+    def schedule_set(skill: str, body: ScheduleIn, request: Request):
+        """Turn a scheduled run on (at a time) or off: the operating system's scheduler, after the learner's yes."""
+        _not_in_demo()
+        _same_origin(request)
+        if skill not in scheduling.SKILLS:
+            raise HTTPException(404, "only daily-prep and watch can be scheduled")
+        try:
+            if body.on:
+                agent = actions_mod.agent_name()
+                if not agent:
+                    raise HTTPException(422, "no agent (Claude Code or Codex) on this computer")
+                every = "week" if skill == "watch" else "day"
+                text = scheduling.add(skill, every, body.at or ("18:00" if skill == "watch" else "18:30"),
+                                      body.day or ("MON" if skill == "watch" else None), agent)
+            else:
+                text = scheduling.remove(skill)
+        except (ValueError, RuntimeError, OSError) as e:
+            raise HTTPException(422, f"could not change the schedule: {e}") from None
+        return {"done": text, "schedule": scheduling.describe()}
+
+    @app.get("/api/inbox")
+    def inbox_list():
+        _not_in_demo()
+        return {"files": [{"name": p.name, "bytes": p.stat().st_size, "extract": actions_mod._brief(extract_mod.cached(p))}
+                          for p in extract_mod.inbox_files()]}
+
+    @app.post("/api/inbox")
+    async def inbox_upload(request: Request, name: str = "upload"):
+        """A file the learner brings (a photo of a letter, a PDF, a handout), sent as the raw body. It stays in
+        learner/inbox/; its text is extracted on this computer in the background (`oknos extract`)."""
+        _not_in_demo()
+        _same_origin(request)
+        clean = Path(name).name.strip().replace("\\", "_")
+        stem, ext = Path(clean).stem, Path(clean).suffix.lower()
+        if ext not in extract_mod.SUPPORTED:
+            hint = extract_mod.UNSUPPORTED_HINT.get(ext, "photos, PDF, Word, Excel, PowerPoint, text or CSV files")
+            raise HTTPException(415, hint)
+        stem = "".join(c if c.isalnum() or c in "-_ ." else "_" for c in stem).strip(" .")[:60] or "upload"
+        data = await request.body()
+        if not data:
+            raise HTTPException(422, "the file is empty")
+        if len(data) > INBOX_MAX_BYTES:
+            raise HTTPException(413, "the file is too large (25 MB at most)")
+        folder = coachfiles.inbox_dir()
+        folder.mkdir(parents=True, exist_ok=True)
+        target = folder / f"{stem}{ext}"
+        n = 2
+        while target.exists():
+            target = folder / f"{stem}-{n}{ext}"
+            n += 1
+        target.write_bytes(data)
+
+        def work():
+            try:
+                extract_mod.extract(target)
+            except Exception:  # noqa: BLE001 - the agent reads the file itself then
+                log.exception("extract %s", target.name)
+        threading.Thread(target=work, daemon=True).start()
+        return {"name": target.name, "bytes": len(data)}
+
+    @app.delete("/api/inbox/{name}")
+    def inbox_remove(name: str, request: Request):
+        """The learner takes back a file they brought by mistake (only from the inbox, never from done/)."""
+        _not_in_demo()
+        _same_origin(request)
+        target = coachfiles.inbox_dir() / Path(name).name
+        if not target.is_file() or target.name.startswith("."):
+            raise HTTPException(404, "no such file")
+        target.unlink()
+        return {"removed": target.name}
 
     @app.post("/api/reload")
     def reload():

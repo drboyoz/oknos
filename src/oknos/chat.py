@@ -31,7 +31,8 @@ TURN_TIMEOUT_S = 180
 MAX_THREADS = 40
 HISTORY_TURNS = 12           # what Codex (no sessions here) is given of the conversation
 REASONS = ("wrong", "confusing", "audio", "other")
-SCREENS = ("home", "book", "lesson", "stage", "practise", "words", "verbs", "podcast", "exam")
+SCREENS = ("home", "book", "lesson", "stage", "practise", "words", "verbs", "podcast", "exam", "writing", "progress",
+           "coach")
 ACTION = re.compile(r"<<\s*oknos\s+(\{.*?\})\s*>>", re.S)
 THREAD_ID = re.compile(r"^[a-f0-9]{12}$")
 # The agent may read the repository; it may never change anything or read the learner's keys.
@@ -220,19 +221,41 @@ def describe(context: dict, catalog, conn, lang: str) -> str:
     return "\n".join(lines)
 
 
+def inbox_note() -> str:
+    """The files the learner brought, and where their extracted text is (cheaper to read than a picture)."""
+    from . import extract
+    home = paths.learner_dir()
+    lines = []
+    for f in extract.inbox_files()[:12]:
+        meta = extract.cached(f)
+        if meta:
+            look = f"; look at {', '.join(meta['needs_vision'])} yourself" if meta["needs_vision"] else ""
+            lines.append(f"- {f.as_posix()}: its text is in {(home / meta['text_file']).as_posix()} ({meta['kind']}, "
+                         f"{', '.join(meta['method']) or 'not read'}{look})")
+        else:
+            lines.append(f"- {f.as_posix()} (no extracted text yet)")
+    if not lines:
+        return ""
+    return ("\nFiles the learner brought (photos, letters, PDFs) are in the inbox. Read the extracted text rather "
+            "than the file itself when there is one: it costs far less. To turn them into exercises, offer the capture run.\n"
+            + "\n".join(lines) + "\n")
+
+
 def system_prompt(agent: str, profile: dict, lesson: str | None, lang: str) -> str:
     language = "Turkish" if lang == "tr" else "English"
+    inbox = inbox_note()
     return f"""You are the chat beside Oknos, a Greek-learning app: the learner's study companion, running as {NAMES[agent]} on their own computer, in the Oknos repository.
 Reply in {language} (the app's language) unless the learner writes in another language. Every Greek sentence you give gets its translation.
 The learner's level: {profile.get('level') or 'A1'}. Their current lesson: {lesson or 'unknown'}.
 Each message begins with SCREEN: what the learner was looking at when they sent it (the exercise and the answer they gave, the chapter section, the line they picked). Words like "this", "bu", "burada", "neden yanlış" refer to it. Earlier screens are history; use them only when the learner points back.
 Be a patient tutor: short paragraphs, the one point that matters first, then an example. Before the learner has answered an exercise, give a hint, not the answer, unless they ask for it.
-You may read the repository's files (content/, docs/) to check something, but never edit a file, run a command, or read learner/secrets.env. You cannot save, report, mark or navigate yourself: offer it as an action below and say the learner can press it. Never say you have done it.
+You may read the repository's files (content/, docs/) to check something, but never edit a file, run a command, or read learner/secrets.env.{inbox} You cannot save, report, mark or navigate yourself: offer it as an action below and say the learner can press it. Never say you have done it.
 If the content on screen is wrong (a wrong answer key, a bad translation, a bad voice or picture), say so plainly and offer the report action.
 Actions: at the very end of a reply you may add up to three lines, each exactly <<oknos {{json}}>>, with nothing after them:
 <<oknos {{"do":"practice","instruction":"…","sentence":"Greek with ___","options":["…","…"],"answer":"…","explanation":"…"}}>>  a quick try inside the chat (2 to 4 Greek options, one exact answer). It is not graded and changes nothing in their record.
 <<oknos {{"do":"report","reason":"wrong|confusing|audio|other","note":"…"}}>>  opens the report form for the item or section on screen, filled in with your note (one or two sentences in the learner's language). Only the learner's Send makes a report.
-<<oknos {{"do":"open","screen":"lesson|stage|book|practise|words|verbs|podcast|exam|home","arg":"a stage id, or null"}}>>  a button to another screen of the app.
+<<oknos {{"do":"open","screen":"lesson|stage|book|practise|words|verbs|podcast|exam|writing|progress|coach|home","arg":"a stage id, or null"}}>>  a button to another screen of the app ("coach" lists everything the coach can do).
+<<oknos {{"do":"run","action":"checkin|mark|prep|capture|plan|mock|dates|podcast|tutor-save","input":"… or null"}}>>  a card offering a run of the learner's coach, which writes files (exercises, feedback, a plan, a mock exam, an episode script); the learner sees what it costs and starts it with a tap. Offer one when they ask for something only a run can do ("make exercises from this letter", "mark my writing", "a mock exam", "a plan"), at most one per reply. After a tutoring conversation with several Greek exchanges, offer tutor-save so the new words come back as review items. input: for capture, what the learner described; for podcast, a stage id; otherwise null.
 <<oknos {{"do":"ask","text":"…"}}>>  a short follow-up the learner might tap, in their language (up to three).
 Write plain text with **bold** and short lists only: no headings, no tables, no code blocks."""
 
@@ -256,7 +279,7 @@ def _text(v, limit: int) -> str | None:
     return v.strip()[:limit] if isinstance(v, str) and v.strip() else None
 
 
-def _action(raw: dict) -> dict | None:
+def _action(raw: dict, screens: tuple[str, ...] = SCREENS) -> dict | None:
     kind = raw.get("do")
     if kind == "practice":
         options = raw.get("options")
@@ -275,16 +298,22 @@ def _action(raw: dict) -> dict | None:
     if kind == "open":
         screen = raw.get("screen")
         arg = _text(raw.get("arg"), 60)
-        if screen not in SCREENS or (arg and not re.fullmatch(r"[\w.:-]+", arg)):
+        if screen not in screens or (arg and not re.fullmatch(r"[\w.:-]+", arg)):
             return None
         return {"do": "open", "screen": screen, "arg": arg}
     if kind == "ask":
         text = _text(raw.get("text"), 120)
         return {"do": "ask", "text": text} if text else None
+    if kind == "run":
+        from . import actions
+        aid = raw.get("action")
+        if aid not in actions.ACTIONS or not actions.ACTIONS[aid].chat:
+            return None
+        return {"do": "run", "action": aid, "input": _text(raw.get("input"), 1000)}
     return None
 
 
-def split_actions(text: str) -> tuple[str, list[dict]]:
+def split_actions(text: str, screens: tuple[str, ...] = SCREENS) -> tuple[str, list[dict]]:
     """The reply without its action lines, and the actions that are valid."""
     actions = []
     for m in ACTION.finditer(text):
@@ -292,7 +321,7 @@ def split_actions(text: str) -> tuple[str, list[dict]]:
             raw = json.loads(m.group(1))
         except json.JSONDecodeError:
             continue
-        a = _action(raw) if isinstance(raw, dict) else None
+        a = _action(raw, screens) if isinstance(raw, dict) else None
         if a and len(actions) < 6:
             actions.append(a)
     clean = ACTION.sub("", text).strip()
@@ -472,6 +501,9 @@ def turn(thread: dict, message: str, context: dict, *, catalog, profile: dict, l
                 yield _event("error", text=(result or {}).get("error") or _t(lang, "failed", agent=NAMES[agent], cmd=agent))
             return
         reply, actions = split_actions(result["final"])
+        for a in actions:  # the conversation to save is this one; an input never comes from the agent for it
+            if a["do"] == "run" and a["action"] == "tutor-save":
+                a["input"] = thread["id"]
         thread["started"] = True
         thread["messages"].append({"role": "user", "text": message, "context": label, "ts": db.now()})
         ctx = context or {}
