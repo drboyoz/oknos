@@ -1165,6 +1165,21 @@ function renderCard() {
   first?.focus({ preventScroll: true });
 }
 
+function gapOrder(gaps) {
+  // Gap names in reading order, as the server checks them (checking.gap_order): numbers first.
+  return [...gaps].sort((a, b) => {
+    const na = /^\d+$/.test(a), nb = /^\d+$/.test(b);
+    if (na && nb) return Number(a) - Number(b);
+    return na ? -1 : nb ? 1 : a < b ? -1 : a > b ? 1 : 0;
+  });
+}
+
+function readsAsGreek(text) {
+  // An option the Greek voice can read: Greek letters, or only digits and signs (a time, a phone
+  // number). A transliteration (ikóna) is not Greek: read by a Greek voice it is noise (flag 21).
+  return /[Ͱ-Ͽἀ-῿]/.test(text) || !/[A-Za-zÀ-ɏ]/.test(text);
+}
+
 function optionList(options, greek, onPick) {
   const button = (text, i) => h("button", {
     class: greek ? "option el" : "option",
@@ -1210,11 +1225,16 @@ function pictureOptions(urls, onPick) {
 
 function rubricLine(rubric, ask) {
   // The rubric (Greek, translatable), then the item's question or situation in the UI language,
-  // always visible: the question is never only in the hidden translation.
+  // always visible: the question is never only in the hidden translation. The one exception is an
+  // item that asks it in Greek too, at the learner's level (ask.el; the maintainer's wish of
+  // 2026-12-02, flag 22): then the question is read in Greek, every word tappable, with the
+  // learner's language one tap away under "Translate", as for the rubric (also in a mock: it is the
+  // question, not an answer).
   const askText = ask ? tr(ask) : null;
   return [
     rubric?.el ? h("div", { class: "rubric" }, ...translatable(greekText(rubric.el, { cls: "el" }), tr(rubric), { rubric: true })) : null,
-    askText ? h("p", { class: "ask" }, askText) : null,
+    ask?.el ? h("div", { class: "ask ask-el" }, ...translatable(greekText(ask.el, { tag: "p", cls: "el" }), askText, { rubric: true }))
+      : askText ? h("p", { class: "ask" }, askText) : null,
   ];
 }
 
@@ -1386,7 +1406,7 @@ RENDERERS.form = (card) => {
 RENDERERS.mcq = (card) => {
   const prompt = greekText(card.prompt.el, { tag: "p", cls: "prompt-greek" });
   const question = h("div", { class: "question" }, ...translatable(prompt, tr(card.prompt)));
-  const opts = optionList(card.options, true, (i) => submit({ choice: i }, { pickedIndex: i }));
+  const opts = optionList(card.options, card.options.every(readsAsGreek), (i) => submit({ choice: i }, { pickedIndex: i }));
   return h("article", { class: "card" }, rubricLine(card.rubric, card.ask), stimulusBlock(card), question, opts, h("div", { class: "slot" }));
 };
 
@@ -1781,19 +1801,24 @@ function showFeedback(result, ui) {
       parts.push(h("div", { class: "example" }, speakButton(card.speak, true), greekText(card.el || card.speak, { cls: "el" })));
     }
   } else if (card.type === "form") {
-    for (const [g, input] of Object.entries(ui.formInputs || {})) {
-      const el = input.el || input;
-      el.classList.add(result.parts.length && result.correct ? "right" : "wrong");
-    }
+    // Each gap by its own result, in the server's gap order (flags 23-24: with one gap right and one
+    // wrong, both were drawn wrong).
+    const order = gapOrder(Object.keys(ui.formInputs || {}));
+    order.forEach((g, i) => {
+      const input = ui.formInputs[g];
+      (input.el || input).classList.add(result.parts[i] ? "right" : "wrong");
+    });
     cardRoot().querySelectorAll(".option").forEach((b, i) => {
       const text = b.lastChild.textContent;
       if (Object.values(result.answer).includes(text)) b.classList.add("right");
       else if (i === ui.pickedIndex) b.classList.add("wrong");
     });
-    const right = Object.values(result.answer).join(", ");
+    // With several gaps, the right forms of the gaps that were wrong.
+    const right = (order.length > 1 ? order.filter((g, i) => !result.parts[i]) : order).map(g => result.answer[g]).join(", ");
     parts.push(h("div", { class: "example" }, speakButton(card.text.replace(/\{(\w+)\}/g, (_, g) => result.answer[g]), true),
       greekText(card.text.replace(/\{(\w+)\}/g, (_, g) => result.answer[g]), { tag: "p", cls: "el" })));
     if (!result.correct) parts.push(h("p", {}, t("answer_is", { answer: right })));
+    if (order.length > 1) parts.push(h("p", {}, t("parts_score", { right: result.parts.filter(Boolean).length, total: result.parts.length })));
   } else if (card.type === "true_false") {
     cardRoot().querySelectorAll(".statement").forEach((row, i) => {
       const right = result.answer[i];

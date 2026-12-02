@@ -111,7 +111,8 @@
           "default": "ok",
           "enum": [
             "ok",
-            "needs_review"
+            "needs_review",
+            "retired"
           ],
           "title": "Status",
           "type": "string"
@@ -397,7 +398,8 @@
           "default": "ok",
           "enum": [
             "ok",
-            "needs_review"
+            "needs_review",
+            "retired"
           ],
           "title": "Status",
           "type": "string"
@@ -593,7 +595,8 @@
           "default": "ok",
           "enum": [
             "ok",
-            "needs_review"
+            "needs_review",
+            "retired"
           ],
           "title": "Status",
           "type": "string"
@@ -758,7 +761,8 @@
           "default": "ok",
           "enum": [
             "ok",
-            "needs_review"
+            "needs_review",
+            "retired"
           ],
           "title": "Status",
           "type": "string"
@@ -926,7 +930,8 @@
           "default": "ok",
           "enum": [
             "ok",
-            "needs_review"
+            "needs_review",
+            "retired"
           ],
           "title": "Status",
           "type": "string"
@@ -1077,7 +1082,8 @@
           "default": "ok",
           "enum": [
             "ok",
-            "needs_review"
+            "needs_review",
+            "retired"
           ],
           "title": "Status",
           "type": "string"
@@ -1381,7 +1387,8 @@
           "default": "ok",
           "enum": [
             "ok",
-            "needs_review"
+            "needs_review",
+            "retired"
           ],
           "title": "Status",
           "type": "string"
@@ -1634,7 +1641,8 @@
           "default": "ok",
           "enum": [
             "ok",
-            "needs_review"
+            "needs_review",
+            "retired"
           ],
           "title": "Status",
           "type": "string"
@@ -1774,7 +1782,8 @@
           "default": "ok",
           "enum": [
             "ok",
-            "needs_review"
+            "needs_review",
+            "retired"
           ],
           "title": "Status",
           "type": "string"
@@ -2000,7 +2009,8 @@
           "default": "ok",
           "enum": [
             "ok",
-            "needs_review"
+            "needs_review",
+            "retired"
           ],
           "title": "Status",
           "type": "string"

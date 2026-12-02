@@ -764,7 +764,7 @@ def _collect(catalog) -> list[tuple[str, str]]:
         current["own"] = from_learner(pack)
         options = getattr(it, "options", None) or []
         for text in ([o for opts in options.values() for o in opts] if isinstance(options, dict) else options):
-            if isinstance(text, str):
+            if isinstance(text, str) and greek.has_greek(text):  # not a transliteration (ikóna) or a time
                 add(text)
     for pack, it in entries:
         current["own"] = from_learner(pack)

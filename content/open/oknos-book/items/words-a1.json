@@ -92,8 +92,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "war captivity vocabulary; not needed for everyday life or the exams (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "w-akinitos",
@@ -147,7 +149,7 @@
   "id": "v-akraio-spor",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ακραίο σπορ",
   "lemma": "ακραίο σπορ",
   "pos": "noun",
@@ -156,7 +158,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: textbook topic; not A1 (flag 19, 2026-12-02)"
   }
  },
  {
@@ -220,8 +223,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "rare, literary adjective (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-anakalypto-verb",
@@ -243,7 +248,7 @@
   "id": "v-anachoro-verb",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "αναχωρώ",
   "lemma": "αναχωρώ",
   "pos": "verb",
@@ -252,14 +257,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: formal verb of timetables and announcements (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-anektimitos-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ανεκτίμητος",
   "lemma": "ανεκτίμητος",
   "pos": "adj",
@@ -268,14 +274,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: literary/abstract adjective (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-anemodis-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ανεμώδης",
   "lemma": "ανεμώδης",
   "pos": "adj",
@@ -284,14 +291,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal forecast word; A1 says φυσάει / με αέρα (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-anexartitos-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "ανεξάρτητος",
   "lemma": "ανεξάρτητος",
   "pos": "adj",
@@ -300,7 +308,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: abstract adjective (flag 19, 2026-12-02)"
   }
  },
  {
@@ -348,8 +357,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "textbook-story phrase (tornado-resistant), not a word to learn (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-anthrakoycho-nero-adj",
@@ -403,7 +414,7 @@
   "id": "w-andagonistikos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ανταγωνιστικός",
   "lemma": "ανταγωνιστικός",
   "pos": "adj",
@@ -412,7 +423,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract, business/news word (flag 19, 2026-12-02)"
   }
  },
  {
@@ -444,8 +456,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "art-history phrase from a children's textbook story (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-axiagapitos-adj",
@@ -467,7 +481,7 @@
   "id": "v-aoratos-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "αόρατος",
   "lemma": "αόρατος",
   "pos": "adj",
@@ -476,7 +490,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: story word, not A1 (flag 19, 2026-12-02)"
   }
  },
  {
@@ -547,7 +562,7 @@
   "id": "v-apenergopoio-phrase",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "απενεργοποιώ",
   "lemma": "απενεργοποιώ",
   "pos": "verb",
@@ -556,7 +571,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: formal/technical verb (flag 19, 2026-12-02)"
   }
  },
  {
@@ -611,7 +627,7 @@
   "id": "v-apogeionomai-phrase",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "απογειώνομαι",
   "lemma": "απογειώνομαι",
   "pos": "verb",
@@ -620,14 +636,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: travel topic, not A1 (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-apothikeyo-verb",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "αποθηκεύω",
   "lemma": "αποθηκεύω",
   "pos": "verb",
@@ -636,14 +653,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: not a first-level verb (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-apomnimoneyo-verb",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "απομνημονεύω",
   "lemma": "απομνημονεύω",
   "pos": "verb",
@@ -652,14 +670,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal verb (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-apotelesmatikos-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "αποτελεσματικός",
   "lemma": "αποτελεσματικός",
   "pos": "adj",
@@ -668,7 +687,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract adjective (flag 19, 2026-12-02)"
   }
  },
  {
@@ -707,7 +727,7 @@
   "id": "v-arnitikos-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "αρνητικός",
   "lemma": "αρνητικός",
   "pos": "adj",
@@ -716,7 +736,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: abstract adjective (flag 19, 2026-12-02)"
   }
  },
  {
@@ -828,8 +849,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "a definition, not a word (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-aystralos-adj",
@@ -988,8 +1011,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "English-textbook item (phrasebook); not needed (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-vlepo-verb",
@@ -1123,7 +1148,7 @@
   "id": "v-galinios-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "γαλήνιος",
   "lemma": "γαλήνιος",
   "pos": "adj",
@@ -1132,7 +1157,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: literary adjective (flag 19, 2026-12-02)"
   }
  },
  {
@@ -1212,8 +1238,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "children's science phrase (lay eggs) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-geyomai-verb",
@@ -1244,8 +1272,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "rare, technical/literary adjective (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-gigantios-adj",
@@ -1276,8 +1306,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "rare instrument, textbook-story word (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-gker",
@@ -1374,8 +1406,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "compositional phrase from a textbook story (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-daneizomai-verb",
@@ -1461,7 +1495,7 @@
   "id": "v-diadiktyaki-topothesia",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "διαδικτυακή τοποθεσία",
   "lemma": "διαδικτυακή τοποθεσία",
   "pos": "noun",
@@ -1470,7 +1504,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal term; A1 uses ιστοσελίδα/site (flag 19, 2026-12-02)"
   }
  },
  {
@@ -1502,14 +1537,16 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "technical aviation phrase (runway) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "w-diairo",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "διαιρώ",
   "lemma": "διαιρώ",
   "pos": "verb",
@@ -1518,7 +1555,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: not a first-level verb (flag 19, 2026-12-02)"
   }
  },
  {
@@ -1566,8 +1604,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "space-story word (space shuttle) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-diafono-verb",
@@ -1685,7 +1725,7 @@
   "id": "w-drapeteyo",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "δραπετεύω",
   "lemma": "δραπετεύω",
   "pos": "verb",
@@ -1694,7 +1734,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: news verb (escape from prison) (flag 19, 2026-12-02)"
   }
  },
  {
@@ -1765,7 +1806,7 @@
   "id": "v-egchorios-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "εγχώριος",
   "lemma": "εγχώριος",
   "pos": "adj",
@@ -1774,14 +1815,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal/economic adjective (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-edra-etaireias",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "έδρα εταιρείας",
   "lemma": "έδρα εταιρείας",
   "pos": "noun",
@@ -1790,14 +1832,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: business vocabulary (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-ethelontikos-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "εθελοντικός",
   "lemma": "εθελοντικός",
   "pos": "adj",
@@ -1806,7 +1849,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: society topic (flag 19, 2026-12-02)"
   }
  },
  {
@@ -1829,7 +1873,7 @@
   "id": "w-eikonikos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "εικονικός",
   "lemma": "εικονικός",
   "pos": "adj",
@@ -1838,14 +1882,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract adjective (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-eisago",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "εισάγω",
   "lemma": "εισάγω",
   "pos": "verb",
@@ -1854,7 +1899,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal verb (import, introduce) (flag 19, 2026-12-02)"
   }
  },
  {
@@ -1893,7 +1939,7 @@
   "id": "v-ekrixi-ifaisteioy",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "έκρηξη (ηφαιστείου)",
   "lemma": "έκρηξη",
   "pos": "noun",
@@ -1902,14 +1948,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: news/science vocabulary (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-ektoxeyo-verb",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "εκτοξεύω",
   "lemma": "εκτοξεύω",
   "pos": "verb",
@@ -1918,7 +1965,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: news verb (launch; prices soaring) (flag 19, 2026-12-02)"
   }
  },
  {
@@ -2213,7 +2261,7 @@
   "id": "v-epexergasia-montaz-verb",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "επεξεργασία, μοντάζ",
   "lemma": "επεξεργασία",
   "pos": "noun",
@@ -2222,7 +2270,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: technical media vocabulary (flag 19, 2026-12-02)"
   }
  },
  {
@@ -2341,7 +2390,7 @@
   "id": "v-epistimonikos-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "επιστημονικός",
   "lemma": "επιστημονικός",
   "pos": "adj",
@@ -2350,7 +2399,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: abstract adjective (flag 19, 2026-12-02)"
   }
  },
  {
@@ -2366,8 +2416,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "formal/archaic term; Greeks say πινγκ πονγκ (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-epitychimenos-adj",
@@ -2414,14 +2466,16 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "textbook-story job (miner) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-eterothalis-aderfos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ετεροθαλής αδερφός",
   "lemma": "ετεροθαλής αδερφός",
   "pos": "noun",
@@ -2430,7 +2484,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal/legal kinship term (flag 19, 2026-12-02)"
   }
  },
  {
@@ -2446,8 +2501,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "calque of an English concept (gap year), not used in Greek life (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-eygenikos-adj",
@@ -2533,7 +2590,7 @@
   "id": "v-efeyrisko-verb",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "εφευρίσκω",
   "lemma": "εφευρίσκω",
   "pos": "verb",
@@ -2542,7 +2599,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: not a beginner verb (flag 19, 2026-12-02)"
   }
  },
  {
@@ -2670,8 +2728,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "children's party activity (face painting) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-zoni-oras",
@@ -2862,7 +2922,7 @@
   "id": "v-anarrichisi",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "η αναρρίχηση",
   "lemma": "αναρρίχηση",
   "pos": "noun",
@@ -2872,7 +2932,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: formal sport noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -2896,7 +2957,7 @@
   "id": "v-anafora",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η αναφορά",
   "lemma": "αναφορά",
   "pos": "noun",
@@ -2906,7 +2967,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal noun (report, reference) (flag 19, 2026-12-02)"
   }
  },
  {
@@ -2964,7 +3026,7 @@
   "id": "w-apoikia",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η αποικία",
   "lemma": "αποικία",
   "pos": "noun",
@@ -2974,7 +3036,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: history vocabulary (flag 19, 2026-12-02)"
   }
  },
  {
@@ -3042,8 +3105,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "rare instrument (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-askisi",
@@ -3083,7 +3148,7 @@
   "id": "v-atmosfaira",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "η ατμόσφαιρα",
   "lemma": "ατμόσφαιρα",
   "pos": "noun",
@@ -3093,14 +3158,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: abstract noun (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-aytokratoria",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η αυτοκρατορία",
   "lemma": "αυτοκρατορία",
   "pos": "noun",
@@ -3110,7 +3176,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: history vocabulary (flag 19, 2026-12-02)"
   }
  },
  {
@@ -3229,8 +3296,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "outdated device, textbook-story word (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "w-volta",
@@ -3253,7 +3322,7 @@
   "id": "v-vrochoptosi",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η βροχόπτωση",
   "lemma": "βροχόπτωση",
   "pos": "noun",
@@ -3263,7 +3332,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal forecast/news word (flag 19, 2026-12-02)"
   }
  },
  {
@@ -3287,7 +3357,7 @@
   "id": "v-genia",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "η γενιά",
   "lemma": "γενιά",
   "pos": "noun",
@@ -3297,7 +3367,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: abstract noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -3338,7 +3409,7 @@
   "id": "v-georgia",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "η γεωργία",
   "lemma": "γεωργία",
   "pos": "noun",
@@ -3348,7 +3419,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: formal noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -3423,7 +3495,7 @@
   "id": "v-gkarntarompa",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η γκαρνταρόμπα",
   "lemma": "γκαρνταρόμπα",
   "pos": "noun",
@@ -3433,7 +3505,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: less common; ντουλάπα is the A1 word (flag 19, 2026-12-02)"
   }
  },
  {
@@ -3525,7 +3598,7 @@
   "id": "v-dialexi",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η διάλεξη",
   "lemma": "διάλεξη",
   "pos": "noun",
@@ -3535,7 +3608,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: academic word (flag 19, 2026-12-02)"
   }
  },
  {
@@ -3593,7 +3667,7 @@
   "id": "v-dioikisi",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η διοίκηση",
   "lemma": "διοίκηση",
   "pos": "noun",
@@ -3603,7 +3677,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract/administrative noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -3780,7 +3855,7 @@
   "id": "v-enarxi",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "η έναρξη",
   "lemma": "έναρξη",
   "pos": "noun",
@@ -3790,14 +3865,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: formal noun (αρχή is A1) (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-energeia",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η ενέργεια",
   "lemma": "ενέργεια",
   "pos": "noun",
@@ -3807,14 +3883,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract/news word (energy) (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-ennoia",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η έννοια",
   "lemma": "έννοια",
   "pos": "noun",
@@ -3824,14 +3901,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract noun (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-epeteios",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "η επέτειος",
   "lemma": "επέτειος",
   "pos": "noun",
@@ -3841,14 +3919,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: not a first-level noun (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-epidrasi",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η επίδραση",
   "lemma": "επίδραση",
   "pos": "noun",
@@ -3858,7 +3937,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -3899,7 +3979,7 @@
   "id": "v-epitagi",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η επιταγή",
   "lemma": "επιταγή",
   "pos": "noun",
@@ -3909,7 +3989,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: banking/administrative word (flag 19, 2026-12-02)"
   }
  },
  {
@@ -3933,7 +4014,7 @@
   "id": "v-epifaneia",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η επιφάνεια",
   "lemma": "επιφάνεια",
   "pos": "noun",
@@ -3943,7 +4024,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract/technical noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -4035,7 +4117,7 @@
   "id": "w-ermineia",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η ερμηνεία",
   "lemma": "ερμηνεία",
   "pos": "noun",
@@ -4045,7 +4127,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -4324,7 +4407,7 @@
   "id": "v-idiofyia",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η ιδιοφυΐα",
   "lemma": "ιδιοφυΐα",
   "pos": "noun",
@@ -4334,7 +4417,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -4392,7 +4476,7 @@
   "id": "v-kalathosfairisi",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η καλαθοσφαίριση",
   "lemma": "καλαθοσφαίριση",
   "pos": "noun",
@@ -4402,7 +4486,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal term; A1 says μπάσκετ (flag 19, 2026-12-02)"
   }
  },
  {
@@ -4664,7 +4749,7 @@
   "id": "v-kolymvisi",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "η κολύμβηση",
   "lemma": "κολύμβηση",
   "pos": "noun",
@@ -4674,7 +4759,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: formal; κολύμπι is everyday (flag 19, 2026-12-02)"
   }
  },
  {
@@ -4766,7 +4852,7 @@
   "id": "v-krisi",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η κρίση",
   "lemma": "κρίση",
   "pos": "noun",
@@ -4776,7 +4862,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: news word (flag 19, 2026-12-02)"
   }
  },
  {
@@ -4800,7 +4887,7 @@
   "id": "v-kyvernisi",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "η κυβέρνηση",
   "lemma": "κυβέρνηση",
   "pos": "noun",
@@ -4810,7 +4897,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: news word (flag 19, 2026-12-02)"
   }
  },
  {
@@ -4861,8 +4949,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "volcano-science word from a children's textbook (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-lampa",
@@ -4912,8 +5002,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "exotic animal from a children's textbook (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-limni",
@@ -5038,7 +5130,7 @@
   "id": "v-metanasteysi",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "η μετανάστευση",
   "lemma": "μετανάστευση",
   "pos": "noun",
@@ -5048,7 +5140,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: society/admin topic (flag 19, 2026-12-02)"
   }
  },
  {
@@ -5201,14 +5294,16 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "war vocabulary (landmine) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-nosos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η νόσος",
   "lemma": "νόσος",
   "pos": "noun",
@@ -5218,7 +5313,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal/medical; A1 says αρρώστια (flag 19, 2026-12-02)"
   }
  },
  {
@@ -5327,7 +5423,7 @@
   "id": "v-omoiotita",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "η ομοιότητα",
   "lemma": "ομοιότητα",
   "pos": "noun",
@@ -5337,7 +5433,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: abstract noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -5378,7 +5475,7 @@
   "id": "w-paideia",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η παιδεία",
   "lemma": "παιδεία",
   "pos": "noun",
@@ -5388,7 +5485,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract/formal noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -5412,7 +5510,7 @@
   "id": "v-paragogi",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η παραγωγή",
   "lemma": "παραγωγή",
   "pos": "noun",
@@ -5422,7 +5520,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: economic/news word (flag 19, 2026-12-02)"
   }
  },
  {
@@ -5779,8 +5878,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "exotic animal from a children's textbook (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-polythrona",
@@ -5820,7 +5921,7 @@
   "id": "v-pragmatikotita",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η πραγματικότητα",
   "lemma": "πραγματικότητα",
   "pos": "noun",
@@ -5830,7 +5931,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -5888,7 +5990,7 @@
   "id": "v-prostasia",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "η προστασία",
   "lemma": "προστασία",
   "pos": "noun",
@@ -5898,7 +6000,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: abstract noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -5973,7 +6076,7 @@
   "id": "v-rypansi",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η ρύπανση",
   "lemma": "ρύπανση",
   "pos": "noun",
@@ -5983,7 +6086,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: environment topic (B1) (flag 19, 2026-12-02)"
   }
  },
  {
@@ -6024,7 +6128,7 @@
   "id": "v-siragga",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η σήραγγα",
   "lemma": "σήραγγα",
   "pos": "noun",
@@ -6034,7 +6138,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal; τούνελ is common (flag 19, 2026-12-02)"
   }
  },
  {
@@ -6228,7 +6333,7 @@
   "id": "w-syniki",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η συνθήκη",
   "lemma": "συνθήκη",
   "pos": "noun",
@@ -6238,7 +6343,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal noun (condition, treaty) (flag 19, 2026-12-02)"
   }
  },
  {
@@ -6347,7 +6453,7 @@
   "id": "v-techniki",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η τεχνική",
   "lemma": "τεχνική",
   "pos": "noun",
@@ -6357,7 +6463,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -6568,7 +6675,7 @@
   "id": "v-trochia-verb",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η τροχιά",
   "lemma": "τροχιά",
   "pos": "noun",
@@ -6578,7 +6685,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: technical noun (orbit) (flag 19, 2026-12-02)"
   }
  },
  {
@@ -6636,7 +6744,7 @@
   "id": "v-ypaithros",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η ύπαιθρος",
   "lemma": "ύπαιθρος",
   "pos": "noun",
@@ -6646,14 +6754,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal noun (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "w-ypokritiki",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "η υποκριτική",
   "lemma": "υποκριτική",
   "pos": "noun",
@@ -6663,7 +6772,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: specialised noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -7109,8 +7219,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "rare (bank vault), story word (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-thlimmenos-adj",
@@ -7132,7 +7244,7 @@
   "id": "v-thoryvodis-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "θορυβώδης",
   "lemma": "θορυβώδης",
   "pos": "adj",
@@ -7141,7 +7253,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: formal adjective (flag 19, 2026-12-02)"
   }
  },
  {
@@ -7237,8 +7350,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "formal/rare verb (ride a horse) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-iptamena-psaria",
@@ -7253,8 +7368,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "children's textbook nature word (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "w-isios",
@@ -7285,8 +7402,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "a description, not a word (tightrope walking) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-isos-verb",
@@ -7356,7 +7475,7 @@
   "id": "v-kathetos-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "κάθετος",
   "lemma": "κάθετος",
   "pos": "adj",
@@ -7365,7 +7484,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: technical adjective (flag 19, 2026-12-02)"
   }
  },
  {
@@ -7445,8 +7565,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "foreign cheese name, not Greek vocabulary (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-kanados-adj",
@@ -7484,7 +7606,7 @@
   "id": "v-kano-lipsi-verb",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "κάνω λήψη",
   "lemma": "κάνω λήψη",
   "pos": "verb",
@@ -7493,7 +7615,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal; κατεβάζω is the everyday verb (flag 19, 2026-12-02)"
   }
  },
  {
@@ -7557,8 +7680,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "technical car part (bonnet) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "w-kastanos",
@@ -7589,8 +7714,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "technical device (data logger) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-katalavaino-verb",
@@ -7612,7 +7739,7 @@
   "id": "v-kataskeyes",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "κατασκευές",
   "lemma": "κατασκευές",
   "pos": "noun",
@@ -7621,14 +7748,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: technical/abstract noun (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-katastrefo-verb",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "καταστρέφω",
   "lemma": "καταστρέφω",
   "pos": "verb",
@@ -7637,7 +7765,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: not a first-level verb (flag 19, 2026-12-02)"
   }
  },
  {
@@ -7660,7 +7789,7 @@
   "id": "v-katopin-adv",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "κατόπιν",
   "lemma": "κατόπιν",
   "pos": "adv",
@@ -7669,7 +7798,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal adverb (flag 19, 2026-12-02)"
   }
  },
  {
@@ -7829,8 +7959,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "a definition (orbit), not a word (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-kinoymena-schedia",
@@ -7852,7 +7984,7 @@
   "id": "v-kino-verb",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "κινώ",
   "lemma": "κινώ",
   "pos": "verb",
@@ -7861,7 +7993,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal; κουνάω is everyday (flag 19, 2026-12-02)"
   }
  },
  {
@@ -7957,8 +8090,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "technical device from a wildlife story (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-kolympo-verb",
@@ -8069,8 +8204,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "niche job, story word (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-kryos-adj",
@@ -8101,8 +8238,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "not the usual term (Greeks say κυκλικός κόμβος) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-kymatodromia",
@@ -8117,8 +8256,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "rare formal term for surfing (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "w-kynigo",
@@ -8149,8 +8290,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "exotic animal (llama) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-lampo-verb",
@@ -8318,7 +8461,7 @@
   "id": "v-megistos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "μέγιστος",
   "lemma": "μέγιστος",
   "pos": "adj",
@@ -8327,14 +8470,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal adjective (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-meiono-verb",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "μειώνω",
   "lemma": "μειώνω",
   "pos": "verb",
@@ -8343,7 +8487,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: news/abstract verb (flag 19, 2026-12-02)"
   }
  },
  {
@@ -8359,14 +8504,16 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "textbook-story phrase (tribe member) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-memonomenos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "μεμονωμένος",
   "lemma": "μεμονωμένος",
   "pos": "adj",
@@ -8375,7 +8522,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal adjective (flag 19, 2026-12-02)"
   }
  },
  {
@@ -8471,8 +8619,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "compositional phrase, not a word (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-metalliko-nero",
@@ -8494,7 +8644,7 @@
   "id": "w-metamfiezomai",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "μεταμφιέζομαι",
   "lemma": "μεταμφιέζομαι",
   "pos": "verb",
@@ -8503,7 +8653,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal verb; ντύνομαι is A1 (flag 19, 2026-12-02)"
   }
  },
  {
@@ -8558,7 +8709,7 @@
   "id": "v-michani-anazitisis",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "μηχανή αναζήτησης",
   "lemma": "μηχανή αναζήτησης",
   "pos": "noun",
@@ -8567,14 +8718,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: technical phrase (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-michanima-analipsis-metriton",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "μηχάνημα ανάληψης μετρητών",
   "lemma": "μηχάνημα ανάληψης μετρητών",
   "pos": "noun",
@@ -8583,7 +8735,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: formal term (people say ΑΤΜ) (flag 19, 2026-12-02)"
   }
  },
  {
@@ -8631,8 +8784,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "rare word (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-milao-verb",
@@ -8743,8 +8898,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "compositional phrase, not needed (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-mpangk",
@@ -8825,8 +8982,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "foreign cheese name (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "w-brosta-apo",
@@ -8905,8 +9064,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "technical biology phrase (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-neos-adj",
@@ -8937,8 +9098,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "rare nationality (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-neroylos-adj",
@@ -8953,8 +9116,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "rare adjective (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-noikiazo-verb",
@@ -9214,8 +9379,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "geography word from a textbook story (sand dune) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-anemos",
@@ -9248,8 +9415,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "tornadoes are not Greek everyday life; textbook-story word (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-anipsios",
@@ -9418,8 +9587,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "textbook-story word (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-vrachos",
@@ -9527,7 +9698,7 @@
   "id": "v-daktylios",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο δακτύλιος",
   "lemma": "δακτύλιος",
   "pos": "noun",
@@ -9537,7 +9708,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal; the ring is δαχτυλίδι (flag 19, 2026-12-02)"
   }
  },
  {
@@ -9629,7 +9801,7 @@
   "id": "v-doryforos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο δορυφόρος",
   "lemma": "δορυφόρος",
   "pos": "noun",
@@ -9639,7 +9811,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: technical noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -9748,7 +9921,7 @@
   "id": "v-exereynitis",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο εξερευνητής",
   "lemma": "εξερευνητής",
   "pos": "noun",
@@ -9758,14 +9931,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: story word (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-exoplismos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο εξοπλισμός",
   "lemma": "εξοπλισμός",
   "pos": "noun",
@@ -9775,7 +9949,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract/technical noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -9799,7 +9974,7 @@
   "id": "v-ereynitis",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο ερευνητής",
   "lemma": "ερευνητής",
   "pos": "noun",
@@ -9809,14 +9984,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: academic job (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "w-ermineytis",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο ερμηνευτής",
   "lemma": "ερμηνευτής",
   "pos": "noun",
@@ -9826,7 +10002,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: specialised noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -9843,14 +10020,16 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "proper name, not vocabulary (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-igetis",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο ηγέτης",
   "lemma": "ηγέτης",
   "pos": "noun",
@@ -9860,14 +10039,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: news word (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-ilektrismos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο ηλεκτρισμός",
   "lemma": "ηλεκτρισμός",
   "pos": "noun",
@@ -9877,7 +10057,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: technical noun; ρεύμα is everyday (flag 19, 2026-12-02)"
   }
  },
  {
@@ -9962,8 +10143,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "exotic animal from a children's textbook (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-ianoyarios",
@@ -10241,7 +10424,7 @@
   "id": "v-kinitiras",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο κινητήρας",
   "lemma": "κινητήρας",
   "pos": "noun",
@@ -10251,14 +10434,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: technical noun (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-klados",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο κλάδος",
   "lemma": "κλάδος",
   "pos": "noun",
@@ -10268,7 +10452,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: business/news noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -10343,7 +10528,7 @@
   "id": "v-latris",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο λάτρης",
   "lemma": "λάτρης",
   "pos": "noun",
@@ -10353,7 +10538,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: literary/emphatic noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -10489,8 +10675,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "combat vocabulary, not everyday (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-minas",
@@ -10683,7 +10871,7 @@
   "id": "v-omilitis",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο ομιλητής",
   "lemma": "ομιλητής",
   "pos": "noun",
@@ -10693,14 +10881,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal noun (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-organismos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο οργανισμός",
   "lemma": "οργανισμός",
   "pos": "noun",
@@ -10710,7 +10899,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract/formal noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -10734,7 +10924,7 @@
   "id": "v-orismos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο ορισμός",
   "lemma": "ορισμός",
   "pos": "noun",
@@ -10744,7 +10934,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: academic noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -10778,8 +10969,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "geography word from a textbook story (glacier) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-pagos",
@@ -10938,7 +11131,7 @@
   "id": "v-plithysmos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο πληθυσμός",
   "lemma": "πληθυσμός",
   "pos": "noun",
@@ -10948,14 +11141,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: news/statistics noun (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-polemos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "ο πόλεμος",
   "lemma": "πόλεμος",
   "pos": "noun",
@@ -10965,7 +11159,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: news word; useful but not A1 (flag 19, 2026-12-02)"
   }
  },
  {
@@ -11040,7 +11235,7 @@
   "id": "v-proskynitis",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο προσκυνητής",
   "lemma": "προσκυνητής",
   "pos": "noun",
@@ -11050,7 +11245,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: religious/tourism noun, not A1 (flag 19, 2026-12-02)"
   }
  },
  {
@@ -11067,8 +11263,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "technical car part (bumper) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-protathlitis",
@@ -11152,8 +11350,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "niche job (railway worker) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-skinothetis",
@@ -11288,8 +11488,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "exotic animal (reindeer) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-tigris",
@@ -11441,8 +11643,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "servant: story vocabulary, not needed (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-fakos",
@@ -11762,8 +11966,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "niche job (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-viologos",
@@ -11850,7 +12056,7 @@
   "id": "v-egklimatias",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ο/η εγκληματίας",
   "lemma": "εγκληματίας",
   "pos": "noun",
@@ -11859,7 +12065,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: news word (flag 19, 2026-12-02)"
   }
  },
  {
@@ -12013,7 +12220,7 @@
   "id": "v-paragogos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "ο/η παραγωγός",
   "lemma": "παραγωγός",
   "pos": "noun",
@@ -12022,7 +12229,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: market/news word, not A1 (flag 19, 2026-12-02)"
   }
  },
  {
@@ -12202,8 +12410,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "English-history term from an English textbook (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "w-goneis",
@@ -12294,7 +12504,7 @@
   "id": "v-oikologos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "οικολόγος",
   "lemma": "οικολόγος",
   "pos": "noun",
@@ -12303,7 +12513,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: environment topic (flag 19, 2026-12-02)"
   }
  },
  {
@@ -12319,8 +12530,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "compositional phrase, not a word (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-omani-adj",
@@ -12335,14 +12548,16 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "rare country name (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "w-omichlodis",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ομιχλώδης",
   "lemma": "ομιχλώδης",
   "pos": "adj",
@@ -12351,7 +12566,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal forecast word (flag 19, 2026-12-02)"
   }
  },
  {
@@ -12399,8 +12615,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "snow vehicle; not Greek everyday life (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-pagkosmios-adj",
@@ -12438,7 +12656,7 @@
   "id": "v-pathiasmenos-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "παθιασμένος",
   "lemma": "παθιασμένος",
   "pos": "adj",
@@ -12447,7 +12665,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: not a beginner adjective (flag 19, 2026-12-02)"
   }
  },
  {
@@ -12527,8 +12746,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "compositional phrase, niche (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "w-paketaro",
@@ -12582,7 +12803,7 @@
   "id": "v-panomoiotypos-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "πανομοιότυπος",
   "lemma": "πανομοιότυπος",
   "pos": "adj",
@@ -12591,7 +12812,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal adjective (flag 19, 2026-12-02)"
   }
  },
  {
@@ -12646,7 +12868,7 @@
   "id": "v-paradoxos-adv",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "παραδόξως",
   "lemma": "παραδόξως",
   "pos": "adv",
@@ -12655,7 +12877,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal adverb (flag 19, 2026-12-02)"
   }
  },
  {
@@ -12822,7 +13045,7 @@
   "id": "v-perivallontiki-organosi",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "περιβαλλοντική οργάνωση",
   "lemma": "περιβαλλοντική οργάνωση",
   "pos": "noun",
@@ -12831,7 +13054,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: environment topic (flag 19, 2026-12-02)"
   }
  },
  {
@@ -12879,14 +13103,16 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "technical finance term (asset) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-peripeteiodis-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "περιπετειώδης",
   "lemma": "περιπετειώδης",
   "pos": "adj",
@@ -12895,7 +13121,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: literary adjective (flag 19, 2026-12-02)"
   }
  },
  {
@@ -12918,7 +13145,7 @@
   "id": "v-perifimos-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "περίφημος",
   "lemma": "περίφημος",
   "pos": "adj",
@@ -12927,7 +13154,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: literary adjective (flag 19, 2026-12-02)"
   }
  },
  {
@@ -13158,7 +13386,7 @@
   "id": "v-pneymatikos-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "πνευματικός",
   "lemma": "πνευματικός",
   "pos": "adj",
@@ -13167,7 +13395,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract adjective (flag 19, 2026-12-02)"
   }
  },
  {
@@ -13183,14 +13412,16 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "compositional phrase (mountain biker) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "w-polemo",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "πολεμώ",
   "lemma": "πολεμώ",
   "pos": "verb",
@@ -13199,14 +13430,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: war/news verb (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-polypolitismikos-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "πολυπολιτισμικός",
   "lemma": "πολυπολιτισμικός",
   "pos": "adj",
@@ -13215,7 +13447,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: society topic (flag 19, 2026-12-02)"
   }
  },
  {
@@ -13334,7 +13567,7 @@
   "id": "v-provlepo-verb",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "προβλέπω",
   "lemma": "προβλέπω",
   "pos": "verb",
@@ -13343,7 +13576,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: abstract verb (flag 19, 2026-12-02)"
   }
  },
  {
@@ -13359,8 +13593,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "children's textbook word (elephant's trunk) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-proetoimazo-verb",
@@ -13398,7 +13634,7 @@
   "id": "v-prosdokimo-zois",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "προσδόκιμο ζωής",
   "lemma": "προσδόκιμο ζωής",
   "pos": "noun",
@@ -13407,7 +13643,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: news/statistics term (flag 19, 2026-12-02)"
   }
  },
  {
@@ -13455,8 +13692,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "a story description, not a word (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "w-pos-eisai",
@@ -13519,8 +13758,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "not Greek life (rodeo) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-sakidio-platis",
@@ -13551,8 +13792,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "foreign dish name (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-safari",
@@ -13567,8 +13810,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "not Greek life (safari) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "w-sgouros",
@@ -13798,7 +14043,7 @@
   "id": "v-skotono-verb",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "σκοτώνω",
   "lemma": "σκοτώνω",
   "pos": "verb",
@@ -13807,7 +14052,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: news verb, not A1 (flag 19, 2026-12-02)"
   }
  },
  {
@@ -14090,7 +14336,7 @@
   "id": "v-synaisthimatikos-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "συναισθηματικός",
   "lemma": "συναισθηματικός",
   "pos": "adj",
@@ -14099,7 +14345,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract adjective (flag 19, 2026-12-02)"
   }
  },
  {
@@ -14115,8 +14362,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "compositional phrase; συναρπαστικός and εμπειρία are cards (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-synarpastikos-adj",
@@ -14186,7 +14435,7 @@
   "id": "v-synostismenos-adj",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "συνωστισμένος",
   "lemma": "συνωστισμένος",
   "pos": "adj",
@@ -14195,7 +14444,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal; γεμάτος κόσμο is everyday (flag 19, 2026-12-02)"
   }
  },
  {
@@ -14211,8 +14461,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "outdated device, long phrase (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-syskeyi-doryforikis-ploigisis",
@@ -14227,8 +14479,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "long technical phrase (satnav) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-systino-verb",
@@ -14668,7 +14922,7 @@
   "id": "w-talandeyomai",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "ταλαντεύομαι",
   "lemma": "ταλαντεύομαι",
   "pos": "verb",
@@ -14677,7 +14931,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: literary verb (flag 19, 2026-12-02)"
   }
  },
  {
@@ -14709,8 +14964,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "hitchhiking: textbook topic, not needed (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-taxidi-me-otostop",
@@ -14725,8 +14982,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "hitchhiking: textbook topic, duplicate of the verb phrase (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-taxidiotikos-odigos",
@@ -14789,8 +15048,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "geology term (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-teleios-adj",
@@ -14869,8 +15130,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "rare nationality (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-tzip",
@@ -14901,8 +15164,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "science-fiction word (teleport) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "w-avatar",
@@ -15598,8 +15863,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "science-fiction word (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "w-disekatommyrio",
@@ -15673,7 +15940,7 @@
   "id": "v-edafos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "το έδαφος",
   "lemma": "έδαφος",
   "pos": "noun",
@@ -15683,7 +15950,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: technical noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -15826,7 +16094,7 @@
   "id": "w-epiteygma",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "το επίτευγμα",
   "lemma": "επίτευγμα",
   "pos": "noun",
@@ -15836,7 +16104,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -15955,8 +16224,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "school-science term (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-iliotropio",
@@ -15996,7 +16267,7 @@
   "id": "v-ifaisteio",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "το ηφαίστειο",
   "lemma": "ηφαίστειο",
   "pos": "noun",
@@ -16006,7 +16277,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: geography word (flag 19, 2026-12-02)"
   }
  },
  {
@@ -16074,8 +16346,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "exotic animal (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-kadro",
@@ -16336,7 +16610,7 @@
   "id": "v-kerdos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "το κέρδος",
   "lemma": "κέρδος",
   "pos": "noun",
@@ -16346,7 +16620,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: business noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -16652,8 +16927,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "not played in Greece (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-kynigi-verb",
@@ -16839,8 +17116,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "geology term (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-magoylo",
@@ -16863,7 +17142,7 @@
   "id": "v-marketingk",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "το μάρκετινγκ",
   "lemma": "μάρκετινγκ",
   "pos": "noun",
@@ -16873,7 +17152,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: business noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -16931,7 +17211,7 @@
   "id": "v-meionektima",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "το μειονέκτημα",
   "lemma": "μειονέκτημα",
   "pos": "noun",
@@ -16941,7 +17221,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract noun (pairs with πλεονέκτημα at A2) (flag 19, 2026-12-02)"
   }
  },
  {
@@ -17118,7 +17399,7 @@
   "id": "v-motopodilato",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "το μοτοποδήλατο",
   "lemma": "μοτοποδήλατο",
   "pos": "noun",
@@ -17128,7 +17409,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: formal; μηχανάκι is everyday (flag 19, 2026-12-02)"
   }
  },
  {
@@ -17196,8 +17478,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "not played in Greece (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "w-biskoto",
@@ -17502,8 +17786,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "rare gemstone (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-orektiko",
@@ -17951,7 +18237,7 @@
   "id": "v-plaisio",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "το πλαίσιο",
   "lemma": "πλαίσιο",
   "pos": "noun",
@@ -17961,14 +18247,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract noun (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-plasma",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "το πλάσμα",
   "lemma": "πλάσμα",
   "pos": "noun",
@@ -17978,7 +18265,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: literary noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -18240,7 +18528,7 @@
   "id": "v-proskynima",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "το προσκύνημα",
   "lemma": "προσκύνημα",
   "pos": "noun",
@@ -18250,7 +18538,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: religious noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -18291,7 +18580,7 @@
   "id": "v-prototypo",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "το πρωτότυπο",
   "lemma": "πρωτότυπο",
   "pos": "noun",
@@ -18301,7 +18590,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -18335,8 +18625,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "rarely played in Greece (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-radiofono",
@@ -18675,8 +18967,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "not needed (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-soypermarket",
@@ -18761,8 +19055,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "story word (crown) (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-sterno",
@@ -18778,8 +19074,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "anatomy term (breastbone); στήθος is what learners need (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-stoicheio",
@@ -18853,7 +19151,7 @@
   "id": "v-symperasma",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "το συμπέρασμα",
   "lemma": "συμπέρασμα",
   "pos": "noun",
@@ -18863,14 +19161,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: abstract noun (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-synallagma",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "το συνάλλαγμα",
   "lemma": "συνάλλαγμα",
   "pos": "noun",
@@ -18880,14 +19179,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: banking term (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-synedrio",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "το συνέδριο",
   "lemma": "συνέδριο",
   "pos": "noun",
@@ -18897,7 +19197,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: professional noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -19448,7 +19749,7 @@
   "id": "v-chartonomisma",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "το χαρτονόμισμα",
   "lemma": "χαρτονόμισμα",
   "pos": "noun",
@@ -19458,14 +19759,15 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: formal money word (flag 19, 2026-12-02)"
   }
  },
  {
   "id": "v-cheilos",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "A2",
   "el": "το χείλος",
   "lemma": "χείλος",
   "pos": "noun",
@@ -19475,7 +19777,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> A2: formal form; χείλι is everyday (flag 19, 2026-12-02)"
   }
  },
  {
@@ -19533,7 +19836,7 @@
   "id": "v-chronodiagramma",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "το χρονοδιάγραμμα",
   "lemma": "χρονοδιάγραμμα",
   "pos": "noun",
@@ -19543,7 +19846,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: formal noun (flag 19, 2026-12-02)"
   }
  },
  {
@@ -19901,8 +20205,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "exotic animal, technical phrase (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-ypaithrios-adj",
@@ -20004,7 +20310,7 @@
   "id": "v-filanthropiko-idryma",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "φιλανθρωπικό ίδρυμα",
   "lemma": "φιλανθρωπικό ίδρυμα",
   "pos": "noun",
@@ -20013,7 +20319,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: society topic (flag 19, 2026-12-02)"
   }
  },
  {
@@ -20292,7 +20599,7 @@
   "id": "v-chimiki-oysia",
   "type": "vocab",
   "skill": "vocab",
-  "level": "A1",
+  "level": "B1",
   "el": "χημική ουσία",
   "lemma": "χημική ουσία",
   "pos": "noun",
@@ -20301,7 +20608,8 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "demoted": "A1 -> B1: technical phrase (flag 19, 2026-12-02)"
   }
  },
  {
@@ -20333,8 +20641,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "rare sport word (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-chokei-epi-pagoy",
@@ -20349,8 +20659,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "not Greek life (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-choreyo-verb",
@@ -20413,8 +20725,10 @@
   "topics": [],
   "source": {
    "doc": "oknos-words",
-   "by": "sonnet, from the Greek word, 2026-11-26"
-  }
+   "by": "sonnet, from the Greek word, 2026-11-26",
+   "retired": "compositional phrase; αξία is a card (flag 19, 2026-12-02)"
+  },
+  "status": "retired"
  },
  {
   "id": "v-psilos-adj",

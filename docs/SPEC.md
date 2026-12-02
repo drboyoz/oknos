@@ -273,11 +273,11 @@ The app loads every pack in all three roots at start-up and on a "reload content
 | `level` | yes | `A1`, `A2`, `B1` |
 | `topics` | no | Free tags: `pharmacy`, `office`, `neighbourhood`, `work`… The coach uses them to match interests. |
 | `rubric` | no | The Greek instruction line, with `en` and `tr` translations. |
-| `ask` | no | The question or situation in the learner's language, `{ "en": "...", "tr": "..." }`, always shown above the Greek (never behind "Translate"). For a task whose point is "what do you say here?" or a question about a word ("how is η read in μήνας?"). Phase 5d. |
+| `ask` | no | The question or situation in the learner's language, `{ "en": "...", "tr": "..." }`, always shown above the Greek (never behind "Translate"). For a task whose point is "what do you say here?" or a question about a word ("how is η read in μήνας?"). Phase 5d. With `el` too (the same question in simple Greek at the learner's level, 2026-12-02), the Greek is shown instead, every word tappable, and `en`/`tr` are behind "Translate". |
 | `stimulus` | no | `{ "text": "...", "audio": "audio/x.mp3", "tts": "...", "plays": 2 }`. `tts` means "speak this with the browser voice"; `audio` takes precedence. |
 | `explain` | no | Short explanation after answering: `{ "en": "...", "tr": "..." }` |
 | `source` | yes for private packs | Provenance, e.g. `{ "doc": "...", "page": 41 }` |
-| `status` | no | `ok` (default) or `needs_review`. Items marked `needs_review` are not served. |
+| `status` | no | `ok` (default), `needs_review` or `retired`. Items marked `needs_review` (doubtful) are not served and explain nothing. A `retired` word is one a learner does not need as a card (2026-12-02): it is never served, but still gives its meaning when tapped in a text; its `source.retired` says why. |
 
 Greek text is NFC-normalised UTF-8 and monotonic. Final sigma is `ς`. Translations are optional per language. A missing `tr` falls back to `en`, then to nothing.
 

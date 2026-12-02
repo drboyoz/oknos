@@ -23,6 +23,8 @@ from oknos.packs import (GAP_RE, CategoriseItem, FormItem, GapBankItem, MatchIte
 def item_texts(item) -> Iterable[str]:
     if item.rubric and item.rubric.el:
         yield item.rubric.el
+    if item.ask and item.ask.el:  # the question asked in Greek too (COACHING §5.1)
+        yield item.ask.el
     if item.stimulus:
         if item.stimulus.text:
             yield item.stimulus.text

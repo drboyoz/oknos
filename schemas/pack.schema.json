@@ -114,6 +114,14 @@
       ],
       "default": null,
       "title": "For Ui Lang"
+    },
+    "replaces": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Replaces",
+      "type": "array"
     }
   },
   "required": [

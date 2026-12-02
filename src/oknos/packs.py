@@ -89,7 +89,9 @@ class BaseItem(Strict):
     stimulus: Stimulus | None = None
     explain: Text | None = None
     source: dict[str, Any] | None = None
-    status: Literal["ok", "needs_review"] = "ok"
+    # needs_review: doubtful, never shown. retired: a word a learner does not need as a card (flag 19,
+    # 2026-12-02); never served, but still explains the word when it is tapped in a text.
+    status: Literal["ok", "needs_review", "retired"] = "ok"
 
 
 class VocabItem(BaseItem):
@@ -596,7 +598,7 @@ def chapter_ref_problems(catalog: "Catalog") -> list[str]:
             elif entry[1].type != "vocab":
                 out.append(f"{pack.id}/lessons/{stage}.json: '{key}' in a words block is a {entry[1].type} item, not a vocab item")
             elif entry[1].status != "ok":
-                out.append(f"{pack.id}/lessons/{stage}.json: the word '{key}' is marked needs_review and is never shown")
+                out.append(f"{pack.id}/lessons/{stage}.json: the word '{key}' is marked {entry[1].status} and is never shown")
         for key in ch.check_keys():
             entry = catalog.items.get(key)
             if entry is None:

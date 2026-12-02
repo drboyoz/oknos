@@ -131,7 +131,7 @@ The full schema is in `schemas/item.schema.json`, and every type has a worked ex
 - `topics` (free tags; use the profile's interests);
 - `exam_task` (see below);
 - `rubric` (`{el, en, tr}`, in the exam's own Greek wording);
-- `ask` (`{en, tr}`): the question or situation in the learner's language, always shown. Use it only when the task really is "what do you say here?" or a question about a word. Otherwise **the Greek must carry the question**: a true/false statement is a claim in Greek, not a sign whose claim is only in the translation, and a bare «Αντιστοιχίζω.» gets an `ask` when the pairing is not obvious (`validate` notes both);
+- `ask` (`{en, tr}`): the question or situation in the learner's language, always shown. Use it only when the task really is "what do you say here?" or a question about a word. Otherwise **the Greek must carry the question**: a true/false statement is a claim in Greek, not a sign whose claim is only in the translation, and a bare «Αντιστοιχίζω.» gets an `ask` when the pairing is not obvious (`validate` notes both). An `ask` may also carry `el`: the same question in simple Greek at the learner's level (words they have met, or a chapter's), shown first with every word tappable and the `tr`/`en` behind "Translate", so the question itself is reading practice (the maintainer's wish, 2026-12-02). Give it when the Greek is within reach; leave it out when it would need words above their level;
 - `stimulus` (`text`, or `tts` for listening);
 - `explain` (`{en, tr}`, one or two sentences);
 - `status`.
@@ -241,7 +241,7 @@ Every item in `open_flags` is something the learner said is `wrong`, `confusing`
    - **`fixed`**: it was wrong or unclear and you corrected it, in place in its file, keeping the same `id`.
      - You may edit coach packs (`learner/generated/`) and private packs (`content/private/`).
      - For an open pack, do not edit it. Write the problem into your notes for the maintainer, and use `retired` or `kept`.
-   - **`retired`**: it is not worth fixing. Set `"status": "needs_review"` on it, if it is not in an open pack.
+   - **`retired`**: it is not worth fixing. Set `"status": "needs_review"` on it, if it is not in an open pack. A correct word a learner does not need as a card gets `"status": "retired"` instead, with the reason in `source.retired`: it is never served, but tapped in a text it still explains itself.
    - **`kept`**: it is correct. Tell the learner briefly why, because they probably misunderstood something worth knowing.
 3. Add your ruling to `coach/resolved-flags.json` (section 7.4).
 4. At the check-in, tell the learner in one line per flag what you found.

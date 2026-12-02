@@ -196,7 +196,7 @@ def main() -> int:
                         "topics": ["verbs"],
                         "text": text,
                         "cue": {"lemma": lemma, "person": person, "tense": real_tense},
-                        "answer": {"1": forms},
+                        "answer": {"1": [shown] + [f for f in forms if f != shown]},  # the offered form first
                         "options": {"1": options},
                         "grammar": tags,
                         "translation": {"en": en, "tr": TR_SENTENCES.get(f"f-{ascii_slug}-{real_tense}-{person}")},
