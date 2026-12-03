@@ -1469,6 +1469,13 @@
    "made": "image model via Codex, reviewed 2026-12-02"
   },
   {
+   "word": "ο βήχας",
+   "file": "ch21-vicho.webp",
+   "item": "oknos-book/v-vichas-verb",
+   "prompt": "Flat vector-style illustration of a person coughing into the crook of their elbow, eyes shut. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024. Perfectly uniform solid fills from edge to edge within each shape and across the paper background. No gradients, shading, highlights or texture.",
+   "made": "image model via Codex, reviewed 2026-12-02"
+  },
+  {
    "word": "τα Χριστούγεννα",
    "file": "ch22-christougenna.webp",
    "item": "oknos-book/ch22-christougenna",
@@ -1577,6 +1584,13 @@
    "file": "v-achthoforos.webp",
    "prompt": "Flat vector-style illustration of a hotel porter in a uniform and cap pushing a luggage trolley piled with suitcases. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024 image. Perfectly uniform solid fills only: no gradients, no shading, no highlights, no texture. Render as a clean SVG-style digital icon with exactly uniform colour within each shape and an edge-to-edge uniform paper-colour background. No grain, mottling, vignette, cast shadows, lighting or reflections. Use yellow only for naturally yellow things. Output exactly 1024 by 1024 pixels. The porter is an adult man with warm brown skin and simple dark hair; facial features only two dots and a small mouth line. Retry correction: every surface, including skin and clothing, must be one unvarying solid fill with no grain or lighting. Use navy/light blue metal for the luggage trolley, white uniform buttons and a white cap band. Keep the porter and suitcases clear and simple.",
    "made": "image model via Codex, reviewed 2026-11-23"
+  },
+  {
+   "word": "αδιάβροχος",
+   "file": "v-adiavrochos-adj.webp",
+   "item": "oknos-book/v-adiavrochos-adj",
+   "prompt": "Flat vector-style illustration of a person in a yellow waterproof raincoat and boots standing dry in heavy rain. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Render as a 1024 by 1024 square PNG. Every area, including the paper background, is a perfectly uniform solid colour. No gradients, shading, highlights or texture. Use the look of a small screen-printed pictogram drawn with a vector pen and solid spot inks. A given ink has the same colour value across the entire drawing. Leave a generous border of blank paper on all four sides.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
   },
   {
    "word": "το αέριο",
@@ -1816,6 +1830,13 @@
    "made": "image model via Codex, reviewed 2026-11-24"
   },
   {
+   "word": "αντίκα",
+   "file": "v-antika-adj.webp",
+   "item": "oknos-book/v-antika-adj",
+   "prompt": "Flat vector-style illustration of an antique gramophone with a big flared horn on a wooden box. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Render as a 1024 by 1024 square PNG. Every area, including the paper background, is a perfectly uniform solid colour. No gradients, shading, highlights or texture. Frame the illustration at word-card size, with a clear 15 percent plain margin on each side. Draw the coloured shapes as if exported directly from SVG, with one constant hex fill per shape and antialiasing only along the outlines.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
+  },
+  {
    "word": "αντηλιακή κρέμα",
    "file": "v-antiliaki-krema.webp",
    "prompt": "Flat vector-style illustration of a tube of sun cream with a squirt of white cream next to it and a small sun symbol on the tube, no text. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024 image. Perfectly uniform solid fills only: no gradients, no shading, no highlights, no texture. Render as a clean SVG-style digital icon with exactly uniform colour within each shape and an edge-to-edge uniform paper-colour background. No grain, mottling, vignette, cast shadows, lighting or reflections. Use yellow only for naturally yellow things. Output exactly 1024 by 1024 pixels. Retry correction: eliminate the tube's dark side shading and every texture. Use a single solid light-blue tube body, one solid terracotta cap, one flat white cream squirt, and a plain yellow sun emblem without a face. Background exactly uniform #f6f2ea. No highlights, noise or grain.",
@@ -1858,6 +1879,13 @@
    "file": "v-archaiologos.webp",
    "prompt": "Flat vector-style illustration of an archaeologist kneeling in a dig site and brushing sand off an ancient clay pot with a small brush. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024. Perfectly uniform solid fills, no gradients, no shading, no highlights, no texture. Every colour region is one constant colour, like a simple SVG icon; completely uniform #f6f2ea background. Skin may use warm browns and beiges, as allowed by the People guide. Use a different adult appearance from previous figures in the set. Face: two dot eyes and a short CLOSED mouth line, no other facial features. Depict a middle-aged woman with warm brown skin and simple short hair. All surfaces, sand, pot, skin and clothes must be uniform solid fills, with no light or dark patches. Correction: use strictly unshaded solid olive vest, solid blue trousers, solid terracotta pot and solid light-terracotta sand mound. No mottling or highlights. Simplify to flat 2D outlined shapes. Leave generous blank paper margin on every side.",
    "made": "image model via Codex, reviewed 2026-11-23"
+  },
+  {
+   "word": "αρχαίος",
+   "file": "v-archaios-adj.webp",
+   "item": "oknos-book/v-archaios-adj",
+   "prompt": "Flat vector-style illustration of the ruins of an ancient Greek temple: a few marble columns standing on a stone base, some fallen. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Render as a 1024 by 1024 square PNG. Every area, including the paper background, is a perfectly uniform solid colour. No gradients, shading, highlights or texture. Frame the illustration at word-card size, with a clear 15 percent plain margin on each side. Draw the coloured shapes as if exported directly from SVG, with one constant hex fill per shape and antialiasing only along the outlines.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
   },
   {
    "word": "ο/η αρχιτέκτονας",
@@ -2058,6 +2086,13 @@
    "file": "v-chalkos.webp",
    "prompt": "Flat vector-style illustration of copper: a shiny copper saucepan with a long handle beside a small coil of thin copper wire, the metal in terracotta with short white shine marks so it clearly reads as metal. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024 PNG. Perfectly uniform solid colour fills; no gradients, shading, highlights or texture. Strict flat screen-print graphic: every shape has one constant opaque colour, with no grain, mottling, shadows, glow, lighting effects, transparency or tonal variation. Background is a single uniform #f6f2ea fill.",
    "made": "image model via Codex, reviewed 2026-11-24"
+  },
+  {
+   "word": "χαμένος",
+   "file": "v-chamenos-adj.webp",
+   "item": "oknos-book/v-chamenos-adj",
+   "prompt": "Flat vector-style illustration of a lost person in a forest holding a map, scratching their head, looking around. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Render as a 1024 by 1024 square PNG. Every area, including the paper background, is a perfectly uniform solid colour. No gradients, shading, highlights or texture. Frame the illustration at word-card size, with a clear 15 percent plain margin on each side. Draw the coloured shapes as if exported directly from SVG, with one constant hex fill per shape and antialiasing only along the outlines. The map shows only a few unlabelled paths, with no characters, compass letters or X. Keep the forest to a few simple trees.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
   },
   {
    "word": "χαμογελάω",
@@ -2575,6 +2610,13 @@
    "made": "image model via Codex, reviewed 2026-11-23"
   },
   {
+   "word": "έγκυος",
+   "file": "v-egkyos-adj.webp",
+   "item": "oknos-book/v-egkyos-adj",
+   "prompt": "Flat vector-style illustration of a pregnant woman, side view, one hand resting on her belly. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Render as a 1024 by 1024 square PNG. Every area, including the paper background, is a perfectly uniform solid colour. No gradients, shading, highlights or texture. Frame the illustration at word-card size, with a clear 15 percent plain margin on each side. Draw the coloured shapes as if exported directly from SVG, with one constant hex fill per shape and antialiasing only along the outlines.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
+  },
+  {
    "word": "η εικόνα",
    "file": "v-eikona.webp",
    "item": "oknos-book/v-eikona",
@@ -2606,6 +2648,13 @@
    "item": "oknos-book/v-ekpaideytis",
    "prompt": "Flat vector-style illustration of a fitness instructor with a whistle round the neck and a clipboard in a gym. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square image, 1024×1024. Strict flat icon rendering: every shape has one completely constant RGB colour from edge to edge, like solid cut paper. Perfectly uniform solid fills only; no gradients, no shading, no highlights, no texture, no paper grain, no drop shadows. Background is a perfectly uniform #f6f2ea solid fill. Face must have exactly two solid dot eyes and one small mouth line: no nose, eyebrows, eyelashes, ear detail, beard texture or cheek marks. People may have simple warm brown or beige solid skin fills as allowed by the guide. The instructor is a woman with dark warm-brown skin and a simple dark hair shape. Gym is suggested only by one cropped exercise mat, no extra equipment or room panorama. Clipboard paper is blank. Correction: eliminate all airbrushed tonal variation. Each skin, cloth, hair and paper area is a single constant solid paint-bucket colour. Show the instructor from waist up with comfortable margins, not cropped by the frame.",
    "made": "image model via Codex, reviewed 2026-11-24"
+  },
+  {
+   "word": "έκπληκτος",
+   "file": "v-ekpliktos-adj.webp",
+   "item": "oknos-book/v-ekpliktos-adj",
+   "prompt": "Flat vector-style illustration of an astonished person with mouth wide open and eyebrows raised high. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Render as a 1024 by 1024 square PNG. Every area, including the paper background, is a perfectly uniform solid colour. No gradients, shading, highlights or texture. Frame the illustration at word-card size, with a clear 15 percent plain margin on each side. Draw the coloured shapes as if exported directly from SVG, with one constant hex fill per shape and antialiasing only along the outlines. Show a brown-skinned adult man with short dark hair.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
   },
   {
    "word": "η έκρηξη",
@@ -3538,6 +3587,13 @@
    "file": "v-iptamena-psaria.webp",
    "prompt": "Flat vector-style illustration of a flying fish with wide wing-like fins gliding just above blue sea waves. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024 PNG. Perfectly uniform solid fills only: no gradients, no shading, no highlights, no texture. Each outlined shape has one constant palette colour, like an SVG export. No cast shadows or paper grain. The entire background is a single constant RGB #f6f2ea. Wide equal margins around the subject. One slender silver-blue flying fish, anatomically a fish with very large spread pectoral fins resembling gliding wings, a forked tail and one small dot eye. Seen from a slightly elevated side angle with fins clearly extended. Only a small pair of blue wave lines below to indicate the sea. Body light blue, fin shapes blue and light blue, thick ink outline. No bird wings, feathers, smile, human face, other fish, yellow or scenery. No scales texture, highlights or shadows. Regenerate with pectoral fins attached just behind the fish's head on both sides of its body, not protruding from its nose. Fins are thin fan-shaped fish fins with a few simple radial ink lines, not bird wings. Body exactly uniform #e2ecf3, fins exactly uniform #1f5f8b, outline exactly #1e2a32. No speckles, shading, gradients or texture. Keep the slender fish and wide wing-like fins clearly separated from the blue wave lines.",
    "made": "image model via Codex, reviewed 2026-11-23"
+  },
+  {
+   "word": "ήρεμος",
+   "file": "v-iremos-adj.webp",
+   "item": "oknos-book/v-iremos-adj",
+   "prompt": "Flat vector-style illustration of a calm person sitting cross-legged with eyes closed, hands resting on the knees. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Render as a 1024 by 1024 square PNG. Every area, including the paper background, is a perfectly uniform solid colour. No gradients, shading, highlights or texture. Frame the illustration at word-card size, with a clear 15 percent plain margin on each side. Draw the coloured shapes as if exported directly from SVG, with one constant hex fill per shape and antialiasing only along the outlines. An older adult with short silver hair. For this pose, both eyes are fully shut. Draw each eyelid as one short curved line. There are no visible pupils.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
   },
   {
    "word": "ο ήρωας",
@@ -4560,6 +4616,13 @@
    "made": "image model via Codex, reviewed 2026-11-24"
   },
   {
+   "word": "μαγνητικός",
+   "file": "v-magnitikos-adj.webp",
+   "item": "oknos-book/v-magnitikos-adj",
+   "prompt": "Flat vector-style illustration of a red horseshoe magnet pulling a few metal paper clips towards it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Render as a 1024 by 1024 square PNG. Every area, including the paper background, is a perfectly uniform solid colour. No gradients, shading, highlights or texture. Frame the illustration at word-card size, with a clear 15 percent plain margin on each side. Draw the coloured shapes as if exported directly from SVG, with one constant hex fill per shape and antialiasing only along the outlines.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
+  },
+  {
    "word": "το μάγουλο",
    "file": "v-magoylo.webp",
    "prompt": "Flat vector-style illustration of a smiling child's face with round rosy cheeks. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square PNG, 1024×1024. Strict flat graphic with perfectly uniform solid fills: every enclosed region is a single constant RGB colour. No gradients, shading, shadows, highlights, grain, noise, mottling, texture, lighting or dimensional effects. The warm paper background is a single uniform #f6f2ea colour, not textured paper. Regenerate as a face-only close-up following the supplied child's-face subject, with simple dark-navy hair, two dot eyes, a small curved mouth line and two round rosy terracotta cheek patches. No other facial details or clothing beyond a small collar. The cheeks are the focus. Absolutely uniform solid fills, no grain, shading or mottling.",
@@ -5371,6 +5434,13 @@
    "made": "image model via Codex, reviewed 2026-11-22"
   },
   {
+   "word": "παγωμένος",
+   "file": "v-pagomenos-adj.webp",
+   "item": "oknos-book/v-pagomenos-adj",
+   "prompt": "Flat vector-style illustration of a frozen pond with a smooth sheet of light-blue ice and icicles hanging from a branch above. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Render as a 1024 by 1024 square PNG. Every area, including the paper background, is a perfectly uniform solid colour. No gradients, shading, highlights or texture. Frame the illustration at word-card size, with a clear 15 percent plain margin on each side. Draw the coloured shapes as if exported directly from SVG, with one constant hex fill per shape and antialiasing only along the outlines. The smooth ice is one solid light blue shape, with no shine marks or reflections.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
+  },
+  {
    "word": "ο πάγος",
    "file": "v-pagos.webp",
    "prompt": "Flat vector-style illustration of three clear ice cubes in a light-blue tint, stacked. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app.",
@@ -5921,6 +5991,13 @@
    "made": "image model via Codex, reviewed 2026-11-23"
   },
   {
+   "word": "πολύχρωμος",
+   "file": "v-polychromos-adj.webp",
+   "item": "oknos-book/v-polychromos-adj",
+   "prompt": "Flat vector-style illustration of a colourful beach umbrella with many stripes in terracotta, yellow, blue, olive and white. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Render as a 1024 by 1024 square PNG. Every area, including the paper background, is a perfectly uniform solid colour. No gradients, shading, highlights or texture. Frame the illustration at word-card size, with a clear 15 percent plain margin on each side. Draw the coloured shapes as if exported directly from SVG, with one constant hex fill per shape and antialiasing only along the outlines.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
+  },
+  {
    "word": "η πολυθρόνα",
    "file": "v-polythrona.webp",
    "item": "oknos-book/v-polythrona",
@@ -5970,6 +6047,13 @@
    "item": "oknos-book/v-potami",
    "prompt": "Flat vector-style illustration of a river winding between two green banks with a few small trees, simple cropped scene. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app.",
    "made": "image model via Codex, reviewed 2026-11-22"
+  },
+  {
+   "word": "που τρέχει (μύτη)",
+   "file": "v-poy-trechei-myti-adj.webp",
+   "item": "oknos-book/v-poy-trechei-myti-adj",
+   "prompt": "Flat vector-style illustration of a person with a cold holding a tissue to a runny red nose. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Render as a 1024 by 1024 square PNG. Every area, including the paper background, is a perfectly uniform solid colour. No gradients, shading, highlights or texture. Frame the illustration at word-card size, with a clear 15 percent plain margin on each side. Draw the coloured shapes as if exported directly from SVG, with one constant hex fill per shape and antialiasing only along the outlines.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
   },
   {
    "word": "το πουκάμισο",
@@ -6822,6 +6906,13 @@
    "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
   },
   {
+   "word": "στριφογυρίζω",
+   "file": "v-strifogyrizo-verb.webp",
+   "item": "oknos-book/v-strifogyrizo-verb",
+   "prompt": "Flat vector-style illustration of a dancer spinning round on one foot, the skirt flaring out, a few curved motion lines. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Render as a 1024 by 1024 square PNG. Every area, including the paper background, is a perfectly uniform solid colour. No gradients, shading, highlights or texture.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
+  },
+  {
    "word": "το στυλό",
    "file": "v-stylo.webp",
    "item": "oknos-book/v-stylo",
@@ -7151,6 +7242,13 @@
    "made": "image model via Codex, reviewed 2026-11-24"
   },
   {
+   "word": "θυμωμένος",
+   "file": "v-thymomenos-adj.webp",
+   "item": "oknos-book/v-thymomenos-adj",
+   "prompt": "Flat vector-style illustration of an angry person with a red face, frowning hard, fists clenched. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Render as a 1024 by 1024 square PNG. Every area, including the paper background, is a perfectly uniform solid colour. No gradients, shading, highlights or texture. Frame the illustration at word-card size, with a clear 15 percent plain margin on each side. Draw the coloured shapes as if exported directly from SVG, with one constant hex fill per shape and antialiasing only along the outlines. Give the adult dark hair, warm beige hands, terracotta-red cheeks and an unmistakably angry brow sloping down toward the centre. Both hands are clenched tight.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
+  },
+  {
    "word": "ο τίγρης",
    "file": "v-tigris.webp",
    "item": "oknos-book/v-tigris",
@@ -7259,6 +7357,13 @@
    "item": "oknos-book/v-trapezaria",
    "prompt": "Flat vector-style illustration of a dining room: a long wooden table with six chairs around it and a hanging lamp above the table. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024 PNG. Perfectly uniform solid fills only. No gradients, shading, highlights, texture, paper grain or lighting effects. Each shape has exactly one solid colour. All outlines are matte, uniform #1e2a32. Background is an absolutely solid #f6f2ea, not textured paper. Clean vector-export appearance. Include only the requested subject and necessary props. Use warm yellow only for something naturally yellow, never decorative furniture, clothing, walls or frames. Keep generous margins around the entire subject. Corrective pass: bare tabletop, no vase, flowers, plates or other extras. Exactly six chairs. Table and chair frames are flat solid terracotta, seats olive, hanging lamp blue. No yellow. No wood grain, texture, gradients, shading or highlights anywhere.",
    "made": "image model via Codex, reviewed 2026-11-23"
+  },
+  {
+   "word": "τραυματισμένος",
+   "file": "v-traymatismenos-adj.webp",
+   "item": "oknos-book/v-traymatismenos-adj",
+   "prompt": "Flat vector-style illustration of a person with one arm in a sling and a bandage on the forehead. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Render as a 1024 by 1024 square PNG. Every area, including the paper background, is a perfectly uniform solid colour. No gradients, shading, highlights or texture. Frame the illustration at word-card size, with a clear 15 percent plain margin on each side. Draw the coloured shapes as if exported directly from SVG, with one constant hex fill per shape and antialiasing only along the outlines. A middle-aged adult with warm brown skin and short dark hair.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
   },
   {
    "word": "τρέχω",
@@ -7833,6 +7938,13 @@
    "made": "image model via Codex, reviewed 2026-11-22"
   },
   {
+   "word": "υποβρύχιος",
+   "file": "v-ypovrychios-adj.webp",
+   "item": "oknos-book/v-ypovrychios-adj",
+   "prompt": "Flat vector-style illustration of an underwater scene: a coral reef with a few fish and bubbles rising, seen beneath the sea surface. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Render as a 1024 by 1024 square PNG. Every area, including the paper background, is a perfectly uniform solid colour. No gradients, shading, highlights or texture. Frame the illustration at word-card size, with a clear 15 percent plain margin on each side. Draw the coloured shapes as if exported directly from SVG, with one constant hex fill per shape and antialiasing only along the outlines. Make the sea surface and space beneath it the focus. Show only a few small silvery fish in side view, all about the same small size. Each fish is a natural silhouette with one dot for an eye and no drawn mouth, human expression or smile. Plain rings for bubbles. One solid fill for the water.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
+  },
+  {
    "word": "ζεστός",
    "file": "v-zestos-adj.webp",
    "item": "oknos-book/v-zestos-adj",
@@ -8008,6 +8120,13 @@
    "word": "ο χορός",
    "file": "w-choros.webp",
    "item": "oknos-book/w-choros",
+   "prompt": "Flat vector-style illustration of a man and a woman dancing a Greek folk dance side by side, arms on each other's shoulders, one leg lifted in step. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024, with clear paper margins on all sides. Perfectly uniform solid fills from edge to edge within each shape, including the paper background. Use the clean appearance of an exported SVG with one solid swatch per shape and no gradients, shading, highlights or texture.",
+   "made": "image model via Codex, reviewed 2026-12-02"
+  },
+  {
+   "word": "χορεύω",
+   "file": "w-choros.webp",
+   "item": "oknos-book/v-choreyo-verb",
    "prompt": "Flat vector-style illustration of a man and a woman dancing a Greek folk dance side by side, arms on each other's shoulders, one leg lifted in step. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024, with clear paper margins on all sides. Perfectly uniform solid fills from edge to edge within each shape, including the paper background. Use the clean appearance of an exported SVG with one solid swatch per shape and no gradients, shading, highlights or texture.",
    "made": "image model via Codex, reviewed 2026-12-02"
   },
@@ -8418,6 +8537,13 @@
    "made": "image model via Codex, reviewed 2026-12-02"
   },
   {
+   "word": "κάνω σερφ",
+   "file": "w-serfingk.webp",
+   "item": "oknos-book/v-kano-serf-verb",
+   "prompt": "Flat vector-style illustration of a surfer standing on a surfboard riding a curling Aegean-blue wave with white foam. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024, with clear paper margins on all sides. Perfectly uniform solid fills from edge to edge within each shape, including the paper background. Use the clean appearance of an exported SVG with one solid swatch per shape and no gradients, shading, highlights or texture. Give the surfer deep warm brown skin. The wave is one uninterrupted solid Aegean-blue shape with white foam only at its crest. Omit all lighter blue streaks, slivers, glints, reflections, and ribbon shapes from the body of the wave.",
+   "made": "image model via Codex, reviewed 2026-12-02"
+  },
+  {
    "word": "σγουρός",
    "file": "w-sgouros.webp",
    "item": "oknos-book/w-sgouros",
@@ -8563,27 +8689,6 @@
    "item": "oknos-book/w-zygizo",
    "prompt": "Flat vector-style illustration of a person weighing apples on a kitchen scale with a round dial without numbers. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024. Use perfectly uniform solid fills, including the paper background. No gradients, shading, highlights or texture anywhere. The person is an older woman with short white hair. Keep the dial blank except for its pointer.",
    "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
-  },
-  {
-   "word": "κάνω σερφ",
-   "file": "w-serfingk.webp",
-   "item": "oknos-book/v-kano-serf-verb",
-   "prompt": "Flat vector-style illustration of a surfer standing on a surfboard riding a curling Aegean-blue wave with white foam. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024, with clear paper margins on all sides. Perfectly uniform solid fills from edge to edge within each shape, including the paper background. Use the clean appearance of an exported SVG with one solid swatch per shape and no gradients, shading, highlights or texture. Give the surfer deep warm brown skin. The wave is one uninterrupted solid Aegean-blue shape with white foam only at its crest. Omit all lighter blue streaks, slivers, glints, reflections, and ribbon shapes from the body of the wave.",
-   "made": "image model via Codex, reviewed 2026-12-02"
-  },
-  {
-   "word": "χορεύω",
-   "file": "w-choros.webp",
-   "item": "oknos-book/v-choreyo-verb",
-   "prompt": "Flat vector-style illustration of a man and a woman dancing a Greek folk dance side by side, arms on each other's shoulders, one leg lifted in step. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024, with clear paper margins on all sides. Perfectly uniform solid fills from edge to edge within each shape, including the paper background. Use the clean appearance of an exported SVG with one solid swatch per shape and no gradients, shading, highlights or texture.",
-   "made": "image model via Codex, reviewed 2026-12-02"
-  },
-  {
-   "word": "ο βήχας",
-   "file": "ch21-vicho.webp",
-   "item": "oknos-book/v-vichas-verb",
-   "prompt": "Flat vector-style illustration of a person coughing into the crook of their elbow, eyes shut. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024. Perfectly uniform solid fills from edge to edge within each shape and across the paper background. No gradients, shading, highlights or texture.",
-   "made": "image model via Codex, reviewed 2026-12-02"
   }
  ]
 }
