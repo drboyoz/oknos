@@ -122,7 +122,7 @@
     ]},
     {"kind": "words", "blocks": [
       {"type": "prose",
-       "tr": "Bu bölümün kelimeleri: 14 fiil ve günün kelimeleri. Bölümü bitirince oturumlarına gelecekler; fiillerin çekimleri de onlarla birlikte açılacak.",
+       "tr": "Bu bölümün kelimeleri: 14 fiil ve günün kelimeleri. Bölümü bitirince çalışma oturumlarına eklenecekler; fiillerin çekimleri de onlarla birlikte açılacak.",
        "en": "The words of this chapter: 14 verbs and the words of the day. Once you finish the chapter they come into your sessions, and the verbs' forms open with them."},
       {"type": "words", "items": [
         "open-book/ch03-doulevo", "open-book/ch03-meno", "open-book/ch03-pino", "open-book/ch03-troo",

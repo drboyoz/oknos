@@ -11,64 +11,64 @@
  "version": 2,
  "written": "2026-11-26",
  "date": null,
- "rendered": "2026-11-26T13:49:13",
- "seconds": 912.2,
- "script": "29d1be0d3766",
+ "rendered": "2026-11-30T02:23:24",
+ "seconds": 906.5,
+ "script": "a3de70165aac",
  "parts": [
   {
    "t": 3.0,
    "title": "Açılış"
   },
   {
-   "t": 45.6,
+   "t": 44.42,
    "title": "Hoş geldin"
   },
   {
-   "t": 91.56,
+   "t": 89.72,
    "title": "Eczanede"
   },
   {
-   "t": 152.47,
+   "t": 149.21,
    "title": "Sağlık merkezinde"
   },
   {
-   "t": 225.57,
+   "t": 219.62,
    "title": "Başım beni acıtıyor"
   },
   {
-   "t": 307.25,
+   "t": 302.24,
    "title": "Yaz, yazın: γράψε, γράψτε"
   },
   {
-   "t": 436.3,
+   "t": 429.15,
    "title": "Alma, almayın: μην"
   },
   {
-   "t": 540.97,
+   "t": 535.69,
    "title": "Sıra sende"
   },
   {
-   "t": 642.49,
+   "t": 639.43,
    "title": "Mert'in hatası"
   },
   {
-   "t": 676.66,
+   "t": 674.12,
    "title": "Oyun: doktor diyor ki"
   },
   {
-   "t": 726.72,
+   "t": 723.0,
    "title": "Sahne yeniden"
   },
   {
-   "t": 773.57,
+   "t": 768.52,
    "title": "Köşe: geçmiş olsun"
   },
   {
-   "t": 815.6,
+   "t": 811.04,
    "title": "Gelecek bölüm"
   },
   {
-   "t": 846.48,
+   "t": 842.68,
    "title": "Katerina anlatıyor"
   }
  ],
@@ -80,931 +80,931 @@
    "who": "ayse"
   },
   {
-   "t": 6.36,
+   "t": 5.92,
    "lang": "el",
    "say": "Ορίστε. Πάρτε ένα το πρωί και ένα το βράδυ. Μην πάρετε δύο μαζί! Και πηγαίνετε σήμερα στο κέντρο υγείας.",
    "who": "farmakopoios"
   },
   {
-   "t": 14.67,
+   "t": 14.34,
    "lang": "el",
    "say": "Ευχαριστώ πολύ.",
    "who": "ayse"
   },
   {
-   "t": 16.18,
+   "t": 15.8,
    "lang": "el",
    "say": "Περαστικά!",
    "who": "farmakopoios"
   },
   {
-   "t": 18.06,
+   "t": 17.39,
    "lang": "tr",
    "say": "Bir eczane, bir hap, iki emir. Önce alın: πάρτε. Hemen arkasından almayın: μην πάρετε.",
    "who": "ada"
   },
   {
-   "t": 26.11,
+   "t": 26.25,
    "lang": "tr",
    "say": "Ben olsam πάρτε deyip başına bir değil eklerdim. Δεν πάρτε gibi bir şey. Ama eczacı bambaşka bir şey dedi. Fiilin sonu bile değişti.",
    "who": "mert"
   },
   {
-   "t": 36.46,
+   "t": 36.06,
    "lang": "tr",
    "say": "Bugün tam bunu çözeceğiz. Ve iyi ki çözeceğiz, çünkü doktor her cümlede bir emir verir.",
    "who": "ada"
   },
   {
-   "t": 45.6,
+   "t": 44.42,
    "lang": "tr",
    "say": "Merhaba, ben Ada. Oknos'un podcast'ine hoş geldin. Bu, yirmi birinci bölüm.",
    "who": "ada"
   },
   {
-   "t": 50.82,
+   "t": 49.77,
    "lang": "tr",
    "say": "Ben de Mert. Ada anlatıyor, ben deniyorum. Bazen de yanlış yapıyorum.",
    "who": "mert"
   },
   {
-   "t": 56.36,
+   "t": 54.91,
    "lang": "el",
    "say": "Μερτ, τι έχεις;",
    "who": "ada"
   },
   {
-   "t": 58.42,
+   "t": 57.0,
    "lang": "el",
    "say": "Δε νιώθω καλά. Με πονάει το κεφάλι μου.",
    "who": "mert"
   },
   {
-   "t": 61.37,
+   "t": 59.96,
    "lang": "el",
    "say": "Περαστικά!",
    "who": "ada"
   },
   {
-   "t": 63.09,
+   "t": 61.91,
    "lang": "tr",
-   "say": "Περαστικά, geçmiş olsun. Bugün Ayşe de hasta. Önce eczaneye gidiyor, sonra doktora. Sen de neren ağrıyor söylemeyi ve doktorun emirlerini anlamayı öğreneceksin.",
+   "say": "Περαστικά, geçmiş olsun. Bugün Ayşe de hasta. Önce eczaneye gidiyor, sonra doktora. Sen de nerenin ağrıdığını söylemeyi ve doktorun emirlerini anlamayı öğreneceksin.",
    "who": "ada"
   },
   {
-   "t": 75.42,
+   "t": 73.5,
    "lang": "tr",
    "say": "A iki sınavında da çıkar mı bu?",
    "who": "mert"
   },
   {
-   "t": 77.54,
+   "t": 75.78,
    "lang": "tr",
    "say": "Çıkabilir. Rol oyununda karşındaki kişi eczacı ya da doktor olabilir. Katerina da burada. Örnek cümleleri o söyleyecek, sen de arkasından söyle.",
    "who": "ada"
   },
   {
-   "t": 87.59,
+   "t": 85.79,
    "lang": "el",
    "say": "Γεια σας! Καθίστε και ακούστε!",
    "who": "katerina"
   },
   {
-   "t": 91.56,
+   "t": 89.72,
    "lang": "tr",
    "say": "İlk sahne. Pazartesi sabahı, Ayşe eczanede. Eczacı ona siz diyor, bu yüzden bütün emirler çoğul. Bir şeye kulak ver: şurubu günde kaç kez alacak?",
    "who": "ada"
   },
   {
-   "t": 103.7,
+   "t": 101.48,
    "lang": "el",
    "say": "Καλημέρα σας. Δε νιώθω καλά. Είμαι άρρωστη.",
    "who": "ayse"
   },
   {
-   "t": 107.56,
+   "t": 105.29,
    "lang": "el",
    "say": "Τι έχετε;",
    "who": "farmakopoios"
   },
   {
-   "t": 109.11,
+   "t": 106.88,
    "lang": "el",
    "say": "Με πονάει ο λαιμός μου. Με πονάει και το κεφάλι μου. Βήχω και έχω πυρετό, τριάντα οχτώ.",
    "who": "ayse"
   },
   {
-   "t": 115.33,
+   "t": 113.83,
    "lang": "el",
    "say": "Έχετε κρυολόγημα ή γρίπη. Ορίστε ένα σιρόπι. Πάρτε το τρεις φορές τη μέρα.",
    "who": "farmakopoios"
   },
   {
-   "t": 121.95,
+   "t": 119.63,
    "lang": "el",
    "say": "Δώστε μου και ένα χάπι για τον πυρετό, παρακαλώ.",
    "who": "ayse"
   },
   {
-   "t": 125.31,
+   "t": 122.55,
    "lang": "el",
    "say": "Ορίστε. Πάρτε ένα το πρωί και ένα το βράδυ. Μην πάρετε δύο μαζί! Και πηγαίνετε σήμερα στο κέντρο υγείας.",
    "who": "farmakopoios"
   },
   {
-   "t": 133.62,
+   "t": 130.97,
    "lang": "el",
    "say": "Ευχαριστώ πολύ.",
    "who": "ayse"
   },
   {
-   "t": 135.13,
+   "t": 132.43,
    "lang": "el",
    "say": "Περαστικά!",
    "who": "farmakopoios"
   },
   {
-   "t": 137.01,
+   "t": 134.02,
    "lang": "tr",
    "say": "Günde kaç kez? Sen de söyle.",
    "who": "ada"
   },
   {
-   "t": 143.48,
+   "t": 140.75,
    "lang": "tr",
    "say": "İki kez. Sabah bir, akşam bir.",
    "who": "mert"
   },
   {
-   "t": 146.44,
+   "t": 143.92,
    "lang": "tr",
    "say": "O hap. Şurup üç kez: τρεις φορές τη μέρα.",
    "who": "ada"
   },
   {
-   "t": 152.47,
+   "t": 149.21,
    "lang": "tr",
    "say": "İkinci sahne. Aynı gün, sağlık merkezinde. Yunancası το κέντρο υγείας. Ayşe doktorun odasında. Bu sefer biraz yavaş. Dinle: Ayşe yarın işe gidebilecek mi?",
    "who": "ada"
   },
   {
-   "t": 167.68,
+   "t": 163.67,
    "lang": "el",
    "say": "Καλησπέρα σας. Καθίστε, παρακαλώ. Τι συμπτώματα έχετε;",
    "who": "giatros",
    "speed": 0.85
   },
   {
-   "t": 172.75,
+   "t": 168.59,
    "lang": "el",
    "say": "Από χθες έχω πυρετό και με πονάει η πλάτη μου. Βήχω πολύ.",
    "who": "ayse",
    "speed": 0.85
   },
   {
-   "t": 178.57,
+   "t": 173.49,
    "lang": "el",
    "say": "Ανοίξτε το στόμα σας, παρακαλώ. Τώρα ξαπλώστε στο κρεβάτι.",
    "who": "giatros",
    "speed": 0.85
   },
   {
-   "t": 183.57,
+   "t": 177.7,
    "lang": "el",
    "say": "Είναι σοβαρό;",
    "who": "ayse",
    "speed": 0.85
   },
   {
-   "t": 185.02,
+   "t": 179.31,
    "lang": "el",
    "say": "Όχι, έχετε γρίπη. Πάρτε ένα χάπι δύο φορές τη μέρα και πιείτε πολύ νερό.",
    "who": "giatros",
    "speed": 0.85
   },
   {
-   "t": 190.82,
+   "t": 185.34,
    "lang": "el",
    "say": "Πείτε μου, γιατρέ: μπορώ να πάω αύριο στη δουλειά;",
    "who": "ayse",
    "speed": 0.85
   },
   {
-   "t": 194.85,
+   "t": 189.22,
    "lang": "el",
    "say": "Δυστυχώς όχι. Μείνετε στο κρεβάτι και μην πάτε στη δουλειά.",
    "who": "giatros",
    "speed": 0.85
   },
   {
-   "t": 198.92,
+   "t": 194.71,
    "lang": "el",
    "say": "Χρειάζομαι συνταγή;",
    "who": "ayse",
    "speed": 0.85
   },
   {
-   "t": 200.77,
+   "t": 196.56,
    "lang": "el",
    "say": "Ναι, ορίστε. Δώστε τη στον φαρμακοποιό. Ελάτε την Πέμπτη. Περαστικά!",
    "who": "giatros",
    "speed": 0.85
   },
   {
-   "t": 208.71,
+   "t": 202.82,
    "lang": "tr",
    "say": "İşe gidebilecek mi? Sen de söyle.",
    "who": "ada"
   },
   {
-   "t": 215.51,
+   "t": 209.51,
    "lang": "tr",
    "say": "Hayır. Δυστυχώς όχι, maalesef hayır. Yatakta kalacak. Perşembe günü de doktora geri gidecek: ελάτε την Πέμπτη.",
    "who": "mert"
   },
   {
-   "t": 225.57,
+   "t": 219.62,
    "lang": "tr",
    "say": "Ayşe boğazım ağrıyor derken με πονάει ο λαιμός μου dedi. Ama με beni demek değil miydi?",
    "who": "mert"
   },
   {
-   "t": 232.77,
+   "t": 227.13,
    "lang": "tr",
    "say": "Evet, beni. Yunanca ağrıyı tersinden söyler. Kelimesi kelimesine: boğazım beni acıtıyor.",
    "who": "ada"
   },
   {
-   "t": 240.3,
+   "t": 234.63,
    "lang": "tr",
    "say": "Yani boğazım bana bir şey yapıyor.",
    "who": "mert"
   },
   {
-   "t": 242.69,
+   "t": 237.11,
    "lang": "tr",
    "say": "Aynen. Sonra artikel, parça, en sonda da benim anlamına gelen μου. Artikel parçaya uyar. Boğaz eril, o yüzden ο λαιμός. Katerina:",
    "who": "ada"
   },
   {
-   "t": 255.32,
+   "t": 249.85,
    "lang": "el",
    "say": "Με πονάει ο λαιμός μου.",
    "who": "katerina"
   },
   {
-   "t": 260.19,
+   "t": 254.78,
    "lang": "tr",
    "say": "Baş nötr, το κεφάλι. Sırt dişil, η πλάτη. Doktorda Ayşe'nin sırtı da ağrıyordu:",
    "who": "ada"
   },
   {
-   "t": 268.93,
+   "t": 264.08,
    "lang": "el",
    "say": "Με πονάει η πλάτη μου.",
    "who": "katerina"
   },
   {
-   "t": 273.35,
+   "t": 269.21,
    "lang": "tr",
    "say": "Peki iki ayağım birden ağrıyorsa?",
    "who": "mert"
   },
   {
-   "t": 275.72,
+   "t": 271.82,
    "lang": "tr",
    "say": "O zaman fiil de çoğul olur, çünkü ağrıyan iki şey var. Πονάει yerine πονάνε.",
    "who": "ada"
   },
   {
-   "t": 282.74,
+   "t": 278.91,
    "lang": "el",
    "say": "Με πονάνε τα πόδια μου.",
    "who": "katerina"
   },
   {
-   "t": 287.89,
+   "t": 283.84,
    "lang": "tr",
    "say": "Ateşte ve hastalıkta ise bu kalıp yok. Sadece var fiili, artikelsiz: έχω πυρετό, έχω γρίπη.",
    "who": "ada"
   },
   {
-   "t": 296.04,
+   "t": 291.78,
    "lang": "el",
    "say": "Μερτ, εσένα πού σε πονάει;",
    "who": "ada"
   },
   {
-   "t": 299.33,
+   "t": 294.72,
    "lang": "el",
    "say": "Με πονάει το στομάχι μου.",
    "who": "mert"
   },
   {
-   "t": 301.61,
+   "t": 296.85,
    "lang": "tr",
    "say": "Midesi ağrıyormuş. Nedenini birazdan öğreneceğiz.",
    "who": "ada"
   },
   {
-   "t": 307.25,
+   "t": 302.24,
    "lang": "tr",
    "say": "Şimdi emirler. Eczacı πάρτε dedi. Doktor καθίστε, ανοίξτε, ξαπλώστε. Hepsi aynı sesle bitiyor.",
    "who": "mert"
   },
   {
-   "t": 316.21,
+   "t": 311.85,
    "lang": "tr",
    "say": "Çünkü ikisi de Ayşe'ye siz diyor. Türkçede yaz ve yazın deriz. Yunancada da iki biçim var. Bir arkadaşa, sonu e: γράψε. Birkaç kişiye, ya da nazikçe siz diye, sonu te: γράψτε.",
    "who": "ada"
   },
   {
-   "t": 329.9,
+   "t": 325.85,
    "lang": "tr",
    "say": "Peki yazmak γράφω. Emirdeki o ps sesi nereden geldi?",
    "who": "mert"
   },
   {
-   "t": 334.28,
+   "t": 330.89,
    "lang": "tr",
    "say": "Gelecek zamandan. Θα γράψω, yazacağım. Emir aynı bir kerelik kökü alır. Θα πάρω, alacağım: πάρε, πάρτε. Θα δώσω, vereceğim: δώσε, δώστε.",
    "who": "ada"
   },
   {
-   "t": 350.32,
+   "t": 344.96,
    "lang": "tr",
    "say": "Yani gelecek zamanı biliyorsam emri de biliyorum.",
    "who": "mert"
   },
   {
-   "t": 353.96,
+   "t": 348.01,
    "lang": "tr",
    "say": "Çoğu zaman, evet. Katerina, doktorun emirleri. Önce bir arkadaşa, sonra siz diye. Yavaşça.",
    "who": "ada"
   },
   {
-   "t": 362.32,
+   "t": 355.49,
    "lang": "el",
    "say": "κάθισε, καθίστε. άνοιξε, ανοίξτε. ξάπλωσε, ξαπλώστε.",
    "who": "katerina",
    "speed": 0.85
   },
   {
-   "t": 379.58,
+   "t": 371.86,
    "lang": "tr",
    "say": "Peki πιείτε? Doktor çok su için derken öyle dedi. Bu hiç benzemiyor.",
    "who": "mert"
   },
   {
-   "t": 384.67,
+   "t": 377.01,
    "lang": "tr",
    "say": "Bazı fiillerin emri kendine özgü. İçmek, söylemek, gelmek. Bunları ayrı öğren. Katerina:",
    "who": "ada"
   },
   {
-   "t": 394.05,
+   "t": 386.38,
    "lang": "el",
    "say": "πιες, πιείτε. πες, πείτε. έλα, ελάτε.",
    "who": "katerina",
    "speed": 0.85
   },
   {
-   "t": 404.35,
+   "t": 396.69,
    "lang": "tr",
    "say": "Ayşe doktora ne dedi, hatırla: πείτε μου, γιατρέ. Söyleyin bana. Eczacıya da δώστε μου dedi. Fark ettin mi? Bana kelimesi fiilden sonra geldi.",
    "who": "ada"
   },
   {
-   "t": 415.62,
+   "t": 409.11,
    "lang": "tr",
    "say": "Ama on altıncı derste hep öndeydi. Σου δίνω, sana veriyorum.",
    "who": "mert"
   },
   {
-   "t": 420.22,
+   "t": 413.51,
    "lang": "tr",
    "say": "Düz cümlede önde. Olumlu emirde arkada. Türkçedeki ver bana gibi düşün. Katerina:",
    "who": "ada"
   },
   {
-   "t": 428.73,
+   "t": 421.15,
    "lang": "el",
    "say": "Δώστε μου ένα σιρόπι, παρακαλώ.",
    "who": "katerina"
   },
   {
-   "t": 436.3,
+   "t": 429.15,
    "lang": "tr",
    "say": "Şimdi açılıştaki soru. Almayın neden δεν πάρτε değil?",
    "who": "mert"
   },
   {
-   "t": 441.21,
+   "t": 433.65,
    "lang": "tr",
    "say": "Çünkü olumsuz emirde emir biçimi hiç kullanılmaz. On yedinci derste geç kalma demiştik, hatırla: μην αργήσεις. Aynı kalıp. Önce μην, sonra fiilin να ile kullanılan biçimi.",
    "who": "ada"
   },
   {
-   "t": 457.01,
+   "t": 450.62,
    "lang": "tr",
    "say": "Να πάρεις. O zaman μην πάρεις!",
    "who": "mert"
   },
   {
-   "t": 459.92,
+   "t": 453.57,
    "lang": "tr",
    "say": "Evet. Bir arkadaşa μην πάρεις, siz diye μην πάρετε. Katerina, olumlu ve olumsuz yan yana:",
    "who": "ada"
   },
   {
-   "t": 469.04,
+   "t": 463.0,
    "lang": "el",
    "say": "πάρε, μην πάρεις. πάρτε, μην πάρετε.",
    "who": "katerina",
    "speed": 0.85
   },
   {
-   "t": 478.77,
+   "t": 471.7,
    "lang": "tr",
    "say": "Doktor da işe gitmeyin dedi. Git emri πήγαινε, ama olumsuzda kısa biçim gelir:",
    "who": "ada"
   },
   {
-   "t": 485.81,
+   "t": 478.48,
    "lang": "el",
    "say": "Μην πάτε στη δουλειά.",
    "who": "katerina"
   },
   {
-   "t": 489.7,
+   "t": 482.74,
    "lang": "tr",
    "say": "Bana, onu gibi küçük kelimeler ne oluyor? Olumsuzda nereye gidiyor?",
    "who": "mert"
   },
   {
-   "t": 494.35,
+   "t": 487.26,
    "lang": "tr",
    "say": "Yine öne döner. Onu al: πάρε το. Onu alma: μην το πάρεις. Katerina:",
    "who": "ada"
   },
   {
-   "t": 502.1,
+   "t": 495.62,
    "lang": "el",
    "say": "Μην το πάρεις με καφέ.",
    "who": "katerina"
   },
   {
-   "t": 506.26,
+   "t": 500.12,
    "lang": "tr",
    "say": "Bir de μην, δεν gibi, bazı seslerden önce n sesini düşürür: μη φας, ama μην πας.",
    "who": "ada"
   },
   {
-   "t": 515.34,
+   "t": 510.08,
    "lang": "tr",
    "say": "Son bir incelik. Mert, miden ağrıyordu. Sana bir kerelik bir şey söyleyeyim: bugün kahve içme.",
    "who": "ada"
   },
   {
-   "t": 523.23,
+   "t": 517.37,
    "lang": "el",
    "say": "Μην πιεις καφέ σήμερα.",
    "who": "katerina"
   },
   {
-   "t": 525.43,
+   "t": 519.46,
    "lang": "tr",
    "say": "Ama bir alışkanlık söylüyorsam, yani akşamları hiç içme diyorsam, şimdiki zamanın kökü gelir:",
    "who": "ada"
   },
   {
-   "t": 532.22,
+   "t": 526.72,
    "lang": "el",
    "say": "Μην πίνεις καφέ το βράδυ.",
    "who": "katerina"
   },
   {
-   "t": 537.08,
+   "t": 531.93,
    "lang": "tr",
    "say": "Anladım. Ama söz veremem.",
    "who": "mert"
   },
   {
-   "t": 540.97,
+   "t": 535.69,
    "lang": "tr",
    "say": "Şimdi sıra sende. Eczanedesin, sonra doktordasın. Ben Türkçe söyleyeceğim, sen Yunancasını yüksek sesle söyle. Sonra Mert, en son Katerina. Birincisi: eczacıya kendini iyi hissetmediğini söyle.",
    "who": "ada"
   },
   {
-   "t": 559.23,
+   "t": 554.15,
    "lang": "el",
    "say": "Δε νιώθω καλά.",
    "who": "mert"
   },
   {
-   "t": 560.6,
+   "t": 555.43,
    "lang": "el",
    "say": "Δε νιώθω καλά.",
    "who": "katerina"
   },
   {
-   "t": 564.3,
+   "t": 559.22,
    "lang": "tr",
    "say": "Boğazının ağrıdığını söyle.",
    "who": "ada"
   },
   {
-   "t": 570.83,
+   "t": 565.38,
    "lang": "el",
    "say": "Με πονάει ο λαιμός μου.",
    "who": "mert"
   },
   {
-   "t": 572.64,
+   "t": 567.04,
    "lang": "el",
    "say": "Με πονάει ο λαιμός μου.",
    "who": "katerina"
   },
   {
-   "t": 577.5,
+   "t": 571.97,
    "lang": "tr",
    "say": "Eczacıya: bana bir şurup verin, lütfen.",
    "who": "ada"
   },
   {
-   "t": 585.32,
+   "t": 580.01,
    "lang": "el",
    "say": "Μου δώστε ένα σιρόπι, παρακαλώ.",
    "who": "mert"
   },
   {
-   "t": 587.79,
+   "t": 582.58,
    "lang": "tr",
    "say": "Mert, bana kelimesi nerede olmalıydı?",
    "who": "ada"
   },
   {
-   "t": 591.02,
+   "t": 585.78,
    "lang": "tr",
    "say": "Ah, olumlu emir. Arkada.",
    "who": "mert"
   },
   {
-   "t": 594.16,
+   "t": 588.76,
    "lang": "el",
    "say": "Δώστε μου ένα σιρόπι, παρακαλώ.",
    "who": "katerina"
   },
   {
-   "t": 600.05,
+   "t": 595.08,
    "lang": "tr",
    "say": "Doktor çok hızlı konuşuyor. Ona yavaş konuşun, lütfen, de.",
    "who": "ada"
   },
   {
-   "t": 608.12,
+   "t": 603.77,
    "lang": "el",
    "say": "Μιλήστε αργά, παρακαλώ.",
    "who": "mert"
   },
   {
-   "t": 610.59,
+   "t": 606.48,
    "lang": "tr",
    "say": "Mükemmel. Yavaş αργός, yavaşça αργά. İyi de öyle: καλός, καλά. Sınavda bu cümle seni kurtarır.",
    "who": "ada"
   },
   {
-   "t": 622.39,
+   "t": 618.42,
    "lang": "el",
    "say": "Μιλήστε αργά, παρακαλώ.",
    "who": "katerina"
   },
   {
-   "t": 627.23,
+   "t": 623.4,
    "lang": "tr",
    "say": "Son olarak, hasta bir arkadaşına: işe gitme.",
    "who": "ada"
   },
   {
-   "t": 635.55,
+   "t": 632.06,
    "lang": "el",
    "say": "Μην πας στη δουλειά.",
    "who": "mert"
   },
   {
-   "t": 636.99,
+   "t": 633.44,
    "lang": "el",
    "say": "Μην πας στη δουλειά.",
    "who": "katerina"
   },
   {
-   "t": 642.49,
+   "t": 639.43,
    "lang": "tr",
    "say": "Mert, şimdi hızlı ol. Düşünmeden eczacı ol ve Ayşe'ye söyle: ikisini birden almayın.",
    "who": "ada"
   },
   {
-   "t": 649.98,
+   "t": 646.89,
    "lang": "el",
    "say": "Μην πάρτε δύο μαζί!",
    "who": "mert"
   },
   {
-   "t": 652.12,
+   "t": 648.63,
    "lang": "tr",
    "say": "Neredeyse. Ama μην gelince emir biçimi gitmeli.",
    "who": "ada"
   },
   {
-   "t": 657.55,
+   "t": 653.57,
    "lang": "tr",
    "say": "Πάρτε emir biçimi. O zaman να ile olan biçim: πάρετε.",
    "who": "mert"
   },
   {
-   "t": 662.29,
+   "t": 658.89,
    "lang": "tr",
    "say": "İşte. Türkçede almayın, alın'a bir ek eklemekle olur. Yunancada olumsuz emir başka bir kalıp. Katerina:",
    "who": "ada"
   },
   {
-   "t": 670.25,
+   "t": 667.66,
    "lang": "el",
    "say": "Μην πάρετε δύο μαζί!",
    "who": "katerina"
   },
   {
-   "t": 676.66,
+   "t": 674.12,
    "lang": "tr",
    "say": "Küçük bir oyun. Ben bir arkadaşa emir vereceğim. Sen aynı emri doktor gibi, siz diye söyle. Sonra Mert. Birincisi: κάθισε.",
    "who": "ada"
   },
   {
-   "t": 692.37,
+   "t": 688.19,
    "lang": "el",
    "say": "Καθίστε!",
    "who": "mert"
   },
   {
-   "t": 693.79,
+   "t": 689.57,
    "lang": "tr",
    "say": "Doğru. İkincisi: άνοιξε το στόμα σου.",
    "who": "ada"
   },
   {
-   "t": 701.56,
+   "t": 697.34,
    "lang": "el",
    "say": "Ανοίξτε το στόμα σας!",
    "who": "mert"
   },
   {
-   "t": 703.32,
+   "t": 699.14,
    "lang": "tr",
    "say": "Harika, σου da σας oldu. Üçüncüsü: έλα την Πέμπτη.",
    "who": "ada"
   },
   {
-   "t": 713.45,
+   "t": 710.08,
    "lang": "el",
    "say": "Έλτε την Πέμπτη!",
    "who": "mert"
   },
   {
-   "t": 715.22,
+   "t": 711.82,
    "lang": "tr",
    "say": "Dur. Gelmek düzensizdi, hatırla.",
    "who": "ada"
   },
   {
-   "t": 718.21,
+   "t": 714.82,
    "lang": "tr",
    "say": "Ah, doğru. Ελάτε.",
    "who": "mert"
   },
   {
-   "t": 720.37,
+   "t": 716.98,
    "lang": "el",
    "say": "Ελάτε την Πέμπτη.",
    "who": "katerina"
   },
   {
-   "t": 726.72,
+   "t": 723.0,
    "lang": "tr",
    "say": "Şimdi doktordaki sahne bir kez daha, normal hızda. Artık her emri anlayacaksın.",
    "who": "ada"
   },
   {
-   "t": 732.87,
+   "t": 729.43,
    "lang": "el",
    "say": "Καλησπέρα σας. Καθίστε, παρακαλώ. Τι συμπτώματα έχετε;",
    "who": "giatros"
   },
   {
-   "t": 737.24,
+   "t": 733.66,
    "lang": "el",
    "say": "Από χθες έχω πυρετό και με πονάει η πλάτη μου. Βήχω πολύ.",
    "who": "ayse"
   },
   {
-   "t": 742.24,
+   "t": 737.88,
    "lang": "el",
    "say": "Ανοίξτε το στόμα σας, παρακαλώ. Τώρα ξαπλώστε στο κρεβάτι.",
    "who": "giatros"
   },
   {
-   "t": 746.54,
+   "t": 741.51,
    "lang": "el",
    "say": "Είναι σοβαρό;",
    "who": "ayse"
   },
   {
-   "t": 747.83,
+   "t": 742.94,
    "lang": "el",
    "say": "Όχι, έχετε γρίπη. Πάρτε ένα χάπι δύο φορές τη μέρα και πιείτε πολύ νερό.",
    "who": "giatros"
   },
   {
-   "t": 752.82,
+   "t": 748.12,
    "lang": "el",
    "say": "Πείτε μου, γιατρέ: μπορώ να πάω αύριο στη δουλειά;",
    "who": "ayse"
   },
   {
-   "t": 756.3,
+   "t": 751.47,
    "lang": "el",
    "say": "Δυστυχώς όχι. Μείνετε στο κρεβάτι και μην πάτε στη δουλειά.",
    "who": "giatros"
   },
   {
-   "t": 759.81,
+   "t": 756.19,
    "lang": "el",
    "say": "Χρειάζομαι συνταγή;",
    "who": "ayse"
   },
   {
-   "t": 761.44,
+   "t": 757.82,
    "lang": "el",
    "say": "Ναι, ορίστε. Δώστε τη στον φαρμακοποιό. Ελάτε την Πέμπτη. Περαστικά!",
    "who": "giatros"
   },
   {
-   "t": 768.29,
+   "t": 763.24,
    "lang": "tr",
    "say": "Doktor neredeyse her cümlede bir emir verdi. Hepsini anladım.",
    "who": "mert"
   },
   {
-   "t": 773.57,
+   "t": 768.52,
    "lang": "tr",
    "say": "Köşemiz. Eczacı da doktor da en sonda aynı şeyi dedi: Περαστικά.",
    "who": "ada"
   },
   {
-   "t": 780.37,
+   "t": 774.35,
    "lang": "tr",
    "say": "Geçmiş olsun.",
    "who": "mert"
   },
   {
-   "t": 781.66,
+   "t": 775.65,
    "lang": "tr",
    "say": "Evet, ve anlamı da neredeyse aynı. Περνάω geçmek demek. Περαστικός, geçip giden, geçici. Περαστικά ise geçici olsun, geçip gitsin.",
    "who": "ada"
   },
   {
-   "t": 794.49,
+   "t": 788.57,
    "lang": "tr",
    "say": "Yani iki dil de hastalığa aynı şeyi diyor: geçip git.",
    "who": "mert"
   },
   {
-   "t": 797.7,
+   "t": 792.21,
    "lang": "tr",
    "say": "Aynen. Bir de eczane. Φαρμακείο, eczacı φαρμακοποιός, ilaç φάρμακο. Bu kelime çok eski. Antik Yunancada hem ilaç, hem de zehir demekti.",
    "who": "ada"
   },
   {
-   "t": 811.11,
+   "t": 806.54,
    "lang": "tr",
    "say": "Farmakoloji gibi kelimeler de oradan geliyor demek.",
    "who": "mert"
   },
   {
-   "t": 815.6,
+   "t": 811.04,
    "lang": "tr",
    "say": "Gelecek bölümde Ayşe iyileşmiş. Komşusu Maria Hanım'ın isim günü var, ve Ayşe kapıda ona χρόνια πολλά diyor.",
    "who": "ada"
   },
   {
-   "t": 824.15,
+   "t": 819.96,
    "lang": "tr",
    "say": "İsim günü mü? Doğum günü gibi mi?",
    "who": "mert"
   },
   {
-   "t": 826.56,
+   "t": 822.37,
    "lang": "tr",
    "say": "Benzer, ama bir azizin gününde kutlanır. Bir de Paskalya'yı ve kırmızı yumurtaları dinleyeceğiz.",
    "who": "ada"
   },
   {
-   "t": 832.08,
+   "t": 828.66,
    "lang": "tr",
    "say": "Bu arada bölümü uygulamada oku, alıştırmaları yap. Şimdi son söz Katerina'nın: Ayşe'nin hasta pazartesisi, sadece Yunanca. Sadece dinle. Görüşmek üzere!",
    "who": "ada"
   },
   {
-   "t": 843.83,
+   "t": 840.01,
    "lang": "tr",
    "say": "Görüşürüz!",
    "who": "mert"
   },
   {
-   "t": 846.48,
+   "t": 842.68,
    "lang": "el",
    "say": "Τη Δευτέρα το πρωί η Αϊσέ δε νιώθει καλά. Είναι άρρωστη.",
    "who": "katerina"
   },
   {
-   "t": 851.53,
+   "t": 846.89,
    "lang": "el",
    "say": "Την πονάει ο λαιμός της. Την πονάει και το κεφάλι της.",
    "who": "katerina"
   },
   {
-   "t": 856.28,
+   "t": 850.61,
    "lang": "el",
    "say": "Βήχει και έχει πυρετό, τριάντα οχτώ.",
    "who": "katerina"
   },
   {
-   "t": 859.0,
+   "t": 853.19,
    "lang": "el",
    "say": "Πηγαίνει στο φαρμακείο. Ο φαρμακοποιός της δίνει ένα σιρόπι και ένα χάπι για τον πυρετό.",
    "who": "katerina"
   },
   {
-   "t": 865.79,
+   "t": 859.86,
    "lang": "el",
    "say": "Της λέει: «Πάρτε ένα το πρωί και ένα το βράδυ. Μην πάρετε δύο μαζί!»",
    "who": "katerina"
   },
   {
-   "t": 870.83,
+   "t": 865.0,
    "lang": "el",
    "say": "Το απόγευμα η Αϊσέ είναι στο κέντρο υγείας. Τώρα την πονάει και η πλάτη της.",
    "who": "katerina"
   },
   {
-   "t": 876.03,
+   "t": 870.18,
    "lang": "el",
    "say": "Ο γιατρός λέει: «Καθίστε, παρακαλώ. Ανοίξτε το στόμα σας.»",
    "who": "katerina"
   },
   {
-   "t": 882.33,
+   "t": 876.22,
    "lang": "el",
    "say": "Η Αϊσέ ρωτάει: «Είναι σοβαρό;»",
    "who": "katerina"
   },
   {
-   "t": 885.29,
+   "t": 878.96,
    "lang": "el",
    "say": "Ευτυχώς, δεν είναι σοβαρό. Η Αϊσέ έχει γρίπη.",
    "who": "katerina"
   },
   {
-   "t": 889.28,
+   "t": 882.79,
    "lang": "el",
    "say": "Πρέπει να πάρει ένα χάπι δύο φορές τη μέρα και να πίνει πολύ νερό.",
    "who": "katerina"
   },
   {
-   "t": 893.93,
+   "t": 887.15,
    "lang": "el",
    "say": "Αύριο δεν μπορεί να πάει στη δουλειά. Πρέπει να μείνει στο κρεβάτι.",
    "who": "katerina"
   },
   {
-   "t": 898.64,
+   "t": 891.41,
    "lang": "el",
    "say": "Την Πέμπτη πρέπει να πάει πάλι στον γιατρό.",
    "who": "katerina"
   },
   {
-   "t": 901.54,
+   "t": 895.16,
    "lang": "el",
    "say": "Το βράδυ η Αϊσέ είναι στο σπίτι, στο κρεβάτι, με ένα τσάι.",
    "who": "katerina"
   },
   {
-   "t": 906.01,
+   "t": 899.71,
    "lang": "el",
    "say": "Περαστικά, Αϊσέ!",
    "who": "katerina"
   },
   {
-   "t": 907.89,
+   "t": 902.03,
    "lang": "el",
    "say": "Γεια σας!",
    "who": "katerina"

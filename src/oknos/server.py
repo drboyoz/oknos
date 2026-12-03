@@ -2,19 +2,28 @@
 
 from __future__ import annotations
 
+import contextvars
 import json
 import logging
 import mimetypes
 import secrets
+import threading
+from pathlib import Path
 from typing import Any, Literal
 
 from fastapi import FastAPI, HTTPException, Request
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
+from oknos import actions as actions_mod
+from oknos import chat as chat_mod
+from oknos import extract as extract_mod
+from oknos import jobs as jobs_mod
+from oknos import settings as settings_mod
+from oknos import voicechat as voicechat_mod
 from oknos import (coachfiles, curriculum, db, exams, films, health, lookup, mock, packs, paths, plan, podcast,
-                   readiness, scheduler, session, voice)
+                   progress, readiness, scheduler, scheduling, session, voice)
 from oknos.checking import CheckError, check
 from oknos.packs import OPEN_TASKS, FormItem, SpeakItem, VocabItem, WriteItem
 
@@ -68,9 +77,19 @@ def write_profile(changes: dict) -> dict:
     return profile
 
 
+# In the public demo the visitors share one learner but not one language: each request says its own
+# (the X-Oknos-Lang header), and that wins over the profile.
+_DEMO_LANG: contextvars.ContextVar[str | None] = contextvars.ContextVar("demo_lang", default=None)
+
+
 def _lang(profile: dict, fallback: str = "en") -> str:
-    lang = profile.get("ui_lang")
+    lang = _DEMO_LANG.get() or profile.get("ui_lang")
     return lang if lang in UI_LANGS else fallback
+
+
+def _not_in_demo() -> None:
+    if paths.DEMO:
+        raise HTTPException(403, "not in the demo: run your own Oknos (github.com/soulipaco/oknos)")
 
 
 def _minutes(profile: dict) -> int:
@@ -115,7 +134,7 @@ class ChapterPracticeIn(BaseModel):
 
 class ChapterFlagIn(BaseModel):
     section: int
-    reason: Literal["wrong", "confusing", "audio"] = "wrong"
+    reason: Literal["wrong", "confusing", "audio", "other"] = "wrong"
     note: str | None = None
 
 
@@ -128,10 +147,46 @@ class VoiceOrderIn(BaseModel):
     providers: list[str]
 
 
+class SettingsIn(BaseModel):
+    changes: dict[str, Any]
+
+
 class FlagIn(BaseModel):
     item_key: str
-    reason: Literal["wrong", "confusing", "audio"] = "wrong"
+    reason: Literal["wrong", "confusing", "audio", "other"] = "wrong"
     note: str | None = None
+
+
+class ChatIn(BaseModel):
+    message: str
+    thread_id: str | None = None
+    context: dict[str, Any] | None = None
+
+
+class ChatStopIn(BaseModel):
+    thread_id: str
+
+
+class VoiceStartIn(BaseModel):
+    thread_id: str | None = None
+    context: dict[str, Any] | None = None
+
+
+class VoiceContextIn(BaseModel):
+    context: dict[str, Any] | None = None
+
+
+class ActionIn(BaseModel):
+    input: str | None = None
+
+
+class ScheduleIn(BaseModel):
+    on: bool
+    at: str | None = None
+    day: Literal["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"] | None = None
+
+
+INBOX_MAX_BYTES = 25_000_000
 
 
 class LookupIn(BaseModel):
@@ -200,6 +255,14 @@ def create_app() -> FastAPI:
         return fresh
 
     @app.middleware("http")
+    async def demo_language(request: Request, call_next):
+        if paths.DEMO:
+            lang = request.headers.get("x-oknos-lang")
+            if lang in UI_LANGS:
+                _DEMO_LANG.set(lang)
+        return await call_next(request)
+
+    @app.middleware("http")
     async def no_cache(request: Request, call_next):
         response = await call_next(request)
         response.headers["Cache-Control"] = "no-cache"
@@ -243,7 +306,13 @@ def create_app() -> FastAPI:
                 log.exception("readiness")
                 ready_brief = None
             try:
-                welcome = films.welcome_due(conn, profile)
+                strip = progress.strip(conn, app.state.catalog, lang)
+            except Exception:  # the home screen must open even if this breaks
+                log.exception("progress strip")
+                strip = None
+            try:
+                # In the demo every visitor may see it once: their browser remembers, not the profile.
+                welcome = films.welcome_due(conn, profile) or paths.DEMO
             except Exception:  # the home screen must open even if this breaks
                 log.exception("welcome film")
                 welcome = False
@@ -256,11 +325,13 @@ def create_app() -> FastAPI:
             "words": words,
             "next_action": next_action,
             "target_exam": profile.get("target_exam"),
-            "ui_lang": profile.get("ui_lang") if profile.get("ui_lang") in UI_LANGS else None,
+            "ui_lang": profile.get("ui_lang") if profile.get("ui_lang") in UI_LANGS and not paths.DEMO else None,
+            "demo": paths.DEMO,
             "minutes": _minutes(profile),
             "packs": [{"id": p.id, "title": p.manifest.title.model_dump(), "items": len(p.items)}
                       for p in app.state.catalog.packs],
             "stats": stats,
+            "progress": strip,
             "today": db.today().isoformat(),
             "welcome_film": welcome,
             "podcasts": _podcast_count(),
@@ -285,7 +356,20 @@ def create_app() -> FastAPI:
         except Exception:
             log.exception("coach files")
             problems, dates, message = [], None, None
+        try:
+            if paths.DEMO:
+                running, suggest = None, None
+            else:
+                cat = actions_mod.catalogue(conn, app.state.catalog)
+                running, suggest = cat["running"], cat["suggest"]
+                if suggest and not cat["agent"]["id"]:
+                    suggest = None
+        except Exception:
+            log.exception("coach actions")
+            running, suggest = None, None
         return {
+            "running": running,
+            "suggest": suggest,
             "message": message,
             "dates": dates,
             "feedback_ready": [{"id": r["id"], "kind": r["kind"]} for r in ready],
@@ -296,6 +380,9 @@ def create_app() -> FastAPI:
 
     @app.post("/api/profile")
     def set_profile(body: ProfileIn):
+        if paths.DEMO:  # the visitor's language stays in their browser; the shared profile is not changed
+            profile = read_profile()
+            return {"ui_lang": body.ui_lang or _lang(profile), "minutes": _minutes(profile)}
         changes: dict[str, Any] = {}
         if body.ui_lang:
             changes["ui_lang"] = body.ui_lang
@@ -305,6 +392,21 @@ def create_app() -> FastAPI:
             changes["minutes"] = body.minutes
         profile = write_profile(changes) if changes else read_profile()
         return {"ui_lang": profile.get("ui_lang"), "minutes": _minutes(profile)}
+
+    # ---------- the Settings screen (src/oknos/settings.py) ----------
+
+    @app.get("/api/settings")
+    def settings_get(request: Request):
+        return settings_mod.current(app.state.catalog, request.url.port)
+
+    @app.post("/api/settings")
+    def settings_set(body: SettingsIn, request: Request):
+        _not_in_demo()
+        try:
+            settings_mod.apply(body.changes, app.state.catalog)
+        except settings_mod.Invalid as e:
+            raise HTTPException(422, str(e))
+        return settings_mod.current(app.state.catalog, request.url.port)
 
     @app.post("/api/session")
     def new_session(body: SessionIn):
@@ -342,6 +444,9 @@ def create_app() -> FastAPI:
         except CheckError as e:
             raise HTTPException(422, str(e))
         record = {"card": {k: v for k, v in body.card.items() if k != "item_key"}, "response": body.response}
+        if paths.DEMO and isinstance(item, OPEN_TASKS):
+            # A visitor's writing is not kept, nor shown to the next visitor: only that it was done.
+            record = {"card": record["card"], "response": {"demo": True}}
         recording = None
         if isinstance(item, SpeakItem) and body.response.get("recording"):
             recording = _recording_file(body.response["recording"])
@@ -380,7 +485,8 @@ def create_app() -> FastAPI:
                 state = None
                 submission_id = None
                 if isinstance(item, OPEN_TASKS):
-                    submission_id = _save_submission(conn, item, body, cur.lastrowid, recording)
+                    if not paths.DEMO:
+                        submission_id = _save_submission(conn, item, body, cur.lastrowid, recording)
                 else:
                     state = scheduler.record(conn, body.item_key, item.type, result.correct, result.score,
                                              lookups=max(0, body.lookups), accent_note=bool(result.accent_note),
@@ -397,6 +503,7 @@ def create_app() -> FastAPI:
             "accent_note": result.accent_note,
             "explain": item.explain.model_dump() if item.explain else None,
             "next_due": state.due_at if state else None,
+            "demo": paths.DEMO,
         }
         if isinstance(item, VocabItem) and item.example:
             out["example"] = item.example.model_dump()
@@ -436,6 +543,7 @@ def create_app() -> FastAPI:
     @app.post("/api/recording")
     async def upload_recording(request: Request):
         """A speaking recording, sent as the raw request body (no form encoding)."""
+        _not_in_demo()
         kind = (request.headers.get("content-type") or "").split(";")[0].strip().lower()
         ext = RECORDING_TYPES.get(kind)
         if ext is None:
@@ -624,6 +732,8 @@ def create_app() -> FastAPI:
 
     @app.post("/api/chapters/{stage_id}/flag")
     def chapter_flag(stage_id: str, body: ChapterFlagIn):
+        if paths.DEMO:  # there is no coach to read it
+            return {"flag_id": None, "demo": True}
         conn = db.open_db()
         try:
             cur, ch = _chapter_or_404(conn, stage_id)
@@ -654,6 +764,20 @@ def create_app() -> FastAPI:
             return session.verb_table(conn, app.state.catalog, lang)
         finally:
             conn.close()
+
+    # ---------- the Progress screen ----------
+
+    @app.get("/api/progress")
+    def progress_view():
+        """The learner's record as a dashboard (src/oknos/progress.py)."""
+        profile = read_profile()
+        conn = db.open_db()
+        try:
+            out = progress.view(conn, app.state.catalog, _lang(profile), profile)
+            out["stats"] = session.home_stats(conn, app.state.catalog, _lang(profile))
+        finally:
+            conn.close()
+        return out
 
     # ---------- exam mode ----------
 
@@ -775,6 +899,8 @@ def create_app() -> FastAPI:
     def flag(body: FlagIn):
         if body.item_key not in app.state.catalog.items:
             raise HTTPException(404, f"unknown item {body.item_key}")
+        if paths.DEMO:  # there is no coach to read it
+            return {"flag_id": None, "demo": True}
         conn = db.open_db()
         try:
             with conn:
@@ -784,9 +910,274 @@ def create_app() -> FastAPI:
             conn.close()
         return {"flag_id": cur.lastrowid}
 
+    # ---------- the chat beside the app (src/oknos/chat.py) ----------
+
+    def _same_origin(request: Request) -> None:
+        # The chat starts a program on this computer: only the app's own page may ask for it.
+        origin = request.headers.get("origin")
+        if origin and origin.split("://", 1)[-1] != request.headers.get("host"):
+            raise HTTPException(403, "the chat answers the app's own page only")
+
+    @app.get("/api/chat/status")
+    def chat_status():
+        profile = read_profile()
+        out = chat_mod.status(profile)
+        return out if paths.DEMO else out | {"voice": voicechat_mod.status(profile)}
+
+    @app.get("/api/chat/threads")
+    def chat_threads():
+        _not_in_demo()
+        return {"threads": chat_mod.threads()}
+
+    @app.get("/api/chat/threads/{thread_id}")
+    def chat_thread(thread_id: str):
+        _not_in_demo()
+        try:
+            return chat_mod.load(thread_id)
+        except KeyError:
+            raise HTTPException(404, "no such conversation") from None
+
+    @app.delete("/api/chat/threads/{thread_id}")
+    def chat_delete(thread_id: str, request: Request):
+        _not_in_demo()
+        _same_origin(request)
+        try:
+            chat_mod.delete(thread_id)
+        except KeyError:
+            raise HTTPException(404, "no such conversation") from None
+        return {"deleted": thread_id}
+
+    @app.post("/api/chat")
+    def chat_send(body: ChatIn, request: Request):
+        _not_in_demo()
+        _same_origin(request)
+        message = body.message.strip()
+        if not message or len(message) > 4000:
+            raise HTTPException(422, "the message is empty or too long")
+        profile = read_profile()
+        lang = _lang(profile)
+        if body.thread_id:
+            try:
+                thread = chat_mod.load(body.thread_id)
+            except KeyError:
+                raise HTTPException(404, "no such conversation") from None
+        else:
+            agent, _ = chat_mod.pick(profile)
+            thread = chat_mod.new_thread(agent or "claude")
+        stream = chat_mod.turn(thread, message, body.context or {}, catalog=app.state.catalog,
+                               profile=profile, lang=lang)
+        return StreamingResponse(stream, media_type="application/x-ndjson",
+                                 headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
+
+    @app.post("/api/chat/stop")
+    def chat_stop(body: ChatStopIn, request: Request):
+        _same_origin(request)
+        return {"stopped": chat_mod.stop(body.thread_id)}
+
+    # ---------- the voice chat: Codex's realtime voice (src/oknos/voicechat.py) ----------
+
+    def _screen(context: dict | None, lang: str) -> str:
+        conn = db.open_db()
+        try:
+            return chat_mod.describe(context or {}, app.state.catalog, conn, lang)
+        finally:
+            conn.close()
+
+    @app.post("/api/voicechat/start")
+    def voice_start(body: VoiceStartIn, request: Request):
+        _not_in_demo()
+        _same_origin(request)
+        profile = read_profile()
+        lang = _lang(profile)
+        conn = db.open_db()
+        try:
+            lesson = chat_mod.lesson_title(conn, app.state.catalog, lang)
+        finally:
+            conn.close()
+        ctx = body.context or {}
+        try:
+            return voicechat_mod.start(_screen(ctx, lang), profile=profile, lesson=lesson, lang=lang,
+                                       thread_id=body.thread_id, label=str(ctx.get("label") or "")[:120])
+        except voicechat_mod.VoiceError as e:
+            logging.getLogger("oknos").warning("voice chat did not start: %s", e)
+            raise HTTPException(409 if e.code in ("busy", "consent") else 503, e.code) from None
+
+    @app.get("/api/voicechat/events")
+    def voice_events():
+        _not_in_demo()
+        return StreamingResponse(voicechat_mod.events(), media_type="application/x-ndjson",
+                                 headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
+
+    @app.post("/api/voicechat/audio", status_code=204)
+    async def voice_audio(request: Request):
+        # the microphone, a tenth of a second at a time: 24 kHz mono PCM16, sent on to Codex
+        _not_in_demo()
+        _same_origin(request)
+        data = await request.body()
+        if not data or len(data) > 96_000 or len(data) % 2:
+            raise HTTPException(422, "send 16-bit mono audio, at most two seconds a time")
+        if not voicechat_mod.hear(data):
+            raise HTTPException(409, "no voice chat is running")
+
+    @app.post("/api/voicechat/context")
+    def voice_context(body: VoiceContextIn, request: Request):
+        _not_in_demo()
+        _same_origin(request)
+        return {"told": voicechat_mod.tell(_screen(body.context, _lang(read_profile())))}
+
+    @app.post("/api/voicechat/stop")
+    def voice_stop(request: Request):
+        _same_origin(request)
+        return voicechat_mod.stop() or {}
+
+    # ---------- the coach's runs: the Koç screen (src/oknos/actions.py, jobs.py) ----------
+
+    @app.get("/api/coach")
+    def coach_catalogue():
+        conn = db.open_db()
+        try:
+            data = actions_mod.catalogue(conn, app.state.catalog)
+        finally:
+            conn.close()
+        if paths.DEMO:  # the demo shows what the coach can do; nothing runs
+            data |= {"demo": True, "running": None, "jobs": [], "inbox": [], "suggest": None}
+            for row in data["actions"]:
+                row |= {"ready": False, "missing": ["demo"], "last": None}
+        return data
+
+    def _action_error(e: actions_mod.ActionError):
+        msg = str(e)
+        raise HTTPException(409 if msg == "busy" else 422, msg)
+
+    @app.post("/api/coach/{action_id}/preview")
+    def coach_preview(action_id: str, body: ActionIn, request: Request):
+        _not_in_demo()
+        _same_origin(request)
+        conn = db.open_db()
+        try:
+            facts = actions_mod.preview(actions_mod.get(action_id), body.input, conn, app.state.catalog)
+        except actions_mod.ActionError as e:
+            _action_error(e)
+        except podcast.PodcastError as e:
+            raise HTTPException(422, str(e)) from None
+        finally:
+            conn.close()
+        facts["busy"] = jobs_mod.busy()
+        return facts
+
+    @app.post("/api/coach/{action_id}/start")
+    def coach_start(action_id: str, body: ActionIn, request: Request):
+        """Start a run. Only the app's own page, after the learner's tap on the confirm sheet."""
+        _not_in_demo()
+        _same_origin(request)
+        try:
+            a = actions_mod.get(action_id)
+            if a.kind == "agent" and not actions_mod.agent_name():
+                raise actions_mod.ActionError("no agent (Claude Code or Codex) on this computer")
+            return jobs_mod.start(action_id, body.input, origin=request.headers.get("x-oknos-from") or "app")
+        except actions_mod.ActionError as e:
+            _action_error(e)
+
+    @app.get("/api/jobs")
+    def jobs_list():
+        if paths.DEMO:
+            return {"running": None, "jobs": []}
+        return {"running": jobs_mod.busy(), "jobs": jobs_mod.recent(20)}
+
+    @app.get("/api/jobs/{job_id}")
+    def job_one(job_id: str):
+        _not_in_demo()
+        try:
+            return jobs_mod.public(jobs_mod._fresh(jobs_mod.load(job_id)))
+        except KeyError:
+            raise HTTPException(404, "no such run") from None
+
+    @app.post("/api/jobs/{job_id}/stop")
+    def job_stop(job_id: str, request: Request):
+        _not_in_demo()
+        _same_origin(request)
+        try:
+            return {"stopped": jobs_mod.stop(job_id)}
+        except KeyError:
+            raise HTTPException(404, "no such run") from None
+
+    @app.post("/api/schedules/{skill}")
+    def schedule_set(skill: str, body: ScheduleIn, request: Request):
+        """Turn a scheduled run on (at a time) or off: the operating system's scheduler, after the learner's yes."""
+        _not_in_demo()
+        _same_origin(request)
+        if skill not in scheduling.SKILLS:
+            raise HTTPException(404, "only daily-prep and watch can be scheduled")
+        try:
+            if body.on:
+                # A scheduled run never uses Antigravity unless named on the command line (its weekly quota is small).
+                agent = "claude" if paths.env("AGENT_CMD") else scheduling.runs_agent(None, scheduled=True)
+                if not agent:
+                    raise HTTPException(422, "no agent (Claude Code or Codex) on this computer")
+                every = "week" if skill == "watch" else "day"
+                text = scheduling.add(skill, every, body.at or ("18:00" if skill == "watch" else "18:30"),
+                                      body.day or ("MON" if skill == "watch" else None), agent)
+            else:
+                text = scheduling.remove(skill)
+        except (ValueError, RuntimeError, OSError) as e:
+            raise HTTPException(422, f"could not change the schedule: {e}") from None
+        return {"done": text, "schedule": scheduling.describe()}
+
+    @app.get("/api/inbox")
+    def inbox_list():
+        _not_in_demo()
+        return {"files": [{"name": p.name, "bytes": p.stat().st_size, "extract": actions_mod._brief(extract_mod.cached(p))}
+                          for p in extract_mod.inbox_files()]}
+
+    @app.post("/api/inbox")
+    async def inbox_upload(request: Request, name: str = "upload"):
+        """A file the learner brings (a photo of a letter, a PDF, a handout), sent as the raw body. It stays in
+        learner/inbox/; its text is extracted on this computer in the background (`oknos extract`)."""
+        _not_in_demo()
+        _same_origin(request)
+        clean = Path(name).name.strip().replace("\\", "_")
+        stem, ext = Path(clean).stem, Path(clean).suffix.lower()
+        if ext not in extract_mod.SUPPORTED:
+            hint = extract_mod.UNSUPPORTED_HINT.get(ext, "photos, PDF, Word, Excel, PowerPoint, text or CSV files")
+            raise HTTPException(415, hint)
+        stem = "".join(c if c.isalnum() or c in "-_ ." else "_" for c in stem).strip(" .")[:60] or "upload"
+        data = await request.body()
+        if not data:
+            raise HTTPException(422, "the file is empty")
+        if len(data) > INBOX_MAX_BYTES:
+            raise HTTPException(413, "the file is too large (25 MB at most)")
+        folder = coachfiles.inbox_dir()
+        folder.mkdir(parents=True, exist_ok=True)
+        target = folder / f"{stem}{ext}"
+        n = 2
+        while target.exists():
+            target = folder / f"{stem}-{n}{ext}"
+            n += 1
+        target.write_bytes(data)
+
+        def work():
+            try:
+                extract_mod.extract(target)
+            except Exception:  # noqa: BLE001 - the agent reads the file itself then
+                log.exception("extract %s", target.name)
+        threading.Thread(target=work, daemon=True).start()
+        return {"name": target.name, "bytes": len(data)}
+
+    @app.delete("/api/inbox/{name}")
+    def inbox_remove(name: str, request: Request):
+        """The learner takes back a file they brought by mistake (only from the inbox, never from done/)."""
+        _not_in_demo()
+        _same_origin(request)
+        target = coachfiles.inbox_dir() / Path(name).name
+        if not target.is_file() or target.name.startswith("."):
+            raise HTTPException(404, "no such file")
+        target.unlink()
+        return {"removed": target.name}
+
     @app.post("/api/reload")
     def reload():
         """Reload content packs (the coach calls this after writing a pack)."""
+        _not_in_demo()
         fresh = reload_content()
         return {"packs": len(fresh.packs), "items": len(fresh.items), "problems": fresh.problems[:50]}
 
@@ -843,6 +1234,7 @@ def create_app() -> FastAPI:
     @app.post("/api/voice/sample")
     def voice_sample(body: VoiceSampleIn):
         """Make the test sentences now with one provider (sends only those two sentences to it)."""
+        _not_in_demo()
         if body.provider not in voice.providers():
             raise HTTPException(404, "unknown provider")
         try:
@@ -853,6 +1245,8 @@ def create_app() -> FastAPI:
 
     @app.post("/api/voice/order")
     def voice_order(body: VoiceOrderIn):
+        if paths.DEMO:
+            return voice.status(app.state.catalog)
         known = voice.providers()
         chosen = [p for p in dict.fromkeys(body.providers) if p in known]
         profile = read_profile()
@@ -878,6 +1272,8 @@ def create_app() -> FastAPI:
     @app.post("/api/films/welcome")
     def films_welcome_seen(body: WelcomeIn):
         """The welcome film ended or was skipped: it is not shown again."""
+        if paths.DEMO:  # the visitor's browser remembers it
+            return {films.PROFILE_KEY: None, "how": body.how}
         profile = read_profile()
         if not profile.get(films.PROFILE_KEY):
             profile = write_profile({films.PROFILE_KEY: db.today().isoformat()})

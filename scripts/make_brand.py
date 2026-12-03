@@ -401,6 +401,10 @@ def repo_numbers() -> dict:
         "commits": len(commits),
         "with_claude": sum(1 for b in commits if re.search(r"Co-Authored-By: Claude", b, re.I)),
         "since": git("log", "--reverse", "--format=%cs").splitlines()[0],
+        "episodes": len(json.loads((ROOT / "content" / "open-podcasts" / "index.json").read_text(encoding="utf-8"))
+                        ["episodes"]),
+        "version": re.search(r'^version = "([^"]+)"', (ROOT / "pyproject.toml").read_text(encoding="utf-8"),
+                             re.M).group(1),
     }
 
 
@@ -431,8 +435,9 @@ def harness(t):
     W, H = 900, 520
     b = []
     # the harnesses read one instruction file and one set of skills
-    for x, w, name, kind in ((90, 180, "Claude Code", "claude"), (300, 180, "Codex", "codex"),
-                             (510, 300, "any agent that reads AGENTS.md", "code")):
+    for x, w, name, kind in ((90, 140, "Claude Code", "claude"), (244, 110, "Codex", "codex"),
+                             (368, 230, "Antigravity (experimental)", "code"),
+                             (612, 198, "any AGENTS.md agent", "code")):
         b.append(chip(x, 62, w, 42, name, t, kind, size=15))
         b.append(f'<line x1="{num(x + w / 2)}" y1="104" x2="{num(x + w / 2)}" y2="138" stroke="{LINE[t]}" stroke-width="2"/>')
     b.append(box(90, 138, 720, 104, t))
@@ -462,17 +467,18 @@ def harness(t):
     b.append(arrow(490, 248, 490, 324, t))
     b.append(label(500, 278, "writes packs, feedback, a plan", t, 13, anchor="start", colour=MUTED[t]))
     b.append(label(500, 296, "checked by oknos validate", t, 13, anchor="start", colour=MUTED[t]))
-    b.append(box(650, 330, 210, 100, t))
-    b.append(label(668, 358, "Scheduled runs", t, 16, 600, anchor="start"))
-    b.append(label(668, 382, "daily-prep: tomorrow", t, 13, anchor="start", mono=True))
-    b.append(label(668, 401, "watch: exam dates", t, 13, anchor="start", mono=True))
-    b.append(label(668, 420, "claude -p · codex exec", t, 12, anchor="start", mono=True, colour=MUTED[t]))
+    b.append(box(640, 330, 230, 100, t))
+    b.append(label(658, 358, "Coach runs", t, 16, 600, anchor="start"))
+    b.append(label(658, 382, "a tap on the Coach screen,", t, 13, anchor="start", colour=MUTED[t]))
+    b.append(label(658, 401, "or a schedule (daily-prep)", t, 13, anchor="start", colour=MUTED[t]))
+    b.append(label(658, 420, "claude -p · codex exec · agy -p", t, 11, anchor="start", mono=True, colour=MUTED[t]))
     b.append(arrow(800, 324, 800, 248, t))
     b.append(label(810, 290, "after a yes", t, 12, anchor="start", colour=MUTED[t]))
     b.append(label(40, 478, "The coach writes files, never the database. Nothing about the learner leaves the computer.",
                    t, 14, anchor="start", colour=MUTED[t]))
-    return W, H, "".join(b), ("The harness: Claude Code, Codex or any agent reads AGENTS.md and 13 skills, reads the "
-                              "learner's report and writes files the app takes in; scheduled runs prepare tomorrow")
+    return W, H, "".join(b), ("The harness: Claude Code, Codex, Antigravity or any agent reads AGENTS.md and 13 skills, "
+                              "reads the learner's report and writes files the app takes in; a run starts from the "
+                              "Coach screen or a schedule")
 
 
 def pipelines(t, n):
@@ -489,7 +495,8 @@ def pipelines(t, n):
             ("Film ambience", "wind, cicadas, bells", (("seeded noise, sines", "code"), ("film_ambience.py", "code"),
                                                        ("ffmpeg to mp3", "code")), 3, "loops"),
             ("Podcasts", "a lesson to listen to", (("podcast skill: script", "claude"), ("oknos podcast check", "code"),
-                                                   ("cast and voiced", "voice")), None, "on your computer"))
+                                                   ("Chirp 3 HD, Gemini", "voice")), n["episodes"],
+             "shipped episodes"))
     b = []
     for r, (title, sub, steps, value, unit) in enumerate(rows):
         y = 62 + r * 62
@@ -516,7 +523,7 @@ def build_loop(t, n):
     b.append(label(100, 206, "session", t, 15, 600, anchor="start"))
     b.append(label(44, 236, "starts the sessions,", t, 12, anchor="start", colour=MUTED[t]))
     b.append(label(44, 253, "merges what they made", t, 12, anchor="start", colour=MUTED[t]))
-    names = ("the book's voice", "word pictures", "podcast lessons", "this page")
+    names = ("the book's voice", "word pictures", "the design system", f"release {n['version']}")
     for i, name in enumerate(names):
         y = 66 + i * 76
         b.append(arrow(212, 210, 262, y + 30, t))

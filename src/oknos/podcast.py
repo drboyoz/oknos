@@ -268,12 +268,120 @@ def estimate_seconds(script: Script) -> float:
     return total
 
 
-def _chain(profile: dict, keys: dict) -> list[voice.Provider]:
+def _chain(profile: dict, keys: dict, *, queue: bool = False) -> list[voice.Provider]:
     """The podcast's voices: `podcast.providers` in the profile (e.g. ["gemini", "google"]), else the
-    app's own order (the Voice screen)."""
+    app's own order (the Voice screen). With `podcast.elevenlabs_queue` on, ElevenLabs is left out of
+    every render but the queue's (`queue=True`, which uses ElevenLabs only)."""
     known = voice.podcast_providers()
+    if queue:
+        return [known["elevenlabs"]]
     chosen = (profile.get("podcast") or {}).get("providers") or voice.order(profile)
+    if queued_only(profile):
+        chosen = [p for p in chosen if p != "elevenlabs"]
     return [known[p] for p in chosen if p in known]
+
+
+# ---------- the ElevenLabs queue ----------
+# A learner whose ElevenLabs credits are few (the free plan's 10,000 a month) plans them: with
+# `podcast.elevenlabs_queue` on, a render never spends them. It makes the episode with the next
+# service, and a chapter episode goes on the queue (learner/podcasts/elevenlabs-queue.json), which
+# `oknos podcast queue run` renders in order, with ElevenLabs only, while the credits last.
+
+
+def queued_only(profile: dict) -> bool:
+    return bool((profile.get("podcast") or {}).get("elevenlabs_queue"))
+
+
+def queue_file() -> Path:
+    return podcasts_dir() / "elevenlabs-queue.json"
+
+
+def read_queue() -> list[dict]:
+    try:
+        return list(json.loads(queue_file().read_text(encoding="utf-8")).get("items") or [])
+    except FileNotFoundError:
+        return []
+
+
+def _write_queue(items: list[dict]) -> None:
+    queue_file().parent.mkdir(parents=True, exist_ok=True)
+    queue_file().write_text(json.dumps({
+        "about": "Episodes to make with ElevenLabs, in this order, by `oknos podcast queue run` while the "
+                 "month's credits last (docs/PODCASTS.md, \"The ElevenLabs queue\").",
+        "items": items}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def queue_add(pid: str, why: str = "", *, first: bool = False) -> bool:
+    """Put an episode on the queue (at the end, or first); False when it is there already."""
+    load(pid)  # it must be a script
+    items = read_queue()
+    if any(x["id"] == pid for x in items):
+        return False
+    item = {"id": pid, "added": datetime.now().date().isoformat(), "why": why}
+    items = [item] + items if first else items + [item]
+    _write_queue(items)
+    return True
+
+
+def queue_drop(pid: str) -> bool:
+    items = read_queue()
+    kept = [x for x in items if x["id"] != pid]
+    if len(kept) == len(items):
+        return False
+    _write_queue(kept)
+    return True
+
+
+def eleven_need(pid: str) -> tuple[int, int]:
+    """What making this episode with ElevenLabs would take now: (requests, credits reckoned), the
+    clips it already made being free."""
+    script = load(pid)
+    p = voice.podcast_providers()["elevenlabs"]
+    members, who_of = casting.speakers(script)
+    voices = casting.assign(members, casting.family_of(p.name))
+    todo = [req for u in _plan_for(script, who_of, p) if isinstance(u, Unit)
+            for req in _requests(u, p, voices, members, script.lang)
+            if not cast_clip(_request_key(req, p)).is_file()]
+    chars = sum(len(x["text"]) for r in todo for x in r["lines"])
+    return len(todo), round(chars * ELEVEN_CREDITS_PER_CHAR)
+
+
+def queue_status() -> dict:
+    """The queue with each episode's cost and, from the credits left, which of them fit this month."""
+    keys = voice.secrets()
+    left = voice.podcast_providers()["elevenlabs"].credits_left(keys) if keys.get("ELEVENLABS_API_KEY") else None
+    rows, room = [], left
+    for x in read_queue():
+        try:
+            requests, credits = eleven_need(x["id"])
+        except PodcastError as e:
+            rows.append({**x, "error": str(e)})
+            continue
+        fits = room is not None and credits <= room
+        if fits:
+            room -= credits
+        rows.append({**x, "requests": requests, "credits": credits, "fits": fits})
+        if not fits:
+            room = None  # in order: nothing after the first that does not fit
+    return {"credits_left": left, "items": rows}
+
+
+def queue_run(progress: Callable[[str, int, int], None] | None = None) -> dict:
+    """Render the queue in order with ElevenLabs while each episode fits the credits left; stop at the
+    first that does not (the plan keeps its order). A rendered episode leaves the queue."""
+    keys = voice.secrets()
+    p = voice.podcast_providers()["elevenlabs"]
+    done, stopped = [], None
+    for x in read_queue():
+        requests, credits = eleven_need(x["id"])
+        left = p.credits_left(keys) if requests else 0
+        if requests and (left is None or credits > left):
+            stopped = {"id": x["id"], "credits": credits, "credits_left": left}
+            break
+        meta = render(x["id"], wait=True, progress=progress, queue=True)
+        queue_drop(x["id"])
+        done.append({"id": x["id"], "credits": credits, "chars": meta.get("chars", {})})
+    return {"done": done, "stopped": stopped}
 
 
 def _cast_path(chain: list[voice.Provider], profile: dict, keys: dict) -> bool:
@@ -357,19 +465,39 @@ def _silence(seconds: float) -> bytes:
     return b"\x00\x00" * int(round(seconds * RATE))
 
 
+def _sha(data: bytes) -> str:
+    return hashlib.sha1(data).hexdigest()[:12]
+
+
 def script_hash(pid: str, folder: Path | None = None) -> str:
-    return hashlib.sha1(((folder or episode_dir(pid)) / "script.json").read_bytes()).hexdigest()[:12]
+    """The script's fingerprint, kept in episode.json. Over the text with LF line endings, so a Windows
+    checkout (git turns LF into CRLF there) and a Linux one (the demo, a fork, CI) agree."""
+    return _sha(((folder or episode_dir(pid)) / "script.json").read_bytes().replace(b"\r\n", b"\n"))
 
 
-def render(pid: str, *, wait: bool = False, progress: Callable[[str, int, int], None] | None = None) -> dict:
-    """Make the missing clips, join the episode, write episode.mp3 and episode.json. Returns episode.json."""
+def same_script(stored: str | None, pid: str, folder: Path | None = None) -> bool:
+    """True when episode.json's fingerprint names this script. Episodes rendered before 2026-11-30 hashed
+    the raw bytes of a Windows copy, so the CRLF form counts too."""
+    lf = ((folder or episode_dir(pid)) / "script.json").read_bytes().replace(b"\r\n", b"\n")
+    return stored in (_sha(lf), _sha(lf.replace(b"\n", b"\r\n")))
+
+
+def render(pid: str, *, wait: bool = False, progress: Callable[[str, int, int], None] | None = None,
+           queue: bool = False) -> dict:
+    """Make the missing clips, join the episode, write episode.mp3 and episode.json. Returns episode.json.
+    With the ElevenLabs queue on, a chapter episode that ElevenLabs would have made goes on the queue
+    (`queue=True` is the queue's own render: ElevenLabs only)."""
     script = load(pid)
     bad, _ = problems(script)
     if bad:
         raise PodcastError("the script has problems (oknos podcast check):\n  " + "\n  ".join(bad[:12]))
     exe = ffmpeg()
     profile, keys = voice.read_profile(), voice.secrets()
-    chain = _chain(profile, keys)
+    chain = _chain(profile, keys, queue=True) if queue else _chain(profile, keys)
+    if (not queue and queued_only(profile) and script.kind == "chapter"
+            and "elevenlabs" in ((profile.get("podcast") or {}).get("providers") or [])
+            and eleven_need(pid)[0]):
+        queue_add(pid, "made with the next service while ElevenLabs waits")
     if _cast_path(chain, profile, keys):
         return _render_cast(pid, script, exe, chain, profile, keys, progress)
     mixed = [s.say for s in script.segments if isinstance(s, Say) and s.lang != "el" and greek.has_greek(s.say)]
@@ -880,7 +1008,7 @@ def episode(pid: str) -> dict | None:
     except (FileNotFoundError, json.JSONDecodeError):
         return None
     try:
-        meta["stale"] = meta.get("script") != script_hash(pid, d)
+        meta["stale"] = not same_script(meta.get("script"), pid, d)
     except FileNotFoundError:
         meta["stale"] = False
     meta["shipped"] = d.parent == shipped_dir()

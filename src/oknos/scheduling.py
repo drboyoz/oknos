@@ -2,7 +2,9 @@
 
 `run` starts the learner's agent headless on one skill and always records the outcome in
 learner/coach/runs.log, so a failed or crashed run shows on the home screen instead of
-disappearing. `schedule` writes the operating system's entry that calls `run`, plus
+disappearing. `execute` is the same run for the app's Coach screen (src/oknos/jobs.py): one run at a time
+(a lock in learner/coach/), writes limited to the learner folder and content/private/, the agent's last message
+kept as the run's summary. `schedule` writes the operating system's entry that calls `run`, plus
 learner/coach/schedule.json, which the app uses to notice runs that stopped happening.
 
 The schedule is standing configuration on the learner's machine: the skills create it only
@@ -21,92 +23,702 @@ from pathlib import Path
 
 from oknos import coachfiles, db, paths
 
-SKILLS = ("daily-prep", "watch")
+SKILLS = ("daily-prep", "watch")          # the skills that can be scheduled
+# The skills that can run headless (scheduled, or tapped on the app's Coach screen: src/oknos/actions.py).
+RUNNABLE = ("daily-prep", "watch", "coach", "mark", "plan", "mock-exam", "capture", "podcast", "tutor")
+ONLINE = ("daily-prep", "watch", "coach", "plan", "podcast")   # may read the web (exam pages, headlines, ideas)
 TASK_PREFIX = "Oknos"
 RUN_TIMEOUT_S = 45 * 60
-CLAUDE_TOOLS = ("Read", "Write", "Edit", "Glob", "Grep", "WebFetch", "WebSearch",
-                "Bash(uv run oknos:*)", "Bash(uv run python scripts/:*)",
+LOCK_WAIT_S = 30 * 60
+READ_TOOLS = ("Read", "Glob", "Grep")
+RUN_COMMANDS = ("Bash(uv run oknos:*)", "Bash(uv run --no-sync oknos:*)", "Bash(uv run python scripts/:*)",
                 "Bash(uv run --group speech oknos:*)")
+NEVER = ("Read(./learner/secrets.env)", "Read(learner/secrets.env)")
+AGENTS = ("claude", "codex", "antigravity")
+EXES = {"antigravity": "agy"}          # the agent's command-line program, where it is not the agent's own name
+# Keys that would switch Antigravity from the learner's Google sign-in to the paid Gemini API: never passed on.
+PAID_KEYS = ("GEMINI_API_KEY", "GOOGLE_API_KEY")
 
 
-def prompt(skill: str) -> str:
-    return (f"Run the {skill} skill: read .agents/skills/{skill}/SKILL.md and follow it. "
-            "This is a scheduled run and nobody is watching: never ask a question, skip anything that "
-            "needs the learner's answer, and finish with a short summary of what you wrote.")
+def _lang_name(lang: str | None) -> str:
+    return "Turkish (address the learner as 'sen')" if lang == "tr" else "English"
+
+
+def prompt(skill: str, *, extra: str = "", lang: str | None = None, tapped: bool = False) -> str:
+    who = ("The learner started this run by tapping a button on the app's Coach screen and is not watching it: never "
+           "ask a question; anything that needs their answer goes into your summary as one line saying what is missing. "
+           if tapped else
+           "This is a scheduled run and nobody is watching: never ask a question, skip anything that needs the "
+           "learner's answer. ")
+    return (f"Run the {skill} skill: read .agents/skills/{skill}/SKILL.md and follow it. {who}"
+            f"Write files only inside the learner folder ({learner_pattern()[0]}) and content/private/; never change "
+            "anything else in the repository. "
+            + (extra.strip() + " " if extra.strip() else "")
+            + f"Finish with a short summary for the learner in {_lang_name(lang)}: 2 to 4 short lines of plain text, "
+            "what you did and where they find it in the app, with no file paths or commands. After it you may add up "
+            "to two lines, each exactly <<oknos {\"do\":\"open\",\"screen\":\"…\",\"arg\":null}>>, naming the app "
+            "screen where the result is (home, book, lesson, practise, words, verbs, podcast, exam, writing, "
+            "submission, progress; arg: a stage id, a submission id or an episode id, or null).")
+
+
+def learner_pattern() -> tuple[str, str]:
+    """The learner folder as Claude Code permission patterns: (for the prompt, for the rule)."""
+    learner = paths.learner_dir()
+    try:
+        rel = learner.relative_to(paths.REPO_ROOT.resolve()).as_posix()
+        return rel + "/", f"./{rel}/**"
+    except ValueError:
+        return str(learner), "//" + learner.as_posix().lstrip("/") + "/**"
+
+
+def claude_tools(online: bool) -> list[str]:
+    """What a headless run may do: read the repository, write only in the learner folder and the private
+    content (both gitignored), run the app's own commands, and read the web only when the skill needs it."""
+    _, mine = learner_pattern()
+    tools = [*READ_TOOLS, f"Write({mine})", f"Edit({mine})", "Write(./content/private/**)", "Edit(./content/private/**)",
+             *RUN_COMMANDS]
+    return tools + (["WebFetch", "WebSearch"] if online else [])
+
+
+_found: dict[str, str | None] = {}
 
 
 def find_agent(agent: str) -> str | None:
     """The agent's executable. The official installers put it in ~/.local/bin (Claude Code) or the
-    npm folder, which a scheduled task's PATH often lacks, so those are checked too."""
-    exe = shutil.which(agent)
+    npm folder, which a scheduled task's PATH often lacks, so those are checked too; the Codex desktop app
+    (Windows Store) keeps its command-line program inside the app's own folder."""
+    if agent in _found:
+        return _found[agent]
+    name = EXES.get(agent, agent)
+    exe = shutil.which(name)
+    if not exe:
+        home = Path.home()
+        names = [f"{name}.exe", f"{name}.cmd", name] if os.name == "nt" else [name]
+        folders = [home / ".local" / "bin", home / ".claude" / "local", Path(os.environ.get("APPDATA", home)) / "npm",
+                   home / ".npm-global" / "bin", Path("/usr/local/bin"), Path("/opt/homebrew/bin"),
+                   Path(os.environ.get("LOCALAPPDATA", home)) / "agy" / "bin"]  # Antigravity's installer (Windows)
+        exe = next((str(folder / name) for folder in folders for name in names if (folder / name).is_file()), None)
+    if not exe and agent == "codex" and os.name == "nt":
+        exe = _codex_store_app()
     if exe:
-        return exe
-    home = Path.home()
-    names = [f"{agent}.exe", f"{agent}.cmd", agent] if os.name == "nt" else [agent]
-    folders = [home / ".local" / "bin", home / ".claude" / "local", Path(os.environ.get("APPDATA", home)) / "npm",
-               home / ".npm-global" / "bin", Path("/usr/local/bin"), Path("/opt/homebrew/bin")]
-    for folder in folders:
-        for name in names:
-            if (folder / name).is_file():
-                return str(folder / name)
+        _found[agent] = exe  # a missing agent is looked for again next time (it may be installed meanwhile)
+    return exe
+
+
+def _codex_store_app() -> str | None:
+    try:
+        out = subprocess.run(
+            ["powershell.exe", "-NoProfile", "-NonInteractive", "-Command",
+             "(Get-AppxPackage -Name OpenAI.Codex | Select-Object -First 1).InstallLocation"],
+            capture_output=True, text=True, timeout=8, creationflags=subprocess.CREATE_NO_WINDOW)
+        place = out.stdout.strip()
+        exe_path = Path(place) / "app" / "resources" / "codex.exe"
+        if place and exe_path.is_file():
+            return str(exe_path)
+    except (OSError, subprocess.SubprocessError):
+        pass
     return None
 
 
-def agent_command(agent: str, skill: str) -> list[str] | None:
+def _profile() -> dict:
+    try:
+        data = json.loads(paths.profile_path().read_text(encoding="utf-8-sig"))
+        return data if isinstance(data, dict) else {}
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
+def runs_agent(explicit: str | None = None, profile: dict | None = None, *, scheduled: bool = False) -> str | None:
+    """The agent a run uses: the one asked for, else the learner's choice for runs (Settings → Agents,
+    `runs.agent`), else Claude Code, else Codex. Claude Code stays the default because Codex's quota is not
+    always there (the maintainer, 2026-12-02); a learner who wants the ChatGPT plan to carry the long runs
+    chooses Codex. Antigravity (experimental) runs only when chosen, and never for a scheduled run unless asked
+    for by name: its weekly quota is small (docs/DEVELOPING.md, "Antigravity")."""
+    if explicit:
+        return explicit
+    profile = _profile() if profile is None else profile
+    chosen = (profile.get("runs") or {}).get("agent")
+    if scheduled and chosen == "antigravity":
+        chosen = None
+    for agent in [chosen, "claude", "codex"]:
+        if agent in AGENTS and find_agent(agent):
+            return agent
+    return None
+
+
+def agent_command(agent: str, skill: str, text: str | None = None, *, online: bool | None = None,
+                  deny: tuple[str, ...] = (), result_file: Path | None = None) -> list[str] | None:
     """The headless command line for an agent, or None if it is not installed."""
+    text = text or prompt(skill)
     override = paths.env("AGENT_CMD")  # tests and unusual installs: a JSON list
     if override:
-        return [*json.loads(override), prompt(skill)]
+        return [*json.loads(override), text]
     exe = find_agent(agent)
     if not exe:
         return None
     if agent == "claude":
-        return [exe, "-p", prompt(skill), "--permission-mode", "acceptEdits", "--allowedTools", *CLAUDE_TOOLS]
+        online = skill in ONLINE if online is None else online
+        # No --permission-mode acceptEdits: it would allow edits anywhere in the folder. In print mode a tool
+        # that is not allowed is refused, so the Write/Edit patterns below are the limit (checked 2026-12-02).
+        return [exe, "-p", text, "--output-format", "stream-json", "--verbose",
+                "--allowedTools", *claude_tools(online), "--disallowedTools", *NEVER, *deny]
     if agent == "codex":
-        return [exe, "exec", "--full-auto", prompt(skill)]
+        online = skill in ONLINE if online is None else online
+        return [exe, "exec", *codex_flags(online), *(["-o", str(result_file)] if result_file else []), text]
+    if agent == "antigravity":
+        online = skill in ONLINE if online is None else online
+        return [exe, "-p", text, *agy_flags(online)]
+    return None
+
+
+def codex_flags(online: bool) -> list[str]:
+    """Codex's sandbox narrowed like Claude's rules: the learner folder is the working folder and the only
+    place it may write, with content/private/ added; the rest of the disk is readable. The network (and web
+    search) only for the skills that read the web. Checked on Windows on 2026-12-02: a write next to the
+    working folder is refused. (`--full-auto` is gone from Codex; it exits with "unexpected argument".)"""
+    flags = ["--sandbox", "workspace-write", "-C", str(paths.learner_dir()), "--skip-git-repo-check", "--json",
+             "-c", f"sandbox_workspace_write.network_access={'true' if online else 'false'}",
+             "-c", f'web_search="{"live" if online else "disabled"}"']
+    private = paths.REPO_ROOT / "content" / "private"
+    if private.is_dir():
+        flags += ["--add-dir", str(private)]
+    return flags
+
+
+def agy_settings(online: bool) -> dict:
+    """Antigravity's rules for a run, given with --settings (they are never saved). Its own fences do not keep a
+    headless run in its working folder: checked on 2026-12-02 (agy 1.5.17), it wrote next to the folder and in
+    the repository in auto, accept-edits and default modes, and its terminal sandbox let a command write outside.
+    Deny rules hold in every mode but name paths only (no regex, and deny outranks allow), so they list every
+    entry of the repository except the learner folder and content/private/. No commands at all: the app runs the
+    oknos steps, as for Codex. A new file outside the repository cannot be refused in advance; the app's check
+    after the run (outside_writes) catches what lands in the repository."""
+    learner = paths.learner_dir().resolve()
+    deny = [f"read_file({(learner / 'secrets.env').as_posix()})", "command(*)", "mcp(*)", "execute_url(*)"]
+    deny += [f"write_file({p.as_posix()})" for p in fenced_paths()]
+    if not online:
+        deny.append("read_url(*)")
+    return {"permissions": {"deny": deny}}
+
+
+def fenced_paths() -> list[Path]:
+    """The repository's entries a run may not write: all but the way to the learner folder and content/private/."""
+    root = paths.REPO_ROOT.resolve()
+    learner = paths.learner_dir().resolve()
+    keep = {root / "content" / "private"}
+    try:
+        learner.relative_to(root)
+        keep.add(learner)
+    except ValueError:
+        pass
+    out: list[Path] = []
+
+    def walk(folder: Path) -> None:
+        try:
+            entries = sorted(folder.iterdir())
+        except OSError:
+            return
+        for p in entries:
+            if p in keep:
+                continue
+            if any(k.is_relative_to(p) for k in keep) and p.is_dir():
+                walk(p)  # a folder on the way to an allowed one: fence its other entries
+            else:
+                out.append(p)
+
+    walk(root)
+    return out
+
+
+def agy_flags(online: bool) -> list[str]:
+    flags = ["--output-format", "stream-json", "--settings", json.dumps(agy_settings(online), ensure_ascii=False)]
+    private = paths.REPO_ROOT / "content" / "private"
+    if private.is_dir():
+        flags += ["--add-dir", str(private)]
+    return flags
+
+
+def agy_env(env: dict | None = None) -> dict:
+    """The environment for Antigravity: never a Gemini API key, so it uses the learner's own sign-in, not the paid API."""
+    env = dict(os.environ if env is None else env)
+    for key in PAID_KEYS:
+        env.pop(key, None)
+    return env
+
+
+def agy_usage(exe: str | None = None) -> dict | None:
+    """Antigravity's weekly quota now ({"left": 0.7, "reset": "…"}), read without a turn (`agy -p /usage`)."""
+    exe = exe or find_agent("antigravity")
+    if not exe:
+        return None
+    try:
+        flags = subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0
+        proc = subprocess.run([exe, "-p", "/usage", "--output-format", "json"], capture_output=True, timeout=60,
+                              env=agy_env(), cwd=str(paths.learner_dir()) if paths.learner_dir().is_dir() else None,
+                              stdin=subprocess.DEVNULL, creationflags=flags)
+        data = json.loads(proc.stdout.decode("utf-8", "replace"))
+        for group in ((data.get("command") or {}).get("data") or {}).get("groups") or []:
+            for bucket in group.get("buckets") or []:
+                if isinstance(bucket.get("remaining_fraction"), (int, float)):
+                    return {"left": round(float(bucket["remaining_fraction"]), 3), "reset": bucket.get("reset_time")}
+    except (OSError, subprocess.SubprocessError, json.JSONDecodeError, AttributeError):
+        pass
+    return None
+
+
+# ---------- the check after an Antigravity run ----------
+
+def _git_state() -> dict[str, tuple[int, int]] | None:
+    """What git sees as changed in the repository now (path -> mtime, size), or None if it cannot tell."""
+    try:
+        proc = subprocess.run(["git", "status", "--porcelain", "-z", "--untracked-files=all"], cwd=paths.REPO_ROOT,
+                              capture_output=True, timeout=60,
+                              creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
+    except (OSError, subprocess.SubprocessError):
+        return None
+    if proc.returncode != 0:
+        return None
+    state: dict[str, tuple[int, int]] = {}
+    parts = proc.stdout.decode("utf-8", "replace").split("\0")
+    i = 0
+    while i < len(parts):
+        entry = parts[i]
+        i += 1
+        if len(entry) < 4:
+            continue
+        if entry[0] in "RC":
+            i += 1  # a rename's old name follows
+        rel = entry[3:]
+        try:
+            st = (paths.REPO_ROOT / rel).stat()
+            state[rel] = (st.st_mtime_ns, st.st_size)
+        except OSError:
+            state[rel] = (0, -1)  # deleted
+    return state
+
+
+def outside_writes(before: dict | None, after: dict | None) -> list[str]:
+    """The repository's files a run changed outside the learner folder and content/private/ (both gitignored,
+    so normally git never lists them): what git lists now that it did not, or lists with another time or size."""
+    if before is None or after is None:
+        return []
+    root = paths.REPO_ROOT.resolve()
+    allowed = [root / "content" / "private", paths.learner_dir().resolve()]
+    changed = [rel for rel, stamp in after.items() if before.get(rel) != stamp] + [rel for rel in before if rel not in after]
+    return sorted({rel for rel in changed if not any((root / rel).is_relative_to(a) for a in allowed)})
+
+
+# ---------- one agent run at a time ----------
+
+def lock_file() -> Path:
+    return coachfiles.coach_dir() / ".agent-run.lock"
+
+
+def alive(pid: int | None) -> bool:
+    if not isinstance(pid, int) or pid <= 0:
+        return False
+    if os.name == "nt":  # os.kill(pid, 0) would end the process on Windows
+        import ctypes
+        k32 = ctypes.windll.kernel32
+        handle = k32.OpenProcess(0x1000, False, pid)  # PROCESS_QUERY_LIMITED_INFORMATION
+        if not handle:
+            return False
+        try:
+            code = ctypes.c_ulong()
+            return bool(k32.GetExitCodeProcess(handle, ctypes.byref(code))) and code.value == 259  # STILL_ACTIVE
+        finally:
+            k32.CloseHandle(handle)
+    try:
+        os.kill(pid, 0)
+    except ProcessLookupError:
+        return False
+    except PermissionError:
+        return True
+    return True
+
+
+def lock_holder() -> dict | None:
+    """Who runs now ({pid, skill, job, since}), or None. A lock left by a dead process does not count."""
+    try:
+        held = json.loads(lock_file().read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    return held if alive(held.get("pid")) else None
+
+
+def acquire(skill: str, job: str | None = None, wait_s: int = 0) -> bool:
+    coachfiles.coach_dir().mkdir(parents=True, exist_ok=True)
+    deadline = time.monotonic() + wait_s
+    while True:
+        if lock_holder() is None:
+            lock_file().unlink(missing_ok=True)
+            try:
+                fd = os.open(lock_file(), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            except FileExistsError:
+                fd = None
+            if fd is not None:
+                with os.fdopen(fd, "w", encoding="utf-8") as f:
+                    json.dump({"pid": os.getpid(), "skill": skill, "job": job, "since": db.now()}, f)
+                return True
+        if time.monotonic() >= deadline:
+            return False
+        time.sleep(10)
+
+
+def release() -> None:
+    try:
+        held = json.loads(lock_file().read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return
+    if held.get("pid") == os.getpid():
+        lock_file().unlink(missing_ok=True)
+
+
+# ---------- reading the log ----------
+
+def read_events(log_file: Path, offset: int = 0) -> list[dict]:
+    """The stream-json events Claude Code wrote into the log since `offset` (other lines are skipped)."""
+    out = []
+    try:
+        with log_file.open("rb") as f:
+            f.seek(offset)
+            for raw in f:
+                line = raw.decode("utf-8", "replace").strip()
+                if line.startswith("{"):
+                    try:
+                        out.append(json.loads(line))
+                    except json.JSONDecodeError:
+                        pass
+    except OSError:
+        pass
+    return out
+
+
+def last_plain_line(log_file: Path, offset: int = 0) -> str | None:
+    try:
+        with log_file.open("rb") as f:
+            f.seek(offset)
+            lines = [l.decode("utf-8", "replace").strip() for l in f]
+    except OSError:
+        return None
+    lines = [l for l in lines if l and not l.startswith("{") and not l.startswith("---")]
+    return lines[-1] if lines else None
+
+
+def activity(log_file: Path, offset: int = 0) -> str | None:
+    """What the agent is doing now, from the last tool it used ("Read: COACHING.md")."""
+    label = None
+    for ev in read_events(log_file, offset):
+        if ev.get("type") == "assistant":
+            for block in (ev.get("message") or {}).get("content") or []:
+                if block.get("type") == "tool_use":
+                    inp = block.get("input") or {}
+                    target = inp.get("file_path") or inp.get("command") or inp.get("pattern") or inp.get("url") or ""
+                    name = block.get("name") or ""
+                    if name in ("Read", "Write", "Edit") and target:
+                        target = Path(str(target)).name
+                    label = f"{name}: {str(target)[:80]}".rstrip(": ")
+        elif ev.get("type") == "item.started":  # Codex (--json)
+            label = _codex_label(ev.get("item") or {}) or label
+        elif ev.get("event") == "step_update":  # Antigravity (stream-json)
+            label = _agy_label(ev.get("step_update") or {}) or label
+    return label
+
+
+def _agy_label(step: dict) -> str | None:
+    if step.get("step_type") != "tool" or step.get("state") != "ACTIVE":
+        return None
+    name = str(step.get("tool_name") or "")
+    params = (step.get("tool_info") or {}).get("parameters") or {}
+    target = params.get("Path") or params.get("AbsolutePath") or params.get("TargetFile") or params.get("Query") or ""
+    verb = {"read_file": "Read", "view_file": "Read", "write_file": "Write", "write_to_file": "Write", "edit_file": "Edit",
+            "replace_file_content": "Edit", "multi_replace_file_content": "Edit", "search_web": "Web",
+            "list_dir": "List", "grep_search": "Search", "find_by_name": "Search"}.get(name, name)
+    if verb in ("Read", "Write", "Edit", "List") and target:
+        target = Path(str(target)).name
+    return f"{verb}: {str(target)[:80]}".rstrip(": ") or None
+
+
+def _codex_label(item: dict) -> str | None:
+    kind = item.get("type")
+    if kind == "command_execution":
+        command = " ".join(str(item.get("command") or "").split())
+        if " -Command " in command:  # Codex on Windows wraps each command in PowerShell
+            command = command.split(" -Command ", 1)[1].strip("'\" ")
+        return f"Run: {command[:80]}"
+    if kind == "file_change":
+        names = [Path(str(c.get("path") or "")).name for c in item.get("changes") or []]
+        return f"Write: {', '.join(n for n in names if n)[:80]}".rstrip(": ")
+    if kind == "web_search":
+        return f"Web: {str(item.get('query') or '')[:80]}".rstrip(": ")
+    if kind == "mcp_tool_call":
+        return f"{item.get('server') or ''} {item.get('tool') or ''}".strip() or None
+    return None
+
+
+# ---------- a run ----------
+
+def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, *, text: str | None = None,
+            online: bool | None = None, deny: tuple[str, ...] = (), job: str | None = None,
+            wait_lock: int = LOCK_WAIT_S, on_start=None) -> dict:
+    """Run one skill headless and log it (runs.log, the run's log file). Returns ok, detail, summary (the agent's
+    last message), denied (writes the permission rules refused), log (relative) and offset."""
+    agent = runs_agent(agent) or "claude"
+    log_dir = paths.log_dir() / "runs"
+    log_dir.mkdir(parents=True, exist_ok=True)
+    log_file = log_dir / f"{db.today().isoformat()}-{skill}.log"
+    rel = log_file.relative_to(paths.learner_dir()).as_posix()
+    result_file = log_dir / f".{job or skill}.last.txt"
+    codex = agent == "codex" and not paths.env("AGENT_CMD")
+    agy = agent == "antigravity" and not paths.env("AGENT_CMD")
+    text = text or prompt(skill, lang=_profile_lang())
+    cmd = agent_command(agent, skill, text, online=online, deny=deny, result_file=result_file)
+    out = {"ok": False, "detail": "", "summary": None, "denied": [], "log": rel, "offset": 0, "agent": agent}
+    if agent == "antigravity":
+        out["outside"] = []
+    if cmd is None:
+        out["detail"] = f"the agent '{agent}' was not found on this computer"
+        coachfiles.append_run(skill, False, out["detail"])
+        return out
+    if not acquire(skill, job, wait_lock):
+        held = lock_holder() or {}
+        out["detail"] = f"another run was still going ({held.get('skill', '?')})"
+        coachfiles.append_run(skill, False, out["detail"])
+        return out
+    try:
+        started = time.monotonic()
+        env = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8", OKNOS_SCHEDULED_RUN=skill)
+        if job:
+            env["OKNOS_JOB"] = job
+        result_file.unlink(missing_ok=True)
+        with log_file.open("a", encoding="utf-8") as log:
+            log.write(f"\n--- {db.now()} {skill} with {agent}{f' (job {job})' if job else ''} ---\n")
+            log.flush()
+            out["offset"] = log.tell()
+            if on_start:
+                on_start(rel, out["offset"])
+            if codex:  # its sandbox cannot start uv or Python: the app runs the oknos steps around it
+                cmd[-1] = codex_prompt(skill, cmd[-1], codex_prepare(skill, log))
+            if agy:  # no commands at all: the app runs the oknos steps around it, as for Codex
+                cmd[2] = codex_prompt(skill, cmd[2], codex_prepare(skill, log), agent="antigravity")
+                env = agy_env(env)
+                out["quota_before"] = agy_usage(cmd[0])
+                before = _git_state()
+            run_start = time.time()
+            code = (_call(cmd, env, log, timeout, cwd=paths.learner_dir()) if agent == "antigravity"
+                    else _call(cmd, env, log, timeout))
+            if agy and code == 0:
+                problems = codex_check(skill, run_start, log)
+                session = _agy_conversation(log_file, out["offset"])
+                if problems and session:
+                    log.write(f"\n--- the app's checks found problems: one more round ---\n{problems}\n")
+                    log.flush()
+                    net = skill in ONLINE if online is None else online
+                    again = [cmd[0], "-p", codex_fix_prompt(problems), "--conversation", session, *agy_flags(net)]
+                    code = _call(again, env, log, timeout, cwd=paths.learner_dir())
+                    problems = codex_check(skill, run_start, log) if code == 0 else problems
+                if problems:
+                    out["problems"] = problems
+            if agy:
+                out["outside"] = outside_writes(before, _git_state())
+                if out["outside"]:
+                    log.write("\n--- written outside the learner folder (left as it is, for you to look at) ---\n"
+                              + "\n".join(out["outside"]) + "\n")
+                out["quota_after"] = agy_usage(cmd[0])
+                _oknos(["reload"], log)
+            if codex and code == 0:
+                problems = codex_check(skill, run_start, log)
+                session = _codex_session(log_file, out["offset"])
+                if problems and session:
+                    log.write(f"\n--- the app's checks found problems: one more round ---\n{problems}\n")
+                    log.flush()
+                    # A resumed session keeps its working folder and sandbox; only the per-call settings again.
+                    net = skill in ONLINE if online is None else online
+                    again = [cmd[0], "exec", "resume", session, *codex_flags(net)[4:10], "-o", str(result_file),
+                             codex_fix_prompt(problems)]
+                    code = _call(again, env, log, timeout)
+                    problems = codex_check(skill, run_start, log) if code == 0 else problems
+                if problems:
+                    out["problems"] = problems
+                _oknos(["reload"], log)
+    finally:
+        release()
+    minutes = round((time.monotonic() - started) / 60, 1)
+    final, failure = None, None
+    for ev in read_events(log_file, out["offset"]):
+        if ev.get("type") == "turn.failed":  # Codex
+            failure = str((ev.get("error") or {}).get("message") or "the turn failed")
+        elif ev.get("type") == "error" and ev.get("message"):
+            failure = str(ev["message"])
+        elif ev.get("type") == "turn.completed" and failure and failure.startswith("Reconnecting"):
+            failure = None  # Codex retried and went on
+        if ev.get("type") == "result":
+            if ev.get("is_error") or ev.get("subtype") != "success":
+                failure = str(ev.get("result") or ev.get("subtype") or "")
+            else:
+                final = ev.get("result")
+            for d in ev.get("permission_denials") or []:
+                target = (d.get("tool_input") or {}).get("file_path") or (d.get("tool_input") or {}).get("command") or ""
+                out["denied"].append(f"{d.get('tool_name')}: {str(target)[:160]}")
+        if ev.get("event") == "result":  # Antigravity (the last one wins: a fix round comes after the first)
+            res = ev.get("result") or {}
+            if res.get("status") == "SUCCESS":
+                final, failure = res.get("response") or "", None
+            else:
+                failure = str(res.get("error") or res.get("status") or "the turn failed")
+        if ev.get("event") == "step_update":
+            step = ev.get("step_update") or {}
+            message = str(((step.get("tool_info") or {}).get("error") or {}).get("message") or "")
+            if step.get("state") == "ERROR" and "deny rule" in message:
+                target = ((step.get("tool_info") or {}).get("parameters") or {})
+                target = target.get("Path") or target.get("CommandLine") or target.get("Url") or ""
+                out["denied"].append(f"{step.get('tool_name')}: {str(target)[:160]}")
+    if final is None and result_file.is_file():  # Codex: its last message
+        final = result_file.read_text(encoding="utf-8", errors="replace").strip() or None
+        result_file.unlink(missing_ok=True)
+    if final is None and code == 0:
+        final = last_plain_line(log_file, out["offset"])
+    if failure is None and out.get("problems"):
+        failure = "the app's checks still found problems: " + out["problems"].splitlines()[0]
+    if failure is None and out.get("outside"):
+        failure = "wrote outside the learner folder: " + ", ".join(out["outside"][:5])
+    ok = code == 0 and failure is None
+    detail = f"exit={code} {minutes}min log={rel}"
+    if not ok:
+        last = failure or last_plain_line(log_file, out["offset"])  # usually says why ("Not logged in")
+        if last:
+            detail += f" last={' '.join(last.split())[:120]}"
+    coachfiles.append_run(skill, ok, detail)
+    out |= {"ok": ok, "detail": detail, "summary": final, "minutes": minutes}
+    return out
+
+
+def _call(cmd: list[str], env: dict, log, timeout: int, cwd: Path | None = None):
+    try:
+        flags = subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0
+        if cwd is not None:
+            cwd.mkdir(parents=True, exist_ok=True)
+        return subprocess.run(cmd, cwd=cwd or paths.REPO_ROOT, env=env, stdin=subprocess.DEVNULL, stdout=log,
+                              stderr=subprocess.STDOUT, timeout=timeout, creationflags=flags).returncode
+    except subprocess.TimeoutExpired:
+        return "timeout"
+    except OSError as e:
+        return f"could not start: {e}"
+
+
+# ---------- the oknos steps of a Codex run ----------
+
+def _oknos(args: list[str], log, out_file: Path | None = None) -> tuple[int, str]:
+    """Run one of the app's own commands for a Codex run; its output to out_file (or returned)."""
+    env = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8")
+    flags = subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0
+    try:
+        proc = subprocess.run([sys.executable, "-m", "oknos", *args], cwd=paths.REPO_ROOT, env=env, capture_output=True,
+                              timeout=600, creationflags=flags)
+    except (OSError, subprocess.SubprocessError) as e:
+        log.write(f"[oknos {' '.join(args)}] could not run: {e}\n")
+        return 1, ""
+    text = proc.stdout.decode("utf-8", "replace")
+    if out_file is not None:
+        out_file.write_text(text, encoding="utf-8")
+    log.write(f"[oknos {' '.join(args)}] exit={proc.returncode}{f' -> {out_file.name}' if out_file else ''}\n")
+    log.flush()
+    return proc.returncode, text + proc.stderr.decode("utf-8", "replace")
+
+
+def run_dir() -> Path:
+    return coachfiles.coach_dir() / "run"
+
+
+def codex_prepare(skill: str, log) -> list[str]:
+    """Before a Codex run: what the skill would ask `uv run oknos` for, written into the learner folder."""
+    folder = run_dir()
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob("*"):
+        old.unlink(missing_ok=True)
+    made = []
+    if skill != "watch":
+        _oknos(["report"], log, folder / "report.json")
+        made.append(f"`uv run oknos report` -> {(folder / 'report.json').as_posix()}")
+        if skill in ("coach", "tutor", "daily-prep"):
+            _oknos(["report", "--words"], log, folder / "report-words.json")
+            made.append(f"`uv run oknos report --words` -> {(folder / 'report-words.json').as_posix()}")
+    if skill == "capture":
+        _oknos(["extract"], log, folder / "extract.txt")
+        made.append(f"`uv run oknos extract` -> {(folder / 'extract.txt').as_posix()}")
+    if skill == "daily-prep" and (_profile().get("podcast") or {}).get("personal"):
+        _oknos(["podcast", "material", "daily"], log, folder / "podcast-material.json")
+        made.append(f"`uv run oknos podcast material daily` -> {(folder / 'podcast-material.json').as_posix()}")
+    return made
+
+
+def codex_prompt(skill: str, text: str, made: list[str], agent: str = "codex") -> str:
+    repo = paths.REPO_ROOT.as_posix()
+    ready = "\n".join(f"- {m}" for m in made) or "- (nothing needed)"
+    no_run = ("Your sandbox cannot start uv or Python, so never run `uv run …` or `python …`: the app does those steps. "
+              if agent == "codex" else
+              "You may not run any command in this run (no shell, no `uv run …`, no `python …`): the app does those "
+              "steps. Never create or change a file outside the learner folder and content/private/, not even a "
+              "scratch file: the app checks the repository afterwards and fails the run if you did. ")
+    name = "Codex" if agent == "codex" else "Antigravity"
+    return (f"{text}\n\nHOW THIS RUN WORKS ({name}). The repository is {repo}: every path in the skill and above is "
+            f"relative to it (this skill's file: {repo}/.agents/skills/{skill}/SKILL.md). Your working folder is the "
+            f"learner folder, {paths.learner_dir().as_posix()}, the only place you can write, besides content/private/. "
+            + no_run +
+            f"It has already run these for you; read the files:\n{ready}\n"
+            "Where the skill says to run `oknos validate` or `oknos reload`, skip it: the app validates and reloads "
+            "when you finish, and sends you any problems it finds. It also runs `oknos podcast check` on a script you "
+            "write. Steps that need other oknos commands (voice build, podcast render, transcribe, schedule, health) "
+            "are skipped; say so in the summary only if it matters to the learner. "
+            "Never read learner/secrets.env.")
+
+
+def codex_fix_prompt(problems: str) -> str:
+    return ("The app checked what you wrote and found these problems. Fix them in the files (same rules as before), "
+            "then finish again with the short summary for the learner.\n\n" + problems[:6000])
+
+
+def codex_check(skill: str, since: float, log) -> str:
+    """After a Codex run: the checks the skill would have run itself. Returns the problems, or ""."""
+    problems = []
+    code, text = _oknos(["validate", str(paths.learner_dir())], log)
+    if code != 0:
+        problems.append("`oknos validate` of the learner folder:\n" + text.strip()[-3000:])
+    if skill == "podcast":
+        root = paths.learner_dir() / "podcasts"
+        fresh = [p for p in root.glob("*/script.json") if p.stat().st_mtime >= since] if root.is_dir() else []
+        for script in fresh:
+            code, text = _oknos(["podcast", "check", script.parent.name], log)
+            if code != 0:
+                problems.append(f"`oknos podcast check {script.parent.name}`:\n" + text.strip()[-3000:])
+    return "\n\n".join(problems)
+
+
+def _agy_conversation(log_file: Path, offset: int) -> str | None:
+    for ev in read_events(log_file, offset):
+        if ev.get("event") == "init" and ev.get("conversation_id"):
+            return str(ev["conversation_id"])
+    return None
+
+
+def _codex_session(log_file: Path, offset: int) -> str | None:
+    for ev in read_events(log_file, offset):
+        if ev.get("type") == "thread.started" and ev.get("thread_id"):
+            return str(ev["thread_id"])
     return None
 
 
 def run(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S) -> tuple[bool, str]:
-    """Run one skill headless. Always appends a line to runs.log. Returns (ok, detail)."""
-    sched = coachfiles.schedule()
-    agent = agent or (sched.agent if sched else "claude")
-    log_dir = paths.log_dir() / "runs"
-    log_dir.mkdir(parents=True, exist_ok=True)
-    log_file = log_dir / f"{db.today().isoformat()}-{skill}.log"
-    cmd = agent_command(agent, skill)
-    if cmd is None:
-        detail = f"the agent '{agent}' was not found on this computer"
-        coachfiles.append_run(skill, False, detail)
-        return False, detail
-    started = time.monotonic()
-    env = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8", OKNOS_SCHEDULED_RUN=skill)
-    with log_file.open("a", encoding="utf-8") as log:
-        log.write(f"\n--- {db.now()} {skill} with {agent} ---\n")
-        log.flush()
-        try:
-            flags = subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0
-            proc = subprocess.run(cmd, cwd=paths.REPO_ROOT, env=env, stdin=subprocess.DEVNULL, stdout=log,
-                                  stderr=subprocess.STDOUT, timeout=timeout, creationflags=flags)
-            code = proc.returncode
-        except subprocess.TimeoutExpired:
-            code = "timeout"
-        except OSError as e:
-            code = f"could not start: {e}"
-    minutes = round((time.monotonic() - started) / 60, 1)
-    rel = log_file.relative_to(paths.learner_dir()).as_posix()
-    ok = code == 0
-    detail = f"exit={code} {minutes}min log={rel}"
-    if not ok:
-        # The agent's last words usually say why ("Not logged in · Please run /login").
-        try:
-            tail = [l.strip() for l in log_file.read_text(encoding="utf-8", errors="replace").splitlines() if l.strip()]
-            if tail and not tail[-1].startswith("---"):
-                detail += f" last={tail[-1][:120]}"
-        except OSError:
-            pass
-    coachfiles.append_run(skill, ok, detail)
-    return ok, detail
+    """A scheduled run (`oknos run <skill>`): waits for a run that is still going, then runs. Returns (ok, detail)."""
+    res = execute(skill, agent, timeout, text=prompt(skill, lang=_profile_lang()))
+    return res["ok"], res["detail"]
+
+
+def _profile_lang() -> str | None:
+    try:
+        return json.loads(paths.profile_path().read_text(encoding="utf-8")).get("ui_lang")
+    except (OSError, json.JSONDecodeError, AttributeError):
+        return None
 
 
 # ---------- the operating system's scheduler ----------

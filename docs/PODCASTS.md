@@ -152,6 +152,16 @@ Turkish and English clips are kept in `learner/voice/<lang>/` beside the Greek o
 
 **Cost.** About 400 spoken characters a minute; a chapter episode of 12–15 minutes is about 5,000–8,000 new characters (most Greek lines already have a clip). Azure's free tier is 500,000 a month, Google's 1,000,000. The 26 book chapters together fit in one month of Azure's free tier, next to the daily voice builds.
 
+## The ElevenLabs queue (2026-11-30)
+
+When ElevenLabs credits are few (its free plan's 10,000 a month), the maintainer plans them instead of letting renders take them as they come: a personal episode a day (about 3,400 credits each) would use up a month's free credits in three days.
+
+- **On:** `"elevenlabs_queue": true` under `podcast` in `profile.json`. Every render then leaves ElevenLabs out of `podcast.providers` and makes the episode with the next service (Gemini, then Chirp). A chapter episode that ElevenLabs would have made goes on the queue by itself; a personal one never does (its day passes).
+- **The queue:** `learner/podcasts/elevenlabs-queue.json`, episodes in the order they are to be made, each with why. `oknos podcast queue` lists them with the requests and credits each still needs (the clips ElevenLabs already made are free, so an episode whose script changed by one line costs one request), the credits left this month, and which fit; `queue add <id>`, `queue first <id>` and `queue drop <id>` change it.
+- **Making it:** `oknos podcast queue run` renders the episodes in order with ElevenLabs only, while each fits the credits left (reckoned at 0.6 a character, as above), and stops at the first that does not: the order is the plan. A made episode leaves the queue. It is run by hand (or when the learner asks), never by `daily-prep`.
+- **The free plan:** ElevenLabs says library voices (the cast's) need a paid plan for the API. If the free plan refuses them, the first request of `queue run` stops it, nothing is mixed, and the episode stays on the queue.
+- **The plan of 2026-11-30** (lesson 3 current): first the nine ElevenLabs episodes whose scripts changed after their render (the intro and lessons 1, 5, 7, 10, 13, 17, 19, 24: one to three requests each, about 2,800 credits together), then the whole episodes made with another service, the nearest lesson ahead first (18, 21, 23, the B1 bridge, then 2), about 5,300 credits each. So the first month makes the nine and lesson 18 (about 8,200), and each later month one more.
+
 ## The page
 
 `?podcast` lists the episodes, newest first; `?podcast=<id>` plays one: the parts to jump to, the speed (0.8×, 1×, 1.25×), the position kept on that device, the title on the phone's lock screen, a download link and the script as text. The Book screen and a chapter's reader show "Listen" when the chapter has an episode. The server serves the learner's own `learner/podcasts/<id>/episode.mp3`, else the shipped `content/open-podcasts/<id>/episode.mp3` (`/podcasts/<id>.mp3`, with range requests so the phone can seek).

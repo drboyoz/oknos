@@ -131,7 +131,7 @@ The full schema is in `schemas/item.schema.json`, and every type has a worked ex
 - `topics` (free tags; use the profile's interests);
 - `exam_task` (see below);
 - `rubric` (`{el, en, tr}`, in the exam's own Greek wording);
-- `ask` (`{en, tr}`): the question or situation in the learner's language, always shown. Use it only when the task really is "what do you say here?" or a question about a word. Otherwise **the Greek must carry the question**: a true/false statement is a claim in Greek, not a sign whose claim is only in the translation, and a bare «Αντιστοιχίζω.» gets an `ask` when the pairing is not obvious (`validate` notes both);
+- `ask` (`{en, tr}`): the question or situation in the learner's language, always shown. Use it only when the task really is "what do you say here?" or a question about a word. Otherwise **the Greek must carry the question**: a true/false statement is a claim in Greek, not a sign whose claim is only in the translation, and a bare «Αντιστοιχίζω.» gets an `ask` when the pairing is not obvious (`validate` notes both). An `ask` may also carry `el`: the same question in simple Greek at the learner's level (words they have met, or a chapter's), shown first with every word tappable and the `tr`/`en` behind "Translate", so the question itself is reading practice (the maintainer's wish, 2026-12-02). Give it when the Greek is within reach; leave it out when it would need words above their level;
 - `stimulus` (`text`, or `tts` for listening);
 - `explain` (`{en, tr}`, one or two sentences);
 - `status`.
@@ -234,14 +234,14 @@ To let them try items right now, give them `<app_url>?practice=<pack>/<id>,<pack
 
 ## 6. Flagged items
 
-Every item in `open_flags` is something the learner said is `wrong`, `confusing` or has bad `audio`. The app keeps items flagged `wrong` or `confusing` out of sessions until you rule on them. For each one:
+Every item in `open_flags` is something the learner said is `wrong`, `confusing`, has bad `audio`, or `other` (a problem the preset reasons do not name). The ⚑ form lets them pick a reason, write in their own words (`note`), or both; read the note first, since it often says exactly what is wrong. A report can also come from the chat beside the app, which fills the form in, but only the learner's Send makes one. The app keeps items flagged `wrong` or `confusing` out of sessions until you rule on them. For each one:
 
 1. Read the item critically, as if it were someone else's work.
 2. Decide on one of these:
    - **`fixed`**: it was wrong or unclear and you corrected it, in place in its file, keeping the same `id`.
      - You may edit coach packs (`learner/generated/`) and private packs (`content/private/`).
      - For an open pack, do not edit it. Write the problem into your notes for the maintainer, and use `retired` or `kept`.
-   - **`retired`**: it is not worth fixing. Set `"status": "needs_review"` on it, if it is not in an open pack.
+   - **`retired`**: it is not worth fixing. Set `"status": "needs_review"` on it, if it is not in an open pack. A correct word a learner does not need as a card gets `"status": "retired"` instead, with the reason in `source.retired`: it is never served, but tapped in a text it still explains itself.
    - **`kept`**: it is correct. Tell the learner briefly why, because they probably misunderstood something worth knowing.
 3. Add your ruling to `coach/resolved-flags.json` (section 7.4).
 4. At the check-in, tell the learner in one line per flag what you found.
@@ -323,7 +323,7 @@ The app reads it, and it changes `ui_lang` and `minutes` itself when the learner
 | `interests` | A list of short strings: their life, work, places, hobbies |
 | `work` | One line |
 | `course` | `{"status": "looking", "condition": "after 17:00"}` or similar |
-| `edge_tts_ok`, `whisper_ok` | The learner's yes to the online voice and to the speech-model download. Only set these after they said yes in chat. |
+| `edge_tts_ok`, `whisper_ok` | The learner's yes to the online voice and to the speech-model download. Only set these after they said yes in chat. `whisper_ok` is about the download only: a model already on this computer is used without it. |
 | `welcome_film_seen` | Set by the app: the date the first-launch welcome film ended or was skipped. Leave it alone. |
 | `star_asked` | The date you asked, once, for a GitHub star (§7.9), whatever they answered. Never remove it. |
 
@@ -335,6 +335,8 @@ Written by `tutor`. The skill describes it.
 
 `coach/runs.log` and `coach/schedule.json` are written by `oknos run` and `oknos schedule`. Do not edit them. The report shows them under `coach`.
 
+The learner can also start a run from the app's Coach screen (`?coach`): a check-in, marking, tomorrow's prep, capture, a plan, a mock, exam dates, a podcast script, saving a chat. Each is a headless run of the same skill, one at a time, recorded in `coach/jobs/<id>.json` (scheduled runs too). Such a run has no person to answer questions: work from the files, use the defaults the action's instructions give, and end with a 2–4 line summary in the learner's language, which the screen shows. It may write only in the learner folder and `content/private/` (with Claude Code a write elsewhere is refused). The chat beside the app never runs anything; it may offer a run as a `run` action line, which the learner starts with a tap.
+
 ### 7.9 The one star ask
 
 Oknos is free and collects nothing about the learner, so nobody can tell whether it helps anyone. A GitHub star is one of the few signs. You may ask for one **once in the learner's whole life with Oknos**, and only after it has really helped them.
@@ -345,13 +347,14 @@ Oknos is free and collects nothing about the learner, so nobody can tell whether
 
 ## 8. Tools you can use
 
+- `uv run oknos extract [<file>…] [--json] [--print] [--force]`: the text of the inbox files (or the files named), read on this computer: PDF, Word, Excel, PowerPoint, CSV, HTML, and photos through Tesseract OCR when installed. Cached by content in `learner/extract/`. Use it before reading a file yourself; look yourself only where it says `LOOK YOURSELF` (`capture` skill, step 1).
 - `uv run oknos raw <pack> --unit lesson-05`: the raw imported exercises of one lesson (for `rebuild-imported`).
 - `uv run python scripts/make_audio.py --engine <edge|windows> --pack <id>`: pre-generates listening audio for `stimulus.tts` passages of 8 words or more.
   - The app plays the file instead of the browser voice, which also makes listening work on a phone.
   - `edge` (natural, online) is allowed only when `profile.edge_tts_ok` is true, and only for packs outside `learner/`. Coach packs live under `learner/` and may hold captured material, so the script refuses edge for them.
   - For coach packs, use `--engine windows` (the offline Windows voice) on Windows. Elsewhere, skip it: the browser voice reads the `tts` text.
 - `uv run --group speech oknos transcribe`: transcribes speaking recordings locally.
-  - The `small` model is about 0.5 GB. Download it only after the learner's yes (`whisper_ok`). Then add `--download` once.
+  - The `small` model is about 0.5 GB. If it is already downloaded (in `.cache/oknos/whisper/`), use it without asking. Download it only after the learner's yes (`whisper_ok`), then add `--download` once.
 - **Wiktionary data** (CC BY-SA), if it was downloaded during import: `.cache/oknos/kaikki-el-index.json` has noun genders and verb conjugations. Use it to check a form you are unsure of.
 
 ## 9. Personal data

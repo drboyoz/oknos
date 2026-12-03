@@ -13,7 +13,9 @@ Real life matters more than class to this learner. A notice on their building, a
 
 - **A file**:
   - in `<learner_dir>/inbox/` (the report lists them under `inbox`), or attached in chat (a photo, PDF or text);
-  - read it yourself: images and PDFs with your own file-reading or vision tools;
+  - **extract first, look second.** Run `uv run oknos extract` (every inbox file; or `uv run oknos extract <file>`). It reads the text on this computer, at no token cost: PDF text layers, Word, Excel and PowerPoint files (tables kept as tables), CSV, and photos through local OCR (Greek, English, Turkish) when Tesseract is installed. It caches by content, so a second call is free. Read the text files it names (`learner/extract/<sha>.md`);
+  - look at the file yourself (your own file-reading or vision tools) **only** where the output says `LOOK YOURSELF`: a picture with no or low-confidence OCR, a scanned PDF page, or a layout that matters (a timetable, a bill, a form: OCR keeps the reading order, not the columns). Also where the text is clearly wrong: OCR sometimes reads a Greek capital as its Latin look-alike (Το as To). A file the app could not read at all says why (an iPhone HEIC photo, an old .doc);
+  - the app's Coach screen (`?coach`) lets the learner drop files into the inbox, and its "Bring something from life" run starts this skill with an extraction already made;
   - if a photo is unreadable, say so and ask for a sharper one. Do not guess at text you cannot see.
 - **A class**: "today we covered…". Ask at most one question if it is too vague to build on ("which verbs?"), or work from their course notes in `coach/notes.md` and `units.json`.
 - **A real-life question**: "how do I tell my landlord the heating is broken?". Answer it first: give them the sentence they need, in Greek with a translation. Then capture it.

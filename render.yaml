@@ -1,0 +1,13 @@
+# The public demo on Render's free plan (docs/DEVELOPING.md "The public demo"): Render builds
+# deploy/demo/Dockerfile from this repository and rebuilds it on every push to main.
+services:
+  - type: web
+    name: oknos-demo
+    runtime: docker
+    plan: free
+    region: frankfurt
+    branch: main
+    dockerfilePath: ./deploy/demo/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeploy: true

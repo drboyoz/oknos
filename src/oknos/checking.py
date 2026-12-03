@@ -144,7 +144,11 @@ def check(item: Item, card: dict[str, Any], response: dict[str, Any]) -> Result:
             typed = check_typed(answers[gap], item.answer[gap], article_optional=False)
             parts.append(typed.ok)
             note = note or typed.accent_note
-        return _per_part(parts, {g: f[0] for g, f in item.answer.items()}, note)
+        # The answer shown is the accepted form the card offered, when it had options: πηγαίνει, not the
+        # short πάει that was not among them (flags 16-18 of 2026-11-30 and 12-02: no option turned green).
+        offered = card.get("options") or {}
+        shown = {g: next((x for x in f if x in (offered.get(g) or [])), f[0]) for g, f in item.answer.items()}
+        return _per_part(parts, shown, note)
 
     if isinstance(item, McqItem):
         choice = _index(response.get("choice"), len(item.options), "an mcq answer 'choice'")

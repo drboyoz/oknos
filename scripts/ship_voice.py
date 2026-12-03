@@ -141,6 +141,8 @@ def main() -> int:
     ap.add_argument("--prune", action="store_true", help="delete clips no open text uses any more")
     ap.add_argument("--recheck", action="store_true", help="find silent clips among those made and make them again")
     ap.add_argument("--limit", type=int, default=None, help="make at most this many clips")
+    ap.add_argument("--redo-sentences", action="store_true",
+                    help="make again every clip of two or more sentences (read one by one, with a pause, since 2026-11-30)")
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
 
@@ -155,6 +157,10 @@ def main() -> int:
         quiet = [k for k, c in clips.items() if silent(voice.file_for(c["t"], c["r"], out).read_bytes())]
         print(f"{len(quiet):,} of {len(clips):,} clips are silent; they are made again")
         clips = {k: v for k, v in clips.items() if k not in quiet}
+    if args.redo_sentences:
+        again = [k for k, c in clips.items() if len(voice.sentences(c["t"])) > 1]
+        print(f"{len(again):,} clips of two or more sentences are made again")
+        clips = {k: v for k, v in clips.items() if k not in again}
     # A clip by the other service is made again, so the shipped set speaks with one voice.
     todo = [(k, t, r) for k, (t, r) in wanted.items()
             if (k not in clips or clips[k].get("p", "google") != args.provider) and k not in browser]

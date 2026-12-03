@@ -25,7 +25,7 @@
    "blocks": [
     {
      "type": "prose",
-     "tr": "Bir partide iki arkadaşını tanıştırıyorsun. Türkçede ne dersin? \"Nikos, bu Mehmet. Mehmet mühendis.\" Dikkat et: Türkçede *mühendis* kelimesi hiçbir ek almadan da \"o mühendis\" diyebilirsin. Yunancada ise her zaman bir fiil gerekir: *είναι*. Şimdi bunun nasıl yapıldığına bakalım.",
+     "tr": "Bir partide iki arkadaşını tanıştırıyorsun. Türkçede ne dersin? \"Nikos, bu Mehmet. Mehmet mühendis.\" Dikkat et: Türkçede *mühendis* kelimesine hiçbir ek getirmeden de \"o mühendis\" diyebilirsin. Yunancada ise her zaman bir fiil gerekir: *είναι*. Şimdi bunun nasıl yapıldığına bakalım.",
      "en": "At a party you introduce two friends. In English: \"Nikos, this is Mehmet. Mehmet is an engineer.\" Greek, like English, always needs the verb here: *είναι* (is). Let's see how it works."
     }
    ]
@@ -452,7 +452,7 @@
     {
      "type": "tip",
      "kind": "tr_bridge",
-     "tr": "Türkçe gibi Yunanca da zamiri atar: *Mühendisim* = *Είμαι μηχανικός*. İngilizce konuşanlar burada zorlanır, sen zorlanmazsın. *Εγώ*'yu yalnızca vurgu istediğinde ekle.",
+     "tr": "Türkçe gibi Yunanca da zamiri çoğu zaman söylemez: *Mühendisim* = *Είμαι μηχανικός*. İngilizce konuşanlar burada zorlanır, sen zorlanmazsın. *Εγώ*'yu yalnızca vurgu istediğinde ekle.",
      "en": "Greek drops the pronoun, like Turkish and unlike English: *Είμαι μηχανικός* is a complete sentence. Add *Εγώ* only when you want to stress \"I\"."
     },
     {

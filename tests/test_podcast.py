@@ -593,6 +593,23 @@ def test_a_shipped_episode_plays_until_the_learner_renders_their_own(client, lea
     assert [e["id"] for e in client.get("/api/podcasts").json()["episodes"]] == ["open.first-words.tr"]
 
 
+def test_line_endings_do_not_make_an_episode_stale(learner, tmp_path):
+    # git turns a script's LF into CRLF in a Windows checkout and back on Linux (the demo, a fork, CI):
+    # the same script, so the same episode, not "the script changed since".
+    folder = tmp_path / "ep"
+    folder.mkdir()
+    text = json.dumps(script(), ensure_ascii=False, indent=1).encode("utf-8")
+    crlf = text.replace(b"\n", b"\r\n")
+    (folder / "script.json").write_bytes(crlf)
+    lf_hash = podcast.script_hash("x", folder)
+    old_hash = podcast._sha(crlf)  # how episodes before 2026-11-30 were fingerprinted on Windows
+    (folder / "script.json").write_bytes(text)
+    assert podcast.script_hash("x", folder) == lf_hash
+    assert podcast.same_script(lf_hash, "x", folder) and podcast.same_script(old_hash, "x", folder)
+    (folder / "script.json").write_bytes(text.replace(b'"tr"', b'"en"', 1))  # a real change
+    assert not podcast.same_script(lf_hash, "x", folder) and not podcast.same_script(old_hash, "x", folder)
+
+
 def test_the_podcast_has_its_own_list_and_only_google_may_be_published(learner):
     # Since 2026-11-26 Gemini and ElevenLabs make the app's clips too, when the learner lists them.
     assert {"gemini", "elevenlabs"} <= set(voice.providers())
@@ -802,3 +819,50 @@ def test_an_app_clip_from_gemini_is_an_mp3_and_elevenlabs_sends_one(learner, mon
     chain = [voice.providers()["elevenlabs"]]
     assert voice.make("Καληνύχτα", "m", chain=chain, keys={"ELEVENLABS_API_KEY": "k"}, profile={}) == "elevenlabs"
     assert "output_format=mp3" in sent[0]
+
+
+# ---------- the ElevenLabs queue (asked by the maintainer on 2026-11-30) ----------
+
+@pytest.mark.skipif(not HAS_FFMPEG, reason="ffmpeg joins the clips")
+def test_with_the_queue_on_renders_leave_elevenlabs_out_and_the_queue_spends_it_in_order(learner, monkeypatch, capsys):
+    eleven, actor = Eleven(left=0), Actor()
+    monkeypatch.setattr(voice, "podcast_providers", lambda: {"elevenlabs": eleven, "gemini": actor})
+    monkeypatch.setattr(voice, "secrets", lambda: {"ELEVENLABS_API_KEY": "k"})
+    learner.mkdir(parents=True, exist_ok=True)
+    (learner / "profile.json").write_text(json.dumps(
+        {"podcast": {"providers": ["elevenlabs", "gemini"], "elevenlabs_queue": True}}), encoding="utf-8")
+    write(learner, cast_script())
+    pid = "open.first-words.tr"
+
+    # A render makes the episode with the next service and puts the chapter episode on the queue.
+    meta = podcast.render(pid)
+    assert eleven.calls == [] and set(meta["made"]) == {"gemini"}
+    assert [x["id"] for x in podcast.read_queue()] == [pid]
+    requests, credits = podcast.eleven_need(pid)
+    assert requests == 3 and credits > 0
+    # A personal episode is made the same way but never queued.
+    write(learner, personal())
+    podcast.render(personal()["id"])
+    assert [x["id"] for x in podcast.read_queue()] == [pid]
+
+    # Too few credits: the queue waits, and nothing is spent.
+    eleven.left = credits - 1
+    assert podcast.queue_status()["items"][0]["fits"] is False
+    assert podcast.queue_run()["stopped"]["id"] == pid and eleven.calls == []
+
+    # Enough: the queue's render uses ElevenLabs only, and the episode leaves the queue.
+    eleven.left = credits
+    assert podcast.queue_status()["items"][0]["fits"] is True
+    done = podcast.queue_run()
+    assert [x["id"] for x in done["done"]] == [pid] and done["stopped"] is None
+    assert [c[0] for c in eleven.calls] == ["two", "two", "one"] and podcast.read_queue() == []
+    assert podcast.eleven_need(pid) == (0, 0)
+
+    # By hand, from the command line.
+    from oknos.cli import main
+
+    assert main(["podcast", "queue", "first", pid]) == 0 and podcast.read_queue()[0]["id"] == pid
+    assert main(["podcast", "queue"]) == 0
+    out = capsys.readouterr().out
+    assert "The queue is on" in out and pid in out and "0 requests" in out
+    assert main(["podcast", "queue", "drop", pid]) == 0 and podcast.read_queue() == []

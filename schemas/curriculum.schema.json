@@ -286,6 +286,14 @@
       "default": {},
       "title": "Follows",
       "type": "object"
+    },
+    "formerly": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Formerly",
+      "type": "array"
     }
   },
   "required": [

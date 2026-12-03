@@ -20,6 +20,8 @@ uv run oknos words <pack> --write  # map inflected forms to their word in the pa
 uv run oknos raw <pack> --unit lesson-05    # raw imported exercises, for rebuilding
 uv run --group speech oknos transcribe      # local transcription of speaking recordings
 uv run oknos schedule list|add|remove       # scheduled coach runs (asks the learner first)
+uv run oknos extract [<file>] [--json]      # text of the inbox files, read locally (PDF, Office, CSV, OCR of photos)
+uv run oknos job <id>              # one run started from the Coach screen (the server starts it; not by hand)
 uv run oknos guard                 # check that git tracks nothing private
 uv run python scripts/simulate.py  # simulated weeks of use: scheduler, home and readiness numbers
 OKNOS_MOCK_SPEED=30 uv run oknos start --foreground   # mock-exam time runs 30x faster
@@ -36,6 +38,12 @@ CI runs the guard, the tests and `validate content/open` on Ubuntu and Windows f
   - The coach's side: `report.py` (what the coach reads), `coachfiles.py` (the files it writes), `lint.py` (Greek and exam-tag checks), `scheduling.py` and `transcribe.py`.
   - Exam mode: `exams.py` (blueprints and pass rules), `readiness.py`, `mock.py` and `plan.py`.
   - Progression and the book: `curriculum.py` and `chapters.py`, with the open course in `curricula/`.
+  - The Progress screen (`?progress`): `progress.py` reads the record for `GET /api/progress` (and the home's strip, `progress.strip`); its charts are drawn in `web/app.js` (`renderProgress`, the `pg*` functions) as inline SVG, styled in the last section of `web/style.css`.
+  - The Settings screen: `settings.py` (the profile keys the app may change, each checked; read-only facts such as which keys are present). The shell around every screen (sidebar, phone tab bar, the More sheet) is `appBar`/`mountShell` in `web/app.js`: a screen that calls `appBar()` gets it, a study session or a mock exam does not.
+  - The chat beside the app: `chat.py` (which agent, the screen described from the catalog, one streamed turn with `claude -p`, `codex exec` or `agy -p`, the reply's `<<oknos {...}>>` actions, conversations in `learner/chats/`) and `web/chat.js` (the panel, loaded by `app.js`, which gives it `chatContext` and the report form). `OKNOS_CHAT_CMD` (a JSON list) stands in for the agent in the tests.
+  - The voice chat: `voicechat.py` runs one `codex app-server` per session (JSON-RPC over stdio: `initialize`, `thread/start` read-only, `thread/realtime/start` with the websocket transport), passes the microphone on (`POST /api/voicechat/audio`, 24 kHz PCM16 → `thread/realtime/appendAudio`), streams the tutor's audio and transcript to the panel (`GET /api/voicechat/events`, NDJSON), saves the transcript as a chat thread, and reads Codex's usage meter before and after. `web/chat.js` taps the microphone with an AudioWorklet and plays the PCM back. `OKNOS_VOICE_CMD` (a JSON list) stands in for `codex app-server` in the tests (`tests/test_voicechat.py`, a fake that behaves as Codex 0.171 did: v2 voices, a refusal sent as an error message, a developer message ending the session).
+  - The Coach screen (`?coach`): `actions.py` is the list of what the coach can do (each action: its skill, cost, time, input, the screen its result is on, extra instructions for a headless run), with the catalogue, the confirm sheet's facts and the home's one suggestion. `jobs.py` runs one: the server writes `learner/coach/jobs/<id>.json` and starts `python -m oknos job <id>` as its own process, which runs the skill through `scheduling.execute` (the headless command, one run at a time through `coach/.agent-run.lock`, the stream-json log read for the activity line and the summary). With Claude Code a run gets `--allowedTools` with `Write`/`Edit` only under the learner folder and `content/private/`, and no `acceptEdits`, so a write elsewhere is refused. Codex runs `exec --json --sandbox workspace-write -C learner/` (`scheduling.codex_flags`); its sandbox cannot start the app's Python, so `scheduling.execute` does the `oknos` steps around it (`codex_prepare` writes `coach/run/` first; `codex_check` validates after, one `exec resume` round of fixes, then `reload`). Antigravity (experimental) runs `agy -p <prompt> --output-format stream-json --settings <deny rules>` in the learner folder (`scheduling.agy_settings`, `agy_flags`): no commands, `write_file` denied on every repository entry but the learner folder and `content/private/` (`fenced_paths`), the keys file unreadable; the same `codex_prepare`/`codex_check` wrap with a `--conversation` round of fixes; `_git_state` before and after and `outside_writes` fail the run on any change elsewhere in the repository; `agy_usage` reads the weekly quota (`agy -p /usage --output-format json`, no turn) before and after; `agy_env` drops `GEMINI_API_KEY`/`GOOGLE_API_KEY` so it never uses the paid API. Which agent: `scheduling.runs_agent` (`runs.agent`, else Claude Code, else Codex; `scheduled=True` skips a chosen Antigravity). `OKNOS_AGENT_CMD` (a JSON list) stands in for the agent in the tests (`tests/test_agent_features.py`). The screen is `web/coach.js`; its confirm sheet (`window.oknos.openAction`) is also what the home card, the writing and exam screens and the chat's `run` cards open.
+  - The inbox and extraction: `POST /api/inbox` saves a file the learner brings into `learner/inbox/` (an allow-list of types, 25 MB at most), and `extract.py` turns it into text in the background (`oknos extract`): pdftotext or pypdf for PDFs, the Office XML read with `zipfile`, CSV as a markdown table, Tesseract OCR (`ell+eng+tur`) for photos and scanned pages when installed (`OKNOS_TESSERACT`/`OKNOS_PDFTOTEXT` point at the programs, `""` means none). What it cannot read well is listed as `needs_vision`, for the agent to look at itself. Nothing is added to the dependencies: without the programs the agent reads the files itself, as before.
 - `exams/`: the exam blueprints, facts about the two public exams with links to the official sources.
 - `web/`: plain HTML/CSS/JS with no build step, plus `i18n/` for the English and Turkish UI strings.
 - `content/open/`: the tracked content packs, including the open course's book (`open-book/`). `content/private/` (gitignored) holds imported material.
@@ -54,6 +62,7 @@ CI runs the guard, the tests and `validate content/open` on Ubuntu and Windows f
 - `docs/MANUAL.md`: running Oknos by hand, with no agent.
 - `docs/brand/README.md`: the name and the look.
 - `docs/BUILT-WITH-AGENTS.md`: how agents build and run Oknos, who made what, and what no person has checked.
+- `CHANGELOG.md`: what each release changed, and the milestones before versioning.
 - `docs/prompts/`: the phased prompts used to build the app.
 
 ## The README's screenshots
@@ -65,3 +74,44 @@ uv run --with playwright --with pillow python scripts/readme_images.py
 ```
 
 It refuses to run while `content/private/` holds anything, and it never touches `learner/`. It makes a throwaway learner folder with 24 days of simulated practice (`scripts/simulate.py`), an English profile and a coach's note; adds a demo coach pack (copies of the open exam-format items, answered once, about half right) so the exam screen has evidence to show; runs the app on port 8690 with that folder; photographs the screens in light and dark with headless Chrome or Edge; makes film 1's preview from the film's own player; composes the hero and the social preview from the screenshots; then stops the app and deletes the folder (`--keep` keeps it, `--port` picks another port). Playwright and Pillow are used only here, through `uv run --with`. The diagrams (`docs/img/*.svg`) and the brand files come from `scripts/make_brand.py`; its developer diagrams (`by-the-numbers`, `harness`, `who-made-what`, `how-it-is-built`) count chapters, pictures, clips, skills, tests and commits from the checkout itself, so remake them (`make_brand.py developer`) when those change. Never take screenshots from a real learner folder.
+
+## Making a release
+
+Oknos uses [semantic versioning](https://semver.org/): `MAJOR.MINOR.PATCH`, and while it starts with 0 a minor release may change how things work and a patch release only fixes. The first release is 0.5.0 (2026-12-03). The version is written in two places, `pyproject.toml` and `__version__` in `src/oknos/__init__.py` (and `uv.lock` follows); `tests/test_health.py` fails if the two differ or if `CHANGELOG.md`'s newest release is another one. The running app shows it at `/health`, in `oknos health` and in Settings → This computer.
+
+Changes land on `main` as they always did. A release is a point on `main` with a name:
+
+1. **Collect.** Move what is under `## [Unreleased]` in `CHANGELOG.md` into a new `## [X.Y.Z] - YYYY-MM-DD` entry (Added, Changed, Fixed; plain words, what a learner or a contributor notices), and leave `[Unreleased]` empty. Update the compare links at the foot.
+2. **Bump.** Set `version` in `pyproject.toml` and `__version__` in `src/oknos/__init__.py`, then `uv lock` so `uv.lock` agrees.
+3. **Check.** `uv run oknos guard`, `uv run pytest`, `uv run oknos validate content/open`. When the screens changed, remake the README's pictures (below) and the developer diagrams (`make_brand.py developer`), so the numbers match the release.
+4. **Commit** on a short branch (`Release X.Y.Z`), fast-forward `main`.
+5. **Only with the maintainer's yes:** push `main`, tag it and publish the GitHub Release, whose notes are the changelog entry:
+
+   ```
+   git tag -a vX.Y.Z -m "Oknos X.Y.Z"
+   git push origin main vX.Y.Z
+   gh release create vX.Y.Z --title "Oknos X.Y.Z" --notes-file <the entry as a file>
+   ```
+
+   A release is public and announced to everyone watching the repository, so an agent never pushes a tag or publishes a release on its own.
+
+## The public demo
+
+A live demo runs on Render's free plan, at https://oknos-demo.onrender.com (linked from the README). `render.yaml` at the repository's root describes it: Render builds `deploy/demo/Dockerfile` from this repository (`.dockerignore` leaves `learner/` and `content/private/` out) and rebuilds it on every push to `main`. To set it up once: on render.com, New → Blueprint, pick this repository, Apply.
+
+The image runs `scripts/demo_server.py`. While the image builds, it makes a demo learner (`--make-seed`; `scripts/demo_learner.py`, the same one the README's screenshots use: 24 days of simulated practice with the open content only, ending the day it is made). At start it serves a copy of that learner, so a start takes seconds (the free plan sleeps after 15 minutes without visitors), with `OKNOS_DEMO=1` and `OKNOS_HOST=0.0.0.0`, on Render's `PORT`. After 24 hours up it makes a fresh learner first, then swaps the app over to it. It refuses to run while `content/private/` holds anything, and it never touches `learner/`.
+
+`OKNOS_DEMO` (`paths.DEMO`) is for the demo only, never a learner's own install. Every visitor shares one learner, so the app keeps nothing a visitor types: writing is not saved (only that it was done), recordings, flags and `reload` are refused or ignored, the shared profile is never changed, each visitor's language travels with their requests (the `X-Oknos-Lang` header) and stays in their browser, and so does "welcome film seen". A line at the top of every screen says it is a demo and links to GitHub. `tests/test_demo.py` covers it.
+
+To try it locally, in a fresh clone: `uv run python scripts/demo_server.py --data <a scratch folder> --port 8661`.
+
+## Antigravity
+
+Google's Antigravity installs a command-line program, `agy` (on Windows in `%LOCALAPPDATA%\agy\bin`), signed in with the learner's Google account; it spends the plan's weekly Gemini quota and never money unless AI credits were bought and turned on. What Oknos uses, and what was found on 2026-12-02 with agy 1.5.17 (the full analysis with the probes is in the maintainer's notes):
+
+- Headless: `agy -p <prompt> --output-format stream-json` prints `init` (with `conversation_id`), `step_update` (tools, `text_delta`) and `result` (`status`, `response`); `--conversation <id>` resumes. `--settings` takes a JSON object of settings for this run only. Skills and `AGENTS.md` are found by walking up from the working folder.
+- Permissions: deny rules (`read_file(path)`, `write_file(path)`, `command(*)`, `read_url(*)`, `execute_url(*)`, `mcp(*)`) hold in every mode and cover a folder and what is under it. Nothing else keeps a headless run in its folder: auto, accept-edits and default modes all wrote outside it, inside the repository and next to it, and `--sandbox` let a command write outside. Regex rules for files are ignored, and deny outranks allow, so "only this folder" can only be said by denying everything else by name. Its `search_web` tool cannot be turned off.
+- Quota: `agy -p /usage --output-format json` answers without a turn. Short probes of 15–25k tokens took about 2% of a week each; a real tutor-save run (under a minute, the skill and COACHING.md read) took 7%.
+- Voice: Antigravity's voice mode (Gemini Live, `/voice live`) is only in its interactive terminal and desktop app, not in print mode, `agy acp` or the SDK, so the voice chat stays on Codex.
+
+The tests stand in for `agy` (`tests/test_agent_features.py`, `tests/test_chat.py`); on 2026-12-02 a live chat turn and a live tutor-save run (port 8666, a throwaway learner) worked: the reply streamed and the history offers `agy -r <id>` (a second turn, `--conversation`, is covered by the tests only), the run ended ok with nothing written outside and the quota read before and after.

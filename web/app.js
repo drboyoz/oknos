@@ -46,6 +46,8 @@ async function api(path, body) {
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(body),
   };
+  // The language goes with every call: in the public demo the visitors share one learner, not one language.
+  opts.headers = { ...(opts.headers || {}), "X-Oknos-Lang": state.lang };
   const res = await fetch(path, opts);
   if (!res.ok) throw new Error(`${path}: ${res.status}`);
   return res.json();
@@ -273,7 +275,9 @@ function accentLast(input, table) {
   }
 }
 
-function greekInput(onEnter, label, { multiline = false } = {}) {
+function greekInput(onEnter, label, { multiline = false, keyboard = true } = {}) {
+  // A typed answer with its own on-screen keyboard. Several inputs that share one keyboard
+  // (a table, a sentence with several gaps) pass keyboard: false and use sharedKeyboard().
   const input = multiline
     ? h("textarea", { class: "typed el long", lang: "el", rows: "7", autocomplete: "off", autocapitalize: "sentences",
         spellcheck: "false", "aria-label": label || t("type_answer") })
@@ -306,24 +310,48 @@ function greekInput(onEnter, label, { multiline = false } = {}) {
     if (multiline) return;
     if (e.key === "Enter" && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); onEnter(); }
   });
+  return { input, board: keyboard ? greekKeyboard(() => input, { multiline }) : null };
+}
+
+function greekKeyboard(target, { multiline = false } = {}) {
+  // The on-screen Greek keys; target() is the input they type into.
   const key = (label, onclick, cls = "") => h("button", { type: "button", class: `k ${cls}`, tabindex: "-1",
-    onmousedown: (e) => e.preventDefault(), onclick: () => { onclick(); input.focus(); } }, label);
-  const board = h("div", { class: "keyboard", "aria-hidden": "true" },
-    ...KEY_ROWS.map(row => h("div", { class: "krow" }, row.map(ch => key(ch, () => insertAtCursor(input, ch))))),
+    onmousedown: (e) => e.preventDefault(), onclick: () => {
+      const input = target();
+      if (!input || input.disabled || input.readOnly) return;
+      onclick(input);
+      input.focus();
+    } }, label);
+  return h("div", { class: "keyboard", "aria-hidden": "true" },
+    ...KEY_ROWS.map(row => h("div", { class: "krow" }, row.map(ch => key(ch, (input) => insertAtCursor(input, ch))))),
     h("div", { class: "krow" },
-      key("´", () => accentLast(input, ACCENTED), "wide"),
-      key("¨", () => accentLast(input, DIAERESIS)),
-      key(t("space"), () => insertAtCursor(input, " "), "space"),
-      key("⌫", () => {
+      key("´", (input) => accentLast(input, ACCENTED), "wide"),
+      key("¨", (input) => accentLast(input, DIAERESIS)),
+      key(t("space"), (input) => insertAtCursor(input, " "), "space"),
+      key("⌫", (input) => {
         const s = input.selectionStart ?? input.value.length;
-        if (s > 0) {
-          input.value = input.value.slice(0, s - 1) + input.value.slice(input.selectionEnd ?? s);
+        const e = input.selectionEnd ?? s;
+        if (e > s) {
+          input.value = input.value.slice(0, s) + input.value.slice(e);
+          input.selectionStart = input.selectionEnd = s;
+          input.dispatchEvent(new Event("input"));
+        } else if (s > 0) {
+          input.value = input.value.slice(0, s - 1) + input.value.slice(s);
           input.selectionStart = input.selectionEnd = s - 1;
           input.dispatchEvent(new Event("input"));
         }
       }, "wide"),
-      multiline ? key("↵", () => insertAtCursor(input, "\n"), "wide") : null));
-  return { input, board };
+      multiline ? key("↵", (input) => insertAtCursor(input, "\n"), "wide") : null));
+}
+
+function sharedKeyboard(inputs) {
+  // One keyboard for several inputs: it types into the one that last had the focus.
+  let current = inputs[0] || null;
+  for (const input of inputs) input.addEventListener("focus", () => { current = input; });
+  return greekKeyboard(() => {
+    if (inputs.includes(document.activeElement)) current = document.activeElement;
+    return current;
+  });
 }
 
 // ---------- navigation: one URL per screen, an app bar on every screen (phase 5c) ----------
@@ -338,12 +366,15 @@ const SCREENS = {
   words: () => renderWords(),
   verbs: () => renderVerbs(),
   exam: () => renderExam(),
+  progress: () => renderProgress(),
   writing: () => renderWriting(),
   submission: (id) => renderSubmission(Number(id)),
   mock: (id) => renderMockRun(Number(id)),
-  voice: () => renderVoice(),
+  voice: () => go("settings", "voice", { replace: true }),  // the Voice screen is a tab of Settings since 2026-12-02
+  settings: (tab) => renderSettings(tab),
   films: (n) => renderFilms(n),
   podcast: (id) => renderPodcast(id),
+  coach: () => import("./coach.js").then(m => m.renderCoach(window.oknos)),  // what the coach can do (2026-12-02)
 };
 const SCREEN_ALIASES = { map: "book" };  // older links
 
@@ -367,13 +398,17 @@ function go(name, arg = null, { replace = false } = {}) {
   if (replace) history.replaceState({ name, arg }, "", url);
   else if (!here) history.pushState({ name, arg }, "", url);
   state.route = { name, arg };
-  return SCREENS[name](arg);
+  const shown = SCREENS[name](arg);
+  Promise.resolve(shown).finally(screenChanged);
+  return shown;
 }
 
 function rerender() {
   // The same screen again (after a language change, say).
   const r = state.route || parseRoute();
-  return SCREENS[r.name](r.arg);
+  const shown = SCREENS[r.name](r.arg);
+  Promise.resolve(shown).finally(screenChanged);  // the chat sees the screen once it is drawn (also at start-up)
+  return shown;
 }
 
 window.addEventListener("popstate", () => {
@@ -381,10 +416,6 @@ window.addEventListener("popstate", () => {
   state.route = parseRoute();
   rerender();
 });
-
-const NAV_ITEMS = [["home", "nav_home"], ["book", "nav_book"], ["practise", "nav_practise_short"],
-                   ["words", "nav_words_short"], ["verbs", "nav_verbs_short"], ["podcast", "nav_podcast"],
-                   ["exam", "nav_exam"]];
 
 function navLink(name, label, arg = null, cls = "") {
   // A real link (it opens in a new tab with a middle click), routed in place on a normal click.
@@ -395,22 +426,112 @@ function navLink(name, label, arg = null, cls = "") {
   } }, label);
 }
 
-function appBar(active) {
-  // The top of every screen outside a session: the name, theme and language, and the main sections.
-  const nav = h("nav", { class: "app-nav", "aria-label": t("nav_label") },
-    NAV_ITEMS.map(([name, key]) => {
-      const a = navLink(name, t(key), null, name === active ? "on" : "");
-      if (name === active) a.setAttribute("aria-current", "page");
-      return a;
-    }));
-  // On a phone the bar scrolls sideways: bring the current section into view.
-  setTimeout(() => {  // once the bar is on the page (not requestAnimationFrame: a hidden tab never runs it)
-    const on = nav.querySelector(".on");
-    if (!on || nav.scrollWidth <= nav.clientWidth) return;
-    const box = nav.getBoundingClientRect(), it = on.getBoundingClientRect();
-    nav.scrollLeft += (it.left + it.width / 2) - (box.left + box.width / 2);
-  });
-  return [h("header", { class: "topbar" }, navLink("home", wordmark(), null, "home-link"), topActions()), nav];
+// ---------- the app shell: a sidebar on a wide screen, a tab bar on a phone (2026-12-02) ----------
+// The chrome lives outside #app (body > .side, .tabbar, .more-sheet), built again by every appBar().
+// A screen that calls appBar() gets it; one that does not (a study session, a mock exam) is drawn
+// alone. The chapter reader asks for focus: the sidebar shrinks to its icons and a phone hides the tabs.
+
+const NAV_GROUPS = [
+  ["nav_group_study", [["home", "nav_home", "home"], ["book", "nav_book", "book"], ["practise", "nav_practise_short", "cards"],
+                       ["podcast", "nav_podcast", "headphones"], ["exam", "nav_exam", "clipboard"], ["coach", "nav_coach", "coach"]]],
+  ["nav_group_record", [["words", "nav_words_short", "letters"], ["verbs", "nav_verbs_short", "verb"],
+                        ["progress", "nav_progress", "chart"]]],
+];
+const TAB_ITEMS = ["home", "book", "practise", "podcast"];  // the phone's tab bar; the rest are under "More"
+const SETTINGS_ITEM = ["settings", "nav_settings", "gear"];
+const navItems = () => NAV_GROUPS.flatMap(([, items]) => items).filter(([name]) => name in SCREENS);
+const NARROW = window.matchMedia("(max-width: 1023px)");  // a small laptop or a tablet: the sidebar shows icons
+const PHONE = window.matchMedia("(max-width: 760px)");
+const shell = { active: null, side: null, tabs: null, sheet: null, scrim: null };
+
+function navIcons() {
+  try { return localStorage.getItem("oknos-nav") === "icons"; } catch { return false; }
+}
+
+function appBar(active, { focus = false } = {}) {
+  // Every screen outside a session: the sidebar (a phone: the tab bar) with this section lit, and the
+  // phone's slim top line, which is what this returns (it also tells the shell to show: syncShell).
+  mountShell(active);
+  return [h("header", { class: "mtop shell-mark", "data-focus": focus ? "1" : null },
+    navLink("home", wordmark(), null, "home-link"))];
+}
+
+function shellLink([name, key, ic], active, cls) {
+  const a = navLink(name, [icon(ic), h("span", { class: "nav-label" }, t(key))], null, `${cls}${name === active ? " on" : ""}`);
+  a.title = t(key);
+  if (name === active) a.setAttribute("aria-current", "page");
+  return a;
+}
+
+function mountShell(active) {
+  shell.active = active;
+  if (!shell.side) {
+    shell.side = h("aside", { class: "side" });
+    shell.tabs = h("nav", { class: "tabbar" });
+    shell.scrim = h("div", { class: "sheet-scrim", hidden: true, onclick: closeMore });
+    shell.sheet = h("div", { class: "more-sheet", role: "dialog", "aria-modal": "true", hidden: true });
+    document.body.append(shell.side, shell.tabs, shell.scrim, shell.sheet);
+    new MutationObserver(syncShell).observe(app, { childList: true });
+    NARROW.addEventListener("change", syncShell);
+    PHONE.addEventListener("change", () => closeMore());
+  }
+  const collapse = h("button", { class: "side-collapse", type: "button", "aria-pressed": String(navIcons()),
+    title: t(navIcons() ? "nav_expand" : "nav_collapse"), "aria-label": t(navIcons() ? "nav_expand" : "nav_collapse"),
+    onclick: () => {
+      try { localStorage.setItem("oknos-nav", navIcons() ? "full" : "icons"); } catch { /* this page only */ }
+      mountShell(shell.active); syncShell();
+    } }, icon("panel"));
+  shell.side.setAttribute("aria-label", t("nav_label"));
+  shell.side.replaceChildren(
+    h("div", { class: "side-top" }, navLink("home", wordmark(), null, "home-link side-brand"), collapse),
+    h("nav", { class: "side-nav", "aria-label": t("nav_label") },
+      NAV_GROUPS.map(([gk, items]) => h("div", { class: "side-group" }, h("p", { class: "side-head" }, t(gk)),
+        items.filter(([name]) => name in SCREENS).map(it => shellLink(it, active, "side-link"))))),
+    h("div", { class: "side-foot" }, shellLink(SETTINGS_ITEM, active, "side-link"),
+      h("div", { class: "side-tools" }, themeSwitch(), langSwitch())));
+  const rest = [...navItems().filter(([name]) => !TAB_ITEMS.includes(name)), SETTINGS_ITEM];
+  const inMore = rest.some(([name]) => name === active);
+  shell.tabs.setAttribute("aria-label", t("nav_label"));
+  shell.tabs.replaceChildren(
+    ...navItems().filter(([name]) => TAB_ITEMS.includes(name)).map(it => shellLink(it, active, "tab")),
+    h("button", { class: `tab${inMore ? " on" : ""}`, type: "button", "aria-haspopup": "dialog", onclick: openMore },
+      icon("dots"), h("span", { class: "nav-label" }, t("nav_more"))));
+  shell.sheet.setAttribute("aria-label", t("nav_more"));
+  shell.sheet.replaceChildren(
+    h("div", { class: "sheet-head" }, h("strong", {}, t("nav_more")),
+      h("button", { class: "icon-btn", type: "button", "aria-label": t("nav_close"), title: t("nav_close"), onclick: closeMore }, icon("close"))),
+    h("nav", { class: "sheet-links" }, rest.map(it => shellLink(it, active, "sheet-link"))),
+    h("div", { class: "sheet-tools" }, themeSwitch(), langSwitch()));
+  closeMore();
+}
+
+function syncShell() {
+  // Show the shell when the screen on #app asked for it (its .shell-mark), and how wide.
+  const mark = app.querySelector(":scope > .shell-mark");
+  const focus = !!mark?.dataset.focus;
+  document.body.classList.toggle("shell", !!mark);
+  document.body.classList.toggle("shell-focus", focus);
+  document.body.classList.toggle("side-narrow", !!mark && (focus || navIcons() || NARROW.matches));
+  if (!mark) closeMore();
+}
+
+function onMoreKey(e) {
+  if (e.key === "Escape") closeMore();
+}
+
+function openMore() {
+  if (!shell.sheet) return;
+  shell.sheet.hidden = shell.scrim.hidden = false;
+  document.body.classList.add("sheet-open");
+  document.addEventListener("keydown", onMoreKey);
+  shell.sheet.querySelector("a, button")?.focus();
+}
+
+function closeMore() {
+  if (!shell.sheet || shell.sheet.hidden) return;
+  shell.sheet.hidden = shell.scrim.hidden = true;
+  document.body.classList.remove("sheet-open");
+  document.removeEventListener("keydown", onMoreKey);
 }
 
 function crumb(name, label, arg = null) {
@@ -430,14 +551,19 @@ function langSwitch() {
       h("button", {
         type: "button",
         "aria-pressed": String(state.lang === code),
-        onclick: async () => {
-          if (state.lang === code) return;
-          await loadStrings(code);
-          api("/api/profile", { ui_lang: code }).catch(() => {});
-          rerender();
-        },
+        onclick: () => setLanguage(code),
         "aria-label": label,
       }, h("span", { class: "lang-long" }, label), h("span", { class: "lang-short", "aria-hidden": "true" }, code.toUpperCase()))));
+}
+
+async function setLanguage(code) {
+  // The language switch and the Settings screen: the app's words, and the profile (not in the demo).
+  if (state.lang === code) return;
+  await loadStrings(code);
+  try { localStorage.setItem("oknos-lang", code); } catch { /* the demo forgets it */ }
+  document.querySelector(".demo-strip")?.replaceWith(demoStrip());
+  await api("/api/profile", { ui_lang: code }).catch(() => {});
+  return rerender();
 }
 
 function wordmark() {
@@ -556,6 +682,32 @@ const ICONS = {  // one line style: a 24 grid, 2 px, round ends
   pause: '<path d="M8 5v14M16 5v14"/>',
   lines: '<path d="M4 6h16M4 12h16M4 18h10"/>',
   close: '<path d="M6 6l12 12M18 6 6 18"/>',
+  chat: '<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  history: '<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v4h4"/><path d="M12 8v4l3 2"/>',
+  expand: '<path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/>',
+  shrink: '<path d="M4 14h6v6M20 10h-6V4M10 14l-7 7M14 10l7-7"/>',
+  stop: '<rect x="6" y="6" width="12" height="12" rx="2"/>',
+  eye: '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+  trash: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>',
+  send: '<path d="M5 12h13M12 5l7 7-7 7"/>',
+  // the shell's sections (2026-12-02)
+  home: '<path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/>',
+  cards: '<rect x="3" y="7" width="13" height="13" rx="2"/><path d="M8 4h11a2 2 0 0 1 2 2v11"/>',
+  clipboard: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9z"/><path d="M9 12l2 2 4-4"/>',
+  letters: '<path d="M3 18 7.5 6 12 18M4.7 14h5.6"/><path d="M15 12.5a3 3 0 1 1 0 4.5"/><path d="M20.5 10v8"/>',
+  verb: '<path d="M4 7h11l-3-3M20 17H9l3 3"/>',
+  chart: '<path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/>',
+  gear: '<circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/>',
+  dots: '<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>',
+  panel: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/>',
+  key: '<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M14 9l2 2"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  phone: '<rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18h2"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7"/>',
+  // the Koç screen (2026-12-02): the donkey's ears and head, a file coming up
+  coach: '<path d="M8.5 9.5 6.5 3.5 10 8M15.5 9.5l2-6L14 8"/><path d="M7 12.5c0-2.5 2.2-4.5 5-4.5s5 2 5 4.5v3.5a4.5 4.5 0 0 1-4.5 4.5h-1A4.5 4.5 0 0 1 7 16z"/><circle cx="10" cy="13.5" r=".6"/><circle cx="14" cy="13.5" r=".6"/>',
+  upload: '<path d="M12 15V4M7.5 8.5 12 4l4.5 4.5"/><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/>',
 };
 
 function icon(name) {
@@ -588,52 +740,6 @@ function todayLine(stats) {
   return parts.join(" · ");
 }
 
-function consistencyGrid(stats) {
-  const max = Math.max(10, ...stats.grid.map(d => d.minutes));
-  const cells = stats.grid.map(d => {
-    const level = d.answers === 0 ? 0 : Math.min(4, 1 + Math.floor((d.minutes / max) * 4));
-    const label = d.answers ? t("grid_day", { date: d.date, minutes: d.minutes, answers: d.answers }) : t("grid_none", { date: d.date });
-    return h("span", { class: `cell l${level}`, title: label, "aria-label": label });
-  });
-  const week = stats.grid.slice(-7).reduce((a, d) => a + d.minutes, 0);
-  return h("section", { class: "panel" },
-    h("h2", {}, t("consistency")),
-    h("div", { class: "grid28", role: "img", "aria-label": t("grid_label") }, cells),
-    h("p", { class: "muted small" }, t("consistency_line", { days: stats.days_studied_14, minutes: Math.round(week) })));
-}
-
-function meter(label, parts, total) {
-  // A stacked bar: known / learning / unseen, with counts.
-  const seg = (n, cls) => h("span", { class: `seg ${cls}`, style: `width:${total ? (n / total) * 100 : 0}%` });
-  return h("div", { class: "meter" },
-    h("div", { class: "meter-head" }, h("span", {}, label),
-      h("span", { class: "muted small" }, t("meter_counts", { known: parts.known, learning: parts.learning, unseen: parts.unseen }))),
-    h("div", { class: "bar" }, seg(parts.known, "known"), seg(parts.learning, "learning")));
-}
-
-function standing(stats) {
-  const rows = stats.areas.map(a => h("div", { class: "area" },
-    h("span", { class: "area-name" }, areaName(a.area)),
-    a.enough
-      ? h("span", { class: "area-bar" }, h("span", { style: `width:${a.accuracy * 100}%` }))
-      : h("span", { class: "area-bar thin" }),
-    h("span", { class: "area-num small" }, a.enough ? `${t("pct", { pct: pct(a.accuracy) })} · n=${a.n}` : t("not_enough", { n: a.n }))));
-  const weakest = stats.weakest
-    ? t("weakest_line", { area: areaName(stats.weakest.area), pct: pct(stats.weakest.accuracy), n: stats.weakest.n })
-    : t("weakest_none");
-  const retention = stats.retention.n >= 10
-    ? t("retention_line", { pct: pct(stats.retention.rate), n: stats.retention.n })
-    : null;
-  return h("section", { class: "panel" },
-    h("h2", {}, t("standing")),
-    h("p", { class: "weakest" }, weakest),
-    meter(t("words"), stats.words, stats.words.total),
-    stats.verbs.total ? meter(t("verb_forms"), stats.verbs, stats.verbs.total) : null,
-    retention ? h("p", { class: "muted small" }, retention) : null,
-    rows.length ? h("div", { class: "areas" }, rows) : null,
-    stats.lookups_30 ? h("p", { class: "muted small" }, t("lookups_line", { n: stats.lookups_30 })) : null);
-}
-
 function fmtDate(iso) {
   if (!iso) return "";
   const d = new Date(`${iso.slice(0, 10)}T12:00:00`);
@@ -649,23 +755,34 @@ function coachTile(coach) {
       { skill: p.skill, date: fmtDate(p.since) })));
   }
   const text = coach.message ? (coach.message[state.lang] || coach.message.en || coach.message.tr) : null;
-  blocks.push(h("div", { class: "tile-head" }, donkey(text ? "ready" : "resting", 44),
-    h("div", {}, h("p", { class: "eyebrow" }, t("home_coach")),
-      coach.message ? h("p", { class: "small muted" }, fmtDate(coach.message.date)) : null)));
-  blocks.push(h("p", {}, text || t("home_coach_none")));
+  blocks.push(h("p", { class: "eyebrow" }, t("home_coach"), coach.message ? h("span", { class: "muted" }, ` · ${fmtDate(coach.message.date)}`) : null));
+  blocks.push(h("div", { class: "quote" }, donkey(text ? "ready" : "resting", 52), h("blockquote", {}, text || t("home_coach_none"))));
+  const indent = [];
+  if (coach.running) {
+    indent.push(h("p", { class: "co-home-run" }, h("span", { class: "co-pulse", "aria-hidden": "true" }),
+      t("home_coach_running", { what: coach.running.action ? t(`act_${coach.running.action}_title`) : coach.running.skill || "" })));
+  } else if (coach.suggest) {
+    const sg = coach.suggest;
+    indent.push(h("div", { class: "co-home-suggest" }, h("p", {}, t(`home_suggest_${sg.action}`, { n: sg.count || 0 })),
+      h("button", { class: "secondary small-btn", type: "button", onclick: () => window.oknos.openAction?.(sg.action, null) },
+        t(`act_${sg.action}_btn`))));
+  }
   if (coach.feedback_ready?.length) {
     const first = coach.feedback_ready[0];
-    blocks.push(h("button", { class: "secondary small-btn feedback-ready", type: "button", onclick: () => go("submission", first.id) },
+    indent.push(h("button", { class: "secondary small-btn feedback-ready", type: "button", onclick: () => go("submission", first.id) },
       t(first.kind === "speaking" ? "feedback_ready_speaking" : "feedback_ready_writing")));
   }
-  blocks.push(h("p", { class: "small muted" }, t("tutor_line")));
-  if (coach.submissions_total) blocks.push(navLink("writing", t("your_writing"), null, "tile-link"));
+  indent.push(h("p", { class: "small muted" }, t("tutor_line")));
+  const links = [navLink("coach", [icon("coach"), t("home_coach_all")])];
+  if (coach.submissions_total) links.push(navLink("writing", [icon("pen"), t("your_writing")]));
   const today = state.home?.podcast_today;
-  if (today) blocks.push(navLink("podcast", [icon("headphones"), t(today.kind === "weekly" ? "pod_link_week" : "pod_link_today",
-    { n: Math.max(1, Math.round((today.seconds || 0) / 60)) })], today.id, "tile-link films-link"));
-  if (state.home?.podcasts) blocks.push(navLink("podcast", [icon("headphones"), t("pod_link_home", { n: state.home.podcasts })], null, "tile-link films-link"));
-  blocks.push(navLink("films", [icon("film"), t("films_link_coach")], null, "tile-link films-link"));
-  return h("section", { class: "tile coach-tile" }, ...blocks);
+  if (today) links.push(navLink("podcast", [icon("headphones"), t(today.kind === "weekly" ? "pod_link_week" : "pod_link_today",
+    { n: Math.max(1, Math.round((today.seconds || 0) / 60)) })], today.id));
+  if (state.home?.podcasts) links.push(navLink("podcast", [icon("headphones"), t("pod_link_home", { n: state.home.podcasts })]));
+  links.push(navLink("films", [icon("film"), t("films_link_coach")]));
+  indent.push(h("ul", { class: "links" }, links.map(l => h("li", {}, l))));
+  blocks.push(h("div", { class: "coach-indent" }, indent));
+  return h("section", { class: "home-block coach-block" }, ...blocks);
 }
 
 function datesTile(coach) {
@@ -681,7 +798,7 @@ function datesTile(coach) {
     else { date = e.date; line = what; }
     return h("li", {}, h("span", { class: "date-chip" }, shortDate(date)), h("span", {}, line));
   });
-  return h("section", { class: "tile" }, h("p", { class: "eyebrow" }, icon("calendar"), t("home_dates")), h("ul", { class: "dates" }, rows));
+  return h("section", { class: "home-block dates-block" }, h("p", { class: "eyebrow" }, t("home_dates")), h("ul", { class: "dates" }, rows));
 }
 
 function shortDate(iso) {
@@ -696,14 +813,11 @@ function resetScreens() {
   state.card = null;
   state.cardRoot = null;
   state.inline = null;
+  state.chapter = null;
+  state.pickedLine = null;
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   closePopover();
-}
-
-function topActions() {
-  const voiceLink = navLink("voice", icon("voice"), null, "theme-switch voice-link");
-  voiceLink.title = t("voice_title"); voiceLink.setAttribute("aria-label", t("voice_title"));
-  return h("div", { class: "top-actions" }, voiceLink, themeSwitch(), langSwitch());
+  closeReport();
 }
 
 async function renderHome() {
@@ -732,27 +846,48 @@ async function renderHome() {
     primary = h("button", { class: status === "done" ? "start secondary-start" : "start", type: "button", id: "start", onclick: daily }, startLabel);
     second.push(h("p", { class: "counts muted" }, first ? t("home_first") : todayLine(stats)));
   }
-  // Your progress (the 28 days, words and areas) lives on the exam screen since 2026-11-22.
   const words = state.home.words;
   const today = stats.today;
   const rope = status === "resume" && today.planned ? h("div", { class: "today-rope" },
     ropeBar(today.planned - today.left, today.planned),
     h("span", { class: "small muted" }, t("home_rope_line", { done: today.planned - today.left, total: today.planned }))) : null;
-  const hero = h("section", { class: "hero" },
+  const hero = h("section", { class: "hero today-tile" },
     h("p", { class: "eyebrow" }, `${t("home_today")} · ${fmtDate(state.home.today)}`),
     h("h1", { class: "greeting", lang: "el" }, hello),
     h("p", { class: "greeting-tr" }, `${helloT} · ${t("tagline")}`),
     status === "done" && na.kind !== "read" ? h("p", { class: "done-today" }, t("done_today")) : null,
     na.kind !== "read" && words?.new?.length && status !== "done"
       ? [h("p", { class: "eyebrow strip-head" }, t("home_new_words", { n: words.new_count })), wordStrip(words.new)] : null,
-    primary, ...second, rope);
+    h("div", { class: "today-go" }, primary, ...second), rope);
+  // The home (2026-12-02, "Defter"): today's Aegean tile beside the lesson, a row of numbers, then the coach's
+  // note beside the exam and the dates. Columns are split by hairlines; the today tile is the one raised panel.
+  const lesson = lessonTile(state.home.curriculum, words);
+  const coach = coachTile(state.home.coach);
+  const side = [examTile(state.home), datesTile(state.home.coach)].filter(Boolean);
   app.replaceChildren(
     ...appBar("home"),
-    h("div", { class: "home-grid" }, hero, lessonTile(state.home.curriculum, words)),
-    h("div", { class: "tiles" }, coachTile(state.home.coach), datesTile(state.home.coach), examTile(state.home)),
-    ...(first ? [] : [h("p", { class: "progress-link" }, navLink("exam", [t("home_progress_link"), icon("arrow")], null, "tile-link"))]),
+    h("div", { class: "home-a" },
+      h("div", { class: `cols${lesson ? "" : " one"}` }, hero, lesson),
+      first ? null : statsRow(state.home.progress),
+      coach || side.length ? h("div", { class: `cols rule${coach && side.length ? "" : " one"}` },
+        coach, side.length ? h("div", { class: "home-side" }, side) : null) : null),
   );
   document.getElementById("start").focus();
+}
+
+function statsRow(pg) {
+  // A row of three numbers under today, like a newspaper's: the streak, words learned, this week's minutes with
+  // the week's days. The row opens the Progress screen.
+  if (!pg) return null;
+  const s = pg.streak;
+  const dots = h("span", { class: "week", "aria-hidden": "true" }, pg.week_days.map(d =>
+    h("i", { class: `${d.studied ? "on" : ""}${d.date === state.home.today ? " today" : ""}`, title: shortDate(d.date) })));
+  const stat = (n, label, extra = null) => h("span", { class: "stat" }, h("b", {}, n), h("span", {}, label), extra);
+  return navLink("progress", [
+    stat(String(s.current), t(s.current === 1 ? "hs_streak_one" : "hs_streak")),
+    stat(intl(pg.words_learned), t("hs_words")),
+    stat(String(pg.week_minutes), t("hs_minutes"), dots),
+    h("span", { class: "go" }, t("nav_progress"), icon("arrow"))], null, "stats");
 }
 
 // ---------- theme: system, light or dark (phase 5c) ----------
@@ -829,19 +964,196 @@ function sessionFrame(body, label = null) {
   ];
 }
 
-function flagButton() {
-  const menu = h("div", { class: "flag-menu", hidden: true },
-    ...["wrong", "confusing", "audio"].map(reason => h("button", { type: "button", onclick: async () => {
-      menu.hidden = true;
-      try {
-        await api("/api/flag", { item_key: state.card.data.item_key, reason });
-        btn.textContent = t("flag_thanks");
-        btn.disabled = true;
-      } catch { /* the flag is optional */ }
-    } }, t(`flag_${reason}`))));
-  const btn = h("button", { class: "flag", type: "button", title: t("flag_title"), "aria-label": t("flag_title"),
-    onclick: () => { menu.hidden = !menu.hidden; } }, icon("flag"));
-  return h("div", { class: "flag-wrap" }, btn, menu);
+function voiceWeek(w) {
+  // The voice chat's last 7 days, to weigh against the Codex budget (src/oknos/voicechat.py usage_summary).
+  if (!w) return null;
+  const num = (x) => Number(x).toLocaleString(state.lang === "tr" ? "tr-TR" : "en-GB");
+  return h("div", { class: "set-note" },
+    h("p", {}, w.sessions ? t("voice_week", { n: w.sessions, min: num(w.minutes), usd: num(w.usd) }) : t("voice_week_none")),
+    w.meter && w.meter.five_hours != null ? h("p", { class: "muted small" }, t("voice_week_meter", { a: w.meter.five_hours, b: w.meter.week ?? "?" })) : null);
+}
+// ---------- what the chat beside the app sees (web/chat.js, src/oknos/chat.py) ----------
+
+function screenChanged() {
+  document.body.classList.toggle("in-mock", !!state.mock);
+  // A selection belongs to its screen and card: another screen or card drops it.
+  const where = `${state.route?.name}|${state.route?.arg}|${state.card?.data?.item_key || state.learning || ""}`;
+  if (where !== keptWhere) { keptWhere = where; keepSelection(null); }
+  document.dispatchEvent(new Event("oknos:screen"));
+}
+
+// Text the learner selects on the page is what "this" means to the chat. Clicking into the chat's box would
+// clear the browser's selection, so it is kept (and still drawn as selected) until the learner selects
+// something else, clicks elsewhere on the page, or moves to another screen or card.
+let keptSelection = null;  // {text, range}
+let keptWhere = null;
+
+function keepSelection(kept) {
+  keptSelection = kept;
+  if (window.Highlight && CSS.highlights) {
+    if (kept) CSS.highlights.set("oknos-kept", new Highlight(kept.range));
+    else CSS.highlights.delete("oknos-kept");
+  }
+}
+
+document.addEventListener("selectionchange", () => {
+  const sel = window.getSelection?.();
+  const chat = document.querySelector(".chat-panel");
+  const text = String(sel || "").trim();
+  if (text && sel.rangeCount && !chat?.contains(sel.anchorNode)) {
+    keepSelection({ text: text.slice(0, 400), range: sel.getRangeAt(0).cloneRange() });
+    return;
+  }
+  if (text || !keptSelection) return;
+  // The selection went empty: keep it if the focus moved into the chat, drop it if the learner clicked the page.
+  const active = document.activeElement;
+  if (chat && (chat.contains(active) || chat.contains(sel?.anchorNode))) return;
+  keepSelection(null);
+});
+
+function visibleSection() {
+  // The chapter section the learner is reading: the last one whose top is above 40% of the window.
+  let index = null;
+  for (const sec of document.querySelectorAll(".ch-sec")) {
+    if (sec.getBoundingClientRect().top < window.innerHeight * 0.4) index = Number(sec.dataset.i);
+  }
+  return index ?? (document.querySelector(".ch-sec") ? 0 : null);
+}
+
+function chatContext() {
+  // What a chat message is about, taken when it is sent: the card and the answer given, or the chapter
+  // section in view and the line picked. The server adds the item or section in full from the catalog.
+  const r = state.route || parseRoute();
+  const ctx = { screen: r.name };
+  const label = [];
+  const key = state.card?.data?.item_key || state.learning;
+  if (state.chapter) {
+    ctx.stage = state.chapter.stage;
+    ctx.section = visibleSection();
+    label.push(state.chapter.title);
+    if (ctx.section !== null) label.push(t("chat_ctx_section", { n: ctx.section + 1 }));
+    if (state.pickedLine) { ctx.line = state.pickedLine; label.push(`“${state.pickedLine.el.slice(0, 40)}”`); }
+  } else if (r.name !== "home") {
+    label.push(t(`nav_${r.name}`) !== `nav_${r.name}` ? t(`nav_${r.name}`) : r.name);
+  }
+  if (key) {
+    ctx.item_key = key;
+    const s = state.session;
+    if (s && !state.inline) label.push(t("chat_ctx_card", { n: s.index + 1, total: s.cards.length }));
+    else if (state.inline) label.push(t("chat_ctx_check"));
+    if (state.learning) label.push(t("chat_ctx_learn"));
+    const a = state.lastAnswer;
+    if (a && a.item_key === key && state.card?.answered) {
+      ctx.answer = a;
+      label.push(a.correct ? t("chat_ctx_right") : t("chat_ctx_wrong"));
+    }
+    const root = state.inline ? state.cardRoot : app.querySelector("article.card");
+    if (root) ctx.text = root.innerText.replace(/[ \t]*\n\s*/g, "\n").slice(0, 1500);
+  }
+  const sel = keptSelection?.text;
+  if (sel) {
+    ctx.selection = sel;
+    label.push(`“${sel.slice(0, 30)}${sel.length > 30 ? "…" : ""}”`);
+  }
+  if (!label.length) label.push(t("nav_home"));
+  ctx.label = label.join(" · ");
+  ctx.mock = !!state.mock;
+  return ctx;
+}
+
+// ---------- reporting a problem (the ⚑ button): a reason, the learner's own words, or both ----------
+
+const REPORT_REASONS = ["wrong", "confusing", "audio", "other"];
+let report = null;  // the open form: {box, back}
+
+function closeReport() {
+  if (!report) return;
+  const { box, back, inline } = report;
+  report = null;
+  if (inline) box.replaceWith(inline);
+  else box.remove();
+  if (back?.isConnected) back.focus({ preventScroll: true });
+}
+
+function openReport(anchor, target, { reason = null, note = "", into = null, onSent = null } = {}) {
+  // target: {item_key} for a card, or {stage, section} for a chapter section. Nothing is saved until Send.
+  // into: an element to show the form in place of (the chat's card) instead of a box under the anchor.
+  closeReport();
+  closePopover();
+  let picked = REPORT_REASONS.includes(reason) ? reason : null;
+  const chips = REPORT_REASONS.map(r => h("button", { type: "button", class: "rep-chip", "aria-pressed": String(r === picked),
+    onclick: () => {
+      picked = picked === r ? null : r;
+      chips.forEach((c, i) => c.setAttribute("aria-pressed", String(REPORT_REASONS[i] === picked)));
+      sync();
+      text.focus();
+    } }, t(`flag_${r}`)));
+  const text = h("textarea", { class: "rep-note", rows: "3", maxlength: "500", placeholder: t("rep_note_ph"), "aria-label": t("rep_note_label") });
+  text.value = note || "";
+  const msg = h("p", { class: "rep-msg", role: "status" });
+  const send = h("button", { type: "submit", class: "primary rep-send" }, t("rep_send"));
+  const cancel = h("button", { type: "button", class: "link-button rep-cancel", onclick: closeReport }, t("rep_cancel"));
+  const sync = () => { send.disabled = !picked && text.value.trim().length < 3; };
+  text.addEventListener("input", sync);
+  const box = h("form", { class: `report-box${into ? " inline" : ""}`, role: "dialog", "aria-label": t("rep_title") },
+    h("div", { class: "rep-head" }, icon("flag"), h("strong", {}, t("rep_title")),
+      h("button", { type: "button", class: "rep-x", "aria-label": t("rep_cancel"), onclick: closeReport }, icon("close"))),
+    h("div", { class: "rep-chips", role: "group", "aria-label": t("rep_reason") }, chips),
+    text, msg, h("div", { class: "rep-actions" }, cancel, send));
+  box.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (send.disabled) return;
+    send.disabled = true;
+    msg.textContent = t("rep_sending");
+    const body = { reason: picked || "other", note: text.value.trim() || null };
+    try {
+      const res = target.item_key
+        ? await api("/api/flag", { item_key: target.item_key, ...body })
+        : await api(`/api/chapters/${encodeURIComponent(target.stage)}/flag`, { section: target.section, ...body });
+      msg.textContent = res.demo ? t("rep_demo") : t("rep_thanks");
+      box.classList.add("sent");
+      [...box.elements].forEach(el => { el.disabled = true; });
+      onSent?.(res);
+      setTimeout(() => { if (report?.box === box) closeReport(); }, 1600);
+    } catch {
+      msg.textContent = t("rep_failed");
+      send.disabled = false;
+    }
+  });
+  box.addEventListener("keydown", (e) => { if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); closeReport(); } });
+  if (into) {
+    into.replaceWith(box);
+    report = { box, back: anchor, inline: into };
+  } else {
+    document.body.append(box);
+    report = { box, back: anchor };
+    if (anchor && window.matchMedia("(min-width: 641px)").matches) {
+      const r = anchor.getBoundingClientRect();
+      const width = Math.min(340, document.documentElement.clientWidth - 16);
+      box.style.left = `${Math.max(8, Math.min(window.scrollX + r.right - width, window.scrollX + document.documentElement.clientWidth - width - 8))}px`;
+      box.style.top = `${window.scrollY + r.bottom + 6}px`;
+    } else {
+      box.classList.add("sheet");
+    }
+  }
+  sync();
+  (picked || text.value ? text : chips[0]).focus({ preventScroll: !!into });
+  return box;
+}
+
+document.addEventListener("mousedown", (e) => {
+  if (report && !report.inline && !report.box.contains(e.target) && !report.back?.contains(e.target)) closeReport();
+});
+
+function flagButton(itemKey = null) {
+  // itemKey: for a card with no state.card behind it (the learn card of a new word)
+  const btn = h("button", { class: "flag", type: "button", title: t("flag_title"), "aria-label": t("flag_title"), "aria-haspopup": "dialog" }, icon("flag"));
+  const sent = () => { btn.classList.add("sent"); btn.disabled = true; btn.title = t("flag_thanks"); btn.setAttribute("aria-label", t("flag_thanks")); };
+  btn.addEventListener("click", () => {
+    if (report?.back === btn) return closeReport();
+    openReport(btn, { item_key: itemKey || state.card.data.item_key }, { onSent: sent });
+  });
+  return h("div", { class: "flag-wrap" }, btn);
 }
 
 const RENDERERS = {};
@@ -850,6 +1162,8 @@ function renderLearn(card) {
   // Teach before testing (phase 5c): a word never seen is shown first, ungraded.
   const L = card.learn;
   state.card = null;
+  state.learning = card.item_key;
+  queueMicrotask(screenChanged);
   const go = h("button", { class: "primary", type: "button", id: "next", onclick: () => {
     state.session.learned.add(card.item_key);
     renderCard();
@@ -864,6 +1178,7 @@ function renderLearn(card) {
     h("p", { class: "learn-meaning" }, meaningText(L.meaning, L.meaning_lang)),
     example ? h("div", { class: "learn-example" }, h("p", { class: "muted small" }, t("learn_example")), example) : null,
     h("div", { class: "actions" }, go));
+  body.prepend(flagButton(card.item_key));  // a wrong meaning, picture or voice can be flagged before the test too
   app.replaceChildren(...sessionFrame(body, t("segment_learn")));
   setTimeout(() => speak(L.say || L.el, 0.85), 200);
   go.focus();
@@ -876,6 +1191,8 @@ function renderCard() {
   s.learned ||= new Set();
   if (card.learn && !state.mock && s.kind !== "check" && !s.learned.has(card.item_key)) return renderLearn(card);
   state.card = { data: card, answered: false, started: performance.now(), audioPlays: 0, lookups: 0, tf: [], picks: {} };
+  state.learning = null;
+  queueMicrotask(screenChanged);
   const body = (RENDERERS[card.type] || RENDERERS.mcq)(card);
   if (state.mock) {
     app.replaceChildren(...mockFrame(body));
@@ -892,15 +1209,54 @@ function renderCard() {
   first?.focus({ preventScroll: true });
 }
 
+function gapOrder(gaps) {
+  // Gap names in reading order, as the server checks them (checking.gap_order): numbers first.
+  return [...gaps].sort((a, b) => {
+    const na = /^\d+$/.test(a), nb = /^\d+$/.test(b);
+    if (na && nb) return Number(a) - Number(b);
+    return na ? -1 : nb ? 1 : a < b ? -1 : a > b ? 1 : 0;
+  });
+}
+
+function readsAsGreek(text) {
+  // An option the Greek voice can read: Greek letters, or only digits and signs (a time, a phone
+  // number). A transliteration (ikóna) is not Greek: read by a Greek voice it is noise (flag 21).
+  return /[Ͱ-Ͽἀ-῿]/.test(text) || !/[A-Za-zÀ-ɏ]/.test(text);
+}
+
 function optionList(options, greek, onPick) {
-  return h("div", { class: "options" },
-    options.map((text, i) => h("button", {
-      class: greek ? "option el" : "option",
-      type: "button",
-      lang: greek ? "el" : null,
-      "data-index": i,
-      onclick: () => onPick(i),
-    }, h("span", { class: "key", "aria-hidden": "true" }, String(i + 1)), text)));
+  const button = (text, i) => h("button", {
+    class: greek ? "option el" : "option",
+    type: "button",
+    lang: greek ? "el" : null,
+    "data-index": i,
+    onclick: () => onPick(i),
+  }, h("span", { class: "key", "aria-hidden": "true" }, String(i + 1)), text);
+  // Greek options can be heard before answering (not in a mock exam, as in the real one). The speaker
+  // is its own button in its own column beside the option, never inside it: a tap on it only plays,
+  // and however long the option is, the grid keeps the two apart.
+  if (!greek || state.mock || !canSpeak()) return h("div", { class: "options" }, options.map(button));
+  return h("div", { class: "options with-speak" },
+    options.map((text, i) => {
+      const row = h("div", { class: "opt-row" }, button(text, i));
+      row.append(h("button", {
+        class: "speak opt-speak", type: "button", "data-index": i,
+        title: t("listen_option", { n: i + 1 }), "aria-label": t("listen_option", { n: i + 1 }),
+        onclick: (e) => { e.stopPropagation(); sayOption(text, row); },
+      }));
+      row.lastChild.innerHTML = SPEAKER_SVG;
+      return row;
+    }));
+}
+
+function sayOption(text, row) {
+  // Plays one option, and marks its row while it plays (the next one, or any other sound, stops it).
+  document.querySelectorAll(".opt-row.playing").forEach(r => r.classList.remove("playing"));
+  if (!canSpeak()) return;
+  stopSpeaking();
+  if (state.card) state.card.audioPlays += 1;
+  row.classList.add("playing");
+  say(text, 0.9, "f", speakRun).finally(() => row.classList.remove("playing"));
 }
 
 function pictureOptions(urls, onPick) {
@@ -913,11 +1269,16 @@ function pictureOptions(urls, onPick) {
 
 function rubricLine(rubric, ask) {
   // The rubric (Greek, translatable), then the item's question or situation in the UI language,
-  // always visible: the question is never only in the hidden translation.
+  // always visible: the question is never only in the hidden translation. The one exception is an
+  // item that asks it in Greek too, at the learner's level (ask.el; the maintainer's wish of
+  // 2026-12-02, flag 22): then the question is read in Greek, every word tappable, with the
+  // learner's language one tap away under "Translate", as for the rubric (also in a mock: it is the
+  // question, not an answer).
   const askText = ask ? tr(ask) : null;
   return [
     rubric?.el ? h("div", { class: "rubric" }, ...translatable(greekText(rubric.el, { cls: "el" }), tr(rubric), { rubric: true })) : null,
-    askText ? h("p", { class: "ask" }, askText) : null,
+    ask?.el ? h("div", { class: "ask ask-el" }, ...translatable(greekText(ask.el, { tag: "p", cls: "el" }), askText, { rubric: true }))
+      : askText ? h("p", { class: "ask" }, askText) : null,
   ];
 }
 
@@ -1032,7 +1393,7 @@ RENDERERS.form = (card) => {
     cue.person ? h("span", { class: "chip" }, t(`person_${cue.person}`)) : null);
   const parts = card.text.split(/(\{\w+\})/);
   const inputs = {};
-  let keyboard = null;
+  const typed = [];
   const sentence = h("p", { class: "sentence el", lang: "el" });
   const send = () => {
     if (Object.values(inputs).some(i => !i.value.trim())) return;
@@ -1047,10 +1408,11 @@ RENDERERS.form = (card) => {
       inputs[gap] = { value: "", el: slot };
       sentence.append(slot);
     } else {
-      const { input, board } = greekInput(send, t("type_form"));
+      // Every typed gap types with the one keyboard under the sentence.
+      const { input } = greekInput(send, t("type_form"), { keyboard: false });
       input.classList.add("inline");
       inputs[gap] = input;
-      keyboard = keyboard || board;
+      typed.push(input);
       sentence.append(input);
     }
   }
@@ -1058,16 +1420,29 @@ RENDERERS.form = (card) => {
   btn.disabled = false;
   const blocks = [rubricLine(card.rubric, card.ask), cueLine, ...translatable(sentence, tr(card.translation))];
   const gapWithOptions = Object.keys(card.options || {});
-  if (gapWithOptions.length) {
-    const gap = gapWithOptions[0];
-    blocks.push(optionList(card.options[gap], true, (i) => {
-      inputs[gap].value = card.options[gap][i];
-      inputs[gap].el.textContent = card.options[gap][i];
-      inputs[gap].el.classList.remove("empty");
-      submit({ answers: { [gap]: card.options[gap][i] } }, { formInputs: inputs, pickedIndex: i });
-    }));
+  if (gapWithOptions.length && gapWithOptions.length === Object.keys(inputs).length) {
+    // The gaps are filled in order: the options of the first empty gap are shown (it is marked), and
+    // the card is answered once the last one is filled. (Until 2026-11-30 only the first gap's options
+    // were shown and only that gap was sent, so a card with two gaps ended in an error.)
+    const holder = h("div", { class: "gap-options" });
+    let at = 0;
+    const show = () => {
+      const gap = gapWithOptions[at];
+      for (const [g, x] of Object.entries(inputs)) x.el.classList.toggle("active", g === gap && gapWithOptions.length > 1);
+      holder.replaceChildren(optionList(card.options[gap], true, (i) => {
+        inputs[gap].value = card.options[gap][i];
+        inputs[gap].el.textContent = card.options[gap][i];
+        inputs[gap].el.classList.remove("empty", "active");
+        at += 1;
+        if (at < gapWithOptions.length) return show();
+        submit({ answers: Object.fromEntries(gapWithOptions.map(g => [g, inputs[g].value])) },
+               { formInputs: inputs, pickedIndex: i });
+      }));
+    };
+    show();
+    blocks.push(holder);
   } else {
-    blocks.push(keyboard, row);
+    blocks.push(typed.length ? sharedKeyboard(typed) : null, row);
   }
   return h("article", { class: "card" }, ...blocks, h("div", { class: "slot" }));
 };
@@ -1075,7 +1450,7 @@ RENDERERS.form = (card) => {
 RENDERERS.mcq = (card) => {
   const prompt = greekText(card.prompt.el, { tag: "p", cls: "prompt-greek" });
   const question = h("div", { class: "question" }, ...translatable(prompt, tr(card.prompt)));
-  const opts = optionList(card.options, true, (i) => submit({ choice: i }, { pickedIndex: i }));
+  const opts = optionList(card.options, card.options.every(readsAsGreek), (i) => submit({ choice: i }, { pickedIndex: i }));
   return h("article", { class: "card" }, rubricLine(card.rubric, card.ask), stimulusBlock(card), question, opts, h("div", { class: "slot" }));
 };
 
@@ -1219,10 +1594,9 @@ RENDERERS.categorise = (card) => {
 };
 
 RENDERERS.table_fill = (card) => {
-  // A table with typed cells (B1 comparison and note-taking). Each cell has its own Greek
-  // keyboard, shown while that cell has the focus.
+  // A table with typed cells (B1 comparison and note-taking). One Greek keyboard under the
+  // table types into whichever cell has (or last had) the focus.
   const inputs = [];
-  const boards = [];
   const send = () => {
     if (inputs.some(i => !i.value.trim())) return;
     submit({ answers: inputs.map(i => i.value) }, { tableInputs: inputs });
@@ -1234,16 +1608,13 @@ RENDERERS.table_fill = (card) => {
     h("th", { scope: "row", lang: "el" }, greekText(label)),
     card.columns.map((_, j) => {
       if (!card.cells[i][j]) return h("td", { class: "given el", lang: "el" }, card.given?.[i]?.[j] ?? "");
-      const { input, board } = greekInput(() => {
+      const { input } = greekInput(() => {
         const next = inputs[inputs.indexOf(input) + 1];
         if (next) next.focus(); else send();
-      }, `${label} · ${card.columns[j]}`);
+      }, `${label} · ${card.columns[j]}`, { keyboard: false });
       input.classList.add("cell-input");
       input.addEventListener("input", refresh);
-      input.addEventListener("focus", () => boards.forEach(b => { b.hidden = b !== board; }));
-      board.hidden = true;
       inputs.push(input);
-      boards.push(board);
       return h("td", {}, input);
     })));
   state.card.paintTable = (answer, parts) => {
@@ -1251,15 +1622,28 @@ RENDERERS.table_fill = (card) => {
       input.classList.add(parts[k] ? "right" : "wrong");
       if (!parts[k]) input.after(h("span", { class: "fix el", lang: "el" }, `→ ${answer[k]}`));
     });
-    boards.forEach(b => { b.hidden = true; });
+    hint.remove();  // "type in each empty cell" has nothing left to say
   };
-  if (boards[0]) boards[0].hidden = false;
+  const hint = h("p", { class: "muted small" }, t("table_hint"));
   return h("article", { class: "card" }, rubricLine(card.rubric, card.ask), stimulusBlock(card),
     card.prompt?.el ? greekText(card.prompt.el, { tag: "p", cls: "prompt-greek" }) : null,
-    h("div", { class: "table-wrap" }, h("table", { class: "fill-table" }, h("thead", {}, head), h("tbody", {}, body))),
-    h("p", { class: "muted small" }, t("table_hint")),
-    ...boards, row, h("div", { class: "slot" }));
+    tableWrap(h("table", { class: "fill-table" }, h("thead", {}, head), h("tbody", {}, body))),
+    hint, inputs.length ? sharedKeyboard(inputs) : null, row, h("div", { class: "slot" }));
 };
+
+function tableWrap(table) {
+  // A table that may be wider than a phone scrolls sideways in its box; the edge it can still
+  // scroll towards fades out, so a cut-off column reads as "there is more".
+  const wrap = h("div", { class: "table-wrap" }, table);
+  const fade = () => {
+    const rest = wrap.scrollWidth - wrap.clientWidth;
+    wrap.classList.toggle("more-right", rest - wrap.scrollLeft > 2);
+    wrap.classList.toggle("more-left", rest > 2 && wrap.scrollLeft > 2);
+  };
+  wrap.addEventListener("scroll", fade, { passive: true });
+  if ("ResizeObserver" in window) new ResizeObserver(fade).observe(wrap);
+  return wrap;
+}
 
 function countWords(text) {
   return text.split(/\s+/).filter(w => /[\p{L}\p{N}]/u.test(w)).length;
@@ -1281,7 +1665,7 @@ RENDERERS.write = (card) => {
   const { input, board } = greekInput(() => {}, t("write_label"), { multiline: true });
   const counter = h("p", { class: "muted small word-count" }, t("word_count", { n: 0, lo, hi }));
   const save = h("button", { class: "primary", type: "button", disabled: true,
-    onclick: () => submit({ text: input.value }, { typed: input }) }, t("write_save"));
+    onclick: () => submit({ text: input.value }, { typed: input }) }, t(state.demo ? "demo_write_send" : "write_save"));
   if (state.mock) {
     // In a mock, the text is saved as a draft while it is written, so an interruption loses nothing.
     let timer = null;
@@ -1364,6 +1748,10 @@ RENDERERS.speak = (card) => {
     ? h("div", { class: "useful" }, h("p", { class: "small" }, t("speak_useful")),
         h("ul", {}, card.useful.map(u => h("li", {}, greekText(u, { cls: "el" })))))
     : null;
+  if (state.demo) {  // the demo keeps no recordings: say it aloud instead
+    recordBtn.hidden = true;
+    note.textContent = t("demo_no_record");
+  }
   return h("article", { class: "card speak-card" }, rubricLine(card.rubric, card.ask), openTaskPrompt(card), useful, note,
     h("div", { class: "actions" }, recordBtn, useBtn), player,
     h("div", { class: "actions check-row" }, aloud, skipButton()), h("div", { class: "slot" }));
@@ -1375,10 +1763,12 @@ function openTaskFeedback(card, result, ui) {
   if (ui.skipped) {
     parts.push(h("p", {}, t("skipped_line")));
   } else if (card.type === "write") {
-    parts.push(h("p", { class: "verdict" }, t("write_saved")), h("p", {}, t("write_saved_line")));
+    parts.push(h("p", { class: "verdict" }, t(result.demo ? "demo_write_done" : "write_saved")),
+      h("p", {}, t(result.demo ? "demo_open_task" : "write_saved_line")));
   } else {
     parts.push(h("p", { class: "verdict" }, t("speak_done")));
     if (result.submission_id) parts.push(h("p", {}, t("speak_saved_line")));
+    if (result.demo) parts.push(h("p", { class: "small muted" }, t("demo_open_task")));
     if (card.model?.el) {
       parts.push(h("p", { class: "small" }, t("speak_model")),
         h("div", { class: "example" }, speakButton(card.model.el, true),
@@ -1409,7 +1799,9 @@ async function submit(response, ui = {}) {
       lookups: c.lookups,
     });
   } catch { return showError(); }
+  state.lastAnswer = { item_key: c.data.item_key, given: response, correct: result.correct, expected: result.answer };
   showFeedback(result, ui);
+  screenChanged();
 }
 
 function showFeedback(result, ui) {
@@ -1417,6 +1809,8 @@ function showFeedback(result, ui) {
   const slot = cardRoot().querySelector(".slot");
   const parts = [];
   if (state.card.revealTranscript) state.card.revealTranscript();
+  // Once answered, the on-screen keys have nothing left to type into.
+  cardRoot().querySelectorAll(".keyboard").forEach(k => k.remove());
 
   if (card.type === "write" || card.type === "speak") {
     cardRoot().querySelector(".check-row")?.remove();
@@ -1451,19 +1845,24 @@ function showFeedback(result, ui) {
       parts.push(h("div", { class: "example" }, speakButton(card.speak, true), greekText(card.el || card.speak, { cls: "el" })));
     }
   } else if (card.type === "form") {
-    for (const [g, input] of Object.entries(ui.formInputs || {})) {
-      const el = input.el || input;
-      el.classList.add(result.parts.length && result.correct ? "right" : "wrong");
-    }
+    // Each gap by its own result, in the server's gap order (flags 23-24: with one gap right and one
+    // wrong, both were drawn wrong).
+    const order = gapOrder(Object.keys(ui.formInputs || {}));
+    order.forEach((g, i) => {
+      const input = ui.formInputs[g];
+      (input.el || input).classList.add(result.parts[i] ? "right" : "wrong");
+    });
     cardRoot().querySelectorAll(".option").forEach((b, i) => {
       const text = b.lastChild.textContent;
       if (Object.values(result.answer).includes(text)) b.classList.add("right");
       else if (i === ui.pickedIndex) b.classList.add("wrong");
     });
-    const right = Object.values(result.answer).join(", ");
+    // With several gaps, the right forms of the gaps that were wrong.
+    const right = (order.length > 1 ? order.filter((g, i) => !result.parts[i]) : order).map(g => result.answer[g]).join(", ");
     parts.push(h("div", { class: "example" }, speakButton(card.text.replace(/\{(\w+)\}/g, (_, g) => result.answer[g]), true),
       greekText(card.text.replace(/\{(\w+)\}/g, (_, g) => result.answer[g]), { tag: "p", cls: "el" })));
     if (!result.correct) parts.push(h("p", {}, t("answer_is", { answer: right })));
+    if (order.length > 1) parts.push(h("p", {}, t("parts_score", { right: result.parts.filter(Boolean).length, total: result.parts.length })));
   } else if (card.type === "true_false") {
     cardRoot().querySelectorAll(".statement").forEach((row, i) => {
       const right = result.answer[i];
@@ -1618,8 +2017,11 @@ async function renderWriting() {
       h("span", { class: "muted small" }, `${fmtDate(s.ts)} · ${t(s.kind === "speaking" ? "kind_speaking" : "kind_writing")}`),
       h("span", { class: "el", lang: "el" }, (s.prompt?.el || "").slice(0, 90) + ((s.prompt?.el || "").length > 90 ? "…" : "")),
       h("span", { class: `badge ${s.status}` }, s.status === "marked" ? t("status_marked") : t("status_waiting")))));
+  const waiting = res.submissions.filter(s => s.status !== "marked").length;
+  const markNow = waiting && !state.demo ? h("p", {}, h("button", { class: "secondary small-btn", type: "button",
+    onclick: () => window.oknos.openAction?.("mark", null) }, icon("coach"), t("wr_mark_now", { n: waiting }))) : null;
   app.replaceChildren(...appBar(null),
-    h("section", { class: "summary writing" }, h("h1", {}, t("your_writing")),
+    h("section", { class: "summary writing" }, h("h1", {}, t("your_writing")), markNow,
       rows.length ? h("ul", { class: "sub-list" }, rows) : h("p", { class: "muted" }, t("no_writing"))));
 }
 
@@ -1710,10 +2112,10 @@ function lessonTile(cur, words) {
     actions.push(h("button", { class: "secondary small-btn", type: "button",
       onclick: () => startSession("choose", [], { what: "all", stage: st.id, minutes: 10 }) }, t("stage_practise")));
   }
-  return h("section", { class: "tile lesson-tile" },
+  return h("section", { class: "home-block lesson-tile" },
     h("p", { class: "eyebrow" }, t("home_lesson", { n: cur.stages_done + 1, total: cur.stages_total })),
     h("button", { class: "lesson-head", type: "button", onclick: () => go("stage", st.id) },
-      ropeRing(st.core ? st.learned / st.core : 0, ringLabel(stageName(st), cur.stages_done + 1), 56),
+      ropeRing(st.core ? st.learned / st.core : 0, ringLabel(stageName(st), cur.stages_done + 1), 64),
       h("span", {}, h("strong", { class: "lesson-name" }, stageName(st)),
         st.theme ? h("span", { class: "muted lesson-theme" }, tr(st.theme)) : null)),
     progressBar(st.learned, st.core),
@@ -1721,7 +2123,7 @@ function lessonTile(cur, words) {
       st.chapter?.read ? ` · ✓ ${t("ch_was_read")}` : ""].join("")),
     words?.lesson?.length ? [h("p", { class: "eyebrow strip-head" }, t("home_in_lesson")), wordStrip(words.lesson)] : null,
     cur.next ? h("p", { class: "small muted" }, t("stage_next", { name: stageName(cur.next) })) : null,
-    h("div", { class: "tile-actions" }, actions));
+    h("div", { class: "row-btn" }, actions));
 }
 
 const LEVEL_NAMES = { A1: "lvl_a1", A2: "lvl_a2", B1: "lvl_b1" };
@@ -2040,7 +2442,7 @@ async function renderVerbs() {
     return h("details", { class: `verb${v.open ? "" : " locked"}` },
       h("summary", {}, h("span", { class: "el", lang: "el" }, v.lemma), " ",
         h("span", { class: "muted small" }, v.open ? t("v_known", { n: v.known, total: v.forms.length }) : t("w_locked"))),
-      h("div", { class: "table-wrap" }, table), practise);
+      tableWrap(table), practise);
   });
   // Lesson by lesson: the lessons reached come first, each under its name; the verbs of later
   // lessons wait in one folded group, so the page is not a long list of greyed-out rows.
@@ -2103,7 +2505,7 @@ const CHAPTER_BLOCKS = {
   prose: (b) => h("div", { class: "ch-prose" }, paragraphs(tr(b))),
 
   dialogue: (b) => {
-    const lines = b.lines.map(ln => h("div", { class: "ch-line" },
+    const lines = b.lines.map(ln => h("div", { class: "ch-line", onclick: (e) => pickLine(e.currentTarget, ln) },
       h("span", { class: "who", lang: "el" }, ln.who),
       h("div", { class: "said" },
         h("div", { class: "said-el" }, greekText(ln.el, { cls: "el" }), speakButton(ln.el, true, ln.role)),
@@ -2125,7 +2527,7 @@ const CHAPTER_BLOCKS = {
 
   table: (b) => h("figure", { class: "ch-table" },
     b.caption ? h("figcaption", {}, inlineText(tr(b.caption), "span")) : null,
-    h("div", { class: "table-wrap" }, h("table", {},
+    tableWrap(h("table", {},
       // a cell is Greek (a string) or an explanation in both languages ({tr, en})
       h("thead", {}, h("tr", {}, b.head.map(c => h("th", {}, typeof c === "string" ? greekText(c, { tappable: false }) : inlineText(tr(c), "span"))))),
       // a row headed in Greek has a ▶ (`says`: a letter is read as its alphabet card says it, "άλφα. ταξί")
@@ -2157,17 +2559,21 @@ const CHAPTER_BLOCKS = {
   },
 };
 
+function pickLine(row, ln) {
+  // A line the learner tapped is what "this sentence" means to the chat.
+  document.querySelectorAll(".ch-line.picked").forEach(r => r.classList.remove("picked"));
+  row.classList.add("picked");
+  state.pickedLine = { who: ln.who || "", el: ln.el, tr: tr(ln) || "" };
+  screenChanged();
+}
+
 function sectionFlag(stage, index) {
-  const btn = h("button", { class: "flag ch-flag", type: "button", title: t("ch_flag"), "aria-label": t("ch_flag") }, icon("flag"));
-  btn.addEventListener("click", async () => {
-    const note = window.prompt(t("ch_flag"));
-    if (note === null) return;
-    try {
-      await api(`/api/chapters/${encodeURIComponent(stage)}/flag`, { section: index, note });
-      btn.textContent = "✓";
-      btn.title = t("ch_flag_thanks");
-      btn.disabled = true;
-    } catch { /* the flag is optional */ }
+  const btn = h("button", { class: "flag ch-flag", type: "button", title: t("ch_flag"), "aria-label": t("ch_flag"), "aria-haspopup": "dialog" }, icon("flag"));
+  btn.addEventListener("click", () => {
+    if (report?.back === btn) return closeReport();
+    openReport(btn, { stage, section: index }, { onSent: () => {
+      btn.classList.add("sent"); btn.disabled = true; btn.title = t("ch_flag_thanks"); btn.setAttribute("aria-label", t("ch_flag_thanks"));
+    } });
   });
   return btn;
 }
@@ -2180,6 +2586,7 @@ async function renderChapter(stageId) {
     app.replaceChildren(...appBar("book"), h("div", { class: "center-note" }, t("ch_none")));
     return;
   }
+  state.chapter = { stage: stageId, title: tr(ch.title) };
   const seen = new Set(ch.read?.sections || []);
   const bar = h("span", { style: `width:${Math.round((seen.size / ch.sections.length) * 100)}%` });
   const ctx = { stage: stageId };
@@ -2213,7 +2620,7 @@ async function renderChapter(stageId) {
   const pods = await podsP;
   const podLine = pods[stageId] ? h("p", { class: "ch-pod" }, podListenLink(pods[stageId])) : null;
   app.replaceChildren(
-    ...appBar("book"),
+    ...appBar("book", { focus: true }),
     h("div", { class: "reader-progress", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": 100 }, bar),
     crumb("book", t("nav_book")),
     h("article", { class: "reader" },
@@ -2322,6 +2729,12 @@ function readinessBar(u) {
   return bar;
 }
 
+function stateMark(st, text) {
+  // A state in a table's row: a small dot and its words, muted (olive above the line, terracotta below, Aegean close).
+  const dot = { above: "good", below: "bad", unclear: "accent" }[st] || "";
+  return h("span", { class: "st" }, h("i", { class: `dot ${dot}`, "aria-hidden": "true" }), text);
+}
+
 function unitLine(u) {
   if (u.state === "no_evidence") {
     return u.marked_by === "coach" && u.evidence === 0 ? t("r_not_scored")
@@ -2332,14 +2745,18 @@ function unitLine(u) {
 }
 
 function verdictText(v, short) {
+  return verdictParts(v, short).join(" ");
+}
+
+function verdictParts(v, short) {
   // The verdict, then which units decide it: below the line, too close, or without evidence.
   const parts = [t(`verdict_${v.state}`, { exam: short })];
-  if (v.state === "no_evidence") return parts[0];
+  if (v.state === "no_evidence") return parts;
   const list = (units) => (units || []).map(unitName).join(", ");
   if (v.below?.length) parts.push(t("verdict_below", { units: list(v.below) }));
   if (v.unclear?.length) parts.push(t("verdict_close", { units: list(v.unclear) }));
   if (v.no_evidence?.length) parts.push(t("verdict_none", { units: list(v.no_evidence) }));
-  return parts.join(" ");
+  return parts;
 }
 
 function examTile(home) {
@@ -2355,13 +2772,15 @@ function examTile(home) {
       try { localStorage.setItem("gc-exam", id); } catch { /* fine */ }
       rerender();
     } }, brief[id].short)));
-  const rows = r.units.map(u => h("div", { class: "area runit mini" },
-    h("span", { class: "area-name" }, unitName(u.unit)), readinessBar(u)));
-  return h("section", { class: "tile exam-tile" },
-    h("div", { class: "tile-top" }, h("p", { class: "eyebrow" }, icon("target"), t("exam_today")), sw),
-    h("p", { class: "weakest" }, verdictText({ state: r.verdict, ...Object.fromEntries(["below", "unclear", "no_evidence"].map(st => [st, r.units.filter(u => u.state === st).map(u => u.unit)])) }, r.short)),
-    h("div", { class: "areas" }, rows),
-    navLink("exam", [t("home_exam_link"), icon("arrow")], null, "tile-link"));
+  const rows = r.units.map(u => h("div", { class: "unit" },
+    h("span", {}, unitName(u.unit)), readinessBar(u),
+    h("span", { class: "num" }, u.state === "no_evidence" ? "—" : `${num(u.estimate)}/${num(u.points)}`)));
+  const [verdict, ...why] = verdictParts({ state: r.verdict, ...Object.fromEntries(["below", "unclear", "no_evidence"].map(st => [st, r.units.filter(u => u.state === st).map(u => u.unit)])) }, r.short);
+  return h("section", { class: "home-block exam-block" },
+    h("div", { class: "label-row" }, h("p", { class: "eyebrow" }, t("exam_today")), sw),
+    h("p", { class: "verdict" }, h("strong", {}, verdict), why.length ? why.join(" ") : null),
+    h("div", { class: "units" }, rows),
+    navLink("exam", [t("home_exam_link"), icon("arrow")], null, "more"));
 }
 
 function techniqueBlock(u) {
@@ -2437,12 +2856,10 @@ function mocksSection(data) {
 async function renderExam() {
   closePopover();
   state.mock = null;
-  let data, home;
-  try { [data, home] = await Promise.all([api("/api/exam"), api("/api/home")]); } catch { return showError(); }
-  const stats = home.stats;
-  const progress = stats.answers_total ? h("section", { class: "progress-pair" },
-    h("h2", { class: "section-title" }, t("progress_title")),
-    h("div", { class: "pair" }, consistencyGrid(stats), standing(stats))) : null;
+  let data;
+  try { data = await api("/api/exam"); } catch { return showError(); }
+  // The 28 days, words and areas that were here moved to the Progress screen (2026-12-02).
+  const progress = h("p", { class: "progress-link" }, navLink("progress", [t("home_progress_link"), icon("arrow")], null, "tile-link"));
   const examCards = data.exams.map(e => {
     const r = e.readiness;
     const rows = r.units.map(u => {
@@ -2453,7 +2870,7 @@ async function renderExam() {
         : t("r_untimed");
       return h("div", { class: `exam-unit ${u.state}` },
         h("div", { class: "area runit" }, h("span", { class: "area-name" }, unitName(u.unit)), readinessBar(u),
-          h("span", { class: `chip state-${u.state}` }, t(`state_${u.state}`))),
+          stateMark(u.state, t(`state_${u.state}`))),
         h("p", { class: "small" }, unitLine(u)),
         h("p", { class: "muted small" }, u.state === "no_evidence" ? "" : t("r_evidence", { n: u.evidence, timed: u.timed, date: u.last ? fmtDate(u.last) : "–" }), " ", mockLine),
         h("details", { class: "coverage" }, h("summary", { class: "small" }, t("coverage_title")),
@@ -2502,8 +2919,294 @@ async function renderExam() {
     h("section", { class: "ex-head" },
       h("div", {}, h("p", { class: "eyebrow" }, t("nav_exam")), h("h1", {}, t("exam_title")), h("p", { class: "muted" }, t("exam_honest"))),
       exSwitch),
-    ...examCards, progress, planSection(data), mocksSection(data),
+    ...examCards, progress,
+    state.demo ? null : h("div", { class: "tile-actions ex-coach" },
+      h("button", { class: "secondary small-btn", type: "button", onclick: () => window.oknos.openAction?.("plan", null) }, icon("coach"), t("ex_coach_plan")),
+      h("button", { class: "secondary small-btn", type: "button", onclick: () => window.oknos.openAction?.("mock", null) }, icon("coach"), t("ex_coach_mock"))),
+    planSection(data), mocksSection(data),
     h("p", { class: "muted small" }, t("exam_legal")));
+}
+
+// ---------- progress: the learner's record as a dashboard (?progress, GET /api/progress, 2026-12-02) ----------
+
+const LOCALE = () => (state.lang === "tr" ? "tr-TR" : "en-GB");
+const intl = (n) => Math.round(n || 0).toLocaleString(LOCALE());
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const dayOf = (iso) => new Date(`${iso}T12:00:00`);
+const monthShort = (iso) => dayOf(iso).toLocaleDateString(LOCALE(), { month: "short" });
+const weekdayShort = (iso) => dayOf(iso).toLocaleDateString(LOCALE(), { weekday: "narrow" });
+
+function pgSvg(w, hgt, inner, label, cls = "") {
+  // A chart: drawn in a viewBox, scaled to the panel's width; the label is what a screen reader hears.
+  return svgEl(`<svg class="pg-chart ${cls}" viewBox="0 0 ${w} ${hgt}" role="img" aria-label="${esc(label)}">${inner}</svg>`);
+}
+
+function pgPanel(title, cls, ...body) {
+  return h("section", { class: `pg-panel ${cls}` }, h("h2", {}, title), ...body);
+}
+
+function pgEmpty(text) {
+  return h("p", { class: "pg-empty muted small" }, text);
+}
+
+function pgHeatLevel(d) {
+  if (!d.answers) return d.read ? 1 : 0;
+  return d.minutes < 5 ? 1 : d.minutes < 12 ? 2 : d.minutes < 25 ? 3 : 4;
+}
+
+function pgHeatmap(days, today) {
+  // The calendar: a column per week (Monday on top), a square per day, darker for more minutes.
+  const cell = 13, gap = 3, step = cell + gap, left = 0, top = 16;
+  const weeks = Math.ceil(days.length / 7);
+  let marks = "", months = "", lastMonth = "";
+  days.forEach((d, i) => {
+    const col = Math.floor(i / 7), row = i % 7;
+    const x = left + col * step, y = top + row * step;
+    const lvl = pgHeatLevel(d);
+    const tip = d.answers ? t("pg_day_tip", { date: fmtDate(d.date), minutes: num(d.minutes), answers: d.answers })
+      : d.read ? t("pg_day_read", { date: fmtDate(d.date) }) : t("grid_none", { date: fmtDate(d.date) });
+    marks += `<rect class="pg-heat l${lvl}${d.date === today ? " today" : ""}${!d.answers && d.read ? " read" : ""}" x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3"><title>${esc(tip)}</title></rect>`;
+    const m = d.date.slice(0, 7);
+    if (row === 0 && m !== lastMonth) {
+      if (lastMonth || d.date.slice(8) <= "07") months += `<text class="pg-axis" x="${x}" y="10">${esc(monthShort(d.date))}</text>`;
+      lastMonth = m;
+    }
+  });
+  return pgSvg(left + weeks * step, top + 7 * step, months + marks, t("pg_calendar"), "pg-heatmap");
+}
+
+function pgLegend() {
+  return h("div", { class: "pg-legend small muted" }, t("pg_less"),
+    ...[0, 1, 2, 3, 4].map(l => svgEl(`<svg width="13" height="13" viewBox="0 0 13 13" aria-hidden="true"><rect class="pg-heat l${l}" width="13" height="13" rx="3"/></svg>`)),
+    t("pg_more"));
+}
+
+function pgBars(values, { labels = [], line = null, fmt: f = intl, max = null, tips = [], cls = "", label = "" } = {}) {
+  // Bars with a value above each, an optional dashed line (the plan's minutes), labels under some.
+  const W = 600, H = 190, top = 22, bottom = 22, n = values.length, slot = W / n, bw = Math.min(30, slot * 0.6);
+  const peak = max ?? Math.max(1, ...values.map(v => v || 0), line || 0);
+  const y = (v) => top + (H - top - bottom) * (1 - (v || 0) / peak);
+  let out = `<line class="pg-base" x1="0" x2="${W}" y1="${H - bottom}" y2="${H - bottom}"/>`;
+  values.forEach((v, i) => {
+    const x = i * slot + (slot - bw) / 2;
+    const tip = tips[i] ? `<title>${esc(tips[i])}</title>` : "";
+    if (v === null || v === undefined) {
+      out += `<line class="pg-none" x1="${x}" x2="${x + bw}" y1="${H - bottom - 2}" y2="${H - bottom - 2}">${tip}</line>`;
+    } else {
+      const top0 = y(v);
+      out += `<rect class="pg-bar ${i === n - 1 ? "now" : ""}" x="${fmt(x)}" y="${fmt(top0)}" width="${fmt(bw)}" height="${fmt(Math.max(v ? 2 : 0, H - bottom - top0))}" rx="4">${tip}</rect>`;
+      if (v) out += `<text class="pg-val" x="${fmt(x + bw / 2)}" y="${fmt(top0 - 6)}" text-anchor="middle">${esc(f(v))}</text>`;
+    }
+    if (labels[i]) out += `<text class="pg-axis" x="${fmt(x + bw / 2)}" y="${H - 6}" text-anchor="middle">${esc(labels[i])}</text>`;
+  });
+  if (line) out += `<line class="pg-goal" x1="0" x2="${W}" y1="${fmt(y(line))}" y2="${fmt(y(line))}"/>`;
+  return pgSvg(W, H, out, label, `pg-bars ${cls}`);
+}
+
+function pgStat(value, label, sub = null, visual = null, cls = "", foot = null) {
+  return h("div", { class: `pg-stat ${cls}` }, visual,
+    h("div", {}, h("strong", { class: "pg-num" }, value), h("span", { class: "pg-label" }, label),
+      sub ? h("span", { class: "small muted" }, sub) : null, foot));
+}
+
+function pgWeeks(p) {
+  // Minutes, answers or accuracy, week by week: one chart, three views.
+  const box = h("div", { class: "pg-weeks" });
+  const views = ["minutes", "answers", "accuracy"];
+  let view = "minutes";
+  const labels = p.weeks.map((w, i) => (i % 2 === p.weeks.length % 2 ? "" : shortDate(w.start)));
+  const tips = p.weeks.map(w => t("pg_week_tip", { date: fmtDate(w.start), minutes: w.minutes, answers: w.answers, days: w.days,
+    pct: w.accuracy === null ? "–" : pct(w.accuracy) }));
+  const paint = () => {
+    const vals = p.weeks.map(w => view === "accuracy" ? (w.accuracy === null ? null : pct(w.accuracy)) : w[view]);
+    const chart = pgBars(vals, { labels, tips, line: view === "minutes" ? p.budget_minutes_week : null, max: view === "accuracy" ? 100 : null,
+      fmt: view === "accuracy" ? (v) => `${v}%` : intl, label: t(`pg_view_${view}`) });
+    const sw = h("div", { class: "lang-switch pg-switch", role: "group", "aria-label": t("pg_weeks") },
+      views.map(v => h("button", { type: "button", "aria-pressed": String(v === view), onclick: () => { view = v; paint(); } }, t(`pg_view_${v}`))));
+    const note = view === "minutes" && p.budget_minutes_week ? t("pg_goal_line", { n: p.budget_minutes_week })
+      : view === "accuracy" ? t("pg_accuracy_line") : t("pg_answers_line");
+    box.replaceChildren(sw, chart, h("p", { class: "small muted" }, note));
+  };
+  paint();
+  return box;
+}
+
+function pgWordsChart(weeks) {
+  // Words met and words answered right at least once, week by week (the database keeps no past intervals).
+  const W = 600, H = 170, top = 16, bottom = 22, n = weeks.length;
+  const peak = Math.max(1, ...weeks.map(w => w.words_met));
+  const x = (i) => 8 + (W - 60) * (n === 1 ? 1 : i / (n - 1));
+  const y = (v) => top + (H - top - bottom) * (1 - v / peak);
+  const path = (key) => weeks.map((w, i) => `${i ? "L" : "M"}${fmt(x(i))} ${fmt(y(w[key]))}`).join(" ");
+  const area = (key) => `${path(key)} L${fmt(x(n - 1))} ${H - bottom} L${fmt(x(0))} ${H - bottom} Z`;
+  const last = weeks[n - 1];
+  let out = `<line class="pg-base" x1="0" x2="${W}" y1="${H - bottom}" y2="${H - bottom}"/>`
+    + `<path class="pg-area met" d="${area("words_met")}"/><path class="pg-line met" d="${path("words_met")}"/>`
+    + `<path class="pg-area right" d="${area("words_right")}"/><path class="pg-line right" d="${path("words_right")}"/>`
+    + `<circle class="pg-dot met" cx="${fmt(x(n - 1))}" cy="${fmt(y(last.words_met))}" r="4"/>`
+    + `<circle class="pg-dot right" cx="${fmt(x(n - 1))}" cy="${fmt(y(last.words_right))}" r="4"/>`
+    + `<text class="pg-val" x="${fmt(x(n - 1) + 9)}" y="${fmt(y(last.words_met) + 4)}">${intl(last.words_met)}</text>`
+    + (last.words_right !== last.words_met ? `<text class="pg-val right" x="${fmt(x(n - 1) + 9)}" y="${fmt(Math.max(y(last.words_right) + 4, y(last.words_met) + 18))}">${intl(last.words_right)}</text>` : "");
+  weeks.forEach((w, i) => { if (i % 3 === (n - 1) % 3) out += `<text class="pg-axis" x="${fmt(x(i))}" y="${H - 6}" text-anchor="middle">${esc(shortDate(w.start))}</text>`; });
+  return pgSvg(W, H, out, t("pg_words_chart"), "pg-words-chart");
+}
+
+function pgStatusBar(c) {
+  // Every word card now: known well, learned, learning, not seen yet.
+  const parts = [["known", c.known], ["secure", c.secure], ["learning", c.learning], ["new", c.new]];
+  return h("div", { class: "pg-status" },
+    h("div", { class: "pg-status-bar", role: "img", "aria-label": parts.map(([k, n]) => `${t(STATUS_KEYS[k])}: ${n}`).join(", ") },
+      parts.map(([k, n]) => n ? h("span", { class: `st-${k}`, style: `flex-grow:${n}`, title: `${t(STATUS_KEYS[k])}: ${n}` }) : null)),
+    h("ul", { class: "pg-keys small" }, parts.map(([k, n]) => h("li", {}, h("i", { class: `st-${k}` }), `${t(STATUS_KEYS[k])} `, h("strong", {}, intl(n))))));
+}
+
+function pgDue(p) {
+  const vals = p.due.map(d => d.words + d.other);
+  const labels = p.due.map((d, i) => (i === 0 ? t("pg_today") : i % 2 ? "" : weekdayShort(d.date)));
+  const tips = p.due.map((d, i) => t("pg_due_tip", { date: fmtDate(d.date), words: d.words, other: d.other }) + (i === 0 && p.overdue ? ` · ${t("pg_overdue", { n: p.overdue })}` : ""));
+  return pgBars(vals, { labels, tips, label: t("pg_due"), cls: "pg-due" });
+}
+
+function pgCourse(c) {
+  // Every lesson of the book as its ring; the current one stands out.
+  return h("div", { class: "pg-rings" }, c.stages.map(st => {
+    const name = stageName(st);
+    // "Lesson 3 · Where do you live?": the number goes in the ring, the rest under it
+    const m = name.match(/^\D*?(\d+)\s*[·:.\-–]\s*(.+)$/);
+    const b = h("button", { type: "button", class: `pg-ring ${st.state}`, title: `${name} · ${t("stage_secure", { n: st.learned, total: st.core })}`,
+      onclick: () => go("stage", st.id) },
+      ropeRing(st.core ? st.learned / st.core : st.mastered ? 1 : 0, m ? m[1] : "", 46),
+      h("span", { class: "pg-ring-name" }, m ? m[2] : name));
+    if (st.state === "current") b.setAttribute("aria-current", "step");
+    return b;
+  }));
+}
+
+function pgAreas(p) {
+  const rows = p.areas.filter(a => a.n).map(a => {
+    const delta = a.enough && a.before !== null ? pct(a.accuracy) - pct(a.before) : null;
+    return h("div", { class: "pg-area-row" },
+      h("span", { class: "area-name" }, areaName(a.area)),
+      a.enough ? h("span", { class: "area-bar" }, h("span", { style: `width:${a.accuracy * 100}%` })) : h("span", { class: "area-bar thin" }),
+      h("span", { class: "small pg-area-num" }, a.enough ? t("pct", { pct: pct(a.accuracy) }) : t("pg_few", { n: a.n })),
+      h("span", { class: `small pg-delta ${delta > 0 ? "up" : delta < 0 ? "down" : ""}`, title: delta === null ? "" : t("pg_delta_tip", { pct: pct(a.before) }) },
+        delta === null ? "" : delta === 0 ? "±0" : `${delta > 0 ? "+" : "−"}${Math.abs(delta)}`));
+  });
+  return rows;
+}
+
+function pgSpark(u) {
+  // A unit's estimate at the end of each of the last weeks, against its pass line; a gap where there was too little evidence.
+  const W = 160, H = 40, pad = 4, n = u.trend.length;
+  const x = (i) => pad + (W - 2 * pad) * (i / Math.max(1, n - 1));
+  const y = (v) => pad + (H - 2 * pad) * (1 - Math.max(0, Math.min(1, v / u.points)));
+  let d = "", open = false, dots = "";
+  u.trend.forEach((p, i) => {
+    if (p.estimate === null || p.estimate === undefined) { open = false; return; }
+    d += `${open ? "L" : "M"}${fmt(x(i))} ${fmt(y(p.estimate))} `;
+    open = true;
+    if (i === n - 1) dots += `<circle class="pg-dot right" cx="${fmt(x(i))}" cy="${fmt(y(p.estimate))}" r="3"/>`;
+  });
+  if (!d) return h("span", { class: "pg-spark pg-no-trend small muted" }, t("pg_no_trend"));
+  const line = `<line class="pg-goal" x1="0" x2="${W}" y1="${fmt(y(u.pass_line))}" y2="${fmt(y(u.pass_line))}"/>`;
+  return pgSvg(W, H, line + `<path class="pg-line right" d="${d}"/>` + dots, t("pg_trend_label", { unit: unitName(u.unit) }), "pg-spark");
+}
+
+function pgReadiness(p) {
+  const ids = Object.keys(p.readiness || {});
+  if (!ids.length) return null;
+  const box = h("div", {});
+  const paint = () => {
+    homeExam = homeExam && ids.includes(homeExam) ? homeExam : chosenExam(ids);
+    const r = p.readiness[homeExam];
+    const sw = ids.length > 1 ? h("div", { class: "lang-switch exam-switch", role: "group", "aria-label": t("exam") },
+      ids.map(id => h("button", { type: "button", "aria-pressed": String(id === homeExam), onclick: () => {
+        homeExam = id;
+        try { localStorage.setItem("gc-exam", id); } catch { /* fine */ }
+        paint();
+      } }, p.readiness[id].short))) : null;
+    box.replaceChildren(
+      h("div", { class: "tile-top" }, h("p", { class: "weakest" }, verdictText({ state: r.verdict,
+        ...Object.fromEntries(["below", "unclear", "no_evidence"].map(st => [st, r.units.filter(u => u.state === st).map(u => u.unit)])) }, r.short)), sw),
+      h("div", { class: "pg-units" }, r.units.map(u => h("div", { class: "pg-unit" },
+        h("span", { class: "area-name" }, unitName(u.unit)),
+        readinessBar(u),
+        pgSpark(u),
+        stateMark(u.state, t(`state_${u.state}`))))),
+      h("p", { class: "small muted" }, t("pg_trend_line")),
+      navLink("exam", [t("home_exam_link"), icon("arrow")], null, "tile-link"));
+  };
+  paint();
+  return box;
+}
+
+function pgWeak(p) {
+  if (!p.weak.length) return [pgEmpty(t("pg_weak_none"))];
+  return [h("ul", { class: "pg-weak" }, p.weak.map(w => h("li", {},
+      h("span", { class: "pg-weak-el", lang: "el" }, w.el),
+      h("span", { class: "muted small" }, w.meaning || ""),
+      stateMark(w.last_right ? "unclear" : "below", t("pg_wrong_n", { n: w.wrong, tries: w.tries }))))),
+    h("button", { class: "secondary small-btn", type: "button", onclick: () => startSession("choose", [], { what: "review", minutes: 10 }) },
+      t("pg_weak_practise"))];
+}
+
+async function renderProgress() {
+  resetScreens();
+  let p;
+  try { p = await api("/api/progress"); } catch { return showError(); }
+  const week = p.weeks[p.weeks.length - 1], lastWeek = p.weeks[p.weeks.length - 2];
+  const s = p.streak;
+  const stats = h("section", { class: "pg-stats", "aria-label": t("pg_summary") },
+    pgStat(t("pg_days_n", { n: s.current }), t("pg_streak"),
+      s.current ? (s.today ? t("pg_best", { n: s.best }) : t("pg_streak_open")) : s.best ? t("pg_best", { n: s.best }) : t("pg_streak_none"),
+      null, "streak"),
+    pgStat(t("minutes_n", { n: week.minutes }), t("pg_this_week"),
+      p.budget_minutes_week ? t("pg_of_goal", { n: p.budget_minutes_week }) : t("pg_last_week", { n: lastWeek?.minutes || 0 }),
+      null, "", p.budget_minutes_week ? ropeBar(week.minutes, p.budget_minutes_week, "pg-stat-rope") : null),
+    pgStat(intl(p.words.learned), t("pg_words_learned"), t("pg_of_words", { n: intl(p.words.total) }),
+      ropeRing(p.words.total ? p.words.learned / p.words.total : 0, "", 44)),
+    pgStat(intl(p.totals.answers), t("pg_answers"),
+      p.totals.accuracy === null ? t("pg_no_answers") : t("pg_right_pct", { pct: pct(p.totals.accuracy) })),
+    pgStat(intl(p.totals.days), t("pg_days"), p.since ? t("pg_since", { date: fmtDate(p.since) }) : t("pg_not_yet")));
+
+  const panels = [];
+  panels.push(pgPanel(t("pg_calendar"), "pg-cal",
+    pgHeatmap(p.days, p.today),
+    h("div", { class: "pg-cal-foot" }, h("p", { class: "small muted" }, p.first ? t("pg_cal_empty") : t("pg_cal_line")), pgLegend())));
+  panels.push(pgPanel(t("pg_weeks"), "pg-weeks-panel", p.first ? pgEmpty(t("pg_weeks_empty")) : pgWeeks(p)));
+  if (p.course) {
+    panels.push(pgPanel(tr(p.course.title) || t("nav_book"), "wide pg-course",
+      h("p", { class: "small muted" }, t("pg_course_line", { done: p.course.stages_done, total: p.course.stages_total,
+        read: p.course.chapters_read, chapters: p.course.chapters_total })),
+      pgCourse(p.course)));
+  }
+  panels.push(pgPanel(t("pg_words"), "pg-words",
+    pgStatusBar(p.words),
+    p.weeks.some(w => w.words_met) ? [pgWordsChart(p.weeks), h("div", { class: "pg-keys small" },
+      h("span", {}, h("i", { class: "met" }), t("pg_words_met")), h("span", {}, h("i", { class: "right" }), t("pg_words_right")))]
+      : pgEmpty(t("pg_words_empty")),
+    p.verbs.total ? h("p", { class: "small muted" }, t("pg_verbs_line", { learned: intl(p.verbs.learned), total: intl(p.verbs.total), known: intl(p.verbs.known) })) : null));
+  const dueTotal = p.due.reduce((a, d) => a + d.words + d.other, 0);
+  panels.push(pgPanel(t("pg_due"), "pg-due-panel",
+    dueTotal ? [pgDue(p), h("p", { class: "small muted" }, t("pg_due_line", { n: p.due[0].words + p.due[0].other, week: p.due.slice(0, 7).reduce((a, d) => a + d.words + d.other, 0) }))]
+      : pgEmpty(t("pg_due_empty"))));
+  const areaRows = pgAreas(p);
+  const st = p.stats;
+  panels.push(pgPanel(t("pg_areas"), "pg-areas",
+    areaRows.length ? h("div", { class: "pg-area-list" }, areaRows) : pgEmpty(t("pg_areas_empty")),
+    st?.retention?.n >= 10 ? h("p", { class: "muted small" }, t("retention_line", { pct: pct(st.retention.rate), n: st.retention.n })) : null,
+    st?.lookups_30 ? h("p", { class: "muted small" }, t("lookups_line", { n: st.lookups_30 })) : null));
+  panels.push(pgPanel(t("pg_weak"), "pg-weak-panel", ...pgWeak(p)));
+  const ready = pgReadiness(p);
+  if (ready) panels.push(pgPanel(t("pg_readiness"), "wide pg-ready", ready));
+
+  app.replaceChildren(...appBar("progress"),
+    h("section", { class: "pg-head" },
+      h("div", {}, h("p", { class: "eyebrow" }, t("pg_eyebrow")), h("h1", {}, t("pg_title")),
+        h("p", { class: "muted" }, p.first ? t("pg_sub_first") : t("pg_sub"))),
+      p.first ? donkey("resting", 64) : null),
+    stats,
+    h("div", { class: "pg-grid" }, panels));
 }
 
 // ---------- mock exams ----------
@@ -2711,7 +3414,10 @@ function mockSectionResult(view) {
 document.addEventListener("keydown", (e) => {
   if (!state.card || e.altKey || e.ctrlKey || e.metaKey) return;
   if (e.target.matches?.("input, textarea")) return;
-  if (!state.card.answered && /^[1-9]$/.test(e.key)) {
+  if (e.shiftKey && /^Digit[1-9]$/.test(e.code)) {  // Shift+1–4: hear that option, before or after answering
+    const s = cardRoot().querySelector(`.opt-speak[data-index="${Number(e.code.slice(5)) - 1}"]`);
+    if (s) { e.preventDefault(); s.click(); }
+  } else if (!state.card.answered && /^[1-9]$/.test(e.key)) {
     const b = cardRoot().querySelector(`.option[data-index="${Number(e.key) - 1}"]`);
     if (b && !b.disabled) { e.preventDefault(); b.click(); }
   } else if (state.card.answered && e.key === "Enter") {
@@ -3154,7 +3860,12 @@ async function showWelcome() {
   const film = data.films?.[0];
   if (!film?.available || document.querySelector(".welcome")) return;
   let ended = false, told = false;
-  const remember = (how) => { if (!told) { told = true; api("/api/films/welcome", { how }).catch(() => {}); } };
+  const remember = (how) => {
+    if (told) return;
+    told = true;
+    try { localStorage.setItem("oknos-welcome-seen", "1"); } catch { /* shown again next time */ }
+    api("/api/films/welcome", { how }).catch(() => {});
+  };
   const onKey = (e) => { if (e.key === "Escape") close(); };
   const close = () => {
     remember(ended ? "ended" : "skipped");
@@ -3188,6 +3899,13 @@ async function showWelcome() {
 
 // ---------- boot ----------
 
+function demoStrip() {
+  // Only in the public demo (OKNOS_DEMO): what this is, and where to get your own.
+  return h("div", { class: "demo-strip", role: "note" },
+    h("span", {}, t("demo_strip")), " ",
+    h("a", { href: "https://github.com/soulipaco/oknos", target: "_blank", rel: "noopener" }, t("demo_get")));
+}
+
 (async function boot() {
   applyTheme(currentTheme());
   let lang = navigator.language?.toLowerCase().startsWith("tr") ? "tr" : "en";
@@ -3196,8 +3914,22 @@ async function showWelcome() {
     const home = await api("/api/home");
     homeAtBoot = home;
     if (LANGS.includes(home.ui_lang)) lang = home.ui_lang;
+    state.demo = !!home.demo;
   } catch { /* renderHome reports it */ }
+  if (state.demo) {
+    // The public demo: this browser's own language, and a line saying what this is.
+    try { const kept = localStorage.getItem("oknos-lang"); if (LANGS.includes(kept)) lang = kept; } catch { /* none kept */ }
+  }
+  state.lang = lang;
   await loadStrings(lang);
+  if (state.demo) document.body.prepend(demoStrip());
+  // The chat beside the app: a small button at the bottom right (not in the demo, not in a mock exam).
+  window.oknos = { state, t, tr, h, icon, donkey, go, greekText, openReport, chatContext, api, app, appBar, ropeBar,
+                   fmtDate, navLink, showError, rerender, closePopover,
+                   openAction: (id, input, opts) => import("./coach.js").then(m => m.confirmAction(window.oknos, id, input, opts)) };
+  import("./chat.js").then(m => m.mountChat(window.oknos)).catch(() => { /* the app works without it */ });
+  // The coach's runs: follow one that is going, say when it is done (web/coach.js). Not in the demo.
+  if (!state.demo) import("./coach.js").then(m => m.mountCoach(window.oknos)).catch(() => { /* the app works without it */ });
   // ?practice=pack/item,pack/item opens a practice session of those items (used by the coach).
   const params = new URLSearchParams(location.search);
   const practice = params.get("practice");
@@ -3205,7 +3937,9 @@ async function showWelcome() {
   // Every other screen has its own address: ?book, ?lesson=<stage>, ?stage=<id>, ?practise,
   // ?words, ?verbs, ?exam, ?writing, ?submission=<id>, ?mock=<run id> (the coach links to them).
   const r = parseRoute();
-  const welcome = params.has("welcome") || (r.name === "home" && homeAtBoot?.welcome_film);
+  let seen = false;
+  try { seen = state.demo && localStorage.getItem("oknos-welcome-seen") === "1"; } catch { /* not seen */ }
+  const welcome = params.has("welcome") || (r.name === "home" && homeAtBoot?.welcome_film && !seen);
   history.replaceState(r, "", location.search ? urlFor(r.name, r.arg) : location.pathname);
   state.route = r;
   await rerender();
@@ -3266,17 +4000,17 @@ const VOICE_INFO = {  // what each one costs, from the listening test of 2026-11
   },
 };
 
-async function renderVoice() {
-  resetScreens();
+async function voicePanel(refresh) {
+  // Which services read the Greek, in which order, each with samples: the Voice tab of Settings.
   let st;
-  try { st = await api("/api/voice"); } catch { return showError(); }
+  try { st = await api("/api/voice"); } catch { return h("p", { class: "warn" }, t("error")); }
   const lang = state.lang;
   const num = (n) => n.toLocaleString(lang === "tr" ? "tr-TR" : "en-GB");
   const order = [...st.order];
   const rows = [...st.providers].sort((a, b) => (a.position ?? 99) - (b.position ?? 99));
   const save = async (next) => {
     try { await api("/api/voice/order", { providers: next }); } catch { /* the list stays as it was */ }
-    renderVoice();
+    refresh();
   };
   const move = (name, d) => {
     const i = order.indexOf(name), j = i + d;
@@ -3330,11 +4064,8 @@ async function renderVoice() {
   });
   const total = st.texts || 0, made = total - (st.missing || 0);
   const covered = total ? Math.round(100 * made / total) : 0;
-  app.replaceChildren(
-    ...appBar(null),
-    crumb("home", t("nav_home")),
-    h("section", { class: "voice-page" },
-      h("h1", {}, t("voice_title")),
+  return h("section", { class: "voice-page" },
+      h("h2", {}, t("voice_title")),
       h("p", { class: "lede" }, t("voice_lede")),
       h("div", { class: "voice-cover" }, ropeBar(made, total || 1),
         h("span", { class: "small muted" }, t("voice_covered", { pct: covered, made: num(made), total: num(total) }))),
@@ -3342,5 +4073,260 @@ async function renderVoice() {
       h("article", { class: "voice-card browser" },
         h("div", { class: "voice-head" }, h("div", { class: "voice-name" }, h("strong", {}, t("voice_browser")), h("span", { class: "pill" }, t("voice_always")))),
         h("p", { class: "small muted" }, t("voice_browser_text"))),
-      h("p", { class: "small muted voice-foot" }, t("voice_foot"))));
+      h("p", { class: "small muted voice-foot" }, t("voice_foot")));
+}
+
+
+// ---------- Settings (?settings, ?settings=<tab>; 2026-12-02, src/oknos/settings.py) ----------
+// What a learner changes in learner/profile.json without the agent, each with one plain line; what
+// needs the agent or the learner's own yes outside the app is shown, not changed (This computer).
+
+const SETTINGS_TABS = ["study", "voice", "podcast", "chat", "computer"];
+
+async function renderSettings(tab) {
+  resetScreens();
+  tab = SETTINGS_TABS.includes(tab) ? tab : "study";
+  let data;
+  // The first call looks for the agents on this computer (a second or two): say so if it takes a while.
+  const slow = setTimeout(() => app.replaceChildren(...appBar("settings"), h("div", { class: "center-note" }, t("loading"))), 300);
+  try { data = await api("/api/settings"); } catch { return showError(); } finally { clearTimeout(slow); }
+  const tabs = SETTINGS_TABS.filter(x => x !== "computer" || data.status);
+  const nav = h("nav", { class: "set-tabs", "aria-label": t("set_title") },
+    tabs.map(x => {
+      const a = navLink("settings", t(`set_tab_${x}`), x === "study" ? null : x, `set-tab${x === tab ? " on" : ""}`);
+      if (x === tab) a.setAttribute("aria-current", "page");
+      return a;
+    }));
+  const flash = h("p", { class: "set-flash", role: "status" });
+  const ui = { data, flash, editable: data.editable, refresh: () => renderSettings(tab) };
+  const body = await SETTINGS_BODY[tab](ui);
+  app.replaceChildren(...appBar("settings"),
+    h("section", { class: "set-page" },
+      h("header", { class: "set-head" }, h("h1", {}, t("set_title")), h("p", { class: "lede" }, t("set_lede"))),
+      data.demo ? h("p", { class: "set-note" }, t("set_demo")) : null,
+      nav, flash, body));
+}
+
+async function saveSetting(ui, changes) {
+  // One change, written at once; the screen keeps its place. False if the server refused it.
+  ui.flash.className = "set-flash";
+  try {
+    ui.data = await api("/api/settings", { changes });
+    ui.flash.textContent = t("set_saved");
+    ui.flash.classList.add("ok");
+    clearTimeout(ui.flashTimer);
+    ui.flashTimer = setTimeout(() => { ui.flash.textContent = ""; }, 2200);
+    return true;
+  } catch {
+    ui.flash.textContent = t("set_failed");
+    ui.flash.classList.add("bad");
+    return false;
+  }
+}
+
+const setSlug = (key) => key.replace(/\./g, "_");
+
+function setRow(key, control, { label = null, help = null } = {}) {
+  const id = `set-${setSlug(key)}`;
+  if (control instanceof HTMLElement && !control.id && /^(INPUT|SELECT|TEXTAREA)$/.test(control.tagName)) control.id = id;
+  return h("div", { class: "set-row" },
+    h("div", { class: "set-text" },
+      h(control?.id === id ? "label" : "p", { class: "set-label", for: control?.id === id ? id : null }, label || t(`set_${setSlug(key)}`)),
+      h("p", { class: "small muted" }, help || t(`set_${setSlug(key)}_help`))),
+    h("div", { class: "set-control" }, control));
+}
+
+function setGroup(titleKey, ...rows) {
+  return h("section", { class: "set-group" }, titleKey ? h("h2", {}, t(titleKey)) : null, ...rows);
+}
+
+function setSelect(ui, key, options, { onpick = null } = {}) {
+  // options: [value, label]; "" stands for "not set" (the key is removed and the default applies).
+  const f = ui.data.fields[key];
+  const now = f.value ?? "";
+  const sel = h("select", { class: "set-select", disabled: !ui.editable && !onpick },
+    options.map(([v, label]) => h("option", { value: String(v), selected: String(v) === String(now) }, label)));
+  sel.addEventListener("change", async () => {
+    const raw = sel.value;
+    const value = raw === "" ? null : f.kind === "int" ? Number(raw) : raw;
+    if (onpick) return onpick(value);
+    if (!await saveSetting(ui, { [key]: value })) sel.value = String(now);
+  });
+  return sel;
+}
+
+function setSegments(options, now, onpick, { disabled = false, label = "" } = {}) {
+  const box = h("div", { class: "set-seg", role: "group", "aria-label": label });
+  const paint = (v) => box.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === String(v))));
+  for (const [v, text] of options) {
+    box.append(h("button", { type: "button", "data-v": String(v), disabled, onclick: async () => {
+      if (await onpick(v) !== false) paint(v);
+    } }, text));
+  }
+  paint(now);
+  return box;
+}
+
+function setToggle(ui, key, after = null) {
+  const f = ui.data.fields[key];
+  const input = h("input", { type: "checkbox", role: "switch", class: "set-switch", disabled: !ui.editable });
+  input.checked = !!(f.value ?? f.default);
+  input.addEventListener("change", async () => {
+    if (!await saveSetting(ui, { [key]: input.checked })) input.checked = !input.checked;
+    else if (after) after();
+  });
+  return input;
+}
+
+function setText(ui, key, { list = false, placeholder = "" } = {}) {
+  const f = ui.data.fields[key];
+  const shown = list ? (f.value || []).join(", ") : (f.value || "");
+  const input = h("input", { type: "text", class: "set-input", value: shown, placeholder, maxlength: list ? 400 : 200, disabled: !ui.editable });
+  let last = shown;
+  const save = async () => {
+    if (input.value === last) return;
+    const value = list ? input.value.split(",").map(x => x.trim()).filter(Boolean) : input.value.trim();
+    if (await saveSetting(ui, { [key]: list ? (value.length ? value : null) : (value || null) })) last = input.value;
+  };
+  input.addEventListener("change", save);
+  input.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); input.blur(); } });
+  return input;
+}
+
+const SETTINGS_BODY = {
+  study: async (ui) => {
+    const f = ui.data.fields;
+    const minuteOpts = [...new Set([5, 10, 15, 20, 25, 30, 45, 60, f.minutes.value ?? f.minutes.default])].sort((a, b) => a - b);
+    const cur = f.curriculum;
+    const autoName = cur.active && cur.titles[cur.active] ? tr(cur.titles[cur.active]) : "";
+    const exams = { "b1-keg": "Ελληνομάθεια B1", a2ltr: t("set_exam_a2ltr"), undecided: t("set_exam_undecided") };
+    return h("div", { class: "set-body" },
+      setGroup("set_group_app",
+        setRow("ui_lang", setSegments([["tr", "Türkçe"], ["en", "English"]], state.lang, (v) => setLanguage(v), { label: t("set_ui_lang") })),
+        setRow("theme", setSegments(THEMES.map(x => [x, t(`set_theme_${x}`)]), currentTheme(), (v) => {
+          try { localStorage.setItem("gc-theme", v); } catch { /* this page only */ }
+          applyTheme(v);
+          mountShell(shell.active);
+        }, { label: t("set_theme") }))),
+      setGroup("set_group_study",
+        setRow("minutes", setSelect(ui, "minutes", minuteOpts.map(n => [n, t("set_minutes_n", { n })]))),
+        setRow("days_per_week", setSelect(ui, "days_per_week",
+          [["", t("set_days_all")], ...[1, 2, 3, 4, 5, 6, 7].map(n => [n, t(n === 1 ? "set_days_1" : "set_days_n", { n })])])),
+        setRow("curriculum", setSelect(ui, "curriculum", [
+          ["", autoName ? t("set_curriculum_auto", { name: autoName }) : t("set_auto")],
+          ...cur.options.filter(x => x !== "off").map(id => [id, cur.titles[id] ? tr(cur.titles[id]) : id]),
+          ["off", t("set_curriculum_off")]])),
+        setRow("target_exam", setSelect(ui, "target_exam", [["", t("set_unset")], ...f.target_exam.options.map(x => [x, exams[x] || x])])),
+        setRow("level", setSelect(ui, "level", [["", t("set_level_default")], ...f.level.options.map(x => [x, x])]))),
+      setGroup("set_group_you",
+        setRow("name", setText(ui, "name")),
+        setRow("goal", setText(ui, "goal", { placeholder: t("set_goal_placeholder") })),
+        setRow("interests", setText(ui, "interests", { list: true, placeholder: t("set_interests_placeholder") }))));
+  },
+
+  voice: async (ui) => {
+    // The voice's status counts every text the first time (seconds): the page does not wait for it.
+    const holder = h("div", {}, h("p", { class: "center-note" }, t("loading")));
+    const fill = async () => holder.replaceChildren(await voicePanel(fill));
+    fill();
+    return h("div", { class: "set-body" },
+      setGroup(null, setRow("edge_tts_ok", setToggle(ui, "edge_tts_ok", fill))),  // the edge card says whether it may be used
+      holder);
+  },
+
+  podcast: async (ui) => {
+    const f = ui.data.fields;
+    const st = ui.data.status;
+    return h("div", { class: "set-body" },
+      setGroup(null,
+        setRow("podcast.lang", setSelect(ui, "podcast.lang", [["", t("set_follow_app")], ["tr", "Türkçe"], ["en", "English"]])),
+        setRow("podcast.personal", setToggle(ui, "podcast.personal")),
+        setRow("podcast.elevenlabs_queue", setToggle(ui, "podcast.elevenlabs_queue")),
+        setRow("podcast.providers", orderControl(ui, "podcast.providers", f["podcast.providers"]))),
+      st && !st.ffmpeg ? h("p", { class: "set-note" }, t("set_ffmpeg_missing")) : null,
+      h("p", { class: "small" }, navLink("podcast", [t("set_to_podcasts"), icon("arrow")], null, "tile-link")));
+  },
+
+  chat: async (ui) => {
+    const found = ui.data.status?.agents || {};
+    const names = { claude: "Claude Code", codex: "Codex", antigravity: "Antigravity" };
+    const agentLabel = (a, runs = false) => {
+      const name = runs && a === "antigravity" ? `${names[a]} (${t("set_experimental")})` : names[a] || a;
+      return found[a] === false ? `${name} · ${t("set_not_found")}` : name;
+    };
+    const models = { sonnet: t("set_model_sonnet"), opus: t("set_model_opus"), haiku: t("set_model_haiku") };
+    const f = ui.data.fields;
+    const title = (v) => v.charAt(0).toUpperCase() + v.slice(1);
+    return h("div", { class: "set-body" },
+      setGroup("set_group_chat",
+        setRow("chat.agent", setSelect(ui, "chat.agent", [["", t("set_auto_agent")], ...f["chat.agent"].options.map(a => [a, agentLabel(a)])])),
+        setRow("chat.model", setSelect(ui, "chat.model", f["chat.model"].options.map(m => [m, models[m] || m])))),
+      setGroup("set_group_runs",
+        setRow("runs.agent", setSelect(ui, "runs.agent", [["", t("set_auto_runs")], ...f["runs.agent"].options.map(a => [a, agentLabel(a, true)])])),
+        found.antigravity || f["runs.agent"].value === "antigravity" ? h("p", { class: "set-note warn-note" }, t("set_runs_agy_note")) : null),
+      setGroup("set_group_voice",
+        setRow("voice_chat.enabled", setToggle(ui, "voice_chat.enabled")),
+        setRow("voice_chat.voice", setSelect(ui, "voice_chat.voice", f["voice_chat.voice"].options.map(v => [v, title(v)])))),
+      found.codex === false ? h("p", { class: "set-note" }, t("set_voice_needs_codex")) : voiceWeek(ui.data.status?.voice_week),
+      h("p", { class: "small muted" }, t("set_chat_note")));
+  },
+
+  computer: async (ui) => {
+    const st = ui.data.status;
+    const yes = (ok, good = "set_present", bad = "set_absent") => h("span", { class: `pill${ok ? " ok" : ""}` }, t(ok ? good : bad));
+    const keys = h("ul", { class: "set-facts" }, Object.entries(st.keys).map(([name, ok]) => h("li", {}, h("code", {}, name), yes(ok))));
+    const day = (code) => {
+      const i = ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"].indexOf(code || "SUN");
+      return new Date(2026, 10, 30 + i).toLocaleDateString(state.lang === "tr" ? "tr-TR" : "en-GB", { weekday: "long" });
+    };
+    const runs = st.schedule.length
+      ? h("ul", { class: "set-facts" }, st.schedule.map(r => h("li", {}, h("code", {}, r.skill),
+          h("span", {}, r.every === "day" ? t("set_run_day", { at: r.at }) : t("set_run_week", { day: day(r.day), at: r.at })))))
+      : h("p", { class: "small muted" }, t("set_schedule_none"));
+    const ts = st.tailscale;
+    const tsLine = !ts.installed ? t("set_ts_none") : ts.serving ? t("set_ts_serving")
+      : ts.ports.length ? t("set_ts_other", { ports: ts.ports.join(", ") }) : t("set_ts_off");
+    const fact = (ic, key, ...content) => h("article", { class: "set-fact" }, h("div", { class: "set-fact-icon" }, icon(ic)),
+      h("div", {}, h("h3", {}, t(`set_${key}`)), h("p", { class: "small muted" }, t(`set_${key}_help`)), ...content));
+    return h("div", { class: "set-body" },
+      h("p", { class: "lede" }, t("set_computer_lede")),
+      h("div", { class: "set-facts-grid" },
+        fact("key", "keys", keys),
+        fact("clock", "schedule", runs),
+        fact("phone", "tailscale", h("p", { class: ts.funnel ? "set-ts warn" : "set-ts" }, ts.funnel ? t("set_ts_funnel") : tsLine)),
+        fact("chat", "agents", h("ul", { class: "set-facts" }, Object.entries(st.agents).map(([a, ok]) =>
+          h("li", {}, h("span", {}, { claude: "Claude Code", codex: "Codex", antigravity: "Antigravity" }[a] || a), yes(ok, "set_found", "set_not_found"))))),
+        fact("headphones", "ffmpeg", h("ul", { class: "set-facts" }, h("li", {}, h("code", {}, "ffmpeg"), yes(st.ffmpeg, "set_found", "set_not_found")))),
+        fact("gear", "version", h("ul", { class: "set-facts" }, h("li", {}, h("span", {}, "Oknos"), h("code", {}, st.version))))));
+  },
+};
+
+function orderControl(ui, key, f) {
+  // An ordered list of services (podcast.providers): unset, it follows the voice order.
+  const box = h("div", { class: "set-order" });
+  const label = (n) => f.labels[n] || n;
+  const paint = () => {
+    const field = ui.data.fields[key];
+    const own = Array.isArray(field.value) && field.value.length ? [...field.value] : null;
+    const save = async (next) => { if (await saveSetting(ui, { [key]: next })) paint(); };
+    if (!own) {
+      box.replaceChildren(
+        h("p", { class: "small" }, t("set_follows_voice", { list: field.follows.map(label).join(" → ") || "—" })),
+        ui.editable ? h("button", { class: "secondary small-btn", type: "button", onclick: () => save(field.follows.length ? field.follows : [field.options[0]]) }, t("set_own_order")) : null);
+      return;
+    }
+    const move = (i, d) => { const next = [...own]; [next[i], next[i + d]] = [next[i + d], next[i]]; save(next); };
+    box.replaceChildren(
+      h("ol", { class: "set-order-list" }, own.map((n, i) => h("li", {},
+        h("span", { class: "set-order-name" }, `${i + 1}. ${label(n)}`),
+        h("span", { class: "voice-tools" },
+          h("button", { class: "icon-btn", type: "button", "aria-label": t("voice_up"), title: t("voice_up"), disabled: !ui.editable || i === 0, onclick: () => move(i, -1) }, icon("up")),
+          h("button", { class: "icon-btn", type: "button", "aria-label": t("voice_down"), title: t("voice_down"), disabled: !ui.editable || i === own.length - 1, onclick: () => move(i, 1) }, icon("down")),
+          h("button", { class: "icon-btn", type: "button", "aria-label": t("voice_remove"), title: t("voice_remove"), disabled: !ui.editable || own.length === 1, onclick: () => save(own.filter(x => x !== n)) }, icon("close")))))),
+      h("div", { class: "set-order-add" },
+        field.options.filter(n => !own.includes(n)).map(n => h("button", { class: "pod-act", type: "button", disabled: !ui.editable, onclick: () => save([...own, n]) }, icon("plus"), label(n)))),
+      ui.editable ? h("button", { class: "link-button", type: "button", onclick: () => save(null) }, t("set_use_voice_order")) : null);
+  };
+  paint();
+  return box;
 }

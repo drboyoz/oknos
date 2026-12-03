@@ -72,7 +72,7 @@ class Index:
         self.name_base: dict[str, str] = {}                      # folded name -> the base name as written
         lemma_entry: dict[str, Entry] = {}
         for key, (pack, item) in catalog.items.items():
-            if not isinstance(item, VocabItem) or item.status != "ok":
+            if not isinstance(item, VocabItem) or item.status == "needs_review":  # a retired word still explains
                 continue
             entry = Entry(key, item.el, item.en, item.tr, item.pos, item.say)
             forms = {item.el, greek.strip_article(item.el)} | ({item.lemma} if item.lemma else set())

@@ -132,3 +132,21 @@ def test_the_book_and_the_word_list_carry_pictures(learner, client):
         assert isinstance(cur["pictures"], dict)
         for pics in cur["pictures"].values():
             assert len(pics) <= 4 and all(p["picture"].startswith("/pictures/") for p in pics)
+
+
+def test_a_number_is_picked_among_numbers(catalog, monkeypatch):
+    # a number's dots among apples and buses would give the answer away: its pictures come from its group
+    pack, kafes = catalog.items["open-shared-words-tr/v-kafes"]
+    numbers = {f"/pictures/open-pictures/n{i}.webp" for i in range(5)}
+    monkeypatch.setattr(packs, "_picture_groups", {u: "numbers" for u in numbers})
+    monkeypatch.setattr(packs, "_pictures", {**packs._pictures, **{f"n{i}": f"/pictures/open-pictures/n{i}.webp" for i in range(5)}})
+    item = packs.VocabItem.model_validate({"id": "x", "type": "vocab", "skill": "vocab", "level": "A1", "el": "n0", "en": "zero"})
+    monkeypatch.setattr(packs, "picture_url", lambda i: "/pictures/open-pictures/n0.webp" if i is item else None)
+    monkeypatch.setattr(session, "picture_url", packs.picture_url)
+    seen = scheduler.State(item_key="p/x", due_at="2026-01-01", reps=2)
+    distract = session.Distractors([("open-shared-words-tr/v-kafes", pack, kafes)])
+    cards = [session.vocab_card("p/x", pack, item, "tr", "el_meaning", distract, random.Random(seed), seen) for seed in range(40)]
+    pic = [c for c in cards if c["direction"] == "el_picture"]
+    assert pic and all(set(c["options"]) <= numbers for c in pic)
+    # a word outside the group still picks among every picture
+    assert packs.picture_group("/pictures/open-pictures/v-kafes.webp") is None

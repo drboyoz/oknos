@@ -276,7 +276,7 @@
  },
  {
   "id": "ch07-try-time",
-  "ask": {"en": "Match each time in words with its digits.", "tr": "Her saati yazıyla rakamıyla eşleştir."},
+  "ask": {"en": "Match each time in words with its digits.", "tr": "Yazıyla verilen her saati rakamla yazılışıyla eşleştir."},
   "type": "match",
   "skill": "vocab",
   "level": "A1",
@@ -286,7 +286,7 @@
   "rubric": {
    "el": "Αντιστοιχίζω.",
    "en": "Match each time in words with its digits.",
-   "tr": "Her saati yazıyla rakamıyla eşleştir."
+   "tr": "Yazıyla verilen her saati rakamla yazılışıyla eşleştir."
   },
   "explain": {
    "en": "και μισή = half past, και τέταρτο = quarter past: εννιά και μισή 9:30, δώδεκα και τέταρτο 12:15, έντεκα και μισή 11:30, δέκα και τέταρτο 10:15.",

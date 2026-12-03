@@ -22,34 +22,29 @@ from __future__ import annotations
 
 import argparse
 import io
-import json
 import os
-import random
 import re
 import shutil
-import subprocess
 import sys
 import tempfile
-import time
-import urllib.request
-from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 IMG = ROOT / "docs" / "img"
 BRAND = ROOT / "docs" / "brand"
 FILMS = BRAND / "animations"
-FONT = ROOT / ".cache" / "oknos" / "fonts" / "NotoSerif[wdth,wght].ttf"
+FONT = ROOT / "web" / "fonts" / "noto-serif.woff2"  # the app's own serif (Defter), shipped with the repo
 
 # name: (address, viewport width, what to photograph, width of docs/img/app-<name>-<theme>.webp, None for none)
 SHOTS = {
-    "home": ("", 1100, "top:760", None),  # only in the hero
+    "home": ("", 1100, "top:760", None),  # only in the hero (the sidebar shows from 1024 px)
     "reader": ("?lesson=lesson-01", 720, "dialogue", 820),  # the Oknos book (the default course)
     "picture": ("?practice={seen_pictures}", 720, "card", 820),  # "pick the picture": only for words seen before
     "scene": ("?practice=open-book/ch05-scene-fournos", 720, "card:900", 820),
     "exam": ("?exam", 720, "top:820", 820),
     "book": ("?book", 720, "top:900", 820),
     "films": ("?films", 720, "top:700", 820),
+    "progress": ("?progress", 720, "top:860", 820),
 }
 FILM = "1-oknos-and-the-donkey.html"
 FILM_SHOTS = [0, 2, 5, 7, 8]  # the shots of film 1 in the preview (0-based)
@@ -59,86 +54,10 @@ def log(*a):
     print(*a, flush=True)
 
 
-# ---------- the demo learner ----------
+# ---------- the demo learner (scripts/demo_learner.py, also the public demo's) ----------
 
-def make_learner(folder: Path) -> None:
-    env = {**os.environ, "OKNOS_LEARNER_DIR": str(folder), "PYTHONIOENCODING": "utf-8"}
-    log("simulating 24 days of practice…")
-    subprocess.run([sys.executable, str(ROOT / "scripts" / "simulate.py"), "--days", "24", "--recent",
-                    "--learner-dir", str(folder)],
-                   env=env, check=True, stdout=subprocess.DEVNULL)
-    (folder / "profile.json").write_text(json.dumps(
-        {"ui_lang": "en", "name": "Zeynep", "target_exam": "b1-keg", "minutes": 20, "days_per_week": 6,
-         "welcome_film_seen": True}, ensure_ascii=False), encoding="utf-8")
-    (folder / "coach").mkdir(exist_ok=True)
-    (folder / "coach" / "message.json").write_text(json.dumps(
-        {"date": date.today().isoformat(),
-         "en": "Eleven days in a row: well done. I added short reading and listening tasks in the exam's "
-               "format, about the market, the pharmacy and the bus.",
-         "tr": "Üst üste on bir gün: harika. Sınav formatında pazar, eczane ve otobüs üzerine kısa okuma ve "
-               "dinleme görevleri ekledim."}, ensure_ascii=False), encoding="utf-8")
-    # The demo coach pack: the open exam-format items (not writing or speaking), three copies each.
-    from oknos import exams, packs
-    from oknos.readiness import _evidence_items
-    catalog = packs.load_all()
-    want = set()
-    for bp in exams.load_blueprints().values():
-        want |= set(_evidence_items(catalog, bp))
-    items = []
-    for f in sorted((ROOT / "content" / "open").glob("*/items/*.json")):
-        pack_id = f.parents[1].name
-        for it in json.loads(f.read_text(encoding="utf-8")):
-            if f"{pack_id}/{it['id']}" in want and it["type"] not in ("write", "speak"):
-                for n in (1, 2, 3):
-                    items.append({**it, "id": f"{it['id']}-demo{n}"})
-    out = folder / "generated" / "demo-coach"
-    (out / "items").mkdir(parents=True, exist_ok=True)
-    (out / "pack.json").write_text(json.dumps(
-        {"id": "demo-coach", "title": {"en": "Demo coach items", "tr": "Demo koç alıştırmaları"}, "version": 1,
-         "levels": ["A2", "B1"], "visibility": "generated", "licence": "CC-BY-SA-4.0",
-         "source": "Copies of the open exam-format items, for the README's demo learner only."},
-        ensure_ascii=False), encoding="utf-8")
-    (out / "items" / "tasks.json").write_text(json.dumps(items, ensure_ascii=False), encoding="utf-8")
+from demo_learner import answer_exam_items, make_learner, start_app  # noqa: E402
 
-
-def post(base: str, path: str, body: dict) -> dict:
-    req = urllib.request.Request(base + path, json.dumps(body).encode(), {"Content-Type": "application/json"})
-    with urllib.request.urlopen(req) as r:
-        return json.load(r)
-
-
-def answer_exam_items(base: str) -> None:
-    """The demo learner's first tries at the demo coach items, through the app, about half right."""
-    sys.path.insert(0, str(ROOT / "tests"))
-    from oknos import packs
-    from test_scheduler import _answer  # the same right/wrong helper the tests and simulate.py use
-    catalog = packs.load_all()
-    keys = sorted(k for k in catalog.items if k.startswith("demo-coach/"))
-    rng = random.Random(7)
-    s = post(base, "/api/session", {"kind": "practice", "items": keys, "ui_lang": "en"})
-    for card in s["cards"]:
-        item = catalog.items[card["item_key"]][1]
-        post(base, "/api/attempt", {"session_id": s["session_id"], "item_key": card["item_key"], "card": card,
-                                    "response": _answer(card, item, rng.random() < 0.5), "latency_ms": 40000})
-    post(base, f"/api/session/{s['session_id']}/end", {})
-    log(f"answered {len(s['cards'])} exam-format items")
-
-
-def start_app(folder: Path, port: int) -> subprocess.Popen:
-    env = {**os.environ, "OKNOS_LEARNER_DIR": str(folder), "PYTHONIOENCODING": "utf-8"}
-    proc = subprocess.Popen([sys.executable, "-m", "oknos", "start", "--foreground", "--no-browser", "--port",
-                             str(port)], env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    for _ in range(60):
-        try:
-            urllib.request.urlopen(f"http://127.0.0.1:{port}/api/home", timeout=2)
-            return proc
-        except OSError:
-            time.sleep(0.5)
-    proc.terminate()
-    raise SystemExit(f"the demo app did not start on port {port}")
-
-
-# ---------- the pictures ----------
 
 def to_webp(png: bytes, width: int, path: Path, quality: int = 80) -> None:
     from PIL import Image
@@ -168,28 +87,31 @@ def seen_picture_words() -> str:
         seen = scheduler.all_states(conn)
     finally:
         conn.close()
+    # a word seen once is always asked the other way round (session.vocab_direction): leave those out
     keys = [k for k in seen if k in catalog.items and isinstance(catalog.items[k][1], VocabItem)
-            and picture_url(catalog.items[k][1])]
+            and picture_url(catalog.items[k][1]) and seen[k].reps != 1]
     if not keys:
         raise SystemExit("the demo learner has met no word with a picture yet")
-    return ",".join(keys[:8])
+    return keys[:8]
 
 
 def screenshots(browser, base: str, raw: Path) -> None:
     seen_pictures = seen_picture_words()
     for theme in ("light", "dark"):
         for name, (query, width, what, out_w) in SHOTS.items():
-            query = query.format(seen_pictures=seen_pictures)
             ctx = browser.new_context(viewport={"width": width, "height": 1000}, device_scale_factor=2,
                                       color_scheme=theme, reduced_motion="reduce")
             ctx.add_init_script(f"try {{ localStorage.setItem('gc-theme', '{theme}') }} catch (e) {{}}")
             page = ctx.new_page()
-            for _ in range(30):  # "pick the picture" comes up at random among the cards: ask again until it does
-                page.goto(base + query, wait_until="networkidle")
+            for attempt in range(30):  # "pick the picture" comes up at random: ask again, a new word first each time
+                turn = attempt % len(seen_pictures)
+                keys = ",".join(seen_pictures[turn:] + seen_pictures[:turn])
+                page.goto(base + query.format(seen_pictures=keys), wait_until="networkidle")
                 page.wait_for_timeout(900)
                 if name != "picture" or page.locator(".picture-option").count():
                     break
             page.evaluate("document.activeElement && document.activeElement.blur()")
+            page.add_style_tag(content=".chat-launcher, .tabbar { display: none !important; }")  # fixed: they float over a crop
             kind, _, limit = what.partition(":")
             if kind == "top":
                 clip = {"x": 0, "y": 0, "width": width, "height": int(limit)}
@@ -235,11 +157,11 @@ def film_preview(browser, base: str, raw: Path) -> None:
     log(f"wrote {out.relative_to(ROOT)} ({out.stat().st_size // 1024} KB, {sum(durations) / 1000:.0f} s)")
 
 
-TOKENS = {  # web/style.css
-    "light": {"bg": "#f6f2ea", "surface": "#fffdf8", "ink": "#1e2a32", "muted": "#627079", "line": "#e3dccd",
+TOKENS = {  # the Defter tokens at the top of web/style.css
+    "light": {"bg": "#f6f2ea", "surface": "#fffdf8", "ink": "#1e2a32", "muted": "#5d6970", "line": "#e2dacb",
               "aegean": "#1f5f8b", "shadow": "rgba(30, 42, 50, .16)"},
-    "dark": {"bg": "#151a1e", "surface": "#1d242a", "ink": "#ece6dc", "muted": "#a1a9ae", "line": "#2e373d",
-             "aegean": "#80b4da", "shadow": "rgba(0, 0, 0, .5)"},
+    "dark": {"bg": "#141a1e", "surface": "#1a2126", "ink": "#ebe5da", "muted": "#9ba4a9", "line": "#2a3338",
+             "aegean": "#86b8dc", "shadow": "rgba(0, 0, 0, .5)"},
 }
 
 
@@ -248,7 +170,7 @@ def page_style(t: dict) -> str:
         if FONT.exists() else ""
     return f"""{font}
 html, body {{ margin: 0; overflow: hidden; background: {t["bg"]}; }}
-.shot {{ position: absolute; border-radius: 16px; overflow: hidden; border: 1px solid {t["line"]};
+.shot {{ position: absolute; border-radius: 10px; overflow: hidden; border: 1px solid {t["line"]};
          box-shadow: 0 22px 54px {t["shadow"]}, 0 2px 6px {t["shadow"]}; background: {t["surface"]}; }}
 .shot img {{ display: block; width: 100%; }}
 .band {{ position: absolute; left: 0; right: 0; height: 28px; opacity: .5;
@@ -272,13 +194,13 @@ def hero(browser, raw: Path) -> None:
     for theme, t in TOKENS.items():
         src = lambda n: (raw / f"{n}-{theme}.png").as_uri()  # noqa: E731
         html = f"""<!doctype html><meta charset="utf-8"><style>{page_style(t)}
-body {{ width: 1200px; height: 640px; }}
-.glow {{ position: absolute; inset: 0; background: radial-gradient(60% 70% at 70% 45%, {t["aegean"]}22, transparent 70%); }}
+body {{ width: 1280px; height: 640px; }}
+.glow {{ position: absolute; inset: 0; background: radial-gradient(60% 70% at 72% 45%, {t["aegean"]}22, transparent 70%); }}
 </style><div class="glow"></div>
-<div class="shot" style="left: 28px; top: 36px; width: 720px"><img src="{src('home')}"></div>
-<div class="shot" style="left: 700px; top: 92px; width: 260px"><img src="{src('picture')}"></div>
-<div class="shot" style="left: 916px; top: 196px; width: 256px; max-height: 410px"><img src="{src('scene')}"></div>"""
-        to_webp(photograph(browser, html, (1200, 640), 2, raw), 2000, IMG / f"hero-{theme}.webp", 82)
+<div class="shot" style="left: 32px; top: 40px; width: 820px"><img src="{src('home')}"></div>
+<div class="shot" style="left: 826px; top: 64px; width: 290px"><img src="{src('picture')}"></div>
+<div class="shot" style="left: 958px; top: 262px; width: 290px; max-height: 350px"><img src="{src('scene')}"></div>"""
+        to_webp(photograph(browser, html, (1280, 640), 2, raw), 2560, IMG / f"hero-{theme}.webp", 82)
 
 
 def social_preview(browser, raw: Path) -> None:

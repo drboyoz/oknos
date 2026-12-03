@@ -1,13 +1,15 @@
-.git
-.github
-.githooks
-.venv
-.cache
-.pytest_cache
-**/__pycache__
-learner
-content/private
-tests
-scripts
+# The public demo's image (deploy/demo/Dockerfile) gets the open content only: never a learner's data
+# or private material.
+learner/
+content/private/
+launch/
+.git/
+.venv/
+.cache/
+.pytest_cache/
+**/__pycache__/
+.claude/
+
+# The fork's own image (Dockerfile at the root, docker/README.md)
 Dockerfile
 docker-compose.yml

@@ -89,7 +89,9 @@ class BaseItem(Strict):
     stimulus: Stimulus | None = None
     explain: Text | None = None
     source: dict[str, Any] | None = None
-    status: Literal["ok", "needs_review"] = "ok"
+    # needs_review: doubtful, never shown. retired: a word a learner does not need as a card (flag 19,
+    # 2026-12-02); never served, but still explains the word when it is tapped in a text.
+    status: Literal["ok", "needs_review", "retired"] = "ok"
 
 
 class VocabItem(BaseItem):
@@ -382,6 +384,7 @@ class Picture(Strict):
     item: str | None = None                    # the item it was made for
     prompt: str | None = None                  # how it was made
     made: str | None = None                    # by what, e.g. "image model via Codex, reviewed 2026-11-22"
+    group: str | None = None                   # pictures that only make sense among each other ("numbers": dots and rods)
 
 
 class Pictures(Strict):
@@ -595,7 +598,7 @@ def chapter_ref_problems(catalog: "Catalog") -> list[str]:
             elif entry[1].type != "vocab":
                 out.append(f"{pack.id}/lessons/{stage}.json: '{key}' in a words block is a {entry[1].type} item, not a vocab item")
             elif entry[1].status != "ok":
-                out.append(f"{pack.id}/lessons/{stage}.json: the word '{key}' is marked needs_review and is never shown")
+                out.append(f"{pack.id}/lessons/{stage}.json: the word '{key}' is marked {entry[1].status} and is never shown")
         for key in ch.check_keys():
             entry = catalog.items.get(key)
             if entry is None:
@@ -743,6 +746,7 @@ def json_schemas() -> dict[str, dict]:
 # ---------- pictures (phase 9): a word's picture, from whichever pack has one ----------
 
 _pictures: dict[str, str] = {}  # folded word (with and without its article) -> "/pictures/<pack>/<file>"
+_picture_groups: dict[str, str] = {}  # picture address -> its group ("numbers"), for pictures that have one
 
 
 def picture_keys(word: str) -> set[str]:
@@ -756,10 +760,14 @@ def picture_keys(word: str) -> set[str]:
 def set_pictures(catalog: "Catalog") -> None:
     """Index the loaded packs' pictures by word; a later pack (the coach's) wins over an earlier one."""
     _pictures.clear()
+    _picture_groups.clear()
     for pack in catalog.packs:
         for pic in pack.pictures:
+            url = f"/pictures/{pack.id}/{pic.file}"
             for key in picture_keys(pic.word):
-                _pictures[key] = f"/pictures/{pack.id}/{pic.file}"
+                _pictures[key] = url
+            if pic.group:
+                _picture_groups[url] = pic.group
 
 
 def picture_url(item) -> str | None:
@@ -773,8 +781,16 @@ def picture_url(item) -> str | None:
     return None
 
 
-def all_picture_urls() -> list[str]:
-    return sorted(set(_pictures.values()))
+def all_picture_urls(group: str | None = None) -> list[str]:
+    """Every picture, or only those of one group (the numbers' dots and rods)."""
+    urls = set(_pictures.values())
+    if group is not None:
+        urls = {u for u in urls if _picture_groups.get(u) == group}
+    return sorted(urls)
+
+
+def picture_group(url: str | None) -> str | None:
+    return _picture_groups.get(url) if url else None
 
 
 # ---------- a chapter's comprehension questions, outside the chapter ----------

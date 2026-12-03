@@ -132,7 +132,7 @@
     ]},
     {"kind": "words", "blocks": [
       {"type": "prose",
-       "tr": "Bu bölümün kelimeleri. ▶ ile dinle. Bölümü bitirince oturumlarına gelecekler; her biri sana sorulmadan önce bir kez gösterilecek.",
+       "tr": "Bu bölümün kelimeleri. ▶ ile dinle. Bölümü bitirince çalışma oturumlarına eklenecekler; her biri sana sorulmadan önce bir kez gösterilecek.",
        "en": "The words of this chapter. Listen with ▶. Once you finish the chapter they come into your sessions, and each one is shown to you once before you are asked it."},
       {"type": "words", "items": [
         "open-book/ch02-geia-sas", "open-book/ch02-kalimera", "open-book/ch02-kalispera",

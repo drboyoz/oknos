@@ -34,9 +34,14 @@ def env(name: str, default: str | None = None) -> str | None:
     return default if value is None else value
 
 
-# The address the server listens on. Local only by default; a container sets OKNOS_HOST=0.0.0.0
-# so that the port Docker publishes reaches it (docker/README.md).
-HOST = env("HOST", "127.0.0.1")
+# The address the server listens on: this computer only. A container sets OKNOS_HOST=0.0.0.0 so that
+# the port it publishes reaches the app (the public demo, deploy/demo/).
+HOST = env("HOST", "127.0.0.1") or "127.0.0.1"
+
+# The public demo (deploy/demo/, render.yaml): one shared demo learner that every visitor uses, so the app
+# keeps nothing a visitor types (writing, recordings, flags, settings) and each visitor has their own
+# language. Never set on a learner's own install.
+DEMO = (env("DEMO") or "").lower() in ("1", "true", "yes")
 
 
 def _rename_old(old: Path, new: Path) -> None:

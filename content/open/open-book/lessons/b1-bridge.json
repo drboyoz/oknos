@@ -466,7 +466,7 @@
             },
             {
               "el": "Η Σοφία με ρώτησε πότε φεύγω.",
-              "tr": "Sofia ne zaman ayrıldığımı sordu.",
+              "tr": "Sofia ne zaman ayrılacağımı sordu.",
               "en": "Sofia asked me when I am leaving."
             },
             {
@@ -660,7 +660,7 @@
       "blocks": [
         {
           "type": "prose",
-          "tr": "Bu bölümün kelimeleri: resmî daire kelimeleri, iki fiil ve bağlaçlar. Bölümü bitirince oturumlarına gelecekler.",
+          "tr": "Bu bölümün kelimeleri: resmî daire kelimeleri, iki fiil ve bağlaçlar. Bölümü bitirince çalışma oturumlarına eklenecekler.",
           "en": "The words of this chapter: office words, two verbs and the linking words. Once you finish the chapter they come into your sessions."
         },
         {

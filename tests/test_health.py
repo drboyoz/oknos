@@ -1,4 +1,4 @@
-from oknos import db
+from oknos import __version__, db
 
 
 def test_health_endpoint(client):
@@ -10,6 +10,20 @@ def test_health_endpoint(client):
     assert r["schema_version"] == 6
     assert r["items"] >= 20
     assert isinstance(r["pid"], int)
+    assert r["version"] == __version__
+
+
+def test_the_version_is_one_semver_everywhere():
+    """pyproject.toml, oknos.__version__ and the newest CHANGELOG.md release say the same version."""
+    import re
+    import tomllib
+
+    from oknos import paths
+    root = paths.REPO_ROOT
+    project = tomllib.loads((root / "pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
+    assert re.fullmatch(r"\d+\.\d+\.\d+", __version__) and project == __version__
+    releases = re.findall(r"^## \[(\d+\.\d+\.\d+)\]", (root / "CHANGELOG.md").read_text(encoding="utf-8"), re.M)
+    assert releases and releases[0] == __version__
 
 
 def test_migrations_are_idempotent(learner):

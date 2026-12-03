@@ -2,9 +2,9 @@
 # docker/README.md says how to run it.
 FROM python:3.12-slim
 
-# ffmpeg joins podcast audio; nothing else is needed from the system.
+# ffmpeg joins podcast audio; tzdata makes TZ (the compose file) take effect.
 RUN apt-get update \
- && apt-get install -y --no-install-recommends ffmpeg \
+ && apt-get install -y --no-install-recommends ffmpeg tzdata \
  && rm -rf /var/lib/apt/lists/*
 
 COPY --from=ghcr.io/astral-sh/uv:0.9 /uv /usr/local/bin/uv
