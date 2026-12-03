@@ -6,7 +6,9 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ## [Unreleased]
 
-Nothing yet.
+### Fixed
+
+- **A podcast started on its episode's page no longer stops when you leave the page.** It carries on in the bar at the bottom of the window from the same place, where it can be paused or closed, and opening the page again (or the browser's back button) carries on there. Before, only an episode started from its card played in the bar.
 
 ## [0.5.0] - 2026-12-03
 

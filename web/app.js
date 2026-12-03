@@ -398,6 +398,7 @@ function go(name, arg = null, { replace = false } = {}) {
   if (replace) history.replaceState({ name, arg }, "", url);
   else if (!here) history.pushState({ name, arg }, "", url);
   state.route = { name, arg };
+  podHandOver();
   const shown = SCREENS[name](arg);
   Promise.resolve(shown).finally(screenChanged);
   return shown;
@@ -414,6 +415,7 @@ function rerender() {
 window.addEventListener("popstate", () => {
   if (state.mock?.timer) return rerender();  // a timed section: the back button does not leave it
   state.route = parseRoute();
+  podHandOver();
   rerender();
 });
 
@@ -3486,7 +3488,21 @@ function podCard(ep, current, stage = null) {
 // Any <audio data-pod> (the episode page's player or the dock) keeps the cards' Play buttons and the
 // open texts in step; starting one pauses the others.
 
-const podDock = { el: null, audio: null, title: null, ep: null };
+const podDock = { el: null, audio: null, title: null, ep: null, startAt: null };
+let podPageEp = null;  // the episode whose page is open, if any
+
+function podHandOver() {
+  // Leaving an episode's page while it plays: the dock at the bottom carries on from the same place,
+  // so the learner can move around the app and still pause or close it.
+  const a = document.querySelector("audio.pod-audio");
+  if (!a || a.paused || !podPageEp || a.dataset.pod !== podPageEp.id) return;
+  const at = a.currentTime;
+  a.pause();
+  const dock = podDockLoad(podPageEp);
+  podDock.startAt = at;
+  if (dock.readyState >= 1) { dock.currentTime = at; podDock.startAt = null; }
+  dock.play().catch(() => {});
+}
 const podTexts = new Map();  // episode id -> its lines, fetched once
 
 function podAudioFor(id) {
@@ -3531,9 +3547,13 @@ for (const type of ["play", "pause", "ended", "timeupdate"]) {
 
 function podDockClose() {
   if (!podDock.el) return;
+  if (podDock.ep && podDock.audio.currentTime > 0) {
+    podStore(podDock.ep.id, { t: podDock.audio.currentTime, rendered: podDock.ep.rendered });  // its page carries on from here
+  }
   podDock.audio.pause();
   podDock.audio.removeAttribute("src");
   podDock.audio.removeAttribute("data-pod");
+  podDock.startAt = null;
   podDock.audio.load();
   podDock.el.hidden = true;
   podDock.ep = null;
@@ -3550,9 +3570,11 @@ function podDockLoad(ep) {
       const ep = podDock.ep;
       const rate = Number(podStore("rate")) || 1;
       audio.playbackRate = POD_RATES.includes(rate) ? rate : 1;
-      // Start where the learner stopped, unless a line of the text asked for another place.
+      // Start where the episode's page left off, or where the learner stopped, unless a line of the
+      // text asked for another place.
       const saved = ep && podStore(ep.id);
-      if (audio.currentTime < 1 && saved && saved.rendered === ep.rendered && saved.t > 5 && saved.t < audio.duration - 10) {
+      if (podDock.startAt !== null) { audio.currentTime = podDock.startAt; podDock.startAt = null; }
+      else if (audio.currentTime < 1 && saved && saved.rendered === ep.rendered && saved.t > 5 && saved.t < audio.duration - 10) {
         audio.currentTime = saved.t;
       }
     });
@@ -3697,6 +3719,7 @@ async function renderPodcast(id) {
   const carryOn = !!ep && podDock.ep?.id === ep.id && !podDock.audio.paused;
   if (ep && podDock.ep?.id === ep.id) podDockClose();
   const player = ep ? podPlayer(ep, carryOn) : null;
+  podPageEp = ep || null;
   const { sections, next } = podSections(all, cur, ep);
   const after = ep ? h("div", { class: "tile-actions pod-after" },
     epStage?.chapter ? navLink("lesson", [icon("book"), t("pod_read_chapter")], epStage.id, "secondary-link") : null,
