@@ -59,6 +59,13 @@
    "made": "image model via Codex, reviewed 2026-11-23"
   },
   {
+   "word": "ο γείτονας",
+   "file": "ch02-geitonas.webp",
+   "item": "open-book/ch02-geitonas",
+   "prompt": "Flat vector-style illustration of a neighbour leaning over a garden fence and waving. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Use perfectly uniform solid fills with no gradients, shading, highlights or texture. Square 1024×1024 canvas. Keep about 15% plain paper margin around the entire illustration. Each closed shape is one solid swatch all the way to its outline. The Greek headword is masculine. Show a man with short dark hair and warm brown skin. Limit the props to one short run of plain fence, with clear paper around it.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
+  },
+  {
    "word": "το κλειδί",
    "file": "ch02-kleidi.webp",
    "item": "open-book/ch02-kleidi",
@@ -801,6 +808,13 @@
    "made": "image model via Codex, reviewed 2026-11-22"
   },
   {
+   "word": "ο φίλος",
+   "file": "ch09-filos.webp",
+   "item": "open-book/ch09-filos",
+   "prompt": "Flat vector-style illustration of two friends walking side by side, one with an arm around the other's shoulder, laughing. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Use perfectly uniform solid fills with no gradients, shading, highlights or texture. Square 1024×1024 canvas. Keep about 15% plain paper margin around the entire illustration. Each closed shape is one solid swatch all the way to its outline. Give each of the two friends two dot eyes and one small upturned mouth line. Place their shoes and their hair fully inside a central square that occupies 70 percent of the canvas height. Use flat, solid colour on their clothes and the background.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
+  },
+  {
    "word": "ο καιρός",
    "file": "ch09-kairos.webp",
    "item": "open-book/ch09-kairos",
@@ -876,6 +890,13 @@
    "item": "oknos-book/ch09-ypologistis",
    "prompt": "Flat vector-style illustration of a desktop computer: a monitor with a blank light-blue screen, a keyboard and a mouse on a desk. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024. Perfectly uniform solid fills: no gradients, shading, highlights or texture. Strict flat SVG appearance. Every enclosed shape must be ONE constant colour edge to edge. Background must be ONE constant #f6f2ea edge to edge. No lighting, no shadows, no grain, no speckling, no vignette, no colour variation inside shapes. Standalone desktop computer only. Blank keys, blank screen, no power symbol, no brand marks, no reflections. Desk uses light terracotta, not yellow. Retry computer only: stand and monitor body must be Aegean blue, with no yellow. Screen exactly uniform light blue, keyboard flat blue and white, desk flat light terracotta. No tonal shading in any region.",
    "made": "image model via Codex, reviewed 2026-11-23"
+  },
+  {
+   "word": "η ανακοίνωση",
+   "file": "ch10-anakoinosi.webp",
+   "item": "open-book/ch10-anakoinosi",
+   "prompt": "Flat vector-style illustration of a cork notice board on a wall with several papers pinned to it, each paper with plain grey lines instead of writing. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Use perfectly uniform solid fills with no gradients, shading, highlights or texture. Square 1024×1024 canvas. Keep about 15% plain paper margin around the entire illustration. Each closed shape is one solid swatch all the way to its outline. Render the paper, cork and frame like hard-edged screen-print separations: one uniform ink per shape, zero variation within any surface. The paper background is a solid digital colour.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
   },
   {
    "word": "το ασανσέρ",
@@ -1051,6 +1072,13 @@
    "item": "open-book/ch12-dimos",
    "prompt": "Flat vector-style illustration of a Greek town hall building with columns, steps and a flag pole without a flag; no lettering. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app.",
    "made": "image model via Codex, reviewed 2026-11-22"
+  },
+  {
+   "word": "το έντυπο",
+   "file": "ch12-entypo.webp",
+   "item": "open-book/ch12-entypo",
+   "prompt": "Flat vector-style illustration of a paper form with empty boxes and blank lines to fill in, a pen lying across it, no letters. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Use perfectly uniform solid fills with no gradients, shading, highlights or texture. Square 1024×1024 canvas. Keep about 15% plain paper margin around the entire illustration. Each closed shape is one solid swatch all the way to its outline. Draw the pen with a small ballpoint nib and pocket clip. Use a single completely uniform digital fill for each field of the form and for the paper background.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
   },
   {
    "word": "στέλνω",
