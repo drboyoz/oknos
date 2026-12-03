@@ -1032,6 +1032,13 @@
    "made": "image model via Codex, reviewed 2026-11-24"
   },
   {
+   "word": "ο θόρυβος",
+   "file": "ch10-thorybos.webp",
+   "item": "open-book/ch10-thorybos",
+   "prompt": "Flat vector-style illustration of a person at home wincing at a loud noise: eyes squeezed shut, mouth a tight unhappy line, both hands pressed over the ears; beside them a man-made noise source, a big loudspeaker on the floor blasting jagged zigzag sound lines toward them. The person must look clearly bothered, not smiling. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture. Keep only the wincing person and the loudspeaker with its jagged sound lines. Omit furniture, rug, window, plants and all other decor. Use ample empty paper margin surrounding the icon. Each coloured area must be a single uninterrupted solid paint colour, like a flat screen print.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
+  },
+  {
    "word": "το τηλέφωνο",
    "file": "ch10-tilefono.webp",
    "item": "open-book/ch10-tilefono",
@@ -2426,6 +2433,13 @@
    "file": "v-dexamenoploio.webp",
    "prompt": "Flat vector-style illustration of a long oil tanker ship on the sea with pipes along its deck. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square image, 1024×1024. Use perfectly uniform solid bucket fills throughout, including the background. Clean hard-edged vector artwork: no gradients, no shading, no highlights, no texture, no grain, no mottling, no vignette, no cast shadow. The blue hull and terracotta hull band must each be a single perfectly uniform flat fill from end to end. White bridge, light-blue pipes and olive deck. No decorative yellow, no surface or paper texture, no lighting effects.",
    "made": "image model via Codex, reviewed 2026-11-23"
+  },
+  {
+   "word": "δεύτερη θέση",
+   "file": "v-deyteri-thesi.webp",
+   "item": "oknos-book/v-deyteri-thesi",
+   "prompt": "Flat vector-style illustration of a three-step winners podium seen from the front: the TALLEST step in the middle, the LEFT step clearly the second tallest (about two thirds of the middle), the RIGHT step clearly the lowest (about one third); a silver-grey medal on a blue ribbon stands on top of the LEFT, second-tallest step; the other steps empty; no numbers. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture. Output a 1024 by 1024 square. Draw the three podium steps in a single uniform Aegean blue, each separated by an ink line. Give the silver medal a single flat light blue-grey fill. Match a screen-printed pictogram with solid spot colour, including the paper; omit mottling, vignettes and lighting effects.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
   },
   {
    "word": "η διαδρομή",
@@ -3839,6 +3853,13 @@
    "file": "v-kamamper.webp",
    "prompt": "Flat vector-style illustration of a round Camembert cheese with a white bloomy rind, one wedge cut out showing the soft pale yellow inside. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Square 1024×1024 PNG. Strict flat vector icon: every enclosed region must be a single perfectly uniform solid colour. Absolutely no gradients, shading, highlights, texture, grain, lighting effects, shadows, or vignette. The paper background must be one solid colour from edge to edge. Draw only the requested subject and necessary props. Only one small round Camembert cheese wheel, white rind, one wedge cut away to reveal a smooth soft pale-yellow interior. No large holes, no cracker, knife, board, label, packaging or garnish. Suggest the rind through a white silhouette and outline only, not texture. Perfectly solid flat fills. Retry correction: Exactly 1024x1024 pixels. One Camembert wheel with white rind and a cut-out wedge. Interior should be very pale creamy yellow rather than saturated cheddar yellow. Use one uniform flat colour throughout the soft interior and solid white throughout the rind. No texture, gradients, shine or shadows; no props.",
    "made": "image model via Codex, reviewed 2026-11-23"
+  },
+  {
+   "word": "καμένος",
+   "file": "v-kamenos-adj.webp",
+   "item": "oknos-book/v-kamenos-adj",
+   "prompt": "Flat vector-style illustration of a slice of toast burnt almost all over: its top surface very dark, nearly the ink navy #1e2a32, with only a thin brown rim, a few cracked dark patches, and two thick grey-blue curls of smoke rising; not golden, no cheese, no butter, nothing melted on it. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture. Leave a margin of plain paper around the entire icon including the smoke. Draw the two grey-blue smoke curls as small, flat shapes edged with the same even dark ink line as the toast. Keep the nearly black bread surface as one solid fill with just two small cracks.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
   },
   {
    "word": "η καμινάδα",
@@ -6901,6 +6922,13 @@
    "made": "image model via Codex, reviewed 2026-11-23"
   },
   {
+   "word": "ο σπάγκος",
+   "file": "v-spagkos.webp",
+   "item": "oknos-book/v-spagkos",
+   "prompt": "Flat vector-style illustration of a small neat coil of thin beige-brown garden twine, as thin as a pencil line, wound in a loose figure of loops around nothing, with one short cut end, next to a small brown paper parcel tied with the same thin twine in a cross; clearly thin string, not knitting wool. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture. Make the loose twine the largest element, with the parcel small and behind it. The strand is extremely fine: use a single fine brown pen stroke for each winding, with paper clearly visible between adjacent loops. Draw a tiny doubled knot on the parcel. The thick navy outer outline applies to the parcel; keep the twine itself as thin as thread. No ribbon, tube or bow.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
+  },
+  {
    "word": "το σπαθί",
    "file": "v-spathi.webp",
    "prompt": "Flat vector-style illustration of a long sword with a plain handle and a straight blade. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app.",
@@ -8418,6 +8446,13 @@
    "made": "image model via Codex, reviewed 2026-12-02"
   },
   {
+   "word": "ίσιος",
+   "file": "w-isios.webp",
+   "item": "oknos-book/w-isios",
+   "prompt": "Flat vector-style illustration of a long perfectly straight country road seen from above and slightly behind, running straight from the bottom edge to the far distance, with a dashed white centre line, framed by olive-green fields and a row of small round trees on both sides, low hills and a pale sky at the top; the whole scene inside a rounded square tile with an ink outline, filling about 70% of the frame. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos, no people. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture. Give the roadside trees olive-green rounded leafy crowns with a simple trunk, so they are unmistakably trees. Use flat, screen-printed solid spot colours across sky, road, fields and trees, one uninterrupted colour per shape. Keep the dashed white line perfectly straight all the way to the horizon.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
+  },
+  {
    "word": "καθαρίζω",
    "file": "w-kaarizo.webp",
    "item": "oknos-book/w-kaarizo",
@@ -8842,6 +8877,13 @@
    "file": "w-xanos.webp",
    "item": "oknos-book/w-xanos",
    "prompt": "Flat vector-style illustration of a woman with long straight blond hair, head and shoulders. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills, no gradients, shading, highlights or texture. Square 1024 × 1024. Use one broad warm-yellow shape for the hair, flowing straight past both shoulders. A plain blue top. The face has exactly two ink dots and a small mouth line. Keep the entire silhouette inside an ample paper margin.",
+   "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
+  },
+  {
+   "word": "ξύπνιος",
+   "file": "w-xypnios.webp",
+   "item": "oknos-book/w-xypnios",
+   "prompt": "Flat vector-style illustration of a person sitting bolt upright in bed in the middle of the night, fully awake: eyes drawn as two big open round circles with dot pupils, eyebrows raised, the blanket at the waist, both hands on the blanket; a dark night window with a crescent moon and stars behind; clearly awake, not sleepy. Thick even dark-navy outline (#1e2a32), rounded line ends, flat colours only from this palette: Aegean blue #1f5f8b, light blue #e2ecf3, olive #4f7227, light olive #e8efd9, terracotta #b0503a, light terracotta #f5e2da, warm yellow #e8b64a, white. Plain warm paper background #f6f2ea filling the square. Single subject centred, about 70% of the frame, friendly three-quarter view. No text, no letters, no numbers, no logos. One simple friendly adult figure with dot eyes and a small mouth line, no other facial detail, not resembling any real person. Minimal, calm, friendly, consistent icon-like style for a language-learning app. Perfectly uniform solid fills. No gradients, shading, highlights or texture. Keep a generous even paper margin around the whole scene. A small simple window shows that it is night while the wide-open eyes and upright pose stay central. Use the same single solid tone right across the blanket, the skin and each other shape.",
    "made": "image model via Codex, reviewed 2026-12-03 Claude Code"
   },
   {

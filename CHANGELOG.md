@@ -6,6 +6,10 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ## [Unreleased]
 
+### Added
+
+- **184 more word pictures**, mostly from the Oknos book: its verbs (recycle, celebrate, rescue, vote, take a nap…), adjectives (ill, bored, waterproof, ancient, pregnant, frozen…) and A2 nouns (idea, dream, nature, payment, rush hour…). 1,251 pictures in all; 108 of the open book's 218 words and 1,299 of the Oknos book's words now have one.
+
 ### Fixed
 
 - **A podcast started on its episode's page no longer stops when you leave the page.** It carries on in the bar at the bottom of the window from the same place, where it can be paused or closed, and opening the page again (or the browser's back button) carries on there. Before, only an episode started from its card played in the bar.
