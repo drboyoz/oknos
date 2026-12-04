@@ -2,8 +2,9 @@
 
 Before 2026-12-02 only the agent changed the profile. The app now reads and writes a fixed list of
 its keys (FIELDS), each checked here; any other key in the profile is the coach's and is left as it is.
-What needs the agent or the learner's own yes outside the app (scheduled runs, Tailscale, keys in
-learner/secrets.env) is shown read-only, and a key only as present or not, never its value.
+What needs the agent or the learner's own yes outside the app (scheduled runs, Tailscale) is shown
+read-only. The service keys have their own tab (src/oknos/keys.py); here a key shows only as present
+or not, never its value.
 """
 
 from __future__ import annotations
@@ -19,7 +20,7 @@ from oknos.packs import Catalog
 LEVELS = ("A1", "A2", "B1")
 EXAMS = ("b1-keg", "a2ltr", "undecided")
 CHAT_MODELS = ("sonnet", "opus", "haiku")
-KEY_NAMES = (*voice.SECRET_NAMES, "ELEVENLABS_API_KEY")
+KEY_NAMES = voice.KEY_NAMES
 TEXT_MAX = 200
 LIST_MAX = 12
 

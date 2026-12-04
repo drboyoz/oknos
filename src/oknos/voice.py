@@ -56,6 +56,7 @@ ROLES = ("f", "m")  # female, male; the narrator is female
 LANGS = ("el", "tr", "en")
 LOCALES = {"el": "el-GR", "tr": "tr-TR", "en": "en-US"}
 SECRET_NAMES = ("GOOGLE_TTS_API_KEY", "AZURE_SPEECH_KEY", "AZURE_SPEECH_REGION", "OPENAI_API_KEY", "GEMINI_API_KEY")
+KEY_NAMES = (*SECRET_NAMES, "ELEVENLABS_API_KEY")  # every key learner/secrets.env may hold (Settings → Keys)
 USER_AGENT = "Oknos (local Greek learning app)"
 
 # The test sentences of the "Choose your voice" screen (from the open book).
@@ -130,17 +131,23 @@ def find(text: str, role: str = "f", lang: str = "el") -> Path | None:
     return None
 
 
+def secrets_path() -> Path:
+    return paths.learner_dir() / "secrets.env"
+
+
 def secrets() -> dict[str, str]:
-    """Keys from learner/secrets.env, overridden by the environment. Never print the values."""
+    """Keys from learner/secrets.env, overridden by the environment. Never print the values.
+
+    Read again on every call, so a key saved from Settings → Keys is used at once, with no restart."""
     found: dict[str, str] = {}
-    f = paths.learner_dir() / "secrets.env"
+    f = secrets_path()
     if f.is_file():
         for line in f.read_text(encoding="utf-8-sig").splitlines():
             if "=" in line and not line.lstrip().startswith("#"):
                 name, value = line.split("=", 1)
                 if value.strip():
                     found[name.strip()] = value.strip()
-    for name in SECRET_NAMES:
+    for name in KEY_NAMES:
         if os.environ.get(name):
             found[name] = os.environ[name]
     return found
