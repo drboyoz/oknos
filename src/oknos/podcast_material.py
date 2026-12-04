@@ -128,12 +128,18 @@ def material(conn: sqlite3.Connection, catalog: Catalog, kind: str, day: date, p
         current = {"curriculum": cur["curriculum"], "id": c["id"], "level": c["level"], "title": c["title"],
                    "chapter": c["chapter"], "can_do": c["can_do"], "share": c["share"]}
 
+    # The chapters read lately: when the learner moves faster than an episode a day, the episode should still
+    # reach the lesson they are on, not only the old words that fall due.
+    titles = {s["id"]: s["title"] for s in (cur or {}).get("stages", [])}
+    recent = [{"stage": f["stage"], "title": titles.get(f["stage"]), "finished_at": f["finished_at"]}
+              for f in report.pace(conn, catalog, today)["finished"]]
+
     pid = episode_id(kind, day, lang)
     script = paths.learner_dir() / "podcasts" / pid / "script.json"
     return {
         "material_version": 1, "kind": kind, "id": pid, "date": day.isoformat(), "lang": lang,
         "exists": script.is_file(), "minutes": want["minutes"], "level": profile.get("level"),
-        "current": current, "due": due, "due_total": len(due_keys), "weak": weak, "mistakes": mistakes,
+        "current": current, "recent_lessons": recent, "due": due, "due_total": len(due_keys), "weak": weak, "mistakes": mistakes,
         "new": new, "met_words": met_words, "met_verbs": {k: sorted(v) for k, v in sorted(verbs.items())},
         "previous": _previous(lang),
         "rules": ["Listening is not answering: the episode is never exam evidence and moves no review.",

@@ -130,7 +130,7 @@ What works now:
     - the clock keeps running when interrupted;
     - auto-scored to the blueprint's points.
 - **The coach** (the agent) works only through files:
-  - it reads `oknos report` (`report_version` 3: readiness, coverage, plan inputs and progress, mocks, chapters read);
+  - it reads `oknos report` (`report_version` 4: readiness, coverage, plan inputs and progress, mocks, chapters read, and `pace`: the chapters finished in the last three days, the coach items per lesson and the stages to write for; `daily-prep` writes ahead for a learner who reads two or more chapters in that time, and a personal episode brings in the newest chapter read, 2026-12-04);
   - it writes packs, `feedback/<id>.json`, `coach/*.json` (including `plan.json` and `mocks/<id>.json`) and notes;
   - the app takes them in;
   - **the one star ask** (2026-11-26, COACHING §7.9): once in a learner's life, at the end of a `coach` check-in, the coach may ask for a GitHub star (free, collects nothing, so a star is one of few signs it helped), only when `oknos report`'s `star.ask_now` is true: the README names the real repository (never while it says `<owner>`), `profile.star_asked` is unset, and they have practised on 5 different days. Whatever the answer, `star_asked` gets the date; on a yes the coach opens the page.
@@ -247,7 +247,7 @@ The full list, with how the code is laid out, is in `docs/DEVELOPING.md`. The RE
 - `uv run oknos podcast list|check <id>|render <id> [--wait]|material daily|weekly [--date]|prune|queue [add|first|drop <id>|run]`: podcast lessons (`docs/PODCASTS.md`); `check` prints the characters a render will spend; `material` what a personal episode is written from; `queue` the ElevenLabs queue; ffmpeg must be installed.
 - `uv run oknos raw <pack> --unit <id>`: shows the raw imported exercises of one lesson.
 - `uv run --group speech oknos transcribe`: transcribes speaking recordings locally.
-- `uv run oknos run <daily-prep|watch>` and `uv run oknos schedule list|add|remove`: scheduled coach runs. Set them up only after the learner says yes.
+- `uv run oknos run <daily-prep|watch>` and `uv run oknos schedule list|add|remove|repair`: scheduled coach runs. Set them up only after the learner says yes. On Windows a task starts on battery, keeps going when unplugged and runs after a missed start (`windows_settings`, 2026-12-04, after a prep refused on battery); `list` names an older task without these and `repair` fixes it.
 - `uv run oknos extract [<file>…] [--json] [--print] [--force]`: the text of the inbox files (or the files named), read locally and cached in `learner/extract/`; it lists what an agent must look at itself.
 - `uv run python scripts/simulate.py`: simulates two weeks of use in a throwaway learner folder and prints the scheduler, home and readiness numbers.
 - `OKNOS_MOCK_SPEED=30 uv run oknos start --foreground`: development only; mock-exam time passes 30 times faster, to check the timing.

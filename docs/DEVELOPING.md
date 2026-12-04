@@ -19,7 +19,7 @@ uv run oknos validate learner      # check coach-written packs and files
 uv run oknos words <pack> --write  # map inflected forms to their word in the pack's glossary
 uv run oknos raw <pack> --unit lesson-05    # raw imported exercises, for rebuilding
 uv run --group speech oknos transcribe      # local transcription of speaking recordings
-uv run oknos schedule list|add|remove       # scheduled coach runs (asks the learner first)
+uv run oknos schedule list|add|remove|repair       # scheduled coach runs (asks the learner first)
 uv run oknos extract [<file>] [--json]      # text of the inbox files, read locally (PDF, Office, CSV, OCR of photos)
 uv run oknos job <id>              # one run started from the Coach screen (the server starts it; not by hand)
 uv run oknos guard                 # check that git tracks nothing private

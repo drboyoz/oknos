@@ -891,6 +891,7 @@ def add(skill: str, every: str, at: str, day: str | None, agent: str) -> str:
         sc = ["/SC", "DAILY"] if every == "day" else ["/SC", "WEEKLY", "/D", day or "SUN"]
         cmd = ["schtasks", "/Create", "/F", "/TN", task_name(skill), "/TR", tr, *sc, "/ST", at]
         _check(subprocess.run(cmd, capture_output=True, text=True))
+        windows_settings(skill)
         where = f"Windows Task Scheduler task '{task_name(skill)}'"
     elif sys.platform == "darwin":
         where = _launchd_add(skill, args, task)
@@ -899,6 +900,46 @@ def add(skill: str, every: str, at: str, day: str | None, agent: str) -> str:
     _write_schedule(lambda s: (s.tasks.__setitem__(skill, task), setattr(s, "agent", agent)))
     when = f"every day at {at}" if every == "day" else f"every {day or 'SUN'} at {at}"
     return f"{where}: runs `oknos run {skill}` {when}"
+
+
+def windows_settings(skill: str) -> None:
+    """A task made by `schtasks /Create` will not start while a laptop runs on battery and stops a run when it is
+    unplugged, and a start missed while the computer slept is simply lost: on 2026-12-04 the 18:30 prep was refused
+    ("the operator or administrator has refused the request", 0x800710E0) because the laptop was on battery. So
+    the task may start on battery, keeps going when unplugged, and runs as soon as it can after a missed start."""
+    script = (f"$s = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries "
+              f"-StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Hours 2); "
+              f"Set-ScheduledTask -TaskName '{task_name(skill)}' -Settings $s | Out-Null")
+    _check(subprocess.run(["powershell.exe", "-NoProfile", "-NonInteractive", "-Command", script],
+                          capture_output=True, text=True, creationflags=subprocess.CREATE_NO_WINDOW))
+
+
+def repair() -> str:
+    """Give the Windows tasks already scheduled the settings `add` now gives (windows_settings)."""
+    sched = coachfiles.schedule()
+    skills = list(sched.tasks) if sched else []
+    if os.name != "nt" or not skills:
+        return "nothing to repair"
+    for skill in skills:
+        windows_settings(skill)
+    return f"repaired {', '.join(task_name(s) for s in skills)}: they start on battery and after a missed start"
+
+
+def windows_task_problems(skill: str) -> list[str]:
+    """What keeps an existing Windows task from running when it should (older tasks lack windows_settings)."""
+    proc = subprocess.run(["schtasks", "/Query", "/TN", task_name(skill), "/XML"], capture_output=True, text=True,
+                          creationflags=subprocess.CREATE_NO_WINDOW)
+    if proc.returncode != 0:
+        return []
+    xml = proc.stdout
+    problems = []
+    if "<DisallowStartIfOnBatteries>true" in xml or "<DisallowStartIfOnBatteries>" not in xml:
+        problems.append("does not start while the laptop is on battery")
+    if "<StopIfGoingOnBatteries>true" in xml or "<StopIfGoingOnBatteries>" not in xml:
+        problems.append("stops when the laptop is unplugged")
+    if "<StartWhenAvailable>true" not in xml:
+        problems.append("skips a run missed while the computer was off or asleep")
+    return problems
 
 
 def remove(skill: str) -> str:
@@ -924,6 +965,8 @@ def describe() -> list[str]:
             q = subprocess.run(["schtasks", "/Query", "/TN", task_name(skill), "/FO", "LIST"],
                                capture_output=True, text=True)
             lines.append("  Windows task: " + ("present" if q.returncode == 0 else "MISSING"))
+            for problem in windows_task_problems(skill) if q.returncode == 0 else []:
+                lines.append(f"  it {problem}: `oknos schedule repair` fixes it")
     return lines or ["nothing is scheduled"]
 
 

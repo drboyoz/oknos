@@ -304,6 +304,39 @@ def generated_stock(conn: sqlite3.Connection, catalog: Catalog) -> list[dict]:
     return out
 
 
+PACE_DAYS = 3
+
+
+def pace(conn: sqlite3.Connection, catalog: Catalog, today: date) -> dict:
+    """How fast the learner moves through the book now, and how much coach practice each lesson has, so the
+    daily prep can keep up (a lesson a day is what it was first made for; on 2026-12-02 to 04 the maintainer read
+    lessons 4, 5 and 7 in three days while the coach's items were still mostly about lessons 1 to 3)."""
+    cur = curriculum.summary(conn, catalog)
+    if not cur:
+        return {"days": PACE_DAYS, "finished": [], "per_day": 0.0, "fast": False, "coach_items": {}, "ahead": []}
+    since = (today - timedelta(days=PACE_DAYS - 1)).isoformat()
+    reads = curriculum.chapter_reads(conn, cur["curriculum"])
+    finished = sorted(({"stage": s, "finished_at": r["finished_at"]} for s, r in reads.items()
+                       if r["finished_at"] and r["finished_at"][:10] >= since), key=lambda x: x["finished_at"])
+    seen = {r[0] for r in conn.execute("SELECT item_key FROM review_state UNION SELECT DISTINCT item_key FROM attempts")}
+    counts: dict[str, dict[str, int]] = {}
+    for pack in catalog.packs:
+        if pack.manifest.visibility != "generated":
+            continue
+        for iid, item in pack.items.items():
+            for topic in item.topics or []:
+                if topic.startswith("stage:"):
+                    c = counts.setdefault(topic[6:], {"items": 0, "unseen": 0})
+                    c["items"] += 1
+                    c["unseen"] += f"{pack.id}/{iid}" not in seen
+    ids = [s["id"] for s in cur["stages"]]
+    at = ids.index(cur["current"]["id"]) if cur["current"]["id"] in ids else 0
+    fast = len(finished) >= 2
+    ahead = [s["id"] for s in cur["stages"][at:at + (3 if fast else 2)]]
+    return {"days": PACE_DAYS, "finished": finished, "per_day": round(len(finished) / PACE_DAYS, 2), "fast": fast,
+            "coach_items": {s: counts.get(s, {"items": 0, "unseen": 0}) for s in ids[:at + 3]}, "ahead": ahead}
+
+
 def inbox() -> list[dict]:
     folder = coachfiles.inbox_dir()
     if not folder.is_dir():
@@ -387,6 +420,7 @@ def build(conn: sqlite3.Connection, catalog: Catalog, days: int = 14, with_words
         "coach": coach_state(today),
         "curriculum": curriculum.summary(conn, catalog),
         "chapters": chapters_state(conn, catalog),
+        "pace": pace(conn, catalog, today),
         "readiness": ready,
         "readiness_rules": {"first_attempts_only": True, "window_days": readiness.EVIDENCE_DAYS,
                             "per_task_max": readiness.PER_TASK_MAX, "unit_min": readiness.UNIT_MIN,

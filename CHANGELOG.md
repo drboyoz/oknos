@@ -15,6 +15,8 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ### Fixed
 
+- **Tomorrow's prep runs on a laptop on battery.** Windows refused the scheduled prep while the laptop was unplugged (and stopped one when it was unplugged mid-run), and a start missed while the computer slept was lost. New schedules start on battery, keep going and run as soon as they can after a missed start; `oknos schedule list` names an older task that would not, and `oknos schedule repair` fixes it.
+- **The prep and the personal podcast keep up with a fast learner.** The coach's report now has `pace`: the chapters finished in the last three days and how many coach items each lesson has. When two or more chapters were finished in that time, the daily prep writes for the next lessons too, and for any lesson just read that has few exercises; the daily episode brings in words of the newest chapter read.
 - **A podcast started on its episode's page no longer stops when you leave the page.** It carries on in the bar at the bottom of the window from the same place, where it can be paused or closed, and opening the page again (or the browser's back button) carries on there. Before, only an episode started from its card played in the bar.
 
 ### Security

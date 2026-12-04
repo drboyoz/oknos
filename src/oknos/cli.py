@@ -858,6 +858,8 @@ def cmd_schedule(args) -> int:
                 print("Say which skill to unschedule: daily-prep or watch.")
                 return 2
             print(scheduling.remove(args.skill))
+        elif args.action == "repair":
+            print(scheduling.repair())
         else:
             for line in scheduling.describe():
                 print(line)
@@ -996,7 +998,7 @@ def main(argv: list[str] | None = None) -> int:
     p.set_defaults(func=cmd_extract)
 
     p = sub.add_parser("schedule", help="list, add or remove scheduled coach runs (ask the learner first)")
-    p.add_argument("action", choices=["list", "add", "remove"])
+    p.add_argument("action", choices=["list", "add", "remove", "repair"])
     p.add_argument("skill", nargs="?", choices=["daily-prep", "watch"])
     p.add_argument("--every", choices=["day", "week"], default=None)
     p.add_argument("--at", default="05:00", help="time of day, HH:MM (default 05:00)")
