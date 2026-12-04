@@ -8,6 +8,7 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ### Added
 
+- **Oknos in Docker**, for a home server, a NAS or a Raspberry Pi: `compose.yaml` and one command start the web app, and you study from your other devices ([docs/DOCKER.md](docs/DOCKER.md)). Each release publishes the image as `ghcr.io/soulipaco/oknos` for PCs and ARM boards. By default it opens on the server only, as the app has no passwords; the guide says how to reach it from your home network or, through Tailscale, from your phone. The idea and the first version came from [drboyoz](https://github.com/drboyoz)'s fork.
 - **184 more word pictures**, mostly from the Oknos book: its verbs (recycle, celebrate, rescue, vote, take a nap…), adjectives (ill, bored, waterproof, ancient, pregnant, frozen…) and A2 nouns (idea, dream, nature, payment, rush hour…). 1,251 pictures in all; 108 of the open book's 218 words and 1,299 of the Oknos book's words now have one.
 
 ### Fixed

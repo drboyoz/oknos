@@ -93,7 +93,7 @@ Changes land on `main` as they always did. A release is a point on `main` with a
    gh release create vX.Y.Z --title "Oknos X.Y.Z" --notes-file <the entry as a file>
    ```
 
-   A release is public and announced to everyone watching the repository, so an agent never pushes a tag or publishes a release on its own.
+   A release is public and announced to everyone watching the repository, so an agent never pushes a tag or publishes a release on its own. The tag also publishes the Docker image (`.github/workflows/docker.yml`): `ghcr.io/soulipaco/oknos:X.Y.Z`, `:X.Y` and `:latest`, for amd64 and arm64 ([docs/DOCKER.md](DOCKER.md)).
 
 ## The public demo
 

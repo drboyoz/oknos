@@ -1,0 +1,24 @@
+# Oknos on a home server (docs/DOCKER.md). In the folder that holds this file:
+#   docker compose up -d        start it, then open http://127.0.0.1:8642
+#   docker compose pull && docker compose up -d     update to the newest release
+#   docker compose down         stop it (your record stays in the volume)
+services:
+  oknos:
+    image: ghcr.io/soulipaco/oknos:latest
+    # build: .                  # or build it from this folder instead of downloading it
+    container_name: oknos
+    restart: unless-stopped
+    ports:
+      # This computer only. The app has no accounts or passwords, so think before opening it wider:
+      # for the other devices of your home network write "8642:8642" instead, and never forward the
+      # port on the router. To reach it from your phone anywhere, use Tailscale (docs/DOCKER.md).
+      - "127.0.0.1:8642:8642"
+    volumes:
+      - oknos-data:/data          # your record: progress, settings, writing, recordings, voice keys
+      - oknos-cache:/app/.cache   # reference data the app downloads once
+    environment:
+      - TZ=Europe/Athens          # your time zone: when a study day ends
+
+volumes:
+  oknos-data:
+  oknos-cache:
