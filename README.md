@@ -1,26 +1,5 @@
 > [!NOTE]
-> **This fork adds Docker.** It is [soulipaco/oknos](https://github.com/soulipaco/oknos) plus a ready-made container image, so the web app can run on a home server and be opened from any device on the home network.
->
-> - Image: `ghcr.io/drboyoz/oknos:latest`, built by GitHub Actions on every push to this branch (`docker`).
-> - The app alone: no agent (coach) and no local speech recognition (faster-whisper) inside the container.
-> - One code change: the address the server listens on can be set with `OKNOS_HOST` (the default stays `127.0.0.1`; the image sets `0.0.0.0`).
-> - The app has no login. Keep it on the home network or behind Tailscale; never forward its port on the router.
->
-> ```yaml
-> services:
->   oknos:
->     image: ghcr.io/drboyoz/oknos:latest
->     container_name: oknos
->     user: "1000:1000"
->     volumes:
->       - ./data:/data
->       - ./cache:/app/.cache
->     ports:
->       - "8642:8642"
->     restart: unless-stopped
-> ```
->
-> Create `data` and `cache` first (`mkdir -p data cache`), then `docker compose up -d` and open `http://<server-ip>:8642`. More in [docker/README.md](docker/README.md).
+> **This fork's `docker` branch** is [soulipaco/oknos](https://github.com/soulipaco/oknos) with nothing changed but a workflow that publishes `ghcr.io/drboyoz/oknos:latest` on every push to it. Oknos now has its own Docker support ([docs/DOCKER.md](docs/DOCKER.md), `ghcr.io/soulipaco/oknos`); this image only bridges the time until that one is published with a release.
 
 <p align="center">
   <picture>
@@ -87,6 +66,8 @@ You don't need an AI to use Oknos. Nothing in the daily study calls one, and you
 **What you get on your own:** the whole app. That means the 26-lesson book with its recorded Greek voice, the daily practice and its reviews, the pictures, tap-a-word meanings, the 26 podcast episodes, the films, practice in the exam formats, the "would you pass today?" screen, your Progress and the Settings.
 
 **What needs an agent:** the coaching and the chat. Without one, nothing makes new exercises around your mistakes, marks the writing and speaking you hand in (they are kept until something does), makes a plan or a mock exam, turns your class or a letter into practice, or checks the exam dates. You can add an agent at any time; it reads where you are and carries on from there.
+
+**On a home server?** A NAS, a Raspberry Pi or any computer that is always on can run the app in Docker, with one file and one command, and you study from your other devices: [docs/DOCKER.md](docs/DOCKER.md).
 
 Comfortable in a terminal? [docs/MANUAL.md](docs/MANUAL.md) shows how to do most of the coaching by hand as well: the settings, your own exercises, other voices, podcasts, marking, and your record as data.
 
@@ -223,7 +204,7 @@ Oknos is a working example of an app that coding agents build, install and run. 
 - **[`AGENTS.md`](AGENTS.md)** is the one instruction file for every harness (`CLAUDE.md` only imports it). It holds the current state, the commands and the rules, and is updated as the work lands.
 - **13 skills** in [`.agents/skills/`](.agents/skills/), one copy each, for every agent alike: from `setup` and `coach` to `write-chapter` and `podcast`. A learner says "coach" or "make me a plan", or taps it on the Coach screen, and the skill says what to do.
 - **The coach works only through files.** It reads one JSON report (`oknos report`) and writes item packs, feedback and a plan; `oknos validate` checks them and the app takes them in. It never touches the database, and studying never needs it.
-- **Runs from the app, fenced per agent.** The Coach screen starts a run headless (`claude -p`, `codex exec` or `agy -p`) after a sheet with its time and cost. Claude Code may write only in the learner folder; Codex runs in its own sandbox there; Antigravity, experimental, runs under deny rules and a `git status` check that fails the run if anything else changed. `daily-prep` and `watch` can also run on a schedule, after the learner's yes.
+- **Runs from the app, fenced per agent.** The Coach screen starts a run headless (`claude -p`, `codex exec`, `copilot -p` or `agy -p`) after a sheet with its time and cost. Claude Code may write only in the learner folder; Codex runs in its own sandbox there; GitHub Copilot by its allow and deny rules, with no shell; Antigravity, experimental, runs under deny rules and a `git status` check that fails the run if anything else changed. `daily-prep` and `watch` can also run on a schedule, after the learner's yes.
 
 ### Who made what
 
@@ -262,7 +243,7 @@ One Claude Code session coordinates; side sessions do one task each (a batch of 
 - **Readiness uses only your first try** at each exam-format item, so repeating an exercise does not inflate it. With too little evidence it says "not enough evidence" instead of a number. Writing and speaking scores are the coach's estimates, labelled as such, because neither exam publishes its full marking.
 - **The Greek is checked, not perfect.** The books were reviewed by Claude (Opus) against a checklist, not by a Greek teacher. The meanings of the book's 2,780 words and the glossaries were written by Claude (Sonnet) and spot-checked, not checked by a person; 25 doubtful ones are marked for review. Anything that looks wrong can be reported with the ⚑ button in your own words.
 - **The voice chat is experimental.** It rests on Codex's realtime voice, which Codex marks experimental and does not document. A recorded Greek sentence played into it was heard and answered by voice, but a full conversation through a real microphone has not been tried yet. It is off until you say yes, because your voice goes to OpenAI, and it spends your Codex plan (OpenAI's price is about $0.05 a minute).
-- **The agent acts only when you tap.** The chat only reads; what it suggests is a button. A Coach-screen run writes only in your learner folder: Claude Code by its allowed tools, Codex by its own sandbox. Antigravity runs are experimental: its own modes did not keep a run in its folder when tested, so Oknos fences it with deny rules and fails a run that changed anything else in the repository, but it cannot stop a new file outside it, and one real run took 7% of a week's Gemini quota.
+- **The agent acts only when you tap.** The chat only reads; what it suggests is a button. A Coach-screen run writes only in your learner folder: Claude Code by its allowed tools, Codex by its own sandbox, GitHub Copilot by its permission rules (it is paid by AI credits, and each run is capped). Antigravity runs are experimental: its own modes did not keep a run in its folder when tested, so Oknos fences it with deny rules and fails a run that changed anything else in the repository, but it cannot stop a new file outside it, and one real run took 7% of a week's Gemini quota.
 - **Local only:** no accounts, no tracking, no cloud. A voice service, if you choose one, is sent the Greek text to read and nothing about you.
 
 Status: early, version 0.5.0. Used every day by its maintainer on Windows; the macOS and Linux installs are written but untested.
@@ -284,6 +265,7 @@ Every tool Oknos uses, and what it does here. Nothing marked optional is needed 
 | **Agents in the app** | |
 | ![Codex realtime voice](https://img.shields.io/badge/Codex-realtime_voice-1e2a32?style=flat-square) | Optional, experimental: the voice chat, through `codex app-server` on the learner's own Codex sign-in. |
 | ![Antigravity](https://img.shields.io/badge/Antigravity-experimental-4285F4?style=flat-square&logo=googlegemini&logoColor=white) | Optional: the chat's agent (read-only), and, experimental, the agent of the Coach screen's runs, on the learner's own Google sign-in. |
+| ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-CLI-1e2a32?style=flat-square&logo=githubcopilot&logoColor=white) | Optional: the chat's agent (read-only) and the agent of the Coach screen's runs, on the learner's own Copilot plan and its AI credits. |
 | **Voices** | |
 | ![Google Cloud Text-to-Speech](https://img.shields.io/badge/Google_Cloud_TTS-Chirp_3_HD-4285F4?style=flat-square&logo=googlecloud&logoColor=white) | Every Greek clip the repo ships, and most of the shipped podcast episodes. |
 | ![Gemini TTS](https://img.shields.io/badge/Gemini-TTS-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) | The films' published narration, and five of the shipped podcast episodes. |
@@ -306,11 +288,12 @@ Every tool Oknos uses, and what it does here. Nothing marked optional is needed 
 <p align="center">
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code">
   <img src="https://img.shields.io/badge/Codex-1e2a32?style=flat-square" alt="Codex">
+  <img src="https://img.shields.io/badge/GitHub_Copilot-CLI-1e2a32?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
   <img src="https://img.shields.io/badge/Antigravity-experimental-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Antigravity, experimental">
   <img src="https://img.shields.io/badge/Gemini_CLI-untried-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini CLI, not tried yet">
 </p>
 
-Claude Code and Codex are the two it is used with every day, and scheduled runs start either one. Antigravity was tried with a chat turn and one coach run, and stays experimental. Gemini CLI reads `AGENTS.md` once its `context.fileName` setting points there; it has not been tried with Oknos yet.
+Claude Code and Codex are the two it is used with every day, and scheduled runs start either one. GitHub Copilot's CLI reads `AGENTS.md` and the skills as they are; it was tried with two chat turns and one coach run. Antigravity was tried with a chat turn and one coach run, and stays experimental. Gemini CLI reads `AGENTS.md` once its `context.fileName` setting points there; it has not been tried with Oknos yet.
 
 ## Develop it
 

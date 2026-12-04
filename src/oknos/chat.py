@@ -1,4 +1,5 @@
-"""The chat beside the app: the learner talks to their own agent (Claude Code, Codex or Antigravity) on this computer.
+"""The chat beside the app: the learner talks to their own agent (Claude Code, Codex, Antigravity or GitHub Copilot)
+on this computer.
 
 Each message goes with a picture of the screen it was sent from (the exercise and the answer given, the
 chapter section and the line picked), so "why is this wrong?" needs no copying. The agent only reads: it may
@@ -8,7 +9,7 @@ form for the item on screen, a screen to open), and only the learner's tap acts 
 
 Conversations are kept in `learner/chats/` (never tracked). With Claude Code each conversation is one Claude
 Code session, so the learner can go on with it in a terminal (`claude --resume <id>`); with Antigravity one
-Antigravity conversation (`agy -r <id>`).
+Antigravity conversation (`agy -r <id>`); with GitHub Copilot one Copilot session (`copilot --resume=<id>`).
 """
 from __future__ import annotations
 
@@ -25,9 +26,10 @@ from pathlib import Path
 
 from . import db, paths, scheduling
 
-AGENTS = scheduling.AGENTS   # claude, codex, antigravity
-NAMES = {"claude": "Claude Code", "codex": "Codex", "antigravity": "Antigravity"}
-RESUME = {"claude": "claude --resume {id}", "antigravity": "agy -r {id}"}   # go on in a terminal
+AGENTS = scheduling.AGENTS   # claude, codex, antigravity, copilot
+NAMES = {"claude": "Claude Code", "codex": "Codex", "antigravity": "Antigravity", "copilot": "GitHub Copilot"}
+RESUME = {"claude": "claude --resume {id}", "antigravity": "agy -r {id}",   # go on in a terminal
+          "copilot": "copilot --resume={id}"}
 DEFAULT_MODEL = "sonnet"     # Claude Code's model for the chat: quick enough to talk to
 TURN_TIMEOUT_S = 180
 MAX_THREADS = 40
@@ -48,7 +50,7 @@ _turns = threading.BoundedSemaphore(2)
 
 TEXT = {
     "tr": {
-        "none": "Bu bilgisayarda Claude Code, Codex ya da Antigravity bulunamadı.",
+        "none": "Bu bilgisayarda Claude Code, Codex, Antigravity ya da GitHub Copilot bulunamadı.",
         "busy": "Ajan başka bir mesajı yanıtlıyor. Biraz sonra tekrar gönder.",
         "timeout": "Ajan zamanında yanıt vermedi. Mesajını tekrar gönderebilirsin.",
         "failed": "{agent} yanıt veremedi. Oturumunun açık olduğunu kontrol edip tekrar dene.",
@@ -57,7 +59,7 @@ TEXT = {
         "stopped": "Durduruldu.",
     },
     "en": {
-        "none": "None of Claude Code, Codex or Antigravity was found on this computer.",
+        "none": "None of Claude Code, Codex, Antigravity or GitHub Copilot was found on this computer.",
         "busy": "The agent is answering another message. Send it again in a moment.",
         "timeout": "The agent took too long. You can send your message again.",
         "failed": "{agent} could not answer. Check that it is signed in and try again.",
@@ -526,6 +528,78 @@ def _antigravity(base: list[str], thread: dict, system: str, prompt: str, lang: 
     yield {"error": _t(lang, _error_kind(detail), agent=NAMES["antigravity"], cmd="agy")}
 
 
+CHAT_CREDITS = 30   # the most one Copilot chat turn may spend (AI credits; Copilot refuses a cap under 30)
+
+
+def copilot_chat_flags() -> list[str]:
+    """GitHub Copilot only reads in the chat: deny rules (which win over every allow) refuse every write, command,
+    memory and web page, and the learner's keys file; in -p mode anything else that would ask is refused too. It
+    runs from the repository (its file access stops at the working folder) without AGENTS.md read in, which would
+    spend credits on every turn."""
+    secrets = paths.learner_dir().resolve() / "secrets.env"
+    return ["--output-format", "json", "--no-ask-user", "--no-auto-update", "--disable-builtin-mcps",
+            "--no-custom-instructions", "--disallow-temp-dir", "--max-ai-credits", str(CHAT_CREDITS),
+            "--deny-tool", "write", "--deny-tool", "shell", "--deny-tool", "memory", "--deny-tool", "url",
+            "--deny-tool", f"read({secrets})"]
+
+
+def _copilot(base: list[str], thread: dict, system: str, prompt: str, lang: str) -> Iterator[bytes | dict]:
+    """One GitHub Copilot turn (`copilot -p … --output-format json`). The thread's id is the Copilot session's
+    (`--session-id` on the first turn, `--resume` after), so the learner can go on in a terminal. The first turn
+    carries the rules."""
+    started = bool(thread.get("started"))
+    text = prompt if started else f"{system}\n\n{prompt}"
+    session = ["--resume", thread["session"]] if started else ["--session-id", thread["session"]]
+    proc = _popen([*base, "-p", text, *copilot_chat_flags(), *session], paths.REPO_ROOT)
+    proc.stdin.close()
+    _running[thread["id"]] = proc
+    timer = _watchdog(proc, TURN_TIMEOUT_S)
+    final, reply, failure, code, t0 = None, None, None, None, time.monotonic()
+    try:
+        for raw in proc.stdout:
+            try:
+                ev = json.loads(raw.decode("utf-8", "replace"))
+            except json.JSONDecodeError:
+                continue
+            kind, data = ev.get("type"), ev.get("data") or {}
+            if kind == "assistant.message_delta" and data.get("deltaContent"):
+                yield _event("text", text=data["deltaContent"])
+            elif kind == "tool.execution_start":
+                label = scheduling.copilot_label(data)
+                if label:
+                    yield _event("tool", text=label)
+            elif kind == "assistant.message" and str(data.get("content") or "").strip():
+                reply = data["content"]
+            elif kind == "session.error":
+                failure = str(data.get("message") or "")
+            elif kind == "result":
+                code = ev.get("exitCode")
+                if code in (0, None) and reply is not None:
+                    final = reply
+        proc.wait(timeout=10)
+    finally:
+        timer.cancel()
+        _running.pop(thread["id"], None)
+        if proc.poll() is None:
+            proc.kill()
+    err = (proc.stderr.read() or b"").decode("utf-8", "replace")
+    if thread["id"] in _stopped:
+        _stopped.discard(thread["id"])
+        yield {"stopped": True}
+        return
+    if final is not None:
+        yield {"final": final}
+        return
+    if time.monotonic() - t0 >= TURN_TIMEOUT_S - 1:
+        yield {"error": _t(lang, "timeout")}
+        return
+    detail = (failure or "") + "\n" + err
+    if started and "session" in detail.lower() and any(w in detail.lower() for w in ("not found", "no session")):
+        yield {"lost": True}
+        return
+    yield {"error": _t(lang, _error_kind(detail), agent=NAMES["copilot"], cmd="copilot login")}
+
+
 def turn(thread: dict, message: str, context: dict, *, catalog, profile: dict, lang: str) -> Iterator[bytes]:
     """Stream one turn as NDJSON events: start, text (deltas), tool, then done or error. The thread is saved
     with the learner's message and the reply."""
@@ -556,6 +630,7 @@ def turn(thread: dict, message: str, context: dict, *, catalog, profile: dict, l
         for attempt in range(2):
             run = (_claude(base, thread, system, prompt, model, lang) if agent == "claude"
                    else _antigravity(base, thread, system, prompt, lang) if agent == "antigravity"
+                   else _copilot(base, thread, system, prompt, lang) if agent == "copilot"
                    else _codex(base, thread, system, prompt, lang))
             for ev in run:
                 if isinstance(ev, bytes):

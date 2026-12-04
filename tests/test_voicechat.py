@@ -116,7 +116,7 @@ def test_a_session_saves_its_transcript_and_codex_usage(fake_codex):
 
 def test_the_routes(fake_codex, app_client=None):
     from oknos.server import create_app
-    client = TestClient(create_app())
+    client = TestClient(create_app(), base_url="http://127.0.0.1:8642")
     status = client.get("/api/chat/status").json()
     assert status["voice"]["enabled"] is True
     assert client.post("/api/voicechat/audio", content=bytes(4800)).status_code == 409  # nothing runs yet

@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -34,10 +35,13 @@ READ_TOOLS = ("Read", "Glob", "Grep")
 RUN_COMMANDS = ("Bash(uv run oknos:*)", "Bash(uv run --no-sync oknos:*)", "Bash(uv run python scripts/:*)",
                 "Bash(uv run --group speech oknos:*)")
 NEVER = ("Read(./learner/secrets.env)", "Read(learner/secrets.env)")
-AGENTS = ("claude", "codex", "antigravity")
+AGENTS = ("claude", "codex", "antigravity", "copilot")
 EXES = {"antigravity": "agy"}          # the agent's command-line program, where it is not the agent's own name
 # Keys that would switch Antigravity from the learner's Google sign-in to the paid Gemini API: never passed on.
 PAID_KEYS = ("GEMINI_API_KEY", "GOOGLE_API_KEY")
+# GitHub Copilot is paid by AI credits (1 credit = $0.01, by tokens): the most one run may spend. Copilot refuses
+# a cap under 30. A check-in on its auto model took cents in the probes (docs/DEVELOPING.md, "GitHub Copilot").
+COPILOT_RUN_CREDITS = 300
 
 
 def _lang_name(lang: str | None) -> str:
@@ -91,12 +95,15 @@ def find_agent(agent: str) -> str | None:
         return _found[agent]
     name = EXES.get(agent, agent)
     exe = shutil.which(name)
+    if exe and "copilot-shim" in exe.replace("\\", "/").lower():
+        exe = None  # VS Code's stand-in for `copilot`, which only says how to install the real one
     if not exe:
         home = Path.home()
         names = [f"{name}.exe", f"{name}.cmd", name] if os.name == "nt" else [name]
         folders = [home / ".local" / "bin", home / ".claude" / "local", Path(os.environ.get("APPDATA", home)) / "npm",
                    home / ".npm-global" / "bin", Path("/usr/local/bin"), Path("/opt/homebrew/bin"),
-                   Path(os.environ.get("LOCALAPPDATA", home)) / "agy" / "bin"]  # Antigravity's installer (Windows)
+                   Path(os.environ.get("LOCALAPPDATA", home)) / "agy" / "bin",          # Antigravity's installer (Windows)
+                   Path(os.environ.get("LOCALAPPDATA", home)) / "GitHubCopilotCLI"]    # Copilot CLI's (winget)
         exe = next((str(folder / name) for folder in folders for name in names if (folder / name).is_file()), None)
     if not exe and agent == "codex" and os.name == "nt":
         exe = _codex_store_app()
@@ -133,7 +140,8 @@ def runs_agent(explicit: str | None = None, profile: dict | None = None, *, sche
     `runs.agent`), else Claude Code, else Codex. Claude Code stays the default because Codex's quota is not
     always there (the maintainer, 2026-12-02); a learner who wants the ChatGPT plan to carry the long runs
     chooses Codex. Antigravity (experimental) runs only when chosen, and never for a scheduled run unless asked
-    for by name: its weekly quota is small (docs/DEVELOPING.md, "Antigravity")."""
+    for by name: its weekly quota is small (docs/DEVELOPING.md, "Antigravity"). GitHub Copilot runs only when
+    chosen, as it is paid by AI credits (each run capped at COPILOT_RUN_CREDITS)."""
     if explicit:
         return explicit
     profile = _profile() if profile is None else profile
@@ -168,7 +176,31 @@ def agent_command(agent: str, skill: str, text: str | None = None, *, online: bo
     if agent == "antigravity":
         online = skill in ONLINE if online is None else online
         return [exe, "-p", text, *agy_flags(online)]
+    if agent == "copilot":
+        online = skill in ONLINE if online is None else online
+        return [exe, "-p", text, *copilot_flags(online)]
     return None
+
+
+def copilot_flags(online: bool) -> list[str]:
+    """GitHub Copilot CLI's rules for a run (`copilot -p`), from the repository's root so it finds AGENTS.md and the
+    skills. Its file access is limited to the working folder (and what --add-dir adds); a write needs an allow rule,
+    and in -p mode anything not allowed is refused; deny rules win over every allow. So: writes only under the
+    learner folder and content/private/, no shell at all (the app runs the oknos steps, as for Codex), never the
+    keys file, the web only for the skills that read it. Checked on 2026-12-04 with copilot 1.0.120: writes next to
+    the allowed folder, a denied read and every command were refused."""
+    learner = paths.learner_dir().resolve()
+    private = (paths.REPO_ROOT / "content" / "private").resolve()
+    flags = ["--output-format", "json", "--no-ask-user", "--no-auto-update", "--disable-builtin-mcps",
+             "--disallow-temp-dir", "--max-ai-credits", str(COPILOT_RUN_CREDITS),
+             "--allow-tool", f"write({learner / '**'})", "--allow-tool", f"write({private / '**'})",
+             "--deny-tool", "shell", "--deny-tool", "memory", "--deny-tool", f"read({learner / 'secrets.env'})",
+             *(["--allow-tool", "url"] if online else ["--deny-tool", "url"])]
+    try:
+        learner.relative_to(paths.REPO_ROOT.resolve())
+    except ValueError:
+        flags += ["--add-dir", str(learner)]  # a learner folder elsewhere (OKNOS_LEARNER_DIR)
+    return flags
 
 
 def codex_flags(online: bool) -> list[str]:
@@ -422,7 +454,29 @@ def activity(log_file: Path, offset: int = 0) -> str | None:
             label = _codex_label(ev.get("item") or {}) or label
         elif ev.get("event") == "step_update":  # Antigravity (stream-json)
             label = _agy_label(ev.get("step_update") or {}) or label
+        elif ev.get("type") == "tool.execution_start":  # GitHub Copilot (--output-format json)
+            label = copilot_label(ev.get("data") or {}) or label
     return label
+
+
+def copilot_label(data: dict) -> str | None:
+    """What a Copilot tool call does, in the words the other agents' labels use ("Read: COACHING.md")."""
+    name = str(data.get("toolName") or "")
+    raw = data.get("arguments")
+    args = raw if isinstance(raw, dict) else {}
+    if name == "view":
+        return f"Read: {Path(str(args.get('path') or '')).name}".rstrip(": ")
+    if name in ("apply_patch", "create", "edit", "str_replace_editor"):
+        patch = raw if isinstance(raw, str) else str(args.get("input") or args.get("patch") or "")  # apply_patch: a string
+        files = re.findall(r"\*\*\* (?:Add|Update|Delete) File: (.+)", patch) or [str(args.get("path") or "")]
+        return f"Write: {', '.join(Path(f.strip()).name for f in files if f.strip())[:80]}".rstrip(": ")
+    if name in ("glob", "rg", "grep"):
+        return f"Search: {str(args.get('pattern') or '')[:80]}".rstrip(": ")
+    if name == "web_fetch":
+        return f"Web: {str(args.get('url') or '')[:80]}".rstrip(": ")
+    if name == "skill":
+        return f"Skill: {args.get('skill') or ''}".rstrip(": ")
+    return name or None
 
 
 def _agy_label(step: dict) -> str | None:
@@ -471,6 +525,8 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
     result_file = log_dir / f".{job or skill}.last.txt"
     codex = agent == "codex" and not paths.env("AGENT_CMD")
     agy = agent == "antigravity" and not paths.env("AGENT_CMD")
+    cop = agent == "copilot" and not paths.env("AGENT_CMD")
+    usage: list[Path] = []   # Copilot's usage files (--usage-output-file), one per call: the AI credits spent
     text = text or prompt(skill, lang=_profile_lang())
     cmd = agent_command(agent, skill, text, online=online, deny=deny, result_file=result_file)
     out = {"ok": False, "detail": "", "summary": None, "denied": [], "log": rel, "offset": 0, "agent": agent}
@@ -504,6 +560,11 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
                 env = agy_env(env)
                 out["quota_before"] = agy_usage(cmd[0])
                 before = _git_state()
+            if cop:  # no shell: the app runs the oknos steps around it, as for Codex
+                cmd[2] = codex_prompt(skill, cmd[2], codex_prepare(skill, log), agent="copilot")
+                usage.append(log_dir / f".{job or skill}.usage-1.json")
+                usage[0].unlink(missing_ok=True)
+                cmd += ["--usage-output-file", str(usage[0])]
             run_start = time.time()
             code = (_call(cmd, env, log, timeout, cwd=paths.learner_dir()) if agent == "antigravity"
                     else _call(cmd, env, log, timeout))
@@ -541,11 +602,54 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
                 if problems:
                     out["problems"] = problems
                 _oknos(["reload"], log)
+            if cop:
+                if code == 0:
+                    problems = codex_check(skill, run_start, log)
+                    session = _copilot_session(log_file, out["offset"])
+                    if problems and session:
+                        log.write(f"\n--- the app's checks found problems: one more round ---\n{problems}\n")
+                        log.flush()
+                        net = skill in ONLINE if online is None else online
+                        usage.append(log_dir / f".{job or skill}.usage-2.json")
+                        usage[1].unlink(missing_ok=True)
+                        again = [cmd[0], "-p", codex_fix_prompt(problems), "--resume", session, *copilot_flags(net),
+                                 "--usage-output-file", str(usage[1])]
+                        code = _call(again, env, log, timeout)
+                        problems = codex_check(skill, run_start, log) if code == 0 else problems
+                    if problems:
+                        out["problems"] = problems
+                out["credits"] = copilot_credits(usage)
+                _oknos(["reload"], log)
     finally:
         release()
     minutes = round((time.monotonic() - started) / 60, 1)
     final, failure = None, None
+    copilot_reply, copilot_tools = None, {}
     for ev in read_events(log_file, out["offset"]):
+        if "exitCode" in ev and ev.get("type") == "result" or str(ev.get("type", "")).startswith(
+                ("session.", "assistant.", "tool.", "user.", "model.")):  # GitHub Copilot (--output-format json)
+            data = ev.get("data") or {}
+            kind = ev.get("type")
+            if kind == "assistant.message" and str(data.get("content") or "").strip():
+                copilot_reply = data["content"]
+            elif kind == "tool.execution_start":
+                copilot_tools[data.get("toolCallId")] = data
+            elif kind == "tool.execution_complete" and not data.get("success"):
+                message = str((data.get("error") or {}).get("message") or (data.get("result") or {}).get("content") or "")
+                if "denied" in message.lower():
+                    started_tool = copilot_tools.get(data.get("toolCallId")) or {}
+                    args = started_tool.get("arguments") or {}
+                    target = (args.get("path") or args.get("command") or args.get("url") or ""
+                              if isinstance(args, dict) else " ".join(str(args).split()))
+                    out["denied"].append(f"{started_tool.get('toolName') or 'tool'}: {str(target)[:160]}")
+            elif kind == "session.error":
+                failure = str(data.get("message") or "the session failed")
+            elif kind == "result":  # the last one wins: a fix round comes after the first
+                if ev.get("exitCode") in (0, None) and copilot_reply is not None:
+                    final, failure = copilot_reply, None
+                elif ev.get("exitCode") not in (0, None):
+                    failure = failure or f"Copilot ended with exit code {ev.get('exitCode')}"
+            continue
         if ev.get("type") == "turn.failed":  # Codex
             failure = str((ev.get("error") or {}).get("message") or "the turn failed")
         elif ev.get("type") == "error" and ev.get("message"):
@@ -658,12 +762,17 @@ def codex_prompt(skill: str, text: str, made: list[str], agent: str = "codex") -
     no_run = ("Your sandbox cannot start uv or Python, so never run `uv run …` or `python …`: the app does those steps. "
               if agent == "codex" else
               "You may not run any command in this run (no shell, no `uv run …`, no `python …`): the app does those "
+              "steps. Write with your file tools only. " if agent == "copilot" else
+              "You may not run any command in this run (no shell, no `uv run …`, no `python …`): the app does those "
               "steps. Never create or change a file outside the learner folder and content/private/, not even a "
               "scratch file: the app checks the repository afterwards and fails the run if you did. ")
-    name = "Codex" if agent == "codex" else "Antigravity"
+    name = {"codex": "Codex", "copilot": "GitHub Copilot"}.get(agent, "Antigravity")
+    where = ("Your working folder is the repository; you can write only in the learner folder, "
+             f"{paths.learner_dir().as_posix()}, and in content/private/. " if agent == "copilot" else
+             f"Your working folder is the learner folder, {paths.learner_dir().as_posix()}, the only place you can "
+             "write, besides content/private/. ")
     return (f"{text}\n\nHOW THIS RUN WORKS ({name}). The repository is {repo}: every path in the skill and above is "
-            f"relative to it (this skill's file: {repo}/.agents/skills/{skill}/SKILL.md). Your working folder is the "
-            f"learner folder, {paths.learner_dir().as_posix()}, the only place you can write, besides content/private/. "
+            f"relative to it (this skill's file: {repo}/.agents/skills/{skill}/SKILL.md). " + where
             + no_run +
             f"It has already run these for you; read the files:\n{ready}\n"
             "Where the skill says to run `oknos validate` or `oknos reload`, skip it: the app validates and reloads "
@@ -699,6 +808,28 @@ def _agy_conversation(log_file: Path, offset: int) -> str | None:
         if ev.get("event") == "init" and ev.get("conversation_id"):
             return str(ev["conversation_id"])
     return None
+
+
+def _copilot_session(log_file: Path, offset: int) -> str | None:
+    for ev in read_events(log_file, offset):
+        if ev.get("type") == "session.start" and (ev.get("data") or {}).get("sessionId"):
+            return str(ev["data"]["sessionId"])
+        if ev.get("type") == "result" and ev.get("sessionId"):
+            return str(ev["sessionId"])
+    return None
+
+
+def copilot_credits(files: list[Path]) -> float | None:
+    """The AI credits a Copilot run spent, from its usage files (totalNanoAiu: 10^9 nano = 1 credit = $0.01)."""
+    total, seen = 0, False
+    for f in files:
+        try:
+            total += int(json.loads(f.read_text(encoding="utf-8")).get("totalNanoAiu") or 0)
+            seen = True
+            f.unlink(missing_ok=True)
+        except (OSError, json.JSONDecodeError, ValueError, TypeError, AttributeError):
+            continue
+    return round(total / 1e9, 2) if seen else None
 
 
 def _codex_session(log_file: Path, offset: int) -> str | None:

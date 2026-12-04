@@ -20,9 +20,10 @@ from oknos import actions as actions_mod
 from oknos import chat as chat_mod
 from oknos import extract as extract_mod
 from oknos import jobs as jobs_mod
+from oknos import keys as keys_mod
 from oknos import settings as settings_mod
 from oknos import voicechat as voicechat_mod
-from oknos import (coachfiles, curriculum, db, exams, films, health, lookup, mock, packs, paths, plan, podcast,
+from oknos import (coachfiles, curriculum, db, exams, films, health, hosts, lookup, mock, packs, paths, plan, podcast,
                    progress, readiness, scheduler, scheduling, session, voice)
 from oknos.checking import CheckError, check
 from oknos.packs import OPEN_TASKS, FormItem, SpeakItem, VocabItem, WriteItem
@@ -151,6 +152,10 @@ class SettingsIn(BaseModel):
     changes: dict[str, Any]
 
 
+class KeyIn(BaseModel):
+    value: str
+
+
 class FlagIn(BaseModel):
     item_key: str
     reason: Literal["wrong", "confusing", "audio", "other"] = "wrong"
@@ -267,6 +272,10 @@ def create_app() -> FastAPI:
         response = await call_next(request)
         response.headers["Cache-Control"] = "no-cache"
         return response
+
+    # Outermost (added last): a request by a name an attacker could point at this computer (DNS rebinding)
+    # never reaches the app, whatever its path (src/oknos/hosts.py).
+    app.add_middleware(hosts.HostGuard)
 
     @app.get("/health")
     def get_health():
@@ -393,6 +402,13 @@ def create_app() -> FastAPI:
         profile = write_profile(changes) if changes else read_profile()
         return {"ui_lang": profile.get("ui_lang"), "minutes": _minutes(profile)}
 
+    def _same_origin(request: Request) -> None:
+        # The chat starts a program on this computer, and Settings → Keys writes the learner's keys:
+        # only the app's own page may ask for either.
+        origin = request.headers.get("origin")
+        if origin and origin.split("://", 1)[-1] != request.headers.get("host"):
+            raise HTTPException(403, "only the app's own page may ask for this")
+
     # ---------- the Settings screen (src/oknos/settings.py) ----------
 
     @app.get("/api/settings")
@@ -407,6 +423,43 @@ def create_app() -> FastAPI:
         except settings_mod.Invalid as e:
             raise HTTPException(422, str(e))
         return settings_mod.current(app.state.catalog, request.url.port)
+
+    # Settings → Keys (src/oknos/keys.py): the learner's own keys in learner/secrets.env. A value goes
+    # in and is never sent back; only whether it is set, from where, and its last four characters.
+
+    @app.get("/api/settings/keys")
+    def keys_get():
+        _not_in_demo()
+        return {"keys": keys_mod.rows()}
+
+    @app.post("/api/settings/keys/{name}")
+    def keys_save(name: str, body: KeyIn, request: Request):
+        _not_in_demo()
+        _same_origin(request)
+        try:
+            keys_mod.save(name, body.value)
+        except keys_mod.Invalid as e:
+            raise HTTPException(404 if name not in keys_mod.KEY_NAMES else 422, str(e))
+        return {"keys": keys_mod.rows()}
+
+    @app.delete("/api/settings/keys/{name}")
+    def keys_remove(name: str, request: Request):
+        _not_in_demo()
+        _same_origin(request)
+        try:
+            keys_mod.remove(name)
+        except keys_mod.Invalid as e:
+            raise HTTPException(404, str(e))
+        return {"keys": keys_mod.rows()}
+
+    @app.post("/api/settings/keys/{name}/test")
+    def keys_test(name: str, request: Request):
+        _not_in_demo()
+        _same_origin(request)
+        try:
+            return keys_mod.safe_test(name)
+        except keys_mod.Invalid as e:
+            raise HTTPException(404, str(e))
 
     @app.post("/api/session")
     def new_session(body: SessionIn):
@@ -911,12 +964,6 @@ def create_app() -> FastAPI:
         return {"flag_id": cur.lastrowid}
 
     # ---------- the chat beside the app (src/oknos/chat.py) ----------
-
-    def _same_origin(request: Request) -> None:
-        # The chat starts a program on this computer: only the app's own page may ask for it.
-        origin = request.headers.get("origin")
-        if origin and origin.split("://", 1)[-1] != request.headers.get("host"):
-            raise HTTPException(403, "the chat answers the app's own page only")
 
     @app.get("/api/chat/status")
     def chat_status():

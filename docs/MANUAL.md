@@ -49,7 +49,7 @@ Run `uv run oknos reload` after editing it. [COACHING.md §7.6](COACHING.md) lis
 
 ## 3. The voice
 
-Every Greek text of the open content already comes with a recorded clip (Google Chirp 3 HD), so you don't have to do anything. To voice your own exercises too, or to use other voices, put a key for one service in `learner/secrets.env`, for example `GOOGLE_TTS_API_KEY=…` ([VOICE.md, "Setting a service up"](VOICE.md#setting-a-service-up) shows where each key comes from), then:
+Every Greek text of the open content already comes with a recorded clip (Google Chirp 3 HD), so you don't have to do anything. To voice your own exercises too, or to use other voices, paste a key for one service in the app, in Settings → Keys, and press Test (or put it in `learner/secrets.env` yourself, for example `GOOGLE_TTS_API_KEY=…`) ([VOICE.md, "Setting a service up"](VOICE.md#setting-a-service-up) shows where each key comes from), then:
 
 ```
 uv run oknos voice status     # which keys are there, characters used this month, clips made

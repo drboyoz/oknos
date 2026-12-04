@@ -6,7 +6,20 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ## [Unreleased]
 
-Nothing yet.
+### Added
+
+- **Oknos in Docker**, for a home server, a NAS or a Raspberry Pi: `compose.yaml` and one command start the web app, and you study from your other devices ([docs/DOCKER.md](docs/DOCKER.md)). Each release publishes the image as `ghcr.io/soulipaco/oknos` for PCs and ARM boards. The image is about 600 MB (ffmpeg, for making new podcast episodes, is an option when you build it yourself). By default it opens on the server only, as the app has no passwords; the guide says how to reach it from your home network or, through Tailscale, from your phone. The idea and the first version came from [drboyoz](https://github.com/drboyoz)'s fork.
+- **GitHub Copilot as a fourth agent**, for the chat and the Coach screen's runs (Settings → Agents). Its command-line program (`copilot`) reads the skills and `AGENTS.md` as they are. In the chat it only reads; a run may write only in your learner folder and may run no command, so the app does the `oknos` steps for it, as for Codex. Copilot is paid by AI credits: each run is capped at 300 credits and its result card says what it spent (a short marking run took about 1 credit). VS Code's own `copilot` stand-in is not taken for the program.
+- **184 more word pictures**, mostly from the Oknos book: its verbs (recycle, celebrate, rescue, vote, take a nap…), adjectives (ill, bored, waterproof, ancient, pregnant, frozen…) and A2 nouns (idea, dream, nature, payment, rush hour…). 1,251 pictures in all; 108 of the open book's 218 words and 1,299 of the Oknos book's words now have one.
+- **Your keys, from the app.** Settings has a Keys tab: paste a key for Google, Azure, OpenAI, Gemini or ElevenLabs, press Save, and Test asks that service whether the key works (a free call; a refusal is shown in the service's own words). Remove takes it away again. Nobody has to find and edit `learner/secrets.env` any more, though it still works by hand. A saved key is used at once, never shown again (only its last four characters), and sent only to its own service.
+
+### Fixed
+
+- **A podcast started on its episode's page no longer stops when you leave the page.** It carries on in the bar at the bottom of the window from the same place, where it can be paused or closed, and opening the page again (or the browser's back button) carries on there. Before, only an episode started from its card played in the bar.
+
+### Security
+
+- **The app now answers only by its own names.** A web page could get round "listens on this computer only" with DNS rebinding: its site's name is made to point at 127.0.0.1, and the browser then lets that page read your record, start the chat's agent or write a key, as if it were the app. Oknos now refuses any request whose address is not an IP address, `localhost` or a Tailscale name (`*.ts.net`), before it reaches the app. A home server opened by a name of its own (such as `nas.local`) lists it in `OKNOS_ALLOWED_HOSTS` ([docs/DOCKER.md](docs/DOCKER.md)). Found while adding Settings → Keys.
 
 ## [0.5.0] - 2026-12-03
 

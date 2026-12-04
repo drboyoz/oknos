@@ -42,7 +42,7 @@ Research only, done 2026-11-22. Nothing was installed, no account was made and t
 ### 3.1 Option 1: reach the laptop privately
 
 - **Tailscale** is a WireGuard network run by a coordination service. All three connection types (direct, through a Tailscale relay, through a peer) are end-to-end encrypted; Tailscale says its relays cannot decrypt the traffic. The account exists to sign devices in to your private network; the app's data never passes through Tailscale in readable form.
-- **`tailscale serve 8642`** passes HTTPS from your tailnet to a local port and is tailnet-only. Its sibling **Funnel** publishes to the whole internet: **never use Funnel for this app.**
+- **`tailscale serve 8642`** passes HTTPS from your tailnet to a local port and is tailnet-only. The app answers Tailscale's names (`*.ts.net`) and refuses names it does not know, so a web page cannot reach it through DNS rebinding (`src/oknos/hosts.py`). Its sibling **Funnel** publishes to the whole internet: **never use Funnel for this app.**
 - Practical points:
   - Forwarding a port needs no administrator rights (only serving files does).
   - With `--bg` the setting runs in the background and resumes by itself after a reboot.

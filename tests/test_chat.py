@@ -1,6 +1,7 @@
 """The chat beside the app (src/oknos/chat.py) and the report form's reasons, with a stand-in agent."""
 
 import json
+import os
 import sys
 import textwrap
 
@@ -185,3 +186,53 @@ def test_antigravity_answers_read_only_and_keeps_its_conversation(client, learne
     listed = client.get("/api/chat/threads").json()
     rows = listed["threads"] if isinstance(listed, dict) else listed
     assert rows[0]["resume"] == "agy -r conv-1"
+
+
+# ---------- GitHub Copilot (copilot -p … --output-format json): read-only, one Copilot session per thread ----------
+
+COPILOT = textwrap.dedent('''
+    import json, os, sys
+    args = sys.argv[1:]
+    with open(os.environ["COP_LOG"], "a", encoding="utf-8") as f:
+        f.write(json.dumps({"args": args, "cwd": os.getcwd()}) + "\\n")
+    sid = args[args.index("--resume") + 1] if "--resume" in args else args[args.index("--session-id") + 1]
+    def out(kind, **data):
+        sys.stdout.buffer.write((json.dumps({"type": kind, "data": data}, ensure_ascii=False) + "\\n").encode("utf-8"))
+        sys.stdout.flush()
+    out("session.start", sessionId=sid)
+    out("tool.execution_start", toolCallId="t1", toolName="view", arguments={"path": "C:/repo/content/x/lesson-01.json"})
+    out("assistant.message_delta", deltaContent="Καλημέρα ")
+    out("assistant.message", content="Καλημέρα demek günaydın.\\n<<oknos {\\"do\\":\\"ask\\",\\"text\\":\\"Bir örnek daha?\\"}>>",
+        toolRequests=[])
+    sys.stdout.buffer.write((json.dumps({"type": "result", "sessionId": sid, "exitCode": 0}) + "\\n").encode("utf-8"))
+''')
+
+
+def test_copilot_answers_read_only_and_keeps_its_session(client, learner, tmp_path, monkeypatch):
+    from oknos import paths
+
+    script = tmp_path / "fake_copilot.py"
+    script.write_text(COPILOT, encoding="utf-8")
+    log = tmp_path / "cop.log"
+    monkeypatch.delenv("OKNOS_CHAT_CMD", raising=False)
+    monkeypatch.setenv("COP_LOG", str(log))
+    monkeypatch.setattr(chat, "pick", lambda profile: ("copilot", [sys.executable, str(script)]))
+    evs = send(client, "Καλημέρα ne demek?")
+    assert evs[0]["type"] == "start" and evs[-1]["type"] == "done", evs
+    assert evs[0]["agent"] == "GitHub Copilot"
+    assert next(e for e in evs if e["type"] == "tool")["text"] == "Read: lesson-01.json"
+    assert "Καλημέρα " in [e.get("text") for e in evs if e["type"] == "text"]
+    assert "<<oknos" not in evs[-1]["text"] and evs[-1]["actions"] == [{"do": "ask", "text": "Bir örnek daha?"}]
+    thread = evs[-1]["thread"]
+    send(client, "Bir örnek daha?", thread=thread)
+    first, second = (json.loads(line) for line in log.read_text(encoding="utf-8").splitlines())
+    deny = [b for a, b in zip(first["args"], first["args"][1:]) if a == "--deny-tool"]
+    assert {"write", "shell", "url", "memory"} <= set(deny) and any(d.startswith("read(") and d.endswith("secrets.env)") for d in deny)
+    assert "--allow-tool" not in first["args"] and "--no-custom-instructions" in first["args"]
+    session = first["args"][first["args"].index("--session-id") + 1]
+    assert second["args"][second["args"].index("--resume") + 1] == session
+    assert "Oknos" in first["args"][first["args"].index("-p") + 1]          # the rules go with the first turn only
+    assert "Oknos" not in second["args"][second["args"].index("-p") + 1]
+    assert os.path.samefile(first["cwd"], paths.REPO_ROOT)
+    rows = client.get("/api/chat/threads").json()["threads"]
+    assert rows[0]["resume"] == f"copilot --resume={session}"

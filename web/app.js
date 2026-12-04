@@ -398,6 +398,7 @@ function go(name, arg = null, { replace = false } = {}) {
   if (replace) history.replaceState({ name, arg }, "", url);
   else if (!here) history.pushState({ name, arg }, "", url);
   state.route = { name, arg };
+  podHandOver();
   const shown = SCREENS[name](arg);
   Promise.resolve(shown).finally(screenChanged);
   return shown;
@@ -414,6 +415,7 @@ function rerender() {
 window.addEventListener("popstate", () => {
   if (state.mock?.timer) return rerender();  // a timed section: the back button does not leave it
   state.route = parseRoute();
+  podHandOver();
   rerender();
 });
 
@@ -3486,7 +3488,21 @@ function podCard(ep, current, stage = null) {
 // Any <audio data-pod> (the episode page's player or the dock) keeps the cards' Play buttons and the
 // open texts in step; starting one pauses the others.
 
-const podDock = { el: null, audio: null, title: null, ep: null };
+const podDock = { el: null, audio: null, title: null, ep: null, startAt: null };
+let podPageEp = null;  // the episode whose page is open, if any
+
+function podHandOver() {
+  // Leaving an episode's page while it plays: the dock at the bottom carries on from the same place,
+  // so the learner can move around the app and still pause or close it.
+  const a = document.querySelector("audio.pod-audio");
+  if (!a || a.paused || !podPageEp || a.dataset.pod !== podPageEp.id) return;
+  const at = a.currentTime;
+  a.pause();
+  const dock = podDockLoad(podPageEp);
+  podDock.startAt = at;
+  if (dock.readyState >= 1) { dock.currentTime = at; podDock.startAt = null; }
+  dock.play().catch(() => {});
+}
 const podTexts = new Map();  // episode id -> its lines, fetched once
 
 function podAudioFor(id) {
@@ -3531,9 +3547,13 @@ for (const type of ["play", "pause", "ended", "timeupdate"]) {
 
 function podDockClose() {
   if (!podDock.el) return;
+  if (podDock.ep && podDock.audio.currentTime > 0) {
+    podStore(podDock.ep.id, { t: podDock.audio.currentTime, rendered: podDock.ep.rendered });  // its page carries on from here
+  }
   podDock.audio.pause();
   podDock.audio.removeAttribute("src");
   podDock.audio.removeAttribute("data-pod");
+  podDock.startAt = null;
   podDock.audio.load();
   podDock.el.hidden = true;
   podDock.ep = null;
@@ -3550,9 +3570,11 @@ function podDockLoad(ep) {
       const ep = podDock.ep;
       const rate = Number(podStore("rate")) || 1;
       audio.playbackRate = POD_RATES.includes(rate) ? rate : 1;
-      // Start where the learner stopped, unless a line of the text asked for another place.
+      // Start where the episode's page left off, or where the learner stopped, unless a line of the
+      // text asked for another place.
       const saved = ep && podStore(ep.id);
-      if (audio.currentTime < 1 && saved && saved.rendered === ep.rendered && saved.t > 5 && saved.t < audio.duration - 10) {
+      if (podDock.startAt !== null) { audio.currentTime = podDock.startAt; podDock.startAt = null; }
+      else if (audio.currentTime < 1 && saved && saved.rendered === ep.rendered && saved.t > 5 && saved.t < audio.duration - 10) {
         audio.currentTime = saved.t;
       }
     });
@@ -3697,6 +3719,7 @@ async function renderPodcast(id) {
   const carryOn = !!ep && podDock.ep?.id === ep.id && !podDock.audio.paused;
   if (ep && podDock.ep?.id === ep.id) podDockClose();
   const player = ep ? podPlayer(ep, carryOn) : null;
+  podPageEp = ep || null;
   const { sections, next } = podSections(all, cur, ep);
   const after = ep ? h("div", { class: "tile-actions pod-after" },
     epStage?.chapter ? navLink("lesson", [icon("book"), t("pod_read_chapter")], epStage.id, "secondary-link") : null,
@@ -3956,8 +3979,8 @@ const VOICE_INFO = {  // what each one costs, from the listening test of 2026-11
             tr: "Microsoft'un nöral sesleri Athina ve Nestoras: testimizde en doğal sesler. Kendi Azure anahtarınla, resmî yoldan; ücretsiz katman (ayda 500.000 karakter) bütün kitaba yeter." },
     cons: { en: "Needs an Azure account and a Speech resource. The free tier makes 20 clips a minute, so the free Microsoft route below fills in the rest with the same voices.",
             tr: "Azure hesabı ve bir Speech kaynağı gerekir. Ücretsiz katman dakikada 20 klip yapar; kalanını aşağıdaki ücretsiz Microsoft yolu aynı seslerle tamamlar." },
-    setup: { en: ["Sign in at azure.microsoft.com/free with a Microsoft account (a card for verification, no charge).", "Create a resource: Speech, region West Europe, pricing tier Free F0.", "Keys and Endpoint: copy KEY 1 and the region.", "Add AZURE_SPEECH_KEY=… and AZURE_SPEECH_REGION=… to learner/secrets.env."],
-             tr: ["azure.microsoft.com/free adresinde Microsoft hesabınla giriş yap (kart sadece doğrulama için, ücret yok).", "Bir kaynak oluştur: Speech, bölge West Europe, fiyat katmanı Free F0.", "Keys and Endpoint: KEY 1'i ve bölgeyi kopyala.", "learner/secrets.env dosyasına AZURE_SPEECH_KEY=… ve AZURE_SPEECH_REGION=… satırlarını ekle."] },
+    setup: { en: ["Sign in at azure.microsoft.com/free with a Microsoft account (a card for verification, no charge).", "Create a resource: Speech, region West Europe, pricing tier Free F0.", "Keys and Endpoint: copy KEY 1 and the region.", "Paste the key and the region in Settings → Keys."],
+             tr: ["azure.microsoft.com/free adresinde Microsoft hesabınla giriş yap (kart sadece doğrulama için, ücret yok).", "Bir kaynak oluştur: Speech, bölge West Europe, fiyat katmanı Free F0.", "Keys and Endpoint: KEY 1'i ve bölgeyi kopyala.", "Anahtarı ve bölgeyi Ayarlar → Anahtarlar'a yapıştır."] },
   },
   edge: {
     pros: { en: "The same Athina and Nestoras, free, no account.", tr: "Aynı Athina ve Nestoras, bedava, hesap gerekmez." },
@@ -3971,32 +3994,32 @@ const VOICE_INFO = {  // what each one costs, from the listening test of 2026-11
             tr: "Google'ın en yeni sesleri (Chirp 3 HD Kore ve Orus), testimizde Microsoft'un hemen ardından. Kendi anahtarınla; ayda 1 milyon karakter bedava, bütün kitap bunun onda biri. Klipler senin." },
     cons: { en: "Needs a Google Cloud project with billing turned on (the free trial covers it; no charge inside the free quota).",
             tr: "Faturalandırması açık bir Google Cloud projesi gerekir (ücretsiz deneme bunu karşılar; ücretsiz kota içinde ücret yok)." },
-    setup: { en: ["console.cloud.google.com: start the free trial and create a project.", "Enable the Cloud Text-to-Speech API.", "Credentials → Create credentials → API key, restricted to Cloud Text-to-Speech API.", "Add GOOGLE_TTS_API_KEY=… to learner/secrets.env."],
-             tr: ["console.cloud.google.com: ücretsiz denemeyi başlat ve bir proje oluştur.", "Cloud Text-to-Speech API'yi etkinleştir.", "Credentials → Create credentials → API key; yalnızca Cloud Text-to-Speech API ile sınırla.", "learner/secrets.env dosyasına GOOGLE_TTS_API_KEY=… satırını ekle."] },
+    setup: { en: ["console.cloud.google.com: start the free trial and create a project.", "Enable the Cloud Text-to-Speech API.", "Credentials → Create credentials → API key, restricted to Cloud Text-to-Speech API.", "Paste the key in Settings → Keys."],
+             tr: ["console.cloud.google.com: ücretsiz denemeyi başlat ve bir proje oluştur.", "Cloud Text-to-Speech API'yi etkinleştir.", "Credentials → Create credentials → API key; yalnızca Cloud Text-to-Speech API ile sınırla.", "Anahtarı Ayarlar → Anahtarlar'a yapıştır."] },
   },
   gemini: {
     pros: { en: "Google's Gemini voices (Kore and Orus), the voice of the films since 2026-11-26. Your own Gemini API key; a few cents for the whole book.",
             tr: "Google'ın Gemini sesleri (Kore ve Orus); 2026-11-26'dan beri filmlerin sesi. Kendi Gemini API anahtarınla; bütün kitap birkaç sent." },
     cons: { en: "Needs an AI Studio project with billing and prepaid credit, and ffmpeg on this computer (it makes the clips mp3). The paid tier allows about 100 clips a day, so the book takes some days.",
             tr: "Faturalandırması ve ön ödemeli kredisi olan bir AI Studio projesi ve bu bilgisayarda ffmpeg gerekir (klipleri mp3 yapar). Ücretli katman günde yaklaşık 100 klip yapar; kitap birkaç gün sürer." },
-    setup: { en: ["aistudio.google.com/apikey → Create API key, in a project with billing.", "Add prepaid credit to the project (a few dollars is plenty).", "Add GEMINI_API_KEY=… to learner/secrets.env."],
-             tr: ["aistudio.google.com/apikey → Create API key; faturalandırması açık bir projede.", "Projeye ön ödemeli kredi ekle (birkaç dolar fazlasıyla yeter).", "learner/secrets.env dosyasına GEMINI_API_KEY=… satırını ekle."] },
+    setup: { en: ["aistudio.google.com/apikey → Create API key, in a project with billing.", "Add prepaid credit to the project (a few dollars is plenty).", "Paste the key in Settings → Keys."],
+             tr: ["aistudio.google.com/apikey → Create API key; faturalandırması açık bir projede.", "Projeye ön ödemeli kredi ekle (birkaç dolar fazlasıyla yeter).", "Anahtarı Ayarlar → Anahtarlar'a yapıştır."] },
   },
   elevenlabs: {
     pros: { en: "ElevenLabs v4 with native Greek voices from its library (Crhysa, Christos): the most natural voice we have heard, and the podcasts' voice. Your own key and plan.",
             tr: "ElevenLabs v4, kütüphanesinden ana dili Yunanca olan seslerle (Crhysa, Christos): duyduğumuz en doğal ses, podcast'lerin sesi. Kendi anahtarın ve planınla." },
     cons: { en: "A paid plan (from $6 a month; library voices are not available on the free plan). Its clips are for your own use only: ElevenLabs' terms do not let them be shared openly.",
             tr: "Ücretli plan gerekir (ayda 6 dolardan başlar; ücretsiz planda kütüphane sesleri yok). Klipleri yalnızca senin kullanımın içindir: ElevenLabs'in koşulları açıkça paylaşılmasına izin vermez." },
-    setup: { en: ["elevenlabs.io: choose a paid plan (Starter or higher).", "Profile → API Keys → Create, with Text to Speech, Voices (read) and User (read).", "Add ELEVENLABS_API_KEY=… to learner/secrets.env."],
-             tr: ["elevenlabs.io: ücretli bir plan seç (Starter ya da üstü).", "Profile → API Keys → Create; Text to Speech, Voices (read) ve User (read) açık.", "learner/secrets.env dosyasına ELEVENLABS_API_KEY=… satırını ekle."] },
+    setup: { en: ["elevenlabs.io: choose a paid plan (Starter or higher).", "Profile → API Keys → Create, with Text to Speech, Voices (read) and User (read).", "Paste the key in Settings → Keys."],
+             tr: ["elevenlabs.io: ücretli bir plan seç (Starter ya da üstü).", "Profile → API Keys → Create; Text to Speech, Voices (read) ve User (read) açık.", "Anahtarı Ayarlar → Anahtarlar'a yapıştır."] },
   },
   openai: {
     pros: { en: "Clear Greek (gpt-4o-mini-tts), and the clips are yours. Pay as you go: about a dollar or two for the whole book.",
             tr: "Anlaşılır Yunanca (gpt-4o-mini-tts), klipler senin. Kullandıkça öde: bütün kitap bir iki dolar." },
     cons: { en: "An English voice speaking Greek: a slight accent, last of the online voices in our test. Needs an API balance (separate from ChatGPT Plus).",
             tr: "Yunanca konuşan İngilizce bir ses: hafif aksan; testimizde çevrimiçi sesler içinde sonuncu. API bakiyesi gerekir (ChatGPT Plus'tan ayrı)." },
-    setup: { en: ["platform.openai.com/api-keys → Create new secret key (Restricted, with Audio on).", "Add OPENAI_API_KEY=… to learner/secrets.env."],
-             tr: ["platform.openai.com/api-keys → Create new secret key (Restricted, Audio açık).", "learner/secrets.env dosyasına OPENAI_API_KEY=… satırını ekle."] },
+    setup: { en: ["platform.openai.com/api-keys → Create new secret key (Restricted, with Audio on).", "Paste the key in Settings → Keys."],
+             tr: ["platform.openai.com/api-keys → Create new secret key (Restricted, Audio açık).", "Anahtarı Ayarlar → Anahtarlar'a yapıştır."] },
   },
 };
 
@@ -4081,7 +4104,7 @@ async function voicePanel(refresh) {
 // What a learner changes in learner/profile.json without the agent, each with one plain line; what
 // needs the agent or the learner's own yes outside the app is shown, not changed (This computer).
 
-const SETTINGS_TABS = ["study", "voice", "podcast", "chat", "computer"];
+const SETTINGS_TABS = ["study", "voice", "podcast", "chat", "keys", "computer"];
 
 async function renderSettings(tab) {
   resetScreens();
@@ -4090,7 +4113,8 @@ async function renderSettings(tab) {
   // The first call looks for the agents on this computer (a second or two): say so if it takes a while.
   const slow = setTimeout(() => app.replaceChildren(...appBar("settings"), h("div", { class: "center-note" }, t("loading"))), 300);
   try { data = await api("/api/settings"); } catch { return showError(); } finally { clearTimeout(slow); }
-  const tabs = SETTINGS_TABS.filter(x => x !== "computer" || data.status);
+  if (!data.status && ["computer", "keys"].includes(tab)) tab = "study";
+  const tabs = SETTINGS_TABS.filter(x => !["computer", "keys"].includes(x) || data.status);  // neither in the demo
   const nav = h("nav", { class: "set-tabs", "aria-label": t("set_title") },
     tabs.map(x => {
       const a = navLink("settings", t(`set_tab_${x}`), x === "study" ? null : x, `set-tab${x === tab ? " on" : ""}`);
@@ -4249,7 +4273,7 @@ const SETTINGS_BODY = {
 
   chat: async (ui) => {
     const found = ui.data.status?.agents || {};
-    const names = { claude: "Claude Code", codex: "Codex", antigravity: "Antigravity" };
+    const names = { claude: "Claude Code", codex: "Codex", antigravity: "Antigravity", copilot: "GitHub Copilot" };
     const agentLabel = (a, runs = false) => {
       const name = runs && a === "antigravity" ? `${names[a]} (${t("set_experimental")})` : names[a] || a;
       return found[a] === false ? `${name} · ${t("set_not_found")}` : name;
@@ -4271,6 +4295,25 @@ const SETTINGS_BODY = {
       h("p", { class: "small muted" }, t("set_chat_note")));
   },
 
+  keys: async (ui) => {
+    let rows;
+    try { rows = (await keyCall("GET")).keys; } catch { return h("p", { class: "warn" }, t("error")); }
+    const box = h("div", { class: "set-body" });
+    const paint = (list) => {
+      rows = list;
+      const byName = Object.fromEntries(rows.map(r => [r.name, r]));
+      const group = (titleKey, names) => setGroup(titleKey, ...names.filter(n => byName[n]).map(n => keyRow(ui, byName[n], paint)));
+      box.replaceChildren(
+        h("p", { class: "lede" }, t("keys_lede")),
+        group("keys_group_voice", ["GOOGLE_TTS_API_KEY", "AZURE_SPEECH_KEY", "AZURE_SPEECH_REGION", "OPENAI_API_KEY"]),
+        group("keys_group_podcast", ["GEMINI_API_KEY", "ELEVENLABS_API_KEY"]),
+        h("p", { class: "small muted" }, t("keys_foot")));
+    };
+    paint(rows);
+    return box;
+  },
+
+
   computer: async (ui) => {
     const st = ui.data.status;
     const yes = (ok, good = "set_present", bad = "set_absent") => h("span", { class: `pill${ok ? " ok" : ""}` }, t(ok ? good : bad));
@@ -4291,15 +4334,111 @@ const SETTINGS_BODY = {
     return h("div", { class: "set-body" },
       h("p", { class: "lede" }, t("set_computer_lede")),
       h("div", { class: "set-facts-grid" },
-        fact("key", "keys", keys),
+        fact("key", "keys", keys, h("p", { class: "small" }, navLink("settings", [t("set_keys_manage"), icon("arrow")], "keys", "tile-link"))),
         fact("clock", "schedule", runs),
         fact("phone", "tailscale", h("p", { class: ts.funnel ? "set-ts warn" : "set-ts" }, ts.funnel ? t("set_ts_funnel") : tsLine)),
         fact("chat", "agents", h("ul", { class: "set-facts" }, Object.entries(st.agents).map(([a, ok]) =>
-          h("li", {}, h("span", {}, { claude: "Claude Code", codex: "Codex", antigravity: "Antigravity" }[a] || a), yes(ok, "set_found", "set_not_found"))))),
+          h("li", {}, h("span", {}, { claude: "Claude Code", codex: "Codex", antigravity: "Antigravity", copilot: "GitHub Copilot" }[a] || a), yes(ok, "set_found", "set_not_found"))))),
         fact("headphones", "ffmpeg", h("ul", { class: "set-facts" }, h("li", {}, h("code", {}, "ffmpeg"), yes(st.ffmpeg, "set_found", "set_not_found")))),
         fact("gear", "version", h("ul", { class: "set-facts" }, h("li", {}, h("span", {}, "Oknos"), h("code", {}, st.version))))));
   },
 };
+
+// ---------- Settings → Keys (?settings=keys, src/oknos/keys.py) ----------
+// The learner's own keys, pasted here instead of written into learner/secrets.env by hand. A key goes
+// to the server and never comes back: a row shows only whether it is set, from where, and its last 4.
+
+const KEY_INFO = {
+  GOOGLE_TTS_API_KEY: { service: "Google Cloud Text-to-Speech", url: "https://console.cloud.google.com/apis/credentials" },
+  AZURE_SPEECH_KEY: { service: "Azure Speech", url: "https://portal.azure.com/#create/Microsoft.CognitiveServicesSpeechServices" },
+  AZURE_SPEECH_REGION: { service: "Azure Speech", url: "https://portal.azure.com/#create/Microsoft.CognitiveServicesSpeechServices", plain: true },
+  OPENAI_API_KEY: { service: "OpenAI", url: "https://platform.openai.com/api-keys" },
+  GEMINI_API_KEY: { service: "Gemini", url: "https://aistudio.google.com/apikey" },
+  ELEVENLABS_API_KEY: { service: "ElevenLabs", url: "https://elevenlabs.io/app/settings/api-keys" },
+};
+const KEY_RESULTS = ["ok", "ok_restricted", "ok_credits", "missing", "azure_pair", "refused", "offline"];
+
+async function keyCall(method, name = "", tail = "", body) {
+  const opts = { method, headers: { "X-Oknos-Lang": state.lang } };
+  if (body !== undefined) { opts.headers["Content-Type"] = "application/json"; opts.body = JSON.stringify(body); }
+  const res = await fetch(`/api/settings/keys${name ? `/${name}` : ""}${tail}`, opts);
+  if (!res.ok) {
+    let detail = "";
+    try { detail = (await res.json()).detail || ""; } catch { /* no reason given */ }
+    const err = new Error(String(res.status));
+    err.status = res.status; err.detail = detail;
+    throw err;
+  }
+  return res.json();
+}
+
+function keyRow(ui, row, repaint) {
+  const info = KEY_INFO[row.name] || { service: row.name, url: null };
+  const id = `key-${row.name}`;
+  const badge = !row.set ? h("span", { class: "pill" }, t("keys_unset"))
+    : h("span", { class: "pill ok" }, t(row.source === "env" ? "keys_set_env" : "keys_set"),
+        row.last4 ? h("code", { class: "key-last4" }, info.plain ? row.last4 : `…${row.last4}`) : null);
+  const input = h("input", {
+    id, class: "set-input", type: info.plain ? "text" : "password", autocomplete: "off", spellcheck: "false",
+    autocapitalize: "off", maxlength: 600, "aria-describedby": `${id}-help`,
+    placeholder: t(info.plain ? "keys_placeholder_region" : row.set ? "keys_placeholder_new" : "keys_placeholder"),
+  });
+  const result = h("p", { class: "key-result small", role: "status" });
+  const say = (text, kind = "") => { result.textContent = text; result.className = `key-result small${kind ? ` ${kind}` : ""}`; };
+  const save = h("button", { class: "primary small-btn", type: "submit" }, t("keys_save"));
+  const test = h("button", { class: "secondary small-btn", type: "button" }, t("keys_test"));
+  const remove = h("button", { class: "link-button", type: "button" }, t("keys_remove"));
+  const form = h("form", { class: "key-form", novalidate: true }, input, h("div", { class: "key-buttons" }, save, test, remove));
+  const settle = () => { input.disabled = save.disabled = false; test.disabled = !row.set; remove.hidden = !row.in_file; };
+  const busy = () => { input.disabled = save.disabled = test.disabled = remove.disabled = true; };
+  settle();
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const value = input.value.trim();
+    if (!value) { say(t("keys_empty"), "bad"); return; }
+    busy(); say(t("keys_saving"));
+    try {
+      const data = await keyCall("POST", row.name, "", { value });
+      input.value = "";
+      repaint(data.keys);
+      flashKey(ui, t("keys_saved"));
+    } catch (err) {
+      settle(); remove.disabled = false;
+      say(err.status === 422 ? t("keys_bad_value", { why: err.detail }) : t("set_failed"), "bad");
+    }
+  });
+  test.addEventListener("click", async () => {
+    busy(); say(t("keys_testing"));
+    try {
+      const r = await keyCall("POST", row.name, "/test");
+      const code = KEY_RESULTS.includes(r.code) ? r.code : "refused";
+      const text = code === "ok" && r.detail && row.service === "azure" ? t("keys_test_ok_azure", { n: r.detail })
+        : t(`keys_test_${code}`, { detail: r.detail || "—" });
+      say(text, r.ok ? "ok" : "bad");
+    } catch { say(t("set_failed"), "bad"); }
+    settle(); remove.disabled = false;
+  });
+  remove.addEventListener("click", async () => {
+    if (!confirm(t("keys_remove_confirm", { name: t(`key_${row.name}`) }))) return;
+    busy();
+    try { repaint((await keyCall("DELETE", row.name)).keys); flashKey(ui, t("keys_removed")); }
+    catch { settle(); remove.disabled = false; say(t("set_failed"), "bad"); }
+  });
+  return h("div", { class: "set-row key-row" },
+    h("div", { class: "set-text" },
+      h("div", { class: "key-head" }, h("label", { class: "set-label", for: id }, t(`key_${row.name}`)), badge),
+      h("p", { class: "small muted", id: `${id}-help` }, t(`key_${row.name}_help`), " ",
+        info.url ? h("a", { href: info.url, target: "_blank", rel: "noopener noreferrer" }, t("keys_where")) : null),
+      row.source === "env" ? h("p", { class: "small key-env" }, t("keys_env_note")) : null),
+    form, result);
+}
+
+function flashKey(ui, text) {
+  ui.flash.className = "set-flash ok";
+  ui.flash.textContent = text;
+  clearTimeout(ui.flashTimer);
+  ui.flashTimer = setTimeout(() => { ui.flash.textContent = ""; }, 2200);
+}
 
 function orderControl(ui, key, f) {
   // An ordered list of services (podcast.providers): unset, it follows the voice order.

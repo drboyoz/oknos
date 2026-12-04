@@ -59,7 +59,9 @@ Each character in the book's dialogues gets a voice of their kind (Zeynep and Ka
 
 ## Setting a service up
 
-Keys go in `learner/secrets.env` (git never tracks `learner/`), one per line. They are only ever sent to their own service.
+Paste each key in the app, in **Settings → Keys** (`?settings=keys`, `src/oknos/keys.py`): a row per key with what it is for, a link to where to get it, Save, Test and Remove. The app writes them to `learner/secrets.env` (git never tracks `learner/`), one per line, keeping the file's other lines and comments, and the voice and podcast code use a saved key at once, with no restart. You can still edit that file by hand. A key is never shown again, only whether it is set and its last four characters; a key set in the environment wins over the file, and its row says so. Keys are only ever sent to their own service.
+
+**Test** makes the cheapest call that proves the key works, all free listings: Google's Greek voices, Azure's voice list for the region (key and region together), OpenAI's models (a restricted key with only Audio may not list them: that counts as working), Gemini's models (this does not check billing) and ElevenLabs' subscription (it says the credits left). It shows the service's own reason when the key is refused. The endpoints answer only the app's own page (the chat's `Origin` check), and not in the demo.
 
 - **Google:** console.cloud.google.com → start the free trial → create a project → enable *Cloud Text-to-Speech API* → Credentials → Create credentials → API key, restricted to *Cloud Text-to-Speech API* → `GOOGLE_TTS_API_KEY=…`
 - **Azure:** azure.microsoft.com/free with a Microsoft account → create a *Speech* resource, region West Europe, pricing tier *Free F0* → Keys and Endpoint → `AZURE_SPEECH_KEY=…` and `AZURE_SPEECH_REGION=westeurope`
