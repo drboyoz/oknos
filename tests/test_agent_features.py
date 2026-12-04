@@ -2,9 +2,11 @@
 extraction a run reads first (extract.py). The agent is a stand-in that prints stream-json."""
 
 import json
+import os
 import sys
 import textwrap
 import zipfile
+from pathlib import Path
 
 import pytest
 
@@ -472,3 +474,84 @@ def test_the_confirm_sheet_says_antigravity_is_experimental(client, learner, mon
     f = client.post("/api/coach/prep/preview", json={"input": None}).json()
     assert f["agent"] == "Antigravity" and f["agent_id"] == "antigravity" and f["quota"]["left"] == 0.7
     assert client.get("/api/coach").json()["agent"]["experimental"] is True
+
+
+# ---------- GitHub Copilot runs (copilot -p --output-format json: allow and deny rules, no shell) ----------
+
+def test_a_copilot_run_is_fenced_by_its_rules(learner, monkeypatch):
+    from oknos import paths
+
+    monkeypatch.delenv("OKNOS_AGENT_CMD", raising=False)
+    monkeypatch.setattr(scheduling, "find_agent", lambda agent: "copilot.exe")
+    cmd = scheduling.agent_command("copilot", "mark", "x")
+    assert cmd[:3] == ["copilot.exe", "-p", "x"] and cmd[cmd.index("--output-format") + 1] == "json"
+    pairs = list(zip(cmd, cmd[1:]))
+    allow = [b for a, b in pairs if a == "--allow-tool"]
+    deny = [b for a, b in pairs if a == "--deny-tool"]
+    assert allow == [f"write({learner.resolve() / '**'})",
+                     f"write({(paths.REPO_ROOT / 'content' / 'private').resolve() / '**'})"]
+    assert {"shell", "memory", "url", f"read({learner.resolve() / 'secrets.env'})"} <= set(deny)
+    assert "--max-ai-credits" in cmd and "--no-ask-user" in cmd and "--allow-all-tools" not in cmd
+    watch = scheduling.agent_command("copilot", "watch", "x")
+    assert ("--allow-tool", "url") in list(zip(watch, watch[1:]))  # watch reads the web
+
+
+def test_a_copilot_run_gets_its_steps_done_a_fix_round_and_its_credits(learner, monkeypatch):
+    monkeypatch.delenv("OKNOS_AGENT_CMD", raising=False)
+    monkeypatch.setattr(scheduling, "find_agent", lambda agent: "copilot.exe")
+    calls = []
+
+    def ev(kind, **data):
+        return json.dumps({"type": kind, "data": data}) + "\n"
+
+    def fake_call(cmd, env, log, timeout, cwd=None):  # stands in for copilot.exe
+        calls.append(cmd)
+        coach = learner / "coach"
+        coach.mkdir(parents=True, exist_ok=True)
+        usage = cmd[cmd.index("--usage-output-file") + 1]
+        if "--resume" in cmd:
+            (coach / "message.json").unlink()
+            log.write(ev("assistant.message", content="Düzelttim.", toolRequests=[]))
+            log.write(json.dumps({"type": "result", "sessionId": "s-42", "exitCode": 0}) + "\n")
+            Path(usage).write_text(json.dumps({"totalNanoAiu": 250_000_000}), encoding="utf-8")
+        else:
+            log.write(ev("session.start", sessionId="s-42"))
+            log.write(ev("tool.execution_start", toolCallId="t1", toolName="apply_patch",
+                         arguments=f"*** Begin Patch\n*** Add File: {coach / 'message.json'}\n+x\n*** End Patch\n"))
+            log.write(ev("tool.execution_complete", toolCallId="t1", success=True, result={"content": "ok"}))
+            log.write(ev("tool.execution_start", toolCallId="t2", toolName="powershell", arguments={"command": "uv run oknos report"}))
+            log.write(ev("tool.execution_complete", toolCallId="t2", success=False,
+                         error={"message": "Permission to run this tool was denied due to the following rules: `shell`"}))
+            (coach / "message.json").write_text("{not json", encoding="utf-8")
+            log.write(ev("assistant.message", content="Notunu yazdım.", toolRequests=[]))
+            log.write(json.dumps({"type": "result", "sessionId": "s-42", "exitCode": 0}) + "\n")
+            Path(usage).write_text(json.dumps({"totalNanoAiu": 1_500_000_000}), encoding="utf-8")
+        log.flush()
+        return 0
+
+    monkeypatch.setattr(scheduling, "_call", fake_call)
+    res = scheduling.execute("mark", "copilot", text="Run the mark skill.", wait_lock=0)
+    assert res["ok"], res
+    first, again = calls
+    assert "may not run any command" in first[2] and "report.json" in first[2] and "GitHub Copilot" in first[2]
+    assert again[again.index("--resume") + 1] == "s-42" and "message.json" in again[2]
+    assert res["summary"] == "Düzelttim." and res["credits"] == 1.75
+    assert res["denied"] == ["powershell: uv run oknos report"]
+    assert scheduling.activity(learner / res["log"], res["offset"]) == "powershell"  # the last tool it tried
+    assert scheduling.copilot_label({"toolName": "apply_patch", "arguments": "*** Add File: a/b/note.json\n"}) == "Write: note.json"
+    assert scheduling.copilot_label({"toolName": "view", "arguments": {"path": "C:/r/docs/COACHING.md"}}) == "Read: COACHING.md"
+
+
+def test_vs_codes_copilot_stand_in_is_not_the_cli(monkeypatch, tmp_path):
+    shim = tmp_path / "copilot-shim" / "copilot.exe"
+    monkeypatch.setattr(scheduling.shutil, "which", lambda name: str(shim))
+    monkeypatch.setattr(scheduling, "_found", {})
+    monkeypatch.setenv("LOCALAPPDATA", str(tmp_path / "none"))
+    monkeypatch.setenv("APPDATA", str(tmp_path / "none"))
+    monkeypatch.setattr(scheduling.Path, "home", classmethod(lambda cls: tmp_path / "home"))
+    assert scheduling.find_agent("copilot") is None
+    real = tmp_path / "none" / "GitHubCopilotCLI"
+    real.mkdir(parents=True)
+    (real / ("copilot.exe" if os.name == "nt" else "copilot")).write_text("", encoding="utf-8")
+    assert scheduling.find_agent("copilot").endswith(("copilot.exe", "copilot"))
+    assert "copilot-shim" not in scheduling.find_agent("copilot")

@@ -980,7 +980,7 @@ def main(argv: list[str] | None = None) -> int:
 
     p = sub.add_parser("run", help="run a coach skill headless with the learner's agent, and log the outcome")
     p.add_argument("skill", choices=["daily-prep", "watch"])
-    p.add_argument("--agent", choices=["claude", "codex"], default=None)
+    p.add_argument("--agent", choices=["claude", "codex", "antigravity", "copilot"], default=None)
     p.set_defaults(func=cmd_run)
 
     p = sub.add_parser("job", help="one run the learner started in the app (started by the server)")
@@ -1001,7 +1001,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--every", choices=["day", "week"], default=None)
     p.add_argument("--at", default="05:00", help="time of day, HH:MM (default 05:00)")
     p.add_argument("--day", default="SUN", choices=["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"])
-    p.add_argument("--agent", choices=["claude", "codex"], default="claude")
+    p.add_argument("--agent", choices=["claude", "codex", "antigravity", "copilot"], default="claude")
     p.set_defaults(func=cmd_schedule)
 
     p = sub.add_parser("import", help="import someone's own material as a private content pack")

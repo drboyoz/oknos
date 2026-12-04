@@ -249,8 +249,9 @@ def _note(job: dict, log: str, offset: int) -> None:
 
 
 def _agy_facts(res: dict) -> dict:
-    """An Antigravity run's own facts: the weekly quota before and after, and what it wrote outside its places."""
-    return {k: res[k] for k in ("outside", "quota_before", "quota_after") if res.get(k) is not None}
+    """An Antigravity run's own facts (the weekly quota before and after, what it wrote outside its places) and a
+    GitHub Copilot run's (the AI credits it spent)."""
+    return {k: res[k] for k in ("outside", "quota_before", "quota_after", "credits") if res.get(k) is not None}
 
 
 def _why(detail: str) -> str:

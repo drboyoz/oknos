@@ -292,7 +292,7 @@ def preview(a: Action, value, conn, catalog) -> dict:
     if a.kind == "agent":
         agent = agent_name()
         if not agent:
-            raise ActionError("no agent (Claude Code, Codex or Antigravity) on this computer")
+            raise ActionError("no agent (Claude Code, Codex, Antigravity or GitHub Copilot) on this computer")
         facts["agent"] = chat.NAMES.get(agent, agent)
         facts["agent_id"] = agent
         facts["online"] = a.skill in scheduling.ONLINE

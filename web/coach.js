@@ -142,7 +142,8 @@ export async function confirmAction(O, id, input = null, { from = "app" } = {}) 
   facts.push(fact(O, "clock", O.t("cf_time"), O.h("p", {}, timeLine || "–")));
   const costs = [];
   const agy = f.agent_id === "antigravity";
-  if (f.cost.includes("plan")) costs.push(O.h("p", {}, O.t(agy ? "cf_plan_agy" : "cf_plan", { agent: agent || "Claude Code" })));
+  const plan = agy ? "cf_plan_agy" : f.agent_id === "copilot" ? "cf_plan_copilot" : "cf_plan";
+  if (f.cost.includes("plan")) costs.push(O.h("p", {}, O.t(plan, { agent: agent || "Claude Code" })));
   if (agy) costs.push(O.h("p", { class: "small co-quota" }, f.quota
     ? O.t("cf_quota_left", { left: pct(O, f.quota), reset: f.quota.reset ? O.fmtDate(f.quota.reset) : "?" })
     : O.t("cf_quota_unknown")));
@@ -301,6 +302,7 @@ function jobCard(O, job, agent) {
   if (job.outside?.length && ok) body.push(O.h("p", { class: "warn small" }, O.t("co_err_outside", { files: job.outside.slice(0, 5).join(", ") })));
   const q = quotaLine(O, job.quota_before, job.quota_after);
   if (q) body.push(q);
+  if (typeof job.credits === "number") body.push(O.h("p", { class: "small muted co-quota" }, O.t("co_credits", { n: job.credits })));
   const buttons = resultButtons(O, job);
   if (buttons.length) body.push(O.h("div", { class: "row-btn" }, buttons));
   return O.h("article", { class: `co-run ${job.state}` },
