@@ -17,6 +17,10 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 - **A podcast started on its episode's page no longer stops when you leave the page.** It carries on in the bar at the bottom of the window from the same place, where it can be paused or closed, and opening the page again (or the browser's back button) carries on there. Before, only an episode started from its card played in the bar.
 
+### Security
+
+- **The app now answers only by its own names.** A web page could get round "listens on this computer only" with DNS rebinding: its site's name is made to point at 127.0.0.1, and the browser then lets that page read your record, start the chat's agent or write a key, as if it were the app. Oknos now refuses any request whose address is not an IP address, `localhost` or a Tailscale name (`*.ts.net`), before it reaches the app. A home server opened by a name of its own (such as `nas.local`) lists it in `OKNOS_ALLOWED_HOSTS` ([docs/DOCKER.md](docs/DOCKER.md)). Found while adding Settings → Keys.
+
 ## [0.5.0] - 2026-12-03
 
 The first versioned release. It gathers what arrived after the repository went public on 2026-11-26: the app gains a shell, a chat with the learner's own agent, a screen for the coach's work, a record of progress and a design system of its own.

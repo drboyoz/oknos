@@ -191,7 +191,7 @@ def test_another_sites_page_is_refused(client, learner, no_env_keys):
     assert client.delete("/api/settings/keys/GOOGLE_TTS_API_KEY", headers=foreign).status_code == 403
     assert client.post("/api/settings/keys/GOOGLE_TTS_API_KEY/test", headers=foreign).status_code == 403
     assert voice.secrets()["GOOGLE_TTS_API_KEY"] == GOOD
-    own = {"Origin": "http://testserver"}
+    own = {"Origin": "http://127.0.0.1:8642"}
     assert client.delete("/api/settings/keys/GOOGLE_TTS_API_KEY", headers=own).status_code == 200
 
 

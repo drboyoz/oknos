@@ -23,7 +23,7 @@ from oknos import jobs as jobs_mod
 from oknos import keys as keys_mod
 from oknos import settings as settings_mod
 from oknos import voicechat as voicechat_mod
-from oknos import (coachfiles, curriculum, db, exams, films, health, lookup, mock, packs, paths, plan, podcast,
+from oknos import (coachfiles, curriculum, db, exams, films, health, hosts, lookup, mock, packs, paths, plan, podcast,
                    progress, readiness, scheduler, scheduling, session, voice)
 from oknos.checking import CheckError, check
 from oknos.packs import OPEN_TASKS, FormItem, SpeakItem, VocabItem, WriteItem
@@ -272,6 +272,10 @@ def create_app() -> FastAPI:
         response = await call_next(request)
         response.headers["Cache-Control"] = "no-cache"
         return response
+
+    # Outermost (added last): a request by a name an attacker could point at this computer (DNS rebinding)
+    # never reaches the app, whatever its path (src/oknos/hosts.py).
+    app.add_middleware(hosts.HostGuard)
 
     @app.get("/health")
     def get_health():

@@ -40,6 +40,10 @@ So `compose.yaml` opens it on the computer it runs on only (`127.0.0.1:8642:8642
 - **The devices of your home network.** In `compose.yaml` change the line to `"8642:8642"` and run
   `docker compose up -d` again; then open `http://<the server's address>:8642`. Never forward this port on
   your router, and don't do this on a network you share with people you don't know.
+  The app answers to an address (`http://192.168.1.20:8642`) as it is. If you open it by a name instead, such
+  as `http://nas.local:8642`, add the name to `compose.yaml` (`OKNOS_ALLOWED_HOSTS=nas.local`, the line is
+  there to uncomment); by any name it does not know the app answers "403". That is on purpose: it is what stops
+  a web page from reaching the app through DNS rebinding (`SECURITY.md`).
 - **Your phone, anywhere: Tailscale** (`docs/HOSTING.md`). Install Tailscale on the server and on the phone,
   keep the line as it is, and on the server run `tailscale serve --bg 8642` once. The phone opens the address
   Tailscale gives it (`https://<server>.<your tailnet>.ts.net`). Only your own devices can reach it, and the

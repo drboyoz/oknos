@@ -18,6 +18,8 @@ services:
       - oknos-cache:/app/.cache   # reference data the app downloads once
     environment:
       - TZ=Europe/Athens          # your time zone: when a study day ends
+      # Opened by a name of its own (not an address)? List it, or the app refuses it (docs/DOCKER.md):
+      # - OKNOS_ALLOWED_HOSTS=nas.local
 
 volumes:
   oknos-data:
