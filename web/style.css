@@ -1743,3 +1743,16 @@ body[data-coach-busy="1"] a[href="?coach"]::after { background: var(--accent); a
 .area-bar { height: 6px; border-radius: 3px; }
 .bar { height: 6px; border-radius: 3px; }
 @media (max-width: 760px) { .ex-verdict-head h2 { font-size: var(--t-lg); } }
+
+/* ---------- Settings → Keys (?settings=keys): a row per key, its field and buttons under its words ---------- */
+.key-row { grid-template-columns: 1fr; gap: 10px; }
+.key-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.key-head .pill { gap: 6px; }
+.key-last4 { font-size: var(--t-xs); font-variant-numeric: tabular-nums; }
+.key-env { margin: 6px 0 0; padding: 8px 12px; border-radius: var(--r-sm); background: var(--accent-soft); }
+.key-form { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.key-form .set-input { flex: 1 1 260px; width: auto; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+.key-buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.key-result { margin: 0; min-height: 1.2em; overflow-wrap: anywhere; }
+.key-result.ok { color: var(--good); }
+.key-result.bad { color: var(--bad); }
