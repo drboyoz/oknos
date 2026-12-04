@@ -1,11 +1,22 @@
-# The public demo's image (deploy/demo/Dockerfile) gets the open content only: never a learner's data
-# or private material.
+# What goes into both images (deploy/demo/Dockerfile and the Dockerfile at the root): the open app and
+# content only. Never a learner's data, private material, keys or anything this computer keeps for itself;
+# the list follows .gitignore, so a local build holds what a fresh clone holds.
 learner/
 content/private/
+docs/brand/animations/voice-local/
 launch/
 .git/
 .venv/
 .cache/
 .pytest_cache/
+.ruff_cache/
 **/__pycache__/
+**/*.pyc
 .claude/
+.vscode/
+.idea/
+dist/
+build/
+*.egg-info/
+.env
+*.env
