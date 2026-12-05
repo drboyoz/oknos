@@ -1,0 +1,248 @@
+{
+  "id": "level-a1",
+  "kind": "level",
+  "title": {
+    "el": "Τεστ επιπέδου Α1",
+    "en": "A1 level test",
+    "tr": "A1 seviye testi"
+  },
+  "short": "A1",
+  "level": "A1",
+  "task_prefix": "lt-a1",
+  "checked_at": "2026-12-05",
+  "total_points": 80,
+  "pass_rule": {
+    "unit_min_share": 0.6,
+    "units_needed": 4,
+    "text": {
+      "el": "Τουλάχιστον 60% σε κάθε μέρος.",
+      "en": "At least 60% in every part (the rule of Ελληνομάθεια B1). A convention, not a promise: a short test is a diagnostic.",
+      "tr": "Her bölümde en az %60 (Ελληνομάθεια B1'in kuralı). Bir kesinlik değil, bir gelenek: kısa bir test bir teşhistir."
+    }
+  },
+  "units": [
+    {
+      "id": "reading",
+      "skill": "reading",
+      "title": {
+        "el": "Κατανόηση γραπτού λόγου",
+        "en": "Reading",
+        "tr": "Okuma"
+      },
+      "points": 20,
+      "minutes": 15,
+      "marked_by": "app",
+      "tasks": [
+        {
+          "id": "lt-a1.reading.notices_tf",
+          "title": {
+            "en": "Short notices and signs: true or false",
+            "tr": "Kısa duyurular ve tabelalar: doğru mu yanlış mı"
+          },
+          "types": [
+            "true_false"
+          ],
+          "questions": 10,
+          "points": 12.5
+        },
+        {
+          "id": "lt-a1.reading.gapbank",
+          "title": {
+            "en": "A short text with a word bank",
+            "tr": "Kelime listeli kısa bir metin"
+          },
+          "types": [
+            "gap_bank"
+          ],
+          "questions": 6,
+          "points": 7.5
+        }
+      ],
+      "technique": {
+        "en": [
+          "Start with the task you find easiest; the order is yours within the part.",
+          "True or false is decided by the text alone, not by what is usually true.",
+          "Fill in every answer: an empty one scores nothing."
+        ],
+        "tr": [
+          "Bölüm içinde en kolay bulduğun görevle başla; sıra senin.",
+          "Doğru ya da yanlış yalnızca metne göre karar verilir, hayatta genelde doğru olana göre değil.",
+          "Her soruyu cevapla: boş cevap puan getirmez."
+        ]
+      }
+    },
+    {
+      "id": "listening",
+      "skill": "listening",
+      "title": {
+        "el": "Κατανόηση προφορικού λόγου",
+        "en": "Listening",
+        "tr": "Dinleme"
+      },
+      "points": 20,
+      "minutes": 12,
+      "marked_by": "app",
+      "tasks": [
+        {
+          "id": "lt-a1.listening.fill",
+          "title": {
+            "en": "A voice message: fill the gaps",
+            "tr": "Sesli mesaj: boşlukları doldur"
+          },
+          "types": [
+            "gap_bank"
+          ],
+          "questions": 5,
+          "points": 6
+        },
+        {
+          "id": "lt-a1.listening.places",
+          "title": {
+            "en": "Short dialogues: where are they?",
+            "tr": "Kısa diyaloglar: neredeler?"
+          },
+          "types": [
+            "categorise",
+            "match",
+            "mcq"
+          ],
+          "questions": 5,
+          "points": 7
+        },
+        {
+          "id": "lt-a1.listening.mcq",
+          "title": {
+            "en": "A dialogue: multiple choice",
+            "tr": "Bir diyalog: çoktan seçmeli"
+          },
+          "types": [
+            "mcq"
+          ],
+          "questions": 5,
+          "points": 7
+        }
+      ],
+      "technique": {
+        "en": [
+          "Read the questions before each recording and underline what each asks for: a time, a day, a place, a price.",
+          "Each recording plays twice: answer on the first hearing, check on the second.",
+          "Numbers and days are the usual trap."
+        ],
+        "tr": [
+          "Her kayıttan önce soruları oku ve ne istediklerinin altını çiz: saat, gün, yer, fiyat.",
+          "Her kayıt iki kez çalınır: ilkinde cevapla, ikincisinde kontrol et.",
+          "Sayılar ve günler en sık tuzaktır."
+        ]
+      }
+    },
+    {
+      "id": "writing",
+      "skill": "writing",
+      "title": {
+        "el": "Παραγωγή γραπτού λόγου",
+        "en": "Writing",
+        "tr": "Yazma"
+      },
+      "points": 20,
+      "minutes": 15,
+      "marked_by": "coach",
+      "tasks": [
+        {
+          "id": "lt-a1.writing.note",
+          "title": {
+            "en": "A short note or message",
+            "tr": "Kısa bir not ya da mesaj"
+          },
+          "types": [
+            "write"
+          ],
+          "questions": 1,
+          "points": 20,
+          "words": [
+            25,
+            35
+          ]
+        }
+      ],
+      "technique": {
+        "en": [
+          "Cover every point the task asks for; a missing point costs more than a mistake.",
+          "Keep to 25–35 words.",
+          "Leave two minutes to check endings and accents."
+        ],
+        "tr": [
+          "Görevin istediği her noktaya değin; eksik bir nokta bir hatadan daha pahalıdır.",
+          "25–35 kelime sınırında kal.",
+          "Ekleri ve vurguları kontrol etmek için iki dakika ayır."
+        ]
+      }
+    },
+    {
+      "id": "speaking",
+      "skill": "speaking",
+      "title": {
+        "el": "Παραγωγή προφορικού λόγου",
+        "en": "Speaking",
+        "tr": "Konuşma"
+      },
+      "points": 20,
+      "minutes": 5,
+      "marked_by": "coach",
+      "tasks": [
+        {
+          "id": "lt-a1.speaking.personal",
+          "title": {
+            "en": "About yourself",
+            "tr": "Kendin hakkında"
+          },
+          "types": [
+            "speak"
+          ],
+          "questions": 1,
+          "points": 7
+        },
+        {
+          "id": "lt-a1.speaking.picture",
+          "title": {
+            "en": "Say what you see in a photo",
+            "tr": "Bir fotoğrafta ne gördüğünü söyle"
+          },
+          "types": [
+            "speak"
+          ],
+          "questions": 1,
+          "points": 7
+        },
+        {
+          "id": "lt-a1.speaking.exchange",
+          "title": {
+            "en": "A simple exchange from a card",
+            "tr": "Bir karttan basit bir konuşma"
+          },
+          "types": [
+            "speak"
+          ],
+          "questions": 1,
+          "points": 6
+        }
+      ],
+      "technique": {
+        "en": [
+          "Record each part in one go; a pause to think is fine.",
+          "Answer in full sentences, then add one detail: where, when, why.",
+          "The coach marks the recording; until then this part waits."
+        ],
+        "tr": [
+          "Her bölümü tek seferde kaydet; düşünmek için durmak sorun değil.",
+          "Tam cümlelerle cevap ver, sonra bir ayrıntı ekle: nerede, ne zaman, neden.",
+          "Kaydı koç değerlendirir; o zamana kadar bu bölüm bekler."
+        ]
+      }
+    }
+  ],
+  "after_stage": "lesson-12",
+  "note": {
+    "en": "An optional test of the book's A1 level, in the exam's format at about half its length. Take it after lesson 12, or earlier as an early try: failing it never holds you back. Each part has its own clock; one part a day is fine. A part within about two questions of its line is shown as close to the line.",
+    "tr": "Kitabın A1 seviyesi için isteğe bağlı bir test; sınavın biçiminde, yaklaşık yarı uzunlukta. 12. dersten sonra çöz, ya da daha önce erken bir deneme olarak: kalmak seni hiçbir yerde durdurmaz. Her bölümün kendi saati var; günde bir bölüm yeter. Çizgiye iki soru kadar yakın bir bölüm \"çizgiye yakın\" diye gösterilir."
+  }
+}

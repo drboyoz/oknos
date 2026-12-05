@@ -1,6 +1,6 @@
 # Level tests and an Exam screen that says what to do
 
-Design proposal, 2026-12-05. Status: **for the maintainer to choose from; nothing is built.** Screenshots and the mockup are in [`exam-and-level-tests/`](exam-and-level-tests/).
+Design, 2026-12-05. Status: **decided** (the maintainer, 2026-12-05: "go as you think is right": direction B and every recommendation in §8); being built in the order of §6.3. Screenshots and the mockup are in [`exam-and-level-tests/`](exam-and-level-tests/).
 
 ## Türkçe özet
 
@@ -15,7 +15,7 @@ Design proposal, 2026-12-05. Status: **for the maintainer to choose from; nothin
 
 **Öneri: B.** Önce ekranı yeniden düzenle (sıradaki adım kartı, her satırda "bunu ne değiştirir"); sonra 12. dersten sonra gelecek A1 testinin ilk formunu yap (bugünkü hızla 4–5 gün sonra lazım); sonra A2 sınav biçiminde açık bir alıştırma bankası (özellikle tarih ve dinleme), A2 ve B1 formları ve ajanın yeni form yazma becerisi. Resmî geçmiş sınavlar (paralel oturumun modülü) senin bilgisayarında deneme sınavı olur; son altı haftaya en az ikisini görülmemiş olarak sakla.
 
-**Senin karar vermen gerekenler** §8'de: geçme çizgisi (önerim: her bölümde %60), test uzunluğu, testi geçince kitabın o seviyesini "bitti" saymak, A1 testinde yazma ve konuşmanın zorunlu olup olmaması.
+**Kararlar (5 Aralık 2026):** "doğru bulduğun gibi ilerle" dedin; §8'deki önerilerin hepsi alındı: geçme çizgisi (önerim: her bölümde %60), test uzunluğu, testi geçince kitabın o seviyesini "bitti" saymak, A1 testinde yazma ve konuşmanın zorunlu olup olmaması.
 
 ---
 
@@ -317,6 +317,14 @@ The maintainer is at lesson 8 and reads about one lesson a day, so lesson 12, an
 
 Steps 1 and 2 can be built in parallel by two sessions (different files). Step 3 can start as soon as the specification is agreed, before step 2 lands.
 
+### 6.4 How it is built (2026-12-05)
+
+- **A level blueprint** is `exams/level-a1.json`, `level-a2.json`, `level-b1.json` with `"kind": "level"`, `"after_stage"` (the book stage it closes: `lesson-12`, `lesson-24`, `b1-bridge`) and, for A2 and B1, `"exam"` (the real exam whose verdict its result also shows). `exams.load_blueprints()` still returns the real exams only; `exams.load_blueprints(levels=True)` and `exams.find(id)` include the levels.
+- **A level task `accepts` the real exam's tasks** of the same format. The A2 and B1 forms' items carry the real tags (`a2ltr.reading.notices_tf`, `b1keg.listening.notes`), so their first attempts and the coach's marks count for readiness with no change to `readiness.py`; the A1 form's items carry the level's own tags (`lt-a1.*`), since no exam is at A1.
+- **The forms ride on the official papers' mechanism** (`docs/OFFICIAL-PAPERS.md`): an open pack `content/open/level-tests/` with `"mock_only": true`, whose `mocks/<form>.json` are mock definitions with a level blueprint. Its items are never served as practice until their form is taken, and then come back only as reviews.
+- **`src/oknos/levels.py`** turns the mock runs of a level into the road: forms, the latest result per part across forms, the band of ±1 binomial standard error at the line (`secure`, `close_above`, `close_below`, `below`), passed or not, and whether it was an early try.
+- **`src/oknos/nextstep.py`** applies the rules of §7.2 in order and returns one step with its reason and the row it changes; `/api/exam`, the home's exam tile and `oknos report` all use it.
+
 ## 7. The Exam screen
 
 ![The proposed Exam screen (mockup)](exam-and-level-tests/proposed-exam-screen.png)
@@ -358,6 +366,8 @@ Two rules keep the screen from nagging: a next step dismissed with "not now" is 
 One sheet per test: each part's points with a range (± one standard error, §3.6), its state in words (*in place*, *close to the line*, *not yet*), and for the parts not yet in place, the tasks that cost the most and one link to practise them. Then the A2 + history or B1 verdict where the test has that exam's parts, a line that a short test is a diagnostic and not a promise (Cambridge's own wording for its practice tests, §3.7), and, if the level was passed early, the offer to mark its lessons done. Writing and speaking show "waiting for the coach" until marked, then the mark with its criteria. Optionally, before a test the learner guesses their score; the result shows the guess beside it, as calibration practice (§3.9), never as evidence.
 
 ## 8. Decisions for the maintainer
+
+**Decided 2026-12-05:** the maintainer took every recommendation below ("go as you think is right").
 
 | # | Question | Options | My recommendation |
 |---|---|---|---|

@@ -3,6 +3,12 @@
 A blueprint is `exams/<id>.json`: units with points and minutes, the tasks in each unit
 with the item types that train them, the official pass rule, exam technique, source links
 and the pages the `watch` skill checks. Adding an exam needs no code change.
+
+A blueprint of `"kind": "level"` is a level test of the book (docs/design/EXAM-AND-LEVEL-TESTS.md):
+a shorter test in the real exam's format, run by the mock engine, closing a stage of the
+curriculum. Its tasks may `accept` the real exam's task tags, so a level test's answers also
+count for the exam's readiness. `load_blueprints()` gives the real exams only; the levels come
+with `load_blueprints(levels=True)`, `level_blueprints()` and `find()`.
 """
 
 from __future__ import annotations
@@ -47,6 +53,12 @@ class TaskSpec(Strict):
     points: float = Field(gt=0)
     points_verified: bool = True                 # false where the official split is not published
     words: list[int] | None = None               # writing: [min, max]
+    # A level test's task may take items tagged with a real exam's task of the same format
+    # (the A2 test's notices are a2ltr.reading.notices_tf), so they count for that exam too.
+    accepts: list[str] = []
+
+    def takes(self, tag: str | None) -> bool:
+        return bool(tag) and (tag == self.id or tag in self.accepts)
 
 
 class UnitSpec(Strict):
@@ -105,22 +117,31 @@ class Beyond(Strict):
 
 class Blueprint(Strict):
     id: str
+    kind: Literal["exam", "level"] = "exam"
     title: Text
     short: str                              # "B1", "A2+"
     level: Literal["A1", "A2", "B1"]
     task_prefix: str                        # exam_task ids start with "<task_prefix>."
     checked_at: str
     total_points: float
-    hours_estimate: list[int] = Field(min_length=2, max_length=2)  # ΚΕΓ teaching hours, cumulative
+    hours_estimate: list[int] | None = Field(default=None, min_length=2, max_length=2)  # ΚΕΓ hours, cumulative
     pass_rule: PassRule
     units: list[UnitSpec] = Field(min_length=1)
     sessions_note: Text | None = None
     sources: list[Source] = []
-    watch: WatchSpec
+    watch: WatchSpec | None = None
     beyond_a2: list[Beyond] = []
+    # a level test only: the curriculum stage it closes, and the real exam whose rule its result also shows
+    after_stage: str | None = None
+    exam: str | None = None
+    note: Text | None = None
 
     @model_validator(mode="after")
     def _consistent(self) -> "Blueprint":
+        if self.kind == "exam" and (self.watch is None or self.hours_estimate is None):
+            raise ValueError("an exam blueprint needs watch and hours_estimate")
+        if self.kind == "level" and not self.after_stage:
+            raise ValueError("a level blueprint needs after_stage (the curriculum stage it closes)")
         total = round(sum(u.points for u in self.units), 4)
         if abs(total - self.total_points) > 1e-6:
             raise ValueError(f"units add up to {total} points, not total_points {self.total_points}")
@@ -150,6 +171,14 @@ class Blueprint(Strict):
 
     def task_ids(self) -> set[str]:
         return {t.id for u in self.units for t in u.tasks}
+
+    def task_for_tag(self, tag: str | None, unit: UnitSpec | None = None) -> TaskSpec | None:
+        """The task (of this unit, or of any unit) that takes an item with this exam_task."""
+        for u in [unit] if unit else self.units:
+            for t in u.tasks:
+                if t.takes(tag):
+                    return t
+        return None
 
     def pass_line(self, unit: UnitSpec) -> float:
         return round(unit.points * self.pass_rule.unit_min_share, 4)
@@ -191,16 +220,29 @@ def _load_cached(folder: str, stamp: tuple) -> dict[str, Blueprint]:
     return out
 
 
-def load_blueprints(folder: Path | None = None) -> dict[str, Blueprint]:
-    """Every valid blueprint by id (a broken file is logged and skipped)."""
+def load_blueprints(folder: Path | None = None, levels: bool = False) -> dict[str, Blueprint]:
+    """Every valid exam blueprint by id (a broken file is logged and skipped); with levels=True,
+    the book's level tests too."""
     folder = folder or EXAMS_DIR
     stamp = tuple((p.name, p.stat().st_mtime_ns) for p in blueprint_files(folder))
-    return _load_cached(str(folder), stamp)
+    every = _load_cached(str(folder), stamp)
+    return dict(every) if levels else {k: v for k, v in every.items() if v.kind == "exam"}
+
+
+def level_blueprints(folder: Path | None = None) -> dict[str, Blueprint]:
+    """The level tests, in the order of their level (A1, A2, B1)."""
+    out = [bp for bp in load_blueprints(folder, levels=True).values() if bp.kind == "level"]
+    return {bp.id: bp for bp in sorted(out, key=lambda b: LEVELS.index(b.level))}
+
+
+def find(blueprint_id: str | None) -> Blueprint | None:
+    """A blueprint of either kind (a mock may run an exam or a level test)."""
+    return load_blueprints(levels=True).get(blueprint_id) if blueprint_id else None
 
 
 def all_task_ids() -> dict[str, tuple[Blueprint, UnitSpec, TaskSpec]]:
     out = {}
-    for bp in load_blueprints().values():
+    for bp in load_blueprints(levels=True).values():
         for u in bp.units:
             for t in u.tasks:
                 out[t.id] = (bp, u, t)
