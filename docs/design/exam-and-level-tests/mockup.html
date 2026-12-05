@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<title>Mockup: the Exam screen (direction B, recommended)</title>
+<!-- A static mockup for docs/design/EXAM-AND-LEVEL-TESTS.md, not app code. It copies the Defter tokens from
+     web/style.css; the component styles below are written for the picture only. Rendered to PNG with a headless browser. -->
+<style>
+@font-face {
+  font-family: "Noto Serif";
+  src: url("../../../web/fonts/noto-serif.woff2") format("woff2");
+  font-weight: 400 700; font-style: normal; font-display: swap;
+  unicode-range: U+0020-017F, U+0192, U+02BB-02DC, U+0300-0342, U+0370-03FF, U+2010-2212;
+}
+:root {
+  /* colour: paper, ink, one accent, right and wrong */
+  --bg: #f6f2ea;              /* the page: paper */
+  --surface: #fffdf8;         /* a sheet on the paper (a card, a panel, an overlay) */
+  --paper: #efe9dd;           /* sunk: a box inside a sheet, a track */
+  --ink: #1e2a32;
+  --muted: #5d6970;           /* 5.1:1 on the page, 5.5:1 on a sheet */
+  --line: #e2dacb;            /* the hairline */
+  --line-strong: #cfc4ae;     /* a control's edge, a heading's rule */
+  --tint: rgba(30, 42, 50, .05);
+  --accent: #1f5f8b;          /* Aegean blue: the one thing to do, links, the screen you are on */
+  --accent-deep: #174a6d;
+  --accent-ink: #fffdf8;
+  --accent-soft: #e4edf3;
+  --good: #4f7227;            /* olive: right, learned */
+  --good-soft: #e8eedb;
+  --bad: #b0503a;             /* terracotta: wrong, and only wrong */
+  --bad-soft: #f5e2da;
+  --hero: linear-gradient(160deg, #22699a 0%, #174a6d 100%);   /* the home's today tile, and only it */
+  --hero-ink: #fffdf8;
+  --hero-muted: rgba(255, 253, 248, .86);
+  --scrim: rgba(8, 12, 16, .45);
+
+  /* type: 13 / 15 / 17 (body) / 21 / 28 / 40 / 56, a fourth apart; 12 for a tab's or a badge's caption.
+     Headings in the serif, weight 500; the interface in the system sans; Greek in the serif. */
+  --t-2xs: 12px; --t-xs: 13px; --t-sm: 15px; --t-md: 17px; --t-lg: 21px; --t-read: 21px; --t-xl: 28px; --t-2xl: 40px; --t-3xl: 56px;
+  --font-ui: "Segoe UI", system-ui, -apple-system, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-greek: "Noto Serif", Cambria, Georgia, "Times New Roman", serif;
+  --font-serif: var(--font-greek);
+
+  /* space, radius, elevation: 6 px for a control, 10 px for a sheet; a shadow only on what floats */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px;
+  --r-xs: 4px; --r-sm: 6px; --r-md: 10px; --r-lg: 10px; --r-xl: 10px; --r-pill: 6px;
+  --radius: var(--r-md);
+  --e-0: 0 1px 2px rgba(20, 30, 38, .22);
+  --e-1: none;
+  --e-2: 0 6px 20px rgba(20, 26, 30, .12), 0 24px 56px rgba(20, 26, 30, .16);
+  --shadow: none;
+  --icon-w: 1.5;
+  color-scheme: light dark;
+}
+body{font-family:var(--font-ui);font-size:var(--t-md);line-height:1.55;color:var(--ink);}
+</style>
+<style>
+  body { margin: 0; background: var(--bg); }
+  .frame { display: grid; grid-template-columns: 220px 1fr; min-height: 100vh; }
+  .side { border-right: 1px solid var(--line); padding: 20px 14px; font-size: var(--t-sm); }
+  .side .brand { font-family: var(--font-serif); font-size: var(--t-lg); margin: 0 0 22px 6px; }
+  .side .grp { color: var(--muted); font-size: var(--t-xs); margin: 14px 6px 6px; }
+  .side .it { padding: 7px 10px; border-radius: var(--r-sm); }
+  .side .it.on { background: var(--tint); font-weight: 600; }
+  .main { padding: 36px 44px 60px; max-width: 1000px; }
+  .eyebrow { color: var(--muted); font-size: var(--t-xs); margin: 0 0 4px; letter-spacing: .02em; }
+  h1 { font-family: var(--font-serif); font-weight: 500; font-size: var(--t-2xl); margin: 0 0 6px; line-height: 1.15; }
+  h2 { font-family: var(--font-serif); font-weight: 500; font-size: var(--t-lg); margin: 0 0 10px; }
+  .sub { color: var(--muted); margin: 0 0 24px; }
+  .seg { display: inline-flex; border: 1px solid var(--line-strong); border-radius: var(--r-sm); overflow: hidden; font-size: var(--t-xs); float: right; margin-top: -64px; }
+  .seg span { padding: 4px 10px; }
+  .seg .on { background: var(--ink); color: var(--surface); }
+  .sheet { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: 20px 22px; margin: 0 0 18px; }
+  .next { border-left: 4px solid var(--accent); }
+  .next .why { margin: 6px 0 14px; max-width: 62ch; }
+  .next .what { font-family: var(--font-serif); font-size: var(--t-xl); margin: 2px 0 0; line-height: 1.2; }
+  .btn { display: inline-block; padding: 9px 16px; border-radius: var(--r-sm); font-size: var(--t-sm); font-weight: 600; margin-right: 8px; }
+  .btn.primary { background: var(--accent); color: var(--accent-ink); }
+  .btn.secondary { border: 1px solid var(--line-strong); color: var(--ink); font-weight: 500; }
+  .btn.quiet { color: var(--accent); font-weight: 500; padding-left: 0; }
+  .small { font-size: var(--t-xs); }
+  .muted { color: var(--muted); }
+  .ladder { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
+  .rung { padding: 4px 18px 4px 0; }
+  .rung + .rung { border-left: 1px solid var(--line); padding-left: 18px; }
+  .rung h3 { font-family: var(--font-serif); font-weight: 500; font-size: var(--t-lg); margin: 0 0 2px; }
+  .badge { display: inline-block; border: 1px solid var(--line-strong); border-radius: var(--r-xs); font-size: var(--t-2xs); padding: 1px 6px; color: var(--muted); }
+  .badge.good { border-color: var(--good); color: var(--good); }
+  .badge.acc { border-color: var(--accent); color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; font-size: var(--t-sm); }
+  td, th { text-align: left; padding: 9px 8px 9px 0; border-top: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 500; color: var(--muted); font-size: var(--t-xs); border-top: 0; }
+  .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
+  .dot.good { background: var(--good); } .dot.bad { background: var(--bad); } .dot.unk { border: 1px solid var(--muted); }
+  .dot.mid { background: var(--muted); }
+  .bar { position: relative; height: 8px; background: var(--paper); border-radius: 4px; width: 160px; display: inline-block; vertical-align: middle; }
+  .bar i { position: absolute; top: 0; bottom: 0; background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 4px; }
+  .bar b { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--ink); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .note { border: 1px dashed var(--line-strong); border-radius: var(--r-md); padding: 14px 18px; margin: 28px 0 0; background: transparent; }
+  .note h4 { margin: 0 0 6px; font-size: var(--t-sm); }
+  ul.plain { margin: 6px 0 0; padding-left: 18px; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <nav class="side">
+    <p class="brand">Oknos</p>
+    <p class="grp">Study</p>
+    <div class="it">Home</div><div class="it">Book</div><div class="it">Practise</div><div class="it">Podcast</div>
+    <div class="it on">Exam</div><div class="it">Coach</div>
+    <p class="grp">Your record</p>
+    <div class="it">Words</div><div class="it">Verbs</div><div class="it">Progress</div>
+  </nav>
+  <div class="main">
+    <p class="eyebrow">Exam</p>
+    <h1>Your way to the exam</h1>
+    <p class="sub">A2 + history · you are at lesson 14 of 24 · A1 test passed · no exam date announced yet</p>
+    <div class="seg"><span class="on">A2+</span><span>B1</span></div>
+
+    <!-- 1. the one next step -->
+    <section class="sheet next">
+      <p class="eyebrow">Your next step</p>
+      <p class="what">Listening: 4 short A2 tasks (12 min)</p>
+      <p class="why">Your A1 test showed listening as your weakest part (11 of 20, just under the line of 12). Listening is a fifth of the exam, and you have no A2 evidence for it yet: these four tasks are the first that count, and after them the Listening row below gets a number.</p>
+      <span class="btn primary">Start: 4 listening tasks</span>
+      <span class="btn quiet">Not now: read lesson 15 instead →</span>
+    </section>
+
+    <!-- 2. the road: level tests -->
+    <section class="sheet">
+      <h2>The road</h2>
+      <div class="ladder">
+        <div class="rung">
+          <h3>A1 <span class="badge good">passed 3 Jan</span></h3>
+          <p class="small muted">Lessons 1–12 · Form 1</p>
+          <p class="small"><span class="dot good"></span>Reading 17/20 <br><span class="dot mid"></span>Listening 11/20 (close to the line)<br><span class="dot good"></span>Writing 15/20 · Speaking 14/20</p>
+          <span class="btn quiet small">See the A1 result →</span>
+        </div>
+        <div class="rung">
+          <h3>A2 <span class="badge acc">you are here</span></h3>
+          <p class="small muted">Lessons 13–24 · 3 forms ready</p>
+          <p class="small">The A2 test has the exam's five parts at half length: about 65 minutes, one part a day is fine. Take it after lesson 24, or try it now to see where you stand.</p>
+          <span class="btn secondary small">Try the A2 test early</span>
+        </div>
+        <div class="rung">
+          <h3>B1 <span class="badge">later</span></h3>
+          <p class="small muted">Towards B1 · 3 forms ready</p>
+          <p class="small">Only if you aim for Ελληνομάθεια B1. It is not needed for the A2 + history exam.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. would you pass today? each row says what would change it -->
+    <section class="sheet">
+      <h2>Would you pass today?</h2>
+      <p class="small muted" style="margin-top:-4px">Only first tries at A2 exam-format tasks count. The line is half the points of each part; you may fall below it in one part.</p>
+      <table>
+        <tr><th>Part</th><th>Now</th><th class="num">Points</th><th>What would change it</th></tr>
+        <tr><td>History &amp; culture</td><td><span class="dot good"></span>above the line</td><td class="num"><span class="bar"><i style="left:55%;right:12%"></i><b style="left:50%"></b></span> 14 (11–17)</td><td class="small">Holding: 10 questions a week keep it</td></tr>
+        <tr><td>Reading</td><td><span class="dot unk"></span>can't tell yet</td><td class="num"><span class="bar"><i style="left:38%;right:28%"></i><b style="left:50%"></b></span> 11 (8–14)</td><td class="small">2 more notice tasks (true/false) narrow it</td></tr>
+        <tr><td>Listening</td><td><span class="dot unk"></span>no number yet</td><td class="num muted">0 of 6 tries</td><td class="small"><b>Your next step</b>: 4 tasks give it a number</td></tr>
+        <tr><td>Writing</td><td><span class="dot unk"></span>no number yet</td><td class="num muted">1 of 2 marked</td><td class="small">Write one e-mail (40–60 words); the coach marks it</td></tr>
+        <tr><td>Speaking</td><td><span class="dot unk"></span>no number yet</td><td class="num muted">0 of 2 marked</td><td class="small">Record the two-photo task (3 min)</td></tr>
+      </table>
+      <p class="small" style="margin:12px 0 0">Verdict: <b>can't tell yet</b>. Two parts have no number. This is expected at lesson 14; the A2 test after lesson 24 is the first real answer.</p>
+    </section>
+
+    <div class="two">
+      <section class="sheet">
+        <h2>Mock exams</h2>
+        <p class="small">On this computer: the official papers of <b>2022, 2024 and 2026A</b>.</p>
+        <p class="small muted">Keep two of them unseen for the last six weeks before your exam: a paper seen once no longer measures you.</p>
+        <p class="small">Original practice exams: 2 ready. <span class="btn quiet small">Ask for another →</span></p>
+      </section>
+      <section class="sheet">
+        <h2>Plan and dates</h2>
+        <p class="small">No A2 + history session announced (last: 23 May 2026). B1: 13 May 2027, registration 1 Feb – 14 Mar.</p>
+        <p class="small muted">Your pace: 140 min a week; at it, lesson 24 in about 9 weeks.</p>
+        <span class="btn quiet small">The plan, week by week →</span>
+      </section>
+    </div>
+
+    <section class="note">
+      <h4>The same card today, at lesson 8 (before any A2 evidence is possible)</h4>
+      <p class="small" style="margin:0"><b>Your next step: read lesson 9.</b> You are at A1; the exam is A2 (lessons 13–24). Until then the book is your exam preparation, and an exam score cannot be measured yet. The A1 test comes after lesson 12; you can try it now (about 45 minutes, in parts).</p>
+    </section>
+  </div>
+</div>
+</body>
+</html>
