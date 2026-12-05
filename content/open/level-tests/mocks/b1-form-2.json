@@ -1,0 +1,41 @@
+{
+  "id": "b1-form-2",
+  "blueprint": "level-b1",
+  "created": "2026-12-05",
+  "title": {
+    "en": "B1 level test · form 2",
+    "tr": "B1 seviye testi · form 2"
+  },
+  "sections": [
+    {
+      "unit": "reading",
+      "items": [
+        "level-tests/b1f2-read-match-flats",
+        "level-tests/b1f2-read-tf-running",
+        "level-tests/b1f2-read-gap-recycling",
+        "level-tests/b1f2-read-compare-jobs"
+      ]
+    },
+    {
+      "unit": "listening",
+      "items": [
+        "level-tests/b1f2-listen-notes-library",
+        "level-tests/b1f2-listen-compare-dinner"
+      ]
+    },
+    {
+      "unit": "writing",
+      "items": [
+        "level-tests/b1f2-write-formal"
+      ]
+    },
+    {
+      "unit": "speaking",
+      "items": [
+        "level-tests/b1f2-speak-warmup",
+        "level-tests/b1f2-speak-photo",
+        "level-tests/b1f2-speak-roleplay"
+      ]
+    }
+  ]
+}

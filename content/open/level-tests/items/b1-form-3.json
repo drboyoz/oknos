@@ -1,0 +1,708 @@
+[
+  {
+    "id": "b1f3-read-match-festival",
+    "type": "match",
+    "skill": "reading",
+    "exam_task": "b1keg.reading.match",
+    "level": "B1",
+    "topics": [
+      "free_time",
+      "neighbourhood"
+    ],
+    "rubric": {
+      "el": "Αντιστοιχίστε κάθε πρόταση με τη σωστή ανακοίνωση. Δύο ανακοινώσεις περισσεύουν.",
+      "en": "Match each sentence (each person) with the right notice. Two notices are not needed.",
+      "tr": "Her cümleyi (her kişiyi) doğru ilanla eşleştirin. İki ilan fazladır."
+    },
+    "left": [
+      "Η Άννα αγαπάει τη μουσική, αλλά αυτό το Σαββατοκύριακο δεν θέλει να ξοδέψει χρήματα.",
+      "Ο Παύλος έχει δύο παιδιά, εφτά και εννιά χρονών, και ψάχνει κάτι να κάνουν όλοι μαζί την Κυριακή το πρωί.",
+      "Η Ευγενία δεν τρώει κρέας ούτε ψάρι και θέλει να δοκιμάσει καινούργιες γεύσεις.",
+      "Ο Στέφανος ενδιαφέρεται για την ιστορία της πόλης και του αρέσει να περπατάει."
+    ],
+    "right": [
+      "Συναυλία ροκ στο γήπεδο, Σάββατο στις δέκα το βράδυ. Το εισιτήριο κοστίζει είκοσι ευρώ.",
+      "Εργαστήριο ζωγραφικής για παιδιά έξι έως δέκα ετών, Κυριακή στις έντεκα το πρωί. Μπορούν να συμμετέχουν και οι γονείς.",
+      "Συναυλία παραδοσιακής μουσικής στην κεντρική πλατεία, Σάββατο στις εννιά το βράδυ. Η είσοδος είναι ελεύθερη.",
+      "Γιορτή γεύσεων στο λιμάνι: μάγειρες από όλη την Ελλάδα, με ξεχωριστό χώρο για χορτοφάγους.",
+      "Περίπατος στην παλιά πόλη με ξεναγό, Κυριακή στις πέντε το απόγευμα. Η συμμετοχή κοστίζει πέντε ευρώ.",
+      "Αγώνας μπάσκετ για παιδιά, Σάββατο το μεσημέρι. Μπορούν να παίξουν μόνο παιδιά που είναι ήδη σε ομάδα."
+    ],
+    "answer": [
+      2,
+      1,
+      3,
+      4
+    ],
+    "explain": {
+      "en": "Anna: «δεν θέλει να ξοδέψει χρήματα» and music: the concert «Η είσοδος είναι ελεύθερη» (the rock concert costs twenty euros). Pavlos: children of seven and nine, together, on Sunday morning: «Εργαστήριο ζωγραφικής για παιδιά έξι έως δέκα ετών, Κυριακή … και οι γονείς» (the basketball match is on Saturday and only for team players). Eugenia: «δεν τρώει κρέας ούτε ψάρι» is a vegetarian, «ξεχωριστός χώρος για χορτοφάγους» at the food festival. Stefanos: «ιστορία της πόλης» and walking: «Περίπατος στην παλιά πόλη με ξεναγό».",
+      "tr": "Anna: «δεν θέλει να ξοδέψει χρήματα» ve müzik: «Η είσοδος είναι ελεύθερη» olan konser (rock konseri yirmi euro). Pavlos: yedi ve dokuz yaşında çocuklar, birlikte, pazar sabahı: «Εργαστήριο ζωγραφικής για παιδιά έξι έως δέκα ετών, Κυριακή … και οι γονείς» (basketbol maçı cumartesi ve yalnız takımdaki çocuklar için). Eugenia: «δεν τρώει κρέας ούτε ψάρι» vejetaryen demek, yemek şenliğinde «ξεχωριστός χώρος για χορτοφάγους». Stefanos: «ιστορία της πόλης» ve yürümek: «Περίπατος στην παλιά πόλη με ξεναγό»."
+    }
+  },
+  {
+    "id": "b1f3-read-tf-guitar",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "b1keg.reading.tf",
+    "level": "B1",
+    "topics": [
+      "free_time",
+      "personal"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the text and mark TRUE or FALSE.",
+      "tr": "Metni okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Πάντα ήθελα να παίζω κιθάρα, αλλά όταν ήμουν παιδί οι γονείς μου δεν είχαν χρήματα για μαθήματα. Πέρυσι, στα τριάντα πέντε μου, είδα μια ανακοίνωση για μαθήματα κιθάρας για ενήλικες και αποφάσισα να γραφτώ, αν και ντρεπόμουν λίγο. Ο δάσκαλός μου, ο κύριος Αντωνίου, μού είπε ότι η ηλικία δεν έχει σημασία, αρκεί να εξασκούμαι κάθε μέρα. Στην αρχή τα δάχτυλά μου πονούσαν και ήθελα να τα παρατήσω. Η γυναίκα μου, όμως, με ενθάρρυνε και έτσι συνέχισα. Τώρα έχω μάθει δέκα τραγούδια και μπορώ να τα παίξω χωρίς νότες. Την περασμένη εβδομάδα έπαιξα σε ένα πάρτι φίλων και όλοι χειροκρότησαν, κάτι που δεν περίμενα. Δεν έχω ακόμη δική μου κιθάρα, γιατί προς το παρόν χρησιμοποιώ την κιθάρα της αδελφής μου, αλλά σκέφτομαι να αγοράσω μία τον επόμενο μήνα. Τα μαθήματα γίνονται δύο φορές την εβδομάδα και κρατούν μία ώρα. Σε όποιον έχει ένα όνειρο, λέω να μην περιμένει: ποτέ δεν είναι αργά."
+    },
+    "statements": [
+      {
+        "el": "Ο αφηγητής έμαθε να παίζει κιθάρα όταν ήταν παιδί.",
+        "en": "The narrator learned to play the guitar when he was a child.",
+        "tr": "Anlatıcı gitar çalmayı çocukken öğrendi.",
+        "answer": false
+      },
+      {
+        "el": "Ο αφηγητής ήθελε να σταματήσει επειδή ο δάσκαλός του ήταν αυστηρός.",
+        "en": "The narrator wanted to stop because his teacher was strict.",
+        "tr": "Anlatıcı, öğretmeni sert olduğu için bırakmak istedi.",
+        "answer": false
+      },
+      {
+        "el": "Ο αφηγητής έπαιξε μπροστά σε φίλους πριν από λίγες μέρες.",
+        "en": "The narrator played in front of friends a few days ago.",
+        "tr": "Anlatıcı birkaç gün önce arkadaşlarının önünde çaldı.",
+        "answer": true
+      },
+      {
+        "el": "Ο αφηγητής παίζει ακόμη με την κιθάρα κάποιου από την οικογένειά του.",
+        "en": "The narrator still plays on the guitar of someone in his family.",
+        "tr": "Anlatıcı hâlâ ailesinden birinin gitarıyla çalıyor.",
+        "answer": true
+      }
+    ],
+    "explain": {
+      "en": "1: «όταν ήμουν παιδί οι γονείς μου δεν είχαν χρήματα για μαθήματα»: he started last year at thirty-five (false). 2: «τα δάχτυλά μου πονούσαν και ήθελα να τα παρατήσω»: the reason was the pain, and the teacher encouraged him (false). 3: «Την περασμένη εβδομάδα έπαιξα σε ένα πάρτι φίλων» (true). 4: «προς το παρόν χρησιμοποιώ την κιθάρα της αδελφής μου»: his sister is family (true).",
+      "tr": "1: «όταν ήμουν παιδί οι γονείς μου δεν είχαν χρήματα για μαθήματα»: geçen yıl otuz beş yaşında başladı (yanlış). 2: «τα δάχτυλά μου πονούσαν και ήθελα να τα παρατήσω»: neden acıydı ve öğretmen onu cesaretlendirdi (yanlış). 3: «Την περασμένη εβδομάδα έπαιξα σε ένα πάρτι φίλων» (doğru). 4: «προς το παρόν χρησιμοποιώ την κιθάρα της αδελφής μου»: kız kardeşi ailedendir (doğru)."
+    }
+  },
+  {
+    "id": "b1f3-read-gap-cinema",
+    "type": "gap_bank",
+    "skill": "reading",
+    "exam_task": "b1keg.reading.gapbank",
+    "level": "B1",
+    "topics": [
+      "free_time",
+      "neighbourhood"
+    ],
+    "rubric": {
+      "el": "Συμπληρώστε τα κενά με τις λέξεις της λίστας. Τρεις λέξεις περισσεύουν.",
+      "en": "Fill the gaps with words from the list. Three words are not needed.",
+      "tr": "Boşlukları listedeki kelimelerle doldurun. Üç kelime fazladır."
+    },
+    "text": "Ο θερινός κινηματογράφος του χωριού μας είχε κλείσει πριν από δέκα χρόνια. Το περασμένο καλοκαίρι, όμως, μερικοί κάτοικοι αποφάσισαν {1} τον ξανανοίξουν. Δούλεψαν όλο τον χειμώνα και, {2} δεν είχαν πολλά χρήματα, βρήκαν βοήθεια από τον δήμο και από τα μαγαζιά της περιοχής. Έβαψαν τις καρέκλες, φύτεψαν λουλούδια γύρω από την αυλή και έφτιαξαν την παλιά οθόνη με τη βοήθεια ενός ηλικιωμένου κατοίκου, που δούλευε εκεί όταν ήταν νέος. Σήμερα ο κινηματογράφος {3} κάθε Παρασκευή και Σάββατο βράδυ και όλες οι ταινίες {4} με ελληνικούς υπότιτλους. Το πρόγραμμα αρχίζει στις εννιά και μισή, όταν σκοτεινιάζει, και η είσοδος κοστίζει μόνο πέντε ευρώ. Τα παιδιά κάτω των δώδεκα ετών μπαίνουν δωρεάν και το Σάββατο η πρώτη ταινία είναι πάντα για παιδιά. Οι θέσεις είναι λίγες και γεμίζουν πολύ γρήγορα, γι' αυτό σας συμβουλεύουμε να έρθετε νωρίς. Μετά την ταινία μπορείτε να φάτε κάτι στο μικρό κυλικείο, που έχει πολύ χαμηλές τιμές.",
+    "bank": [
+      "προβάλλουν",
+      "λειτουργεί",
+      "ότι",
+      "να",
+      "αν και",
+      "προβάλλονται",
+      "ώστε"
+    ],
+    "answer": {
+      "1": "να",
+      "2": "αν και",
+      "3": "λειτουργεί",
+      "4": "προβάλλονται"
+    },
+    "translation": {
+      "en": "Our village's summer cinema had closed ten years ago. Last summer, however, some residents decided to reopen it. They worked all winter and, although they did not have much money, they found help from the municipality and from the shops of the area. They painted the chairs, planted flowers around the yard and repaired the old screen with the help of an elderly resident who had worked there when he was young. Today the cinema operates every Friday and Saturday evening, and all films are shown with Greek subtitles. The programme starts at half past nine, when it gets dark, and admission costs only five euros. Children under twelve get in free, and on Saturday the first film is always for children. The seats are few and fill up very quickly, so we advise you to come early. After the film you can eat something at the small snack bar, which has very low prices.",
+      "tr": "Köyümüzün yazlık sineması on yıl önce kapanmıştı. Ama geçen yaz bazı sakinler onu yeniden açmaya karar verdi. Bütün kış çalıştılar ve çok paraları olmamasına rağmen belediyeden ve bölgenin dükkânlarından yardım buldular. Sandalyeleri boyadılar, avlunun çevresine çiçek diktiler ve gençken orada çalışmış yaşlı bir köylünün yardımıyla eski perdeyi onardılar. Bugün sinema her cuma ve cumartesi akşamı çalışıyor ve bütün filmler Yunanca altyazıyla gösteriliyor. Program hava karardığında dokuz buçukta başlıyor ve giriş yalnızca beş euro. On iki yaşından küçük çocuklar ücretsiz giriyor ve cumartesi ilk film her zaman çocuklar için. Yerler az ve çok çabuk doluyor, bu yüzden erken gelmenizi öneriyoruz. Filmden sonra çok düşük fiyatlı küçük büfede bir şeyler yiyebilirsiniz."
+    },
+    "explain": {
+      "en": "{1}: «αποφάσισαν» is followed by «να» + verb (not «ότι», which needs an indicative or «θα»: «ότι θα τον ξανανοίξουν»). {2}: «αν και δεν είχαν πολλά χρήματα» is the concession: they found help although money was short; «ώστε» is followed by «να», not by a plain indicative. {3}: the subject «ο κινηματογράφος» is singular, and «λειτουργεί» is the only singular verb in the list. {4}: «όλες οι ταινίες» are what is shown, so the passive «προβάλλονται»; the active «προβάλλουν» would make the films the ones who show something, and it has no object.",
+      "tr": "{1}: «αποφάσισαν» ardından «να» + fiil gelir («ότι» değil; «ότι» bildirme kipi ya da «θα» ister: «ότι θα τον ξανανοίξουν»). {2}: «αν και δεν είχαν πολλά χρήματα» karşıtlık bildirir: paraları az olmasına rağmen yardım buldular; «ώστε»'den sonra «να» gelir, düz bildirme kipi gelmez. {3}: özne «ο κινηματογράφος» tekil ve listedeki tek tekil fiil «λειτουργεί». {4}: gösterilen şey «όλες οι ταινίες», bu yüzden edilgen «προβάλλονται»; etken «προβάλλουν» filmleri bir şey gösteren yapardı ve nesnesi yok."
+    }
+  },
+  {
+    "id": "b1f3-read-compare-german",
+    "type": "table_fill",
+    "skill": "reading",
+    "exam_task": "b1keg.reading.compare",
+    "level": "B1",
+    "topics": [
+      "education",
+      "personal"
+    ],
+    "rubric": {
+      "el": "Διαβάστε τα δύο κείμενα και συμπληρώστε τον πίνακα.",
+      "en": "Read the two texts and complete the table.",
+      "tr": "İki metni okuyun ve tabloyu doldurun."
+    },
+    "stimulus": {
+      "text": "Ο Δημήτρης: Ξεκίνησα γερμανικά όταν ήμουν δώδεκα χρονών, επειδή οι γονείς μου ήθελαν να μιλάω μια δεύτερη γλώσσα εκτός από τα αγγλικά. Πήγαινα σε ένα φροντιστήριο κοντά στο σχολείο μου, δύο φορές την εβδομάδα, και η δασκάλα μας ήταν πολύ αυστηρή αλλά και πολύ καλή. Στα δεκαοκτώ έδωσα εξετάσεις και πήρα πιστοποιητικό, αν και δεν ήμουν σίγουρος ότι θα περάσω. Μετά τελείωσα το πανεπιστήμιο και πριν από τέσσερα χρόνια βρήκα δουλειά σε μια εταιρεία στο Μόναχο. Στο γραφείο όλοι μιλούν γρήγορα και, όταν δεν καταλαβαίνω, νιώθω αμήχανα. Εκεί κατάλαβα ότι όσα έμαθα στο φροντιστήριο δεν φτάνουν για να μιλάω με τους συναδέλφους μου. Γι' αυτό αγόρασα βιβλία και ζήτησα βοήθεια από μια γειτόνισσα. Σήμερα δεν έχω πια χρόνο για μαθήματα. Διαβάζω μία ώρα την εβδομάδα, συνήθως το Σάββατο το πρωί, ενώ κάποτε, όταν ήμουν μαθητής, διάβαζα τέσσερις ώρες. Αν είχα περισσότερο χρόνο, θα έγραφα και μικρά κείμενα, αλλά η δουλειά με κουράζει πολύ.\n\nΗ Κατερίνα: Εγώ ξεκίνησα γερμανικά πολύ αργά, όταν ήμουν είκοσι οκτώ χρονών. Μέχρι τότε δούλευα ως σερβιτόρα σε ένα εστιατόριο και δεν είχα μάθει ποτέ ξένη γλώσσα. Όταν όμως ο άντρας μου βρήκε δουλειά στη Βιέννη, αποφάσισα να μάθω κι εγώ. Δεν είχα χρήματα για φροντιστήριο, γι' αυτό μάθαινα μόνη μου με το διαδίκτυο: έβλεπα βίντεο, άκουγα ραδιόφωνο και έκανα ασκήσεις σε μια εφαρμογή στο κινητό. Τον πρώτο χρόνο διάβαζα κάθε μέρα μία ώρα, δηλαδή επτά ώρες την εβδομάδα, αλλά τώρα, που μιλάω αρκετά καλά, διαβάζω μόνο δύο ώρες την εβδομάδα. Οι πρώτοι μήνες ήταν πολύ δύσκολοι, γιατί δεν καταλάβαινα σχεδόν τίποτα όταν μιλούσαν γρήγορα στο σούπερ μάρκετ. Σιγά σιγά όμως έμαθα να ακούω και να απαντάω και τώρα νιώθω πιο σίγουρη όταν μιλάω με τους γείτονες και με τους συναδέλφους του άντρα μου. Μερικές φορές, όταν δεν καταλαβαίνω μια λέξη, ρωτάω τη γειτόνισσά μου, που είναι δασκάλα. Δεν έχω πάρει πιστοποιητικό, αλλά σκέφτομαι να δώσω εξετάσεις του χρόνου, γιατί θέλω να βρω καλύτερη δουλειά."
+    },
+    "columns": [
+      "Ο Δημήτρης",
+      "Η Κατερίνα"
+    ],
+    "rows": [
+      "Σε ποια ηλικία ξεκίνησε",
+      "Πώς ξεκίνησε να μαθαίνει",
+      "Πόσες ώρες την εβδομάδα διαβάζει σήμερα"
+    ],
+    "answer": [
+      [
+        [
+          "12",
+          "12 χρονών",
+          "12 ετών",
+          "δώδεκα",
+          "δώδεκα χρονών",
+          "δώδεκα ετών",
+          "στα 12",
+          "στα δώδεκα"
+        ],
+        [
+          "28",
+          "28 χρονών",
+          "28 ετών",
+          "είκοσι οκτώ",
+          "είκοσι οκτώ χρονών",
+          "είκοσι οκτώ ετών",
+          "είκοσι οχτώ",
+          "είκοσι οχτώ χρονών",
+          "στα 28",
+          "στα είκοσι οκτώ"
+        ]
+      ],
+      [
+        [
+          "φροντιστήριο",
+          "στο φροντιστήριο",
+          "σε φροντιστήριο",
+          "με φροντιστήριο",
+          "σε φροντιστήριο γερμανικών",
+          "στο φροντιστήριο κοντά στο σχολείο",
+          "πήγαινε σε φροντιστήριο",
+          "φροντιστήριο γερμανικών",
+          "με μαθήματα",
+          "σε μαθήματα",
+          "μαθήματα",
+          "με δασκάλα"
+        ],
+        [
+          "μόνη",
+          "μόνη της",
+          "με το διαδίκτυο",
+          "στο διαδίκτυο",
+          "από το διαδίκτυο",
+          "διαδίκτυο",
+          "μόνη της με το διαδίκτυο",
+          "μόνη της στο διαδίκτυο",
+          "online",
+          "με εφαρμογή",
+          "με βίντεο",
+          "ίντερνετ",
+          "με το ίντερνετ",
+          "στο ίντερνετ",
+          "από το ίντερνετ",
+          "μόνη της με το ίντερνετ",
+          "μόνη της από το διαδίκτυο",
+          "με μια εφαρμογή",
+          "με εφαρμογή στο κινητό",
+          "χωρίς φροντιστήριο",
+          "χωρίς δάσκαλο",
+          "μόνη της στο ίντερνετ"
+        ]
+      ],
+      [
+        [
+          "1",
+          "μία",
+          "μια",
+          "ένα",
+          "1 ώρα",
+          "μία ώρα",
+          "μια ώρα",
+          "1 ώρα την εβδομάδα",
+          "μία ώρα την εβδομάδα",
+          "μια ώρα την εβδομάδα"
+        ],
+        [
+          "2",
+          "δύο",
+          "2 ώρες",
+          "δύο ώρες",
+          "2 ώρες την εβδομάδα",
+          "δύο ώρες την εβδομάδα",
+          "δυο",
+          "δυο ώρες",
+          "δυο ώρες την εβδομάδα"
+        ]
+      ]
+    ],
+    "explain": {
+      "en": "Dimitris: «Ξεκίνησα γερμανικά όταν ήμουν δώδεκα χρονών» (eighteen is when he took the exam); «Πήγαινα σε ένα φροντιστήριο» (the books and the neighbour came later, in Munich); «Διαβάζω μία ώρα την εβδομάδα» (the four hours were when he was a pupil). Katerina: «όταν ήμουν είκοσι οκτώ χρονών»; «μάθαινα μόνη μου με το διαδίκτυο» (she had no money for a school; the neighbour only explains words); «διαβάζω μόνο δύο ώρες την εβδομάδα» (the seven hours were in the first year).",
+      "tr": "Dimitris: «Ξεκίνησα γερμανικά όταν ήμουν δώδεκα χρονών» (on sekiz, sınava girdiği yaş); «Πήγαινα σε ένα φροντιστήριο» (kitaplar ve komşu sonra, Münih'te geldi); «Διαβάζω μία ώρα την εβδομάδα» (dört saat öğrenciyken çalıştığı süreydi). Katerina: «όταν ήμουν είκοσι οκτώ χρονών»; «μάθαινα μόνη μου με το διαδίκτυο» (kursa parası yoktu; komşu yalnızca kelimeleri açıklıyor); «διαβάζω μόνο δύο ώρες την εβδομάδα» (yedi saat ilk yıldı)."
+    }
+  },
+  {
+    "id": "b1f3-listen-notes-camp",
+    "type": "table_fill",
+    "skill": "listening",
+    "exam_task": "b1keg.listening.notes",
+    "level": "B1",
+    "topics": [
+      "education",
+      "free_time"
+    ],
+    "rubric": {
+      "el": "Ακούστε το κείμενο δύο φορές και συμπληρώστε τις σημειώσεις. Γράψτε μία έως τρεις λέξεις ή έναν αριθμό.",
+      "en": "Listen to the talk twice and complete the notes. Write one to three words or a number.",
+      "tr": "Konuşmayı iki kez dinleyin ve notları tamamlayın. Bir ila üç kelime veya bir sayı yazın."
+    },
+    "stimulus": {
+      "tts": "Καλημέρα σας. Είμαι ο Νίκος Βασιλείου και θα σας μιλήσω για το καλοκαιρινό πρόγραμμα του δήμου για παιδιά και εφήβους. Φέτος το πρόγραμμα ξεκινά τη Δευτέρα δεκαπέντε Ιουλίου. Στην αρχή είχαμε σκεφτεί να ξεκινήσουμε στις οκτώ Ιουλίου, αλλά το γήπεδο δεν είναι ακόμη έτοιμο και έτσι αποφασίσαμε να περιμένουμε μία εβδομάδα. Το πρόγραμμα είναι για παιδιά από δώδεκα μέχρι δεκαέξι χρονών και γίνεται στο δημοτικό αθλητικό κέντρο, που βρίσκεται κοντά στην παραλία. Τα παιδιά θα χωριστούν σε ομάδες ανάλογα με την ηλικία τους και κάθε ομάδα θα έχει έναν δάσκαλο γυμναστικής και έναν βοηθό, ώστε να είναι όλα ασφαλή. Τα παιδιά θα έρχονται κάθε μέρα από τις εννιά το πρωί και θα φεύγουν στη μία το μεσημέρι. Για όσα παιδιά δεν ξέρουν κολύμπι, υπάρχουν ξεχωριστά μαθήματα με ειδικό δάσκαλο. Θα κάνουν κολύμπι και θα παίζουν μπάσκετ, αλλά, επειδή το πρόγραμμα δεν είναι μόνο αθλητικό, θα πηγαίνουν και σε ένα εργαστήριο θεάτρου. Η συμμετοχή για το πρώτο παιδί κάθε οικογένειας κοστίζει εκατόν είκοσι ευρώ για όλο το πρόγραμμα. Αν έχετε και δεύτερο παιδί, πληρώνετε γι' αυτό εκατό ευρώ. Στην τιμή περιλαμβάνεται ένα μικρό γεύμα, γι' αυτό δεν χρειάζεται να φέρετε φαγητό από το σπίτι. Τα παιδιά πρέπει να φέρουν μαγιό, πετσέτα και καπέλο, γιατί θα είναι πολλές ώρες έξω και ο ήλιος είναι δυνατός. Όσοι θέλουν να γραφτούν πρέπει να δηλώσουν συμμετοχή στο γραφείο του δήμου μέχρι τις είκοσι Ιουνίου. Μετά την ημερομηνία αυτή δεν θα δεχτούμε άλλες δηλώσεις, γιατί οι θέσεις είναι περιορισμένες. Αν χρειάζεστε περισσότερες πληροφορίες, μπορείτε να έρθετε στο γραφείο ή να στείλετε ένα μήνυμα στην ιστοσελίδα μας. Στο τέλος του προγράμματος θα οργανώσουμε μια μικρή γιορτή για τους γονείς, όπου τα παιδιά θα παρουσιάσουν ένα θεατρικό έργο. Θα χαρούμε πολύ να δούμε τα παιδιά σας το καλοκαίρι. Ευχαριστώ και καλή συνέχεια!",
+      "plays": 2
+    },
+    "columns": [
+      "Σημειώσεις"
+    ],
+    "rows": [
+      "Το πρόγραμμα ξεκινά τη Δευτέρα … Ιουλίου",
+      "Για παιδιά από … μέχρι δεκαέξι χρονών",
+      "Γίνεται στο δημοτικό …",
+      "Τα παιδιά φεύγουν στη … το μεσημέρι",
+      "Η συμμετοχή του πρώτου παιδιού κοστίζει (€)",
+      "Για το δεύτερο παιδί πληρώνετε (€)",
+      "Στην τιμή περιλαμβάνεται ένα μικρό …",
+      "Να φέρουν μαγιό, πετσέτα και …",
+      "Δήλωση συμμετοχής μέχρι τις … Ιουνίου"
+    ],
+    "answer": [
+      [
+        [
+          "15",
+          "15 Ιουλίου",
+          "15η",
+          "δεκαπέντε",
+          "δεκαπέντε Ιουλίου",
+          "Δευτέρα 15 Ιουλίου",
+          "Δευτέρα δεκαπέντε Ιουλίου",
+          "Δευτέρα 15",
+          "15/7",
+          "15η Ιουλίου"
+        ]
+      ],
+      [
+        [
+          "12",
+          "δώδεκα",
+          "12 χρονών",
+          "δώδεκα χρονών",
+          "12 ετών",
+          "δώδεκα ετών"
+        ]
+      ],
+      [
+        [
+          "αθλητικό κέντρο",
+          "δημοτικό αθλητικό κέντρο",
+          "το αθλητικό κέντρο",
+          "κέντρο αθλητισμού"
+        ]
+      ],
+      [
+        [
+          "1",
+          "1:00",
+          "13:00",
+          "1.00",
+          "13.00",
+          "μία",
+          "μια",
+          "στη μία",
+          "1 το μεσημέρι",
+          "μία το μεσημέρι",
+          "μια το μεσημέρι"
+        ]
+      ],
+      [
+        [
+          "120",
+          "120 €",
+          "120 ευρώ",
+          "120€",
+          "εκατόν είκοσι",
+          "εκατόν είκοσι €",
+          "εκατόν είκοσι ευρώ",
+          "εκατόν είκοσι€",
+          "εκατό είκοσι",
+          "εκατό είκοσι €",
+          "εκατό είκοσι ευρώ",
+          "εκατό είκοσι€"
+        ]
+      ],
+      [
+        [
+          "100",
+          "100 €",
+          "100 ευρώ",
+          "100€",
+          "εκατό",
+          "εκατό €",
+          "εκατό ευρώ",
+          "εκατό€"
+        ]
+      ],
+      [
+        [
+          "γεύμα",
+          "μεσημεριανό",
+          "φαγητό",
+          "μικρό γεύμα",
+          "μικρό φαγητό",
+          "ένα γεύμα",
+          "ένα μικρό γεύμα",
+          "ένα φαγητό"
+        ]
+      ],
+      [
+        [
+          "καπέλο",
+          "ένα καπέλο"
+        ]
+      ],
+      [
+        [
+          "20",
+          "20 Ιουνίου",
+          "20η",
+          "είκοσι",
+          "είκοσι Ιουνίου",
+          "20/6",
+          "20η Ιουνίου"
+        ]
+      ]
+    ],
+    "explain": {
+      "en": "Start: first «οκτώ Ιουλίου», but the ground is not ready, so «Δευτέρα δεκαπέντε Ιουλίου». Age: «από δώδεκα μέχρι δεκαέξι χρονών». Place: «στο δημοτικό αθλητικό κέντρο». Leaving: they come «από τις εννιά» and leave «στη μία το μεσημέρι». Price: «εκατόν είκοσι ευρώ» for the first child, «εκατό ευρώ» for the second. Included: «ένα μικρό γεύμα». Bring: «μαγιό, πετσέτα και καπέλο». Sign-up: «μέχρι τις είκοσι Ιουνίου».",
+      "tr": "Başlangıç: önce «οκτώ Ιουλίου», ama saha hazır değil, bu yüzden «Δευτέρα δεκαπέντε Ιουλίου». Yaş: «από δώδεκα μέχρι δεκαέξι χρονών». Yer: «στο δημοτικό αθλητικό κέντρο». Ayrılış: «από τις εννιά» gelirler ve «στη μία το μεσημέρι» ayrılırlar. Fiyat: ilk çocuk için «εκατόν είκοσι ευρώ», ikinci için «εκατό ευρώ». Dahil: «ένα μικρό γεύμα». Getirmeleri gereken: «μαγιό, πετσέτα και καπέλο». Kayıt: «μέχρι τις είκοσι Ιουνίου»."
+    }
+  },
+  {
+    "id": "b1f3-listen-compare-telework",
+    "type": "table_fill",
+    "skill": "listening",
+    "exam_task": "b1keg.listening.compare",
+    "level": "B1",
+    "topics": [
+      "work",
+      "opinion"
+    ],
+    "rubric": {
+      "el": "Ακούστε τη συζήτηση δύο φορές και συμπληρώστε τον πίνακα.",
+      "en": "Listen to the discussion twice and complete the table.",
+      "tr": "Tartışmayı iki kez dinleyin ve tabloyu doldurun."
+    },
+    "stimulus": {
+      "tts": "— Καλημέρα, παιδιά! Μαρία, χθες δεν σε είδα στο γραφείο. Δούλευες από το σπίτι; — Ναι, Χρήστο. Δουλεύω από το σπίτι δύο μέρες την εβδομάδα, τη Δευτέρα και την Παρασκευή, και τις υπόλοιπες τρεις μέρες έρχομαι στο γραφείο. Όταν μένω σπίτι, κερδίζω σαράντα πέντε λεπτά, γιατί δεν χρειάζεται να πάρω το τρένο. Μου αρέσει, αλλά έχω ένα πρόβλημα: νιώθω μόνη. Αν δεν δω κανέναν όλη μέρα, δεν έχω καμία διάθεση να δουλέψω. — Εγώ, Μαρία, δουλεύω από το σπίτι τέσσερις μέρες και πηγαίνω στο γραφείο μόνο την Τετάρτη. Κερδίζω περισσότερο χρόνο από σένα, μία ώρα κάθε μέρα, επειδή μένω μακριά. Αλλά το δικό μου πρόβλημα είναι ο θόρυβος. Μένω σε μια πολυκατοικία δίπλα σε έναν μεγάλο δρόμο και, όταν κάνουν έργα, δεν μπορώ να συγκεντρωθώ. Εσύ, Ντίνα, πώς τα πας; — Εγώ, παιδιά, δουλεύω από το σπίτι πέντε μέρες την εβδομάδα, από τότε που η εταιρεία μάς το επέτρεψε. Πηγαίνω στο γραφείο μόνο μία φορά τον μήνα, για τη μεγάλη συνάντηση. Το γραφείο είναι κοντά στο σπίτι μου, γι' αυτό κερδίζω μόνο είκοσι λεπτά τη μέρα. Το δικό μου πρόβλημα είναι το ίντερνετ: πέφτει συχνά και χάνω ώρες. — Ντίνα, δεν μου είχες πει ότι έχεις πρόβλημα με το ίντερνετ. Μήπως η εταιρεία μπορεί να πληρώσει για καλύτερη σύνδεση; — Ρώτησα, Χρήστο, και μου είπαν ότι θα το εξετάσουν. Αν δεν το λύσουν, θα αναγκαστώ να έρχομαι στο γραφείο πιο συχνά. — Εγώ, αν είχα πιο ήσυχη γειτονιά, θα δούλευα από το σπίτι όλη την εβδομάδα, όπως εσύ. — Κι εγώ, αν είχα παρέα στο σπίτι, θα δούλευα πιο ευχάριστα. Τώρα δεν μιλάω με κανέναν μέχρι το βράδυ. — Μαρία, γιατί δεν βρίσκεσαι με φίλους το απόγευμα; Αν και δουλεύεις μόνη το πρωί, το απόγευμα μπορείς να βγαίνεις. — Καλή ιδέα, Ντίνα. Θα δοκιμάσω. Εσύ, Χρήστο, γιατί δεν ζητάς από την εταιρεία να πληρώνει ένα ήσυχο μέρος για δουλειά, όπως ένα κοινόχρηστο γραφείο; — Θα το σκεφτώ. Μου είπαν ότι άλλες εταιρείες το κάνουν ήδη. Πάντως, ό,τι κι αν γίνει, δεν θα ήθελα να γυρίσω στο γραφείο πέντε μέρες την εβδομάδα. — Ούτε εγώ. — Τότε ας προτείνουμε στον διευθυντή μια δοκιμή: έναν μήνα όλοι στο γραφείο και έναν μήνα όλοι στο σπίτι, και μετά να αποφασίσουμε. — Καλή ιδέα. Να τα ξαναπούμε σύντομα.",
+      "plays": 2
+    },
+    "columns": [
+      "Η Μαρία",
+      "Ο Χρήστος",
+      "Η Ντίνα"
+    ],
+    "rows": [
+      "Πόσες μέρες την εβδομάδα δουλεύει από το σπίτι",
+      "Πόσα λεπτά κερδίζει τη μέρα που μένει σπίτι",
+      "Ποιο είναι το πρόβλημά της ή του"
+    ],
+    "answer": [
+      [
+        [
+          "2",
+          "2 μέρες",
+          "2 ημέρες",
+          "δύο",
+          "δύο μέρες",
+          "δύο ημέρες",
+          "δυο",
+          "δυο μέρες"
+        ],
+        [
+          "4",
+          "4 μέρες",
+          "4 ημέρες",
+          "τέσσερις",
+          "τέσσερις μέρες",
+          "τέσσερις ημέρες"
+        ],
+        [
+          "5",
+          "5 μέρες",
+          "5 ημέρες",
+          "πέντε",
+          "πέντε μέρες",
+          "πέντε ημέρες"
+        ]
+      ],
+      [
+        [
+          "45",
+          "45 λεπτά",
+          "σαράντα πέντε",
+          "σαράντα πέντε λεπτά"
+        ],
+        [
+          "60",
+          "60 λεπτά",
+          "εξήντα",
+          "εξήντα λεπτά",
+          "μία ώρα",
+          "μια ώρα",
+          "1 ώρα",
+          "μία ώρα τη μέρα",
+          "1 ώρα τη μέρα"
+        ],
+        [
+          "20",
+          "20 λεπτά",
+          "είκοσι",
+          "είκοσι λεπτά"
+        ]
+      ],
+      [
+        [
+          "μοναξιά",
+          "η μοναξιά",
+          "μόνη",
+          "νιώθει μόνη",
+          "νιώθω μόνη",
+          "νιώθει μοναξιά",
+          "νιώθει μόνη της",
+          "είναι μόνη",
+          "είναι μόνη της",
+          "μόνη της",
+          "δεν βλέπει κανέναν",
+          "δεν βλέπει κανένα"
+        ],
+        [
+          "θόρυβος",
+          "ο θόρυβος",
+          "θορυβώδης γειτονιά",
+          "ο θόρυβος στη γειτονιά",
+          "τα έργα",
+          "έργα",
+          "θόρυβος από τα έργα",
+          "ο θόρυβος από τα έργα",
+          "θόρυβος από τον δρόμο",
+          "ο θόρυβος του δρόμου",
+          "θόρυβος δρόμου"
+        ],
+        [
+          "ίντερνετ",
+          "το ίντερνετ",
+          "internet",
+          "το internet",
+          "η σύνδεση",
+          "σύνδεση",
+          "πέφτει το ίντερνετ",
+          "το ίντερνετ πέφτει",
+          "διαδίκτυο",
+          "το διαδίκτυο",
+          "κακή σύνδεση",
+          "η σύνδεση στο ίντερνετ",
+          "σύνδεση στο ίντερνετ"
+        ]
+      ]
+    ],
+    "explain": {
+      "en": "Maria: «δύο μέρες την εβδομάδα» (the three are her days at the office), «σαράντα πέντε λεπτά», «νιώθω μόνη». Christos: «τέσσερις μέρες» (the Wednesday is his office day), «μία ώρα κάθε μέρα», «το δικό μου πρόβλημα είναι ο θόρυβος». Dina: «πέντε μέρες την εβδομάδα» (once a month is the meeting), «είκοσι λεπτά τη μέρα», «το ίντερνετ». What the others would do «αν είχα …» (a quieter neighbourhood, company at home) is only imagined.",
+      "tr": "Maria: «δύο μέρες την εβδομάδα» (üç gün ofiste), «σαράντα πέντε λεπτά», «νιώθω μόνη». Christos: «τέσσερις μέρες» (çarşamba ofis günü), «μία ώρα κάθε μέρα», «το δικό μου πρόβλημα είναι ο θόρυβος». Dina: «πέντε μέρες την εβδομάδα» (ayda bir toplantı), «είκοσι λεπτά τη μέρα», «το ίντερνετ». «Αν είχα …» ile söylenenler (daha sessiz bir mahalle, evde arkadaş) yalnızca hayaldir."
+    }
+  },
+  {
+    "id": "b1f3-write-friendly",
+    "type": "write",
+    "skill": "writing",
+    "exam_task": "b1keg.writing.friendly",
+    "level": "B1",
+    "topics": [
+      "friends",
+      "housing"
+    ],
+    "rubric": {
+      "el": "Γράψτε ένα κείμενο περίπου 150 λέξεων.",
+      "en": "Write a text of about 150 words.",
+      "tr": "Yaklaşık 150 kelimelik bir metin yazın."
+    },
+    "prompt": {
+      "el": "Ο φίλος σας ο Στέλιος θα μετακομίσει σύντομα στην πόλη σας, επειδή βρήκε δουλειά εκεί, και σας ζήτησε συμβουλές. Γράψτε του ένα e-mail. Πείτε του ποια γειτονιά προτείνετε και γιατί, πώς θα πηγαίνει στη δουλειά του και τι θα κάνετε μαζί το πρώτο Σαββατοκύριακο. Μην υπογράψετε με το όνομά σας.",
+      "en": "Your friend Stelios will soon move to your city because he found a job there, and he asked you for advice. Write him an e-mail. Tell him which neighbourhood you suggest and why, how he will get to work, and what you will do together the first weekend. Do not sign with your name.",
+      "tr": "Arkadaşınız Stelios orada iş bulduğu için yakında şehrinize taşınacak ve sizden tavsiye istedi. Ona bir e-posta yazın. Hangi mahalleyi önerdiğinizi ve nedenini, işine nasıl gideceğini ve ilk hafta sonu birlikte ne yapacağınızı söyleyin. Adınızla imzalamayın."
+    },
+    "words": [
+      130,
+      170
+    ],
+    "must_include": [
+      {
+        "en": "which neighbourhood you suggest, and why",
+        "tr": "hangi mahalleyi önerdiğiniz ve nedeni"
+      },
+      {
+        "en": "how he will get to work",
+        "tr": "işine nasıl gideceği"
+      },
+      {
+        "en": "what you will do together the first weekend",
+        "tr": "ilk hafta sonu birlikte ne yapacağınız"
+      }
+    ],
+    "explain": {
+      "en": "A good text opens and closes in a friendly way («Αγαπητέ …», «Με αγάπη»), covers all three points (neighbourhood with a reason: «επειδή …»; the way to work; the plan for the weekend, perhaps with «Αν βρέξει, θα …»), links its sentences (επειδή, αν και, γι' αυτό) and keeps to about 150 words.",
+      "tr": "İyi bir metin samimi başlar ve biter («Αγαπητέ …», «Με αγάπη»), üç noktayı da içerir (nedenli mahalle: «επειδή …»; işe gidiş yolu; hafta sonu planı, belki «Αν βρέξει, θα …» ile), cümleleri bağlar (επειδή, αν και, γι' αυτό) ve yaklaşık 150 kelimede kalır."
+    },
+    "source": {
+      "model_answer": "Αγαπητέ Στέλιο, χάρηκα πολύ όταν έμαθα ότι θα έρθεις στην πόλη μου! Σου προτείνω να νοικιάσεις σπίτι στη γειτονιά μου, επειδή είναι ήσυχη, έχει πολλά μαγαζιά και ένα μεγάλο πάρκο. Αν και τα σπίτια εκεί δεν είναι φθηνά, θα βρεις κάτι καλό αν ψάξεις έγκαιρα. Για τη δουλειά σου θα είναι εύκολο: μπορείς να παίρνεις το μετρό, που περνάει κάθε πέντε λεπτά, και η διαδρομή κρατάει είκοσι λεπτά. Το πρώτο Σαββατοκύριακο θα σε πάω βόλτα στο κέντρο και μετά θα φάμε σε μια ταβέρνα που μου αρέσει πολύ. Αν βρέξει, θα πάμε σινεμά. Αν χρειαστείς βοήθεια με τη μετακόμιση, μπορώ να έρθω με το αυτοκίνητό μου και να μεταφέρουμε τα πράγματά σου. Πες μου πότε φτάνεις και θα έρθω να σε βρω στον σταθμό. Μπορείς να μείνεις στο σπίτι μου μέχρι να βρεις δικό σου. Θα σε πάρω και τηλέφωνο αυτή την εβδομάδα. Ανυπομονώ να σε δω! Με αγάπη, ο φίλος σου"
+    }
+  },
+  {
+    "id": "b1f3-speak-warmup",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "b1keg.speaking.warmup",
+    "level": "B1",
+    "topics": [
+      "personal"
+    ],
+    "rubric": {
+      "el": "Απαντήστε στις ερωτήσεις.",
+      "en": "Answer the questions.",
+      "tr": "Soruları cevaplayın."
+    },
+    "ask": {
+      "en": "Four questions about you: your family or friends, the music or films you like, your job or studies and why, and your plans for next year.",
+      "tr": "Sizinle ilgili dört soru: aileniz ya da arkadaşlarınız, sevdiğiniz müzik ya da filmler, işiniz ya da eğitiminiz ve nedeni, ve gelecek yıl için planlarınız."
+    },
+    "prompt": {
+      "el": "Πείτε μου για την οικογένειά σας ή για τους φίλους σας. Τι μουσική ή τι ταινίες σας αρέσουν; Τι δουλειά κάνετε ή τι σπουδάζετε και γιατί; Τι σχέδια έχετε για του χρόνου;",
+      "en": "Tell me about your family or your friends. What music or films do you like? What is your job or what do you study, and why? What plans do you have for next year?",
+      "tr": "Bana ailenizden ya da arkadaşlarınızdan söz edin. Hangi müziği ya da filmleri seversiniz? Ne iş yapıyorsunuz ya da ne okuyorsunuz ve neden? Gelecek yıl için ne planlarınız var?"
+    },
+    "seconds": 90,
+    "model": {
+      "el": "Έχω μια μικρή οικογένεια: τη γυναίκα μου και έναν γιο δέκα χρονών. Μου αρέσει η ροκ μουσική, ενώ στις ταινίες προτιμώ τις κωμωδίες, επειδή μετά τη δουλειά θέλω να γελάω. Δουλεύω ως λογιστής σε μια εταιρεία, γιατί μου αρέσουν τα νούμερα και η τάξη. Του χρόνου σκέφτομαι να μετακομίσω σε ένα μεγαλύτερο σπίτι και, αν βρω χρόνο, θα πάω ένα ταξίδι στην Ελλάδα.",
+      "en": "I have a small family: my wife and a ten-year-old son. I like rock music, and in films I prefer comedies, because after work I want to laugh. I work as an accountant at a company, because I like numbers and order. Next year I am thinking of moving to a bigger house and, if I find time, I will take a trip to Greece.",
+      "tr": "Küçük bir ailem var: eşim ve on yaşında bir oğlum. Rock müziği severim, filmlerde komedileri tercih ederim, çünkü işten sonra gülmek isterim. Bir şirkette muhasebeci olarak çalışıyorum, çünkü sayıları ve düzeni severim. Gelecek yıl daha büyük bir eve taşınmayı düşünüyorum ve zaman bulursam Yunanistan'a bir gezi yapacağım."
+    },
+    "useful": [
+      "Έχω …",
+      "Μου αρέσει …, επειδή …",
+      "Δουλεύω ως … γιατί …",
+      "Του χρόνου θα …"
+    ],
+    "explain": {
+      "en": "Answer all four questions in full sentences, and add one reason or detail to each («επειδή …», «γιατί …»).",
+      "tr": "Dört soruyu da tam cümlelerle cevaplayın ve her birine bir neden ya da ayrıntı ekleyin («επειδή …», «γιατί …»)."
+    }
+  },
+  {
+    "id": "b1f3-speak-photo",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "b1keg.speaking.monologue",
+    "level": "B1",
+    "topics": [
+      "feelings",
+      "food"
+    ],
+    "rubric": {
+      "el": "Κοιτάξτε τη φωτογραφία και μιλήστε για αυτήν.",
+      "en": "Look at the photo and speak about it.",
+      "tr": "Fotoğrafa bakın ve onun hakkında konuşun."
+    },
+    "ask": {
+      "en": "A taverna. A woman and a man sit at a table with a blue-and-white cloth, and a waiter puts down a plate of meatballs and chips. On the table there are also small dishes of olives, cheese and dips; a book sticks out of the woman's bag on the floor by her chair. Describe what you see, say how you think the people feel and why, and say whether you would like to be there.",
+      "tr": "Bir taverna. Bir kadın ve bir erkek mavi beyaz örtülü bir masada oturuyor, bir garson köfte ve patates kızartması dolu bir tabak koyuyor. Masada ayrıca zeytin, peynir ve soslu küçük tabaklar var; kadının sandalyesinin yanında, yerdeki çantasından bir kitap çıkıyor. Ne gördüğünüzü anlatın, insanların nasıl hissettiğini ve nedenini söyleyin, orada olmak isteyip istemeyeceğinizi söyleyin."
+    },
+    "stimulus": {
+      "pictures": [
+        "b1f3-scene-ch07-taverna.webp"
+      ]
+    },
+    "prompt": {
+      "el": "Τι βλέπετε στη φωτογραφία; Πώς νομίζετε ότι νιώθουν οι άνθρωποι και γιατί; Θα θέλατε να είστε εκεί; Δώστε λόγους.",
+      "en": "What do you see in the photo? How do you think the people feel, and why? Would you like to be there? Give reasons.",
+      "tr": "Fotoğrafta ne görüyorsunuz? İnsanların nasıl hissettiğini düşünüyorsunuz ve neden? Orada olmak ister miydiniz? Gerekçeler verin."
+    },
+    "seconds": 120,
+    "model": {
+      "el": "Στη φωτογραφία βλέπω τρεις ανθρώπους σε μια ταβέρνα. Μια γυναίκα και ένας άντρας κάθονται σε ένα τραπέζι με καρό τραπεζομάντιλο και ένας σερβιτόρος φέρνει ένα πιάτο με κεφτέδες και πατάτες. Πάνω στο τραπέζι υπάρχουν και μικρά πιάτα με ελιές, τυρί και σάλτσες. Νομίζω ότι και οι τρεις νιώθουν χαρούμενοι και χαλαροί, επειδή χαμογελούν και το φαγητό φαίνεται νόστιμο. Ίσως η γυναίκα ήρθε κατευθείαν από τη δουλειά ή από το μάθημα, γιατί έχει ένα βιβλίο στην τσάντα της. Εγώ θα ήθελα να είμαι εκεί, επειδή μου αρέσει να τρώω με φίλους και να μιλάμε χωρίς βιασύνη.",
+      "en": "In the photo I see three people in a taverna. A woman and a man sit at a table with a checked tablecloth and a waiter brings a plate of meatballs and chips. On the table there are also small dishes with olives, cheese and dips. I think all three feel happy and relaxed, because they smile and the food looks tasty. Maybe the woman came straight from work or from a class, because she has a book in her bag. I would like to be there, because I like eating with friends and talking without hurry.",
+      "tr": "Fotoğrafta bir tavernada üç kişi görüyorum. Bir kadın ve bir erkek ekose örtülü bir masada oturuyor ve bir garson köfte ve patates kızartması dolu bir tabak getiriyor. Masada ayrıca zeytin, peynir ve soslu küçük tabaklar var. Bence üçü de mutlu ve rahat, çünkü gülümsüyorlar ve yemek lezzetli görünüyor. Belki kadın doğrudan işten ya da dersten geldi, çünkü çantasında bir kitap var. Orada olmak isterdim, çünkü arkadaşlarla yemek yemeyi ve acele etmeden konuşmayı severim."
+    },
+    "useful": [
+      "Στη φωτογραφία βλέπω …",
+      "Νομίζω ότι είναι …, επειδή …",
+      "Ίσως … γιατί …",
+      "Θα ήθελα να … επειδή …"
+    ],
+    "explain": {
+      "en": "Describe the picture, say a feeling with its reason («Νομίζω ότι νιώθουν χαρούμενοι, επειδή …»), then give your own opinion with a reason («Θα ήθελα να είμαι εκεί, επειδή …»).",
+      "tr": "Resmi anlatın, bir duyguyu nedeniyle söyleyin («Νομίζω ότι νιώθουν χαρούμενοι, επειδή …»), sonra kendi fikrinizi nedeniyle verin («Θα ήθελα να είμαι εκεί, επειδή …»)."
+    },
+    "source": {
+      "doc": "scenes",
+      "pictures": "scene of the open book (chapter 7, the taverna), made by an image model via Codex and reviewed 2026-11-22 (docs/brand/CHARACTERS.md); copied from the open book"
+    }
+  },
+  {
+    "id": "b1f3-speak-roleplay",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "b1keg.speaking.roleplay",
+    "level": "B1",
+    "topics": [
+      "education",
+      "opinion"
+    ],
+    "rubric": {
+      "el": "Παιχνίδι ρόλων. Συζητήστε με τον φίλο σας.",
+      "en": "Role-play. Discuss with your friend.",
+      "tr": "Canlandırma. Arkadaşınızla tartışın."
+    },
+    "ask": {
+      "en": "A friend works all day and goes to foreign-language classes in the evening. He is tired and says he wants to stop. You disagree. Give your reasons and suggest a solution. Imagine his answers and respond to them.",
+      "tr": "Bir arkadaşınız bütün gün çalışıyor ve akşamları yabancı dil kursuna gidiyor. Yorgun ve bırakmak istediğini söylüyor. Siz katılmıyorsunuz. Gerekçelerinizi söyleyin ve bir çözüm önerin. Onun cevaplarını hayal edin ve onlara yanıt verin."
+    },
+    "prompt": {
+      "el": "Παιχνίδι ρόλων. Ένας φίλος σας δουλεύει όλη μέρα και τα βράδια πηγαίνει σε μαθήματα ξένης γλώσσας. Είναι κουρασμένος και λέει ότι θέλει να σταματήσει. Εσείς δεν συμφωνείτε. Πείτε τους λόγους σας και προτείνετε μια λύση. Φανταστείτε τις απαντήσεις του και απαντήστε σε αυτές.",
+      "en": "Role-play. A friend of yours works all day and in the evenings goes to foreign-language classes. He is tired and says he wants to stop. You do not agree. Give your reasons and propose a solution. Imagine his answers and respond to them.",
+      "tr": "Canlandırma. Bir arkadaşınız bütün gün çalışıyor ve akşamları yabancı dil kursuna gidiyor. Yorgun ve bırakmak istediğini söylüyor. Siz katılmıyorsunuz. Gerekçelerinizi söyleyin ve bir çözüm önerin. Onun cevaplarını hayal edin ve onlara yanıt verin."
+    },
+    "seconds": 120,
+    "model": {
+      "el": "Καταλαβαίνω ότι είσαι κουρασμένος, Νίκο, αλλά δεν νομίζω ότι πρέπει να σταματήσεις τώρα. Έχεις ήδη πληρώσει τα μαθήματα και, αν τα παρατήσεις, θα χάσεις τα χρήματα και όλη τη δουλειά του χειμώνα. Επίσης, η γλώσσα θα σε βοηθήσει στη δουλειά σου και θα βρεις πιο εύκολα καλύτερη θέση. Μπορούμε όμως να βρούμε μια λύση: αν πηγαίνεις μόνο μία φορά την εβδομάδα, θα είσαι λιγότερο κουρασμένος. Αν θέλεις, θα διαβάζουμε μαζί το Σάββατο και έτσι δεν θα χρειάζεται να μένεις μέχρι αργά.",
+      "en": "I understand that you are tired, Nikos, but I do not think you should stop now. You have already paid for the classes and, if you give up, you will lose the money and all the winter's work. Also, the language will help you in your job and you will find a better position more easily. But we can find a solution: if you go only once a week, you will be less tired. If you want, we will study together on Saturday and so you will not need to stay until late.",
+      "tr": "Yorgun olduğunu anlıyorum Nikos, ama şimdi bırakman gerektiğini düşünmüyorum. Dersler için zaten para ödedin ve bırakırsan hem parayı hem bütün kışın emeğini kaybedersin. Ayrıca dil işinde sana yardım edecek ve daha iyi bir pozisyonu daha kolay bulursun. Ama bir çözüm bulabiliriz: haftada yalnızca bir kez gidersen daha az yorulursun. İstersen cumartesi birlikte çalışırız, böylece geç saate kadar kalmana gerek kalmaz."
+    },
+    "useful": [
+      "Καταλαβαίνω ότι …, αλλά …",
+      "Δεν νομίζω ότι πρέπει …, επειδή …",
+      "Μπορούμε να βρούμε μια λύση: …",
+      "Αν θέλεις, θα …"
+    ],
+    "explain": {
+      "en": "Agree in part, then disagree with a reason («Καταλαβαίνω ότι …, αλλά …»), give a second reason, propose a solution with «αν» + «θα», and answer the friend's objections.",
+      "tr": "Kısmen katılın, sonra nedenle karşı çıkın («Καταλαβαίνω ότι …, αλλά …»), ikinci bir neden verin, «αν» + «θα» ile bir çözüm önerin ve arkadaşın itirazlarına cevap verin."
+    }
+  }
+]
