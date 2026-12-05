@@ -125,7 +125,7 @@ def pack_checks(pack: Pack) -> tuple[list[str], list[str]]:
     problems: list[str] = []
     notes: list[str] = []
     name = pack.path.name
-    bps = exams.load_blueprints()
+    bps = exams.load_blueprints(levels=True)
     in_mocks: set[str] = set()
     folder = pack.path / "mocks"
     files = sorted(folder.glob("*.json")) if folder.is_dir() else []
@@ -151,7 +151,6 @@ def pack_checks(pack: Pack) -> tuple[list[str], list[str]]:
                 continue
             problems += [f"{rel}: {p}" for p in mock.split_problems(s, unit)]
             split.update(s.points or {})
-            tasks = {t.id for t in unit.tasks}
             for key in s.items:
                 in_mocks.add(key)
                 pack_id, _, item_id = key.partition("/")
@@ -159,13 +158,14 @@ def pack_checks(pack: Pack) -> tuple[list[str], list[str]]:
                 if item is None:
                     problems.append(f"{rel}: '{key}' is not an item of this pack")
                     continue
-                if item.exam_task not in tasks:
+                spec = bp.task_for_tag(item.exam_task, unit)
+                if spec is None:
                     problems.append(f"{rel}: '{key}' is tagged {item.exam_task}, not a task of {s.unit}")
                     continue
                 if item.status != "ok":
                     notes.append(f"{rel}: '{key}' is {item.status}; the mock runs without it")
                     continue
-                counts[item.exam_task] += mock.parts_of(item)
+                counts[spec.id] += mock.parts_of(item)
         for u in bp.units:
             for t in u.tasks:
                 if counts.get(t.id, 0) != t.questions:

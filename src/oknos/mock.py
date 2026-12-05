@@ -79,8 +79,9 @@ def parts_of(item) -> int:
 # ---------- definitions ----------
 
 def definitions(catalog: Catalog) -> list[dict]:
-    """The coach's mocks, with what is wrong with each (a broken mock is shown, not hidden)."""
-    bps = exams.load_blueprints()
+    """The coach's mocks, with what is wrong with each (a broken mock is shown, not hidden). A mock may
+    run an exam or a level test of the book (exams/level-*.json)."""
+    bps = exams.load_blueprints(levels=True)
     out = []
     for m in coachfiles.mocks():
         bp = bps.get(m.blueprint)
@@ -96,8 +97,8 @@ def definitions(catalog: Catalog) -> list[dict]:
             if missing:
                 problems.append(f"{s.unit}: {len(missing)} item(s) not found ({', '.join(missing[:3])})")
             if unit:
-                tasks = {t.id for t in unit.tasks}
-                wrong = [k for k in s.items if k in catalog.items and catalog.items[k][1].exam_task not in tasks]
+                wrong = [k for k in s.items if k in catalog.items
+                         and bp.task_for_tag(catalog.items[k][1].exam_task, unit) is None]
                 if wrong:
                     problems.append(f"{s.unit}: {len(wrong)} item(s) are not tagged with a {s.unit} task of "
                                     f"{bp.id} ({', '.join(wrong[:3])})")
@@ -221,7 +222,7 @@ def start_section(conn: sqlite3.Connection, catalog: Catalog, run_id: int, unit_
     if open_one:
         raise MockError(f"finish the {open_one['unit']} section first")
     m = _definition(run["mock_id"])
-    bp = exams.load_blueprints()[m.blueprint]
+    bp = exams.find(m.blueprint)
     unit = bp.unit(unit_id)
     sec = next((s for s in m.sections if s.unit == unit_id), None)
     if unit is None or sec is None:
@@ -333,7 +334,7 @@ def close_section(conn: sqlite3.Connection, catalog: Catalog, section_id: int, b
     if by not in ("learner", "time", "time_away"):
         raise MockError("closed_by must be learner, time or time_away")
     run = _run(conn, sec["run_id"])
-    bp = exams.load_blueprints()[run["blueprint"]]
+    bp = exams.find(run["blueprint"])
     unit = bp.unit(sec["unit"])
     cards = json.loads(conn.execute("SELECT plan_json FROM sessions WHERE id=?", (sec["session_id"],)).fetchone()[0])
     answers = json.loads(sec["answers_json"])
@@ -348,7 +349,9 @@ def close_section(conn: sqlite3.Connection, catalog: Catalog, section_id: int, b
             if entry is None:
                 continue
             item = entry[1]
-            task = item.exam_task if item.exam_task in {t.id for t in unit.tasks} else None
+            # a level test's task takes the real exam's tag of the same format (TaskSpec.accepts)
+            spec = bp.task_for_tag(item.exam_task, unit)
+            task = spec.id if spec else None
             saved = answers.get(key)
             if isinstance(item, OPEN_TASKS):
                 if saved:
@@ -427,8 +430,8 @@ def _coach_points(conn: sqlite3.Connection, bp: exams.Blueprint, unit: exams.Uni
             waiting += 1
             continue
         task_id = fb.score.task
-        spec = bp.task(task_id) if task_id else None
-        points = spec[1].points if spec else unit.points / max(1, len(unit.tasks))
+        spec = bp.task_for_tag(task_id, unit) if task_id else None  # a level task takes the real exam's tag
+        points = spec.points if spec else unit.points / max(1, len(unit.tasks))
         share = max(0.0, min(1.0, fb.score.points / fb.score.out_of))
         tasks[task_id or f"submission-{sid}"] = {"points": round(points * share, 2), "out_of": points,
                                                   "unverified": fb.score.unverified}
@@ -478,7 +481,7 @@ def section_view(conn: sqlite3.Connection, section_id: int) -> dict:
 def run_view(conn: sqlite3.Connection, catalog: Catalog, run_id: int) -> dict:
     expire(conn, catalog)
     run = _run(conn, run_id)
-    bp = exams.load_blueprints().get(run["blueprint"])
+    bp = exams.find(run["blueprint"])
     m = next((m for m in coachfiles.mocks() if m.id == run["mock_id"]), None)
     rows = {r["unit"]: r for r in conn.execute("SELECT * FROM mock_sections WHERE run_id=?", (run_id,))}
     sections = []
@@ -548,7 +551,7 @@ def runs(conn: sqlite3.Connection, catalog: Catalog, limit: int = 20) -> list[di
 
 def latest_unit_results(conn: sqlite3.Connection, blueprint: str) -> dict[str, dict]:
     """The most recent closed mock section per unit of this exam, for the readiness view."""
-    bp = exams.load_blueprints().get(blueprint)
+    bp = exams.find(blueprint)
     out: dict[str, dict] = {}
     for r in conn.execute(
         "SELECT s.unit, s.closed_at, s.closed_by, s.result_json FROM mock_sections s JOIN mock_runs m ON m.id = s.run_id "

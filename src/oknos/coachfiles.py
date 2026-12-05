@@ -605,7 +605,7 @@ def _mock_problems(data: Any) -> list[str]:
 
     if not isinstance(data, dict):
         return []
-    bps = exams.load_blueprints()
+    bps = exams.load_blueprints(levels=True)
     bp = bps.get(data.get("blueprint"))
     if bp is None:
         return [f"blueprint {data.get('blueprint')!r} is not one of {sorted(bps)}"]
@@ -621,12 +621,11 @@ def _mock_problems(data: Any) -> list[str]:
             out.append(f"unit {s.get('unit')!r} is not a unit of {bp.id} ({[u.id for u in bp.units]})")
             continue
         catalog = catalog or packs.load_all()
-        tasks = {t.id for t in unit.tasks}
         for key in s.get("items") or []:
             entry = catalog.items.get(key)
             if entry is None:
                 out.append(f"{unit.id}: item {key} was not found (check the pack and id)")
-            elif entry[1].exam_task not in tasks:
+            elif bp.task_for_tag(entry[1].exam_task, unit) is None:
                 out.append(f"{unit.id}: item {key} has exam_task {entry[1].exam_task!r}, not a {unit.id} task of {bp.id}")
     return out
 
