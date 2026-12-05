@@ -3103,7 +3103,7 @@ async function renderExam() {
   const target = data.exams.find(e => e.id === step?.exam) || data.exams.find(e => e.id === homeExam);
   const sub = [target ? tr(target.title) : null,
     pos ? t("ex2_at", { name: tr(pos.title) }) : null].filter(Boolean).join(" · ");
-  app.replaceChildren(...appBar("exam"),
+  app.replaceChildren(...[...appBar("exam"),
     h("section", { class: "ex-head" },
       h("div", {}, h("p", { class: "eyebrow" }, t("nav_exam")), h("h1", {}, t("ex2_title")), h("p", { class: "muted" }, sub)),
       exSwitch),
@@ -3115,7 +3115,7 @@ async function renderExam() {
       h("button", { class: "secondary small-btn", type: "button", onclick: () => window.oknos.openAction?.("plan", null) }, icon("coach"), t("ex_coach_plan")),
       h("button", { class: "secondary small-btn", type: "button", onclick: () => window.oknos.openAction?.("mock", null) }, icon("coach"), t("ex_coach_mock"))),
     h("p", { class: "progress-link" }, navLink("progress", [t("home_progress_link"), icon("arrow")], null, "tile-link")),
-    h("p", { class: "muted small" }, t("exam_legal")));
+    h("p", { class: "muted small" }, t("exam_legal"))].filter(Boolean));  // in the demo the coach row is null
 }
 
 // ---------- progress: the learner's record as a dashboard (?progress, GET /api/progress, 2026-12-02) ----------
@@ -3435,7 +3435,7 @@ async function renderMockRun(runId) {
         { points: num(run.total), out_of: num(run.total_out_of) })
     : t(run.would_pass ? "mock_total_pass" : "mock_total_fail", { points: num(run.total), out_of: num(run.total_out_of) });
   app.replaceChildren(...appBar("exam"), crumb("exam", t("nav_exam")),
-    h("section", { class: "summary" }, h("h1", {}, `${exam?.short || run.blueprint} · ${t("mock")}`),
+    h("section", { class: "summary" }, h("h1", {}, tr(run.title) || `${exam?.short || run.blueprint} · ${t("mock")}`),
       h("p", { class: "muted" }, t(run.status === "running" ? "mock_run_line" : "mock_run_done")),
       h("ol", { class: "mock-sections" }, rows),
       h("p", { class: "line" }, total),
@@ -3460,7 +3460,9 @@ function mockIntro(run, s, exam) {
   app.replaceChildren(topbarBack(() => renderMockRun(run.run_id)),
     h("section", { class: "summary" }, h("h1", {}, unitName(s.unit)),
       h("p", { class: "line" }, t("mock_intro", { minutes: s.minutes, items: s.items, points: num(s.points) })),
-      unit ? h("ul", {}, unit.tasks.map(tk => h("li", {}, `${tr(tk.title)} · ${num(tk.points)} ${t("points")}`))) : null,
+      // an older official paper may split the unit's points its own way (the section's task_points)
+      unit ? h("ul", {}, unit.tasks.filter(tk => !s.task_points || tk.id in s.task_points).map(tk =>
+        h("li", {}, `${tr(tk.title)} · ${num(s.task_points ? s.task_points[tk.id] : tk.points)} ${t("points")}`))) : null,
       lines.length ? h("div", { class: "coach-note" }, h("p", { class: "small" }, h("strong", {}, t("technique_title"))),
         h("ul", { class: "small" }, lines.map(l => h("li", {}, l)))) : null,
       h("p", { class: "muted small" }, t("mock_rules")),
@@ -3555,8 +3557,9 @@ async function mockSave(response, ui = {}) {
   const slot = app.querySelector(".slot");
   const last = m.index >= m.cards.length - 1;
   if (slot) {
-    slot.replaceChildren(h("p", { class: "saved-note small" }, t("mock_saved")),
-      !last ? h("div", { class: "actions" }, h("button", { class: "primary", type: "button", id: "next", onclick: () => gotoMock(m.index + 1) }, t("mock_next"))) : null);
+    // replaceChildren would write a null as the text "null" (on the last card)
+    slot.replaceChildren(...[h("p", { class: "saved-note small" }, t("mock_saved")),
+      !last ? h("div", { class: "actions" }, h("button", { class: "primary", type: "button", id: "next", onclick: () => gotoMock(m.index + 1) }, t("mock_next"))) : null].filter(Boolean));
     document.getElementById("next")?.focus();
   }
   if (card.type === "mcq" || card.type === "vocab") {
