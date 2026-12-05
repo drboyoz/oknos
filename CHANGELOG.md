@@ -6,6 +6,10 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-05
+
+The exam release. The Exam screen now says what to do next, level tests close each level of the book, the A2 + history exam gets the practice every part needs to reach an estimate, and the official past papers can become timed mocks on the learner's own computer. Around it: keys from the app, Docker, a fourth agent, prep that keeps up with a fast learner, and a guard against web pages reaching the app.
+
 ### Added
 
 - **Level tests, and an Exam screen that says what to do.** The Exam screen now opens with one next step: what to do, why, and which row it changes. Before the exam's level it says to read the next chapter, because an exam score cannot be measured yet; after that it points to the exam tasks that would give a part its number, or to the part with the most points to gain. Under it, the road: an optional test at the end of each level of the book (A1 after lesson 12, A2 after lesson 24, B1 after the bridge), in the exam's format at about half its length, one part a day if you like. Take it at the end or earlier as an early try; failing it never holds you back. A part close to its line says so and offers the same part of another form a week later. The A2 and B1 tests count for the exam's readiness. Each readiness row now says what would change it. Three forms ship for each level; when you have taken them all, ask the coach for another. After you hand in a part, "See the answers" shows each question with the right answer and why. Pass a level early and the road offers to count its lessons done. Why it is built this way is in [docs/design/EXAM-AND-LEVEL-TESTS.md](docs/design/EXAM-AND-LEVEL-TESTS.md).
@@ -118,5 +122,6 @@ The first versioned release. It gathers what arrived after the repository went p
 - Exam mode (phase 5): the exam blueprints, readiness per unit against each exam's real pass rule, coverage, and timed mock exams.
 - Progression (phase 5b): a curriculum the learner moves through, and screens to see and choose what to practise.
 
-[Unreleased]: https://github.com/soulipaco/oknos/compare/v0.5.0...HEAD
+[Unreleased]: https://github.com/soulipaco/oknos/compare/v0.6.0...HEAD
+[0.6.0]: https://github.com/soulipaco/oknos/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/soulipaco/oknos/releases/tag/v0.5.0

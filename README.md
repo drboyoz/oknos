@@ -28,7 +28,7 @@
 
 **Oknos** is a Greek learning app for people who live in Greece and need a certificate: the **A2 + history** exam for long-term residence, or **Ελληνομάθεια B1**. It is made for people who tried before and stopped. It runs **only on your own computer**, and your coding agent (Claude Code, Codex or Antigravity) installs it, runs it and **coaches you from inside the app**. The app itself, the two books, the pictures and the voices were made with AI agents and checked step by step, as [the developer section](#built-and-run-by-agents) shows.
 
-<p align="center"><a href="https://oknos-demo.onrender.com"><b>▶ Try the live demo</b></a> (nothing to install; it may take a minute to wake up) &nbsp;·&nbsp; <a href="CHANGELOG.md">What's new in 0.5.0</a></p>
+<p align="center"><a href="https://oknos-demo.onrender.com"><b>▶ Try the live demo</b></a> (nothing to install; it may take a minute to wake up) &nbsp;·&nbsp; <a href="CHANGELOG.md">What's new in 0.6.0</a></p>
 
 > **Türkçe:** Uygulama Türkçe ve İngilizce. Bu sayfayı Türkçe okumak için ajanına "README'yi Türkçeye çevir" demen yeterli.
 
@@ -80,11 +80,11 @@ Comfortable in a terminal? [docs/MANUAL.md](docs/MANUAL.md) shows how to do most
     <td align="center"><b>Then practise.</b> <sub>A session sized to your time, with a natural voice and pictures for the words. Reviews come back just before you would forget.</sub></td>
   </tr>
   <tr>
-    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-exam-dark.webp"><img src="docs/img/app-exam-light.webp" alt="The exam screen asks: would you pass B1 today? Reading is too close to call, listening is above the line, and writing and speaking show a question mark because there is not enough evidence yet."></picture></td>
+    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-exam-dark.webp"><img src="docs/img/app-exam-light.webp" alt="The exam screen, titled Your way to the exam: a next-step card says the learner is at A1 while the exam is at B1, so the book is the preparation for now, with buttons to start today's session or try the A1 level test early; below it, the road of level tests begins with A1, three forms ready."></picture></td>
     <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-progress-dark.webp"><img src="docs/img/app-progress-light.webp" alt="The Progress screen of a demo learner: twelve days in a row, minutes this week against the plan, words learned, answers and days of study, above a calendar of the last six months where each studied day is shaded by its minutes."></picture></td>
   </tr>
   <tr>
-    <td align="center"><b>Would you pass today?</b> <sub>An honest answer per skill, against each exam's real pass rule. With too little evidence, it says so instead of guessing.</sub></td>
+    <td align="center"><b>Your way to the exam.</b> <sub>One next step, level tests at the end of each level, and an honest answer per part against each exam's real pass rule.</sub></td>
     <td align="center"><b>Your record, all of it.</b> <sub>Days, minutes, words, every lesson's ring and readiness week by week, drawn from what you did on this computer.</sub></td>
   </tr>
 </table>
@@ -109,18 +109,19 @@ Comfortable in a terminal? [docs/MANUAL.md](docs/MANUAL.md) shows how to do most
 
 Screens from a demo learner with the open content only, made by [`scripts/readme_images.py`](scripts/readme_images.py). Light or dark follows your system.
 
-## New in 0.5.0
+## New in 0.6.0
 
-The first versioned release ([all the changes](CHANGELOG.md)):
+([All the changes](CHANGELOG.md); what came in 0.5.0, the first release, is there too.)
 
-- **Talk to your agent from inside the app.** A chat button on every screen. Ask "why is this wrong?" and the agent already sees the card and your answer. It only reads; anything it suggests is a button you choose to tap.
-- **A voice conversation in Greek** (experimental, off until you say yes): a slow, patient tutor through Codex's realtime voice. Your voice goes to OpenAI for this, and the app counts the minutes it costs.
-- **The Coach screen.** Everything your agent can do for you, as a list with the time and cost of each: mark your writing, prepare tomorrow, make a plan or a mock exam, turn a photo of a letter into practice. One tap starts it, and you see what it is doing.
-- **Progress.** Your days, minutes, words and lessons, and how your readiness for the exam moved week by week.
-- **Settings** in the app, and a sidebar (a tab bar on a phone) to get around.
-- **A new look, "Defter"** (the notebook): paper and ink, one blue for the one thing to do, and a serif for the Greek.
-- **Pictures for numbers and colours** (dots, rods and brushstrokes, never a digit), and 72 more everyday words. 1,067 pictures in all.
-- **Report a problem in your own words** with the ⚑ button, and hear every Greek answer option before you choose.
+- **Your way to the exam.** The Exam screen now opens with one next step: what to do, why, and which part of the exam it moves. Before your lessons reach the exam's level it says so plainly, instead of showing empty bars.
+- **Level tests.** An optional test at the end of A1, A2 and B1, in the real exam's format at about half its length, one timed part at a time. Three forms per level, and your agent writes another when you have taken them all. Failing one never stops you from reading on; passing one early can count that level's lessons done, if you want.
+- **The answers after each part.** Hand in a part of a test or a mock, and every question shows the right answer and why.
+- **More exam practice for A2 + history:** 120 history questions on the official syllabus's facts, in our own words, and 114 listening and reading questions in the exam's format. Every part of that exam can now reach an estimate.
+- **The official past papers, on your own computer.** Say "set up the official papers" to your agent: it downloads the Ministry's A2 + history papers (after your yes), checks every answer against the official key and makes each paper a timed mock. They stay on your computer; this repository holds no paper.
+- **Keys from the app.** Paste and test your voice-service keys in Settings → Keys, instead of editing a file.
+- **Four agents.** GitHub Copilot joins Claude Code, Codex and Antigravity for the chat and the coach's runs.
+- **Docker**, for a home server, a NAS or a Raspberry Pi: one file, one command ([docs/DOCKER.md](docs/DOCKER.md)).
+- **Safer by default.** The app answers only by its own names and refuses other sites' pages, so a web page cannot reach it (DNS rebinding included).
 
 ## What you learn
 
@@ -132,7 +133,7 @@ The first versioned release ([all the changes](CHANGELOG.md)):
 - **The Oknos book**, an open course in 26 stages: reading Greek, 24 lessons and a bridge to B1. Each starts with a chapter to read, and its practice opens after it. A new word is shown and explained before it is ever tested. A shorter course of 12 chapters, with a story running through it, is there too and adds its words and scenes to the book's lessons.
 - **Pictures and a voice.** More than a thousand pictures for words, drawn for Oknos, and painted scenes of the story. Every Greek text of both books comes with a natural recorded voice, so it sounds right from the first day with no setup. With your own key for a voice service (Azure, Google, Gemini, ElevenLabs or OpenAI) the agent can voice everything else too, in the voices you like best.
 - **Podcast lessons** to listen to on the go: one for each of the book's 26 chapters ships with the app, in Greek with explanations in Turkish, and your agent can make more, including a short daily review of your own words.
-- **Exam practice in the real formats**, a timed **mock exam**, and an honest answer to **"would you pass today?"** for each part of each exam.
+- **Exam practice in the real formats**, **level tests** at the end of each level, timed **mock exams** (the official past papers too, on your own computer), the next step to take, and an honest answer to **"would you pass today?"** for each part of each exam.
 - **Your own material**, if you have it. Import a coursebook you own, a word list or handouts, and they become your course. They stay private, on your computer.
 - **On your phone too**, if you want: through your own private network (Tailscale), never the open internet. See [docs/HOSTING.md](docs/HOSTING.md).
 
@@ -239,11 +240,12 @@ One Claude Code session coordinates; side sessions do one task each (a batch of 
 - **No points, no badges, no leaderboard.** The home shows the one next thing to do. Your streak and minutes are there as a record, on the Progress screen, not as a game.
 - **Readiness uses only your first try** at each exam-format item, so repeating an exercise does not inflate it. With too little evidence it says "not enough evidence" instead of a number. Writing and speaking scores are the coach's estimates, labelled as such, because neither exam publishes its full marking.
 - **The Greek is checked, not perfect.** The books were reviewed by Claude (Opus) against a checklist, not by a Greek teacher. The meanings of the book's 2,780 words and the glossaries were written by Claude (Sonnet) and spot-checked, not checked by a person; 25 doubtful ones are marked for review. Anything that looks wrong can be reported with the ⚑ button in your own words.
+- **The level tests are model-written.** Each form was drafted by Claude (Sonnet), then solved blind and reviewed by Claude (Opus); the answer keys held every time, but each review still found questions that could be answered without the skill or had a second defensible answer, and fixed them. No native speaker has read them yet. A level test is advice, not a certificate, and failing one never holds you back.
 - **The voice chat is experimental.** It rests on Codex's realtime voice, which Codex marks experimental and does not document. A recorded Greek sentence played into it was heard and answered by voice, but a full conversation through a real microphone has not been tried yet. It is off until you say yes, because your voice goes to OpenAI, and it spends your Codex plan (OpenAI's price is about $0.05 a minute).
 - **The agent acts only when you tap.** The chat only reads; what it suggests is a button. A Coach-screen run writes only in your learner folder: Claude Code by its allowed tools, Codex by its own sandbox, GitHub Copilot by its permission rules (it is paid by AI credits, and each run is capped). Antigravity runs are experimental: its own modes did not keep a run in its folder when tested, so Oknos fences it with deny rules and fails a run that changed anything else in the repository, but it cannot stop a new file outside it, and one real run took 7% of a week's Gemini quota.
 - **Local only:** no accounts, no tracking, no cloud. A voice service, if you choose one, is sent the Greek text to read and nothing about you.
 
-Status: early, version 0.5.0. Used every day by its maintainer on Windows; the macOS and Linux installs are written but untested.
+Status: early, version 0.6.0. Used every day by its maintainer on Windows; the macOS and Linux installs are written but untested.
 
 ## The stack
 
