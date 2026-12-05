@@ -1808,3 +1808,10 @@ main:has(.ns-card), main:has(.ex-road) { max-width: 1040px; }
   .ex-table td { border-top: 0; padding: 2px 0; }
   .ex-table td:nth-child(3), .ex-table td:nth-child(4) { grid-column: 1 / -1; }
 }
+/* a closed mock or level-test part: its questions with the right answer and why */
+.mock-sec:has(.mock-review) { flex-wrap: wrap; }
+.mock-review { flex-basis: 100%; display: grid; gap: var(--s3); padding: var(--s3) 0 var(--s2); }
+.mr-item { border-left: 2px solid var(--line-strong); padding-left: var(--s3); }
+.mr-item p { margin: 2px 0; }
+.mr-qs { list-style: none; margin: var(--s1) 0; padding: 0; display: grid; gap: 3px; font-size: var(--t-sm); }
+.mr-qs .dot { margin-right: 6px; vertical-align: 1px; }

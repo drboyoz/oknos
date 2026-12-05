@@ -929,6 +929,16 @@ def create_app() -> FastAPI:
             return mock.section_view(conn, section_id)
         return _mock_call(go)
 
+    @app.get("/api/mock-sections/{section_id}/review")
+    def mock_section_review(section_id: int):
+        """A closed section's questions with the right answers and why (never while it is open)."""
+        def go(conn):
+            review = mock.section_review(conn, app.state.catalog, section_id)
+            if review is None:
+                raise mock.MockError("the section is still open")
+            return {"section_id": section_id, "items": review}
+        return _mock_call(go)
+
     @app.post("/api/mock-sections/{section_id}/answer")
     def mock_answer(section_id: int, body: MockAnswerIn):
         return _mock_call(lambda conn: mock.save_answer(conn, app.state.catalog, section_id, body.item_key, body.response))

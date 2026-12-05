@@ -1158,5 +1158,9 @@
   "wc_practise": "Practise",
   "wc_have_tries": "{n} of {need} first tries",
   "wc_have_marks": "{n} of {need} marked",
-  "wc_none_left": "No unseen tasks left here: the coach can write some."
+  "wc_none_left": "No unseen tasks left here: the coach can write some.",
+  "mock_answers": "See the answers",
+  "mock_right": "right",
+  "mock_wrong": "wrong",
+  "mock_unanswered": "not answered"
 }

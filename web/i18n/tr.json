@@ -1158,5 +1158,9 @@
   "wc_practise": "Çalış",
   "wc_have_tries": "{need} ilk denemeden {n}",
   "wc_have_marks": "{need} değerlendirmeden {n}",
-  "wc_none_left": "Burada görmediğin görev kalmadı: koç yenilerini yazabilir."
+  "wc_none_left": "Burada görmediğin görev kalmadı: koç yenilerini yazabilir.",
+  "mock_answers": "Cevapları gör",
+  "mock_right": "doğru",
+  "mock_wrong": "yanlış",
+  "mock_unanswered": "cevaplanmadı"
 }

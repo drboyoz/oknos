@@ -480,6 +480,56 @@ def section_view(conn: sqlite3.Connection, section_id: int) -> dict:
             "result": json.loads(sec["result_json"]) if sec["result_json"] else None}
 
 
+def section_review(conn: sqlite3.Connection, catalog: Catalog, section_id: int) -> list[dict] | None:
+    """After a section is closed (never before): each question, whether it was right, the right
+    answer and its one-line why. Feedback is what makes a test teach (docs/design/
+    EXAM-AND-LEVEL-TESTS.md §3.1, §3.4); writing and speaking wait for the coach instead."""
+    from oknos.checking import gap_order
+    from oknos.packs import McqItem
+
+    sec = _section_row(conn, section_id)
+    if not sec["closed_at"]:
+        return None
+    cards = json.loads(conn.execute("SELECT plan_json FROM sessions WHERE id=?", (sec["session_id"],)).fetchone()[0])
+    answers = json.loads(sec["answers_json"])
+    out = []
+    for card in cards:
+        key = card["item_key"]
+        entry = catalog.items.get(key)
+        if entry is None or isinstance(entry[1], OPEN_TASKS):
+            continue
+        item = entry[1]
+        saved = answers.get(key)
+        parts: list[bool] = []
+        if saved:
+            try:
+                res = check(item, card, saved["response"])
+                parts = res.parts or [bool(res.correct)]
+            except CheckError:
+                parts = []
+        # each scored question: what it asks (Greek) and its right answer
+        if isinstance(item, McqItem):
+            rows = [(item.prompt.el or "", item.options[item.answer])]
+        elif isinstance(item, TrueFalseItem):
+            rows = [(s.el, "ΣΩΣΤΟ" if s.answer else "ΛΑΘΟΣ") for s in item.statements]
+        elif isinstance(item, MatchItem):
+            rows = [(left, item.right[i]) for left, i in zip(item.left, item.answer)]
+        elif isinstance(item, CategoriseItem):
+            rows = [(x, item.categories[i]) for x, i in zip(item.items, item.answer)]
+        elif isinstance(item, GapBankItem):
+            rows = [(f"({g})", item.answer[g]) for g in gap_order(item.answer)]
+        elif isinstance(item, TableFillItem):
+            rows = [(f"{item.rows[i]} · {item.columns[j]}", acc[0]) for i, j, acc in item.cells()]
+        else:
+            continue
+        marks = parts if len(parts) == len(rows) else [None] * len(rows)
+        out.append({"item_key": key, "number": card.get("number"), "answered": bool(saved),
+                    "rubric": item.rubric.model_dump() if item.rubric else None,
+                    "questions": [{"q": q, "answer": a, "right": m} for (q, a), m in zip(rows, marks)],
+                    "explain": item.explain.model_dump() if item.explain else None})
+    return out
+
+
 def run_view(conn: sqlite3.Connection, catalog: Catalog, run_id: int) -> dict:
     expire(conn, catalog)
     run = _run(conn, run_id)

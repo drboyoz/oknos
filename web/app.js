@@ -3402,6 +3402,29 @@ async function renderProgress() {
 
 // ---------- mock exams ----------
 
+function answersButton(sectionId) {
+  // A closed section's questions with the right answer and why: feedback is what makes a test teach
+  // (docs/design/EXAM-AND-LEVEL-TESTS.md §3.1). Never shown while the section is open.
+  const btn = h("button", { class: "secondary small-btn", type: "button", "aria-expanded": "false" }, t("mock_answers"));
+  btn.onclick = async () => {
+    const li = btn.closest("li");
+    const open = li.querySelector(".mock-review");
+    if (open) { open.remove(); btn.setAttribute("aria-expanded", "false"); return; }
+    let data;
+    try { data = await api(`/api/mock-sections/${sectionId}/review`); } catch { return showError(); }
+    const blocks = data.items.map(it => h("div", { class: "mr-item" },
+      it.rubric ? h("p", { class: "muted small" }, tr(it.rubric)) : null,
+      h("ul", { class: "mr-qs" }, it.questions.map(q => h("li", {},
+        h("i", { class: `dot ${q.right === true ? "good" : q.right === false ? "bad" : ""}`, "aria-hidden": "true" }),
+        h("span", { class: "sr-only" }, q.right === true ? t("mock_right") : q.right === false ? t("mock_wrong") : t("mock_unanswered")),
+        h("span", { lang: "el" }, q.q), " → ", h("strong", { lang: "el" }, q.answer)))),
+      it.explain ? h("p", { class: "small" }, tr(it.explain)) : null));
+    li.append(h("div", { class: "mock-review" }, ...blocks));
+    btn.setAttribute("aria-expanded", "true");
+  };
+  return btn;
+}
+
 async function renderMockRun(runId) {
   closePopover();
   state.mock = null;
@@ -3424,11 +3447,13 @@ async function renderMockRun(runId) {
     if (res?.unanswered) notes.push(t("r_mock_unanswered", { n: res.unanswered }));
     if (res?.not_recorded) notes.push(t("mock_not_recorded", { n: res.not_recorded }));
     const can = run.status === "running" && (s.state === "open" || (s.state === "not_started" && !open));
-    return h("li", { class: `mock-sec ${s.state}` },
+    const li = h("li", { class: `mock-sec ${s.state}` },
       h("div", {}, h("strong", {}, unitName(s.unit)), h("p", { class: "small" }, status),
         notes.length ? h("p", { class: "muted small" }, notes.join(" · ")) : null),
       can ? h("button", { class: "primary", type: "button", onclick: () => s.state === "open" ? openMockSection(s.section_id) : mockIntro(run, s, exam) },
-        s.state === "open" ? t("mock_continue") : t("mock_start_section")) : null);
+        s.state === "open" ? t("mock_continue") : t("mock_start_section"))
+      : s.state === "closed" && res?.points != null ? answersButton(s.section_id) : null);
+    return li;
   });
   const total = run.would_pass === null
     ? t(run.verdict_note === "unscored_parts_decide" ? "mock_total_undecided" : "mock_total_partial",

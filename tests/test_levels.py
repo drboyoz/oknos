@@ -257,3 +257,27 @@ def test_the_shipped_a1_form_is_a_valid_level_test(full_catalog):
     assert counts == {t.id: t.questions for u in bp.units for t in u.tasks}
     # never served as practice before its test is taken
     assert not any(k.startswith("level-tests/") for k, _, _ in packs.servable(full_catalog, "en"))
+
+
+def test_a_closed_part_shows_its_answers_and_why_but_not_before(learner, client):
+    from test_scheduler import _answer
+
+    _pack(learner, "lt", [{**_tf(i), "explain": {"en": "The notice says Monday.", "tr": "Duyuru pazartesi diyor."}} for i in range(3)],
+          mock_only=True)
+    _write(learner, "coach/mocks/r1.json", {"id": "r1", "blueprint": "level-a2", "created": "2026-12-05",
+                                             "sections": [{"unit": "reading", "items": [f"lt/tf-{i}" for i in range(3)]}]})
+    client.post("/api/reload")
+    catalog = packs.load_all()
+    run = client.post("/api/mocks/r1/start", json={}).json()
+    sec = client.post(f"/api/mock-runs/{run['run_id']}/sections/reading", json={}).json()
+    sid = sec["section_id"]
+    assert client.get(f"/api/mock-sections/{sid}/review").status_code == 409  # not while it is open
+    for n, card in enumerate(sec["cards"]):
+        item = catalog.items[card["item_key"]][1]
+        client.post(f"/api/mock-sections/{sid}/answer", json={"item_key": card["item_key"], "response": _answer(card, item, n != 1)})
+    client.post(f"/api/mock-sections/{sid}/close", json={"by": "learner"})
+    review = client.get(f"/api/mock-sections/{sid}/review").json()["items"]
+    assert len(review) == 3 and all(len(r["questions"]) == 2 for r in review)
+    assert [all(q["right"] for q in r["questions"]) for r in review].count(False) == 1
+    assert {q["answer"] for r in review for q in r["questions"]} <= {"ΣΩΣΤΟ", "ΛΑΘΟΣ"}
+    assert review[0]["explain"]["en"] == "The notice says Monday."
