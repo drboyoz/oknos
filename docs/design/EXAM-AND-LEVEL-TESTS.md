@@ -325,7 +325,17 @@ Steps 1 and 2 can be built in parallel by two sessions (different files). Step 3
 - **`src/oknos/levels.py`** turns the mock runs of a level into the road: forms, the latest result per part across forms, the band of ±1 binomial standard error at the line (`secure`, `close_above`, `close_below`, `below`), passed or not, and whether it was an early try.
 - **`src/oknos/nextstep.py`** applies the rules of §7.2 in order and returns one step with its reason and the row it changes; `/api/exam` and `oknos report` use it (the home's exam tile not yet).
 
-**Built on 2026-12-05:** step 1 (the screen, the next step, "what would change it", per-unit exam practice), step 2 without its per-question feedback after a part, and step 3's first form (A1 form 1: drafted by Sonnet; an Opus blind solve agreed with all 31 keys but found 7 questions with a second defensible answer or a broken text; 17 Greek and 8 key or teaching fixes, `content/open/level-tests/review/a1-form-1.md`). **Still to build:** corrective feedback per question after a part is handed in; shipped voice clips for the A1 form (`scripts/ship_voice.py`, a Google key); A1 forms 2–3; the open A2 + history practice bank (step 4); A2 and B1 forms; "ask for another form" (step 6); the offer to count a level's lessons done after an early pass; the next step on the home's exam tile.
+**Built on 2026-12-05:** step 1 (the screen, the next step, "what would change it", per-unit exam practice), step 2 without its per-question feedback after a part, and step 3's first form (A1 form 1: drafted by Sonnet; an Opus blind solve agreed with all 31 keys but found 7 questions with a second defensible answer or a broken text; 17 Greek and 8 key or teaching fixes, `content/open/level-tests/review/a1-form-1.md`). **Built later the same day** (the maintainer: "yes, all"): every remaining step of §6.3. Corrective feedback per question after a part; the offer to count a level's lessons done after an early pass; the next step on the home's exam tile; "ask for another form" (the `level-test` skill and Coach action); the official papers' keep-two rule; the plan and coach skills; the open history bank (`content/open/open-a2-history/`) and A2 listening and reading practice (`content/open/open-a2-tasks/`); three forms per level. Every piece of content was drafted by Sonnet and solved blind and reviewed by Opus, one review note each:
+
+| Content | Questions | Blind solve before fixes | Fixes (Greek / key or teaching) | Main faults found |
+|---|---:|---|---|---|
+| A1 forms 1–3 | 31 each | all keys right | 17/8, 9/12, 12/12 | statements a notice alone could not decide; untaught grammar (να + subjunctive, impersonal έχει, 3rd-person futures); places listed in the dialogues' order |
+| A2 forms 1–3 | 46 each | all keys right | 14/12, 17/19, 12/20 | history repeating the open bank; texts repeating the practice pack and lesson 16; syllabus runs copied |
+| B1 forms 1–3 | 36 each | all keys right | 7/14, 9/7, 4/9 | table cells refusing natural variants; a distractor defensible by sense; gap keys that swapped by grammar, so the passive was not tested; a trap on a difference the book never teaches (δάσκαλος/καθηγητής) |
+| History bank | 120 | 120/120 | 4 Greek; 11 ambiguous items; 67 rewordings | 35 of 60 matching sentences copied runs of 5–13 words from the syllabus |
+| A2 practice | 114 | 114/114 | 10/10 | articles that gave a listening gap away |
+
+**The lesson:** in every piece the drafter's keys were right, and yet every piece had questions a learner could answer without the skill, or defend another answer to, and the history bank copied the syllabus. The independent blind solve and review are not optional.
 
 ## 7. The Exam screen
 
