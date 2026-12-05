@@ -1,0 +1,10 @@
+{
+  "id": "open-a2-history",
+  "title": {"en": "A2 + history: history and culture practice", "tr": "A2 + tarih: tarih ve kültür alıştırmaları", "el": "Α2 + ιστορία: εξάσκηση στην ιστορία και τον πολιτισμό"},
+  "version": 1,
+  "levels": ["A2"],
+  "visibility": "open",
+  "licence": "CC-BY-SA-4.0",
+  "source": "Original questions written for Oknos from the facts of the official syllabus of Greek history and culture (Ministry of Education, Centre for the Greek Language). No sentence of the syllabus is copied; each item names the section its fact comes from.",
+  "exam_blueprints": ["a2ltr"]
+}

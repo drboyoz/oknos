@@ -107,11 +107,10 @@ def test_open_packs_are_tagged_with_real_blueprint_tasks():
         problems, _ = lint.lint_tags(pack)
         assert problems == [], problems
     tags = {i.exam_task for p in open_packs for i in p.items.values() if i.exam_task}
-    # every unit the app checks itself has open items, except A2-LTR history: by the spec, that
-    # pack is built (privately, from the official syllabus) only when the plan targets an A2-LTR session
+    # every unit the app checks itself has open items (A2-LTR history since the open bank, 2026-12-05)
     for bp in exams.load_blueprints().values():
         for u in bp.units:
-            if u.marked_by == "app" and (bp.id, u.id) != ("a2ltr", "history"):
+            if u.marked_by == "app":
                 assert any(t.id in tags for t in u.tasks), f"no open item trains {bp.id} {u.id}"
 
 

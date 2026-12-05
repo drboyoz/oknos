@@ -166,7 +166,7 @@ Known limits:
 - The open verb pack has about 2 forms per tense per verb, so the verb tables are sparse.
 - The book's words that no chapter lists open by level (A1 from lesson 3, A2 from lesson 13, B1 at the bridge). Each stage's chapter places the words it teaches. A chapter can bring a word forward, never push it to a later lesson. The book's other words still open by level, with no chapter sentence for their learn card.
 - A heavy review day can still leave no room for new words in the daily session. After reading, "Practise this chapter" is the way to the new words.
-- The A2-LTR history pack waits until the plan targets an A2-LTR session with an announced date; none is announced. The syllabus PDF needs the learner's yes.
+- A2-LTR history and culture: the open bank `content/open/open-a2-history/` (2026-12-05, 120 questions from the official syllabus's facts in our own words; reviewed against the syllabus, `review.md`) covers the syllabus's four history parts. The syllabus has no culture or customs part, so the bank has none either.
 - Neither exam publishes its speaking points split, and A2-LTR publishes no writing criteria. Those scores are always labelled estimates.
 - Pictures are of single words, so picture-based speaking parts are still described in words.
 - The glossary meanings (open and book) and the book's word meanings are AI-drafted and spot-checked, not checked by a person. A wrong one is fixed through the ⚑ flag or by editing `glossary.json`.

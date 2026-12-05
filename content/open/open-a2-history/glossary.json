@@ -1,0 +1,750 @@
+{
+ "source": "Meanings written for this pack.",
+ "licence": "CC-BY-SA-4.0",
+ "forms": {},
+ "words": [
+  {
+   "el": "Αγία",
+   "pos": "adj",
+   "en": "holy, saint (feminine); Αγία Σοφία = Hagia Sophia",
+   "tr": "kutsal, aziz (dişil); Αγία Σοφία = Ayasofya"
+  },
+  {
+   "el": "Αθηναίοι",
+   "pos": "noun",
+   "en": "Athenians, the people of Athens",
+   "tr": "Atinalılar"
+  },
+  {
+   "el": "Άλωση",
+   "pos": "noun",
+   "en": "the fall (capture) of a city, especially Constantinople in 1453",
+   "tr": "bir şehrin düşmesi (alınması), özellikle 1453'te İstanbul'un"
+  },
+  {
+   "el": "ανατολικό",
+   "pos": "adj",
+   "en": "eastern (neuter)",
+   "tr": "doğu (nötr)"
+  },
+  {
+   "el": "ανήκε",
+   "pos": "verb",
+   "en": "belonged (ανήκω)",
+   "tr": "aitti (ανήκω)"
+  },
+  {
+   "el": "ανταλλαγή",
+   "pos": "noun",
+   "en": "exchange; ανταλλαγή πληθυσμών = exchange of populations",
+   "tr": "değiş tokuş; nüfus mübadelesi"
+  },
+  {
+   "el": "αυτοκράτειρα",
+   "pos": "noun",
+   "en": "empress",
+   "tr": "imparatoriçe"
+  },
+  {
+   "el": "Βαλκανικοί",
+   "pos": "adj",
+   "en": "Balkan (Βαλκανικοί Πόλεμοι = the Balkan Wars)",
+   "tr": "Balkan (Balkan Savaşları)"
+  },
+  {
+   "el": "Βαλκανικούς",
+   "pos": "adj",
+   "en": "Balkan (Βαλκανικούς Πολέμους = the Balkan Wars)",
+   "tr": "Balkan (Balkan Savaşları)"
+  },
+  {
+   "el": "βασιλεία",
+   "pos": "noun",
+   "en": "kingship, monarchy (rule by a king)",
+   "tr": "krallık, monarşi (kralın yönetimi)"
+  },
+  {
+   "el": "βία",
+   "pos": "noun",
+   "en": "violence, force",
+   "tr": "şiddet, zor"
+  },
+  {
+   "el": "Βούλγαροι",
+   "pos": "noun",
+   "en": "Bulgarians",
+   "tr": "Bulgarlar"
+  },
+  {
+   "el": "Βουλή",
+   "pos": "noun",
+   "en": "parliament, council; Βουλή των Πεντακοσίων = the Council of 500 in Athens",
+   "tr": "parlamento, meclis; Βουλή των Πεντακοσίων = Atina'daki Beşyüzler Meclisi"
+  },
+  {
+   "el": "Βυζάντιο",
+   "pos": "noun",
+   "en": "Byzantium, the Byzantine Empire",
+   "tr": "Bizans, Bizans İmparatorluğu"
+  },
+  {
+   "el": "Γερμανοί",
+   "pos": "noun",
+   "en": "Germans",
+   "tr": "Almanlar"
+  },
+  {
+   "el": "δηλαδή",
+   "pos": "adv",
+   "en": "that is, in other words",
+   "tr": "yani"
+  },
+  {
+   "el": "δημοκρατία",
+   "pos": "noun",
+   "en": "democracy, republic",
+   "tr": "demokrasi, cumhuriyet"
+  },
+  {
+   "el": "δημοκρατική",
+   "pos": "adj",
+   "en": "democratic (feminine)",
+   "tr": "demokratik (dişil)"
+  },
+  {
+   "el": "Διαφωτισμού",
+   "pos": "noun",
+   "en": "of the Enlightenment (an 18th-century movement for freedom and equality)",
+   "tr": "Aydınlanma'nın (özgürlük ve eşitlik isteyen 18. yüzyıl hareketi)"
+  },
+  {
+   "el": "δικαιώματα",
+   "pos": "noun",
+   "en": "rights",
+   "tr": "haklar"
+  },
+  {
+   "el": "δικτατορία",
+   "pos": "noun",
+   "en": "dictatorship",
+   "tr": "diktatörlük"
+  },
+  {
+   "el": "διπλάσια",
+   "pos": "adj",
+   "en": "twice as much, double (feminine)",
+   "tr": "iki katı (dişil)"
+  },
+  {
+   "el": "διπλάσιο",
+   "pos": "adj",
+   "en": "twice as much, double (masculine)",
+   "tr": "iki katı (eril)"
+  },
+  {
+   "el": "Διχασμός",
+   "pos": "noun",
+   "en": "the National Schism: the split of Greek society between Venizelos and the king",
+   "tr": "Ulusal Bölünme: Yunan toplumunun Venizelos ve kral arasında bölünmesi"
+  },
+  {
+   "el": "διώρυγα",
+   "pos": "noun",
+   "en": "canal",
+   "tr": "kanal"
+  },
+  {
+   "el": "Δυτική",
+   "pos": "adj",
+   "en": "western (feminine)",
+   "tr": "batı (dişil)"
+  },
+  {
+   "el": "δυτική",
+   "pos": "adj",
+   "en": "western (feminine)",
+   "tr": "batı (dişil)"
+  },
+  {
+   "el": "δυτικό",
+   "pos": "adj",
+   "en": "western (neuter)",
+   "tr": "batı (nötr)"
+  },
+  {
+   "el": "έγινε",
+   "pos": "verb",
+   "en": "became, happened (aorist of γίνομαι)",
+   "tr": "oldu (γίνομαι'nın geçmişi)"
+  },
+  {
+   "el": "έγραφαν",
+   "pos": "verb",
+   "en": "they wrote, used to write (γράφω)",
+   "tr": "yazarlardı (γράφω)"
+  },
+  {
+   "el": "έγραφε",
+   "pos": "verb",
+   "en": "he or she wrote, used to write (γράφω)",
+   "tr": "yazardı (γράφω)"
+  },
+  {
+   "el": "έδωσαν",
+   "pos": "verb",
+   "en": "they gave (δίνω)",
+   "tr": "verdiler (δίνω)"
+  },
+  {
+   "el": "εικονομαχία",
+   "pos": "noun",
+   "en": "iconoclasm, the fight over icons in the Byzantine Church",
+   "tr": "ikonoklazm, Bizans Kilisesi'nde ikonlar üzerine mücadele"
+  },
+  {
+   "el": "είλωτες",
+   "pos": "noun",
+   "en": "helots, state slaves in Sparta",
+   "tr": "helotlar, Sparta'da devlet köleleri"
+  },
+  {
+   "el": "Έλληνες",
+   "pos": "noun",
+   "en": "Greeks (the people)",
+   "tr": "Yunanlılar"
+  },
+  {
+   "el": "Ελλήνων",
+   "pos": "noun",
+   "en": "of the Greeks",
+   "tr": "Yunanlıların"
+  },
+  {
+   "el": "εμπόρους",
+   "pos": "noun",
+   "en": "merchants (after a preposition)",
+   "tr": "tüccarlar"
+  },
+  {
+   "el": "Εμφύλιος",
+   "pos": "adj",
+   "en": "civil; Εμφύλιος Πόλεμος = civil war",
+   "tr": "iç; Εμφύλιος Πόλεμος = iç savaş"
+  },
+  {
+   "el": "εξέγερση",
+   "pos": "noun",
+   "en": "uprising, revolt",
+   "tr": "ayaklanma, isyan"
+  },
+  {
+   "el": "ΕΟΚ",
+   "pos": "abbr",
+   "en": "EEC, the European Economic Community (today the EU)",
+   "tr": "AET, Avrupa Ekonomik Topluluğu (bugünkü AB)"
+  },
+  {
+   "el": "Επανάσταση",
+   "pos": "noun",
+   "en": "revolution; the Revolution of 1821",
+   "tr": "devrim; 1821 Devrimi"
+  },
+  {
+   "el": "επέβαλε",
+   "pos": "verb",
+   "en": "imposed, forced on",
+   "tr": "dayattı, zorla getirdi"
+  },
+  {
+   "el": "έπεσε",
+   "pos": "verb",
+   "en": "fell (πέφτω); έπεσε στα χέρια των… = fell into the hands of…",
+   "tr": "düştü (πέφτω); …nın eline geçti"
+  },
+  {
+   "el": "ετοίμαζε",
+   "pos": "verb",
+   "en": "prepared",
+   "tr": "hazırlıyordu"
+  },
+  {
+   "el": "Ευρωπαϊκή",
+   "pos": "adj",
+   "en": "European (feminine); Ευρωπαϊκή Οικονομική Κοινότητα = the European Economic Community",
+   "tr": "Avrupa (dişil); Avrupa Ekonomik Topluluğu"
+  },
+  {
+   "el": "έφεραν",
+   "pos": "verb",
+   "en": "they brought (φέρνω)",
+   "tr": "getirdiler (φέρνω)"
+  },
+  {
+   "el": "έφτασαν",
+   "pos": "verb",
+   "en": "they arrived, reached (φτάνω)",
+   "tr": "ulaştılar, vardılar (φτάνω)"
+  },
+  {
+   "el": "έφτιαξε",
+   "pos": "verb",
+   "en": "made, built (φτιάχνω)",
+   "tr": "yaptı, kurdu (φτιάχνω)"
+  },
+  {
+   "el": "έχασε",
+   "pos": "verb",
+   "en": "lost (χάνω)",
+   "tr": "kaybetti (χάνω)"
+  },
+  {
+   "el": "έχτισαν",
+   "pos": "verb",
+   "en": "they built (χτίζω); έχτισαν ξανά = they rebuilt",
+   "tr": "inşa ettiler (χτίζω); yeniden yaptılar"
+  },
+  {
+   "el": "ζήτησαν",
+   "pos": "verb",
+   "en": "asked for, demanded (they)",
+   "tr": "istediler"
+  },
+  {
+   "el": "ζήτησε",
+   "pos": "verb",
+   "en": "asked for, demanded",
+   "tr": "istedi"
+  },
+  {
+   "el": "ζητούσαν",
+   "pos": "verb",
+   "en": "were asking for",
+   "tr": "istiyorlardı"
+  },
+  {
+   "el": "ζούσαν",
+   "pos": "verb",
+   "en": "lived, were living",
+   "tr": "yaşıyorlardı"
+  },
+  {
+   "el": "ήττα",
+   "pos": "noun",
+   "en": "defeat",
+   "tr": "yenilgi"
+  },
+  {
+   "el": "ίδρυσε",
+   "pos": "verb",
+   "en": "founded (ιδρύω)",
+   "tr": "kurdu (ιδρύω)"
+  },
+  {
+   "el": "Ιλιάδα",
+   "pos": "noun",
+   "en": "the Iliad, Homer's poem about the Trojan War",
+   "tr": "İlyada, Homeros'un Truva Savaşı hakkındaki destanı"
+  },
+  {
+   "el": "Ιταλοί",
+   "pos": "noun",
+   "en": "Italians",
+   "tr": "İtalyanlar"
+  },
+  {
+   "el": "κατάληψη",
+   "pos": "noun",
+   "en": "capture, taking of a place",
+   "tr": "ele geçirme, alma"
+  },
+  {
+   "el": "κατάργησε",
+   "pos": "verb",
+   "en": "abolished, cancelled",
+   "tr": "kaldırdı, sildi"
+  },
+  {
+   "el": "κατείχαν",
+   "pos": "verb",
+   "en": "they occupied, held (κατέχω)",
+   "tr": "işgal altında tutuyorlardı (κατέχω)"
+  },
+  {
+   "el": "κατέκτησε",
+   "pos": "verb",
+   "en": "conquered",
+   "tr": "fethetti"
+  },
+  {
+   "el": "Κατοχή",
+   "pos": "noun",
+   "en": "the occupation of Greece by Germans, Italians and Bulgarians (1941–1944)",
+   "tr": "Almanların, İtalyanların ve Bulgarların Yunanistan'ı işgali (1941–1944)"
+  },
+  {
+   "el": "κατοχή",
+   "pos": "noun",
+   "en": "occupation (by an enemy army)",
+   "tr": "işgal (düşman ordusu tarafından)"
+  },
+  {
+   "el": "κάψει",
+   "pos": "verb",
+   "en": "burnt (καίω); είχαν κάψει = they had burnt",
+   "tr": "yakmış (καίω); yakmışlardı"
+  },
+  {
+   "el": "κίνημα",
+   "pos": "noun",
+   "en": "movement, uprising (here: a military one)",
+   "tr": "hareket, ayaklanma (burada askerî)"
+  },
+  {
+   "el": "λαός",
+   "pos": "noun",
+   "en": "the people (of a country)",
+   "tr": "halk"
+  },
+  {
+   "el": "μάζεψε",
+   "pos": "verb",
+   "en": "gathered, collected (μαζεύω)",
+   "tr": "topladı (μαζεύω)"
+  },
+  {
+   "el": "Μέγας",
+   "pos": "adj",
+   "en": "great (Μέγας Αλέξανδρος, Μέγας Κωνσταντίνος)",
+   "tr": "büyük (Büyük İskender, Büyük Konstantin)"
+  },
+  {
+   "el": "μετέφερε",
+   "pos": "verb",
+   "en": "moved, carried",
+   "tr": "taşıdı"
+  },
+  {
+   "el": "μέτοικοι",
+   "pos": "noun",
+   "en": "metics, foreigners living in an ancient Greek city",
+   "tr": "metoikler, eski Yunan şehrinde yaşayan yabancılar"
+  },
+  {
+   "el": "Μικρασιατική",
+   "pos": "adj",
+   "en": "of Asia Minor; Μικρασιατική Καταστροφή = the Asia Minor Catastrophe (1922)",
+   "tr": "Küçük Asya'ya ait; Küçük Asya Felaketi (1922)"
+  },
+  {
+   "el": "μοναρχία",
+   "pos": "noun",
+   "en": "monarchy",
+   "tr": "monarşi"
+  },
+  {
+   "el": "μορφωμένους",
+   "pos": "adj",
+   "en": "educated people (after a preposition)",
+   "tr": "eğitimli kişiler"
+  },
+  {
+   "el": "μπήκε",
+   "pos": "verb",
+   "en": "went in, entered (μπαίνω); μπήκε στην ΕΟΚ = joined the EEC",
+   "tr": "girdi (μπαίνω); AET'ye girdi"
+  },
+  {
+   "el": "ναούς",
+   "pos": "noun",
+   "en": "temples (accusative plural)",
+   "tr": "tapınaklar (belirtme, çoğul)"
+  },
+  {
+   "el": "ναυμαχία",
+   "pos": "noun",
+   "en": "sea battle",
+   "tr": "deniz savaşı"
+  },
+  {
+   "el": "νέους",
+   "pos": "adj",
+   "en": "new (masculine plural, after a verb)",
+   "tr": "yeni"
+  },
+  {
+   "el": "νομοθέτης",
+   "pos": "noun",
+   "en": "lawgiver, person who makes laws",
+   "tr": "yasa koyucu"
+  },
+  {
+   "el": "ξεκίνησε",
+   "pos": "verb",
+   "en": "started, began",
+   "tr": "başladı"
+  },
+  {
+   "el": "Οδύσσεια",
+   "pos": "noun",
+   "en": "the Odyssey, Homer's poem about Odysseus's journey home",
+   "tr": "Odysseia, Homeros'un Odysseus'un eve dönüşünü anlatan destanı"
+  },
+  {
+   "el": "Οθωμανούς",
+   "pos": "noun",
+   "en": "the Ottomans (after a verb or preposition)",
+   "tr": "Osmanlıları, Osmanlılar"
+  },
+  {
+   "el": "όπου",
+   "pos": "adv",
+   "en": "where (in which)",
+   "tr": "…dığı yer(de), nerede"
+  },
+  {
+   "el": "πέθανε",
+   "pos": "verb",
+   "en": "died",
+   "tr": "öldü"
+  },
+  {
+   "el": "Πελοποννησιακό",
+   "pos": "adj",
+   "en": "of the Peloponnese; Πελοποννησιακός Πόλεμος = the Peloponnesian War",
+   "tr": "Peloponnesos'a ait; Peloponnesos Savaşı"
+  },
+  {
+   "el": "Πελοποννησιακός",
+   "pos": "adj",
+   "en": "of the Peloponnese; Πελοποννησιακός Πόλεμος = the Peloponnesian War",
+   "tr": "Peloponnesos'a ait; Peloponnesos Savaşı"
+  },
+  {
+   "el": "Περσικοί",
+   "pos": "adj",
+   "en": "Persian; Περσικοί Πόλεμοι = the Persian Wars",
+   "tr": "Pers; Pers Savaşları"
+  },
+  {
+   "el": "Περσικούς",
+   "pos": "adj",
+   "en": "Persian; Περσικούς Πολέμους = the Persian Wars",
+   "tr": "Pers; Pers Savaşları"
+  },
+  {
+   "el": "ποιητής",
+   "pos": "noun",
+   "en": "poet",
+   "tr": "şair"
+  },
+  {
+   "el": "Ποιοι",
+   "pos": "pron",
+   "en": "which, who (plural)",
+   "tr": "hangileri, kimler (çoğul)"
+  },
+  {
+   "el": "πολεμήσει",
+   "pos": "verb",
+   "en": "fight (πολεμάω); να πολεμήσει = to fight",
+   "tr": "savaşmak (πολεμάω)"
+  },
+  {
+   "el": "πολεμικά",
+   "pos": "adj",
+   "en": "of war; πολεμικά πλοία = warships",
+   "tr": "savaş; savaş gemileri"
+  },
+  {
+   "el": "Πολυτεχνείου",
+   "pos": "noun",
+   "en": "of the Polytechnic",
+   "tr": "Politeknik'in"
+  },
+  {
+   "el": "πρίγκιπας",
+   "pos": "noun",
+   "en": "prince",
+   "tr": "prens"
+  },
+  {
+   "el": "πρόσφυγες",
+   "pos": "noun",
+   "en": "refugees",
+   "tr": "mülteciler"
+  },
+  {
+   "el": "πρωθυπουργός",
+   "pos": "noun",
+   "en": "prime minister",
+   "tr": "başbakan"
+  },
+  {
+   "el": "Ρωμαϊκή",
+   "pos": "adj",
+   "en": "Roman (feminine); Ρωμαϊκή Αυτοκρατορία = the Roman Empire",
+   "tr": "Roma (dişil); Roma İmparatorluğu"
+  },
+  {
+   "el": "σκοτώθηκε",
+   "pos": "verb",
+   "en": "was killed",
+   "tr": "öldürüldü"
+  },
+  {
+   "el": "Σλάβους",
+   "pos": "noun",
+   "en": "Slavs (accusative plural)",
+   "tr": "Slavları"
+  },
+  {
+   "el": "σπουδαία",
+   "pos": "adj",
+   "en": "great, important (feminine)",
+   "tr": "büyük, önemli (dişil)"
+  },
+  {
+   "el": "Σταυροφόροι",
+   "pos": "noun",
+   "en": "Crusaders, soldiers from Western Europe who went to the Holy Land",
+   "tr": "Haçlılar, Kutsal Topraklar'a giden Batı Avrupalı askerler"
+  },
+  {
+   "el": "Σταυροφόρους",
+   "pos": "noun",
+   "en": "Crusaders (accusative)",
+   "tr": "Haçlıları"
+  },
+  {
+   "el": "Σταυροφόρων",
+   "pos": "noun",
+   "en": "of the Crusaders",
+   "tr": "Haçlıların"
+  },
+  {
+   "el": "στρατιωτικοί",
+   "pos": "noun",
+   "en": "army officers, military men",
+   "tr": "subaylar, askerler"
+  },
+  {
+   "el": "συνέλευση",
+   "pos": "noun",
+   "en": "assembly, meeting of many people",
+   "tr": "meclis, toplantı"
+  },
+  {
+   "el": "σύνορα",
+   "pos": "noun",
+   "en": "borders; τα σύνορά της = its borders",
+   "tr": "sınırlar; onun sınırları"
+  },
+  {
+   "el": "συνταγματική",
+   "pos": "adj",
+   "en": "constitutional (feminine); συνταγματική μοναρχία = constitutional monarchy",
+   "tr": "anayasal (dişil); anayasal monarşi"
+  },
+  {
+   "el": "σχίσμα",
+   "pos": "noun",
+   "en": "schism, the split between the Churches of Rome and Constantinople in 1054",
+   "tr": "bölünme (şizma), 1054'te Roma ve İstanbul Kiliseleri'nin ayrılması"
+  },
+  {
+   "el": "τελείωσε",
+   "pos": "verb",
+   "en": "ended, finished",
+   "tr": "bitti"
+  },
+  {
+   "el": "τελεσίγραφο",
+   "pos": "noun",
+   "en": "ultimatum, a final demand",
+   "tr": "ültimatom, son talep"
+  },
+  {
+   "el": "τύραννος",
+   "pos": "noun",
+   "en": "tyrant: a man who took power by force and ruled alone",
+   "tr": "tiran: gücü zorla alıp tek başına yöneten kişi"
+  },
+  {
+   "el": "φοιτητές",
+   "pos": "noun",
+   "en": "university students",
+   "tr": "üniversite öğrencileri"
+  },
+  {
+   "el": "χρέη",
+   "pos": "noun",
+   "en": "debts",
+   "tr": "borçlar"
+  },
+  {
+   "el": "χρεοκοπία",
+   "pos": "noun",
+   "en": "bankruptcy: a state cannot pay its debts",
+   "tr": "iflas: devletin borçlarını ödeyememesi"
+  },
+  {
+   "el": "χριστιανισμό",
+   "pos": "noun",
+   "en": "Christianity",
+   "tr": "Hristiyanlık"
+  },
+  {
+   "el": "χωρισμένη",
+   "pos": "adj",
+   "en": "divided (feminine)",
+   "tr": "bölünmüş (dişil)"
+  },
+  {
+   "el": "χωρισμός",
+   "pos": "noun",
+   "en": "separation, split",
+   "tr": "ayrılma, bölünme"
+  }
+ ],
+ "names": {
+  "Άρτα": "place",
+  "Όθωνα": "person",
+  "Όθωνας": "person",
+  "Αγγλίας": "place",
+  "Αισχύλος": "person",
+  "Αριστοφάνης": "person",
+  "Ασία": "place",
+  "Βαυαρίας": "place",
+  "Βύρωνας": "person",
+  "Γαλλίας": "place",
+  "Γουδί": "place",
+  "Δανίας": "place",
+  "Επτάνησα": "place",
+  "Ηγεμονίες": "place",
+  "Ηρόδοτος": "person",
+  "Ιπποκράτης": "person",
+  "Ιταλίας": "place",
+  "Καραϊσκάκης": "person",
+  "Κλεισθένης": "person",
+  "Κολοκοτρώνης": "person",
+  "Κομνηνή": "person",
+  "Κύριλλος": "person",
+  "Λονδίνου": "place",
+  "Λυκούργος": "person",
+  "Λωζάνης": "place",
+  "Λόρδος": "person",
+  "Μεθόδιος": "person",
+  "Μεσολόγγι": "place",
+  "Μιχαήλ": "person",
+  "Ναβαρίνου": "place",
+  "Παλαιολόγος": "person",
+  "Παραδουνάβιες": "place",
+  "Ρωσίας": "place",
+  "Ρώμης": "place",
+  "Σαπφώ": "person",
+  "Σπάρτη": "place",
+  "Σπάρτης": "place",
+  "Σόλων": "person",
+  "Φειδίας": "person"
+ }
+}
