@@ -213,6 +213,12 @@ def lint_tags(pack) -> tuple[list[str], list[str]]:
             problems.append(f"{item_id}: exam_task '{tag}' is a {unit.skill} task, but the item's skill is '{item.skill}'")
         if LEVEL_RANK.get(item.level, 0) < LEVEL_RANK[bp.level]:
             notes.append(f"{item_id}: level {item.level} is below {bp.short}; it trains {tag} but does not count as readiness evidence")
+        # the app shuffles a word bank but shows categories (and a match's right side is shown shuffled, its
+        # left side not) in their listed order: answers 0, 1, 2… give the key away (review of A1 form 2, 2026-12-05)
+        answer = getattr(item, "answer", None)
+        if item.type == "categorise" and isinstance(answer, list) and len(answer) >= 3 and answer == sorted(answer):
+            notes.append(f"{item_id}: its answers run in the categories' listed order ({answer}); a learner can guess "
+                         "the key without the text: reorder the categories")
     if untagged and pack.manifest.visibility == "generated":
         notes.append("task items without exam_task (they count only as general practice): " + ", ".join(untagged[:15]))
     return problems, notes

@@ -322,3 +322,16 @@ def test_with_every_form_taken_the_next_step_asks_the_coach_for_one(learner, cat
     from oknos import actions
 
     assert actions.ACTIONS["level-test"].skill == "level-test"
+
+
+def test_validate_notes_a_categorise_key_in_listed_order(tmp_path):
+    from oknos import lint
+
+    root = tmp_path / "p"
+    _write(root, "pack.json", {"id": "p", "title": {"en": "p"}, "version": 1, "levels": ["A2"], "visibility": "generated",
+                               "licence": "private", "source": "t"})
+    _write(root, "items/a.json", [{"id": "places", "type": "categorise", "skill": "listening", "level": "A2",
+                                   "exam_task": "a2ltr.listening.places", "categories": ["α", "β", "γ", "δ"],
+                                   "items": ["ένα", "δύο", "τρία"], "answer": [0, 1, 2]}])
+    pack, problems, _ = packs.load_pack(root, "generated")
+    assert any("listed order" in n for n in lint.lint_tags(pack)[1])

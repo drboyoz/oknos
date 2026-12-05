@@ -1,0 +1,660 @@
+[
+  {
+    "id": "a1f3-read-market",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "lt-a1.reading.notices_tf",
+    "level": "A1",
+    "topics": [
+      "market",
+      "prices"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the text and mark TRUE or FALSE.",
+      "tr": "Metni okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Λαϊκή αγορά\nΝτομάτες: 2 ευρώ το κιλό.\nΑγγούρια: 1 ευρώ το κιλό.\nΦράουλες: 4 ευρώ το κιλό, 2 κιλά 7 ευρώ."
+    },
+    "statements": [
+      {
+        "el": "Δύο κιλά φράουλες κάνουν εφτά ευρώ.",
+        "en": "Two kilos of strawberries cost seven euros.",
+        "tr": "İki kilo çilek yedi avro.",
+        "answer": true
+      },
+      {
+        "el": "Οι ντομάτες κάνουν τρία ευρώ το κιλό.",
+        "en": "The tomatoes cost three euros a kilo.",
+        "tr": "Domatesin kilosu üç avro.",
+        "answer": false
+      }
+    ],
+    "explain": {
+      "en": "\"Φράουλες: … 2 κιλά 7 ευρώ\": two kilos cost seven euros, so the first is true. \"Ντομάτες: 2 ευρώ το κιλό\": two euros, not three, so the second is false.",
+      "tr": "\"Φράουλες: … 2 κιλά 7 ευρώ\": iki kilo yedi avro, birinci doğru. \"Ντομάτες: 2 ευρώ το κιλό\": iki avro, üç değil, ikinci yanlış."
+    }
+  },
+  {
+    "id": "a1f3-read-library",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "lt-a1.reading.notices_tf",
+    "level": "A1",
+    "topics": [
+      "library",
+      "days"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the text and mark TRUE or FALSE.",
+      "tr": "Metni okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Βιβλιοθήκη Πειραιά\nΑπό τη Δευτέρα μέχρι την Πέμπτη: 9:00 – 5:00.\nΤην Παρασκευή: 9:00 – 2:00.\nΣάββατο και Κυριακή κλειστά."
+    },
+    "statements": [
+      {
+        "el": "Την Παρασκευή η βιβλιοθήκη είναι ανοιχτή μέχρι τις πέντε.",
+        "en": "On Friday the library is open until five.",
+        "tr": "Kütüphane cuma günü saat beşe kadar açık.",
+        "answer": false
+      },
+      {
+        "el": "Το Σάββατο η βιβλιοθήκη είναι κλειστή.",
+        "en": "On Saturday the library is closed.",
+        "tr": "Kütüphane cumartesi günü kapalı.",
+        "answer": true
+      }
+    ],
+    "explain": {
+      "en": "\"Την Παρασκευή: 9:00 – 2:00\": on Friday it closes at two, not five, so the first is false. \"Σάββατο και Κυριακή κλειστά\": closed on Saturday, so the second is true.",
+      "tr": "\"Την Παρασκευή: 9:00 – 2:00\": cuma günü ikide kapanıyor, beşte değil, birinci yanlış. \"Σάββατο και Κυριακή κλειστά\": cumartesi kapalı, ikinci doğru."
+    }
+  },
+  {
+    "id": "a1f3-read-card",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "lt-a1.reading.notices_tf",
+    "level": "A1",
+    "topics": [
+      "work",
+      "phone"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the text and mark TRUE or FALSE.",
+      "tr": "Metni okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Λευτέρης Παππάς\nΜηχανικός\nΓραφείο στον Πειραιά, από τη Δευτέρα μέχρι την Παρασκευή, 9:00 – 5:00\nΚινητό: 697 212 45 68"
+    },
+    "statements": [
+      {
+        "el": "Ο Λευτέρης δουλεύει στον Πειραιά.",
+        "en": "Lefteris works in Piraeus.",
+        "tr": "Lefteris Pire'de çalışıyor.",
+        "answer": true
+      },
+      {
+        "el": "Ο Λευτέρης είναι γιατρός.",
+        "en": "Lefteris is a doctor.",
+        "tr": "Lefteris doktor.",
+        "answer": false
+      }
+    ],
+    "explain": {
+      "en": "\"Γραφείο στον Πειραιά\": his office is in Piraeus, so the first is true. The card says \"Μηχανικός\" (engineer), not doctor, so the second is false.",
+      "tr": "\"Γραφείο στον Πειραιά\": ofisi Pire'de, birinci doğru. Kartta \"Μηχανικός\" (mühendis) yazıyor, doktor değil, ikinci yanlış."
+    }
+  },
+  {
+    "id": "a1f3-read-doctor",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "lt-a1.reading.notices_tf",
+    "level": "A1",
+    "topics": [
+      "doctor",
+      "days"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the text and mark TRUE or FALSE.",
+      "tr": "Metni okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Γιατρός: Άννα Παππά\nΔευτέρα, Τετάρτη, Παρασκευή: 9:00 – 1:00.\nΤρίτη και Πέμπτη: 5:00 – 8:00 το βράδυ."
+    },
+    "statements": [
+      {
+        "el": "Την Τρίτη το πρωί η γιατρός είναι εδώ.",
+        "en": "On Tuesday morning the doctor is here.",
+        "tr": "Doktor salı sabahı burada.",
+        "answer": false
+      },
+      {
+        "el": "Την Πέμπτη η γιατρός είναι εδώ το βράδυ.",
+        "en": "On Thursday the doctor is here in the evening.",
+        "tr": "Doktor perşembe günü akşam burada.",
+        "answer": true
+      }
+    ],
+    "explain": {
+      "en": "\"Τρίτη και Πέμπτη: 5:00 – 8:00 το βράδυ\": on Tuesday and Thursday she is there only in the evening. So Tuesday morning is false and Thursday evening is true.",
+      "tr": "\"Τρίτη και Πέμπτη: 5:00 – 8:00 το βράδυ\": salı ve perşembe yalnızca akşam orada. Yani salı sabahı yanlış, perşembe akşamı doğru."
+    }
+  },
+  {
+    "id": "a1f3-read-note",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "lt-a1.reading.notices_tf",
+    "level": "A1",
+    "topics": [
+      "family",
+      "car"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the text and mark TRUE or FALSE.",
+      "tr": "Metni okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Γεια σου, Λυδία!\nΟ αδελφός μου έχει ένα καινούργιο αυτοκίνητο. Είναι μεγάλο και κόκκινο.\nΤην Κυριακή πάω στον Πειραιά με τον αδελφό μου.\nΠέτρος"
+    },
+    "statements": [
+      {
+        "el": "Το αυτοκίνητο είναι μικρό.",
+        "en": "The car is small.",
+        "tr": "Araba küçük.",
+        "answer": false
+      },
+      {
+        "el": "Την Κυριακή ο Πέτρος πάει στον Πειραιά με τον αδελφό του.",
+        "en": "On Sunday Petros goes to Piraeus with his brother.",
+        "tr": "Petros pazar günü kardeşiyle Pire'ye gidiyor.",
+        "answer": true
+      }
+    ],
+    "explain": {
+      "en": "Petros writes \"Είναι μεγάλο και κόκκινο\": the car is big, not small, so the first is false. \"Την Κυριακή πάω στον Πειραιά με τον αδελφό μου\": the second is true.",
+      "tr": "Petros \"Είναι μεγάλο και κόκκινο\" yazıyor: araba büyük, küçük değil, birinci yanlış. \"Την Κυριακή πάω στον Πειραιά με τον αδελφό μου\": ikinci doğru."
+    }
+  },
+  {
+    "id": "a1f3-read-gap-week",
+    "type": "gap_bank",
+    "skill": "reading",
+    "exam_task": "lt-a1.reading.gapbank",
+    "level": "A1",
+    "topics": [
+      "work",
+      "week"
+    ],
+    "rubric": {
+      "el": "Συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+      "en": "Fill the gaps with words from the box. Two words are not needed.",
+      "tr": "Boşlukları kutudaki kelimelerle doldurun. İki kelime fazladır."
+    },
+    "text": "Γεια σου, Μαρία! Τι κάνεις; Εγώ δουλεύω από τη Δευτέρα μέχρι την {1}. Πάω στη δουλειά με το {2} και φεύγω από το σπίτι νωρίς. Το μεσημέρι τρώω στο {3}. Το βράδυ βλέπω {4} και πίνω ένα {5}. Το Σάββατο διαβάζω και ακούω ραδιόφωνο. Την Κυριακή δεν δουλεύω: πάω στο πάρκο με την {6} μου. Φιλιά, Ελένη",
+    "bank": [
+      "Παρασκευή",
+      "λεωφορείο",
+      "εστιατόριο",
+      "τηλεόραση",
+      "τσάι",
+      "αδελφή",
+      "Κυριακή",
+      "καινούργιο"
+    ],
+    "answer": {
+      "1": "Παρασκευή",
+      "2": "λεωφορείο",
+      "3": "εστιατόριο",
+      "4": "τηλεόραση",
+      "5": "τσάι",
+      "6": "αδελφή"
+    },
+    "translation": {
+      "en": "Hi Maria! How are you? I work from Monday to Friday. I go to work by bus and I leave home early. At midday I eat at the restaurant. In the evening I watch television and drink a tea. On Saturday I read and listen to the radio. On Sunday I do not work: I go to the park with my sister. Love, Eleni",
+      "tr": "Merhaba Maria! Nasılsın? Ben pazartesiden cumaya kadar çalışıyorum. İşe otobüsle gidiyorum ve evden erken çıkıyorum. Öğlen lokantada yemek yiyorum. Akşam televizyon izliyorum ve bir çay içiyorum. Cumartesi kitap okuyorum ve radyo dinliyorum. Pazar günü çalışmıyorum: kız kardeşimle parka gidiyorum. Sevgiler, Eleni"
+    },
+    "explain": {
+      "en": "\"μέχρι την Παρασκευή\": not Κυριακή, because the letter says \"Την Κυριακή δεν δουλεύω\". Then \"με το λεωφορείο\" (how you go), \"τρώω στο εστιατόριο\", \"βλέπω τηλεόραση\", \"πίνω ένα τσάι\" and \"με την αδελφή μου\" (a person). \"καινούργιο\" (new) is an adjective and fits no gap.",
+      "tr": "\"μέχρι την Παρασκευή\": Κυριακή değil, çünkü mektupta \"Την Κυριακή δεν δουλεύω\" yazıyor. Sonra \"με το λεωφορείο\" (nasıl gidildiği), \"τρώω στο εστιατόριο\", \"βλέπω τηλεόραση\", \"πίνω ένα τσάι\" ve \"με την αδελφή μου\" (bir kişi). \"καινούργιο\" (yeni) bir sıfat, hiçbir boşluğa uymaz."
+    }
+  },
+  {
+    "id": "a1f3-listen-places",
+    "type": "categorise",
+    "skill": "listening",
+    "exam_task": "lt-a1.listening.places",
+    "level": "A1",
+    "topics": [
+      "places"
+    ],
+    "rubric": {
+      "el": "Ακούστε τους διαλόγους. Πού γίνεται κάθε διάλογος; Δύο μέρη περισσεύουν.",
+      "en": "Listen to the dialogues. Where does each one happen? Two places are not needed.",
+      "tr": "Diyalogları dinleyin. Her diyalog nerede geçiyor? İki yer fazladır."
+    },
+    "stimulus": {
+      "tts": "Διάλογος ένα. — Καλησπέρα. Τι θα θέλατε; — Ρύζι και ένα νερό, παρακαλώ. Και ένα γλυκό για το παιδί. Διάλογος δύο. — Καλημέρα. Στην Καλλιθέα, παρακαλώ. Πόσο κάνει; — Δώδεκα ευρώ. Κάνει μισή ώρα. Διάλογος τρία. — Καλημέρα. Θέλω αυτά τα δύο βιβλία. — Η κάρτα σας, παρακαλώ. — Ορίστε. Διάλογος τέσσερα. — Τι ωραίο πάρκο! — Ναι, και σήμερα κάνει ζέστη. Τα παιδιά είναι εκεί, κοντά στο νερό. Διάλογος πέντε. — Καλημέρα, παιδιά! Σήμερα γράφουμε στα ελληνικά. — Καλημέρα, κυρία!",
+      "plays": 2
+    },
+    "categories": [
+      "στο πάρκο",
+      "στο θέατρο",
+      "στη βιβλιοθήκη",
+      "στο εστιατόριο",
+      "στο σχολείο",
+      "στο ταξί",
+      "στο νοσοκομείο"
+    ],
+    "items": [
+      "Διάλογος 1",
+      "Διάλογος 2",
+      "Διάλογος 3",
+      "Διάλογος 4",
+      "Διάλογος 5"
+    ],
+    "answer": [
+      3,
+      5,
+      2,
+      0,
+      4
+    ],
+    "explain": {
+      "en": "Dialogue 1: \"Τι θα θέλατε;\" and an order of rice, water and a sweet: the restaurant. Dialogue 2: a place to go (\"Στην Καλλιθέα, παρακαλώ\"), its price and \"Κάνει μισή ώρα\": the taxi. Dialogue 3: \"αυτά τα δύο βιβλία\" and \"Η κάρτα σας\": the library. Dialogue 4: \"Τι ωραίο πάρκο!\": the park. Dialogue 5: \"παιδιά\", \"κυρία\" and \"Σήμερα γράφουμε\": the school. Nobody speaks of a play or of being ill, so the theatre and the hospital are not needed.",
+      "tr": "1. diyalog: \"Τι θα θέλατε;\" ve pilav, su ve tatlı siparişi: lokanta. 2. diyalog: gidilecek yer (\"Στην Καλλιθέα, παρακαλώ\"), ücret ve \"Κάνει μισή ώρα\": taksi. 3. diyalog: \"αυτά τα δύο βιβλία\" ve \"Η κάρτα σας\": kütüphane. 4. diyalog: \"Τι ωραίο πάρκο!\": park. 5. diyalog: \"παιδιά\", \"κυρία\" ve \"Σήμερα γράφουμε\": okul. Kimse bir oyundan ya da hastalıktan söz etmiyor: tiyatro ve hastane fazladır."
+    }
+  },
+  {
+    "id": "a1f3-listen-fill-bag",
+    "type": "gap_bank",
+    "skill": "listening",
+    "exam_task": "lt-a1.listening.fill",
+    "level": "A1",
+    "topics": [
+      "lost bag",
+      "phone"
+    ],
+    "rubric": {
+      "el": "Ακούστε το μήνυμα και συμπληρώστε τις πληροφορίες. Δύο λέξεις περισσεύουν.",
+      "en": "Listen to the message and fill in the information. Two words are not needed.",
+      "tr": "Mesajı dinleyin ve bilgileri tamamlayın. İki kelime fazladır."
+    },
+    "stimulus": {
+      "tts": "Γεια σου, Αϊσέ. Είμαι η Ελένη. Η τσάντα σου δεν είναι στο σπίτι μου. Είναι στο γραφείο μου, στην Ομόνοια. Είναι μικρή και κόκκινη, όχι μαύρη. Μέσα έχει ένα βιβλίο και ένα νερό. Αύριο είμαι στη δουλειά από τις εννιά μέχρι τις πέντε. Φιλιά!",
+      "plays": 2
+    },
+    "text": "Τι: η {1}. Πού: στο {2}. Πώς είναι: {3}. Μέσα: ένα βιβλίο και ένα {4}. Η Ελένη είναι στη δουλειά μέχρι τις {5}.",
+    "bank": [
+      "τσάντα",
+      "γραφείο",
+      "κόκκινη",
+      "νερό",
+      "πέντε",
+      "μαύρη",
+      "σπίτι"
+    ],
+    "answer": {
+      "1": "τσάντα",
+      "2": "γραφείο",
+      "3": "κόκκινη",
+      "4": "νερό",
+      "5": "πέντε"
+    },
+    "explain": {
+      "en": "\"Η τσάντα σου\" is what Eleni has. \"δεν είναι στο σπίτι μου. Είναι στο γραφείο μου\": at the office, not at home. \"μικρή και κόκκινη, όχι μαύρη\": red, not black. \"Μέσα έχει ένα βιβλίο και ένα νερό\". \"από τις εννιά μέχρι τις πέντε\": until five; nine is when she starts.",
+      "tr": "\"Η τσάντα σου\" Eleni'de olan şey. \"δεν είναι στο σπίτι μου. Είναι στο γραφείο μου\": evde değil, ofiste. \"μικρή και κόκκινη, όχι μαύρη\": kırmızı, siyah değil. \"Μέσα έχει ένα βιβλίο και ένα νερό\". \"από τις εννιά μέχρι τις πέντε\": beşe kadar; dokuz, işe başladığı saat."
+    }
+  },
+  {
+    "id": "a1f3-listen-call-q1",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "lt-a1.listening.mcq",
+    "level": "A1",
+    "topics": [
+      "friends",
+      "travel"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "tts": "— Γεια σου, Αϊσέ! Τι κάνεις; — Καλά! Νίκο, αύριο θα πάω στη Θεσσαλονίκη, στη Λυδία. — Ωραία! Με το λεωφορείο; — Όχι, με το αυτοκίνητό μου. Θα φύγω στις έξι το πρωί και θα είμαι εκεί στη μία. — Πολύ νωρίς! Θα είσαι εκεί μέχρι την Παρασκευή; — Η Λυδία δουλεύει μέχρι την Παρασκευή. Εγώ θα είμαι εκεί μέχρι την Κυριακή. — Θα δώσεις αυτό το βιβλίο στη Λυδία; — Ναι, εντάξει. — Ευχαριστώ! Γεια σου!",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Πού πάει η Αϊσέ αύριο;",
+      "en": "Where is Ayşe going tomorrow?",
+      "tr": "Ayşe yarın nereye gidiyor?"
+    },
+    "options": [
+      "Στον Πειραιά.",
+      "Στη Θεσσαλονίκη.",
+      "Στην Πάτρα."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "Ayşe says \"Αύριο θα πάω στη Θεσσαλονίκη\" (tomorrow I will go to Thessaloniki).",
+      "tr": "Ayşe \"Αύριο θα πάω στη Θεσσαλονίκη\" diyor (yarın Selanik'e gideceğim)."
+    }
+  },
+  {
+    "id": "a1f3-listen-call-q2",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "lt-a1.listening.mcq",
+    "level": "A1",
+    "topics": [
+      "friends",
+      "travel"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "tts": "— Γεια σου, Αϊσέ! Τι κάνεις; — Καλά! Νίκο, αύριο θα πάω στη Θεσσαλονίκη, στη Λυδία. — Ωραία! Με το λεωφορείο; — Όχι, με το αυτοκίνητό μου. Θα φύγω στις έξι το πρωί και θα είμαι εκεί στη μία. — Πολύ νωρίς! Θα είσαι εκεί μέχρι την Παρασκευή; — Η Λυδία δουλεύει μέχρι την Παρασκευή. Εγώ θα είμαι εκεί μέχρι την Κυριακή. — Θα δώσεις αυτό το βιβλίο στη Λυδία; — Ναι, εντάξει. — Ευχαριστώ! Γεια σου!",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Πώς πάει;",
+      "en": "How is she going?",
+      "tr": "Nasıl gidiyor?"
+    },
+    "options": [
+      "Με το λεωφορείο.",
+      "Με το μετρό.",
+      "Με το αυτοκίνητό της."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "Nikos asks \"Με το λεωφορείο;\", but Ayşe answers \"Όχι, με το αυτοκίνητό μου\" (no, in my car).",
+      "tr": "Nikos \"Με το λεωφορείο;\" diye soruyor, ama Ayşe \"Όχι, με το αυτοκίνητό μου\" diyor (hayır, kendi arabamla)."
+    }
+  },
+  {
+    "id": "a1f3-listen-call-q3",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "lt-a1.listening.mcq",
+    "level": "A1",
+    "topics": [
+      "friends",
+      "travel"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "tts": "— Γεια σου, Αϊσέ! Τι κάνεις; — Καλά! Νίκο, αύριο θα πάω στη Θεσσαλονίκη, στη Λυδία. — Ωραία! Με το λεωφορείο; — Όχι, με το αυτοκίνητό μου. Θα φύγω στις έξι το πρωί και θα είμαι εκεί στη μία. — Πολύ νωρίς! Θα είσαι εκεί μέχρι την Παρασκευή; — Η Λυδία δουλεύει μέχρι την Παρασκευή. Εγώ θα είμαι εκεί μέχρι την Κυριακή. — Θα δώσεις αυτό το βιβλίο στη Λυδία; — Ναι, εντάξει. — Ευχαριστώ! Γεια σου!",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Τι ώρα φεύγει;",
+      "en": "What time does she leave?",
+      "tr": "Saat kaçta yola çıkıyor?"
+    },
+    "options": [
+      "Στις έξι το πρωί.",
+      "Στη μία.",
+      "Στις έξι το βράδυ."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "\"Θα φύγω στις έξι το πρωί\": she leaves at six in the morning, and Nikos says \"Πολύ νωρίς!\". One o'clock is when she will be there (\"θα είμαι εκεί στη μία\").",
+      "tr": "\"Θα φύγω στις έξι το πρωί\": sabah altıda yola çıkıyor; Nikos da \"Πολύ νωρίς!\" diyor. Saat bir, orada olacağı saat (\"θα είμαι εκεί στη μία\")."
+    }
+  },
+  {
+    "id": "a1f3-listen-call-q4",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "lt-a1.listening.mcq",
+    "level": "A1",
+    "topics": [
+      "friends",
+      "travel"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "tts": "— Γεια σου, Αϊσέ! Τι κάνεις; — Καλά! Νίκο, αύριο θα πάω στη Θεσσαλονίκη, στη Λυδία. — Ωραία! Με το λεωφορείο; — Όχι, με το αυτοκίνητό μου. Θα φύγω στις έξι το πρωί και θα είμαι εκεί στη μία. — Πολύ νωρίς! Θα είσαι εκεί μέχρι την Παρασκευή; — Η Λυδία δουλεύει μέχρι την Παρασκευή. Εγώ θα είμαι εκεί μέχρι την Κυριακή. — Θα δώσεις αυτό το βιβλίο στη Λυδία; — Ναι, εντάξει. — Ευχαριστώ! Γεια σου!",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Μέχρι ποια ημέρα είναι η Αϊσέ στη Θεσσαλονίκη;",
+      "en": "Until which day is Ayşe in Thessaloniki?",
+      "tr": "Ayşe hangi güne kadar Selanik'te?"
+    },
+    "options": [
+      "Μέχρι την Τετάρτη.",
+      "Μέχρι την Παρασκευή.",
+      "Μέχρι την Κυριακή."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "\"Εγώ θα είμαι εκεί μέχρι την Κυριακή\". Friday is how long Lydia works (\"Η Λυδία δουλεύει μέχρι την Παρασκευή\").",
+      "tr": "\"Εγώ θα είμαι εκεί μέχρι την Κυριακή\". Cuma, Lydia'nın çalıştığı son gün (\"Η Λυδία δουλεύει μέχρι την Παρασκευή\")."
+    }
+  },
+  {
+    "id": "a1f3-listen-call-q5",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "lt-a1.listening.mcq",
+    "level": "A1",
+    "topics": [
+      "friends",
+      "travel"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "tts": "— Γεια σου, Αϊσέ! Τι κάνεις; — Καλά! Νίκο, αύριο θα πάω στη Θεσσαλονίκη, στη Λυδία. — Ωραία! Με το λεωφορείο; — Όχι, με το αυτοκίνητό μου. Θα φύγω στις έξι το πρωί και θα είμαι εκεί στη μία. — Πολύ νωρίς! Θα είσαι εκεί μέχρι την Παρασκευή; — Η Λυδία δουλεύει μέχρι την Παρασκευή. Εγώ θα είμαι εκεί μέχρι την Κυριακή. — Θα δώσεις αυτό το βιβλίο στη Λυδία; — Ναι, εντάξει. — Ευχαριστώ! Γεια σου!",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Τι έχει ο Νίκος για τη Λυδία;",
+      "en": "What does Nikos have for Lydia?",
+      "tr": "Nikos'un Lydia için ne var?"
+    },
+    "options": [
+      "Ένα βιβλίο.",
+      "Ένα κινητό.",
+      "Μια τσάντα."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "Nikos asks \"Θα δώσεις αυτό το βιβλίο στη Λυδία;\" (will you give this book to Lydia?), and Ayşe says yes.",
+      "tr": "Nikos \"Θα δώσεις αυτό το βιβλίο στη Λυδία;\" diye soruyor (bu kitabı Lydia'ya verir misin?), Ayşe de evet diyor."
+    }
+  },
+  {
+    "id": "a1f3-write-note",
+    "type": "write",
+    "skill": "writing",
+    "exam_task": "lt-a1.writing.note",
+    "level": "A1",
+    "topics": [
+      "home",
+      "friends"
+    ],
+    "rubric": {
+      "el": "Γράψτε ένα μήνυμα (25–35 λέξεις).",
+      "en": "Write a message (25–35 words).",
+      "tr": "Bir mesaj yazın (25–35 kelime)."
+    },
+    "prompt": {
+      "el": "Η φίλη σας η Λυδία ρωτάει: «Πού μένεις;» Γράψτε ένα μήνυμα στη Λυδία. Πείτε πού μένετε, πώς είναι το σπίτι σας (μεγάλο ή μικρό, παλιό ή καινούργιο) και με ποιον μένετε.",
+      "en": "Your friend Lydia asks: \"Where do you live?\" Write a message to Lydia. Say where you live, what your home is like (big or small, old or new) and who you live with.",
+      "tr": "Arkadaşınız Lydia soruyor: \"Nerede oturuyorsun?\" Lydia'ya bir mesaj yazın. Nerede oturduğunuzu, evinizin nasıl olduğunu (büyük mü küçük mü, eski mi yeni mi) ve kiminle oturduğunuzu yazın."
+    },
+    "words": [
+      25,
+      35
+    ],
+    "must_include": [
+      {
+        "en": "where you live",
+        "tr": "nerede oturuyorsunuz"
+      },
+      {
+        "en": "what your home is like",
+        "tr": "eviniz nasıl"
+      },
+      {
+        "en": "who you live with",
+        "tr": "kiminle oturuyorsunuz"
+      }
+    ],
+    "explain": {
+      "en": "A good message greets Lydia and says where you live (\"Το σπίτι μου είναι στην Καλλιθέα\"), what the home is like (\"Είναι μικρό και καινούργιο\") and who you live with (\"Μένω με την αδελφή μου\"), in 25–35 words.",
+      "tr": "İyi bir mesaj Lydia'yı selamlar ve nerede oturduğunu (\"Το σπίτι μου είναι στην Καλλιθέα\"), evin nasıl olduğunu (\"Είναι μικρό και καινούργιο\") ve kiminle oturduğunu (\"Μένω με την αδελφή μου\") söyler; 25–35 kelime."
+    },
+    "source": {
+      "model_answer": "Γεια σου, Λυδία! Το σπίτι μου είναι στην Καλλιθέα. Είναι μικρό και καινούργιο. Μένω με την αδελφή μου. Η κουζίνα είναι μεγάλη και ωραία. Φιλιά, Αϊσέ"
+    }
+  },
+  {
+    "id": "a1f3-speak-personal",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "lt-a1.speaking.personal",
+    "level": "A1",
+    "topics": [
+      "personal"
+    ],
+    "rubric": {
+      "el": "Απαντήστε στις ερωτήσεις.",
+      "en": "Answer the questions.",
+      "tr": "Soruları cevaplayın."
+    },
+    "prompt": {
+      "el": "Τι ώρα ξυπνάτε; Τι πίνετε και τι τρώτε το πρωί; Τι κάνετε το Σάββατο;",
+      "en": "What time do you wake up? What do you drink and eat in the morning? What do you do on Saturday?",
+      "tr": "Saat kaçta uyanıyorsunuz? Sabah ne içiyor ve ne yiyorsunuz? Cumartesi ne yapıyorsunuz?"
+    },
+    "seconds": 60,
+    "model": {
+      "el": "Ξυπνάω στις εφτά. Το πρωί πίνω έναν ελληνικό καφέ και τρώω ψωμί με τυρί. Το Σάββατο τρώω με τους φίλους μου. Το βράδυ βλέπω τηλεόραση.",
+      "en": "I wake up at seven. In the morning I drink a Greek coffee and eat bread with cheese. On Saturday I eat with my friends. In the evening I watch television.",
+      "tr": "Yedide uyanıyorum. Sabah bir Yunan kahvesi içiyorum ve peynirli ekmek yiyorum. Cumartesi arkadaşlarımla yemek yiyorum. Akşam televizyon izliyorum."
+    },
+    "useful": [
+      "Ξυπνάω στις…",
+      "Το πρωί πίνω…",
+      "Το Σάββατο πάω…",
+      "Το βράδυ…"
+    ],
+    "explain": {
+      "en": "Answer all three questions in full sentences, then add one detail (where, when, with whom).",
+      "tr": "Üç soruyu da tam cümlelerle cevaplayın, sonra bir ayrıntı ekleyin (nerede, ne zaman, kiminle)."
+    }
+  },
+  {
+    "id": "a1f3-speak-picture",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "lt-a1.speaking.picture",
+    "level": "A1",
+    "topics": [
+      "bus station"
+    ],
+    "rubric": {
+      "el": "Κοιτάξτε τη φωτογραφία και πείτε τι βλέπετε.",
+      "en": "Look at the picture and say what you see.",
+      "tr": "Fotoğrafa bakın ve ne gördüğünüzü söyleyin."
+    },
+    "ask": {
+      "en": "The picture shows a bus stop. A big white bus has stopped. A young woman with long wavy hair and a yellow jacket gets off, pulling a blue suitcase, and waves; a friend with dark hair and a shoulder bag stands waiting with her arms open. Say where they are, who the people are, what they do and what you see.",
+      "tr": "Fotoğrafta bir otobüs durağı var. Büyük beyaz bir otobüs durmuş. Uzun dalgalı saçlı, sarı ceketli genç bir kadın mavi bir bavul çekerek iniyor ve el sallıyor; koyu saçlı, omzunda çanta olan bir arkadaşı kollarını açmış bekliyor. Nerede olduklarını, insanların kim olduğunu, ne yaptıklarını ve ne gördüğünüzü söyleyin."
+    },
+    "stimulus": {
+      "pictures": [
+        "scene-ch11-stathmos.webp"
+      ]
+    },
+    "prompt": {
+      "el": "Τι βλέπετε στη φωτογραφία; Πού είναι; Τι κάνουν;",
+      "en": "What do you see in the picture? Where are they? What are they doing?",
+      "tr": "Fotoğrafta ne görüyorsunuz? Neredeler? Ne yapıyorlar?"
+    },
+    "seconds": 60,
+    "model": {
+      "el": "Βλέπω ένα μεγάλο λεωφορείο στη στάση. Μια κοπέλα κατεβαίνει από το λεωφορείο. Έχει μια βαλίτσα. Η φίλη της έχει μια κόκκινη τσάντα και περιμένει.",
+      "en": "I see a big bus at the stop. A young woman is getting off the bus. She has a suitcase. Her friend has a red bag and is waiting.",
+      "tr": "Durakta büyük bir otobüs görüyorum. Genç bir kadın otobüsten iniyor. Bir bavulu var. Arkadaşının kırmızı bir çantası var ve bekliyor."
+    },
+    "useful": [
+      "Βλέπω…",
+      "Μια κοπέλα κατεβαίνει…",
+      "Η φίλη της…",
+      "Το λεωφορείο είναι…"
+    ],
+    "explain": {
+      "en": "Say where they are, who is there, what they do, and two things you see.",
+      "tr": "Nerede olduklarını, kimlerin orada olduğunu, ne yaptıklarını ve gördüğünüz iki şeyi söyleyin."
+    }
+  },
+  {
+    "id": "a1f3-speak-exchange",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "lt-a1.speaking.exchange",
+    "level": "A1",
+    "topics": [
+      "phone",
+      "work"
+    ],
+    "rubric": {
+      "el": "Μιλήστε στο τηλέφωνο.",
+      "en": "Speak on the phone.",
+      "tr": "Telefonda konuşun."
+    },
+    "ask": {
+      "en": "You are on the phone with an office because you want a job. Say good morning, give your name and give your mobile number, one digit at a time.",
+      "tr": "İş istediğiniz için bir ofisle telefonda konuşuyorsunuz. Günaydın deyin, adınızı söyleyin ve cep numaranızı rakam rakam söyleyin."
+    },
+    "prompt": {
+      "el": "Μιλάτε στο τηλέφωνο με ένα γραφείο. Θέλετε μια δουλειά. Πείτε καλημέρα, πείτε το όνομά σας και πείτε το κινητό σας.",
+      "en": "You are on the phone with an office. You want a job. Say good morning, say your name and say your mobile number.",
+      "tr": "Bir ofisle telefonda konuşuyorsunuz. Bir iş istiyorsunuz. Günaydın deyin, adınızı söyleyin ve cep numaranızı söyleyin."
+    },
+    "seconds": 45,
+    "model": {
+      "el": "Καλημέρα σας. Με λένε Αϊσέ Γιλμάζ. Θέλω μια δουλειά. Το κινητό μου είναι έξι, εννιά, οχτώ, τρία, ένα, εφτά, δύο, πέντε, πέντε, έξι. Ευχαριστώ, γεια σας!",
+      "en": "Good morning. My name is Ayşe Yılmaz. I want a job. My mobile is six, nine, eight, three, one, seven, two, five, five, six. Thank you, goodbye!",
+      "tr": "Günaydın. Adım Ayşe Yılmaz. Bir iş istiyorum. Cep numaram altı, dokuz, sekiz, üç, bir, yedi, iki, beş, beş, altı. Teşekkürler, hoşça kalın!"
+    },
+    "useful": [
+      "Καλημέρα σας.",
+      "Με λένε…",
+      "Το κινητό μου είναι…",
+      "Ευχαριστώ!"
+    ],
+    "explain": {
+      "en": "A complete call greets, gives the name, says what you want and gives the number digit by digit.",
+      "tr": "Tam bir telefon konuşması selamlar, adı söyler, ne istendiğini söyler ve numarayı rakam rakam verir."
+    }
+  }
+]

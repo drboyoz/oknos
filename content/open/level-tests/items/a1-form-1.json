@@ -242,13 +242,13 @@
       "plays": 2
     },
     "categories": [
-      "στην καφετέρια",
-      "στο περίπτερο",
-      "στο μετρό",
       "στη λαϊκή",
-      "στον φούρνο",
+      "στην καφετέρια",
       "στο νοσοκομείο",
-      "στο ξενοδοχείο"
+      "στο περίπτερο",
+      "στο ξενοδοχείο",
+      "στο μετρό",
+      "στον φούρνο"
     ],
     "items": [
       "Διάλογος 1",
@@ -258,11 +258,11 @@
       "Διάλογος 5"
     ],
     "answer": [
-      0,
       1,
-      2,
       3,
-      4
+      5,
+      0,
+      6
     ],
     "explain": {
       "en": "The words decide each one: a table for two and coffees, \"έναν ελληνικό και έναν φραπέ\" (café); a newspaper and chewing gum (kiosk); \"αυτό το μετρό πάει στην Ομόνοια;\" (metro); tomatoes at two euros a kilo (street market); half a kilo of bread and a cheese pie (bakery). Nobody is ill and nobody wants a room, so the hospital and the hotel are not needed.",
