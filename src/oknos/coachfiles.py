@@ -293,6 +293,9 @@ class Plan(Strict):
 class MockSection(Strict):
     unit: str
     items: list[str] = Field(min_length=1)  # item keys, in paper order
+    # An official paper whose unit splits its points differently from the blueprint (an older
+    # paper): task id -> points, summing to the unit's points. The section is scored with it.
+    points: dict[str, float] | None = None
 
 
 class MockDef(Strict):

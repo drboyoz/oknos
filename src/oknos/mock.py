@@ -101,6 +101,7 @@ def definitions(catalog: Catalog) -> list[dict]:
                 if wrong:
                     problems.append(f"{s.unit}: {len(wrong)} item(s) are not tagged with a {s.unit} task of "
                                     f"{bp.id} ({', '.join(wrong[:3])})")
+                problems += split_problems(s, unit)
             sections.append({"unit": s.unit, "items": len(s.items),
                              "minutes": unit.minutes if unit else None, "points": unit.points if unit else None})
         held = [k for s in m.sections for k in s.items if k in catalog.items and catalog.items[k][1].status != "ok"]
@@ -111,6 +112,26 @@ def definitions(catalog: Catalog) -> list[dict]:
                     "held_back": len(held),
                     "sections": sections, "problems": problems, "ok": not problems})
     return out
+
+
+def split_problems(section: coachfiles.MockSection, unit: exams.UnitSpec) -> list[str]:
+    """A section's own points split (an older paper's) must name the unit's tasks and add up."""
+    if section.points is None:
+        return []
+    tasks = {t.id for t in unit.tasks}
+    out = [f"{unit.id}: points for {t}, which is not a task of {unit.id}" for t in section.points if t not in tasks]
+    if abs(sum(section.points.values()) - unit.points) > 1e-6:
+        out.append(f"{unit.id}: the section's points add up to {sum(section.points.values()):g}, not {unit.points}")
+    return out
+
+
+def task_points(run_mock_id: str, unit: exams.UnitSpec) -> dict[str, float]:
+    """Each task's points in this mock's section: the paper's own split if it has one, else the blueprint's."""
+    m = next((m for m in coachfiles.mocks() if m.id == run_mock_id), None)
+    sec = next((s for s in m.sections if s.unit == unit.id), None) if m else None
+    if sec is not None and sec.points is not None:
+        return dict(sec.points)
+    return {t.id: t.points for t in unit.tasks}
 
 
 def _official(catalog: Catalog, m: coachfiles.MockDef) -> bool:
@@ -370,15 +391,17 @@ def close_section(conn: sqlite3.Connection, catalog: Catalog, section_id: int, b
                   "submissions": submissions, "tasks": {}}
         if unit.marked_by == "app":
             points = out_of = 0.0
+            split = task_points(run["mock_id"], unit)
             for t in unit.tasks:
-                if t.id in per_task:
+                if t.id in per_task and split.get(t.id):
                     right, total = per_task[t.id]
-                    got = t.points * right / total if total else 0.0
-                    result["tasks"][t.id] = {"points": round(got, 2), "out_of": t.points,
+                    worth = split[t.id]
+                    got = worth * right / total if total else 0.0
+                    result["tasks"][t.id] = {"points": round(got, 2), "out_of": worth,
                                              "right": round(right, 2), "questions": int(total)}
                     points += got
-                    out_of += t.points
-            result.update(points=round(points, 1), out_of=out_of, complete=out_of == unit.points)
+                    out_of += worth
+            result.update(points=round(points, 1), out_of=out_of, complete=abs(out_of - unit.points) < 1e-6)
         else:
             result.update(points=None, out_of=unit.points, waiting_for_coach=bool(submissions))
         now = db.now()

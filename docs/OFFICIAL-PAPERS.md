@@ -44,7 +44,7 @@ Say **"set up the official papers"** to your agent (Claude Code, Codex, or anoth
    - the photos of the oral paper go with the speaking task;
    - each task's worked example (question 0, printed with its answer) becomes a **sample**, not a scored question;
 4. checks every auto-marked question against the official answer key: the key's answer is taken, the agent solves the question again from the paper alone, and where they disagree it re-checks the conversion; what it cannot reconcile is marked `needs_review` and left out of the mock;
-5. writes **one mock per paper** in the pack (`mocks/a2ltr-<session>.json`), with the real sections, times and points.
+5. writes **one mock per paper** in the pack (`mocks/a2ltr-<session>.json`), with the real sections, times and points. An older paper that splits a unit's points differently from today's format carries its own split (a section's `points`), so it is scored as it was marked.
 
 The pack says `"mock_only": true` in its `pack.json`. That means:
 

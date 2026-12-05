@@ -143,11 +143,14 @@ def pack_checks(pack: Pack) -> tuple[list[str], list[str]]:
             problems.append(f"{rel}: unknown exam '{m.blueprint}'")
             continue
         counts: Counter[str] = Counter()
+        split: dict[str, float] = {}
         for s in m.sections:
             unit = bp.unit(s.unit)
             if unit is None:
                 problems.append(f"{rel}: {bp.id} has no unit '{s.unit}'")
                 continue
+            problems += [f"{rel}: {p}" for p in mock.split_problems(s, unit)]
+            split.update(s.points or {})
             tasks = {t.id for t in unit.tasks}
             for key in s.items:
                 in_mocks.add(key)
@@ -166,7 +169,9 @@ def pack_checks(pack: Pack) -> tuple[list[str], list[str]]:
         for u in bp.units:
             for t in u.tasks:
                 if counts.get(t.id, 0) != t.questions:
-                    notes.append(f"{rel}: {t.id} has {counts.get(t.id, 0)} question(s); the blueprint says {t.questions}")
+                    worth = f", worth {split[t.id]:g} points in this paper" if t.id in split else ""
+                    notes.append(f"{rel}: {t.id} has {counts.get(t.id, 0)} question(s){worth}; "
+                                 f"the blueprint says {t.questions}")
     if pack.manifest.mock_only:
         if not files:
             notes.append(f"{name}: mock_only, but there is no mock in mocks/: its items are never shown")

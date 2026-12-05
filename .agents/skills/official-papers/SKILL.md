@@ -51,7 +51,7 @@ Write `content/private/official-a2ltr/items/<session>.json` (session in lower ca
 - the type the paper's task really is: `match`, `mcq` (one item per question), `categorise`, `gap_bank` (one item per gapped text, the whole bank including its spare words), `true_false` (one item per notice or text), `write` (`words` as the paper says, `must_include` its points), `speak` (one per part, a short model answer in simple A2 Greek you write, `useful` phrases, realistic `seconds`). A task that fits no type: the closest one, said in a short parenthesis in the rubric's `en`/`tr`;
 - the Greek exactly as printed (repair only extraction damage); rubric `el` as printed, `en` and `tr` your own translations;
 - `source`: `{"doc": "<PDF name>", "page": n, "key": "<key PDF name>", "key_page": n, "part": "...", "paper": "<session as printed>"}`;
-- **listening**: copy the MP3 into the pack as `audio/a2ltr-<session>-listening.mp3`; each item gets `stimulus.audio`, `start`/`end` (seconds, the instructions and both plays included where the exam plays it twice), `plays`, and `tts` (the transcript of that part). Items of one recording share one range: in a mock they share the plays;
+- **listening**: copy the MP3 into the pack as `audio/a2ltr-<session>-listening.mp3`; each item gets `stimulus.audio`, `start`/`end` (seconds: from the part's instructions to the end of what the exam plays, both plays included where it plays it twice), `plays` (how often the learner may start that range: **1 when the range already holds both plays**, 2 only when it holds a single play), and `tts` (the transcript of that part). Items of one recording share one range: in a mock they share the plays;
 - **photos** (the oral paper's photos, picture options): extract them into `pictures/<session>-<name>.webp` (under ~150 KB) and give the item `stimulus.pictures` (one or two; two are labelled α and β). A picture that is an option becomes a few Greek words, said in the rubric's parenthesis;
 - **the worked examples** (question 0, ΠΑΡΑΔΕΙΓΜΑ, printed with its answer) are never scored items. Put one per task in `samples/<session>.json`: `[{"paper": "2026Α", "task": "<exam_task>", "rubric": {"el", "en", "tr"}, "question": "<as printed>", "answer": "<as printed>"}]`. The Exam screen shows a few of them, from this copy, because the paper itself prints them answered.
 
@@ -76,7 +76,7 @@ Write `content/private/official-a2ltr/mocks/a2ltr-<session>.json`:
               {"unit": "writing", "items": ["..."]}, {"unit": "speaking", "items": ["..."]}]}
 ```
 
-`created` is the session's date; the id equals the file name; every scored item of the paper in paper order. The app lists these mocks on the Exam screen by itself, newest first, with the real times and points. Nobody writes them into `learner/coach/mocks/`.
+`created` is the session's date; the id equals the file name; every scored item of the paper in paper order. **An older paper may split a unit's points differently** (2024's reading: 10 + 10 over two true/false tasks, no gapped text): give that section the paper's own split, `"points": {"a2ltr.reading.notices_tf": 20}`, every task it has, adding up to the unit's points; the app scores the section with it. Leave it out when the paper matches the blueprint. The app lists these mocks on the Exam screen by itself, newest first, with the real times and points. Nobody writes them into `learner/coach/mocks/`.
 
 ## 7. Validate and finish
 

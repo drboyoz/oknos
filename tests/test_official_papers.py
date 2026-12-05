@@ -170,3 +170,28 @@ def test_validate_checks_a_packs_mocks(papers):
     _write(papers / "mocks" / "a2ltr-p1.json", bad)
     found, _ = official.pack_checks(pack)
     assert any("not a task of history" in p for p in found)
+
+
+def test_an_older_paper_scores_with_its_own_points_split(papers, learner):
+    from test_scheduler import _answer
+
+    path = papers / "mocks" / "a2ltr-p1.json"
+    m = json.loads(path.read_text(encoding="utf-8"))
+    m["sections"][1]["points"] = {"a2ltr.reading.notices_tf": 20}  # this paper has no gapped text
+    _write(path, m)
+    cat = packs.load_all()
+    assert next(d for d in mock.definitions(cat) if d["id"] == "a2ltr-p1")["ok"]
+    conn = db.open_db()
+    packs.sync_items(conn, cat)
+    _clock(date(2026, 12, 5), 10)
+    run = mock.start_run(conn, cat, "a2ltr-p1")
+    sid = mock.start_section(conn, cat, run, "reading")
+    for c in mock.section_view(conn, sid)["cards"]:
+        mock.save_answer(conn, cat, sid, c["item_key"], _answer(c, cat.items[c["item_key"]][1], True))
+    res = mock.close_section(conn, cat, sid, "learner")
+    assert res["points"] == 20 and res["out_of"] == 20 and res["complete"]
+    # a split that does not add up is a problem, and the mock cannot start
+    m["sections"][1]["points"] = {"a2ltr.reading.notices_tf": 12}
+    _write(path, m)
+    d = next(d for d in mock.definitions(cat) if d["id"] == "a2ltr-p1")
+    assert not d["ok"] and any("add up to 12" in p for p in d["problems"])
