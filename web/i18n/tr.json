@@ -1172,5 +1172,6 @@
   "ns_form_ask": "Yeni bir {level} test formu",
   "ns_form_ask_why": "{level} derslerini bitirdin ve var olan bütün formları çözdün. Koç yeni bir form yazabilir; iki kez kontrol eder ve cevaplara bakmadan çözer.",
   "ns_form_ask_retake": "{unit} çizginin altında kalalı bir hafta oldu ve bütün {level} formlarını çözdün. Koç tekrar için yeni bir form yazabilir.",
-  "ns_form_ask_go": "Koça sor"
+  "ns_form_ask_go": "Koça sor",
+  "op_keep_two": "Sınavından önceki son altı haftaya ikisini görülmemiş olarak sakla: bir kez görülen kâğıt artık seni ölçmez. Sıradaki adımın buna göre seçilir."
 }

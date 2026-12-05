@@ -62,7 +62,8 @@ Write `<learner_dir>/coach/plan.json` (COACHING §11). Weeks start on Monday; co
   - **B1** needs all four skills at 60%. Do not let one skill wait until the end.
 - `content`: one plain sentence (en, tr) of what that week's sessions hold, e.g. "Past tense of the 20 commonest verbs; two notice-reading tasks; one formal e-mail."
 - `beyond_a2`: for a B1 target, the ids from `exams/b1-keg.json` `beyond_a2` that the week introduces. Spread them: the passive, conditionals and the 150-word texts are months of work, not a week.
-- `checkpoint`, `mock`: put a mock exam (the `mock-exam` skill) every 4–6 weeks once the units have some evidence, and always one 2–3 weeks before a session.
+- `checkpoint`, `mock`: put a mock exam (the `mock-exam` skill) every 4–6 weeks once the units have some evidence, and always one 2–3 weeks before a session. If official papers are installed (`mocks.defined[].official`), **keep two of them unseen for the last six weeks** before the session (the Exam screen's next step does the same, `src/oknos/nextstep.py`); before that, the coach's own mocks.
+- **Level tests as milestones** (`level_tests` in the report, `docs/design/EXAM-AND-LEVEL-TESTS.md`): put the level test of the level being finished as the `checkpoint` of the week the plan reaches its last lesson (A1: lesson 12, A2: lesson 24). A part `below` or `close_below` becomes the focus of the next one or two weeks, and the same part of another form is taken a week or more later. The tests are optional: never plan a week around passing one.
 
 The first four weeks must be concrete, because the exam screen shows them. Later weeks can be broader.
 
@@ -85,7 +86,7 @@ When `plan_progress` exists:
 
 ## 5. The history and culture pack (A2-LTR only)
 
-Build it **only when the plan targets an A2-LTR session with an announced date**. Before that, it is wasted effort.
+Oknos ships an open history bank (`content/open/open-a2-history/`, 120 questions, from the syllabus's facts in our own words), so the history unit can be practised from A2 on. Write a private pack of more questions **only when the plan targets an A2-LTR session with an announced date and the bank's questions are used up** (`coverage` for `a2ltr.history.*` shows none unseen at level).
 
 1. Ask once: "For the history part I need the official history and culture text, a free PDF from the Ministry (about 17 pages). Shall I download it?" On a yes, save it in `content/private/official-a2ltr/syllabus/`. The URL is in `exams/a2ltr.json` `sources`.
 2. Write the items **in your own words**, from the facts in the text, into `content/private/a2ltr-history/` (a private pack). Use A2-level Greek: `match` (sentence halves), `mcq` and `categorise` (the four eras: ancient, Byzantine, 1800–1900, 1900–2000), tagged `a2ltr.history.*`. Never copy sentences from the PDF.

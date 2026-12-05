@@ -1172,5 +1172,6 @@
   "ns_form_ask": "A new {level} test form",
   "ns_form_ask_why": "You have finished the {level} lessons and taken every form there is. The coach can write a new one, checked twice and solved blind.",
   "ns_form_ask_retake": "A week has passed since {unit} came out under the line, and you have taken every {level} form. The coach can write a new one for the retake.",
-  "ns_form_ask_go": "Ask the coach"
+  "ns_form_ask_go": "Ask the coach",
+  "op_keep_two": "Keep two of them unseen for the last six weeks before your exam: a paper seen once no longer measures you. Your next step follows this."
 }

@@ -65,6 +65,7 @@ From `accuracy`, `recent_wrong`, `hardest`, `lookups` and `activity`, work out:
 
 - **Readiness** (`readiness`): read the verdict and the unit states for both exams.
   - Mention a unit's number only when it is not `no_evidence`. Say "not enough practice yet to say" otherwise. Never round up an estimate or hide its range.
+- **The next step and the level tests** (`next_step`, `level_tests`): the Exam screen offers `next_step` first. Say the same thing in the note, in your words; if you think otherwise, say why. A level-test part `below` or `close_below` is the first thing to write practice for (items of that part's tasks, at that level).
 - **The plan:** re-plan every time, with `.agents/skills/plan/SKILL.md` (its §4 covers re-planning).
   - If there is no `coach/plan.json` yet and the profile has a goal, make the first one.
   - If the plan calls for a mock this week, or a session is 2–3 weeks away, offer one (the `mock-exam` skill).

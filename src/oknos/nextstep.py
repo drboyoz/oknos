@@ -34,6 +34,7 @@ LEVEL_RANK = {"A1": 0, "A2": 1, "B1": 2}
 EXAM_WEEKS = 8           # rule 3: an exam this close wants a mock
 OFFICIAL_WEEKS = 6       # keep the official papers for the last six weeks
 MOCK_GAP_DAYS = 21       # a full mock in the last three weeks is enough
+KEEP_OFFICIAL = 2        # official papers kept unseen for the last OFFICIAL_WEEKS
 RETAKE_DAYS = 7          # rule 5: practise first, then the same part of another form a week on
 PRACTICE_MINUTES = 12
 HISTORY_FIRST = ("history",)  # the most learnable points when two units tie (SPEC §1.3)
@@ -160,7 +161,12 @@ def decide(conn: sqlite3.Connection, catalog: Catalog, profile: dict, *, prog, r
             fresh = [d for d in defs if d["blueprint"] == exam and d["ok"] and d["id"] not in taken]
             official = [d for d in fresh if d.get("official")]
             own = [d for d in fresh if not d.get("official")]
-            pick = (official or own) if soon["weeks_left"] <= OFFICIAL_WEEKS else (own or official)
+            # the official papers are the closest thing to the exam, and each is a first sight once: keep
+            # KEEP_OFFICIAL of them unseen for the last weeks; before that, the coach's own mocks first
+            if soon["weeks_left"] <= OFFICIAL_WEEKS:
+                pick = official or own
+            else:
+                pick = own or official[:max(0, len(official) - KEEP_OFFICIAL)]
             if pick:
                 return _step(3, "mock", exam, {"type": "mock_start", "mock_id": pick[0]["id"]},
                              weeks=round(soon["weeks_left"]), date=soon["date"], official=bool(pick[0].get("official")))

@@ -187,14 +187,21 @@ def test_an_exam_close_by_asks_for_a_mock_official_only_at_the_end(learner, cata
     cand[0]["weeks_left"] = 5
     assert _decide(learner, catalog, candidates=cand, defs=defs)["action"]["mock_id"] == "2026a"
     assert _decide(learner, catalog, candidates=cand, defs=[])["kind"] == "mock_ask"
+    # before the last six weeks, with no mock of its own: an official paper only beyond the two kept
+    papers = [{"id": y, "blueprint": "a2ltr", "ok": True, "official": True} for y in ("2026a", "2024", "2022")]
+    cand[0]["weeks_left"] = 7.5
+    assert _decide(learner, catalog, candidates=cand, defs=papers)["action"]["mock_id"] == "2026a"
+    assert _decide(learner, catalog, candidates=cand, defs=papers[1:])["kind"] == "mock_ask"
 
 
-def test_at_the_exam_level_a_unit_without_a_number_gets_its_tasks(learner, catalog):
+def test_at_the_exam_level_a_unit_without_a_number_gets_its_tasks(learner, catalog, monkeypatch):
     ready = {"a2ltr": {"units": [
         {"unit": "history", "state": "no_evidence", "evidence": 0, "evidence_needed": 6, "marked_by": "app"},
         {"unit": "reading", "state": "no_evidence", "evidence": 2, "evidence_needed": 6, "marked_by": "app"}]}}
+    real = nextstep.unseen_count
+    monkeypatch.setattr(nextstep, "unseen_count", lambda c, k, l, e, u: 0 if u == "history" else real(c, k, l, e, u))
     step = _decide(learner, catalog, prog=_prog(order=15), ready=ready)
-    # history has no items at A2 in the open content: ask the coach for more
+    # no unseen history tasks left at A2: ask the coach for more
     assert step["rule"] == 7 and step["kind"] == "evidence_ask" and step["params"]["unit"] == "history"
     ready["a2ltr"]["units"] = ready["a2ltr"]["units"][1:]
     step = _decide(learner, catalog, prog=_prog(order=15), ready=ready)

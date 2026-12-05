@@ -2876,7 +2876,8 @@ function officialPapers(o) {
       h("p", { class: "small" }, h("strong", {}, t("op_how"))), link ? h("p", { class: "small" }, link) : null);
   } else {
     const papers = o.papers.map(p => tr(p.title) || p.id).join(", ") || "–";
-    body.push(h("p", { class: "small" }, t("op_a2_on", { papers, questions: o.questions })));
+    body.push(h("p", { class: "small" }, t("op_a2_on", { papers, questions: o.questions })),
+      h("p", { class: "muted small" }, t("op_keep_two")));  // src/oknos/nextstep.py KEEP_OFFICIAL
     if (o.needs_review) body.push(h("p", { class: "muted small" }, t("op_review", { n: o.needs_review })));
     if (o.samples.length) {
       body.push(h("p", { class: "small" }, t("op_samples")),
