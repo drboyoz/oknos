@@ -6,6 +6,18 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ## [Unreleased]
 
+### Added
+
+- `oknos podcast material next`: which personal episode is due tomorrow (a daily one Monday to Friday, the weekly one on Saturday, a missed weekly one on Sunday), decided by the app from the profile and the weekday instead of by the agent.
+
+### Changed
+
+- B1 speaking is marked against the Centre for the Greek Language's published criteria (October 2025: five criteria, 1 / 2–3 / 4–5 points each at B1), all but pronunciation, which a transcript cannot show. The blueprint, SPEC, the coaching rules and the `mark` skill say so; how the points split between the parts is still unpublished.
+
+### Fixed
+
+- Daily prep made a daily episode for a Saturday, and on the next day left the weekend's episode without audio by ending the run while a background render went on. Prep now asks the app which episode is due and renders in the foreground.
+
 ## [0.6.0] - 2026-12-05
 
 The exam release. The Exam screen now says what to do next, level tests close each level of the book, the A2 + history exam gets the practice every part needs to reach an estimate, and the official past papers can become timed mocks on the learner's own computer. Around it: keys from the app, Docker, a fourth agent, prep that keeps up with a fast learner, and a guard against web pages reaching the app.

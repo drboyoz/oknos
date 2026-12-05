@@ -53,7 +53,7 @@ Re-checked on 2026-11-16 (phase 5):
 
 Still unverified:
 - The 2024 amendment of the A2-LTR decision (ΚΥΑ 25047/Κ1/2024, Β' 1776): its link on the official site returns 404, so any change it made is unread.
-- The split of the speaking points into parts, for both exams. No marking criteria are published for A2-LTR writing or speaking.
+- The split of the speaking points into parts, for both exams. No marking criteria are published for A2-LTR writing or speaking. The ΚΕΓ's speaking criteria (B1 and the other levels) are published since October 2025 (checked 2026-12-06, §1.3b).
 
 ### 1.3 The A2-LTR exam in detail (from the 2026A paper)
 
@@ -74,7 +74,9 @@ Speaking is held by two assessors and recorded (ΚΥΑ art. 8, 12). The 2026A or
 | Reading | 25 | 40 min | 1. Matching, 6 items (6 pts) · 2. **Table comparison**, 12 × 0.5 (6 pts) · 3. True/false, 6 (6 pts) · 4. Gap fill from a bank with 6 distractors, 7 (7 pts). Texts of 150–200 words, authentic and fairly formal, including a literary extract. |
 | Listening | 25 | 25 min | 1. **Notes** from a 300-word monologue or interview, 12 (12 pts) · 2. **Table comparison** from a 2–3-person discussion of 350–400 words, 13 (13 pts). Each recording is heard twice; notes are written in lower case. |
 | Writing | 25 | 55 min | A. A friendly letter, notice or advert, **150 words** (12 pts) · B. A formal text (information, a request for permission with reasons, a complaint with reasons), **150 words** (13 pts). Marked holistically out of 25 (`docs/COACHING.md` §10). |
-| Speaking | 25 | about 12 min per pair | A. Warm-up questions · B. A monologue (for a photo: the feelings it shows, with reasons) · C. A role-play between the candidates "with a fair amount of argument". No preparation time except about 2 minutes for the role card. Per-part points unverified. |
+| Speaking | 25 | about 12 min per pair | A. Warm-up questions · B. A monologue (for a photo: the feelings it shows, with reasons) · C. A role-play between the candidates "with a fair amount of argument". No preparation time except about 2 minutes for the role card. Per-part points unverified; the criteria are published (below). |
+
+**The B1 speaking criteria** ([ΚΕΓ, October 2025](https://www.greek-language.gr/certification/sites/greeklanguage.gr.certification/files/axiologisi_ppl_october_2025/general_criteria.docx), checked 2026-12-06) are the same for all levels: five criteria, each 1, 2–3 or 4–5 points at A1–B1, so 25 in all: grammatical accuracy, pragmatic appropriateness (content, genre, register), pronunciation and intonation, vocabulary (range, choice), and effectiveness in communication and completing the task. They mark the whole test, not each part; how the points split between the parts is still not published. Examiners are told to judge each band against the level.
 
 **What B1 adds over A2.** Sources: the ΚΕΓ A2 and B1 structure tables, the level descriptors ([A2](https://www.greek-language.gr/certification/node/98.html), [B1](https://www.greek-language.gr/certification/node/99.html)) and the B1 writing criteria footnotes.
 

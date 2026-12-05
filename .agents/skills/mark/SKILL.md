@@ -69,7 +69,7 @@ For each piece:
    - `errors`: at most 3 clear grammar or word errors;
    - `corrected`: a better way to say what they said, at their level.
    - No pronunciation score, ever. You may mention one word that was clearly not understood ("I heard 'κάθε' where you probably said 'καφέ'"), framed as what the machine heard.
-   - Leave `score` out unless the task is in exam format (it has an `exam_task`). Then score it on that task's scale in the blueprint, with `score.exam`, `score.task` and `"unverified": true`, because neither exam publishes its speaking criteria. Judge whether they did the task and how much they could say, never pronunciation (COACHING §10).
+   - Leave `score` out unless the task is in exam format (it has an `exam_task`). Then score it on that task's scale in the blueprint, with `score.exam`, `score.task` and `"unverified": true`, because neither exam publishes how its speaking points split between the parts. For B1 use the ΚΕΓ's published criteria (COACHING §10) except pronunciation; for A2-LTR, which publishes none, the four aspects there. Judge whether they did the task and how much they could say, never pronunciation (COACHING §10).
 4. Validate and reload as for writing.
 
 ## Mock exams

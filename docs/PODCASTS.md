@@ -185,7 +185,8 @@ Chirp 3 HD reads one language a request. A Turkish line with Greek inside ("yani
 A learner's own review to listen to: a **daily** episode of 10–20 minutes (the words due that day and the weak ones, a mistake or two put right, a short original story at their level, three questions) and a **weekly** one of 20–30 minutes (the week's words and mistakes, the current lesson's main point, a longer story in two halves). The agent writes them with the `podcast` skill (§3b) from:
 
 ```
-uv run oknos podcast material daily     # tomorrow's (or --date YYYY-MM-DD); weekly for the weekly one
+uv run oknos podcast material next      # the one due tomorrow: daily Mon–Fri, weekly on Saturday (or --date YYYY-MM-DD)
+uv run oknos podcast material daily     # tomorrow's daily one; weekly for the weekly one
 ```
 
 `material` (`src/oknos/podcast_material.py`) reads the database and writes nothing. It prints the episode's id (`daily.2026-11-25.tr`, `weekly.2026-w48.tr`), its date, whether a script already exists, and the words due (on that day, or in that week) and weak (lapses, low ease), with their meanings and an example sentence (the item's own, else one from a chapter); the recent mistakes with the right answer; the words met in the last days; the current lesson; the words and verbs the learner has met (the story keeps to them); and the last personal episodes with what they drilled (`focus`), so the next one does not repeat them. Reading cards (`open-alphabet`) are left out.

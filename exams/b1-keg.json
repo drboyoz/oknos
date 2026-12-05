@@ -148,8 +148,8 @@
         ]
       },
       "note": {
-        "en": "The split of the 25 points between the parts is not published. The app does not score speaking; the coach's mark is an estimate.",
-        "tr": "25 puanın bölümlere dağılımı yayımlanmamış. Uygulama konuşmayı puanlamaz; koçun notu bir tahmindir."
+        "en": "Since October 2025 the ΚΕΓ publishes the speaking criteria: five, each scored 1, 2–3 or 4–5 at A1–B1 (grammatical accuracy, pragmatic appropriateness, pronunciation and intonation, vocabulary, effectiveness in completing the task), so 25 in all. They mark the whole test, not each part, and the split of the points between the parts is not published. The app does not score speaking; the coach's mark is an estimate.",
+        "tr": "ΚΕΓ, Ekim 2025'ten beri konuşma ölçütlerini yayımlıyor: beş ölçüt, A1–B1'de her biri 1, 2–3 ya da 4–5 puan (dilbilgisi doğruluğu, bağlama uygunluk, söyleyiş ve tonlama, sözcük bilgisi, görevi tamamlamada etkililik), toplam 25. Ölçütler bölümleri değil sınavın tamamını puanlar; puanların bölümlere dağılımı yayımlanmamış. Uygulama konuşmayı puanlamaz; koçun notu bir tahmindir."
       }
     }
   ],
@@ -157,6 +157,7 @@
     {"url": "https://www.greek-language.gr/certification/sites/greeklanguage.gr.certification/files/b1_0.pdf", "what": "ΚΕΓ B1 structure table: tasks, items, points, text lengths", "checked": "2026-11-16"},
     {"url": "https://www.greek-language.gr/certification/sites/greeklanguage.gr.certification/files/odigos_ell_2022.pdf", "what": "ΚΕΓ exam guide: timings, the pass rule (p. 22), teaching hours (p. 26)", "checked": "2026-11-16"},
     {"url": "https://www.greek-language.gr/certification/sites/greeklanguage.gr.certification/files/kritiria_gia_tin_axiologisi_paragogis_graptoy_logoy_epipedoy_v1.pdf", "what": "B1 writing criteria (holistic, out of 25), with the grammar footnotes", "checked": "2026-11-16"},
+    {"url": "https://www.greek-language.gr/certification/sites/greeklanguage.gr.certification/files/axiologisi_ppl_october_2025/general_criteria.docx", "what": "Speaking criteria for all levels (October 2025): five criteria, 1 / 2–3 / 4–5 points each at A1–B1", "checked": "2026-12-06"},
     {"url": "https://www.greek-language.gr/certification/node/99.html", "what": "B1 level descriptor", "checked": "2026-11-16"},
     {"url": "https://www.greek-language.gr/certification/node/142.html", "what": "B1 sample papers (two series, one MP3, no answer keys)", "checked": "2026-11-16"},
     {"url": "https://www.greek-language.gr/certification/node/15.html", "what": "Exam dates and registration windows", "checked": "2026-11-16"},

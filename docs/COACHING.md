@@ -401,14 +401,15 @@ Both exams mark writing holistically. Mark against the exam the profile targets.
 - **No official marking criteria are published** (checked again in phase 5, 2026-11-16). The decision only says the Scientific Committee sets a scale, and that two markers' scores more than 6 points apart are re-marked.
 - Mark each task out of 10 with the same aspects as above; covering every required point counts most at this level. Set `"unverified": true` in the score.
 
-**Speaking, both exams.** The parts are in the blueprints (A2-LTR: personal questions, two pictures, a role-play; B1: warm-up, a monologue with reasons, a role-play with argument). How the points split between the parts is **not published** for either exam.
+**Speaking, both exams.** The parts are in the blueprints (A2-LTR: personal questions, two pictures, a role-play; B1: warm-up, a monologue with reasons, a role-play with argument). How the points split between the parts is **not published** for either exam. The ΚΕΓ has published its speaking criteria since October 2025 (SPEC §1.3b): five criteria, each 1, 2–3 or 4–5 points at B1. The A2-LTR publishes none.
 
 - When a recording is an exam-format part (it has an `exam_task`), you may give `score` with `points` and `out_of` on that task's scale in the blueprint, with `"unverified": true`. The scales:
   - A2-LTR: `personal` out of 6, `pictures` out of 7, `roleplay` out of 7;
   - B1: `warmup` out of 7, `monologue` out of 9, `roleplay` out of 9.
 
   These splits are the app's assumption, since neither exam publishes one.
-- Without official criteria, use four aspects and say so in `criteria`:
+- **B1:** use the ΚΕΓ's criteria in `criteria`, each with its band: grammatical accuracy, pragmatic appropriateness (content, register), vocabulary, and effectiveness in completing the task. Leave out the fifth, pronunciation and intonation: a transcript cannot show it, so say that it was not judged. Turn the four into the part's scale above (they mark the whole test; the split is the app's).
+- **A2-LTR**, without official criteria: use four aspects and say so in `criteria`:
   - whether the task was done (each question or point covered);
   - how much they could say;
   - whether it is understandable;

@@ -645,22 +645,31 @@ def cmd_podcast(args) -> int:
     if args.action == "material":
         from oknos import packs, podcast_material, report
 
-        if args.id not in ("daily", "weekly"):
-            print("Which kind? oknos podcast material daily (or weekly) [--date YYYY-MM-DD]")
+        if args.id not in ("daily", "weekly", "next"):
+            print("Which kind? oknos podcast material next (or daily, weekly) [--date YYYY-MM-DD]")
             return 1
         try:
             day = date.fromisoformat(args.date) if args.date else db.today() + timedelta(days=1)
         except ValueError:
             print(f"--date: not a date: {args.date!r} (YYYY-MM-DD)", file=sys.stderr)
             return 2
+        kind, why = args.id, None
+        if kind == "next":
+            kind, why = podcast_material.next_kind(report._read_profile(), day)
+            if kind is None:
+                print(json.dumps({"material_version": 1, "kind": None, "date": day.isoformat(), "why": why},
+                                 ensure_ascii=False, indent=1))
+                return 0
         paths.ensure_learner_dir()
         conn = db.open_db()
         try:
             catalog = packs.load_all()
             packs.sync_items(conn, catalog)
-            data = podcast_material.material(conn, catalog, args.id, day, report._read_profile())
+            data = podcast_material.material(conn, catalog, kind, day, report._read_profile())
         finally:
             conn.close()
+        if why:
+            data["why"] = why
         print(json.dumps(data, ensure_ascii=False, indent=1))
         return 0
     if not args.id:
@@ -974,7 +983,7 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("podcast", help="podcast lessons: list, check, render, material, prune, queue (docs/PODCASTS.md)")
     p.add_argument("action", choices=["list", "check", "render", "material", "prune", "queue"])
     p.add_argument("id", nargs="?", help="for check and render: the episode id (its folder in learner/podcasts/); "
-                                        "for material: daily or weekly; for queue: list, add, first, drop or run")
+                                        "for material: next (the one due, from the profile), daily or weekly; for queue: list, add, first, drop or run")
     p.add_argument("episode", nargs="?", help="queue add/first/drop: the episode id")
     p.add_argument("--date", default=None, help="material: the day the episode is for (default: tomorrow)")
     p.add_argument("--wait", action="store_true", help="render: wait for a busy voice service instead of using the next one")

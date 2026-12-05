@@ -39,6 +39,32 @@ def episode_id(kind: str, day: date, lang: str) -> str:
     return f"daily.{day.isoformat()}.{lang}"
 
 
+def next_kind(profile: dict, day: date) -> tuple[str | None, str]:
+    """Which personal episode is due for `day` (usually tomorrow), from podcast.personal in the profile.
+
+    A daily one Monday to Friday, the weekly one on Saturday (it covers the weekend); with only daily, every
+    day. On Sunday the weekly one is still made when its week has none (a Saturday run that missed it).
+    Decided here, not by the agent: a prep run once made a daily for a Saturday (2026-12-04).
+    """
+    personal = (profile.get("podcast") or {}).get("personal") or {}
+    if not isinstance(personal, dict):
+        personal = {"daily": bool(personal)}
+    daily, weekly = bool(personal.get("daily")), bool(personal.get("weekly"))
+    wd = day.weekday()  # Monday 0 … Sunday 6
+    if not (daily or weekly):
+        return None, "podcast.personal is off: no personal episodes"
+    if weekly and wd >= 5:
+        if wd == 5:
+            return "weekly", "Saturday: the weekly episode, for the weekend"
+        pid = episode_id("weekly", day, learner_lang(profile))
+        if not (paths.learner_dir() / "podcasts" / pid / "script.json").is_file():
+            return "weekly", "Sunday, and this week's weekly episode was never made"
+        return None, "Sunday: the weekend's weekly episode is already made"
+    if daily and (wd < 5 or not weekly):
+        return "daily", "a weekday" if wd < 5 else "every day (no weekly episode)"
+    return None, "only weekly episodes, and the day is not Saturday"
+
+
 def _word(key: str, item: VocabItem, lang: str, catalog: Catalog, state: scheduler.State | None) -> dict:
     from oknos import session
 

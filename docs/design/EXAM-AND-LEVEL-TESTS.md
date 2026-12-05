@@ -399,7 +399,7 @@ One sheet per test: each part's points with a range (± one standard error, §3.
 - **Self-assessment and practice scores tend to run optimistic** (§3.9). The screen never shows a level as reached on practice alone, only on a test taken as a test.
 - **Speaking without a partner.** The exam's role-play is between two candidates; a recording cannot reproduce it. The tests use a role card answered alone, as the mocks do, and the result says the part is an estimate. The voice chat (Codex realtime) could play the partner later.
 - **History syllabus:** the 2014 text is the one the ministry links as current; whether it is still the one examined is unconfirmed (research note, 2026-12-05). Questions should cite the syllabus section they come from, so a new syllabus can be checked against them.
-- **KEG published its speaking criteria in October 2025** (five criteria, each 1 / 2–3 / 4–5 at A1–B1). SPEC §1.3 still says they are unpublished; `exams/b1-keg.json`, the `mark` skill and SPEC should take them in. A small follow-up, outside this design.
+- **KEG published its speaking criteria in October 2025** (five criteria, each 1 / 2–3 / 4–5 at A1–B1). Taken into SPEC §1.3b, `exams/b1-keg.json`, `docs/COACHING.md` §10 and the `mark` skill on 2026-12-06.
 
 
 ## References

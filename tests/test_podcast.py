@@ -329,6 +329,33 @@ def test_material_lists_due_weak_and_wrong_words_with_meanings(learner, capsys):
     assert cli.main(["podcast", "material", "monthly"]) == 1
 
 
+def test_the_next_personal_episode_follows_the_weekday_not_the_agent(learner, capsys):
+    from datetime import date
+
+    from oknos import cli
+    from oknos.podcast_material import next_kind
+
+    both = {"podcast": {"lang": "tr", "personal": {"daily": True, "weekly": True}}}
+    friday, saturday, sunday = date(2026, 12, 4), date(2026, 12, 5), date(2026, 12, 6)
+    assert next_kind(both, friday)[0] == "daily"
+    assert next_kind(both, saturday)[0] == "weekly"  # the prep of 2026-12-04 made a daily here
+    assert next_kind(both, sunday)[0] == "weekly"  # missed on Saturday: made on Sunday
+    write(learner, script(id="weekly.2026-w49.tr", kind="weekly", date="2026-12-05"))
+    assert next_kind(both, sunday)[0] is None
+    only_daily = {"podcast": {"personal": {"daily": True}}}
+    assert [next_kind(only_daily, d)[0] for d in (friday, saturday, sunday)] == ["daily"] * 3
+    only_weekly = {"podcast": {"personal": {"weekly": True}}}
+    assert next_kind(only_weekly, friday)[0] is None and next_kind(only_weekly, saturday)[0] == "weekly"
+    assert next_kind({}, friday)[0] is None
+
+    (learner / "profile.json").write_text(json.dumps(both), encoding="utf-8")
+    assert cli.main(["podcast", "material", "next", "--date", "2026-12-07"]) == 0
+    out = json.loads(capsys.readouterr().out)
+    assert out["kind"] == "daily" and out["id"] == "daily.2026-12-07.tr" and out["why"]
+    assert cli.main(["podcast", "material", "next", "--date", "2026-12-06"]) == 0
+    assert json.loads(capsys.readouterr().out)["kind"] is None
+
+
 def test_a_connection_cut_halfway_is_tried_again_then_refused(monkeypatch):
     import http.client
 
