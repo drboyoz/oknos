@@ -1,0 +1,15 @@
+{
+  "source": "Written for this pack.",
+  "licence": "CC-BY-SA-4.0",
+  "forms": {
+    "ρωτήστε": "ρωτάω"
+  },
+  "words": [
+    {
+      "el": "καφετέρια",
+      "pos": "noun",
+      "en": "café",
+      "tr": "kafe"
+    }
+  ]
+}

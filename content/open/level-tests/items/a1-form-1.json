@@ -1,0 +1,656 @@
+[
+  {
+    "id": "a1f1-read-cafe",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "lt-a1.reading.notices_tf",
+    "level": "A1",
+    "topics": [
+      "cafe"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the text and mark TRUE or FALSE.",
+      "tr": "Metni okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Καφετέρια «Ήλιος»\nΑνοιχτό από τη Δευτέρα μέχρι την Κυριακή, από τις 8:00 το πρωί μέχρι τις 11:00 το βράδυ.\nΕλληνικός καφές: 2 ευρώ.\nΣήμερα δεν έχουμε τυρόπιτες."
+    },
+    "statements": [
+      {
+        "el": "Η καφετέρια είναι ανοιχτή την Κυριακή.",
+        "en": "The café is open on Sunday.",
+        "tr": "Kafe pazar günü açık.",
+        "answer": true
+      },
+      {
+        "el": "Σήμερα η καφετέρια έχει τυρόπιτες.",
+        "en": "Today the café has cheese pies.",
+        "tr": "Kafede bugün peynirli börek var.",
+        "answer": false
+      }
+    ],
+    "explain": {
+      "en": "\"Από τη Δευτέρα μέχρι την Κυριακή\" includes Sunday, so the first is true; \"Σήμερα δεν έχουμε τυρόπιτες\" (today we have no cheese pies) makes the second false.",
+      "tr": "\"Από τη Δευτέρα μέχρι την Κυριακή\" pazarı da kapsar, birinci doğru; \"Σήμερα δεν έχουμε τυρόπιτες\" (bugün peynirli böreğimiz yok) ikinciyi yanlış yapar."
+    }
+  },
+  {
+    "id": "a1f1-read-periptero",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "lt-a1.reading.notices_tf",
+    "level": "A1",
+    "topics": [
+      "kiosk"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the text and mark TRUE or FALSE.",
+      "tr": "Metni okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Περίπτερο «Ο Γιώργος»\nΈχουμε νερό, εφημερίδες και εισιτήρια για το λεωφορείο.\nΣήμερα ανοιχτό από τις 8:00 το πρωί μέχρι τις 2:00 το μεσημέρι."
+    },
+    "statements": [
+      {
+        "el": "Το περίπτερο έχει εισιτήρια για το λεωφορείο.",
+        "en": "The kiosk has bus tickets.",
+        "tr": "Büfede otobüs bileti var.",
+        "answer": true
+      },
+      {
+        "el": "Σήμερα το περίπτερο είναι ανοιχτό το βράδυ.",
+        "en": "Today the kiosk is open in the evening.",
+        "tr": "Büfe bugün akşam açık.",
+        "answer": false
+      }
+    ],
+    "explain": {
+      "en": "\"Έχουμε … εισιτήρια για το λεωφορείο\" (we have bus tickets), so the first is true; today it is open only \"από τις 8:00 το πρωί μέχρι τις 2:00 το μεσημέρι\", so not in the evening.",
+      "tr": "\"Έχουμε … εισιτήρια για το λεωφορείο\" (otobüs biletimiz var), birinci doğru; bugün yalnızca \"από τις 8:00 το πρωί μέχρι τις 2:00 το μεσημέρι\" açık, yani akşam açık değil."
+    }
+  },
+  {
+    "id": "a1f1-read-metro",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "lt-a1.reading.notices_tf",
+    "level": "A1",
+    "topics": [
+      "metro"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the text and mark TRUE or FALSE.",
+      "tr": "Metni okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Μετρό\nΣήμερα το μετρό είναι ανοιχτό μέχρι τις 10:00 το βράδυ.\nΤο εισιτήριο κάνει ένα ευρώ και είκοσι λεπτά."
+    },
+    "statements": [
+      {
+        "el": "Σήμερα το μετρό είναι ανοιχτό μέχρι τις δέκα το βράδυ.",
+        "en": "Today the metro is open until ten in the evening.",
+        "tr": "Metro bugün akşam ona kadar açık.",
+        "answer": true
+      },
+      {
+        "el": "Το εισιτήριο κάνει δύο ευρώ.",
+        "en": "The ticket costs two euros.",
+        "tr": "Bilet iki avro.",
+        "answer": false
+      }
+    ],
+    "explain": {
+      "en": "\"Μέχρι τις 10:00 το βράδυ\" is until ten in the evening; the ticket is \"ένα ευρώ και είκοσι λεπτά\" (1.20), not two euros.",
+      "tr": "\"Μέχρι τις 10:00 το βράδυ\" akşam saat ona kadar demek; bilet iki avro değil, \"ένα ευρώ και είκοσι λεπτά\" (1,20 avro)."
+    }
+  },
+  {
+    "id": "a1f1-read-fournos",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "lt-a1.reading.notices_tf",
+    "level": "A1",
+    "topics": [
+      "bakery"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the text and mark TRUE or FALSE.",
+      "tr": "Metni okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Φούρνος «Μάρα»\nΑνοιχτό Δευτέρα, Τετάρτη και Παρασκευή.\nΤρίτη και Πέμπτη κλειστό.\nΤο Σάββατο ανοιχτό μέχρι τις 2:00 το μεσημέρι."
+    },
+    "statements": [
+      {
+        "el": "Την Πέμπτη ο φούρνος είναι ανοιχτός.",
+        "en": "The bakery is open on Thursday.",
+        "tr": "Fırın perşembe günü açık.",
+        "answer": false
+      },
+      {
+        "el": "Το Σάββατο ο φούρνος είναι ανοιχτός μέχρι τις δύο.",
+        "en": "On Saturday the bakery is open until two.",
+        "tr": "Fırın cumartesi saat ikiye kadar açık.",
+        "answer": true
+      }
+    ],
+    "explain": {
+      "en": "\"Τρίτη και Πέμπτη κλειστό\": on Thursday it is closed. \"Το Σάββατο ανοιχτό μέχρι τις 2:00\": on Saturday it is open until two.",
+      "tr": "\"Τρίτη και Πέμπτη κλειστό\": perşembe kapalı. \"Το Σάββατο ανοιχτό μέχρι τις 2:00\": cumartesi saat ikiye kadar açık."
+    }
+  },
+  {
+    "id": "a1f1-read-minima",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "lt-a1.reading.notices_tf",
+    "level": "A1",
+    "topics": [
+      "family"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the text and mark TRUE or FALSE.",
+      "tr": "Metni okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Γεια σου, Άννα!\nΕίμαι στη λαϊκή με τη μαμά μου. Αγοράζουμε πιπεριές και φράουλες.\nΘα είμαι στο σπίτι στις 12:00. Θέλεις κάτι;\nΜαρία"
+    },
+    "statements": [
+      {
+        "el": "Η Μαρία είναι τώρα στο σπίτι.",
+        "en": "Maria is at home now.",
+        "tr": "Maria şimdi evde.",
+        "answer": false
+      },
+      {
+        "el": "Η Μαρία θα είναι στο σπίτι το μεσημέρι.",
+        "en": "Maria will be at home at midday.",
+        "tr": "Maria öğlen evde olacak.",
+        "answer": true
+      }
+    ],
+    "explain": {
+      "en": "Maria writes \"Είμαι στη λαϊκή\": now she is at the street market, not at home. \"Θα είμαι στο σπίτι στις 12:00\": she will be home at twelve, at midday.",
+      "tr": "Maria \"Είμαι στη λαϊκή\" yazıyor: şimdi evde değil, semt pazarında. \"Θα είμαι στο σπίτι στις 12:00\": saat on ikide, öğlen evde olacak."
+    }
+  },
+  {
+    "id": "a1f1-read-gap-email",
+    "type": "gap_bank",
+    "skill": "reading",
+    "exam_task": "lt-a1.reading.gapbank",
+    "level": "A1",
+    "topics": [
+      "friends",
+      "weekend"
+    ],
+    "rubric": {
+      "el": "Συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+      "en": "Fill the gaps with words from the box. Two words are not needed.",
+      "tr": "Boşlukları kutudaki kelimelerle doldurun. İki kelime fazladır."
+    },
+    "text": "Γεια σου, Νίκο! Τι κάνεις; Εγώ είμαι καλά. Το {1} δεν δουλεύω. Το πρωί πάω στη {2} και αγοράζω ντομάτες και μήλα. Το μεσημέρι τρώω στο σπίτι. Το βράδυ πάω στο {3} με την {4} μου. Η ταινία είναι στις {5}. Έρχεσαι κι εσύ; Το εισιτήριο κάνει οκτώ {6}. Φιλιά, Λυδία",
+    "bank": [
+      "Σάββατο",
+      "λαϊκή",
+      "σινεμά",
+      "αδελφή",
+      "δέκα",
+      "ευρώ",
+      "κόκκινο",
+      "πάντα"
+    ],
+    "answer": {
+      "1": "Σάββατο",
+      "2": "λαϊκή",
+      "3": "σινεμά",
+      "4": "αδελφή",
+      "5": "δέκα",
+      "6": "ευρώ"
+    },
+    "translation": {
+      "en": "Hi Nikos! How are you? I am fine. On Saturday I am not working. In the morning I go to the street market and buy tomatoes and apples. At midday I eat at home. In the evening I go to the cinema with my sister. The film is at ten. Are you coming too? The ticket costs eight euros. Love, Lydia",
+      "tr": "Merhaba Nikos! Nasılsın? Ben iyiyim. Cumartesi çalışmıyorum. Sabah semt pazarına gidip domates ve elma alıyorum. Öğlen evde yemek yiyorum. Akşam kız kardeşimle sinemaya gidiyorum. Film saat onda. Sen de geliyor musun? Bilet sekiz avro. Sevgiler, Lydia"
+    },
+    "explain": {
+      "en": "\"Το Σάββατο\" is a day, as in \"Το Σάββατο μένω στο σπίτι\"; you buy tomatoes \"στη λαϊκή\"; a film is \"στο σινεμά\"; \"με την αδελφή μου\" needs a feminine person; \"στις δέκα\" is a time; \"οκτώ ευρώ\" is a price. \"κόκκινο\" (red) is a colour and \"πάντα\" (always) is not a noun: neither fits after an article or preposition here.",
+      "tr": "\"Το Σάββατο\" bir gün, \"Το Σάββατο μένω στο σπίτι\" gibi; domates \"στη λαϊκή\" alınır; film \"στο σινεμά\" izlenir; \"με την αδελφή μου\" dişil bir kişi ister; \"στις δέκα\" bir saat; \"οκτώ ευρώ\" bir fiyat. \"κόκκινο\" (kırmızı) bir renk, \"πάντα\" (her zaman) bir isim değil: burada hiçbiri bir artikel ya da edattan sonra uymaz."
+    }
+  },
+  {
+    "id": "a1f1-listen-places",
+    "type": "categorise",
+    "skill": "listening",
+    "exam_task": "lt-a1.listening.places",
+    "level": "A1",
+    "topics": [
+      "neighbourhood",
+      "shops"
+    ],
+    "rubric": {
+      "el": "Ακούστε τους διαλόγους. Πού γίνεται κάθε διάλογος; Δύο μέρη περισσεύουν.",
+      "en": "Listen to the dialogues. Where does each one happen? Two places are not needed.",
+      "tr": "Diyalogları dinleyin. Her diyalog nerede geçiyor? İki yer fazladır."
+    },
+    "stimulus": {
+      "tts": "Διάλογος ένα. — Καλησπέρα. Ένα τραπέζι για δύο, παρακαλώ. — Ορίστε. Τι θα θέλατε; — Έναν ελληνικό και έναν φραπέ, παρακαλώ. Διάλογος δύο. — Καλημέρα. Μια εφημερίδα και μια τσίχλα, παρακαλώ. — Ορίστε. Δύο ευρώ. Διάλογος τρία. — Καλημέρα. Αυτό το μετρό πάει στην Ομόνοια; — Ναι, πάει στην Ομόνοια. Διάλογος τέσσερα. — Πόσο κάνουν οι ντομάτες; — Δύο ευρώ το κιλό. — Θα ήθελα ένα κιλό, παρακαλώ. Διάλογος πέντε. — Καλημέρα. Μισό κιλό ψωμί και μια τυρόπιτα, παρακαλώ. — Ορίστε. Τρία ευρώ.",
+      "plays": 2
+    },
+    "categories": [
+      "στην καφετέρια",
+      "στο περίπτερο",
+      "στο μετρό",
+      "στη λαϊκή",
+      "στον φούρνο",
+      "στο νοσοκομείο",
+      "στο ξενοδοχείο"
+    ],
+    "items": [
+      "Διάλογος 1",
+      "Διάλογος 2",
+      "Διάλογος 3",
+      "Διάλογος 4",
+      "Διάλογος 5"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explain": {
+      "en": "The words decide each one: a table for two and coffees, \"έναν ελληνικό και έναν φραπέ\" (café); a newspaper and chewing gum (kiosk); \"αυτό το μετρό πάει στην Ομόνοια;\" (metro); tomatoes at two euros a kilo (street market); half a kilo of bread and a cheese pie (bakery). Nobody is ill and nobody wants a room, so the hospital and the hotel are not needed.",
+      "tr": "Her diyaloğu kelimeler belirler: iki kişilik masa ve kahveler, \"έναν ελληνικό και έναν φραπέ\" (kafe); gazete ve sakız (büfe); \"αυτό το μετρό πάει στην Ομόνοια;\" (metro); kilosu iki avro domates (semt pazarı); yarım kilo ekmek ve bir peynirli börek (fırın). Kimse hasta değil, kimse oda istemiyor: hastane ve otel fazladır."
+    }
+  },
+  {
+    "id": "a1f1-listen-fill-party",
+    "type": "gap_bank",
+    "skill": "listening",
+    "exam_task": "lt-a1.listening.fill",
+    "level": "A1",
+    "topics": [
+      "friends",
+      "home"
+    ],
+    "rubric": {
+      "el": "Ακούστε το μήνυμα και συμπληρώστε τις πληροφορίες. Δύο λέξεις περισσεύουν.",
+      "en": "Listen to the message and fill in the information. Two words are not needed.",
+      "tr": "Mesajı dinleyin ve bilgileri tamamlayın. İki kelime fazladır."
+    },
+    "stimulus": {
+      "tts": "Γεια σου, Κώστα. Είμαι η Ελένη. Το Σάββατο δουλεύω, αλλά την Παρασκευή κάνω ένα μικρό πάρτι στο σπίτι μου. Το πάρτι είναι στις εννιά το βράδυ. Μένω κοντά στο μετρό. Στο πάρτι είμαστε πέντε, μαζί με εσένα. Εσύ αγοράζεις το νερό. Ευχαριστώ, Κώστα! Γεια!",
+      "plays": 2
+    },
+    "text": "Ημέρα: {1}. Ώρα: στις {2}. Πού: κοντά στο {3}. Στο πάρτι είμαστε: {4}. Ο Κώστας αγοράζει: το {5}.",
+    "bank": [
+      "Παρασκευή",
+      "εννιά",
+      "μετρό",
+      "πέντε",
+      "νερό",
+      "Σάββατο",
+      "έξι"
+    ],
+    "answer": {
+      "1": "Παρασκευή",
+      "2": "εννιά",
+      "3": "μετρό",
+      "4": "πέντε",
+      "5": "νερό"
+    },
+    "explain": {
+      "en": "\"Το Σάββατο δουλεύω, αλλά την Παρασκευή κάνω ένα μικρό πάρτι\": the party is on Friday, not Saturday. Then \"στις εννιά το βράδυ\", \"κοντά στο μετρό\", \"πέντε, μαζί με εσένα\" (five, Kostas included, so not six) and \"εσύ αγοράζεις το νερό\".",
+      "tr": "\"Το Σάββατο δουλεύω, αλλά την Παρασκευή κάνω ένα μικρό πάρτι\": parti cumartesi değil, cuma. Sonra \"στις εννιά το βράδυ\", \"κοντά στο μετρό\", \"πέντε, μαζί με εσένα\" (Kostas dahil beş kişi, altı değil) ve \"εσύ αγοράζεις το νερό\"."
+    }
+  },
+  {
+    "id": "a1f1-listen-call-q1",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "lt-a1.listening.mcq",
+    "level": "A1",
+    "topics": [
+      "friends",
+      "market"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "tts": "— Γεια σου, Νίκο. Είμαι η Άννα. — Γεια σου, Άννα! Τι κάνεις; — Καλά, ευχαριστώ. Νίκο, το Σάββατο πάω στη λαϊκή. Θέλω φρούτα. Έρχεσαι κι εσύ; — Ναι, έρχομαι! Το Σάββατο το πρωί δεν δουλεύω. Δουλεύω το βράδυ. Στις εννιά; — Όχι, όχι στις εννιά. Στις δέκα. — Εντάξει. Πού; — Σε περιμένω στο μετρό, στον σταθμό Ομόνοια. — Ωραία. Στις δέκα, στην Ομόνοια. — Γεια σου, Νίκο!",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Πού πάει η Άννα το Σάββατο;",
+      "en": "Where is Anna going on Saturday?",
+      "tr": "Anna cumartesi nereye gidiyor?"
+    },
+    "options": [
+      "Στη λαϊκή.",
+      "Στο σινεμά.",
+      "Στην καφετέρια."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "Anna says: \"το Σάββατο πάω στη λαϊκή\" (on Saturday I am going to the street market).",
+      "tr": "Anna \"το Σάββατο πάω στη λαϊκή\" diyor (cumartesi semt pazarına gidiyorum)."
+    }
+  },
+  {
+    "id": "a1f1-listen-call-q2",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "lt-a1.listening.mcq",
+    "level": "A1",
+    "topics": [
+      "friends",
+      "market"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "tts": "— Γεια σου, Νίκο. Είμαι η Άννα. — Γεια σου, Άννα! Τι κάνεις; — Καλά, ευχαριστώ. Νίκο, το Σάββατο πάω στη λαϊκή. Θέλω φρούτα. Έρχεσαι κι εσύ; — Ναι, έρχομαι! Το Σάββατο το πρωί δεν δουλεύω. Δουλεύω το βράδυ. Στις εννιά; — Όχι, όχι στις εννιά. Στις δέκα. — Εντάξει. Πού; — Σε περιμένω στο μετρό, στον σταθμό Ομόνοια. — Ωραία. Στις δέκα, στην Ομόνοια. — Γεια σου, Νίκο!",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Τι ώρα πάνε στη λαϊκή;",
+      "en": "At what time are they going to the market?",
+      "tr": "Pazara saat kaçta gidiyorlar?"
+    },
+    "options": [
+      "Στις εννιά.",
+      "Στις δέκα.",
+      "Στις δώδεκα."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "Nikos asks \"Στις εννιά;\", but Anna says \"Όχι, όχι στις εννιά. Στις δέκα.\" and Nikos repeats \"Στις δέκα\".",
+      "tr": "Nikos \"Στις εννιά;\" diye soruyor, ama Anna \"Όχι, όχι στις εννιά. Στις δέκα.\" diyor ve Nikos \"Στις δέκα\" diye tekrarlıyor."
+    }
+  },
+  {
+    "id": "a1f1-listen-call-q3",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "lt-a1.listening.mcq",
+    "level": "A1",
+    "topics": [
+      "friends",
+      "market"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "tts": "— Γεια σου, Νίκο. Είμαι η Άννα. — Γεια σου, Άννα! Τι κάνεις; — Καλά, ευχαριστώ. Νίκο, το Σάββατο πάω στη λαϊκή. Θέλω φρούτα. Έρχεσαι κι εσύ; — Ναι, έρχομαι! Το Σάββατο το πρωί δεν δουλεύω. Δουλεύω το βράδυ. Στις εννιά; — Όχι, όχι στις εννιά. Στις δέκα. — Εντάξει. Πού; — Σε περιμένω στο μετρό, στον σταθμό Ομόνοια. — Ωραία. Στις δέκα, στην Ομόνοια. — Γεια σου, Νίκο!",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Πού περιμένει η Άννα τον Νίκο;",
+      "en": "Where does Anna wait for Nikos?",
+      "tr": "Anna Nikos'u nerede bekliyor?"
+    },
+    "options": [
+      "Στη λαϊκή.",
+      "Στο σπίτι.",
+      "Στο μετρό."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "Anna says \"Σε περιμένω στο μετρό, στον σταθμό Ομόνοια\" (I'll wait for you at the metro). The street market is where they are going afterwards, not where they meet.",
+      "tr": "Anna \"Σε περιμένω στο μετρό, στον σταθμό Ομόνοια\" diyor (seni metroda bekliyorum). Semt pazarı buluşma yeri değil, sonra gidecekleri yer."
+    }
+  },
+  {
+    "id": "a1f1-listen-call-q4",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "lt-a1.listening.mcq",
+    "level": "A1",
+    "topics": [
+      "friends",
+      "market"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "tts": "— Γεια σου, Νίκο. Είμαι η Άννα. — Γεια σου, Άννα! Τι κάνεις; — Καλά, ευχαριστώ. Νίκο, το Σάββατο πάω στη λαϊκή. Θέλω φρούτα. Έρχεσαι κι εσύ; — Ναι, έρχομαι! Το Σάββατο το πρωί δεν δουλεύω. Δουλεύω το βράδυ. Στις εννιά; — Όχι, όχι στις εννιά. Στις δέκα. — Εντάξει. Πού; — Σε περιμένω στο μετρό, στον σταθμό Ομόνοια. — Ωραία. Στις δέκα, στην Ομόνοια. — Γεια σου, Νίκο!",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Τι θέλει η Άννα στη λαϊκή;",
+      "en": "What does Anna want at the market?",
+      "tr": "Anna pazarda ne istiyor?"
+    },
+    "options": [
+      "Φρούτα.",
+      "Ψωμί.",
+      "Εισιτήρια."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "Anna says \"Θέλω φρούτα\" (I want fruit).",
+      "tr": "Anna \"Θέλω φρούτα\" diyor (meyve istiyorum)."
+    }
+  },
+  {
+    "id": "a1f1-listen-call-q5",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "lt-a1.listening.mcq",
+    "level": "A1",
+    "topics": [
+      "friends",
+      "market"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "tts": "— Γεια σου, Νίκο. Είμαι η Άννα. — Γεια σου, Άννα! Τι κάνεις; — Καλά, ευχαριστώ. Νίκο, το Σάββατο πάω στη λαϊκή. Θέλω φρούτα. Έρχεσαι κι εσύ; — Ναι, έρχομαι! Το Σάββατο το πρωί δεν δουλεύω. Δουλεύω το βράδυ. Στις εννιά; — Όχι, όχι στις εννιά. Στις δέκα. — Εντάξει. Πού; — Σε περιμένω στο μετρό, στον σταθμό Ομόνοια. — Ωραία. Στις δέκα, στην Ομόνοια. — Γεια σου, Νίκο!",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Πότε δουλεύει ο Νίκος;",
+      "en": "When does Nikos work?",
+      "tr": "Nikos ne zaman çalışıyor?"
+    },
+    "options": [
+      "Το πρωί.",
+      "Το μεσημέρι.",
+      "Το βράδυ."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "Nikos says \"Το Σάββατο το πρωί δεν δουλεύω. Δουλεύω το βράδυ.\": he works in the evening; in the morning he does not.",
+      "tr": "Nikos \"Το Σάββατο το πρωί δεν δουλεύω. Δουλεύω το βράδυ.\" diyor: akşam çalışıyor, sabah çalışmıyor."
+    }
+  },
+  {
+    "id": "a1f1-write-note",
+    "type": "write",
+    "skill": "writing",
+    "exam_task": "lt-a1.writing.note",
+    "level": "A1",
+    "topics": [
+      "friends",
+      "weekend"
+    ],
+    "rubric": {
+      "el": "Γράψτε ένα μήνυμα (25–35 λέξεις).",
+      "en": "Write a message (25–35 words).",
+      "tr": "Bir mesaj yazın (25–35 kelime)."
+    },
+    "prompt": {
+      "el": "Ο φίλος σας ο Νίκος πάει στο σινεμά και ρωτάει: «Έρχεσαι κι εσύ;» Γράψτε ένα μήνυμα στον Νίκο. Πείτε ναι, πείτε ποια ημέρα και τι ώρα, και πού περιμένετε τον Νίκο.",
+      "en": "Your friend Nikos is going to the cinema and asks: \"Are you coming too?\" Write a message to Nikos. Say yes, say which day and what time, and where you will wait for Nikos.",
+      "tr": "Arkadaşınız Nikos sinemaya gidiyor ve soruyor: \"Sen de geliyor musun?\" Nikos'a bir mesaj yazın. Evet deyin, hangi gün ve saat kaçta olduğunu ve Nikos'u nerede beklediğinizi yazın."
+    },
+    "words": [
+      25,
+      35
+    ],
+    "must_include": [
+      {
+        "en": "yes, you are coming",
+        "tr": "evet, geliyorsunuz"
+      },
+      {
+        "en": "the day and the time",
+        "tr": "gün ve saat"
+      },
+      {
+        "en": "where you will wait for Nikos",
+        "tr": "Nikos'u nerede bekleyeceğiniz"
+      }
+    ],
+    "explain": {
+      "en": "A good message greets Nikos, says yes (\"Ναι, έρχομαι!\"), gives a day and a time (\"το Σάββατο … στις εννιά\") and a place (\"Σε περιμένω στο μετρό\"), in 25–35 words.",
+      "tr": "İyi bir mesaj Nikos'u selamlar, evet der (\"Ναι, έρχομαι!\"), bir gün ve saat verir (\"το Σάββατο … στις εννιά\") ve bir yer söyler (\"Σε περιμένω στο μετρό\"); 25–35 kelime."
+    },
+    "source": {
+      "model_answer": "Γεια σου, Νίκο! Ναι, έρχομαι! Πάμε το Σάββατο; Η ταινία είναι στις εννιά το βράδυ. Σε περιμένω στις οχτώ και μισή στο μετρό, στον σταθμό Ομόνοια. Φιλιά, Άννα"
+    }
+  },
+  {
+    "id": "a1f1-speak-personal",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "lt-a1.speaking.personal",
+    "level": "A1",
+    "topics": [
+      "personal"
+    ],
+    "rubric": {
+      "el": "Απαντήστε στις ερωτήσεις.",
+      "en": "Answer the questions.",
+      "tr": "Soruları cevaplayın."
+    },
+    "prompt": {
+      "el": "Πώς σας λένε; Από πού είστε; Πού μένετε; Τι δουλειά κάνετε;",
+      "en": "What is your name? Where are you from? Where do you live? What work do you do?",
+      "tr": "Adınız ne? Nerelisiniz? Nerede oturuyorsunuz? Ne iş yapıyorsunuz?"
+    },
+    "seconds": 60,
+    "model": {
+      "el": "Με λένε Αϊσέ. Είμαι από την Τουρκία, από τη Σμύρνη. Μένω στην Αθήνα, στην Καλλιθέα. Δουλεύω σε ένα γραφείο στον Πειραιά.",
+      "en": "My name is Ayşe. I am from Turkey, from Izmir. I live in Athens, in Kallithea. I work in an office in Piraeus.",
+      "tr": "Adım Ayşe. Türkiye'denim, İzmir'denim. Atina'da, Kallithea'da oturuyorum. Pire'de bir ofiste çalışıyorum."
+    },
+    "useful": [
+      "Με λένε…",
+      "Είμαι από…",
+      "Μένω στην…",
+      "Δουλεύω σε…"
+    ],
+    "explain": {
+      "en": "Answer all four questions in full sentences, then add one detail (where, when, with whom).",
+      "tr": "Dört soruyu da tam cümlelerle cevaplayın, sonra bir ayrıntı ekleyin (nerede, ne zaman, kiminle)."
+    }
+  },
+  {
+    "id": "a1f1-speak-picture",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "lt-a1.speaking.picture",
+    "level": "A1",
+    "topics": [
+      "shops"
+    ],
+    "rubric": {
+      "el": "Κοιτάξτε τη φωτογραφία και πείτε τι βλέπετε.",
+      "en": "Look at the picture and say what you see.",
+      "tr": "Fotoğrafa bakın ve ne gördüğünüzü söyleyin."
+    },
+    "ask": {
+      "en": "The picture shows a bakery. A woman with a bag is buying bread; the baker, in a white hat, hands her a loaf. There are more loaves on the shelves and cheese pies on a tray on the counter. Say where they are, who the people are, what they do and what you see.",
+      "tr": "Fotoğrafta bir fırın var. Çantalı bir kadın ekmek alıyor; beyaz şapkalı fırıncı ona bir somun uzatıyor. Raflarda daha çok ekmek, tezgâhta bir tepside peynirli börekler var. Nerede olduklarını, insanların kim olduğunu, ne yaptıklarını ve ne gördüğünüzü söyleyin."
+    },
+    "stimulus": {
+      "pictures": [
+        "scene-ch05-fournos.webp"
+      ]
+    },
+    "prompt": {
+      "el": "Τι βλέπετε στη φωτογραφία; Πού είναι; Τι κάνουν;",
+      "en": "What do you see in the picture? Where are they? What are they doing?",
+      "tr": "Fotoğrafta ne görüyorsunuz? Neredeler? Ne yapıyorlar?"
+    },
+    "seconds": 60,
+    "model": {
+      "el": "Βλέπω έναν φούρνο. Μια κοπέλα αγοράζει ψωμί. Η πωλήτρια δίνει ένα μεγάλο ψωμί. Οι τυρόπιτες είναι στον πάγκο. Βλέπω και πολλά ψωμιά.",
+      "en": "I see a bakery. A young woman is buying bread. The shop assistant gives her a big loaf. The cheese pies are on the counter. I also see many loaves.",
+      "tr": "Bir fırın görüyorum. Genç bir kadın ekmek alıyor. Satıcı ona büyük bir ekmek veriyor. Peynirli börekler tezgâhta. Bir sürü ekmek de görüyorum."
+    },
+    "useful": [
+      "Βλέπω…",
+      "Μια κοπέλα…",
+      "Η πωλήτρια…",
+      "Οι τυρόπιτες είναι…"
+    ],
+    "explain": {
+      "en": "Say where they are, who is there, what they do, and two things you see.",
+      "tr": "Nerede olduklarını, kimlerin orada olduğunu, ne yaptıklarını ve gördüğünüz iki şeyi söyleyin."
+    }
+  },
+  {
+    "id": "a1f1-speak-exchange",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "lt-a1.speaking.exchange",
+    "level": "A1",
+    "topics": [
+      "kiosk"
+    ],
+    "rubric": {
+      "el": "Μιλήστε με τον υπάλληλο.",
+      "en": "Speak to the shop assistant.",
+      "tr": "Satıcıyla konuşun."
+    },
+    "ask": {
+      "en": "You are at a kiosk. You want a bottle of water and a newspaper. Say hello, say what you want, ask how much it is, and thank the seller.",
+      "tr": "Bir büfedesiniz. Bir şişe su ve bir gazete istiyorsunuz. Selam verin, ne istediğinizi söyleyin, fiyatını sorun ve satıcıya teşekkür edin."
+    },
+    "prompt": {
+      "el": "Είστε σε ένα περίπτερο. Θέλετε ένα νερό και μια εφημερίδα. Πείτε καλημέρα, πείτε τι θέλετε, ρωτήστε πόσο κάνουν και πείτε ευχαριστώ.",
+      "en": "You are at a kiosk. You want a water and a newspaper. Say good morning, say what you want, ask how much they cost and say thank you.",
+      "tr": "Bir büfedesiniz. Bir su ve bir gazete istiyorsunuz. Günaydın deyin, ne istediğinizi söyleyin, kaç para olduğunu sorun ve teşekkür edin."
+    },
+    "seconds": 45,
+    "model": {
+      "el": "Καλημέρα. Θα ήθελα ένα νερό και μια εφημερίδα, παρακαλώ. Πόσο κάνουν; … Ορίστε, τρία ευρώ. Ευχαριστώ!",
+      "en": "Good morning. I'd like a water and a newspaper, please. How much are they? … Here you are, three euros. Thank you!",
+      "tr": "Günaydın. Bir su ve bir gazete alabilir miyim, lütfen? Kaç para? … Buyurun, üç avro. Teşekkürler!"
+    },
+    "useful": [
+      "Καλημέρα.",
+      "Θα ήθελα…",
+      "Πόσο κάνουν;",
+      "Ορίστε.",
+      "Ευχαριστώ!"
+    ],
+    "explain": {
+      "en": "A complete exchange greets, asks for both things politely, asks the price and thanks.",
+      "tr": "Tam bir konuşma selamlar, iki şeyi de kibarca ister, fiyatı sorar ve teşekkür eder."
+    }
+  }
+]
