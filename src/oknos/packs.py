@@ -340,6 +340,11 @@ class Manifest(Strict):
     # their items with the same id, or a vocab item with the same word, are left out of the
     # catalog, and the learner's history moves to this pack's item (src/oknos/moves.py).
     replaces: list[str] = []
+    # Items kept for this pack's mock exams (the official papers, docs/OFFICIAL-PAPERS.md): never
+    # served in daily sessions, practice or the curriculum, so a mock is a first sight of them and
+    # counts as readiness evidence. Once a mock that holds an item is taken, it may come back as a
+    # review. The pack's mocks are its mocks/*.json, listed on the exam screen with the coach's.
+    mock_only: bool = False
 
 
 class Unit(Strict):
@@ -722,7 +727,8 @@ def sync_items(conn: sqlite3.Connection, catalog: Catalog) -> None:
 def servable(catalog: Catalog, ui_lang: str) -> list[tuple[str, Pack, Item]]:
     out = []
     for key, (pack, item) in catalog.items.items():
-        if item.status != "ok":
+        # an official paper's items are kept for its mocks (Manifest.mock_only)
+        if item.status != "ok" or pack.manifest.mock_only:
             continue
         langs = pack.manifest.for_ui_lang
         if langs and ui_lang not in langs:

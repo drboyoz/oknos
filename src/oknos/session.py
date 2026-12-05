@@ -31,6 +31,7 @@ from oknos.packs import (
     CategoriseItem,
     FormItem,
     GapBankItem,
+    Item,
     MatchItem,
     McqItem,
     Pack,
@@ -419,6 +420,24 @@ def reserved_for_mocks(conn: sqlite3.Connection) -> set[str]:
         return set()
 
 
+def mock_reviews(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str) -> list[tuple[str, Pack, Item]]:
+    """An official paper's items (kept for its mocks, never served before) once their mock has
+    been taken: they may come back as reviews, never as new practice."""
+    from oknos import mock
+
+    try:
+        keys = mock.released_keys(conn, catalog)
+    except Exception:  # a broken mock file must never stop the daily session
+        return []
+    out = []
+    for k in sorted(keys):
+        pack, item = catalog.items[k]
+        langs = pack.manifest.for_ui_lang
+        if not langs or ui_lang in langs:
+            out.append((k, pack, item))
+    return out
+
+
 def days_away(conn: sqlite3.Connection) -> int | None:
     """Days since the last practice before today: 0 if there was practice today, None if never."""
     today = db.today().isoformat()
@@ -487,6 +506,7 @@ def plan(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, minutes: int,
     flagged = flagged_keys(conn) | reserved_for_mocks(conn)
     allowed, stage_rank = gate(conn, catalog)
     items = [(k, p, i) for k, p, i in servable(catalog, ui_lang) if k not in flagged and allowed(k, i)]
+    items += [(k, p, i) for k, p, i in mock_reviews(conn, catalog, ui_lang) if k not in flagged]
     by_key = {k: (p, i) for k, p, i in items}
     words = [(k, p, i) for k, p, i in items if isinstance(i, VocabItem)]
     # Coach-written items come first in every segment, so a check-in shows up in the next session.
@@ -916,6 +936,8 @@ def chosen(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, what: str, 
 
     pool = [(k, p, i) for k, p, i in servable(catalog, ui_lang)
             if allowed(k, i) and k not in reserved and wanted(k, i)]
+    if what == "review":  # an official paper's questions, once its mock is taken (never as new practice)
+        pool += [(k, p, i) for k, p, i in mock_reviews(conn, catalog, ui_lang) if wanted(k, i)]
     pool.sort(key=lambda e: (0 if e[0] in states and states[e[0]].due_at <= today else 1 if e[0] not in last else 2,
                              stage_rank(e[0]), last.get(e[0], ("", None))[0], rng.random()))
     budget = max(1, minutes) * 60
@@ -997,6 +1019,11 @@ def choice_counts(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, stag
             c["total"] += 1
             c["due"] += due
             c["new"] += st is None
+    if stage_idx is None:  # an official paper's questions after its mock: reviews only
+        for k, _, item in mock_reviews(conn, catalog, ui_lang):
+            st = states.get(k)
+            due_all += st is not None and st.due_at <= today
+            mistakes += st is not None and last.get(k, ("", 1))[1] == 0
     out["review"] = {"due": due_all, "mistakes": mistakes}
     return out
 

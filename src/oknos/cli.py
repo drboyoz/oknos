@@ -307,7 +307,7 @@ def _is_learner_folder(path: Path) -> bool:
 
 
 def cmd_validate(args) -> int:
-    from oknos import coachfiles, lint, packs, wordscan
+    from oknos import coachfiles, lint, official, packs, wordscan
 
     target = Path(args.path).resolve()
     learner_files: list[str] | None = None
@@ -343,6 +343,9 @@ def cmd_validate(args) -> int:
             problems += tag_problems
             notes += tag_notes
             notes += lint.hidden_questions(pack)
+            mock_problems, mock_notes = official.pack_checks(pack)
+            problems += mock_problems
+            notes += mock_notes
             if pack.chapters:
                 full = packs.load_all()
                 if pack.id not in {p.id for p in full.packs}:  # a pack outside the content folders

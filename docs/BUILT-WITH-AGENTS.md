@@ -12,7 +12,7 @@ The numbers are counted from the repository by `scripts/make_brand.py` when the 
 ## Contents
 
 1. [Two jobs for agents](#1-two-jobs-for-agents)
-2. [The harness: one instruction file, 13 skills](#2-the-harness-one-instruction-file-13-skills)
+2. [The harness: one instruction file, 14 skills](#2-the-harness-one-instruction-file-14-skills)
 3. [Who made what](#3-who-made-what)
 4. [How the code is built: parallel sessions](#4-how-the-code-is-built-parallel-sessions)
 5. [What the agents may not do](#5-what-the-agents-may-not-do)
@@ -25,7 +25,7 @@ An agent works on Oknos in two roles, and the repo is laid out for both:
 - **Building it.** The maintainer develops the app with Claude Code. The app was built phase by phase from written prompts (`docs/prompts/`, from the spec to the podcasts), and every decision is in `docs/DESIGN.md` and `docs/SPEC.md`.
 - **Running it for a learner.** A learner with no technical background clones the repo and tells their agent "set this up for me". From then on the agent installs, starts and updates the app, and acts as the learner's Greek coach. The app itself never needs an agent: the daily study session is the web app alone.
 
-## 2. The harness: one instruction file, 13 skills
+## 2. The harness: one instruction file, 14 skills
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/harness-dark.svg">
@@ -33,7 +33,7 @@ An agent works on Oknos in two roles, and the repo is laid out for both:
 </picture>
 
 - **One instruction file for every harness.** [`AGENTS.md`](../AGENTS.md) is the canonical file; `CLAUDE.md` only imports it. It holds the current state, the commands and the guardrails, and it is kept up to date as the work goes on, so a new session starts from the facts.
-- **13 skills, one copy each.** The canonical copy of each skill is `.agents/skills/<name>/SKILL.md`, the folder Codex and other harnesses read. `.claude/skills/<name>/SKILL.md` only points to it for Claude Code, and `tests/test_skills.py` keeps the two in step. Each skill starts from what a learner would say ("coach", "mark my writing", "bu dersin podcast'ini yap"):
+- **14 skills, one copy each.** The canonical copy of each skill is `.agents/skills/<name>/SKILL.md`, the folder Codex and other harnesses read. `.claude/skills/<name>/SKILL.md` only points to it for Claude Code, and `tests/test_skills.py` keeps the two in step. Each skill starts from what a learner would say ("coach", "mark my writing", "bu dersin podcast'ini yap"):
 
   | Skill | What it does |
   |---|---|
@@ -45,6 +45,7 @@ An agent works on Oknos in two roles, and the repo is laid out for both:
   | `tutor` | live conversation practice and role-play, also from a phone |
   | `plan` | a week-by-week plan to a real exam date, with an honest verdict |
   | `mock-exam` | a timed mock in the real format, then marks it |
+  | `official-papers` | the real past papers, downloaded after a yes, as private timed mocks checked against the official key |
   | `daily-prep` | tomorrow's practice, on a schedule |
   | `watch` | exam and course dates from the official pages |
   | `rebuild-imported` | raw OCR exercises of the learner's own book become checkable items |

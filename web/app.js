@@ -2839,7 +2839,9 @@ function mocksSection(data) {
     const exam = data.exams.find(e => e.id === d.blueprint);
     blocks.push(h("div", { class: "mock-row" },
       h("div", {}, h("strong", {}, tr(d.title) || `${exam?.short || d.blueprint} · ${fmtDate(d.created)}`),
+        d.official ? h("span", { class: "tag" }, t("mock_official")) : null,
         h("p", { class: "muted small" }, d.sections.map(s => `${unitName(s.unit)} ${s.minutes}′`).join(" · ")),
+        d.held_back ? h("p", { class: "muted small" }, t("mock_held_back", { n: d.held_back })) : null,
         d.problems.length ? h("p", { class: "warn small" }, d.problems.join("; ")) : null),
       d.ok && !done ? h("button", { class: run ? "primary" : "secondary", type: "button", onclick: async () => {
         try { const r = await api(`/api/mocks/${encodeURIComponent(d.id)}/start`, {}); renderMockRun(r.run_id); } catch { showError(); }
@@ -2852,7 +2854,37 @@ function mocksSection(data) {
         `${data.exams.find(e => e.id === r.blueprint)?.short || r.blueprint} · ${fmtDate(r.started_at)}: ${num(r.total)}/${num(r.total_out_of)}`
         + (r.would_pass === true ? ` · ${t("mock_pass")}` : r.would_pass === false ? ` · ${t("mock_fail")}` : ""))))));
   }
+  for (const o of data.mocks.official || []) blocks.push(officialPapers(o));
   return h("section", { class: "panel" }, ...blocks);
+}
+
+function officialPapers(o) {
+  // The official papers (docs/OFFICIAL-PAPERS.md): what they are and how to switch the module on;
+  // once installed, the papers on this computer and a few of their worked examples, from that copy.
+  const link = o.url ? h("a", { href: o.url, target: "_blank", rel: "noopener" }, t("op_link")) : null;
+  const body = [];
+  if (!o.convert) {
+    body.push(h("p", { class: "small" }, t("op_b1")), link ? h("p", { class: "small" }, link) : null);
+  } else if (!o.installed) {
+    body.push(h("p", { class: "small" }, t("op_a2_off", { mb: o.session_mb })),
+      h("p", { class: "small" }, h("strong", {}, t("op_how"))), link ? h("p", { class: "small" }, link) : null);
+  } else {
+    const papers = o.papers.map(p => tr(p.title) || p.id).join(", ") || "–";
+    body.push(h("p", { class: "small" }, t("op_a2_on", { papers, questions: o.questions })));
+    if (o.needs_review) body.push(h("p", { class: "muted small" }, t("op_review", { n: o.needs_review })));
+    if (o.samples.length) {
+      body.push(h("p", { class: "small" }, t("op_samples")),
+        h("ul", { class: "op-samples" }, o.samples.map(s => h("li", {},
+          h("p", { class: "eyebrow" }, `${unitName(s.unit)} · ${s.paper}`),
+          s.rubric?.el ? h("p", { class: "small muted", lang: "el" }, s.rubric.el) : null,
+          h("p", { lang: "el" }, s.question),
+          h("p", { class: "small" }, t("op_answer", { answer: s.answer }))))),
+        h("p", { class: "muted small" }, t("op_local")));
+    }
+    if (link) body.push(h("p", { class: "small" }, link));
+  }
+  return h("div", { class: "op-card", "data-exam": o.exam },
+    h("h3", {}, `${t("op_title")} · ${o.short}`), ...body);
 }
 
 async function renderExam() {

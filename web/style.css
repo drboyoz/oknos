@@ -1756,3 +1756,11 @@ body[data-coach-busy="1"] a[href="?coach"]::after { background: var(--accent); a
 .key-result { margin: 0; min-height: 1.2em; overflow-wrap: anywhere; }
 .key-result.ok { color: var(--good); }
 .key-result.bad { color: var(--bad); }
+
+/* the official papers (docs/OFFICIAL-PAPERS.md): a card under the mock list, on the panel's hairline */
+.op-card { border-top: 1px solid var(--line); padding-top: var(--s3); margin-top: var(--s3); }
+.op-card h3 { margin-top: 0; }
+.op-samples { list-style: none; padding: 0; margin: var(--s2) 0; display: grid; gap: var(--s2); }
+.op-samples li { border-left: 2px solid var(--line-strong); padding: 2px 0 2px var(--s3); }
+.op-samples p { margin: 2px 0; }
+.op-samples .eyebrow { margin: 0; }

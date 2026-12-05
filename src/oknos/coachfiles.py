@@ -22,7 +22,8 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any, Literal
 
-from pydantic import BaseModel, ConfigDict, Field, TypeAdapter, ValidationError, field_validator, model_validator
+from pydantic import (BaseModel, ConfigDict, Field, PrivateAttr, TypeAdapter, ValidationError, field_validator,
+                      model_validator)
 
 from oknos import db, paths
 
@@ -301,6 +302,13 @@ class MockDef(Strict):
     title: Words | None = None
     note: Words | None = None
     sections: list[MockSection] = Field(min_length=1)
+    # The content pack folder a mock came with (its mocks/ folder: the official papers,
+    # docs/OFFICIAL-PAPERS.md); None for the coach's own, in learner/coach/mocks/.
+    _pack_dir: str | None = PrivateAttr(default=None)
+
+    @property
+    def pack_dir(self) -> str | None:
+        return self._pack_dir
 
     _check = field_validator("created")(lambda cls, v: _date(v))
 
@@ -346,17 +354,39 @@ def mocks_dir() -> Path:
     return coach_dir() / "mocks"
 
 
-def mocks() -> list[MockDef]:
-    """Every valid mock definition (a broken one is logged and skipped)."""
-    folder = mocks_dir()
+def pack_mocks() -> list[MockDef]:
+    """The mocks content packs carry in their mocks/ folder (a private pack of official papers,
+    docs/OFFICIAL-PAPERS.md), newest first. They are listed without the coach writing them."""
     out = []
+    for _, root in paths.content_roots():
+        if not root.is_dir():
+            continue
+        for folder in sorted(root.glob("*/mocks")):
+            for path in sorted(folder.glob("*.json")):
+                m = _load(MockDef, path)
+                if m and m.id == path.stem:
+                    m._pack_dir = folder.parent.name
+                    out.append(m)
+                elif m:
+                    log.warning("mock %s skipped: its id %s does not match the file name", path, m.id)
+    out.sort(key=lambda m: m.created, reverse=True)
+    return out
+
+
+def mocks() -> list[MockDef]:
+    """Every valid mock definition (a broken one is logged and skipped): the packs' mocks first
+    (the official papers are the default mocks), then the coach's. A coach's mock with the id of
+    a pack's mock replaces it."""
+    folder = mocks_dir()
+    own = []
     for path in sorted(folder.glob("*.json")) if folder.is_dir() else []:
         m = _load(MockDef, path)
         if m and m.id == path.stem:
-            out.append(m)
+            own.append(m)
         elif m:
             log.warning("mock %s skipped: its id %s does not match the file name", path.name, m.id)
-    return out
+    ids = {m.id for m in own}
+    return [m for m in pack_mocks() if m.id not in ids] + own
 
 
 def schedule() -> Schedule | None:

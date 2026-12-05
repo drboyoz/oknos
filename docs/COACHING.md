@@ -453,4 +453,6 @@ Written by the `mock-exam` skill; the format is there. The app:
 - turns every answer into a normal first attempt (session kind `mock`);
 - scores auto-marked sections against the blueprint points, and waits for your feedback scores (§10) for writing and speaking.
 
-The report shows definitions and runs under `mocks`.
+A content pack can carry mocks of its own (`<pack>/mocks/<id>.json`, same format): the official papers (`docs/OFFICIAL-PAPERS.md`, the `official-papers` skill). They are listed without you writing them, before yours. Their pack says `"mock_only": true`, so its items never appear in daily sessions or practice, even after the mock (only as reviews of what was answered in it). Never copy an official paper's question into your own items: a mock you write follows their anatomy (the `mock-exam` skill), with new questions.
+
+The report shows definitions and runs under `mocks` (an official one has `"official": true`).

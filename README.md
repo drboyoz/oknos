@@ -199,7 +199,7 @@ Oknos is a working example of an app that coding agents build, install and run. 
 </picture>
 
 - **[`AGENTS.md`](AGENTS.md)** is the one instruction file for every harness (`CLAUDE.md` only imports it). It holds the current state, the commands and the rules, and is updated as the work lands.
-- **13 skills** in [`.agents/skills/`](.agents/skills/), one copy each, for every agent alike: from `setup` and `coach` to `write-chapter` and `podcast`. A learner says "coach" or "make me a plan", or taps it on the Coach screen, and the skill says what to do.
+- **14 skills** in [`.agents/skills/`](.agents/skills/), one copy each, for every agent alike: from `setup` and `coach` to `write-chapter` and `podcast`. A learner says "coach" or "make me a plan", or taps it on the Coach screen, and the skill says what to do.
 - **The coach works only through files.** It reads one JSON report (`oknos report`) and writes item packs, feedback and a plan; `oknos validate` checks them and the app takes them in. It never touches the database, and studying never needs it.
 - **Runs from the app, fenced per agent.** The Coach screen starts a run headless (`claude -p`, `codex exec`, `copilot -p` or `agy -p`) after a sheet with its time and cost. Claude Code may write only in the learner folder; Codex runs in its own sandbox there; GitHub Copilot by its allow and deny rules, with no shell; Antigravity, experimental, runs under deny rules and a `git status` check that fails the run if anything else changed. `daily-prep` and `watch` can also run on a schedule, after the learner's yes.
 

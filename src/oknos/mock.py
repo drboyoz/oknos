@@ -103,11 +103,21 @@ def definitions(catalog: Catalog) -> list[dict]:
                                     f"{bp.id} ({', '.join(wrong[:3])})")
             sections.append({"unit": s.unit, "items": len(s.items),
                              "minutes": unit.minutes if unit else None, "points": unit.points if unit else None})
+        held = [k for s in m.sections for k in s.items if k in catalog.items and catalog.items[k][1].status != "ok"]
         out.append({"id": m.id, "blueprint": m.blueprint, "created": m.created,
                     "title": m.title.model_dump() if m.title else None,
                     "note": m.note.model_dump() if m.note else None,
+                    "pack": m.pack_dir, "official": _official(catalog, m),
+                    "held_back": len(held),
                     "sections": sections, "problems": problems, "ok": not problems})
     return out
+
+
+def _official(catalog: Catalog, m: coachfiles.MockDef) -> bool:
+    """A mock that came with a pack whose items are kept for its mocks: an official paper."""
+    if not m.pack_dir:
+        return False
+    return any(p.path.name == m.pack_dir and p.manifest.mock_only for p in catalog.packs)
 
 
 def _definition(mock_id: str) -> coachfiles.MockDef:
@@ -117,16 +127,35 @@ def _definition(mock_id: str) -> coachfiles.MockDef:
     return m
 
 
+def taken(conn: sqlite3.Connection) -> set[str]:
+    """The ids of mocks with a run that is over (finished or stopped)."""
+    return {r[0] for r in conn.execute("SELECT DISTINCT mock_id FROM mock_runs WHERE status != 'running' "
+                                       "OR finished_at IS NOT NULL")}
+
+
 def reserved_keys(conn: sqlite3.Connection) -> set[str]:
     """Items of mocks not yet taken. Daily sessions leave them alone, so they stay unseen."""
-    done = {r[0] for r in conn.execute("SELECT DISTINCT mock_id FROM mock_runs WHERE status != 'running' "
-                                       "OR finished_at IS NOT NULL")}
+    done = taken(conn)
     keys: set[str] = set()
     for m in coachfiles.mocks():
         if m.id not in done:
             for s in m.sections:
                 keys.update(s.items)
     return keys
+
+
+def released_keys(conn: sqlite3.Connection, catalog: Catalog) -> set[str]:
+    """Items of an official paper (a pack's `mock_only`) whose mock has been taken: those answered
+    in it may come back as reviews (when due, or got wrong), never as new practice. Writing and
+    speaking stay out."""
+    done = taken(conn)
+    keys = {k for m in coachfiles.mocks() if m.id in done for s in m.sections for k in s.items}
+    out = set()
+    for k in keys - reserved_keys(conn):
+        entry = catalog.items.get(k)
+        if entry and entry[0].manifest.mock_only and entry[1].status == "ok" and not isinstance(entry[1], OPEN_TASKS):
+            out.add(k)
+    return out
 
 
 # ---------- runs and sections ----------
@@ -178,7 +207,9 @@ def start_section(conn: sqlite3.Connection, catalog: Catalog, run_id: int, unit_
         raise MockError(f"this mock has no {unit_id} section")
     rng = random.Random(f"{run_id}-{unit_id}")
     cards = []
-    for n, key in enumerate(sec.items, start=1):
+    # an item marked needs_review (its answer could not be checked against the official key) is left out
+    keys = [k for k in sec.items if catalog.items[k][1].status == "ok"]
+    for n, key in enumerate(keys, start=1):
         _, item = catalog.items[key]
         cards.append({**session.task_card(key, item, rng), "segment": "mock", "number": n})
     start = _now()
