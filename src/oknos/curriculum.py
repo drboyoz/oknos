@@ -255,6 +255,9 @@ def placed(cur: Curriculum, catalog: Catalog) -> tuple[dict[str, int | None], se
                  if pack.id not in foreign and isinstance(item, VocabItem)}
     out: dict[str, int | None] = {}
     for k, (pack, item) in catalog.items.items():
+        if pack.manifest.mock_only:  # an official paper's items belong to its mocks, not to a lesson
+            out[k] = None
+            continue
         if pack.id in foreign:
             out[k] = _supporting(item, cur, ids, pools, foreign[pack.id], own_words)
             if out[k] is not None:

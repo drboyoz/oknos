@@ -102,7 +102,7 @@ What works now:
     Every exam-format item is tagged with a blueprint task (`exam_task`), and `validate` checks the tags.
   - Private material (gitignored, under `content/private/`):
     - the maintainer's earlier material in `greek-helper`: 2,648 words (all now in the open book, so left out of the catalog), 25 units, and 1,697 raw exercise prompts for the coach to rebuild. All but one of the words now have a Turkish meaning. Those for A2/B1 were drafted by Sonnet on 2026-11-19, unverified; they are in `overlays/tr.json`, so they survive a re-import;
-    - the official A2-LTR papers, keys and MP3s for 2022, 2024 and 2026A in `official-a2ltr/papers/`.
+    - the official A2-LTR papers, keys and MP3s for 2022, 2024 and 2026A in `official-a2ltr/papers/`, converted on 2026-12-05 into items, worked examples and three mocks (`official-a2ltr/items|samples|mocks/`, `"mock_only": true`).
   - Coach-written packs go in `learner/generated/` (gitignored).
 - **Exercise types:**
   - `vocab`, `form`, `mcq`, `true_false`, `match`, `gap_bank`, `categorise` and `table_fill`, plus listening variants (audio ranges with `start`/`end`). These are checked by the app: accent-tolerant, with an on-screen Greek keyboard.
@@ -129,13 +129,14 @@ What works now:
     - section by section, with the server's clock;
     - the clock keeps running when interrupted;
     - auto-scored to the blueprint's points.
+  - **The official papers** (2026-12-05, `docs/OFFICIAL-PAPERS.md`, `src/oknos/official.py`, the `official-papers` skill): the real past papers as timed mocks, on the learner's own computer, never in the repo. After the learner's yes to the size (about 75 MB a session) and the source, the agent downloads the Ministry's A2 + history papers into `content/private/official-a2ltr/papers/`, converts each into exam-tagged A2 items (listening as ranges of the official MP3, the oral paper's photos with the speaking task), checks every auto-marked answer against the official key (it solves each question again; what it cannot reconcile is `needs_review` and left out of the mock), puts each task's worked example in `samples/`, and writes one mock per paper in the pack's `mocks/`. The pack says `"mock_only": true`: its items never reach daily sessions, practice, "Practise exam tasks" or the curriculum, so a mock is a first sight; a taken mock's answered items may come back as reviews. A pack's mocks are listed on the Exam screen by themselves, newest first, before the coach's. The Exam screen's card explains the papers and how to switch the module on, and once they are installed shows a few worked examples from the local copy. The terms (checked 2026-12-05): the Ministry gives no licence and says nothing on reuse; the Centre for the Greek Language forbids adapting its B1 samples without written permission, so B1 samples are only pointed to, never converted. On the maintainer's machine the 2022, 2024 and 2026A papers are the default mocks.
 - **The coach** (the agent) works only through files:
   - it reads `oknos report` (`report_version` 4: readiness, coverage, plan inputs and progress, mocks, chapters read, and `pace`: the chapters finished in the last three days, the coach items per lesson and the stages to write for; `daily-prep` writes ahead for a learner who reads two or more chapters in that time, and a personal episode brings in the newest chapter read, 2026-12-04);
   - it writes packs, `feedback/<id>.json`, `coach/*.json` (including `plan.json` and `mocks/<id>.json`) and notes;
   - the app takes them in;
   - **the one star ask** (2026-11-26, COACHING §7.9): once in a learner's life, at the end of a `coach` check-in, the coach may ask for a GitHub star (free, collects nothing, so a star is one of few signs it helped), only when `oknos report`'s `star.ask_now` is true: the README names the real repository (never while it says `<owner>`), `profile.star_asked` is unset, and they have practised on 5 different days. Whatever the answer, `star_asked` gets the date; on a yes the coach opens the page.
 
-  The shared rules are in `docs/COACHING.md`. Skills: `coach`, `capture`, `mark`, `tutor`, `daily-prep`, `watch`, `rebuild-imported`, `plan`, `mock-exam` and `write-chapter`, plus `setup` and `import-material`.
+  The shared rules are in `docs/COACHING.md`. Skills: `coach`, `capture`, `mark`, `tutor`, `daily-prep`, `watch`, `rebuild-imported`, `plan`, `mock-exam`, `official-papers` and `write-chapter`, plus `setup` and `import-material`.
 - **CLI:** `start`, `stop`, `health`, `report`, `validate` (packs, chapters, Greek lint, exam tags, tap-a-word gaps, hidden questions, learner folder), `words`, `reload`, `import`, `raw`, `schema`, `shortcut`, `transcribe`, `voice`, `podcast`, `run`, `schedule`, `extract` and `job` (one run of the Coach screen, started by the server).
 - **Audio and speech.**
   - Browser voice for words. A vocab item's optional `say` replaces `el` as what is read.
@@ -226,6 +227,7 @@ The canonical copy of each skill is in `.agents/skills/<name>/SKILL.md`. `.claud
 - `rebuild-imported`: "turn lesson 5 into exercises". Rebuilds raw OCR exercises into private items. See `.agents/skills/rebuild-imported/SKILL.md`.
 - `plan`: "make me a plan", "when can I take the exam?". A week-by-week plan to a real session from `watch.json` and the real pace, with an honest verdict; re-planned at every check-in. See `.agents/skills/plan/SKILL.md`.
 - `mock-exam`: "give me a mock exam". A timed mock in the real format, then marks its writing and speaking. See `.agents/skills/mock-exam/SKILL.md`.
+- `official-papers`: "set up the official papers", "resmî sınavları kur". Downloads the A2 + history past papers after a yes, converts each into items checked against the official key, and makes one mock per paper (`docs/OFFICIAL-PAPERS.md`). See `.agents/skills/official-papers/SKILL.md`.
 - `write-chapter`: "write the chapters for lessons 10–15", "make the outline". The chapters read before each stage's practice: an outline, golden chapters, Sonnet drafts, Opus review. See `.agents/skills/write-chapter/SKILL.md` and `docs/LESSONS.md`.
 - `podcast`: "make the podcast for this lesson", "bu dersin podcast'ini yap". Writes a chapter's podcast lesson as a script, checks it, says the characters it will spend, and renders the mp3 for the Podcast page. See `.agents/skills/podcast/SKILL.md` and `docs/PODCASTS.md`.
 

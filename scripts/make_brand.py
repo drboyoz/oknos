@@ -442,7 +442,8 @@ def harness(t):
         b.append(f'<line x1="{num(x + w / 2)}" y1="104" x2="{num(x + w / 2)}" y2="138" stroke="{LINE[t]}" stroke-width="2"/>')
     b.append(box(90, 138, 720, 104, t))
     b.append(place(104, 150, 64, "2 2 96 116", donkey(INK[t], "working")))
-    b.append(label(480, 168, "AGENTS.md  +  13 skills in .agents/skills/", t, 16, 600))
+    skills = len(list((ROOT / ".agents" / "skills").glob("*/SKILL.md")))
+    b.append(label(480, 168, f"AGENTS.md  +  {skills} skills in .agents/skills/", t, 16, 600))
     b.append(label(480, 196, "setup · import-material · coach · capture · mark · tutor · plan", t, 13, mono=True))
     b.append(label(480, 218, "mock-exam · daily-prep · watch · rebuild-imported · write-chapter · podcast", t, 13,
                    mono=True))
@@ -476,7 +477,7 @@ def harness(t):
     b.append(label(810, 290, "after a yes", t, 12, anchor="start", colour=MUTED[t]))
     b.append(label(40, 478, "The coach writes files, never the database. Nothing about the learner leaves the computer.",
                    t, 14, anchor="start", colour=MUTED[t]))
-    return W, H, "".join(b), ("The harness: Claude Code, Codex, Antigravity or any agent reads AGENTS.md and 13 skills, "
+    return W, H, "".join(b), (f"The harness: Claude Code, Codex, Antigravity or any agent reads AGENTS.md and {skills} skills, "
                               "reads the learner's report and writes files the app takes in; a run starts from the "
                               "Coach screen or a schedule")
 

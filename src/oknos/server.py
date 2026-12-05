@@ -23,8 +23,8 @@ from oknos import jobs as jobs_mod
 from oknos import keys as keys_mod
 from oknos import settings as settings_mod
 from oknos import voicechat as voicechat_mod
-from oknos import (coachfiles, curriculum, db, exams, films, health, hosts, lookup, mock, packs, paths, plan, podcast,
-                   progress, readiness, scheduler, scheduling, session, voice)
+from oknos import (coachfiles, curriculum, db, exams, films, health, hosts, lookup, mock, official, packs, paths, plan,
+                   podcast, progress, readiness, scheduler, scheduling, session, voice)
 from oknos.checking import CheckError, check
 from oknos.packs import OPEN_TASKS, FormItem, SpeakItem, VocabItem, WriteItem
 
@@ -851,6 +851,7 @@ def create_app() -> FastAPI:
             mocks = {"defined": mock.definitions(app.state.catalog), "runs": mock.runs(conn, app.state.catalog)}
         finally:
             conn.close()
+        mocks["official"] = official.overview(app.state.catalog, mocks["defined"], mocks["runs"])
         bps = exams.load_blueprints()
         return {
             "today": db.today().isoformat(),
