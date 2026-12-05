@@ -1,0 +1,116 @@
+"""The book's level tests: the road on the Exam screen (docs/design/EXAM-AND-LEVEL-TESTS.md).
+
+A level test is a mock whose blueprint is of kind "level" (`exams/level-a1.json` …): a shorter
+test in the real exam's format that closes a stage of the curriculum. Its forms are mocks like
+any other (the open pack `content/open/level-tests/` carries them in `mocks/`, the coach may
+write more); this module only reads their runs and says, per level:
+
+- which forms there are, which are taken, and the next one to take;
+- the latest result of each part, across forms (a retake is the same part of another form);
+- where each part stands against its line, with a band of one binomial standard error at the
+  line: `secure`, `close_above`, `close_below`, `below`. A part of 15 questions near a 60% line
+  has a standard error of about two questions, so a result inside that band says "take the part
+  of another form to be sure", not passed or failed (§3.6 of the design);
+- whether the level is passed (every part at or above its line), and whether the result was an
+  early try (taken before the level's last lesson was reached). Failing never holds anything
+  back; passing early only lets the screen offer to count the level's lessons done.
+"""
+
+from __future__ import annotations
+
+import math
+import sqlite3
+
+from oknos import exams, mock
+from oknos.packs import Catalog
+
+
+def band(unit: exams.UnitSpec, line_share: float) -> float | None:
+    """One binomial standard error at the line, in points: out_of × √(p(1−p)/n), n the part's
+    questions. None for a part the coach marks (one piece of writing is not n questions)."""
+    if unit.marked_by != "app":
+        return None
+    n = sum(t.questions or 0 for t in unit.tasks)
+    if n <= 0:
+        return None
+    return round(unit.points * math.sqrt(line_share * (1 - line_share) / n), 2)
+
+
+def part_state(points: float | None, line: float, se: float | None, status: str | None) -> str:
+    if points is None:
+        return "waiting" if status == "waiting_for_coach" else "not_taken"
+    if se is None:
+        return "secure" if points >= line else "below"
+    if points >= line + se:
+        return "secure"
+    if points >= line:
+        return "close_above"
+    if points >= line - se:
+        return "close_below"
+    return "below"
+
+
+def reached(bp: exams.Blueprint, prog) -> bool:
+    """Has the learner come to the end of this level: its last stage done, or its chapter read?"""
+    if prog is None or not bp.after_stage:
+        return False
+    st = next((s for s in prog.stages if s["id"] == bp.after_stage), None)
+    if st is None:
+        return False
+    return st["order"] < prog.current or bool(st["chapter"] and st["chapter"]["read"])
+
+
+def _runs(conn: sqlite3.Connection, blueprint: str) -> list[sqlite3.Row]:
+    return conn.execute("SELECT * FROM mock_runs WHERE blueprint=? ORDER BY id", (blueprint,)).fetchall()
+
+
+def view(conn: sqlite3.Connection, catalog: Catalog, prog=None, defs: list[dict] | None = None) -> list[dict]:
+    """Every level test, in level order, as the road shows it."""
+    defs = defs if defs is not None else mock.definitions(catalog)
+    stage_titles = {s["id"]: s["title"] for s in prog.stages} if prog else {}
+    out = []
+    for bp in exams.level_blueprints().values():
+        runs = _runs(conn, bp.id)
+        taken = {r["mock_id"] for r in runs if r["status"] != "running" or r["finished_at"]}
+        running = next((r for r in reversed(runs) if r["status"] == "running" and not r["finished_at"]), None)
+        forms = []
+        for d in defs:
+            if d["blueprint"] != bp.id:
+                continue
+            state = "taken" if d["id"] in taken else "running" if running and running["mock_id"] == d["id"] else "new"
+            forms.append({"id": d["id"], "title": d["title"], "ok": d["ok"], "state": state,
+                          "official": d.get("official", False),
+                          "run_id": running["id"] if state == "running" else None})
+        latest = mock.latest_unit_results(conn, bp.id) if runs else {}
+        share = bp.pass_rule.unit_min_share
+        parts = []
+        for u in bp.units:
+            res = latest.get(u.id) or {}
+            line = bp.pass_line(u)
+            se = band(u, share)
+            pts = res.get("points")
+            parts.append({"unit": u.id, "skill": u.skill, "title": u.title.model_dump(), "minutes": u.minutes,
+                          "out_of": u.points, "line": line, "se": se, "points": pts, "date": res.get("date"),
+                          "marked_by": u.marked_by, "unanswered": res.get("unanswered", 0),
+                          "state": part_state(pts, line, se, res.get("status"))})
+        scored = [p for p in parts if p["points"] is not None]
+        passed = None
+        if scored and len(scored) == len(parts):
+            passed = all(p["points"] >= p["line"] - 1e-9 for p in parts)
+        elif any(p["points"] is not None and p["points"] < p["line"] - 1e-9 for p in parts):
+            passed = False
+        is_reached = reached(bp, prog)
+        started = runs[0]["started_at"][:10] if runs else None
+        out.append({
+            "id": bp.id, "level": bp.level, "short": bp.short, "title": bp.title.model_dump(),
+            "note": bp.note.model_dump() if bp.note else None, "exam": bp.exam,
+            "after_stage": bp.after_stage, "after_title": stage_titles.get(bp.after_stage),
+            "reached": is_reached, "minutes": sum(u.minutes for u in bp.units),
+            "pass_rule": bp.pass_rule.model_dump(), "forms": forms,
+            "next_form": next((f["id"] for f in forms if f["state"] == "new" and f["ok"]), None),
+            "running_run": running["id"] if running else None,
+            "parts": parts, "taken_parts": len(scored), "passed": passed,
+            "weak": [p["unit"] for p in parts if p["state"] in ("close_below", "below", "close_above")],
+            "first_taken": started, "early": bool(runs) and not is_reached,
+        })
+    return out

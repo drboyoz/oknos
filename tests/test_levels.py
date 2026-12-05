@@ -1,0 +1,229 @@
+"""Level tests and the Exam screen's next step (docs/design/EXAM-AND-LEVEL-TESTS.md)."""
+
+import json
+from datetime import date, datetime
+from types import SimpleNamespace
+
+import pytest
+
+from oknos import db, exams, levels, mock, nextstep, packs, readiness
+
+
+def _clock(d: date, hour: int = 9):
+    db.set_clock(lambda: datetime(d.year, d.month, d.day, hour, 0, 0))
+
+
+def _write(root, rel, data):
+    path = root / rel
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    return path
+
+
+def _tf(i, task="a2ltr.reading.notices_tf", level="A2", n=2):
+    return {"id": f"tf-{i}", "type": "true_false", "skill": "reading", "exam_task": task, "level": level,
+            "stimulus": {"text": f"Ανακοίνωση {i}: Το γραφείο είναι κλειστό τη Δευτέρα."},
+            "statements": [{"el": f"Πρόταση {j}.", "answer": j % 2 == 0} for j in range(n)]}
+
+
+def _gap(i, level="A2"):
+    return {"id": f"gap-{i}", "type": "gap_bank", "skill": "reading", "exam_task": "a2ltr.reading.gapbank", "level": level,
+            "text": "Το φαρμακείο είναι {1} σήμερα.", "bank": ["ανοιχτό", "κλειστό"], "answer": {"1": "ανοιχτό"}}
+
+
+def _pack(learner, pack_id, items, mock_only=False):
+    _write(learner, f"generated/{pack_id}/pack.json", {
+        "id": pack_id, "title": {"en": pack_id}, "version": 1, "levels": ["A1", "A2", "B1"],
+        "visibility": "generated", "licence": "private", "source": "test", **({"mock_only": True} if mock_only else {})})
+    _write(learner, f"generated/{pack_id}/items/a.json", items)
+
+
+# ---------- blueprints ----------
+
+def test_level_blueprints_load_apart_from_the_exams():
+    assert set(exams.load_blueprints()) == {"a2ltr", "b1-keg"}
+    lv = exams.level_blueprints()
+    assert list(lv) == ["level-a1", "level-a2", "level-b1"]
+    assert [b.after_stage for b in lv.values()] == ["lesson-12", "lesson-24", "b1-bridge"]
+    assert exams.find("level-a2").exam == "a2ltr" and exams.find("a2ltr").kind == "exam"
+    for bp in lv.values():
+        assert bp.pass_rule.unit_min_share == 0.6 and bp.pass_rule.units_needed == len(bp.units)
+        assert all(u.technique.en and u.technique.tr for u in bp.units)
+    a2 = lv["level-a2"]
+    # the A2 test's tasks take the real exam's tags, so its answers count for readiness too
+    assert a2.task_for_tag("a2ltr.reading.notices_tf").id == "lt-a2.reading.notices_tf"
+    assert a2.task_for_tag("a2ltr.writing.email_friendly").id == "lt-a2.writing.email"
+    assert a2.task_for_tag("b1keg.reading.tf") is None
+    every = exams.load_blueprints(levels=True)
+    exam_tasks = {t for b in every.values() if b.kind == "exam" for t in b.task_ids()}
+    assert {t for b in lv.values() for u in b.units for x in u.tasks for t in x.accepts} <= exam_tasks
+    assert "lt-a1.reading.notices_tf" in exams.all_task_ids()
+
+
+def test_band_is_one_binomial_standard_error_at_the_line():
+    a2 = exams.find("level-a2")
+    reading = a2.unit("reading")  # 16 questions, out of 20, line 60%
+    assert levels.band(reading, 0.6) == pytest.approx(20 * (0.24 / 16) ** 0.5, abs=0.01)
+    assert levels.band(a2.unit("writing"), 0.6) is None
+    se = 2.45
+    assert levels.part_state(15.0, 12, se, None) == "secure"
+    assert levels.part_state(13.0, 12, se, None) == "close_above"
+    assert levels.part_state(11.0, 12, se, None) == "close_below"
+    assert levels.part_state(9.0, 12, se, None) == "below"
+    assert levels.part_state(None, 12, se, "waiting_for_coach") == "waiting"
+    assert levels.part_state(14.0, 12, None, None) == "secure"  # a part the coach marks: no band
+
+
+# ---------- a level test run ----------
+
+def test_a_level_test_runs_as_a_mock_and_counts_for_the_exam(learner, catalog):
+    from test_scheduler import _answer
+
+    items = [_tf(i) for i in range(5)] + [_gap(1)]
+    _pack(learner, "lt", items, mock_only=True)
+    keys = [f"lt/tf-{i}" for i in range(5)] + ["lt/gap-1"]
+    _write(learner, "coach/mocks/a2-form-x.json", {"id": "a2-form-x", "blueprint": "level-a2", "created": "2026-12-05",
+                                                    "sections": [{"unit": "reading", "items": keys}]})
+    catalog = packs.load_all()
+    defs = mock.definitions(catalog)
+    form = next(d for d in defs if d["id"] == "a2-form-x")
+    assert form["ok"], form["problems"]
+    conn = db.open_db()
+    packs.sync_items(conn, catalog)
+    # kept for the test: never served as practice before it is taken
+    assert not {k for k, _, _ in packs.servable(catalog, "en")} & set(keys)
+
+    road = levels.view(conn, catalog)
+    lv = next(r for r in road if r["id"] == "level-a2")
+    assert lv["next_form"] == "a2-form-x" and lv["taken_parts"] == 0 and lv["passed"] is None
+
+    _clock(date(2026, 12, 5))
+    run = mock.start_run(conn, catalog, "a2-form-x")
+    sid = mock.start_section(conn, catalog, run, "reading")
+    view = mock.section_view(conn, sid)
+    for card in view["cards"]:
+        item = catalog.items[card["item_key"]][1]
+        mock.save_answer(conn, catalog, sid, card["item_key"], _answer(card, item, True))
+    res = mock.close_section(conn, catalog, sid, "learner")
+    assert res["points"] == pytest.approx(20.0) and set(res["tasks"]) == {"lt-a2.reading.notices_tf",
+                                                                           "lt-a2.reading.gapbank"}
+    lv = next(r for r in levels.view(conn, catalog) if r["id"] == "level-a2")
+    part = next(p for p in lv["parts"] if p["unit"] == "reading")
+    assert part["state"] == "secure" and part["points"] == pytest.approx(20.0)
+    assert lv["passed"] is None and lv["taken_parts"] == 1  # the other parts are not taken yet
+    assert lv["early"]  # no curriculum progress given: taken before the level's end
+    # the answers are first attempts of A2 exam tasks: evidence for the A2 + history exam
+    unit = next(u for u in readiness.for_blueprint(conn, catalog, exams.find("a2ltr"))["units"] if u["unit"] == "reading")
+    assert unit["evidence"] == 6 and unit["timed"] == 6
+
+
+# ---------- the next step ----------
+
+def _prog(level="A1", order=7, chapter_read=False):
+    stages = []
+    for i in range(26):
+        lvl = "A1" if i <= 12 else "A2" if i <= 24 else "B1"
+        sid = "intro" if i == 0 else "b1-bridge" if i == 25 else f"lesson-{i:02d}"
+        stages.append({"id": sid, "order": i, "level": lvl, "title": {"en": sid}, "share": 0.5,
+                       "chapter": {"read": chapter_read and i == order, "opened": False, "minutes": 20}})
+    return SimpleNamespace(current=order, stages=stages, curriculum=None)
+
+
+def _level(lid, lvl, reached=False, parts=None, next_form="f1", running=None):
+    parts = parts or []
+    return {"id": lid, "level": lvl, "short": lvl, "reached": reached, "taken_parts": sum(1 for p in parts if p["points"] is not None),
+            "next_form": next_form, "running_run": running, "minutes": 47, "parts": parts}
+
+
+def _decide(learner, catalog, **kw):
+    conn = db.open_db()
+    packs.sync_items(conn, catalog)
+    args = {"prog": _prog(), "ready": {}, "levels": [_level("level-a1", "A1"), _level("level-a2", "A2")],
+            "defs": [], "runs": [], "candidates": [], "next_action": {"kind": "read", "stage": "lesson-08"}}
+    args.update(kw)
+    return nextstep.decide(conn, catalog, {"target_exam": "a2ltr"}, today=date(2026, 12, 5), **args)
+
+
+def test_before_the_exam_level_the_next_step_is_the_book(learner, catalog):
+    step = _decide(learner, catalog)
+    assert step["rule"] == 6 and step["kind"] == "book"
+    assert step["action"] == {"type": "read", "stage": "lesson-08"}
+    assert step["params"]["exam_level"] == "A2" and step["params"]["lessons_to_go"] == 6  # lessons 7–12
+    assert step["secondary"]["mock_id"] == "f1"  # the A1 test, early
+
+
+def test_an_open_part_and_marks_come_first(learner, catalog):
+    runs = [{"run_id": 3, "blueprint": "level-a1", "status": "running", "finished_at": None,
+             "sections": [{"unit": "listening", "state": "open", "result": None}]}]
+    assert _decide(learner, catalog, runs=runs)["action"] == {"type": "mock_run", "run_id": 3}
+    runs[0]["sections"][0] = {"unit": "writing", "state": "closed", "result": {"status": "waiting_for_coach"}}
+    step = _decide(learner, catalog, runs=runs)
+    assert step["rule"] == 2 and step["action"] == {"type": "coach", "action": "mark"}
+
+
+def test_a_finished_level_brings_its_test(learner, catalog):
+    step = _decide(learner, catalog, prog=_prog(order=13), levels=[_level("level-a1", "A1", reached=True)])
+    assert step["rule"] == 4 and step["action"] == {"type": "mock_start", "mock_id": "f1"}
+
+
+def test_a_weak_part_is_practised_then_retaken_from_another_form(learner, catalog):
+    part = {"unit": "listening", "skill": "listening", "points": 10.0, "out_of": 20, "line": 12, "state": "below",
+            "date": "2026-12-03"}
+    lv = _level("level-a1", "A1", reached=True, parts=[part], next_form="f2")
+    step = _decide(learner, catalog, prog=_prog(order=13), levels=[lv])
+    assert step["rule"] == 5 and step["kind"] == "level_practise"
+    assert step["action"]["what"] == "listening" and step["params"]["retake_in"] == 5
+    part["date"] = "2026-11-25"
+    step = _decide(learner, catalog, prog=_prog(order=13), levels=[lv])
+    assert step["kind"] == "level_retake" and step["action"] == {"type": "mock_start", "mock_id": "f2", "unit": "listening"}
+
+
+def test_an_exam_close_by_asks_for_a_mock_official_only_at_the_end(learner, catalog):
+    defs = [{"id": "own", "blueprint": "a2ltr", "ok": True, "official": False},
+            {"id": "2026a", "blueprint": "a2ltr", "ok": True, "official": True}]
+    cand = [{"exam": "a2ltr", "weeks_left": 7.5, "date": "2027-01-26"}]
+    step = _decide(learner, catalog, candidates=cand, defs=defs)
+    assert step["rule"] == 3 and step["action"]["mock_id"] == "own"  # keep the official paper for later
+    cand[0]["weeks_left"] = 5
+    assert _decide(learner, catalog, candidates=cand, defs=defs)["action"]["mock_id"] == "2026a"
+    assert _decide(learner, catalog, candidates=cand, defs=[])["kind"] == "mock_ask"
+
+
+def test_at_the_exam_level_a_unit_without_a_number_gets_its_tasks(learner, catalog):
+    ready = {"a2ltr": {"units": [
+        {"unit": "history", "state": "no_evidence", "evidence": 0, "evidence_needed": 6, "marked_by": "app"},
+        {"unit": "reading", "state": "no_evidence", "evidence": 2, "evidence_needed": 6, "marked_by": "app"}]}}
+    step = _decide(learner, catalog, prog=_prog(order=15), ready=ready)
+    # history has no items at A2 in the open content: ask the coach for more
+    assert step["rule"] == 7 and step["kind"] == "evidence_ask" and step["params"]["unit"] == "history"
+    ready["a2ltr"]["units"] = ready["a2ltr"]["units"][1:]
+    step = _decide(learner, catalog, prog=_prog(order=15), ready=ready)
+    assert step["kind"] == "evidence" and step["action"] == {"type": "exam_practice", "exam": "a2ltr", "unit": "reading"}
+    assert step["params"]["need"] == 4 and step["params"]["available"] >= 1
+
+
+def test_the_biggest_gap_is_practised(learner, catalog):
+    ready = {"a2ltr": {"units": [
+        {"unit": "history", "state": "unclear", "estimate": 11, "low": 9, "pass_line": 10, "points": 20},
+        {"unit": "reading", "state": "below", "estimate": 7, "low": 5, "pass_line": 10, "points": 20},
+        {"unit": "listening", "state": "above", "estimate": 15, "low": 12, "pass_line": 10, "points": 20}]}}
+    step = _decide(learner, catalog, prog=_prog(order=15), ready=ready)
+    assert step["rule"] == 8 and step["params"]["unit"] == "reading"
+
+
+def test_exam_practice_serves_the_units_unseen_items_at_level(learner, client):
+    r = client.post("/api/session", json={"kind": "exam", "exam": "a2ltr", "unit": "reading", "minutes": 30})
+    assert r.status_code == 200
+    cards = r.json()["cards"]
+    assert cards and all(c["exam_task"].startswith("a2ltr.reading.") for c in cards)
+    catalog = packs.load_all()
+    assert all(catalog.items[c["item_key"]][1].level in ("A2", "B1") for c in cards)
+    assert client.post("/api/session", json={"kind": "exam", "exam": "a2ltr", "unit": "maths"}).status_code == 422
+
+
+def test_exam_screen_carries_the_next_step_and_the_road(learner, client):
+    data = client.get("/api/exam").json()
+    assert data["next_step"]["rule"] in range(1, 10)
+    assert [lv["id"] for lv in data["levels"]] == ["level-a1", "level-a2", "level-b1"]
+    assert all(len(lv["parts"]) == len(exams.find(lv["id"]).units) for lv in data["levels"])
+    assert {e["id"] for e in data["exams"]} == {"a2ltr", "b1-keg"}

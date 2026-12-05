@@ -23,8 +23,8 @@ from oknos import jobs as jobs_mod
 from oknos import keys as keys_mod
 from oknos import settings as settings_mod
 from oknos import voicechat as voicechat_mod
-from oknos import (coachfiles, curriculum, db, exams, films, health, hosts, lookup, mock, official, packs, paths, plan,
-                   podcast, progress, readiness, scheduler, scheduling, session, voice)
+from oknos import (coachfiles, curriculum, db, exams, films, health, hosts, levels, lookup, mock, nextstep, official, packs,
+                   paths, plan, podcast, progress, readiness, scheduler, scheduling, session, voice)
 from oknos.checking import CheckError, check
 from oknos.packs import OPEN_TASKS, FormItem, SpeakItem, VocabItem, WriteItem
 
@@ -108,12 +108,14 @@ class WelcomeIn(BaseModel):
 
 
 class SessionIn(BaseModel):
-    kind: Literal["daily", "extra", "practice", "choose"] = "daily"
+    kind: Literal["daily", "extra", "practice", "choose", "exam"] = "daily"
     items: list[str] = []  # practice sessions: these item keys, in this order
     what: str | None = None    # choose: words, verbs, reading, listening, tasks, writing, speaking, review
     stage: str | None = None
     lemma: str | None = None
     topic: str | None = None
+    exam: str | None = None    # exam: one unit's exam tasks at the exam's level (src/oknos/nextstep.py)
+    unit: str | None = None
     minutes: int | None = None
     ui_lang: Literal["en", "tr"] | None = None
     has_voice: bool = False
@@ -477,6 +479,12 @@ def create_app() -> FastAPI:
                                           has_voice=body.has_voice)
                 except ValueError as e:
                     raise HTTPException(422, str(e))
+            if body.kind == "exam":
+                bp = exams.load_blueprints().get(body.exam or "")
+                if bp is None or bp.unit(body.unit or "") is None:
+                    raise HTTPException(422, "exam and unit must name a unit of an exam")
+                return nextstep.practice(conn, app.state.catalog, lang, bp.id, body.unit,
+                                         max(2, min(60, body.minutes or nextstep.PRACTICE_MINUTES)))
             if body.kind == "practice":
                 missing = [k for k in body.items if k not in app.state.catalog.items]
                 if missing or not body.items:
@@ -849,11 +857,25 @@ def create_app() -> FastAPI:
             progress = plan.progress(conn, app.state.catalog)
             pinputs = plan.inputs(conn, profile, ready)
             mocks = {"defined": mock.definitions(app.state.catalog), "runs": mock.runs(conn, app.state.catalog)}
+            prog = curriculum.progress(conn, app.state.catalog)
+            road = levels.view(conn, app.state.catalog, prog, mocks["defined"])
+            try:  # the one next step (docs/design/EXAM-AND-LEVEL-TESTS.md §7.2); the screen opens without it
+                step = nextstep.decide(conn, app.state.catalog, profile, prog=prog, ready=ready, levels=road,
+                                       defs=mocks["defined"], runs=mocks["runs"], candidates=pinputs["candidates"],
+                                       next_action=curriculum.next_action(prog, "", 0), ui_lang=lang)
+            except Exception:
+                log.exception("next step")
+                step = None
+            here = nextstep.position(prog)
         finally:
             conn.close()
         mocks["official"] = official.overview(app.state.catalog, mocks["defined"], mocks["runs"])
         bps = exams.load_blueprints()
         return {
+            "next_step": step,
+            "levels": road,
+            "position": {k: here[k] for k in ("id", "order", "title", "level")} if here else None,
+            "stages_total": len(prog.stages) if prog else None,
             "today": db.today().isoformat(),
             "target_exam": profile.get("target_exam"),
             "exams": [{"id": bp.id, "short": bp.short, "title": bp.title.model_dump(), "level": bp.level,
