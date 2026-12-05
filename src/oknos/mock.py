@@ -139,7 +139,9 @@ def _official(catalog: Catalog, m: coachfiles.MockDef) -> bool:
     """A mock that came with a pack whose items are kept for its mocks: an official paper."""
     if not m.pack_dir:
         return False
-    return any(p.path.name == m.pack_dir and p.manifest.mock_only for p in catalog.packs)
+    # the book's level tests (content/open/level-tests/) are mock_only too, but open and our own
+    return any(p.path.name == m.pack_dir and p.manifest.mock_only and p.manifest.visibility == "private"
+               for p in catalog.packs)
 
 
 def _definition(mock_id: str) -> coachfiles.MockDef:

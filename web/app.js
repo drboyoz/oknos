@@ -2830,8 +2830,10 @@ function planSection(data) {
 
 function mocksSection(data) {
   const blocks = [h("h2", { id: "mocks" }, t("mocks_title"))];
-  const defs = data.mocks.defined;
-  const runs = data.mocks.runs;
+  // the book's level tests are mocks too, but the road above shows them (exams/level-*.json)
+  const isLevel = (bp) => String(bp).startsWith("level-");
+  const defs = data.mocks.defined.filter(d => !isLevel(d.blueprint));
+  const runs = data.mocks.runs.filter(r => !isLevel(r.blueprint));
   if (!defs.length) blocks.push(h("p", { class: "muted" }, t("mocks_none")));
   for (const d of defs) {
     const run = runs.find(r => r.mock_id === d.id && r.status === "running");
@@ -2887,29 +2889,182 @@ function officialPapers(o) {
     h("h3", {}, `${t("op_title")} · ${o.short}`), ...body);
 }
 
+// ---------- the Exam screen: the next step, the road of level tests, would you pass (2026-12-05) ----------
+// docs/design/EXAM-AND-LEVEL-TESTS.md: one next step first (src/oknos/nextstep.py chooses it), then the
+// book's level tests, then readiness with what would change each row, then mocks and the plan.
+
+const NS_DISMISS = "oknos-ns-dismissed";
+
+function runStep(a) {
+  // What a next step's button does; every action is one the app already has.
+  if (!a) return;
+  if (a.type === "read") return go("lesson", a.stage);
+  if (a.type === "daily") return startSession("daily");
+  if (a.type === "mock_run") return go("mock", a.run_id);
+  if (a.type === "mock_start") {
+    return api(`/api/mocks/${encodeURIComponent(a.mock_id)}/start`, {}).then(r => go("mock", r.run_id)).catch(showError);
+  }
+  if (a.type === "choose") return startSession("choose", [], { what: a.what, minutes: a.minutes });
+  if (a.type === "exam_practice") return startSession("exam", [], { exam: a.exam, unit: a.unit, minutes: a.minutes || 12 });
+  if (a.type === "coach") return window.oknos.openAction?.(a.action, null);
+}
+
+function stepWords(s, data) {
+  // The step's title, why and button, in the learner's language, from its kind and numbers.
+  const p = s.params || {};
+  const unit = p.unit ? unitName(p.unit) : "";
+  const exam = data.exams.find(e => e.id === s.exam);
+  const short = exam?.short || s.exam;
+  const n = (x) => num(x ?? 0);
+  switch (s.kind) {
+    case "continue": return { title: t("ns_continue", { unit, what: p.level ? t("lv_test", { level: p.level }) : short }), why: t("ns_continue_why"), go: t("ns_continue_go") };
+    case "mark": return { title: t("ns_mark"), why: t("ns_mark_why", { n: p.n }), go: t("ns_mark_go") };
+    case "mock": return { title: t(p.official ? "ns_mock_official" : "ns_mock"), why: t("ns_mock_why", { weeks: p.weeks, date: fmtDate(p.date) }), go: t("ns_mock_go") };
+    case "mock_ask": return { title: t("ns_mock_ask"), why: t("ns_mock_why", { weeks: p.weeks, date: fmtDate(p.date) }), go: t("ns_mock_ask_go") };
+    case "level_test": return { title: t("ns_level", { level: p.level, minutes: p.minutes }), why: t("ns_level_why", { level: p.level }), go: t(p.started ? "ns_level_continue" : "ns_level_go") };
+    case "level_practise": return { title: t("ns_lpractise", { unit, minutes: 12 }), why: t("ns_lpractise_why", { level: p.level, unit, points: n(p.points), out_of: n(p.out_of), line: n(p.line), days: p.retake_in }), go: t("ns_practise_go", { unit }) };
+    case "level_retake": return { title: t("ns_retake", { unit }), why: t("ns_retake_why", { level: p.level, unit, points: n(p.points), out_of: n(p.out_of), line: n(p.line) }), go: t("ns_retake_go", { unit }) };
+    case "book": return {
+      title: s.action.type === "read" ? t("ns_read", { name: tr(p.title) }) : t("ns_daily"),
+      why: t("ns_book_why", { level: p.level, exam_level: p.exam_level, n: p.lessons_to_go }),
+      go: s.action.type === "read" ? t("ns_read_go") : t("ns_daily_go") };
+    case "evidence": return p.marked_by === "coach"
+      ? { title: t("ns_piece", { unit }), why: t("ns_piece_why", { unit, need: p.need }), go: t("ns_practise_go", { unit }) }
+      : { title: t("ns_evidence", { unit, n: Math.min(p.need, p.available), level: exam?.level || "" }), why: t("ns_evidence_why", { unit, have: p.have, need: p.need }), go: t("ns_practise_go", { unit }) };
+    case "evidence_ask": return { title: t("ns_evidence_ask", { unit }), why: t("ns_evidence_ask_why", { unit, level: exam?.level || "" }), go: t("ns_evidence_ask_go") };
+    case "gap": return { title: t("ns_gap", { unit }), why: t("ns_gap_why", { unit, est: n(p.estimate), line: n(p.line), points: n(p.points) }), go: t("ns_practise_go", { unit }) };
+    default: return { title: s.action.type === "read" ? t("ns_read", { name: tr(p.title) }) : t("ns_daily"), why: t("ns_keep_why"), go: s.action.type === "read" ? t("ns_read_go") : t("ns_daily_go") };
+  }
+}
+
+function nextStepCard(data) {
+  const s = data.next_step;
+  if (!s) return null;
+  const words = stepWords(s, data);
+  const key = `${data.today}:${s.rule}:${s.kind}:${s.params?.unit || ""}`;
+  let hidden = false;
+  try { hidden = localStorage.getItem(NS_DISMISS) === key; } catch { /* private mode */ }
+  if (hidden) {
+    return h("p", { class: "ns-hidden muted small" }, t("ns_hidden"), " ",
+      h("button", { class: "link-button", type: "button", onclick: () => { try { localStorage.removeItem(NS_DISMISS); } catch { /* fine */ } rerender(); } }, t("ns_show")));
+  }
+  const notNow = h("button", { class: "link-button", type: "button", onclick: () => {
+    try { localStorage.setItem(NS_DISMISS, key); } catch { /* fine */ }
+    rerender();
+  } }, t("ns_not_now"));
+  const second = s.secondary ? h("button", { class: "secondary small-btn", type: "button", onclick: () => runStep(s.secondary) },
+    t("ns_try_early", { level: s.secondary.level })) : null;
+  const changes = s.changes?.kind === "unit" ? h("p", { class: "muted small ns-changes" }, t("ns_changes_unit", { unit: unitName(s.changes.id) }))
+    : s.changes?.kind === "level" ? h("p", { class: "muted small ns-changes" }, t("ns_changes_level")) : null;
+  return h("article", { class: "proposal ns-card", "data-rule": s.rule },
+    h("div", { class: "ns-mark", "aria-hidden": "true" }, donkey("ready", 44)),
+    h("div", { class: "proposal-text" },
+      h("p", { class: "eyebrow" }, t("ns_eyebrow")),
+      h("h2", {}, words.title),
+      h("p", { class: "muted" }, words.why), changes),
+    h("div", { class: "ns-actions" },
+      h("button", { class: "primary", type: "button", onclick: () => runStep(s.action) }, words.go),
+      second, notNow));
+}
+
+const LV_SPAN = { "level-a1": "lv_span_a1", "level-a2": "lv_span_a2", "level-b1": "lv_span_b1" };
+
+function partLine(p) {
+  // One part of a level test as the road shows it: a dot, its points, and where it stands.
+  const dot = { secure: "good", close_above: "accent", close_below: "accent", below: "bad" }[p.state] || "";
+  const text = p.points == null
+    ? (p.state === "waiting" ? t("lv_waiting") : t("lv_not_taken"))
+    : `${num(p.points)}/${num(p.out_of)}` + (p.state === "secure" ? "" : ` · ${t(`lv_${p.state}`)}`);
+  return h("li", {}, h("i", { class: `dot ${dot}`, "aria-hidden": "true" }), `${unitName(p.unit)} `, h("span", { class: "muted" }, text));
+}
+
+function roadSection(data) {
+  const lvls = data.levels || [];
+  if (!lvls.length) return null;
+  const here = data.position?.level;
+  const target = data.next_step?.exam || data.target_exam || "a2ltr";
+  const cols = lvls.map(lv => {
+    const passed = lv.passed === true;
+    const taken = lv.taken_parts > 0;
+    const badge = passed ? h("span", { class: "lv-badge good" }, t("lv_passed", { date: fmtDate(lv.first_taken) }))
+      : lv.level === here ? h("span", { class: "lv-badge accent" }, t("lv_here"))
+      : taken ? h("span", { class: "lv-badge" }, t("lv_parts_taken", { n: lv.taken_parts, of: lv.parts.length }))
+      : (lv.level === "B1" && target !== "b1-keg") || (here && lv.level > here) ? h("span", { class: "lv-badge" }, t("lv_later")) : null;
+    const forms = lv.forms.filter(f => f.ok).length;
+    const body = [h("p", { class: "muted small" }, `${t(LV_SPAN[lv.id] || "lv_span_a1")} · ${forms ? t("lv_forms", { n: forms }) : t("lv_no_form")}`)];
+    if (taken) body.push(h("ul", { class: "lv-parts small" }, lv.parts.map(partLine)));
+    else body.push(h("p", { class: "small" }, t(lv.reached ? "lv_ready" : "lv_about", { level: lv.short, minutes: lv.minutes })));
+    if (lv.level === "B1" && target !== "b1-keg") body.push(h("p", { class: "muted small" }, t("lv_b1_only")));
+    if (lv.early && taken) body.push(h("p", { class: "muted small" }, t("lv_early")));
+    let btn = null;
+    if (lv.running_run) btn = h("button", { class: "secondary small-btn", type: "button", onclick: () => go("mock", lv.running_run) }, t("lv_continue"));
+    else if (lv.next_form) {
+      const label = taken ? t("lv_another_form") : lv.reached ? t("lv_take", { level: lv.short }) : t("lv_try_early");
+      btn = h("button", { class: "secondary small-btn", type: "button", onclick: () => runStep({ type: "mock_start", mock_id: lv.next_form }) }, label);
+    }
+    return h("div", { class: "lv-col", "data-level": lv.level },
+      h("h3", {}, lv.short, " ", badge), ...body, btn);
+  });
+  return h("section", { class: "panel ex-road" },
+    h("div", { class: "panel-head" }, h("h2", {}, t("lv_title"))),
+    h("p", { class: "muted small" }, t("lv_intro")),
+    h("div", { class: "lv-cols" }, cols));
+}
+
+function whatWouldChange(u, e, step) {
+  // The last column of a readiness row: what would give it a number, narrow it or lift it.
+  const mine = step && step.exam === e.id && step.changes?.kind === "unit" && step.changes.id === u.unit;
+  const practise = (label) => h("button", { class: "link-button", type: "button",
+    onclick: () => runStep({ type: "exam_practice", exam: e.id, unit: u.unit }) }, label);
+  let text;
+  if (u.state === "no_evidence") {
+    text = u.marked_by === "coach" ? t("wc_marks", { n: Math.max(1, u.evidence_needed - u.evidence) })
+      : t("wc_tries", { n: Math.max(1, u.evidence_needed - u.evidence), level: e.level });
+  } else if (u.state === "above") text = t("wc_holding");
+  else if (u.state === "below") text = t("wc_below", { n: num(Math.max(0, u.pass_line - u.estimate)) });
+  else text = t("wc_unclear");
+  // only when there are exam tasks of this unit at the exam's level not yet seen (their first try counts)
+  const unseen = e.coverage.tasks.filter(c => c.unit === u.unit).reduce((s, c) => s + c.unseen_at_level, 0);
+  const more = u.marked_by !== "app" || u.state === "above" ? null
+    : unseen ? practise(t("wc_practise")) : h("span", { class: "muted" }, t("wc_none_left"));
+  return h("td", { class: "small" }, mine ? h("strong", {}, `${t("wc_next")}: `) : null, text, " ", more);
+}
+
+function readinessTable(e, step) {
+  const r = e.readiness;
+  const rows = r.units.map(u => h("tr", { class: `exam-unit ${u.state}` },
+    h("td", {}, unitName(u.unit)),
+    h("td", {}, stateMark(u.state, t(`state_${u.state}`))),
+    h("td", { class: "ex-points" }, u.state === "no_evidence"
+      ? h("span", { class: "muted small" }, u.marked_by === "coach" ? t("wc_have_marks", { n: u.evidence, need: u.evidence_needed }) : t("wc_have_tries", { n: u.evidence, need: u.evidence_needed }))
+      : [readinessBar(u), h("span", { class: "num" }, `${num(u.estimate)} (${num(u.low)}–${num(u.high)})`)]),
+    whatWouldChange(u, e, step)));
+  return h("table", { class: "tbl ex-table" },
+    h("thead", {}, h("tr", {}, h("th", {}, t("wc_part")), h("th", {}, t("wc_now")), h("th", {}, t("wc_points")), h("th", {}, t("wc_change")))),
+    h("tbody", {}, rows));
+}
+
 async function renderExam() {
   closePopover();
   state.mock = null;
   let data;
   try { data = await api("/api/exam"); } catch { return showError(); }
-  // The 28 days, words and areas that were here moved to the Progress screen (2026-12-02).
-  const progress = h("p", { class: "progress-link" }, navLink("progress", [t("home_progress_link"), icon("arrow")], null, "tile-link"));
+  const step = data.next_step;
+  const pos = data.position;
   const examCards = data.exams.map(e => {
     const r = e.readiness;
-    const rows = r.units.map(u => {
-      const spec = e.units.find(x => x.id === u.unit);
+    const spec = (id) => e.units.find(x => x.id === id);
+    const details = r.units.map(u => {
       const cov = e.coverage.tasks.filter(c => c.unit === u.unit);
       const mockLine = u.mock ? t("r_mock", { date: fmtDate(u.mock.date), points: num(u.mock.points), out_of: num(u.mock.out_of) })
         + (u.mock.closed_by === "time_away" ? ` · ${t("r_mock_away")}` : u.mock.unanswered ? ` · ${t("r_mock_unanswered", { n: u.mock.unanswered })}` : "")
         : t("r_untimed");
       return h("div", { class: `exam-unit ${u.state}` },
-        h("div", { class: "area runit" }, h("span", { class: "area-name" }, unitName(u.unit)), readinessBar(u),
-          stateMark(u.state, t(`state_${u.state}`))),
-        h("p", { class: "small" }, unitLine(u)),
+        h("p", { class: "small" }, h("strong", {}, unitName(u.unit)), " · ", unitLine(u)),
         h("p", { class: "muted small" }, u.state === "no_evidence" ? "" : t("r_evidence", { n: u.evidence, timed: u.timed, date: u.last ? fmtDate(u.last) : "–" }), " ", mockLine),
         h("details", { class: "coverage" }, h("summary", { class: "small" }, t("coverage_title")),
           h("ul", { class: "small" }, cov.map(c => {
-            const task = spec.tasks.find(x => x.id === c.id);
+            const task = spec(u.unit).tasks.find(x => x.id === c.id);
             return h("li", {}, `${tr(task.title)}: `, t("coverage_line", { tried: c.tried, available: c.available, unseen: c.unseen_at_level }),
               task.points_verified ? "" : ` (${t("points_unverified")})`);
           }))));
@@ -2919,28 +3074,24 @@ async function renderExam() {
           h("ul", { class: "small" }, e.coverage.beyond_a2.map(b => h("li", { class: b.tried ? "" : "muted" },
             `${tr(b.title)}: `, b.tried ? t("beyond_tried", { n: b.tried, of: b.available }) : b.available ? t("beyond_unseen", { n: b.available }) : t("beyond_nothing")))))
       : null;
-    const rings = r.units.map(u => {
-      const frac = u.state === "no_evidence" ? 0 : Math.max(0, Math.min(1, u.estimate / u.points));
-      return h("div", { class: `ex-ring ${u.state}` },
-        ropeRing(frac, u.state === "no_evidence" ? "?" : String(Math.round(frac * 100)), 64),
-        h("strong", {}, unitName(u.unit)),
-        h("span", { class: "small ex-ring-state" }, t(`state_${u.state}`)));
-    });
-    return h("section", { class: "ex-card", "data-exam": e.id },
-      h("div", { class: "ex-verdict" },
-        h("div", { class: "ex-verdict-head" }, h("h2", {}, verdictText(r.verdict, e.short)),
-          h("span", { class: "small muted" }, tr(e.pass_rule.text))),
-        h("div", { class: "ex-rings" }, rings),
-        h("div", { class: "tile-actions" },
-          h("button", { class: "primary", type: "button", onclick: () => startSession("choose", [], { what: "tasks", minutes: 15 }) }, t("ex_practise")),
-          h("a", { class: "secondary-link", href: "#mocks" }, t("ex_mock")))),
-      h("details", { class: "ex-details" }, h("summary", {}, t("ex_details")), ...rows, beyond,
+    const below = pos && ({ A1: 0, A2: 1, B1: 2 }[pos.level] ?? 0) < ({ A1: 0, A2: 1, B1: 2 }[e.level] ?? 1);
+    return h("section", { class: "panel ex-card", "data-exam": e.id },
+      h("div", { class: "panel-head" }, h("h2", {}, t("ex2_pass_title"))),
+      h("p", { class: "muted small" }, tr(e.pass_rule.text), " ", t("ex2_first_tries", { level: e.level })),
+      readinessTable(e, step),
+      h("p", { class: "small ex-verdict-line" }, h("strong", {}, verdictText(r.verdict, e.short)),
+        below ? ` ${t("ex2_expected", { level: e.level })}` : ""),
+      h("details", { class: "ex-details" }, h("summary", {}, t("ex_details")), ...details, beyond,
         h("details", { class: "coverage" }, h("summary", { class: "small" }, t("technique_title")), e.units.map(techniqueBlock))),
       e.sessions_note ? h("p", { class: "muted small" }, tr(e.sessions_note)) : null,
       h("p", { class: "muted small" }, t("checked_on", { date: fmtDate(e.checked_at) })));
   });
   const ids = data.exams.map(e => e.id);
-  homeExam = homeExam && ids.includes(homeExam) ? homeExam : chosenExam(ids);
+  let saved = null;
+  try { saved = localStorage.getItem("gc-exam"); } catch { /* private mode */ }
+  // with no choice of the learner's, the exam the next step aims at (the profile's target)
+  homeExam = homeExam && ids.includes(homeExam) ? homeExam : ids.includes(saved) ? saved
+    : ids.includes(step?.exam) ? step.exam : chosenExam(ids);
   examCards.forEach(c => { c.hidden = c.dataset.exam !== homeExam; });
   const exSwitch = ids.length > 1 ? h("div", { class: "lang-switch exam-switch", role: "group", "aria-label": t("exam") },
     ...data.exams.map(e => h("button", { type: "button", "aria-pressed": String(e.id === homeExam), onclick: (ev) => {
@@ -2949,15 +3100,21 @@ async function renderExam() {
       examCards.forEach(c => { c.hidden = c.dataset.exam !== homeExam; });
       ev.currentTarget.parentElement.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b === ev.currentTarget)));
     } }, e.short))) : null;
+  const target = data.exams.find(e => e.id === step?.exam) || data.exams.find(e => e.id === homeExam);
+  const sub = [target ? tr(target.title) : null,
+    pos ? t("ex2_at", { name: tr(pos.title) }) : null].filter(Boolean).join(" · ");
   app.replaceChildren(...appBar("exam"),
     h("section", { class: "ex-head" },
-      h("div", {}, h("p", { class: "eyebrow" }, t("nav_exam")), h("h1", {}, t("exam_title")), h("p", { class: "muted" }, t("exam_honest"))),
+      h("div", {}, h("p", { class: "eyebrow" }, t("nav_exam")), h("h1", {}, t("ex2_title")), h("p", { class: "muted" }, sub)),
       exSwitch),
-    ...examCards, progress,
+    nextStepCard(data),
+    roadSection(data),
+    ...examCards,
+    h("div", { class: "ex-two" }, mocksSection(data), planSection(data)),
     state.demo ? null : h("div", { class: "tile-actions ex-coach" },
       h("button", { class: "secondary small-btn", type: "button", onclick: () => window.oknos.openAction?.("plan", null) }, icon("coach"), t("ex_coach_plan")),
       h("button", { class: "secondary small-btn", type: "button", onclick: () => window.oknos.openAction?.("mock", null) }, icon("coach"), t("ex_coach_mock"))),
-    planSection(data), mocksSection(data),
+    h("p", { class: "progress-link" }, navLink("progress", [t("home_progress_link"), icon("arrow")], null, "tile-link")),
     h("p", { class: "muted small" }, t("exam_legal")));
 }
 

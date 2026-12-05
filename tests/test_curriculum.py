@@ -34,7 +34,9 @@ def test_the_open_curriculum_places_every_open_item(catalog):
     cur = curriculum.active(catalog)
     assert cur.id == "open-a1-b1"
     a = curriculum.assignment(cur, catalog)
-    assert all(v is not None for v in a.values())
+    # a mock_only pack's items (the level tests, docs/design/EXAM-AND-LEVEL-TESTS.md) belong to their tests, not a lesson
+    assert all(v is not None for k, v in a.items() if not catalog.items[k][0].manifest.mock_only)
+    assert all(v is None for k, v in a.items() if catalog.items[k][0].manifest.mock_only)
     first = [k for k, v in a.items() if v == 0]
     assert {k.split("/")[0] for k in first} == {"open-alphabet", "open-shared-words-tr"}
     last = len(cur.stages) - 1

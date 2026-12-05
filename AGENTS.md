@@ -118,6 +118,7 @@ What works now:
     - the current lesson and its progress;
     - the coach's note, ready feedback, the next exam dates, failed scheduled runs;
     - one readiness bar per exam unit.
+- **Level tests and the next step** (2026-12-05, `docs/design/EXAM-AND-LEVEL-TESTS.md`, decided by the maintainer the same day): the Exam screen opens with one next step chosen by fixed rules (`src/oknos/nextstep.py`, also `next_step` in `oknos report`), then the road of the book's level tests (`exams/level-a1|a2|b1.json`, `"kind": "level"`, run by the mock engine; `src/oknos/levels.py`), then readiness with what would change each row. A level task `accepts` the real exam's tags, so the A2 and B1 tests' answers count for readiness. The forms are the open pack `content/open/level-tests/` (`mock_only`, `mocks/<form>.json`); A1 form 1 exists, the A2 and B1 forms and "ask for another form" are next. `/api/session` kind `exam` serves one unit's unseen exam tasks at the exam's level.
 - **Exam mode** (the exam screen, `?exam`).
   - **Readiness per unit, against each exam's real pass rule** (`src/oknos/readiness.py`, SPEC §5.3):
     - evidence is first attempts only, at the exam's level, with a Wilson range;

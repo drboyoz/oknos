@@ -394,6 +394,25 @@ def tap_a_word(catalog: Catalog) -> dict:
             "sample": sorted(gaps.without_reason)[:30]}
 
 
+def exam_road(conn: sqlite3.Connection, catalog: Catalog, profile: dict, ready: dict) -> dict:
+    """The book's level tests and the Exam screen's one next step (docs/design/EXAM-AND-LEVEL-TESTS.md),
+    so the coach says what the screen says. Never fatal: a broken mock file leaves them out."""
+    from oknos import levels, nextstep
+
+    try:
+        prog = curriculum.progress(conn, catalog)
+        defs = mock.definitions(catalog)
+        runs = mock.runs(conn, catalog)
+        road = levels.view(conn, catalog, prog, defs)
+        step = nextstep.decide(conn, catalog, profile, prog=prog, ready=ready, levels=road, defs=defs, runs=runs,
+                               candidates=plan.inputs(conn, profile, ready)["candidates"],
+                               next_action=curriculum.next_action(prog, "", 0),
+                               ui_lang=profile.get("ui_lang") or "en")
+    except Exception:  # the report must always build
+        return {"level_tests": None, "next_step": None}
+    return {"level_tests": road, "next_step": step}
+
+
 def build(conn: sqlite3.Connection, catalog: Catalog, days: int = 14, with_words: bool = False) -> dict:
     today = db.today()
     profile = _read_profile()
@@ -429,6 +448,7 @@ def build(conn: sqlite3.Connection, catalog: Catalog, days: int = 14, with_words
         "plan_inputs": plan.inputs(conn, profile, ready),
         "plan_progress": plan.progress(conn, catalog),
         "mocks": mocks_state(conn, catalog),
+        **exam_road(conn, catalog, profile, ready),
         "tap_a_word": tap_a_word(catalog),
         "star": star_state(conn, profile),
         "content": {"packs": [{"id": p.id, "visibility": p.manifest.visibility, "items": len(p.items)} for p in catalog.packs],

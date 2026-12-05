@@ -6,6 +6,9 @@ from fastapi.testclient import TestClient
 OPEN_BOOK = "open-book"
 # The books whose chapters gate every stage: left out of the default test content.
 BOOKS = {OPEN_BOOK, "oknos-book"}
+# The level tests' pack carries its own mocks (mock_only): left out too, so the mock and report tests
+# start from no mock at all. Tests of it use the full catalog (tests/test_levels.py).
+LEFT_OUT = BOOKS | {"level-tests"}
 
 
 @pytest.fixture(autouse=True)
@@ -34,7 +37,7 @@ def _open_without_book(tmp_path_factory):
     root = tmp_path_factory.mktemp("content") / "open"
     root.mkdir()
     for pack in (paths.CONTENT_DIR / "open").iterdir():
-        if pack.is_dir() and pack.name not in BOOKS:
+        if pack.is_dir() and pack.name not in LEFT_OUT:
             shutil.copytree(pack, root / pack.name)
     return root
 

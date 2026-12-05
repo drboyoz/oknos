@@ -80,6 +80,8 @@ The fields you will use most:
 | `coverage` | Per exam task: items available, tried and unseen at the exam's level; untagged general practice; and for B1, which `beyond_a2` points have been practised. |
 | `plan_inputs`, `plan_progress` | The plan's facts: candidate sessions from `watch.json` with weeks left and hours, the real pace against the budget. Also the current plan's planned against done (§11). |
 | `mocks` | Mock exams defined and taken, with points per section and `would_pass` (§12). |
+| `level_tests` | The book's level tests (`exams/level-*.json`), per level: its forms, the latest result of each part with its state against the line (`secure`, `close_above`, `close_below`, `below`, `waiting`), `passed`, and whether it was an early try. |
+| `next_step` | The one step the Exam screen offers first (`src/oknos/nextstep.py`): its `rule`, `kind`, numbers and action. Say the same thing; a check-in that disagrees should say why. |
 | `tap_a_word` | How many of the Greek words on screen find no meaning when tapped: `unexplained` of `total`, `by_pack`, and a `sample`. Anything above zero in your own pack (`learner/generated`) is yours to fix: run `uv run oknos words learner --write` (it maps inflected forms to their word), then give each word still listed a row in your pack's `glossary.json` (`words`: `el`, `pos`, `en`, `tr`, `forms`; SPEC §4.9). |
 | `chapters` | Which stages of the active curriculum have a chapter, and when each was opened and finished. A stage with an unread chapter gets none of its new items in daily sessions: if the current stage's chapter is unread, say so in your note ("read Lesson 3 first"). New chapters are the `write-chapter` skill. |
 

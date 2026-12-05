@@ -1764,3 +1764,47 @@ body[data-coach-busy="1"] a[href="?coach"]::after { background: var(--accent); a
 .op-samples li { border-left: 2px solid var(--line-strong); padding: 2px 0 2px var(--s3); }
 .op-samples p { margin: 2px 0; }
 .op-samples .eyebrow { margin: 0; }
+
+/* ---------- the Exam screen: the next step, the road of level tests (2026-12-05) ----------
+   docs/design/EXAM-AND-LEVEL-TESTS.md §7. The next step is the screen's one panel (the .proposal look of the
+   Coach screen: a sheet with an Aegean edge); the road is three columns split by hairlines; the readiness
+   table is the .tbl look with a last column, "what would change it". No new colour, size or radius. */
+main:has(.ns-card), main:has(.ex-road) { max-width: 1040px; }
+.ns-card { grid-template-columns: 44px minmax(0, 1fr) auto; margin: var(--s4) 0 var(--s5); }
+.ns-card .ns-mark .donkey { display: block; }
+.ns-actions { display: grid; gap: var(--s2); justify-items: end; align-self: center; }
+.ns-actions .link-button { font-size: var(--t-sm); }
+.ns-changes { margin-top: var(--s1) !important; }
+.ns-hidden { margin: var(--s4) 0; }
+.ex-road .lv-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: var(--s3); }
+.lv-col { display: grid; align-content: start; gap: var(--s2); padding: 0 var(--s5); border-left: 1px solid var(--line); }
+.lv-col:first-child { padding-left: 0; border-left: 0; }
+.lv-col:last-child { padding-right: 0; }
+.lv-col h3 { margin: 0; font-family: var(--font-serif); font-weight: 500; font-size: var(--t-lg); display: flex; align-items: center; gap: var(--s2); flex-wrap: wrap; }
+.lv-col p { margin: 0; }
+.lv-col .small-btn { justify-self: start; }
+.lv-badge { font: 600 var(--t-2xs) var(--font-ui); color: var(--muted); border: 1px solid var(--line-strong); border-radius: var(--r-xs); padding: 1px 6px; }
+.lv-badge.good { color: var(--good); border-color: var(--good); }
+.lv-badge.accent { color: var(--accent); border-color: var(--accent); }
+.lv-parts { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; }
+.lv-parts .dot { margin-right: 6px; vertical-align: 1px; }
+.ex-table { margin-top: var(--s2); }
+.ex-table td { vertical-align: top; }
+.ex-table td:first-child { white-space: nowrap; }
+.ex-table .ex-points { white-space: nowrap; }
+.ex-table .ex-points .rbar { display: inline-block; width: 120px; vertical-align: middle; margin-right: var(--s2); }
+.ex-verdict-line { margin: var(--s3) 0 var(--s2); }
+.ex-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s4); align-items: start; }
+.ex-two > .panel { margin-top: var(--s4); }
+@media (max-width: 760px) {
+  .ns-card { grid-template-columns: minmax(0, 1fr); }
+  .ns-card .ns-mark { display: none; }
+  .ns-actions { justify-items: start; }
+  .ex-road .lv-cols, .ex-two { grid-template-columns: minmax(0, 1fr); }
+  .lv-col { padding: var(--s3) 0; border-left: 0; border-top: 1px solid var(--line); }
+  .lv-col:first-child { border-top: 0; padding-top: 0; }
+  .ex-table thead { display: none; }
+  .ex-table tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; padding: var(--s2) 0; border-top: 1px solid var(--line); }
+  .ex-table td { border-top: 0; padding: 2px 0; }
+  .ex-table td:nth-child(3), .ex-table td:nth-child(4) { grid-column: 1 / -1; }
+}

@@ -227,3 +227,33 @@ def test_exam_screen_carries_the_next_step_and_the_road(learner, client):
     assert [lv["id"] for lv in data["levels"]] == ["level-a1", "level-a2", "level-b1"]
     assert all(len(lv["parts"]) == len(exams.find(lv["id"]).units) for lv in data["levels"])
     assert {e["id"] for e in data["exams"]} == {"a2ltr", "b1-keg"}
+
+
+def test_the_report_carries_the_road_and_the_next_step(learner, catalog):
+    from oknos import report
+
+    conn = db.open_db()
+    packs.sync_items(conn, catalog)
+    rep = report.build(conn, catalog)
+    assert [lv["id"] for lv in rep["level_tests"]] == ["level-a1", "level-a2", "level-b1"]
+    assert rep["next_step"]["rule"] in range(1, 10) and rep["next_step"]["exam"] in ("a2ltr", "b1-keg")
+
+
+def test_the_shipped_a1_form_is_a_valid_level_test(full_catalog):
+    from oknos import lint
+
+    pack = next(p for p in full_catalog.packs if p.id == "level-tests")
+    assert pack.manifest.mock_only and pack.manifest.visibility == "open"
+    assert lint.lint_tags(pack)[0] == []
+    form = next(d for d in mock.definitions(full_catalog) if d["id"] == "a1-form-1")
+    assert form["ok"], form["problems"]
+    assert form["blueprint"] == "level-a1" and not form["official"]  # ours and open, not an official paper
+    bp = exams.find("level-a1")
+    counts = {}
+    for k in (k for k in full_catalog.items if k.startswith("level-tests/a1f1-")):
+        item = full_catalog.items[k][1]
+        task = bp.task_for_tag(item.exam_task)
+        counts[task.id] = counts.get(task.id, 0) + mock.parts_of(item)
+    assert counts == {t.id: t.questions for u in bp.units for t in u.tasks}
+    # never served as practice before its test is taken
+    assert not any(k.startswith("level-tests/") for k, _, _ in packs.servable(full_catalog, "en"))
