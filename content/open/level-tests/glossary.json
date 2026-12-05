@@ -1,15 +1,655 @@
 {
-  "source": "Written for this pack.",
-  "licence": "CC-BY-SA-4.0",
-  "forms": {
-    "ρωτήστε": "ρωτάω"
+ "source": "Written for this pack.",
+ "licence": "CC-BY-SA-4.0",
+ "forms": {
+  "ρωτήστε": "ρωτάω",
+  "Ολυμπιακοί": "ολυμπιακός",
+  "Περιγράψτε": "περιγράφω",
+  "Τηλεφωνείτε": "τηλεφωνώ",
+  "άντρα": "άντρας",
+  "ίδιο": "ίδιος",
+  "δανειστώ": "δανείζομαι",
+  "ζωγραφικής": "ζωγραφική",
+  "κάδοι": "κάδος",
+  "ποιες": "ποιος",
+  "πόσοι": "πόσος",
+  "ημέρες": "ημέρα",
+  "φάρμακα": "φάρμακο",
+  "μαγαζιά": "μαγαζί",
+  "μετακόμισα": "μετακομίζω",
+  "χαρούμενοι": "χαρούμενος",
+  "μηχανήματα": "μηχάνημα",
+  "τάξεις": "τάξη",
+  "αδειάζουν": "αδειάζω",
+  "πίτες": "πίτα",
+  "μπαλόνια": "μπαλόνι",
+  "διαφορετικό": "διαφορετικός",
+  "Διάλογος": "διάλογος",
+  "Βυζαντινής": "βυζαντινός",
+  "Επανάστασης": "επανάσταση",
+  "κάδο": "κάδος",
+  "Αγαπητή": "αγαπητός",
+  "όσον": "όσος",
+  "αναχώρηση": "αναχώρηση",
+  "ξεκινάει": "ξεκινάω",
+  "ξεκινήσει": "ξεκινάω",
+  "συζητήστε": "συζητάω",
+  "νοικιάσαμε": "νοικιάζω",
+  "σύλλογο": "σύλλογος",
+  "συλλόγου": "σύλλογος",
+  "άλλαξα": "αλλάζω",
+  "αλλάξει": "αλλάζω",
+  "έβρεχε": "βρέχω",
+  "βρέξει": "βρέχω",
+  "έφερνε": "φέρνω",
+  "έφτιαξε": "φτιάχνω",
+  "φτιάξει": "φτιάχνω",
+  "έχασε": "χάνω",
+  "χάσω": "χάνω",
+  "ίδιες": "ίδιος",
+  "αισθάνεται": "αισθάνομαι",
+  "ακυρώσω": "ακυρώνω",
+  "ανησυχούσε": "ανησυχώ",
+  "αποφασίσαμε": "αποφασίζω",
+  "αρχαιολογικό": "αρχαιολογικός",
+  "αφορά": "αφορώ",
+  "βγήκε": "βγαίνω",
+  "βράδια": "βράδυ",
+  "γινόταν": "γίνομαι",
+  "γιορτάσουμε": "γιορτάζω",
+  "γλιτώσω": "γλιτώνω",
+  "γνωρίσει": "γνωρίζω",
+  "γυρίσουμε": "γυρίζω",
+  "δανειστείς": "δανείζομαι",
+  "δηλώσουν": "δηλώνω",
+  "διευθυντή": "διευθυντής",
+  "δικό": "δικός",
+  "δοκίμασα": "δοκιμάζω",
+  "δοκιμάσεις": "δοκιμάζω",
+  "δοκιμάσω": "δοκιμάζω",
+  "είπαν": "λέω",
+  "ειδοποιήσει": "ειδοποιώ",
+  "ενός": "ένας",
+  "επισκεφτούμε": "επισκέπτομαι",
+  "ετήσια": "ετήσιος",
+  "κρατάει": "κρατώ",
+  "κρατούσε": "κρατώ",
+  "κόστιζε": "κοστίζω",
+  "μάθει": "μαθαίνω",
+  "μεταφέρθηκε": "μεταφέρω",
+  "μεταχειρισμένο": "μεταχειρισμένος",
+  "ναό": "ναός",
+  "νομίζετε": "νομίζω",
+  "ξαναπάμε": "πάω",
+  "οδήγησης": "οδήγηση",
+  "οδηγήσει": "οδηγώ",
+  "πέτρινη": "πέτρινος",
+  "πίστεψα": "πιστεύω",
+  "περάσαμε": "περνάω",
+  "περιορισμένες": "περιορισμένος",
+  "περισσότερα": "περισσότερος",
+  "περπατάω": "περπατώ",
+  "περπατήσουμε": "περπατώ",
+  "πληρώσαμε": "πληρώνω",
+  "ποδηλατόδρομο": "ποδηλατόδρομος",
+  "ποδηλατόδρομους": "ποδηλατόδρομος",
+  "ρωτούσε": "ρωτάω",
+  "σακούλες": "σακούλα",
+  "στείλετε": "στέλνω",
+  "συγγενείς": "συγγενής",
+  "συμμετοχής": "συμμετοχή",
+  "συνάδελφό": "συνάδελφος",
+  "συνήθισε": "συνηθίζω",
+  "συναντηθούμε": "συναντιέμαι",
+  "ταξίδεψαν": "ταξιδεύω",
+  "τρώγαμε": "τρώω",
+  "υπόλοιποι": "υπόλοιπος",
+  "φοβόμουν": "φοβάμαι",
+  "φορέσετε": "φοράω",
+  "φορέσουμε": "φοράω",
+  "φόρεσα": "φοράω",
+  "χάρηκαν": "χαίρομαι",
+  "χαιρετάει": "χαιρετώ",
+  "χαμογελούν": "χαμογελάω",
+  "όλο": "όλος",
+  "άμμο": "άμμος",
+  "κοχύλια": "κοχύλι",
+  "μαζέψουν": "μαζεύω",
+  "ζωγραφίσουν": "ζωγραφίζω",
+  "όποια": "όποιος",
+  "όσους": "όσος",
+  "ακόμα": "ακόμη",
+  "εντατικό": "εντατικός"
+ },
+ "words": [
+  {
+   "el": "καφετέρια",
+   "pos": "noun",
+   "en": "café",
+   "tr": "kafe"
   },
-  "words": [
-    {
-      "el": "καφετέρια",
-      "pos": "noun",
-      "en": "café",
-      "tr": "kafe"
-    }
-  ]
+  {
+   "el": "ολυμπιακός",
+   "pos": "adj",
+   "en": "Olympic",
+   "tr": "Olimpiyat ile ilgili"
+  },
+  {
+   "el": "ανακύκλωση",
+   "pos": "noun",
+   "en": "recycling",
+   "tr": "geri dönüşüm"
+  },
+  {
+   "el": "περιγράφω",
+   "pos": "verb",
+   "en": "to describe",
+   "tr": "anlatmak, tarif etmek"
+  },
+  {
+   "el": "τηλεφωνώ",
+   "pos": "verb",
+   "en": "to phone, to call",
+   "tr": "telefon etmek"
+  },
+  {
+   "el": "άντρας",
+   "pos": "noun",
+   "en": "man",
+   "tr": "erkek"
+  },
+  {
+   "el": "ίδιος",
+   "pos": "adj",
+   "en": "same",
+   "tr": "aynı"
+  },
+  {
+   "el": "γραμματεία",
+   "pos": "noun",
+   "en": "secretary's office",
+   "tr": "sekreterlik"
+  },
+  {
+   "el": "δανείζομαι",
+   "pos": "verb",
+   "en": "to borrow",
+   "tr": "ödünç almak"
+  },
+  {
+   "el": "ζωγραφική",
+   "pos": "noun",
+   "en": "painting (the art)",
+   "tr": "resim (sanat)"
+  },
+  {
+   "el": "κάδος",
+   "pos": "noun",
+   "en": "bin",
+   "tr": "kutu, konteyner"
+  },
+  {
+   "el": "νωρίτερα",
+   "pos": "adv",
+   "en": "earlier",
+   "tr": "daha erken"
+  },
+  {
+   "el": "φάρμακο",
+   "pos": "noun",
+   "en": "medicine",
+   "tr": "ilaç"
+  },
+  {
+   "el": "ραντεβού",
+   "pos": "noun",
+   "en": "appointment",
+   "tr": "randevu"
+  },
+  {
+   "el": "απόγευμα",
+   "pos": "noun",
+   "en": "afternoon",
+   "tr": "öğleden sonra"
+  },
+  {
+   "el": "ιατρείο",
+   "pos": "noun",
+   "en": "doctor's office",
+   "tr": "muayenehane"
+  },
+  {
+   "el": "μαγαζί",
+   "pos": "noun",
+   "en": "shop",
+   "tr": "dükkân"
+  },
+  {
+   "el": "μετακομίζω",
+   "pos": "verb",
+   "en": "to move house",
+   "tr": "taşınmak"
+  },
+  {
+   "el": "χαρούμενος",
+   "pos": "adj",
+   "en": "happy",
+   "tr": "mutlu"
+  },
+  {
+   "el": "μόνο",
+   "pos": "adv",
+   "en": "only",
+   "tr": "yalnızca"
+  },
+  {
+   "el": "μηχάνημα",
+   "pos": "noun",
+   "en": "machine",
+   "tr": "makine"
+  },
+  {
+   "el": "τάξη",
+   "pos": "noun",
+   "en": "class",
+   "tr": "sınıf"
+  },
+  {
+   "el": "κίτρινος",
+   "pos": "adj",
+   "en": "yellow",
+   "tr": "sarı"
+  },
+  {
+   "el": "αδειάζω",
+   "pos": "verb",
+   "en": "to empty",
+   "tr": "boşaltmak"
+  },
+  {
+   "el": "πίτα",
+   "pos": "noun",
+   "en": "pie, pastry",
+   "tr": "börek, turta"
+  },
+  {
+   "el": "μπαλόνι",
+   "pos": "noun",
+   "en": "balloon",
+   "tr": "balon"
+  },
+  {
+   "el": "διάλογος",
+   "pos": "noun",
+   "en": "dialogue",
+   "tr": "diyalog"
+  },
+  {
+   "el": "διαφορετικός",
+   "pos": "adj",
+   "en": "different",
+   "tr": "farklı"
+  },
+  {
+   "el": "βυζαντινός",
+   "pos": "adj",
+   "en": "Byzantine",
+   "tr": "Bizans'a ait"
+  },
+  {
+   "el": "επανάσταση",
+   "pos": "noun",
+   "en": "revolution",
+   "tr": "devrim"
+  },
+  {
+   "el": "Πολυτεχνείο",
+   "pos": "noun",
+   "en": "the Polytechnic (the technical university of Athens; the student uprising of November 1973)",
+   "tr": "Politeknik (Atina Teknik Üniversitesi; Kasım 1973 öğrenci ayaklanması)"
+  },
+  {
+   "el": "αγαπητός",
+   "pos": "adj",
+   "en": "dear (opening a letter)",
+   "tr": "sevgili (mektup başında)"
+  },
+  {
+   "el": "Διχασμός",
+   "pos": "noun",
+   "en": "schism, split (Εθνικός Διχασμός: the National Schism, 1915–1917)",
+   "tr": "bölünme (Εθνικός Διχασμός: Ulusal Bölünme, 1915–1917)"
+  },
+  {
+   "el": "Μελωδός",
+   "pos": "noun",
+   "en": "the Melodist (Ρωμανός ο Μελωδός, a Byzantine writer of hymns)",
+   "tr": "Melodos (Ρωμανός ο Μελωδός, Bizanslı ilahi yazarı)"
+  },
+  {
+   "el": "ξεκινάω",
+   "pos": "verb",
+   "en": "to start, to set off",
+   "tr": "başlamak, yola çıkmak"
+  },
+  {
+   "el": "αισθάνομαι",
+   "pos": "verb",
+   "en": "to feel",
+   "tr": "hissetmek"
+  },
+  {
+   "el": "ελπίζω",
+   "pos": "verb",
+   "en": "to hope",
+   "tr": "ummak, umut etmek"
+  },
+  {
+   "el": "γλιτώνω",
+   "pos": "verb",
+   "en": "to save, to escape",
+   "tr": "kurtarmak, tasarruf etmek"
+  },
+  {
+   "el": "δηλώνω",
+   "pos": "verb",
+   "en": "to declare, to register",
+   "tr": "bildirmek, kaydolmak"
+  },
+  {
+   "el": "ειδοποιώ",
+   "pos": "verb",
+   "en": "to let know, to notify",
+   "tr": "haber vermek"
+  },
+  {
+   "el": "συναντιέμαι",
+   "pos": "verb",
+   "en": "to meet (each other)",
+   "tr": "buluşmak"
+  },
+  {
+   "el": "συνηθίζω",
+   "pos": "verb",
+   "en": "to get used to",
+   "tr": "alışmak"
+  },
+  {
+   "el": "χαίρομαι",
+   "pos": "verb",
+   "en": "to be glad",
+   "tr": "sevinmek, memnun olmak"
+  },
+  {
+   "el": "συμβουλεύω",
+   "pos": "verb",
+   "en": "to advise",
+   "tr": "öğüt vermek, tavsiye etmek"
+  },
+  {
+   "el": "αφορώ",
+   "pos": "verb",
+   "en": "to concern",
+   "tr": "ilgilendirmek"
+  },
+  {
+   "el": "διευθυντής",
+   "pos": "noun",
+   "en": "manager, director",
+   "tr": "müdür"
+  },
+  {
+   "el": "δικός",
+   "pos": "adj",
+   "en": "own, one's own",
+   "tr": "kendi"
+  },
+  {
+   "el": "περισσότερος",
+   "pos": "adj",
+   "en": "more",
+   "tr": "daha çok"
+  },
+  {
+   "el": "υπόλοιπος",
+   "pos": "adj",
+   "en": "the rest, remaining",
+   "tr": "geri kalan"
+  },
+  {
+   "el": "περιορισμένος",
+   "pos": "adj",
+   "en": "limited",
+   "tr": "sınırlı"
+  },
+  {
+   "el": "ετήσιος",
+   "pos": "adj",
+   "en": "annual, yearly",
+   "tr": "yıllık"
+  },
+  {
+   "el": "αρχαιολογικός",
+   "pos": "adj",
+   "en": "archaeological",
+   "tr": "arkeolojik"
+  },
+  {
+   "el": "εντατικός",
+   "pos": "adj",
+   "en": "intensive",
+   "tr": "yoğun"
+  },
+  {
+   "el": "πέτρινος",
+   "pos": "adj",
+   "en": "stone, made of stone",
+   "tr": "taş"
+  },
+  {
+   "el": "όποιος",
+   "pos": "pron",
+   "en": "whoever, whichever",
+   "tr": "her hangi"
+  },
+  {
+   "el": "καθένας",
+   "pos": "pron",
+   "en": "each one, everyone",
+   "tr": "herkes, her biri"
+  },
+  {
+   "el": "τίποτα",
+   "pos": "pron",
+   "en": "nothing, anything",
+   "tr": "hiçbir şey"
+  },
+  {
+   "el": "όπου",
+   "pos": "adv",
+   "en": "where",
+   "tr": "-dığı yer, nerede"
+  },
+  {
+   "el": "ακόμη",
+   "pos": "adv",
+   "en": "still, yet, even",
+   "tr": "hâlâ, daha"
+  },
+  {
+   "el": "πάνω",
+   "pos": "adv",
+   "en": "up, above, over",
+   "tr": "yukarı, üstünde"
+  },
+  {
+   "el": "έτσι",
+   "pos": "adv",
+   "en": "so, this way",
+   "tr": "böyle, öyle"
+  },
+  {
+   "el": "ήδη",
+   "pos": "adv",
+   "en": "already",
+   "tr": "zaten, şimdiden"
+  },
+  {
+   "el": "πάντως",
+   "pos": "adv",
+   "en": "anyway, in any case",
+   "tr": "her hâlde, neyse"
+  },
+  {
+   "el": "πέρυσι",
+   "pos": "adv",
+   "en": "last year",
+   "tr": "geçen yıl"
+  },
+  {
+   "el": "συμμετοχή",
+   "pos": "noun",
+   "en": "participation, taking part",
+   "tr": "katılım"
+  },
+  {
+   "el": "οδήγηση",
+   "pos": "noun",
+   "en": "driving",
+   "tr": "sürücülük, araba kullanma"
+  },
+  {
+   "el": "σύνταξη",
+   "pos": "noun",
+   "en": "retirement, pension",
+   "tr": "emeklilik, emekli maaşı"
+  },
+  {
+   "el": "σακούλα",
+   "pos": "noun",
+   "en": "bag, carrier bag",
+   "tr": "torba, poşet"
+  },
+  {
+   "el": "αναχώρηση",
+   "pos": "noun",
+   "en": "departure",
+   "tr": "hareket, kalkış"
+  },
+  {
+   "el": "ξενάγηση",
+   "pos": "noun",
+   "en": "guided tour",
+   "tr": "rehberli gezi"
+  },
+  {
+   "el": "κουβέντα",
+   "pos": "noun",
+   "en": "chat, talk",
+   "tr": "sohbet"
+  },
+  {
+   "el": "συζήτηση",
+   "pos": "noun",
+   "en": "discussion",
+   "tr": "tartışma, görüşme"
+  },
+  {
+   "el": "σύλλογος",
+   "pos": "noun",
+   "en": "association, club",
+   "tr": "dernek, kulüp"
+  },
+  {
+   "el": "λέσχη",
+   "pos": "noun",
+   "en": "club (a place to meet)",
+   "tr": "kulüp"
+  },
+  {
+   "el": "ιδιοκτήτρια",
+   "pos": "noun",
+   "en": "owner, landlady",
+   "tr": "ev sahibi (kadın), sahibi"
+  },
+  {
+   "el": "λιακάδα",
+   "pos": "noun",
+   "en": "sunshine, a sunny day",
+   "tr": "güneşli hava"
+  },
+  {
+   "el": "πορτμπαγκάζ",
+   "pos": "noun",
+   "en": "car boot",
+   "tr": "bagaj"
+  },
+  {
+   "el": "πούλμαν",
+   "pos": "noun",
+   "en": "coach, long-distance bus",
+   "tr": "otobüs (şehirler arası, tur)"
+  },
+  {
+   "el": "βραδιά",
+   "pos": "noun",
+   "en": "evening, night",
+   "tr": "akşam, gece"
+  },
+  {
+   "el": "άμμος",
+   "pos": "noun",
+   "en": "sand",
+   "tr": "kum"
+  },
+  {
+   "el": "κοχύλι",
+   "pos": "noun",
+   "en": "shell, seashell",
+   "tr": "deniz kabuğu"
+  },
+  {
+   "el": "μαζεύω",
+   "pos": "verb",
+   "en": "to collect, to gather",
+   "tr": "toplamak"
+  },
+  {
+   "el": "ζωγραφίζω",
+   "pos": "verb",
+   "en": "to paint, to draw",
+   "tr": "resim yapmak, boyamak"
+  },
+  {
+   "el": "ποδηλατόδρομος",
+   "pos": "noun",
+   "en": "bike lane",
+   "tr": "bisiklet yolu"
+  }
+ ],
+ "names": {
+  "Κω": "place",
+  "Πήλιο": "place",
+  "Αιγαίο": "place",
+  "Αιγαίου": "Αιγαίο",
+  "Πάτρα": "place",
+  "Πατρέων": "Πάτρα",
+  "Λάρισα": "place",
+  "Λάρισας": "Λάρισα",
+  "Ράλλη": "person",
+  "Παπαδόπουλος": "person",
+  "Παπαδόπουλου": "Παπαδόπουλος",
+  "Ρωμανός": "person",
+  "Μπότσαρης": "person",
+  "Πλάτωνας": "person",
+  "Αριστοφάνης": "person",
+  "Επτάνησα": "place",
+  "Αντώνης": "person",
+  "Βάσω": "person",
+  "Λαμπράκη": "person",
+  "Τόμας": "person",
+  "Ζαγορά": "place",
+  "Απόλλων": "person",
+  "Απόλλωνα": "Απόλλων"
+ }
 }
