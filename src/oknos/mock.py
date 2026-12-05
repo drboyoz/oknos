@@ -552,10 +552,12 @@ def run_view(conn: sqlite3.Connection, catalog: Catalog, run_id: int) -> dict:
         else:
             complete = False
         sections.append({"unit": s.unit, "items": len(s.items), "minutes": unit.minutes if unit else None,
+                         "task_points": s.points,
                          "points": unit.points if unit else None, "pass_line": bp.pass_line(unit) if unit else None,
                          "state": state, "section_id": r["id"] if r is not None else None,
                          "closed_by": r["closed_by"] if r is not None else None, "result": res})
     out = {"run_id": run["id"], "mock_id": run["mock_id"], "blueprint": run["blueprint"], "status": run["status"],
+           "title": m.title.model_dump() if m and m.title else None,
            "started_at": run["started_at"], "finished_at": run["finished_at"], "sections": sections,
            "total": round(total, 1), "total_out_of": total_out}
     out["would_pass"], out["verdict_note"] = _would_pass(bp, m, sections)
