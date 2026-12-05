@@ -1,0 +1,710 @@
+[
+ {
+  "id": "o2t-r-pharmacy-rota",
+  "type": "true_false",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.notices_tf",
+  "level": "A2",
+  "topics": [
+   "pharmacy"
+  ],
+  "rubric": {
+   "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the notice and mark TRUE or FALSE.",
+   "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "stimulus": {
+   "text": "Εφημερεύον φαρμακείο\nΣήμερα, Τρίτη 12 Μαρτίου: φαρμακείο «Ελπίδα», οδός Ερμού 15.\nΑνοιχτό από τις 8:00 το πρωί μέχρι τις 11:00 το βράδυ.\nΤηλέφωνο: 2310 555 555."
+  },
+  "statements": [
+   {
+    "el": "Σήμερα το φαρμακείο «Ελπίδα» είναι ανοιχτό και το βράδυ.",
+    "en": "Today the pharmacy «Elpida» is open in the evening too.",
+    "tr": "Bugün «Elpida» eczanesi akşam da açık.",
+    "answer": true
+   },
+   {
+    "el": "Το φαρμακείο ανοίγει στις 9:00 το πρωί.",
+    "en": "The pharmacy opens at 9:00 in the morning.",
+    "tr": "Eczane sabah saat 9:00'da açılıyor.",
+    "answer": false
+   },
+   {
+    "el": "Το φαρμακείο είναι στην οδό Ερμού.",
+    "en": "The pharmacy is in Ermou Street.",
+    "tr": "Eczane Ermou Caddesi'nde.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "\"Μέχρι τις 11:00 το βράδυ\": open in the evening. It opens at \"8:00 το πρωί\", not 9:00. \"Οδός Ερμού 15\": Ermou Street.",
+   "tr": "\"Μέχρι τις 11:00 το βράδυ\": akşam açık. \"8:00 το πρωί\" açılıyor, 9:00 değil. \"Οδός Ερμού 15\": Ermou Caddesi."
+  }
+ },
+ {
+  "id": "o2t-r-kep",
+  "type": "true_false",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.notices_tf",
+  "level": "A2",
+  "topics": [
+   "office"
+  ],
+  "rubric": {
+   "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the notice and mark TRUE or FALSE.",
+   "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "stimulus": {
+   "text": "ΚΕΠ Δήμου Βόλου\nΑπό τη Δευτέρα 4 Μαρτίου το ΚΕΠ ανοίγει και το απόγευμα, την Τρίτη και την Πέμπτη, 3:00–6:00.\nΓια πιστοποιητικά κλείστε ραντεβού στο τηλέφωνο 1500."
+  },
+  "statements": [
+   {
+    "el": "Από τις 4 Μαρτίου το ΚΕΠ είναι ανοιχτό και κάποια απογεύματα.",
+    "en": "From 4 March the office is also open on some afternoons.",
+    "tr": "4 Mart'tan itibaren ofis bazı öğleden sonraları da açık.",
+    "answer": true
+   },
+   {
+    "el": "Την Τετάρτη το ΚΕΠ είναι ανοιχτό και το απόγευμα.",
+    "en": "On Wednesday the office is open in the afternoon too.",
+    "tr": "Çarşamba günü ofis öğleden sonra da açık.",
+    "answer": false
+   },
+   {
+    "el": "Για ένα πιστοποιητικό πρέπει να κλείσετε ραντεβού.",
+    "en": "For a certificate you must book an appointment.",
+    "tr": "Bir belge için randevu almanız gerekir.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "\"Ανοίγει και το απόγευμα, την Τρίτη και την Πέμπτη\": only those two afternoons, so not Wednesday. \"Για πιστοποιητικά κλείστε ραντεβού\".",
+   "tr": "\"Ανοίγει και το απόγευμα, την Τρίτη και την Πέμπτη\": yalnızca bu iki öğleden sonra, yani çarşamba değil. \"Για πιστοποιητικά κλείστε ραντεβού\"."
+  }
+ },
+ {
+  "id": "o2t-r-bank",
+  "type": "true_false",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.notices_tf",
+  "level": "A2",
+  "topics": [
+   "bank"
+  ],
+  "rubric": {
+   "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the notice and mark TRUE or FALSE.",
+   "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "stimulus": {
+   "text": "Τράπεζα Ιονίου\nΤο κατάστημα της οδού Πατησίων είναι κλειστό αύριο, Παρασκευή 8 Μαρτίου, γιατί βάφουμε το κατάστημα.\nΜπορείτε να πάτε στο κατάστημα της Ομόνοιας: είναι ανοιχτό 8:00–2:30.\nΤα μηχανήματα στην είσοδο δουλεύουν κανονικά."
+  },
+  "statements": [
+   {
+    "el": "Αύριο το κατάστημα της οδού Πατησίων είναι κλειστό.",
+    "en": "Tomorrow the branch in Patision Street is closed.",
+    "tr": "Yarın Patision Caddesi şubesi kapalı.",
+    "answer": true
+   },
+   {
+    "el": "Το κατάστημα της Ομόνοιας είναι κλειστό αύριο.",
+    "en": "The Omonia branch is closed tomorrow.",
+    "tr": "Omonia şubesi yarın kapalı.",
+    "answer": false
+   },
+   {
+    "el": "Αύριο τα μηχανήματα στην είσοδο δεν δουλεύουν.",
+    "en": "Tomorrow the machines at the entrance do not work.",
+    "tr": "Yarın girişteki makineler çalışmıyor.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "\"Είναι κλειστό αύριο\" (Patision, being painted). The Omonia branch is \"ανοιχτό 8:00–2:30\". \"Τα μηχανήματα … δουλεύουν κανονικά\": they work.",
+   "tr": "\"Είναι κλειστό αύριο\" (Patision, boyanıyor). Omonia şubesi \"ανοιχτό 8:00–2:30\". \"Τα μηχανήματα … δουλεύουν κανονικά\": çalışıyor."
+  }
+ },
+ {
+  "id": "o2t-r-post",
+  "type": "true_false",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.notices_tf",
+  "level": "A2",
+  "topics": [
+   "post"
+  ],
+  "rubric": {
+   "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the notice and mark TRUE or FALSE.",
+   "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "stimulus": {
+   "text": "ΕΛΤΑ Καλαμαριάς\nΓια δέματα από το εξωτερικό: Δευτέρα–Παρασκευή, 9:00 το πρωί – 2:00 το μεσημέρι.\nΤο Σάββατο το ταχυδρομείο είναι κλειστό.\nΦέρτε την ταυτότητά σας και το χαρτί του ταχυδρόμου."
+  },
+  "statements": [
+   {
+    "el": "Για ένα δέμα από το εξωτερικό χρειάζεστε ταυτότητα.",
+    "en": "For a parcel from abroad you need an ID card.",
+    "tr": "Yurt dışından gelen bir koli için kimlik gerekir.",
+    "answer": true
+   },
+   {
+    "el": "Μπορείτε να πάρετε το δέμα το Σάββατο.",
+    "en": "You can collect the parcel on Saturday.",
+    "tr": "Kolinizi cumartesi alabilirsiniz.",
+    "answer": false
+   },
+   {
+    "el": "Μπορείτε να πάρετε ένα δέμα από το εξωτερικό στις 4:00 το απόγευμα.",
+    "en": "You can collect a parcel from abroad at 4:00 in the afternoon.",
+    "tr": "Yurt dışından gelen bir koliyi öğleden sonra 4:00'te alabilirsiniz.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "\"Φέρτε την ταυτότητά σας\". Parcels from abroad are handed out \"Δευτέρα–Παρασκευή, 9:00 το πρωί – 2:00 το μεσημέρι\", and \"Το Σάββατο το ταχυδρομείο είναι κλειστό\": not on Saturday, and not at 4:00.",
+   "tr": "\"Φέρτε την ταυτότητά σας\". Yurt dışından gelen koliler \"Δευτέρα–Παρασκευή, 9:00 το πρωί – 2:00 το μεσημέρι\" arasında veriliyor ve \"Το Σάββατο το ταχυδρομείο είναι κλειστό\": cumartesi yok, saat 4:00'te de yok."
+  }
+ },
+ {
+  "id": "o2t-r-school",
+  "type": "true_false",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.notices_tf",
+  "level": "A2",
+  "topics": [
+   "school"
+  ],
+  "rubric": {
+   "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the notice and mark TRUE or FALSE.",
+   "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "stimulus": {
+   "text": "Δημοτικό Σχολείο Αγίου Δημητρίου\nΣυνάντηση γονιών την Πέμπτη 14 Μαρτίου στις 6:00 το απόγευμα, στην αίθουσα 3.\nΟι δάσκαλοι περιμένουν τους γονείς. Τα παιδιά δεν έρχονται στη συνάντηση.\nΤην Πέμπτη 14 Μαρτίου το σχολείο τελειώνει στις 12:00."
+  },
+  "statements": [
+   {
+    "el": "Η συνάντηση γίνεται το απόγευμα.",
+    "en": "The meeting is in the afternoon.",
+    "tr": "Toplantı öğleden sonra yapılıyor.",
+    "answer": true
+   },
+   {
+    "el": "Τα παιδιά πρέπει να έρθουν στη συνάντηση.",
+    "en": "The children must come to the meeting.",
+    "tr": "Çocukların toplantıya gelmesi gerekiyor.",
+    "answer": false
+   },
+   {
+    "el": "Στις 14 Μαρτίου το σχολείο τελειώνει στις 2:00.",
+    "en": "On 14 March the school ends at 2:00.",
+    "tr": "14 Mart'ta okul saat 2:00'de bitiyor.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "\"Στις 6:00 το απόγευμα\": afternoon. \"Τα παιδιά δεν έρχονται\". On that day the school ends \"στις 12:00\", not at 2:00.",
+   "tr": "\"Στις 6:00 το απόγευμα\": öğleden sonra. \"Τα παιδιά δεν έρχονται\". O gün okul \"στις 12:00\" bitiyor, 2:00'de değil."
+  }
+ },
+ {
+  "id": "o2t-r-municipality",
+  "type": "true_false",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.notices_tf",
+  "level": "A2",
+  "topics": [
+   "municipality"
+  ],
+  "rubric": {
+   "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the notice and mark TRUE or FALSE.",
+   "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "stimulus": {
+   "text": "Δήμος Αθηναίων\nΔωρεάν ιατρικές εξετάσεις για όλους στην πλατεία Κλαυθμώνος την Κυριακή 17 Μαρτίου, 10:00–2:00.\nΦέρτε την ταυτότητά σας. Δεν χρειάζεται ραντεβού."
+  },
+  "statements": [
+   {
+    "el": "Οι εξετάσεις κοστίζουν δέκα ευρώ.",
+    "en": "The tests cost ten euros.",
+    "tr": "Muayeneler on euro.",
+    "answer": false
+   },
+   {
+    "el": "Για τις εξετάσεις χρειάζεται ραντεβού.",
+    "en": "You need an appointment for the tests.",
+    "tr": "Muayeneler için randevu gerekir.",
+    "answer": false
+   },
+   {
+    "el": "Οι εξετάσεις γίνονται την Κυριακή.",
+    "en": "The tests are on Sunday.",
+    "tr": "Muayeneler pazar günü yapılıyor.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "\"Δωρεάν ιατρικές εξετάσεις\": they are free. \"Δεν χρειάζεται ραντεβού\". They take place \"την Κυριακή 17 Μαρτίου\".",
+   "tr": "\"Δωρεάν ιατρικές εξετάσεις\": ücretsiz. \"Δεν χρειάζεται ραντεβού\". \"Την Κυριακή 17 Μαρτίου\" yapılıyor."
+  }
+ },
+ {
+  "id": "o2t-r-building",
+  "type": "true_false",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.notices_tf",
+  "level": "A2",
+  "topics": [
+   "building"
+  ],
+  "rubric": {
+   "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the notice and mark TRUE or FALSE.",
+   "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "stimulus": {
+   "text": "Προς τους ενοίκους\nΤην Τετάρτη 13 Μαρτίου δεν θα έχουμε νερό από τις 9:00 μέχρι τις 3:00, γιατί αλλάζουμε σωλήνες.\nΠαρακαλώ γεμίστε μπουκάλια την Τρίτη το βράδυ.\nΟ διαχειριστής"
+  },
+  "statements": [
+   {
+    "el": "Την Τετάρτη στις 11:00 το πρωί δεν θα έχουμε νερό.",
+    "en": "On Wednesday at 11:00 in the morning we will have no water.",
+    "tr": "Çarşamba sabah 11:00'de su olmayacak.",
+    "answer": true
+   },
+   {
+    "el": "Την Τετάρτη δεν θα έχουμε νερό όλη μέρα.",
+    "en": "On Wednesday we will have no water all day.",
+    "tr": "Çarşamba günü bütün gün su olmayacak.",
+    "answer": false
+   },
+   {
+    "el": "Ο διαχειριστής θέλει να γεμίσετε μπουκάλια.",
+    "en": "The manager wants you to fill bottles.",
+    "tr": "Yönetici şişeleri doldurmanızı istiyor.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "No water \"από τις 9:00 μέχρι τις 3:00\": 11:00 is inside those hours, but the water comes back at three, so not all day. \"Παρακαλώ γεμίστε μπουκάλια\".",
+   "tr": "\"Από τις 9:00 μέχρι τις 3:00\" su yok: 11:00 bu saatlerin içinde, ama su üçte geri geliyor, yani bütün gün değil. \"Παρακαλώ γεμίστε μπουκάλια\"."
+  }
+ },
+ {
+  "id": "o2t-r-surgery",
+  "type": "true_false",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.notices_tf",
+  "level": "A2",
+  "topics": [
+   "doctor"
+  ],
+  "rubric": {
+   "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the notice and mark TRUE or FALSE.",
+   "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "stimulus": {
+   "text": "Παιδίατρος, Δρ Κάρα\nΑυτή την εβδομάδα (11–15 Μαρτίου) το ιατρείο είναι ανοιχτό μόνο το πρωί, 9:00–1:00.\nΓια επείγον πρόβλημα το απόγευμα τηλεφωνήστε στο 166."
+  },
+  "statements": [
+   {
+    "el": "Αυτή την εβδομάδα το ιατρείο δεν ανοίγει το απόγευμα.",
+    "en": "This week the surgery does not open in the afternoon.",
+    "tr": "Bu hafta muayenehane öğleden sonra açılmıyor.",
+    "answer": true
+   },
+   {
+    "el": "Τη Δευτέρα το ιατρείο κλείνει στις 6:00 το απόγευμα.",
+    "en": "On Monday the surgery closes at 6:00 in the afternoon.",
+    "tr": "Pazartesi günü muayenehane öğleden sonra 6:00'da kapanıyor.",
+    "answer": false
+   },
+   {
+    "el": "Για επείγον πρόβλημα το απόγευμα πρέπει να τηλεφωνήσετε στο 166.",
+    "en": "For an urgent problem in the afternoon you must call 166.",
+    "tr": "Öğleden sonra acil bir sorun için 166'yı aramalısınız.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "\"Ανοιχτό μόνο το πρωί, 9:00–1:00\": no afternoon hours, so it cannot close at six. \"Για επείγον πρόβλημα το απόγευμα τηλεφωνήστε στο 166\".",
+   "tr": "\"Ανοιχτό μόνο το πρωί, 9:00–1:00\": öğleden sonra saati yok, yani 6'da kapanamaz. \"Για επείγον πρόβλημα το απόγευμα τηλεφωνήστε στο 166\"."
+  }
+ },
+ {
+  "id": "o2t-r-busline",
+  "type": "true_false",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.notices_tf",
+  "level": "A2",
+  "topics": [
+   "bus"
+  ],
+  "rubric": {
+   "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the notice and mark TRUE or FALSE.",
+   "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "stimulus": {
+   "text": "Λεωφορείο 550\nΑπό τη Δευτέρα 11 Μαρτίου η στάση «Πλατεία» είναι κλειστή. Το λεωφορείο σταματάει στη στάση «Σχολείο», 200 μέτρα πιο κάτω.\nΤο πρωινό λεωφορείο των 6:30 δεν αλλάζει."
+  },
+  "statements": [
+   {
+    "el": "Από τις 11 Μαρτίου το λεωφορείο 550 δεν σταματάει στην «Πλατεία».",
+    "en": "From 11 March bus 550 does not stop at «Plateia».",
+    "tr": "11 Mart'tan itibaren 550 numaralı otobüs «Plateia» durağında durmuyor.",
+    "answer": true
+   },
+   {
+    "el": "Το λεωφορείο των 6:30 φεύγει πιο αργά.",
+    "en": "The 6:30 bus leaves later.",
+    "tr": "Saat 6:30 otobüsü daha geç kalkıyor.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "\"Η στάση «Πλατεία» είναι κλειστή\": no stop there; the bus stops at «Σχολείο» instead. \"Το πρωινό λεωφορείο των 6:30 δεν αλλάζει\": it does not change.",
+   "tr": "\"Η στάση «Πλατεία» είναι κλειστή\": orada durmuyor; otobüs bunun yerine «Σχολείο» durağında duruyor. \"Το πρωινό λεωφορείο των 6:30 δεν αλλάζει\": değişmiyor."
+  }
+ },
+ {
+  "id": "o2t-r-gym",
+  "type": "true_false",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.notices_tf",
+  "level": "A2",
+  "topics": [
+   "gym"
+  ],
+  "rubric": {
+   "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the notice and mark TRUE or FALSE.",
+   "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "stimulus": {
+   "text": "Γυμναστήριο «Δύναμη»\nΣήμερα, Κυριακή, το γυμναστήριο κλείνει στις 6:00 το απόγευμα.\nΗ πισίνα είναι κλειστή, γιατί την καθαρίζουμε.\nΣήμερα δεν γίνεται μάθημα γιόγκα."
+  },
+  "statements": [
+   {
+    "el": "Σήμερα στις 7:00 το απόγευμα το γυμναστήριο είναι κλειστό.",
+    "en": "Today at 7:00 in the evening the gym is closed.",
+    "tr": "Bugün akşam 7:00'de spor salonu kapalı.",
+    "answer": true
+   },
+   {
+    "el": "Σήμερα μπορείτε να κολυμπήσετε στην πισίνα.",
+    "en": "Today you can swim in the pool.",
+    "tr": "Bugün havuzda yüzebilirsiniz.",
+    "answer": false
+   },
+   {
+    "el": "Σήμερα γίνεται μάθημα γιόγκα.",
+    "en": "Today there is a yoga class.",
+    "tr": "Bugün yoga dersi var.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "\"Κλείνει στις 6:00 το απόγευμα\", so at 7:00 it is closed. \"Η πισίνα είναι κλειστή\", so no swimming. \"Σήμερα δεν γίνεται μάθημα γιόγκα\".",
+   "tr": "\"Κλείνει στις 6:00 το απόγευμα\", yani 7:00'de kapalı. \"Η πισίνα είναι κλειστή\", yani yüzülmez. \"Σήμερα δεν γίνεται μάθημα γιόγκα\"."
+  }
+ },
+ {
+  "id": "o2t-r-library",
+  "type": "true_false",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.notices_tf",
+  "level": "A2",
+  "topics": [
+   "library"
+  ],
+  "rubric": {
+   "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the notice and mark TRUE or FALSE.",
+   "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "stimulus": {
+   "text": "Δημοτική Βιβλιοθήκη\nΔανείζουμε βιβλία για 15 ημέρες. Αν χρειάζεστε περισσότερο χρόνο, τηλεφωνήστε πριν από την ημέρα επιστροφής.\nΓια να γίνετε μέλος, φέρτε την ταυτότητά σας και μία φωτογραφία. Η εγγραφή είναι δωρεάν."
+  },
+  "statements": [
+   {
+    "el": "Για την εγγραφή πληρώνετε δέκα ευρώ.",
+    "en": "You pay ten euros to join.",
+    "tr": "Üyelik için on euro ödersiniz.",
+    "answer": false
+   },
+   {
+    "el": "Δανείζεστε ένα βιβλίο για δεκαπέντε ημέρες.",
+    "en": "You borrow a book for fifteen days.",
+    "tr": "Bir kitabı on beş gün ödünç alırsınız.",
+    "answer": true
+   },
+   {
+    "el": "Για να γίνετε μέλος χρειάζεστε φωτογραφία.",
+    "en": "To become a member you need a photo.",
+    "tr": "Üye olmak için fotoğraf gerekir.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "\"Η εγγραφή είναι δωρεάν\": free. \"Δανείζουμε βιβλία για 15 ημέρες\". \"Φέρτε την ταυτότητά σας και μία φωτογραφία\".",
+   "tr": "\"Η εγγραφή είναι δωρεάν\": ücretsiz. \"Δανείζουμε βιβλία για 15 ημέρες\". \"Φέρτε την ταυτότητά σας και μία φωτογραφία\"."
+  }
+ },
+ {
+  "id": "o2t-r-lostfound",
+  "type": "true_false",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.notices_tf",
+  "level": "A2",
+  "topics": [
+   "lost"
+  ],
+  "rubric": {
+   "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the notice and mark TRUE or FALSE.",
+   "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "stimulus": {
+   "text": "Χαμένα αντικείμενα – Μετρό Ομόνοιας\nΤην Τρίτη 5 Μαρτίου βρήκαμε ένα μαύρο πορτοφόλι και ένα κλειδί με κόκκινο κρίκο.\nΑν είναι δικά σας, ελάτε στο γραφείο του σταθμού με την ταυτότητά σας, Δευτέρα–Παρασκευή, 9:00–3:00."
+  },
+  "statements": [
+   {
+    "el": "Το πορτοφόλι είναι κόκκινο.",
+    "en": "The wallet is red.",
+    "tr": "Cüzdan kırmızı.",
+    "answer": false
+   },
+   {
+    "el": "Μπορείτε να πάτε στο γραφείο το Σάββατο.",
+    "en": "You can go to the office on Saturday.",
+    "tr": "Cumartesi ofise gidebilirsiniz.",
+    "answer": false
+   },
+   {
+    "el": "Στο γραφείο χρειάζεστε ταυτότητα.",
+    "en": "You need ID at the office.",
+    "tr": "Ofiste kimlik gerekir.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "The wallet is \"μαύρο\" (black); the ring of the key is red. The office is open \"Δευτέρα–Παρασκευή\", so not on Saturday. \"Ελάτε … με την ταυτότητά σας\".",
+   "tr": "Cüzdan \"μαύρο\" (siyah); kırmızı olan anahtarın halkası. Ofis \"Δευτέρα–Παρασκευή\" açık, yani cumartesi değil. \"Ελάτε … με την ταυτότητά σας\"."
+  }
+ },
+ {
+  "id": "o2t-r-gap-job",
+  "type": "gap_bank",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.gapbank",
+  "level": "A2",
+  "topics": [
+   "work"
+  ],
+  "rubric": {
+   "el": "Διαβάστε το κείμενο και συμπληρώστε τα κενά με λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Read the text and fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Metni okuyun ve boşlukları kutudaki kelimelerle doldurun. İki kelime fazladır."
+  },
+  "text": "Αγαπητή Σοφία, χθες ήταν η πρώτη μου μέρα στη νέα δουλειά. Το γραφείο είναι κοντά στο {1}, γι' αυτό φτάνω εκεί σε δέκα λεπτά. Οι {2} είναι ευγενικοί και με βοηθούν πολύ. Το μεσημέρι τρώμε όλοι μαζί και μετά {3} έναν καφέ. Η δουλειά τελειώνει στις τέσσερις, αλλά σήμερα {4} λίγο περισσότερο, γιατί είχα πολλά να κάνω. Το Σάββατο μπορούμε να {5} για καφέ; Θέλω να σου τα πω {6} για τη δουλειά μου. Η δουλειά είναι δύσκολη, αλλά μου αρέσει πολύ. Γράψε μου πώς είσαι εσύ και τι κάνει η οικογένειά σου. Φιλιά, Άννα",
+  "bank": [
+   "μετρό",
+   "συνάδελφοι",
+   "πίνουμε",
+   "έμεινα",
+   "βγούμε",
+   "όλα",
+   "ψάρια",
+   "πίνετε"
+  ],
+  "answer": {
+   "1": "μετρό",
+   "2": "συνάδελφοι",
+   "3": "πίνουμε",
+   "4": "έμεινα",
+   "5": "βγούμε",
+   "6": "όλα"
+  },
+  "explain": {
+   "en": "\"κοντά στο μετρό\" (a neuter noun after στο, ten minutes' travel); \"Οι συνάδελφοι … ευγενικοί\" (people, plural masculine); \"μετά πίνουμε\" (we, after \"τρώμε\"); \"σήμερα έμεινα\" (I stayed, past); \"να βγούμε για καφέ\"; \"να σου τα πω όλα\". Ψάρια and πίνετε fit no gap.",
+   "tr": "\"κοντά στο μετρό\" (στο'dan sonra nötr isim, on dakikalık yol); \"Οι συνάδελφοι … ευγενικοί\" (insanlar, çoğul eril); \"μετά πίνουμε\" (biz, \"τρώμε\"den sonra); \"σήμερα έμεινα\" (kaldım, geçmiş); \"να βγούμε για καφέ\"; \"να σου τα πω όλα\". Ψάρια ve πίνετε hiçbir boşluğa uymuyor."
+  },
+  "translation": {
+   "en": "Dear Sofia, yesterday was my first day at the new job. The office is near the metro, so I get there in ten minutes. The colleagues are polite and help me a lot. At midday we all eat together and afterwards we drink a coffee. The work ends at four, but today I stayed a little longer, because I had a lot to do. On Saturday can we go out for a coffee? I want to tell you everything about my job. The work is hard, but I like it a lot. Write to me how you are and what your family is doing. Hugs, Anna",
+   "tr": "Sevgili Sofia, dün yeni işimde ilk günümdü. Ofis metroya yakın, bu yüzden oraya on dakikada varıyorum. İş arkadaşları kibar ve bana çok yardım ediyor. Öğlen hep birlikte yemek yiyoruz, sonra bir kahve içiyoruz. İş dörtte bitiyor ama bugün biraz daha kaldım, çünkü yapacak çok işim vardı. Cumartesi kahve içmeye çıkabilir miyiz? İşim hakkında sana her şeyi anlatmak istiyorum. İş zor ama çok hoşuma gidiyor. Bana nasıl olduğunu ve ailenin ne yaptığını yaz. Öpüyorum, Anna"
+  }
+ },
+ {
+  "id": "o2t-r-gap-supermarket",
+  "type": "gap_bank",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.gapbank",
+  "level": "A2",
+  "topics": [
+   "shopping"
+  ],
+  "rubric": {
+   "el": "Διαβάστε το κείμενο και συμπληρώστε τα κενά με λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Read the text and fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Metni okuyun ve boşlukları kutudaki kelimelerle doldurun. İki kelime fazladır."
+  },
+  "text": "Σούπερ μάρκετ «Ήλιος». Προσφορά της εβδομάδας! Τα {1} κάνουν μόνο ένα ευρώ το κιλό. Αν αγοράσετε τρία γιαούρτια, το τέταρτο είναι {2}. Μπορείτε να πληρώσετε στο {3} με μετρητά ή με κάρτα. Αν έχετε πολλές τσάντες, ένας υπάλληλος σας {4} να τις πάτε στο αυτοκίνητο. Είμαστε ανοιχτά κάθε μέρα μέχρι τις {5} το βράδυ. Μη {6} την προσφορά! Το σούπερ μάρκετ είναι στην οδό Κρήτης, δίπλα στο φαρμακείο. Θα βρείτε εδώ και ψωμί, γάλα και τυρί κάθε μέρα. Οι τιμές είναι πολύ καλές και τα φρούτα είναι πάντα φρέσκα. Σας περιμένουμε!",
+  "bank": [
+   "πορτοκάλια",
+   "δωρεάν",
+   "ταμείο",
+   "βοηθάει",
+   "δέκα",
+   "χάσετε",
+   "σαπούνι",
+   "ακριβά"
+  ],
+  "answer": {
+   "1": "πορτοκάλια",
+   "2": "δωρεάν",
+   "3": "ταμείο",
+   "4": "βοηθάει",
+   "5": "δέκα",
+   "6": "χάσετε"
+  },
+  "explain": {
+   "en": "\"Τα πορτοκάλια κάνουν ένα ευρώ το κιλό\" (plural neuter, sold by the kilo); \"το τέταρτο είναι δωρεάν\" (an offer); \"πληρώσετε στο ταμείο\"; \"ένας υπάλληλος … βοηθάει\" (he, one person); \"μέχρι τις δέκα το βράδυ\" (a time); \"Μη χάσετε\" (don't miss; μη without -ν before χ). Σαπούνι and ακριβά fit no gap.",
+   "tr": "\"Τα πορτοκάλια κάνουν ένα ευρώ το κιλό\" (çoğul nötr, kiloyla satılıyor); \"το τέταρτο είναι δωρεάν\" (kampanya); \"πληρώσετε στο ταμείο\"; \"ένας υπάλληλος … βοηθάει\" (o, tek kişi); \"μέχρι τις δέκα το βράδυ\" (saat); \"Μη χάσετε\" (kaçırmayın; χ'den önce -ν düşer: μη). Σαπούνι ve ακριβά hiçbir boşluğa uymuyor."
+  },
+  "translation": {
+   "en": "Supermarket «Helios». Offer of the week! Oranges cost only one euro a kilo. If you buy three yoghurts, the fourth is free. You can pay at the till with cash or by card. If you have many bags, an employee helps you carry them to the car. We are open every day until ten in the evening. Don't miss the offer! The supermarket is in Kritis Street, next to the pharmacy. You will also find bread, milk and cheese here every day. The prices are very good and the fruit is always fresh. We are waiting for you!",
+   "tr": "«Helios» süpermarketi. Haftanın kampanyası! Portakallar kilosu yalnızca bir euro. Üç yoğurt alırsanız dördüncüsü bedava. Kasada nakit ya da kartla ödeyebilirsiniz. Çok çantanız varsa bir görevli onları arabaya taşımanıza yardım eder. Her gün akşam ona kadar açığız. Kampanyayı kaçırmayın! Süpermarket Kritis Caddesi'nde, eczanenin yanında. Burada her gün ekmek, süt ve peynir de bulursunuz. Fiyatlar çok iyi ve meyveler her zaman taze. Sizi bekliyoruz!"
+  }
+ },
+ {
+  "id": "o2t-r-gap-classes",
+  "type": "gap_bank",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.gapbank",
+  "level": "A2",
+  "topics": [
+   "education"
+  ],
+  "rubric": {
+   "el": "Διαβάστε το κείμενο και συμπληρώστε τα κενά με λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Read the text and fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Metni okuyun ve boşlukları kutudaki kelimelerle doldurun. İki kelime fazladır."
+  },
+  "text": "Ο δήμος οργανώνει δωρεάν μαθήματα ελληνικών για ενήλικες. Τα μαθήματα γίνονται στη βιβλιοθήκη, δύο φορές την {1}: Τρίτη και Πέμπτη βράδυ. Κάθε μάθημα {2} δύο ώρες. Η τάξη έχει θέσεις μόνο για δεκαπέντε {3}, γι' αυτό κάντε την {4} σήμερα. Ο δάσκαλος μιλάει αργά και δίνει πολλές {5} για το σπίτι. Η συμμετοχή είναι {6}. Η βιβλιοθήκη είναι στο κέντρο της πόλης, κοντά στο μετρό. Τα μαθήματα είναι για όσους μιλούν ήδη λίγα ελληνικά. Ο δάσκαλος είναι πολύ καλός. Τα μαθήματα αρχίζουν τον Απρίλιο και τελειώνουν τον Ιούνιο.",
+  "bank": [
+   "εβδομάδα",
+   "κρατάει",
+   "μαθητές",
+   "εγγραφή",
+   "ασκήσεις",
+   "δωρεάν",
+   "κρατάμε",
+   "ακριβά"
+  ],
+  "answer": {
+   "1": "εβδομάδα",
+   "2": "κρατάει",
+   "3": "μαθητές",
+   "4": "εγγραφή",
+   "5": "ασκήσεις",
+   "6": "δωρεάν"
+  },
+  "explain": {
+   "en": "\"δύο φορές την εβδομάδα\" (Tuesday and Thursday); \"Κάθε μάθημα κρατάει\" (it lasts, singular); \"θέσεις μόνο για δεκαπέντε μαθητές\" (places for people in a class); \"κάντε την εγγραφή\" (την + feminine); \"πολλές ασκήσεις για το σπίτι\" (homework); \"Η συμμετοχή είναι δωρεάν\" (the first line says free). Κρατάμε and ακριβά fit no gap.",
+   "tr": "\"δύο φορές την εβδομάδα\" (salı ve perşembe); \"Κάθε μάθημα κρατάει\" (sürüyor, tekil); \"θέσεις μόνο για δεκαπέντε μαθητές\" (sınıfta yer, insanlar için); \"κάντε την εγγραφή\" (την + dişil); \"πολλές ασκήσεις για το σπίτι\" (ev ödevi); \"Η συμμετοχή είναι δωρεάν\" (ilk satır ücretsiz diyor). Κρατάμε ve ακριβά hiçbir boşluğa uymuyor."
+  },
+  "translation": {
+   "en": "The municipality organises free Greek classes for adults. The classes are held at the library, twice a week: Tuesday and Thursday evening. Each class lasts two hours. The class has places for only fifteen students, so enrol today. The teacher speaks slowly and gives a lot of exercises for home. Taking part is free. The library is in the centre of the city, near the metro. The classes are for people who already speak a little Greek. The teacher is very good. The classes start in April and end in June.",
+   "tr": "Belediye yetişkinler için ücretsiz Yunanca dersleri düzenliyor. Dersler kütüphanede, haftada iki kez: salı ve perşembe akşamı. Her ders iki saat sürüyor. Sınıfta yalnızca on beş öğrencilik yer var, bu yüzden kaydınızı bugün yapın. Öğretmen yavaş konuşuyor ve ev için çok alıştırma veriyor. Katılım ücretsiz. Kütüphane şehrin merkezinde, metroya yakın. Dersler zaten biraz Yunanca konuşanlar için. Öğretmen çok iyi. Dersler nisanda başlıyor ve haziranda bitiyor."
+  }
+ },
+ {
+  "id": "o2t-r-gap-flat",
+  "type": "gap_bank",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.gapbank",
+  "level": "A2",
+  "topics": [
+   "renting"
+  ],
+  "rubric": {
+   "el": "Διαβάστε το κείμενο και συμπληρώστε τα κενά με λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Read the text and fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Metni okuyun ve boşlukları kutudaki kelimelerle doldurun. İki kelime fazladır."
+  },
+  "text": "Αγαπητέ κύριε Γιώργο, είδα την αγγελία σας για το διαμέρισμα στην οδό Σόλωνος. Ένας φίλος μου λέει ότι η γειτονιά είναι πολύ ήσυχη. Ψάχνω ένα καθαρό διαμέρισμα με καλή θέρμανση. Θέλω να το {1} αυτή την εβδομάδα. Δουλεύω σε ένα γραφείο στο κέντρο και δεν έχω αυτοκίνητο. Μπορώ να έρθω την Πέμπτη μετά τη δουλειά, στις έξι. Έχει δύο {2} και ένα μπαλκόνι; Πόσο είναι το {3} κάθε μήνα; Το διαμέρισμα είναι {4} στο μετρό; Παρακαλώ {5} μου σύντομα. Ευχαριστώ πολύ. Με {6}, Λέιλα Αϊντίν",
+  "bank": [
+   "δω",
+   "δωμάτια",
+   "ενοίκιο",
+   "κοντά",
+   "απαντήστε",
+   "εκτίμηση",
+   "μακριά",
+   "θάλασσα"
+  ],
+  "answer": {
+   "1": "δω",
+   "2": "δωμάτια",
+   "3": "ενοίκιο",
+   "4": "κοντά",
+   "5": "απαντήστε",
+   "6": "εκτίμηση"
+  },
+  "explain": {
+   "en": "\"Θέλω να το δω\" (to see the flat); \"δύο δωμάτια\" (plural); \"το ενοίκιο κάθε μήνα\" (the rent, paid monthly); \"κοντά στο μετρό\" (κοντά + στο; μακριά would need από); \"Παρακαλώ απαντήστε μου\" (a request); \"Με εκτίμηση\" closes a letter to someone you do not know (lesson 24). Μακριά and θάλασσα fit no gap.",
+   "tr": "\"Θέλω να το δω\" (daireyi görmek); \"δύο δωμάτια\" (çoğul); \"το ενοίκιο κάθε μήνα\" (kira, aylık); \"κοντά στο μετρό\" (κοντά + στο; μακριά için από gerekir); \"Παρακαλώ απαντήστε μου\" (rica); \"Με εκτίμηση\" tanımadığınız birine yazılan mektubu bitirir (24. ders). Μακριά ve θάλασσα hiçbir boşluğa uymuyor."
+  },
+  "translation": {
+   "en": "Dear Mr Giorgos, I saw your advertisement for the flat in Solonos Street. A friend of mine says the neighbourhood is very quiet. I am looking for a clean flat with good heating. I want to see it this week. I work in an office in the centre and I have no car. I can come on Thursday after work, at six. Does it have two rooms and a balcony? How much is the rent each month? Is the flat near the metro? Please answer me soon. Thank you very much. Kind regards, Leyla Aydin",
+   "tr": "Sayın Giorgos Bey, Solonos Caddesi'ndeki dairenin ilanını gördüm. Bir arkadaşım mahallenin çok sessiz olduğunu söylüyor. Temiz ve iyi ısıtmalı bir daire arıyorum. Bu hafta görmek istiyorum. Merkezde bir ofiste çalışıyorum ve arabam yok. Perşembe günü işten sonra, altıda gelebilirim. İki odası ve bir balkonu var mı? Kira ayda ne kadar? Daire metroya yakın mı? Lütfen bana kısa sürede cevap verin. Çok teşekkür ederim. Saygılarımla, Leyla Aydın"
+  }
+ },
+ {
+  "id": "o2t-r-gap-nameday",
+  "type": "gap_bank",
+  "skill": "reading",
+  "exam_task": "a2ltr.reading.gapbank",
+  "level": "A2",
+  "topics": [
+   "friends"
+  ],
+  "rubric": {
+   "el": "Διαβάστε το κείμενο και συμπληρώστε τα κενά με λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Read the text and fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Metni okuyun ve boşlukları kutudaki kelimelerle doldurun. İki kelime fazladır."
+  },
+  "text": "Αγαπητή Ελένη, την Κυριακή έχουμε μια {1} στο σπίτι, γιατί γιορτάζει ο γιος μου ο Κώστας. Αρχίζουμε στις τρεις και τελειώνουμε το βράδυ. Θα έχουμε φαγητό και {2}: κρασί και χυμούς. Μπορείτε να έρθετε με το {3}; Η στάση είναι δίπλα στο σπίτι. Φέρτε μόνο ένα {4}, αν θέλετε. Μένουμε στον τρίτο {5}, και το κουδούνι λέει «Αλεξίου». Θα έρθουν και οι φίλοι του Κώστα από το σχολείο, γι' αυτό ελάτε και με τα παιδιά σας. Θέλουμε πολύ να σας {6}! Αν δεν μπορείτε να έρθετε, τηλεφωνήστε μου. Φιλιά, Μαρία",
+  "bank": [
+   "γιορτή",
+   "ποτά",
+   "λεωφορείο",
+   "γλυκό",
+   "όροφο",
+   "δούμε",
+   "δώρα",
+   "θάλασσα"
+  ],
+  "answer": {
+   "1": "γιορτή",
+   "2": "ποτά",
+   "3": "λεωφορείο",
+   "4": "γλυκό",
+   "5": "όροφο",
+   "6": "δούμε"
+  },
+  "explain": {
+   "en": "\"έχουμε μια γιορτή\" (a name-day party: \"γιορτάζει ο γιος μου\"); \"φαγητό και ποτά: κρασί και χυμούς\" (wine and juice are drinks); \"με το λεωφορείο\" (\"Η στάση είναι δίπλα\"); \"ένα γλυκό\" (singular, something a guest brings); \"στον τρίτο όροφο\" (a floor); \"να σας δούμε\" (to see you). Δώρα and θάλασσα fit no gap: wine and juice are not presents.",
+   "tr": "\"έχουμε μια γιορτή\" (ad günü kutlaması: \"γιορτάζει ο γιος μου\"); \"φαγητό και ποτά: κρασί και χυμούς\" (şarap ve meyve suyu içecektir); \"με το λεωφορείο\" (\"Η στάση είναι δίπλα\"); \"ένα γλυκό\" (tekil, misafirin getirdiği şey); \"στον τρίτο όροφο\" (kat); \"να σας δούμε\" (sizi görmek). Δώρα ve θάλασσα hiçbir boşluğa uymuyor: şarap ve meyve suyu hediye değil."
+  },
+  "translation": {
+   "en": "Dear Eleni, on Sunday we are having a name-day party at home, because my son Kostas celebrates his name day. We start at three and finish in the evening. We will have food and drinks: wine and juice. Can you come by bus? The stop is next to the house. Bring only a sweet, if you like. We live on the third floor, and the bell says «Alexiou». Kostas's friends from school will come too, so come with your children as well. We really want to see you! If you cannot come, phone me. Hugs, Maria",
+   "tr": "Sevgili Eleni, pazar günü evde bir ad günü kutlaması yapıyoruz, çünkü oğlum Kostas'ın ad günü. Saat üçte başlıyoruz ve akşam bitiriyoruz. Yemek ve içecek olacak: şarap ve meyve suyu. Otobüsle gelebilir misiniz? Durak evin yanında. İsterseniz yalnızca bir tatlı getirin. Üçüncü katta oturuyoruz, zilin üstünde «Alexiou» yazıyor. Kostas'ın okuldan arkadaşları da gelecek, o yüzden çocuklarınızla da gelin. Sizi görmeyi çok istiyoruz! Gelemezseniz beni arayın. Öpüyorum, Maria"
+  }
+ }
+]

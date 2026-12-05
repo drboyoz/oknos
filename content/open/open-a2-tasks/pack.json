@@ -1,0 +1,10 @@
+{
+  "id": "open-a2-tasks",
+  "title": {"en": "A2 + history: listening and reading practice", "tr": "A2 + tarih: dinleme ve okuma alıştırmaları", "el": "Α2 + ιστορία: ακουστική και γραπτή κατανόηση"},
+  "version": 1,
+  "levels": ["A2"],
+  "visibility": "open",
+  "licence": "CC-BY-SA-4.0",
+  "source": "Original, written for Oknos. Task formats follow the public A2 exam structure; no exam text is copied.",
+  "exam_blueprints": ["a2ltr"]
+}

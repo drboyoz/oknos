@@ -1,0 +1,255 @@
+{
+ "source": "Meanings written for this pack; names and forms checked by hand.",
+ "licence": "CC-BY-SA-4.0",
+ "forms": {
+  "δώσει": "δίνω",
+  "βγήκε": "βγαίνω",
+  "Έχασα": "χάνω",
+  "έχασα": "χάνω",
+  "χάσετε": "χάνω",
+  "Πληρώστε": "πληρώνω",
+  "δέματα": "δέμα",
+  "Βρείτε": "βρίσκω",
+  "βρείτε": "βρίσκω",
+  "κάντε": "κάνω",
+  "κολυμπήσετε": "κολυμπώ",
+  "οδού": "οδός",
+  "Αγαπητέ": "αγαπητός",
+  "αγαπητέ": "αγαπητός"
+ },
+ "words": [
+  {
+   "el": "υδραυλικός",
+   "pos": "noun",
+   "en": "plumber",
+   "tr": "tesisatçı"
+  },
+  {
+   "el": "γεμάτος",
+   "forms": [
+    "γεμάτο",
+    "γεμάτη"
+   ],
+   "pos": "adj",
+   "en": "full",
+   "tr": "dolu"
+  },
+  {
+   "el": "επόμενος",
+   "forms": [
+    "επόμενη",
+    "επόμενο"
+   ],
+   "pos": "adj",
+   "en": "next",
+   "tr": "sonraki"
+  },
+  {
+   "el": "δίκιο",
+   "pos": "noun",
+   "en": "being right (έχετε δίκιο, you are right)",
+   "tr": "haklılık (έχετε δίκιο, haklısınız)"
+  },
+  {
+   "el": "γυρίζω",
+   "forms": [
+    "γυρίσουμε",
+    "γυρίσουν",
+    "γύρισα"
+   ],
+   "pos": "verb",
+   "en": "to come back, to return",
+   "tr": "dönmek"
+  },
+  {
+   "el": "πατάω",
+   "forms": [
+    "πατήστε"
+   ],
+   "pos": "verb",
+   "en": "to press, to step on",
+   "tr": "basmak"
+  },
+  {
+   "el": "δανείζομαι",
+   "forms": [
+    "δανείζεστε"
+   ],
+   "pos": "verb",
+   "en": "to borrow",
+   "tr": "ödünç almak"
+  },
+  {
+   "el": "εφημερεύων",
+   "forms": [
+    "εφημερεύον"
+   ],
+   "pos": "adj",
+   "en": "on duty (a pharmacy open outside the usual hours)",
+   "tr": "nöbetçi (normal saatlerin dışında açık eczane)"
+  },
+  {
+   "el": "ελπίδα",
+   "pos": "noun",
+   "en": "hope (also the name of a pharmacy here)",
+   "tr": "umut (burada bir eczanenin adı da)"
+  },
+  {
+   "el": "προς",
+   "pos": "prep",
+   "en": "to, towards; addressed to (Προς τους ενοίκους, To the residents)",
+   "tr": "-e doğru; -e (Προς τους ενοίκους, Sakinlere)"
+  },
+  {
+   "el": "ήδη",
+   "pos": "adv",
+   "en": "already",
+   "tr": "zaten, şimdiden"
+  },
+  {
+   "el": "γεμίζω",
+   "forms": [
+    "γεμίσετε",
+    "γεμίστε"
+   ],
+   "pos": "verb",
+   "en": "to fill",
+   "tr": "doldurmak"
+  },
+  {
+   "el": "δικός",
+   "forms": [
+    "δικά"
+   ],
+   "pos": "adj",
+   "en": "own, one's own (δικά σας, yours)",
+   "tr": "kendi (δικά σας, sizin)"
+  },
+  {
+   "el": "ένοικος",
+   "forms": [
+    "ενοίκους",
+    "ένοικοι"
+   ],
+   "pos": "noun",
+   "en": "tenant, resident of a building",
+   "tr": "kiracı, apartman sakini"
+  },
+  {
+   "el": "επείγων",
+   "forms": [
+    "επείγον"
+   ],
+   "pos": "adj",
+   "en": "urgent",
+   "tr": "acil"
+  },
+  {
+   "el": "κουδούνι",
+   "pos": "noun",
+   "en": "bell, doorbell",
+   "tr": "zil"
+  },
+  {
+   "el": "κρίκος",
+   "forms": [
+    "κρίκο"
+   ],
+   "pos": "noun",
+   "en": "ring (a key ring)",
+   "tr": "halka (anahtarlık halkası)"
+  },
+  {
+   "el": "πορτοφόλι",
+   "pos": "noun",
+   "en": "wallet",
+   "tr": "cüzdan"
+  },
+  {
+   "el": "σταματάω",
+   "forms": [
+    "σταματάει"
+   ],
+   "pos": "verb",
+   "en": "to stop",
+   "tr": "durmak"
+  },
+  {
+   "el": "συμμετοχή",
+   "pos": "noun",
+   "en": "taking part, participation",
+   "tr": "katılım"
+  },
+  {
+   "el": "όσος",
+   "forms": [
+    "όσους"
+   ],
+   "pos": "pron",
+   "en": "as many as; (όσους μιλούν, those who speak)",
+   "tr": "olduğu kadar; (όσους μιλούν, konuşanlar)"
+  },
+  {
+   "el": "παιδίατρος",
+   "pos": "noun",
+   "en": "paediatrician, children's doctor",
+   "tr": "çocuk doktoru"
+  },
+  {
+   "el": "Δρ",
+   "pos": "abbr",
+   "en": "Dr (doctor, title)",
+   "tr": "Dr. (doktor unvanı)"
+  },
+  {
+   "el": "άγιος",
+   "forms": [
+    "Αγίου"
+   ],
+   "pos": "adj",
+   "en": "saint, holy (Αγίου Δημητρίου, of Saint Demetrius)",
+   "tr": "aziz, kutsal (Αγίου Δημητρίου, Aziz Demetrios'un)"
+  },
+  {
+   "el": "ΚΕΠ",
+   "pos": "noun",
+   "en": "Citizen Service Centre (a public office for certificates, ID and passports)",
+   "tr": "Vatandaş Hizmet Merkezi (belge, kimlik ve pasaport için kamu ofisi)"
+  },
+  {
+   "el": "ΕΛΤΑ",
+   "pos": "noun",
+   "en": "the Greek post office company",
+   "tr": "Yunan postanesi (ELTA)"
+  },
+  {
+   "el": "γιορτάζω",
+   "pos": "verb",
+   "en": "to celebrate a name day or a feast",
+   "tr": "ad gününü ya da bayramı kutlamak"
+  },
+  {
+   "el": "κόβω",
+   "forms": [
+    "κόψω"
+   ],
+   "pos": "verb",
+   "en": "to cut",
+   "tr": "kesmek"
+  },
+  {
+   "el": "κομμωτήριο",
+   "pos": "noun",
+   "en": "hairdresser's",
+   "tr": "kuaför"
+  }
+ ],
+ "names": {
+  "Βιέννη": "place",
+  "Κάρα": "person",
+  "Κλαυθμώνος": "place",
+  "Λέιλα": "person",
+  "Ιονίου": "Ιόνιο",
+  "Ιόνιο": "place"
+ }
+}
