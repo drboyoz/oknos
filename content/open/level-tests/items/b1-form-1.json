@@ -1,0 +1,635 @@
+[
+  {
+    "id": "b1f1-read-match-courses",
+    "type": "match",
+    "skill": "reading",
+    "exam_task": "b1keg.reading.match",
+    "level": "B1",
+    "topics": [
+      "education",
+      "neighbourhood"
+    ],
+    "rubric": {
+      "el": "Αντιστοιχίστε κάθε πρόταση με τη σωστή ανακοίνωση. Δύο ανακοινώσεις περισσεύουν.",
+      "en": "Match each sentence (each person) with the right notice. Two notices are not needed.",
+      "tr": "Her cümleyi (her kişiyi) doğru ilanla eşleştirin. İki ilan fazladır."
+    },
+    "left": [
+      "Ο Νίκος έχασε τη δουλειά του και ψάχνει καινούργια. Θέλει να μάθει πώς να γράψει ένα καλό βιογραφικό.",
+      "Η Μαρία θέλει να μάθει να ζωγραφίζει, αλλά έχει ένα μικρό παιδί και δεν μπορεί να φύγει από το σπίτι.",
+      "Ο Πέτρος βγήκε στη σύνταξη και αισθάνεται μόνος. Θέλει να γνωρίσει κόσμο, αλλά δεν έχει πολλά χρήματα.",
+      "Η Σοφία θα ταξιδέψει τον Ιούλιο στο Λονδίνο και θέλει να μιλάει καλύτερα αγγλικά μέχρι τότε."
+    ],
+    "right": [
+      "Εργαστήριο «Η δουλειά που θέλω»: πώς γράφουμε βιογραφικό και πώς μιλάμε σε μια συνέντευξη. Δωρεάν, κάθε Τρίτη το απόγευμα.",
+      "Μαθήματα οδήγησης για αρχάριους: κάθε Σάββατο το πρωί, στην πλατεία του δήμου.",
+      "Εντατικό τμήμα αγγλικών για όσους ταξιδεύουν: τρεις φορές την εβδομάδα, από τον Μάιο μέχρι τον Ιούνιο.",
+      "Διαδικτυακά μαθήματα ζωγραφικής: οι ώρες είναι ελεύθερες και δεν χρειάζεται να βγείτε από το σπίτι.",
+      "Μαθήματα μαγειρικής για παιδιά οκτώ έως δώδεκα ετών, κάθε Κυριακή το πρωί.",
+      "Λέσχη φίλων του δήμου: κάθε Πέμπτη καφές, παιχνίδια και κουβέντα για άτομα πάνω από εξήντα ετών. Η συμμετοχή δεν κοστίζει τίποτα."
+    ],
+    "answer": [
+      0,
+      3,
+      5,
+      2
+    ],
+    "explain": {
+      "en": "Nikos: «έχασε τη δουλειά του» and «βιογραφικό» point to the job workshop («πώς γράφουμε βιογραφικό»). Maria: «δεν μπορεί να φύγει από το σπίτι», so «Διαδικτυακά … δεν χρειάζεται να βγείτε από το σπίτι». Petros: «βγήκε στη σύνταξη» (he is retired), «αισθάνεται μόνος» and «δεν έχει πολλά χρήματα» fit the club «για άτομα πάνω από εξήντα ετών … δεν κοστίζει τίποτα»; the workshop is free too, but it is about finding a job. Sofia: «τον Ιούλιο … μέχρι τότε» is the English class «από τον Μάιο μέχρι τον Ιούνιο». The driving lessons and the children's cooking class are not needed.",
+      "tr": "Nikos: «έχασε τη δουλειά του» ve «βιογραφικό» iş atölyesini gösterir («πώς γράφουμε βιογραφικό»). Maria: «δεν μπορεί να φύγει από το σπίτι», bu yüzden «Διαδικτυακά … δεν χρειάζεται να βγείτε από το σπίτι». Petros: «βγήκε στη σύνταξη» (emekli oldu), «αισθάνεται μόνος» ve «δεν έχει πολλά χρήματα» kulübe uyar: «για άτομα πάνω από εξήντα ετών … δεν κοστίζει τίποτα»; atölye de ücretsiz, ama iş bulmakla ilgili. Sofia: «τον Ιούλιο … μέχρι τότε», yani «από τον Μάιο μέχρι τον Ιούνιο» olan İngilizce sınıfı. Sürücü kursu ile çocuk yemek kursu gerekmez."
+    }
+  },
+  {
+    "id": "b1f1-read-tf-bike",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "b1keg.reading.tf",
+    "level": "B1",
+    "topics": [
+      "work",
+      "neighbourhood"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the text and mark TRUE or FALSE.",
+      "tr": "Metni okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Πριν από δύο χρόνια η εταιρεία όπου δουλεύω μεταφέρθηκε στην άλλη άκρη της πόλης. Στην αρχή έπαιρνα το λεωφορείο, αλλά η διαδρομή κρατούσε σαράντα πέντε λεπτά, ενώ το εισιτήριο γινόταν όλο και πιο ακριβό. Ένας συνάδελφος μού είπε ότι πηγαίνει στη δουλειά με το ποδήλατο και ότι έτσι κερδίζει πολύ χρόνο. Στην αρχή δεν τον πίστεψα, επειδή δεν είχα οδηγήσει ποτέ ποδήλατο στην πόλη. Αν και φοβόμουν τα αυτοκίνητα, αγόρασα ένα μεταχειρισμένο ποδήλατο και δοκίμασα. Το πρώτο πρωί έφτασα σε είκοσι πέντε λεπτά! Η γυναίκα μου στην αρχή ανησυχούσε και με ρωτούσε κάθε πρωί αν φοράω κράνος, αλλά σιγά σιγά το συνήθισε. Τον περασμένο χρόνο ο δήμος έφτιαξε καινούργιους ποδηλατόδρομους και τώρα οι δρόμοι είναι πιο ασφαλείς. Βέβαια, τον χειμώνα, όταν βρέχει, παίρνω ακόμη το λεωφορείο. Επίσης, χάρη στο ποδήλατο νιώθω πιο δυνατός και κοιμάμαι καλύτερα. Δεν έχω πια πρόβλημα με το εισιτήριο και ξεκινάω τη μέρα μου με καλή διάθεση, γι' αυτό είμαι πολύ ευχαριστημένος."
+    },
+    "statements": [
+      {
+        "el": "Ο αφηγητής δεν άλλαξε δουλειά, αλλά η εταιρεία του πήγε σε άλλη περιοχή της πόλης.",
+        "en": "The narrator did not change jobs, but his company moved to another part of the city.",
+        "tr": "Anlatıcı iş değiştirmedi, ama şirketi şehrin başka bir bölgesine taşındı.",
+        "answer": true
+      },
+      {
+        "el": "Με το ποδήλατο η διαδρομή κρατάει περισσότερο απ' ό,τι με το λεωφορείο.",
+        "en": "By bike the journey takes longer than by bus.",
+        "tr": "Bisikletle yolculuk otobüsten daha uzun sürüyor.",
+        "answer": false
+      },
+      {
+        "el": "Ο αφηγητής αγόρασε ένα καινούργιο ποδήλατο.",
+        "en": "The narrator bought a new bike.",
+        "tr": "Anlatıcı yeni bir bisiklet aldı.",
+        "answer": false
+      },
+      {
+        "el": "Τον χειμώνα, όταν βρέχει, ο αφηγητής δεν πηγαίνει με το ποδήλατο.",
+        "en": "In winter, when it rains, the narrator does not go by bike.",
+        "tr": "Kışın, yağmur yağdığında, anlatıcı bisikletle gitmiyor.",
+        "answer": true
+      }
+    ],
+    "explain": {
+      "en": "1: «η εταιρεία όπου δουλεύω μεταφέρθηκε στην άλλη άκρη της πόλης»: the company was moved, and he still works there (true). 2: the bus took «σαράντα πέντε λεπτά», the bike «είκοσι πέντε» (false). 3: «αγόρασα ένα μεταχειρισμένο ποδήλατο», a second-hand one, not new (false). 4: «τον χειμώνα, όταν βρέχει, παίρνω ακόμη το λεωφορείο» (true).",
+      "tr": "1: «η εταιρεία όπου δουλεύω μεταφέρθηκε στην άλλη άκρη της πόλης»: şirket taşındı, o hâlâ orada çalışıyor (doğru). 2: otobüs «σαράντα πέντε λεπτά», bisiklet «είκοσι πέντε» sürüyor (yanlış). 3: «αγόρασα ένα μεταχειρισμένο ποδήλατο», yani ikinci el, yeni değil (yanlış). 4: «τον χειμώνα, όταν βρέχει, παίρνω ακόμη το λεωφορείο» (doğru)."
+    }
+  },
+  {
+    "id": "b1f1-read-gap-volunteers",
+    "type": "gap_bank",
+    "skill": "reading",
+    "exam_task": "b1keg.reading.gapbank",
+    "level": "B1",
+    "topics": [
+      "neighbourhood",
+      "public_services"
+    ],
+    "rubric": {
+      "el": "Συμπληρώστε τα κενά με τις λέξεις της λίστας. Τρεις λέξεις περισσεύουν.",
+      "en": "Fill the gaps with words from the list. Three words are not needed.",
+      "tr": "Boşlukları listedeki kelimelerle doldurun. Üç kelime fazladır."
+    },
+    "text": "Το Σάββατο η ομάδα εθελοντών της γειτονιάς μας {1} μια μεγάλη εκδήλωση καθαρισμού στην παραλία. Η εκδήλωση θα ξεκινήσει στις εννιά το πρωί. Οι μεγάλοι θα καθαρίσουν την παραλία από τα σκουπίδια, {2} τα παιδιά θα μαζέψουν κοχύλια και θα ζωγραφίσουν στην άμμο. Όσοι θέλουν να πάρουν μέρος πρέπει να {3} στο γραφείο του δήμου μέχρι την Παρασκευή, γιατί οι θέσεις είναι λίγες. Όλοι οι εθελοντές θα πάρουν γάντια και σακούλες {4}, και ο δήμος θα προσφέρει νερό και φαγητό. Αν βρέξει, η εκδήλωση θα γίνει την επόμενη Κυριακή.",
+    "bank": [
+      "οργανώνεται",
+      "ενώ",
+      "εγγραφούν",
+      "δωρεάν",
+      "οργανώνει",
+      "εγγραφεί",
+      "για να"
+    ],
+    "answer": {
+      "1": "οργανώνει",
+      "2": "ενώ",
+      "3": "εγγραφούν",
+      "4": "δωρεάν"
+    },
+    "translation": {
+      "en": "On Saturday the neighbourhood's volunteer group organises a big clean-up of the beach. The event will start at nine in the morning. The adults will clean the beach of rubbish, while the children will collect shells and draw in the sand. Those who want to take part must register at the town hall office by Friday, because places are few. All volunteers will get gloves and bags free of charge, and the town hall will offer water and food. If it rains, the event will take place on the following Sunday.",
+      "tr": "Cumartesi mahallenin gönüllü grubu plajda büyük bir temizlik etkinliği düzenliyor. Etkinlik sabah dokuzda başlayacak. Büyükler plajı çöplerden temizleyecek, çocuklar ise deniz kabukları toplayıp kumda resim yapacak. Katılmak isteyenler cumaya kadar belediye bürosuna kaydolmalı, çünkü yerler az. Bütün gönüllüler eldiven ve torbaları ücretsiz alacak, belediye de su ve yemek ikram edecek. Yağmur yağarsa etkinlik gelecek pazar yapılacak."
+    },
+    "explain": {
+      "en": "{1}: the group does it, and «μια μεγάλη εκδήλωση» is the object, so the active «οργανώνει», not the passive «οργανώνεται». {2}: «ενώ» sets what the adults do against what the children do; «για να» cannot come before «θα» («για να μαζέψουν», never «για να θα μαζέψουν»). {3}: «Όσοι» is plural, so «να εγγραφούν», not «εγγραφεί». {4}: «γάντια και σακούλες δωρεάν», free of charge.",
+      "tr": "{1}: işi grup yapıyor ve «μια μεγάλη εκδήλωση» nesne, bu yüzden etken «οργανώνει»; edilgen «οργανώνεται» olmaz. {2}: «ενώ» büyüklerin yaptığını çocukların yaptığıyla karşılaştırır; «για να» «θα»dan önce gelemez («για να μαζέψουν» olur, «για να θα μαζέψουν» asla). {3}: «Όσοι» çoğul, bu yüzden «να εγγραφούν», «εγγραφεί» değil. {4}: «γάντια και σακούλες δωρεάν», ücretsiz."
+    }
+  },
+  {
+    "id": "b1f1-read-compare-holiday",
+    "type": "table_fill",
+    "skill": "reading",
+    "exam_task": "b1keg.reading.compare",
+    "level": "B1",
+    "topics": [
+      "holiday",
+      "travel"
+    ],
+    "rubric": {
+      "el": "Διαβάστε τα δύο κείμενα και συμπληρώστε τον πίνακα.",
+      "en": "Read the two texts and complete the table.",
+      "tr": "İki metni okuyun ve tabloyu doldurun."
+    },
+    "stimulus": {
+      "text": "Ο Αντώνης: Φέτος το καλοκαίρι πήγαμε με την οικογένειά μου στη Ζαγορά του Πηλίου. Ταξιδέψαμε με το αυτοκίνητο και η διαδρομή από την Αθήνα κράτησε πέντε ώρες, γιατί σταματήσαμε δύο φορές για φαγητό. Μείναμε σε ένα μικρό ξενοδοχείο στην πλατεία του χωριού και πληρώσαμε εξήντα ευρώ τη βραδιά, μαζί με το πρωινό. Καθώς ο καιρός στο βουνό ήταν δροσερός, κάναμε πολλές βόλτες στο δάσος και τρώγαμε κάθε βράδυ στην ταβέρνα του χωριού. Αν και η θάλασσα ήταν μόνο μισή ώρα μακριά, δεν κολυμπήσαμε πολύ. Τα βράδια έκανε κρύο, γι' αυτό είχαμε πάρει μαζί μας ζεστά ρούχα. Μια μέρα πήγαμε με τα πόδια σε ένα άλλο χωριό, που ήταν δύο ώρες μακριά, και γυρίσαμε το βράδυ πολύ κουρασμένοι. Τα παιδιά μου χάρηκαν πολύ, επειδή είδαν για πρώτη φορά σπίτια με πέτρινες στέγες και άκουσαν ιστορίες από τους παππούδες του χωριού. Μείναμε μία εβδομάδα και, αν βρούμε πάλι δωμάτιο, θα ξαναπάμε και τον άλλο χρόνο.\n\nΗ Βάσω: Εγώ πήγα φέτος με μια φίλη μου στη Νάξο. Η φίλη μου ήθελε να πάμε με το αεροπλάνο, που είναι πιο γρήγορο και πιο άνετο, αλλά τα εισιτήρια ήταν πολύ ακριβά. Γι' αυτό πήραμε το πλοίο από τον Πειραιά και το ταξίδι κράτησε έξι ώρες. Νοικιάσαμε ένα διαμέρισμα κοντά στην παραλία, που κόστιζε σαράντα πέντε ευρώ τη βραδιά. Μείναμε δέκα μέρες και μας φάνηκαν λίγες. Το διαμέρισμα ήταν μικρό, αλλά είχε μπαλκόνι με θέα στη θάλασσα και η ιδιοκτήτρια μάς έφερνε κάθε πρωί φρέσκα φρούτα από τον κήπο της. Κάθε πρωί πηγαίναμε για κολύμπι, ενώ τα απογεύματα γυρίζαμε με ποδήλατο στα χωριά του νησιού. Μια μέρα πήγαμε με το λεωφορείο σε μια μακρινή παραλία, όπου δεν υπήρχε σχεδόν κανείς, και η θάλασσα ήταν πολύ καθαρή. Επειδή το νησί έχει πολλούς τουρίστες τον Αύγουστο, ήταν δύσκολο να βρούμε τραπέζι στις ταβέρνες το βράδυ, αλλά τελικά περάσαμε υπέροχα και θέλουμε να ξαναπάμε."
+    },
+    "columns": [
+      "Ο Αντώνης",
+      "Η Βάσω"
+    ],
+    "rows": [
+      "Πώς πήγαν εκεί",
+      "Τιμή τη βραδιά (€)",
+      "Πόσες μέρες έμειναν"
+    ],
+    "answer": [
+      [
+        [
+          "αυτοκίνητο",
+          "με αυτοκίνητο",
+          "με το αυτοκίνητο",
+          "αμάξι",
+          "με αμάξι",
+          "με το αμάξι"
+        ],
+        [
+          "πλοίο",
+          "με πλοίο",
+          "με το πλοίο",
+          "καράβι",
+          "με καράβι",
+          "με το καράβι"
+        ]
+      ],
+      [
+        [
+          "60",
+          "60 €",
+          "60€",
+          "60 ευρώ",
+          "εξήντα",
+          "εξήντα ευρώ"
+        ],
+        [
+          "45",
+          "45 €",
+          "45€",
+          "45 ευρώ",
+          "σαράντα πέντε",
+          "σαράντα πέντε ευρώ"
+        ]
+      ],
+      [
+        [
+          "7",
+          "7 μέρες",
+          "7 ημέρες",
+          "επτά",
+          "επτά μέρες",
+          "επτά ημέρες",
+          "εφτά",
+          "εφτά μέρες",
+          "μία εβδομάδα",
+          "μια εβδομάδα",
+          "1 εβδομάδα",
+          "εβδομάδα"
+        ],
+        [
+          "10",
+          "10 μέρες",
+          "10 ημέρες",
+          "δέκα",
+          "δέκα μέρες",
+          "δέκα ημέρες"
+        ]
+      ]
+    ],
+    "explain": {
+      "en": "Antonis: «Ταξιδέψαμε με το αυτοκίνητο», «εξήντα ευρώ τη βραδιά», «Μείναμε μία εβδομάδα» (7 days). Vasso: her friend wanted the plane, but the tickets were dear, so «πήραμε το πλοίο»; «σαράντα πέντε ευρώ τη βραδιά»; «Μείναμε δέκα μέρες». The bike and the bus are how she got around the island, not how she got there. Watch the other numbers: five and six hours are the journeys, half an hour is the way to the sea and two hours the walk to another village, not the stay.",
+      "tr": "Antonis: «Ταξιδέψαμε με το αυτοκίνητο», «εξήντα ευρώ τη βραδιά», «Μείναμε μία εβδομάδα» (7 gün). Vasso: arkadaşı uçakla gitmek istedi, ama biletler pahalıydı, bu yüzden «πήραμε το πλοίο»; «σαράντα πέντε ευρώ τη βραδιά»; «Μείναμε δέκα μέρες». Bisiklet ve otobüs adada gezmek içindi, oraya gitmek için değil. Diğer sayılara dikkat: beş ve altı saat yolculuk, yarım saat denize olan uzaklık, iki saat başka bir köye yürüyüş; kalış süresi değil."
+    }
+  },
+  {
+    "id": "b1f1-listen-notes-trip",
+    "type": "table_fill",
+    "skill": "listening",
+    "exam_task": "b1keg.listening.notes",
+    "level": "B1",
+    "topics": [
+      "travel",
+      "education"
+    ],
+    "rubric": {
+      "el": "Ακούστε το κείμενο δύο φορές και συμπληρώστε τις σημειώσεις. Γράψτε μία έως τρεις λέξεις ή έναν αριθμό.",
+      "en": "Listen to the talk twice and complete the notes. Write one to three words or a number.",
+      "tr": "Konuşmayı iki kez dinleyin ve notları tamamlayın. Bir ila üç kelime veya bir sayı yazın."
+    },
+    "stimulus": {
+      "tts": "Καλημέρα σας. Είμαι η Δέσποινα Λαμπράκη από τον Σύλλογο Φίλων της Ιστορίας και θέλω να σας μιλήσω για την ετήσια εκδρομή μας. Φέτος θα πάμε στους Δελφούς, την Κυριακή δεκαεννιά Απριλίου. Στην αρχή είχαμε σκεφτεί να φύγουμε στις επτά, αλλά επειδή η διαδρομή είναι μεγάλη και πολλοί από εσάς θέλουν να κοιμηθούν λίγο παραπάνω, αποφασίσαμε να φύγουμε στις επτά και μισή. Στον αρχαιολογικό χώρο θα δούμε τον ναό του Απόλλωνα και το αρχαίο θέατρο και μετά θα επισκεφτούμε το μουσείο, όπου θα μας περιμένει ο ξεναγός μας. Μου είπαν ότι φέτος το μουσείο έχει μια καινούργια αίθουσα, και γι' αυτό ανυπομονούμε όλοι. Θα συναντηθούμε μπροστά από το δημοτικό θέατρο και από εκεί θα πάρουμε ένα πούλμαν. Η διαδρομή κρατάει περίπου τρεις ώρες, γι' αυτό θα κάνουμε μια μικρή στάση για καφέ. Όσον αφορά την τιμή: τα μέλη του συλλόγου πληρώνουν είκοσι πέντε ευρώ, ενώ οι υπόλοιποι πληρώνουν τριάντα. Τα παιδιά κάτω των δώδεκα ετών δεν πληρώνουν τίποτα. Η τιμή περιλαμβάνει το πούλμαν, το εισιτήριο του μουσείου και την ξενάγηση, αλλά δεν περιλαμβάνει το φαγητό. Για το μεσημέρι θα φάμε σε μια ταβέρνα στο χωριό και καθένας θα πληρώσει για τον εαυτό του. Επειδή θα περπατήσουμε αρκετά στον αρχαιολογικό χώρο, σας συμβουλεύω να φορέσετε άνετα παπούτσια και να πάρετε ένα καπέλο, αν και ο καιρός τον Απρίλιο δεν είναι πολύ ζεστός. Θα γυρίσουμε στην Αθήνα γύρω στις εννιά το βράδυ. Όσοι θέλουν να έρθουν πρέπει να δηλώσουν συμμετοχή μέχρι την Πέμπτη δεκαέξι Απριλίου, γιατί οι θέσεις του πούλμαν είναι περιορισμένες. Αν κάποιος αλλάξει γνώμη ή δεν αισθάνεται καλά, μπορεί να ειδοποιήσει το γραφείο μέχρι την ημέρα της εκδρομής. Μπορείτε να τηλεφωνήσετε στο γραφείο του συλλόγου ή να στείλετε ένα μήνυμα. Σας ευχαριστώ πολύ και ελπίζω να σας δω όλους στην εκδρομή!",
+      "plays": 2
+    },
+    "columns": [
+      "Σημειώσεις"
+    ],
+    "rows": [
+      "Η εκδρομή γίνεται την Κυριακή … Απριλίου",
+      "Προορισμός",
+      "Αναχώρηση στις …",
+      "Συνάντηση μπροστά στο δημοτικό …",
+      "Τα μέλη πληρώνουν (€)",
+      "Οι υπόλοιποι πληρώνουν (€)",
+      "Στην τιμή: πούλμαν, εισιτήριο μουσείου και …",
+      "Να φορέσουμε άνετα …",
+      "Δήλωση συμμετοχής μέχρι την …"
+    ],
+    "answer": [
+      [
+        [
+          "19",
+          "19η",
+          "δεκαεννιά",
+          "δεκαεννέα"
+        ]
+      ],
+      [
+        [
+          "Δελφοί",
+          "Δελφούς",
+          "στους Δελφούς",
+          "οι Δελφοί"
+        ]
+      ],
+      [
+        [
+          "7:30",
+          "07:30",
+          "7.30",
+          "07.30",
+          "7 και μισή",
+          "7 και 30",
+          "επτά και μισή",
+          "εφτά και μισή",
+          "επτάμισι",
+          "εφτάμισι",
+          "επτά και τριάντα",
+          "στις επτά και μισή"
+        ]
+      ],
+      [
+        [
+          "θέατρο",
+          "το δημοτικό θέατρο",
+          "δημοτικό θέατρο",
+          "το θέατρο"
+        ]
+      ],
+      [
+        [
+          "25",
+          "25 €",
+          "25€",
+          "25 ευρώ",
+          "είκοσι πέντε",
+          "είκοσι πέντε ευρώ"
+        ]
+      ],
+      [
+        [
+          "30",
+          "30 €",
+          "30€",
+          "30 ευρώ",
+          "τριάντα",
+          "τριάντα ευρώ"
+        ]
+      ],
+      [
+        [
+          "ξενάγηση",
+          "ξενάγηση στο μουσείο",
+          "ξεναγό",
+          "ξεναγός",
+          "τον ξεναγό"
+        ]
+      ],
+      [
+        [
+          "παπούτσια",
+          "άνετα παπούτσια"
+        ]
+      ],
+      [
+        [
+          "Πέμπτη",
+          "Πέμπτη 16",
+          "Πέμπτη 16 Απριλίου",
+          "Πέμπτη δεκαέξι Απριλίου",
+          "16",
+          "16 Απριλίου",
+          "16η Απριλίου",
+          "16/4",
+          "δεκαέξι",
+          "δεκαέξι Απριλίου"
+        ]
+      ]
+    ],
+    "explain": {
+      "en": "Date: «την Κυριακή δεκαεννιά Απριλίου». Place: «στους Δελφούς». Time: first «στις επτά», but then «αποφασίσαμε να φύγουμε στις επτά και μισή», so 7:30. Meeting point: «μπροστά από το δημοτικό θέατρο». Prices: «τα μέλη … είκοσι πέντε ευρώ, ενώ οι υπόλοιποι … τριάντα». The price includes «το πούλμαν, το εισιτήριο του μουσείου και την ξενάγηση» (not the food). «να φορέσετε άνετα παπούτσια». Sign-up: «μέχρι την Πέμπτη δεκαέξι Απριλίου» (the day, the date or both). «μέχρι την ημέρα της εκδρομής» is for calling off, not for signing up.",
+      "tr": "Tarih: «την Κυριακή δεκαεννιά Απριλίου». Yer: «στους Δελφούς». Saat: önce «στις επτά», sonra «αποφασίσαμε να φύγουμε στις επτά και μισή», yani 7:30. Buluşma yeri: «μπροστά από το δημοτικό θέατρο». Fiyatlar: «τα μέλη … είκοσι πέντε ευρώ, ενώ οι υπόλοιποι … τριάντα». Fiyata «το πούλμαν, το εισιτήριο του μουσείου και την ξενάγηση» dahil (yemek değil). «να φορέσετε άνετα παπούτσια». Kayıt: «μέχρι την Πέμπτη δεκαέξι Απριλίου» (gün, tarih ya da ikisi). «μέχρι την ημέρα της εκδρομής» vazgeçmek için, kayıt için değil."
+    }
+  },
+  {
+    "id": "b1f1-listen-compare-commute",
+    "type": "table_fill",
+    "skill": "listening",
+    "exam_task": "b1keg.listening.compare",
+    "level": "B1",
+    "topics": [
+      "work",
+      "transport"
+    ],
+    "rubric": {
+      "el": "Ακούστε τη συζήτηση δύο φορές και συμπληρώστε τον πίνακα.",
+      "en": "Listen to the discussion twice and complete the table.",
+      "tr": "Tartışmayı iki kez dinleyin ve tabloyu doldurun."
+    },
+    "stimulus": {
+      "tts": "— Καλημέρα, παιδιά! Συγγνώμη που άργησα. Δεν αντέχω άλλο το λεωφορείο! — Τι έγινε, Ελένη; Δεν παίρνεις το λεωφορείο κάθε μέρα; — Ναι, Πέτρο, κάθε μέρα. Χωρίς κίνηση η διαδρομή κρατάει τριάντα πέντε λεπτά. Αλλά το πρωί έχει πάντα κίνηση και, όπως ξέρεις, κρατάει σαράντα λεπτά. Επιπλέον, πληρώνω τριάντα ευρώ τον μήνα για την κάρτα, και το λεωφορείο είναι πάντα γεμάτο. — Εγώ, Ελένη, παίρνω το μετρό. Το πρωί φτάνω σε είκοσι πέντε λεπτά, γιατί το μετρό δεν έχει κίνηση. Βέβαια, πληρώνω περισσότερα από σένα, σαράντα ευρώ τον μήνα, επειδή μένω έξω από την πόλη. — Σαράντα; Αυτό είναι πολύ! Σοφία, εσύ πώς πηγαίνεις στη δουλειά; — Εγώ πηγαίνω με το ποδήλατο, Ελένη, και δεν πληρώνω τίποτα. Η διαδρομή κρατάει είκοσι λεπτά, όποια ώρα κι αν φύγω. — Με το ποδήλατο; Δεν φοβάσαι τα αυτοκίνητα; — Στην αρχή φοβόμουν, αλλά τώρα ο δήμος έχει φτιάξει ποδηλατόδρομο σχεδόν μέχρι το γραφείο. Αν και βρέχει καμιά φορά, δεν με πειράζει, γιατί φοράω αδιάβροχο. — Εγώ δεν ήξερα ότι ο δήμος έφτιαξε ποδηλατόδρομο. Πού ακριβώς ξεκινάει; — Ξεκινάει από το πάρκο και φτάνει ως την πλατεία, Ελένη. Πέρυσι έκανα κι εγώ ό,τι κάνεις εσύ και ήμουν πάντα κουρασμένη. Τώρα, επειδή κινούμαι κάθε μέρα, νιώθω πολύ καλύτερα. — Δεν ξέρω, Σοφία. Αν είχα ποδήλατο, θα το δοκίμαζα, αλλά δεν έχω κάνει ποτέ ποδήλατο στην πόλη. — Δεν είναι δύσκολο, Ελένη. Μπορείς να δανειστείς το δικό μου για μία εβδομάδα και να δεις. — Θα το σκεφτώ, Σοφία. Πρώτα θα δοκιμάσω το ποδήλατό σου στο πάρκο, χωρίς αυτοκίνητα, και αν μου αρέσει, θα αγοράσω ένα δικό μου. Εσύ, Πέτρο, δεν θα δοκιμάσεις; — Και εγώ θα ήθελα να το δοκιμάσω, Σοφία, αλλά μένω αρκετά μακριά και το μετρό είναι πιο άνετο όταν βρέχει. Ο καιρός με πειράζει περισσότερο από την ώρα. — Αυτό είναι αλήθεια, Πέτρο. Πάντως, το καλοκαίρι θα έρθω κι εγώ με το ποδήλατο, για να γλιτώσω λίγα χρήματα. — Ωραία ιδέα, Ελένη! Τότε την Κυριακή θα βγούμε μαζί με τα ποδήλατα και θα πάμε ως τη θάλασσα. Θα έρθεις κι εσύ μαζί μας, Πέτρο; — Φυσικά θα έρθω, Σοφία. Μόνο να μην κάνει πολλή ζέστη! — Και εγώ θα φέρω καφέδες και κουλούρια για όλους, παιδιά, για να γιορτάσουμε την πρώτη μας βόλτα!",
+      "plays": 2
+    },
+    "columns": [
+      "Η Ελένη",
+      "ο Πέτρος",
+      "η Σοφία"
+    ],
+    "rows": [
+      "Πώς πηγαίνει στη δουλειά",
+      "Πόσα λεπτά κρατάει το πρωί",
+      "Πόσα ευρώ πληρώνει τον μήνα"
+    ],
+    "answer": [
+      [
+        [
+          "λεωφορείο",
+          "με λεωφορείο",
+          "με το λεωφορείο"
+        ],
+        [
+          "μετρό",
+          "με μετρό",
+          "με το μετρό"
+        ],
+        [
+          "ποδήλατο",
+          "με ποδήλατο",
+          "με το ποδήλατο"
+        ]
+      ],
+      [
+        [
+          "40",
+          "40 λεπτά",
+          "σαράντα",
+          "σαράντα λεπτά"
+        ],
+        [
+          "25",
+          "25 λεπτά",
+          "είκοσι πέντε",
+          "είκοσι πέντε λεπτά"
+        ],
+        [
+          "20",
+          "20 λεπτά",
+          "είκοσι",
+          "είκοσι λεπτά"
+        ]
+      ],
+      [
+        [
+          "30",
+          "30 €",
+          "30€",
+          "30 ευρώ",
+          "τριάντα",
+          "τριάντα ευρώ"
+        ],
+        [
+          "40",
+          "40 €",
+          "40€",
+          "40 ευρώ",
+          "σαράντα",
+          "σαράντα ευρώ"
+        ],
+        [
+          "0",
+          "0 €",
+          "0€",
+          "0 ευρώ",
+          "μηδέν",
+          "μηδέν ευρώ",
+          "τίποτα",
+          "τίποτε",
+          "δεν πληρώνει",
+          "δεν πληρώνει τίποτα",
+          "δωρεάν"
+        ]
+      ]
+    ],
+    "explain": {
+      "en": "Eleni: «το λεωφορείο»; «χωρίς κίνηση … τριάντα πέντε», but «το πρωί … σαράντα λεπτά», and the table asks for the morning; «τριάντα ευρώ τον μήνα». Petros: «παίρνω το μετρό»; «το πρωί φτάνω σε είκοσι πέντε λεπτά»; «σαράντα ευρώ τον μήνα». Sofia: «με το ποδήλατο»; «είκοσι λεπτά, όποια ώρα κι αν φύγω»; «δεν πληρώνω τίποτα» (0). Eleni only plans to cycle in the summer; today she takes the bus.",
+      "tr": "Eleni: «το λεωφορείο»; «χωρίς κίνηση … τριάντα πέντε», ama «το πρωί … σαράντα λεπτά», ve tablo sabahı soruyor; «τριάντα ευρώ τον μήνα». Petros: «παίρνω το μετρό»; «το πρωί φτάνω σε είκοσι πέντε λεπτά»; «σαράντα ευρώ τον μήνα». Sofia: «με το ποδήλατο»; «είκοσι λεπτά, όποια ώρα κι αν φύγω»; «δεν πληρώνω τίποτα» (0). Eleni bisikleti yalnızca yazın düşünüyor; bugün otobüse biniyor."
+    }
+  },
+  {
+    "id": "b1f1-write-friendly",
+    "type": "write",
+    "skill": "writing",
+    "exam_task": "b1keg.writing.friendly",
+    "level": "B1",
+    "topics": [
+      "travel",
+      "friends"
+    ],
+    "rubric": {
+      "el": "Γράψτε ένα κείμενο περίπου 150 λέξεων.",
+      "en": "Write a text of about 150 words.",
+      "tr": "Yaklaşık 150 kelimelik bir metin yazın."
+    },
+    "prompt": {
+      "el": "Ένας φίλος σας από το εξωτερικό, ο Τόμας, σάς έγραψε ότι θα έρθει στην πόλη σας για ένα Σαββατοκύριακο. Γράψτε του ένα e-mail. Πείτε του τι θα κάνετε μαζί και γιατί το διαλέξατε, πού θα μείνει και τι πρέπει να φέρει και τι θα κάνετε αν βρέξει. Μην υπογράψετε με το όνομά σας.",
+      "en": "A friend of yours from abroad, Thomas, has written that he will come to your city for a weekend. Write him an e-mail. Say what you will do together and why you chose it, where he will stay and what he should bring, and what you will do if it rains. Do not sign with your name.",
+      "tr": "Yurt dışından bir arkadaşınız, Thomas, bir hafta sonu için şehrinize geleceğini yazdı. Ona bir e-posta yazın. Birlikte ne yapacağınızı ve bunu neden seçtiğinizi, nerede kalacağını ve ne getirmesi gerektiğini, yağmur yağarsa ne yapacağınızı söyleyin. Adınızla imzalamayın."
+    },
+    "words": [
+      130,
+      170
+    ],
+    "must_include": [
+      {
+        "en": "what you will do together, and why you chose it",
+        "tr": "birlikte ne yapacağınız ve bunu neden seçtiğiniz"
+      },
+      {
+        "en": "where he will stay and what he should bring",
+        "tr": "nerede kalacağı ve ne getirmesi gerektiği"
+      },
+      {
+        "en": "what you will do if it rains",
+        "tr": "yağmur yağarsa ne yapacağınız"
+      }
+    ],
+    "explain": {
+      "en": "A good text opens and closes in a friendly way («Αγαπητέ …», «Με αγάπη»), covers all three points (plan with a reason: «επειδή …»; where he stays and what to bring; «Αν βρέξει, θα …»), links its sentences (επειδή, ενώ, γιατί) and keeps to about 150 words.",
+      "tr": "İyi bir metin samimi başlar ve biter («Αγαπητέ …», «Με αγάπη»), üç noktayı da içerir (nedenli plan: «επειδή …»; nerede kalacak ve ne getirecek; «Αν βρέξει, θα …»), cümleleri bağlar (επειδή, ενώ, γιατί) ve yaklaşık 150 kelimede kalır."
+    },
+    "source": {
+      "model_answer": "Αγαπητέ Τόμας, χάρηκα πολύ όταν διάβασα ότι θα έρθεις στην πόλη μου! Το Σάββατο θα σε πάω στη λαϊκή αγορά και μετά θα φάμε σε μια μικρή ταβέρνα στο λιμάνι, επειδή εκεί το ψάρι είναι φρέσκο και οι τιμές δεν είναι ακριβές. Την Κυριακή θα περπατήσουμε στο κάστρο, ενώ το απόγευμα θα πάμε για καφέ. Θα μείνεις στο σπίτι μου, γιατί έχω ένα μικρό δωμάτιο με θέα στη θάλασσα. Φέρε άνετα παπούτσια και ένα ζεστό μπουφάν, επειδή το βράδυ κάνει δροσιά. Αν βρέξει, δεν θα βγούμε έξω· θα πάμε στο μουσείο της πόλης, που είναι πολύ ενδιαφέρον, και μετά θα μαγειρέψουμε μαζί στο σπίτι. Πες μου με ποιο τρένο θα έρθεις και θα έρθω να σε βρω στον σταθμό. Αν θέλεις να δεις κάτι ιδιαίτερο, πες μου και θα το οργανώσω. Είμαι σίγουρος ότι θα περάσουμε υπέροχα. Ανυπομονώ να σε δω! Με αγάπη, ο φίλος σου"
+    }
+  },
+  {
+    "id": "b1f1-speak-warmup",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "b1keg.speaking.warmup",
+    "level": "B1",
+    "topics": [
+      "personal"
+    ],
+    "rubric": {
+      "el": "Απαντήστε στις ερωτήσεις.",
+      "en": "Answer the questions.",
+      "tr": "Soruları cevaplayın."
+    },
+    "ask": {
+      "en": "Four questions about you: your daily life, your free time, why you learn Greek, and a weekend you remember.",
+      "tr": "Sizinle ilgili dört soru: günlük hayatınız, boş zamanınız, neden Yunanca öğrendiğiniz ve hatırladığınız bir hafta sonu."
+    },
+    "prompt": {
+      "el": "Πώς είναι μια συνηθισμένη μέρα σας; Τι κάνετε στον ελεύθερο χρόνο σας; Γιατί μαθαίνετε ελληνικά; Πείτε μου για ένα Σαββατοκύριακο που θυμάστε.",
+      "en": "What is an ordinary day like for you? What do you do in your free time? Why are you learning Greek? Tell me about a weekend you remember.",
+      "tr": "Sıradan bir gününüz nasıl geçer? Boş zamanınızda ne yaparsınız? Neden Yunanca öğreniyorsunuz? Hatırladığınız bir hafta sonunu anlatın."
+    },
+    "seconds": 90,
+    "model": {
+      "el": "Μια συνηθισμένη μέρα ξυπνάω στις επτά και πηγαίνω στη δουλειά με το λεωφορείο. Στον ελεύθερο χρόνο μου, μου αρέσει να περπατάω και να διαβάζω. Μαθαίνω ελληνικά, επειδή θέλω να ζήσω στην Ελλάδα και να μιλάω με τους γείτονές μου. Θυμάμαι ένα Σαββατοκύριακο που πήγα με φίλους στο Πήλιο. Ο καιρός ήταν πολύ καλός, ενώ στην πόλη έβρεχε, και φάγαμε σε μια ταβέρνα με θέα στη θάλασσα.",
+      "en": "On an ordinary day I wake up at seven and go to work by bus. In my free time I like walking and reading. I am learning Greek because I want to live in Greece and talk to my neighbours. I remember a weekend when I went to Pelion with friends. The weather was very good, while in the city it was raining, and we ate in a taverna with a view of the sea.",
+      "tr": "Sıradan bir günde yedide kalkar ve otobüsle işe giderim. Boş zamanımda yürümeyi ve okumayı severim. Yunanca öğreniyorum, çünkü Yunanistan'da yaşamak ve komşularımla konuşmak istiyorum. Arkadaşlarımla Pilion'a gittiğim bir hafta sonunu hatırlıyorum. Hava çok güzeldi, şehirde ise yağmur yağıyordu, ve denize bakan bir tavernada yedik."
+    },
+    "useful": [
+      "Μια συνηθισμένη μέρα …",
+      "Μου αρέσει να …",
+      "Μαθαίνω ελληνικά, επειδή …",
+      "Θυμάμαι ότι …"
+    ],
+    "explain": {
+      "en": "Answer all four questions in full sentences, and add one reason or detail to each («επειδή …», «ενώ …»).",
+      "tr": "Dört soruyu da tam cümlelerle cevaplayın ve her birine bir neden ya da ayrıntı ekleyin («επειδή …», «ενώ …»)."
+    }
+  },
+  {
+    "id": "b1f1-speak-photo",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "b1keg.speaking.monologue",
+    "level": "B1",
+    "topics": [
+      "feelings",
+      "travel"
+    ],
+    "rubric": {
+      "el": "Κοιτάξτε τη φωτογραφία και μιλήστε για αυτήν.",
+      "en": "Look at the photo and speak about it.",
+      "tr": "Fotoğrafa bakın ve onun hakkında konuşun."
+    },
+    "ask": {
+      "en": "A sunny morning outside a block of flats. A woman walks up with a bag of apples and a striped towel, a man puts a bag in the boot of a car, and a young man in a green hoodie waves. Describe what you see, say how you think the people feel and why, and say whether you would like to be there.",
+      "tr": "Bir apartmanın önünde güneşli bir sabah. Bir kadın elinde elma torbası ve çizgili bir havluyla geliyor, bir erkek bir torbayı arabanın bagajına koyuyor, yeşil kapüşonlu genç bir adam el sallıyor. Ne gördüğünüzü anlatın, insanların nasıl hissettiğini ve nedenini söyleyin, orada olmak isteyip istemeyeceğinizi söyleyin."
+    },
+    "stimulus": {
+      "pictures": [
+        "b1f1-scene-ch08-ekdromi.webp"
+      ]
+    },
+    "prompt": {
+      "el": "Τι βλέπετε στη φωτογραφία; Πώς νομίζετε ότι νιώθουν οι άνθρωποι και γιατί; Θα θέλατε να είστε εκεί; Δώστε λόγους.",
+      "en": "What do you see in the photo? How do you think the people feel, and why? Would you like to be there? Give reasons.",
+      "tr": "Fotoğrafta ne görüyorsunuz? İnsanların nasıl hissettiğini düşünüyorsunuz ve neden? Orada olmak ister miydiniz? Gerekçeler verin."
+    },
+    "seconds": 120,
+    "model": {
+      "el": "Στη φωτογραφία βλέπω τρεις ανθρώπους μπροστά σε μια πολυκατοικία. Είναι πρωί και έχει λιακάδα. Ένας άντρας βάζει μια σακούλα στο πορτμπαγκάζ ενός αυτοκινήτου, μια γυναίκα φέρνει μήλα και μια πετσέτα και ένας νεαρός χαιρετάει. Νομίζω ότι είναι χαρούμενοι, επειδή πηγαίνουν μαζί εκδρομή και ο καιρός είναι ωραίος. Ίσως είναι φίλοι ή συγγενείς, γιατί χαμογελούν και βοηθούν ο ένας τον άλλον. Επειδή η γυναίκα έχει πετσέτα, νομίζω ότι πηγαίνουν στη θάλασσα. Εγώ θα ήθελα να είμαι εκεί, επειδή μου αρέσουν οι εκδρομές με παρέα και το κολύμπι.",
+      "en": "In the photo I see three people in front of a block of flats. It is morning and sunny. A man puts a bag in the boot of a car, a woman brings apples and a towel, and a young man waves. I think they are happy, because they are going on a trip together and the weather is nice. Maybe they are friends or relatives, because they smile and help each other. As the woman has a towel, I think they are going to the sea. I would like to be there, because I like trips with friends and swimming.",
+      "tr": "Fotoğrafta bir apartmanın önünde üç kişi görüyorum. Sabah ve güneşli. Bir erkek bir torbayı arabanın bagajına koyuyor, bir kadın elma ve bir havlu getiriyor, genç bir adam el sallıyor. Bence mutlular, çünkü birlikte geziye gidiyorlar ve hava güzel. Belki arkadaş ya da akraba, çünkü gülümsüyorlar ve birbirlerine yardım ediyorlar. Kadının elinde havlu olduğu için denize gittiklerini düşünüyorum. Orada olmak isterdim, çünkü arkadaşlarla gezileri ve yüzmeyi severim."
+    },
+    "useful": [
+      "Στη φωτογραφία βλέπω …",
+      "Νομίζω ότι είναι …, επειδή …",
+      "Ίσως … γιατί …",
+      "Θα ήθελα να … επειδή …"
+    ],
+    "explain": {
+      "en": "Describe the picture, say a feeling with its reason («Νομίζω ότι είναι χαρούμενοι, επειδή …»), then give your own opinion with a reason («Θα ήθελα να είμαι εκεί, επειδή …»).",
+      "tr": "Resmi anlatın, bir duyguyu nedeniyle söyleyin («Νομίζω ότι είναι χαρούμενοι, επειδή …»), sonra kendi fikrinizi nedeniyle verin («Θα ήθελα να είμαι εκεί, επειδή …»)."
+    },
+    "source": {
+      "doc": "scenes",
+      "pictures": "scene of the open book (chapter 8, the trip), made by an image model via Codex and reviewed 2026-11-22 (docs/brand/CHARACTERS.md); copied from the open book"
+    }
+  },
+  {
+    "id": "b1f1-speak-roleplay",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "b1keg.speaking.roleplay",
+    "level": "B1",
+    "topics": [
+      "work",
+      "opinion"
+    ],
+    "rubric": {
+      "el": "Παιχνίδι ρόλων. Συζητήστε με τον συνάδελφό σας.",
+      "en": "Role-play. Discuss with your colleague.",
+      "tr": "Canlandırma. İş arkadaşınızla tartışın."
+    },
+    "ask": {
+      "en": "You and a colleague both want the same two weeks in August off, but someone must stay at the office. The colleague says he should go, because he has children. You disagree. Give your reasons and suggest a solution. Imagine his answers and respond to them.",
+      "tr": "Siz ve bir iş arkadaşınız ağustosta aynı iki haftada izin almak istiyorsunuz, ama ofiste biri kalmalı. İş arkadaşınız çocukları olduğu için onun gitmesi gerektiğini söylüyor. Siz katılmıyorsunuz. Gerekçelerinizi söyleyin ve bir çözüm önerin. Onun cevaplarını hayal edin ve onlara yanıt verin."
+    },
+    "prompt": {
+      "el": "Παιχνίδι ρόλων. Εσείς και ένας συνάδελφος θέλετε άδεια τις ίδιες δύο εβδομάδες τον Αύγουστο, αλλά κάποιος πρέπει να μείνει στο γραφείο. Ο συνάδελφος λέει ότι πρέπει να φύγει εκείνος, επειδή έχει παιδιά. Εσείς δεν συμφωνείτε. Πείτε τους λόγους σας και προτείνετε μια λύση. Φανταστείτε τις απαντήσεις του και απαντήστε σε αυτές.",
+      "en": "Role-play. You and a colleague want leave in the same two weeks in August, but someone must stay at the office. The colleague says he must go, because he has children. You do not agree. Give your reasons and propose a solution. Imagine his answers and respond to them.",
+      "tr": "Canlandırma. Siz ve bir iş arkadaşınız ağustosta aynı iki haftada izin istiyorsunuz, ama ofiste biri kalmalı. İş arkadaşınız çocukları olduğu için onun gitmesi gerektiğini söylüyor. Siz katılmıyorsunuz. Gerekçelerinizi söyleyin ve bir çözüm önerin. Onun cevaplarını hayal edin ve onlara yanıt verin."
+    },
+    "seconds": 120,
+    "model": {
+      "el": "Καταλαβαίνω ότι τα παιδιά σου έχουν διακοπές τον Αύγουστο, Γιώργο, αλλά δεν νομίζω ότι είναι δίκαιο να φύγεις μόνο εσύ. Έχω κλείσει ήδη εισιτήρια και ξενοδοχείο και, αν τα ακυρώσω, θα χάσω πολλά χρήματα. Επίσης, πέρυσι έμεινα εγώ στο γραφείο τον Αύγουστο. Μπορούμε όμως να βρούμε μια λύση: εσύ μπορείς να φύγεις τις πρώτες δύο εβδομάδες, ενώ εγώ θα φύγω τις επόμενες δύο. Αν συμφωνείς, θα μιλήσω και με τον διευθυντή.",
+      "en": "I understand that your children are on holiday in August, Giorgos, but I do not think it is fair that only you go. I have already booked tickets and a hotel and, if I cancel them, I will lose a lot of money. Also, last year I was the one who stayed at the office in August. But we can find a solution: you can leave in the first two weeks, while I will leave in the next two. If you agree, I will also talk to the manager.",
+      "tr": "Çocuklarının ağustosta tatilde olduğunu anlıyorum Giorgos, ama sadece senin gitmenin adil olduğunu düşünmüyorum. Ben zaten bilet ve otel ayırttım ve iptal edersem çok para kaybederim. Ayrıca geçen yıl ağustosta ofiste ben kaldım. Ama bir çözüm bulabiliriz: sen ilk iki hafta gidebilirsin, ben de sonraki iki hafta giderim. Kabul edersen müdürle de konuşurum."
+    },
+    "useful": [
+      "Καταλαβαίνω ότι …, αλλά …",
+      "Δεν νομίζω ότι είναι δίκαιο, επειδή …",
+      "Μπορούμε να βρούμε μια λύση: …",
+      "Αν συμφωνείς, θα …"
+    ],
+    "explain": {
+      "en": "Agree in part, then disagree with a reason («Καταλαβαίνω ότι …, αλλά …»), give a second reason, propose a solution with «αν» + «θα», and answer the colleague's objections.",
+      "tr": "Kısmen katılın, sonra nedenle karşı çıkın («Καταλαβαίνω ότι …, αλλά …»), ikinci bir neden verin, «αν» + «θα» ile bir çözüm önerin ve iş arkadaşının itirazlarına cevap verin."
+    }
+  }
+]

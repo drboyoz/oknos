@@ -119,7 +119,37 @@
   "όποια": "όποιος",
   "όσους": "όσος",
   "ακόμα": "ακόμη",
-  "εντατικό": "εντατικός"
+  "εντατικό": "εντατικός",
+  "ονομάζεται": "ονομάζω",
+  "ονόμαζαν": "ονομάζω",
+  "περισσότεροι": "περισσότερος",
+  "δική": "δικός",
+  "Εμφύλιο": "εμφύλιος",
+  "Αγίους": "άγιος",
+  "Κυβερνητικό": "κυβερνητικός",
+  "Μακεδονική": "μακεδονικός",
+  "ανατολικά": "ανατολικός",
+  "βυζαντινών": "βυζαντινός",
+  "δείχνουν": "δείχνω",
+  "εμφανίστηκε": "εμφανίζομαι",
+  "ιδρύθηκε": "ιδρύω",
+  "κατακτητές": "κατακτητής",
+  "λέγονται": "λέγομαι",
+  "σχημάτιζε": "σχηματίζω",
+  "Ηνωμένες": "ηνωμένος",
+  "αφήνετε": "αφήνω",
+  "αφήνουμε": "αφήνω",
+  "Νοικιάζεται": "νοικιάζω",
+  "Δημοτική": "δημοτικός",
+  "φυτά": "φυτό",
+  "Πλάτανος": "πλάτανος",
+  "τεχνικός": "τεχνικός",
+  "άκουσαν": "ακούω",
+  "άλλαξε": "αλλάζω",
+  "πέτρινες": "πέτρινος",
+  "σταματήσαμε": "σταματάω",
+  "υπήρχε": "υπάρχω",
+  "φάνηκαν": "φαίνομαι"
  },
  "words": [
   {
@@ -625,6 +655,162 @@
    "pos": "noun",
    "en": "bike lane",
    "tr": "bisiklet yolu"
+  },
+  {
+   "el": "κούρος",
+   "pos": "noun",
+   "en": "kouros (statue of a standing young man)",
+   "tr": "kouros (ayakta duran genç adam heykeli)"
+  },
+  {
+   "el": "ονομάζω",
+   "pos": "verb",
+   "en": "to name, to call",
+   "tr": "adlandırmak, demek"
+  },
+  {
+   "el": "ίδρυση",
+   "pos": "noun",
+   "en": "founding",
+   "tr": "kuruluş"
+  },
+  {
+   "el": "ιδρύω",
+   "pos": "verb",
+   "en": "to found",
+   "tr": "kurmak"
+  },
+  {
+   "el": "εμφύλιος",
+   "pos": "adj",
+   "en": "civil (war)",
+   "tr": "iç (savaş)"
+  },
+  {
+   "el": "άγιος",
+   "pos": "noun",
+   "en": "saint",
+   "tr": "aziz"
+  },
+  {
+   "el": "κυβερνητικός",
+   "pos": "adj",
+   "en": "of the government",
+   "tr": "hükümete ait"
+  },
+  {
+   "el": "μακεδονικός",
+   "pos": "adj",
+   "en": "Macedonian",
+   "tr": "Makedon"
+  },
+  {
+   "el": "ανατολικός",
+   "pos": "adj",
+   "en": "eastern",
+   "tr": "doğu"
+  },
+  {
+   "el": "δείχνω",
+   "pos": "verb",
+   "en": "to show, to point",
+   "tr": "göstermek"
+  },
+  {
+   "el": "εμφανίζομαι",
+   "pos": "verb",
+   "en": "to appear",
+   "tr": "ortaya çıkmak"
+  },
+  {
+   "el": "κατακτητής",
+   "pos": "noun",
+   "en": "conqueror, occupier",
+   "tr": "fatih, işgalci"
+  },
+  {
+   "el": "λέγομαι",
+   "pos": "verb",
+   "en": "to be called",
+   "tr": "denmek, adlandırılmak"
+  },
+  {
+   "el": "μεταρρύθμιση",
+   "pos": "noun",
+   "en": "reform",
+   "tr": "reform"
+  },
+  {
+   "el": "σχηματίζω",
+   "pos": "verb",
+   "en": "to form",
+   "tr": "oluşturmak, kurmak"
+  },
+  {
+   "el": "ηνωμένος",
+   "pos": "adj",
+   "en": "united",
+   "tr": "birleşmiş"
+  },
+  {
+   "el": "δωρεάν",
+   "pos": "adv",
+   "en": "free of charge",
+   "tr": "bedava"
+  },
+  {
+   "el": "αφήνω",
+   "pos": "verb",
+   "en": "to leave, to let",
+   "tr": "bırakmak"
+  },
+  {
+   "el": "τεχνικός",
+   "pos": "noun",
+   "en": "technician",
+   "tr": "teknisyen"
+  },
+  {
+   "el": "πλάτανος",
+   "pos": "noun",
+   "en": "plane tree",
+   "tr": "çınar"
+  },
+  {
+   "el": "δημοτικός",
+   "pos": "adj",
+   "en": "of the municipality; demotic",
+   "tr": "belediyeye ait; halk dili"
+  },
+  {
+   "el": "φυτό",
+   "pos": "noun",
+   "en": "plant",
+   "tr": "bitki"
+  },
+  {
+   "el": "νοικιάζω",
+   "pos": "verb",
+   "en": "to rent (out)",
+   "tr": "kiralamak"
+  },
+  {
+   "el": "ψάχνω",
+   "pos": "verb",
+   "en": "to look for",
+   "tr": "aramak"
+  },
+  {
+   "el": "σταματάω",
+   "pos": "verb",
+   "en": "stop",
+   "tr": "durmak, durdurmak"
+  },
+  {
+   "el": "φαίνομαι",
+   "pos": "verb",
+   "en": "seem, look; be seen",
+   "tr": "görünmek, gibi gelmek"
   }
  ],
  "names": {
@@ -650,6 +836,22 @@
   "Τόμας": "person",
   "Ζαγορά": "place",
   "Απόλλων": "person",
-  "Απόλλωνα": "Απόλλων"
+  "Απόλλωνα": "Απόλλων",
+  "Ανδρούτσος": "person",
+  "Οδυσσέας": "person",
+  "Δημόκριτος": "person",
+  "Καλλικράτης": "person",
+  "Κεμάλ": "person",
+  "Μουσταφά": "person",
+  "Μυστράς": "place",
+  "Νίκαιας": "place",
+  "Σεβρών": "place",
+  "Εγνατία": "place",
+  "Βυζαντίου": "place",
+  "Άρη": "person",
+  "Στέλλα": "person",
+  "Παπάς": "person",
+  "Παπά": "person",
+  "Χριστό": "person"
  }
 }
