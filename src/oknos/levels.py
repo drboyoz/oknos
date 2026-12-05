@@ -21,7 +21,7 @@ from __future__ import annotations
 import math
 import sqlite3
 
-from oknos import exams, mock
+from oknos import db, exams, mock
 from oknos.packs import Catalog
 
 
@@ -112,5 +112,34 @@ def view(conn: sqlite3.Connection, catalog: Catalog, prog=None, defs: list[dict]
             "parts": parts, "taken_parts": len(scored), "passed": passed,
             "weak": [p["unit"] for p in parts if p["state"] in ("close_below", "below", "close_above")],
             "first_taken": started, "early": bool(runs) and not is_reached,
+            # passed before its last lesson: the road may offer to count the level's lessons done
+            "offer_done": passed is True and not is_reached and prog is not None,
         })
     return out
+
+
+def count_done(conn: sqlite3.Connection, catalog, prog, level_id: str) -> list[str]:
+    """Count the lessons a passed level test covers as done (stage_checks, as a passed "test me"
+    check does): only on the learner's tap, only when the test is passed. Their items stay: new
+    words come into sessions as before, and the book moves on to the next level."""
+    bp = exams.find(level_id)
+    if bp is None or bp.kind != "level" or prog is None:
+        raise ValueError("not a level test")
+    lv = next((x for x in view(conn, catalog, prog) if x["id"] == level_id), None)
+    if not lv or lv["passed"] is not True:
+        raise ValueError("the level test is not passed")
+    ids = [s["id"] for s in prog.stages]
+    if bp.after_stage not in ids:
+        raise ValueError("the level's last stage is not in this curriculum")
+    upto = ids.index(bp.after_stage)
+    cur = prog.curriculum.id
+    done = {r[0] for r in conn.execute("SELECT stage FROM stage_checks WHERE curriculum=? AND passed=1", (cur,))}
+    score = sum(p["points"] for p in lv["parts"]) / sum(p["out_of"] for p in lv["parts"])
+    added = []
+    with conn:
+        for sid in ids[:upto + 1]:
+            if sid not in done:
+                conn.execute("INSERT INTO stage_checks(curriculum, stage, session_id, started_at, finished_at, score, passed) "
+                             "VALUES (?, ?, NULL, ?, ?, ?, 1)", (cur, sid, db.now(), db.now(), round(score, 3)))
+                added.append(sid)
+    return added

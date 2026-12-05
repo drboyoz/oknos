@@ -1162,5 +1162,7 @@
   "mock_answers": "See the answers",
   "mock_right": "right",
   "mock_wrong": "wrong",
-  "mock_unanswered": "not answered"
+  "mock_unanswered": "not answered",
+  "lv_offer_done": "You passed the {level} test before its last lesson. Count {span} as done? The book then moves on to the next level; their words still come in your sessions.",
+  "lv_count_done": "Count them as done"
 }

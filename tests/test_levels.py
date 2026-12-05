@@ -281,3 +281,29 @@ def test_a_closed_part_shows_its_answers_and_why_but_not_before(learner, client)
     assert [all(q["right"] for q in r["questions"]) for r in review].count(False) == 1
     assert {q["answer"] for r in review for q in r["questions"]} <= {"ΣΩΣΤΟ", "ΛΑΘΟΣ"}
     assert review[0]["explain"]["en"] == "The notice says Monday."
+
+
+def test_a_level_passed_early_counts_its_lessons_done_only_when_asked(learner, catalog, monkeypatch):
+    from oknos import curriculum
+
+    conn = db.open_db()
+    packs.sync_items(conn, catalog)
+    prog = curriculum.progress(conn, catalog)
+    with pytest.raises(ValueError):  # not passed: nothing is counted
+        levels.count_done(conn, catalog, prog, "level-a1")
+    a1 = exams.find("level-a1")
+    ids = [s["id"] for s in prog.stages]
+    monkeypatch.setattr(a1, "after_stage", ids[3])  # the open course has no lesson-12: its fourth stage
+    passed = [{"id": "level-a1", "passed": True,
+               "parts": [{"points": 15.0, "out_of": 20}, {"points": 16.0, "out_of": 20}]}]
+    monkeypatch.setattr(levels, "view", lambda *a, **k: passed)
+    added = levels.count_done(conn, catalog, prog, "level-a1")
+    assert added == ids[:4]
+    assert curriculum.progress(conn, catalog).current >= 4
+    assert levels.count_done(conn, catalog, prog, "level-a1") == []  # counted once
+
+
+def test_home_carries_the_exam_step(learner, client):
+    home = client.get("/api/home").json()
+    assert home["exam_step"]["rule"] in range(1, 10)
+    assert all("level" in b for b in home["readiness"].values())

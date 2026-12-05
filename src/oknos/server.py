@@ -312,10 +312,16 @@ def create_app() -> FastAPI:
                 words = None
             try:
                 mock.expire(conn, app.state.catalog)
-                ready_brief = {k: _brief(v) for k, v in readiness.all_readiness(conn, app.state.catalog).items()}
+                ready_full = readiness.all_readiness(conn, app.state.catalog)
+                ready_brief = {k: _brief(v) for k, v in ready_full.items()}
             except Exception:  # the home screen must open even if readiness breaks
                 log.exception("readiness")
-                ready_brief = None
+                ready_full, ready_brief = None, None
+            try:  # the Exam screen's next step, for the home's exam tile
+                exam_step = _exam_step(conn, profile, lang, ready_full)[0] if ready_full is not None else None
+            except Exception:
+                log.exception("next step")
+                exam_step = None
             try:
                 strip = progress.strip(conn, app.state.catalog, lang)
             except Exception:  # the home screen must open even if this breaks
@@ -332,6 +338,7 @@ def create_app() -> FastAPI:
         return {
             "coach": coach,
             "readiness": ready_brief,
+            "exam_step": exam_step,
             "curriculum": cur_brief,
             "words": words,
             "next_action": next_action,
@@ -350,7 +357,7 @@ def create_app() -> FastAPI:
         }
 
     def _brief(r: dict) -> dict:
-        return {"exam": r["exam"], "short": r["short"], "verdict": r["verdict"]["state"],
+        return {"exam": r["exam"], "short": r["short"], "level": r["level"], "verdict": r["verdict"]["state"],
                 "units": [{k: u[k] for k in ("unit", "points", "pass_line", "state", "estimate", "low", "high",
                                              "evidence", "evidence_needed")} for u in r["units"]]}
 
@@ -842,6 +849,34 @@ def create_app() -> FastAPI:
 
     # ---------- exam mode ----------
 
+    def _exam_step(conn, profile, lang, ready, prog=None, mocks=None, candidates=None):
+        """The next step and the road of level tests, from what the caller already has."""
+        prog = prog if prog is not None else curriculum.progress(conn, app.state.catalog)
+        mocks = mocks or {"defined": mock.definitions(app.state.catalog), "runs": mock.runs(conn, app.state.catalog)}
+        if candidates is None:
+            candidates = plan.inputs(conn, profile, ready)["candidates"]
+        road = levels.view(conn, app.state.catalog, prog, mocks["defined"])
+        step = nextstep.decide(conn, app.state.catalog, profile, prog=prog, ready=ready, levels=road,
+                               defs=mocks["defined"], runs=mocks["runs"], candidates=candidates,
+                               next_action=curriculum.next_action(prog, "", 0), ui_lang=lang)
+        return step, road
+
+    @app.post("/api/levels/{level_id}/count-done")
+    def level_count_done(level_id: str):
+        """A level test passed early: count its lessons done, on the learner's tap only."""
+        if paths.DEMO:
+            raise HTTPException(403, "not in the demo")
+        conn = db.open_db()
+        try:
+            prog = curriculum.progress(conn, app.state.catalog)
+            try:
+                added = levels.count_done(conn, app.state.catalog, prog, level_id)
+            except ValueError as e:
+                raise HTTPException(409, str(e))
+            return {"level": level_id, "counted": added}
+        finally:
+            conn.close()
+
     @app.get("/api/exam")
     def exam_view():
         """Everything the exam screen shows: readiness against both pass rules, coverage, the
@@ -858,14 +893,11 @@ def create_app() -> FastAPI:
             pinputs = plan.inputs(conn, profile, ready)
             mocks = {"defined": mock.definitions(app.state.catalog), "runs": mock.runs(conn, app.state.catalog)}
             prog = curriculum.progress(conn, app.state.catalog)
-            road = levels.view(conn, app.state.catalog, prog, mocks["defined"])
             try:  # the one next step (docs/design/EXAM-AND-LEVEL-TESTS.md §7.2); the screen opens without it
-                step = nextstep.decide(conn, app.state.catalog, profile, prog=prog, ready=ready, levels=road,
-                                       defs=mocks["defined"], runs=mocks["runs"], candidates=pinputs["candidates"],
-                                       next_action=curriculum.next_action(prog, "", 0), ui_lang=lang)
+                step, road = _exam_step(conn, profile, lang, ready, prog=prog, mocks=mocks, candidates=pinputs["candidates"])
             except Exception:
                 log.exception("next step")
-                step = None
+                step, road = None, levels.view(conn, app.state.catalog, prog, mocks["defined"])
             here = nextstep.position(prog)
         finally:
             conn.close()

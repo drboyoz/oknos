@@ -1162,5 +1162,7 @@
   "mock_answers": "Cevapları gör",
   "mock_right": "doğru",
   "mock_wrong": "yanlış",
-  "mock_unanswered": "cevaplanmadı"
+  "mock_unanswered": "cevaplanmadı",
+  "lv_offer_done": "{level} testini son dersinden önce geçtin. {span} bitti sayılsın mı? Kitap bir sonraki seviyeye geçer; onların kelimeleri oturumlarında gelmeye devam eder.",
+  "lv_count_done": "Bitti say"
 }

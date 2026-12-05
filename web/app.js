@@ -2778,10 +2778,14 @@ function examTile(home) {
     h("span", {}, unitName(u.unit)), readinessBar(u),
     h("span", { class: "num" }, u.state === "no_evidence" ? "—" : `${num(u.estimate)}/${num(u.points)}`)));
   const [verdict, ...why] = verdictParts({ state: r.verdict, ...Object.fromEntries(["below", "unclear", "no_evidence"].map(st => [st, r.units.filter(u => u.state === st).map(u => u.unit)])) }, r.short);
+  // the Exam screen's next step, in a line (docs/design/EXAM-AND-LEVEL-TESTS.md §7.2)
+  const step = home.exam_step;
+  const stepLine = step ? h("p", { class: "small exam-step" }, h("span", { class: "muted" }, `${t("ns_eyebrow")}: `),
+    stepWords(step, { exams: ids.map(id => ({ id, short: brief[id].short, level: brief[id].level })) }).title) : null;
   return h("section", { class: "home-block exam-block" },
     h("div", { class: "label-row" }, h("p", { class: "eyebrow" }, t("exam_today")), sw),
     h("p", { class: "verdict" }, h("strong", {}, verdict), why.length ? why.join(" ") : null),
-    h("div", { class: "units" }, rows),
+    h("div", { class: "units" }, rows), stepLine,
     navLink("exam", [t("home_exam_link"), icon("arrow")], null, "more"));
 }
 
@@ -2995,7 +2999,15 @@ function roadSection(data) {
     if (taken) body.push(h("ul", { class: "lv-parts small" }, lv.parts.map(partLine)));
     else body.push(h("p", { class: "small" }, t(lv.reached ? "lv_ready" : "lv_about", { level: lv.short, minutes: lv.minutes })));
     if (lv.level === "B1" && target !== "b1-keg") body.push(h("p", { class: "muted small" }, t("lv_b1_only")));
-    if (lv.early && taken) body.push(h("p", { class: "muted small" }, t("lv_early")));
+    if (lv.early && taken && !lv.offer_done) body.push(h("p", { class: "muted small" }, t("lv_early")));
+    if (lv.offer_done && !state.demo) {
+      body.push(h("p", { class: "small" }, t("lv_offer_done", { level: lv.short, span: t(LV_SPAN[lv.id] || "lv_span_a1") })),
+        h("button", { class: "secondary small-btn", type: "button", onclick: async (ev) => {
+          ev.currentTarget.disabled = true;
+          try { await api(`/api/levels/${encodeURIComponent(lv.id)}/count-done`, {}); } catch { return showError(); }
+          rerender();
+        } }, t("lv_count_done")));
+    }
     let btn = null;
     if (lv.running_run) btn = h("button", { class: "secondary small-btn", type: "button", onclick: () => go("mock", lv.running_run) }, t("lv_continue"));
     else if (lv.next_form) {
