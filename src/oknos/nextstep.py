@@ -178,6 +178,8 @@ def decide(conn: sqlite3.Connection, catalog: Catalog, profile: dict, *, prog, r
             if lv["next_form"]:
                 return _step(4, "level_test", exam, {"type": "mock_start", "mock_id": lv["next_form"]},
                              {"kind": "level", "id": lv["id"]}, level=lv["short"], minutes=lv["minutes"], started=False)
+            return _step(4, "level_form_ask", exam, {"type": "coach", "action": "level-test"},
+                         {"kind": "level", "id": lv["id"]}, level=lv["short"])
 
     # 5. a level-test part below or close to its line
     for lv in relevant:
@@ -189,6 +191,9 @@ def decide(conn: sqlite3.Connection, catalog: Catalog, profile: dict, *, prog, r
                 return _step(5, "level_retake", exam, {"type": "mock_start", "mock_id": lv["next_form"], "unit": p["unit"]},
                              {"kind": "level", "id": lv["id"]}, level=lv["short"], unit=p["unit"],
                              points=p["points"], out_of=p["out_of"], line=p["line"])
+            if days >= RETAKE_DAYS and not lv["running_run"]:  # every form taken: the agent writes another
+                return _step(5, "level_form_ask", exam, {"type": "coach", "action": "level-test"},
+                             {"kind": "level", "id": lv["id"]}, level=lv["short"], unit=p["unit"])
             what = p["skill"] if p["skill"] in ("reading", "listening", "writing", "speaking") else "tasks"
             return _step(5, "level_practise", exam, {"type": "choose", "what": what, "minutes": PRACTICE_MINUTES},
                          {"kind": "level", "id": lv["id"]}, level=lv["short"], unit=p["unit"],

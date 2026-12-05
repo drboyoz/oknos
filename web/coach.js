@@ -4,7 +4,7 @@
 
 const POLL_MS = 4000;
 const GROUPS = ["feedback", "practice", "exam", "listen", "talk"];
-const ICON_OF = { checkin: "chat", mark: "pen", prep: "calendar", capture: "upload", plan: "target", mock: "clipboard",
+const ICON_OF = { checkin: "chat", mark: "pen", prep: "calendar", capture: "upload", plan: "target", mock: "clipboard", "level-test": "clipboard",
                   dates: "calendar", podcast: "headphones", "podcast-render": "headphones", speech: "mic", talk: "chat",
                   "tutor-save": "cards" };
 const COST_ICON = { plan: "key", online: "search", credits: "voice", download: "down", computer: "clock" };
@@ -57,7 +57,7 @@ function resultButtons(O, job) {
     out.push(O.h("button", { class: "secondary small-btn", type: "button", onclick: () => O.go(l.screen, l.arg || null) }, label, " →"));
   }
   if (!out.length && job.state === "ok") {
-    const shows = { checkin: "home", mark: "writing", prep: "home", capture: "practise", plan: "exam", mock: "exam",
+    const shows = { checkin: "home", mark: "writing", prep: "home", capture: "practise", plan: "exam", mock: "exam", "level-test": "exam",
                     dates: "home", podcast: "podcast", "podcast-render": "podcast", speech: "writing", "tutor-save": "practise" }[job.action];
     if (shows) out.push(O.h("button", { class: "secondary small-btn", type: "button", onclick: () => O.go(shows) }, O.t("co_open_result"), " →"));
   }

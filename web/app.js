@@ -2935,6 +2935,7 @@ function stepWords(s, data) {
     case "evidence": return p.marked_by === "coach"
       ? { title: t("ns_piece", { unit }), why: t("ns_piece_why", { unit, need: p.need }), go: t("ns_practise_go", { unit }) }
       : { title: t("ns_evidence", { unit, n: Math.min(p.need, p.available), level: exam?.level || "" }), why: t("ns_evidence_why", { unit, have: p.have, need: p.need }), go: t("ns_practise_go", { unit }) };
+    case "level_form_ask": return { title: t("ns_form_ask", { level: p.level }), why: t(p.unit ? "ns_form_ask_retake" : "ns_form_ask_why", { level: p.level, unit }), go: t("ns_form_ask_go") };
     case "evidence_ask": return { title: t("ns_evidence_ask", { unit }), why: t("ns_evidence_ask_why", { unit, level: exam?.level || "" }), go: t("ns_evidence_ask_go") };
     case "gap": return { title: t("ns_gap", { unit }), why: t("ns_gap_why", { unit, est: n(p.estimate), line: n(p.line), points: n(p.points) }), go: t("ns_practise_go", { unit }) };
     default: return { title: s.action.type === "read" ? t("ns_read", { name: tr(p.title) }) : t("ns_daily"), why: t("ns_keep_why"), go: s.action.type === "read" ? t("ns_read_go") : t("ns_daily_go") };
@@ -3013,6 +3014,8 @@ function roadSection(data) {
     else if (lv.next_form) {
       const label = taken ? t("lv_another_form") : lv.reached ? t("lv_take", { level: lv.short }) : t("lv_try_early");
       btn = h("button", { class: "secondary small-btn", type: "button", onclick: () => runStep({ type: "mock_start", mock_id: lv.next_form }) }, label);
+    } else if (lv.forms.length && !state.demo) {  // every form taken: the agent writes another (the level-test skill)
+      btn = h("button", { class: "secondary small-btn", type: "button", onclick: () => runStep({ type: "coach", action: "level-test" }) }, t("lv_ask_form"));
     }
     return h("div", { class: "lv-col", "data-level": lv.level },
       h("h3", {}, lv.short, " ", badge), ...body, btn);

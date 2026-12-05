@@ -307,3 +307,11 @@ def test_home_carries_the_exam_step(learner, client):
     home = client.get("/api/home").json()
     assert home["exam_step"]["rule"] in range(1, 10)
     assert all("level" in b for b in home["readiness"].values())
+
+
+def test_with_every_form_taken_the_next_step_asks_the_coach_for_one(learner, catalog):
+    step = _decide(learner, catalog, prog=_prog(order=13), levels=[_level("level-a1", "A1", reached=True, next_form=None)])
+    assert step["kind"] == "level_form_ask" and step["action"] == {"type": "coach", "action": "level-test"}
+    from oknos import actions
+
+    assert actions.ACTIONS["level-test"].skill == "level-test"

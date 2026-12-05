@@ -227,6 +227,7 @@ The canonical copy of each skill is in `.agents/skills/<name>/SKILL.md`. `.claud
 - `watch`: exam and course dates from the official pages into `coach/watch.json`. See `.agents/skills/watch/SKILL.md`.
 - `rebuild-imported`: "turn lesson 5 into exercises". Rebuilds raw OCR exercises into private items. See `.agents/skills/rebuild-imported/SKILL.md`.
 - `plan`: "make me a plan", "when can I take the exam?". A week-by-week plan to a real session from `watch.json` and the real pace, with an honest verdict; re-planned at every check-in. See `.agents/skills/plan/SKILL.md`.
+- `level-test`: "give me another A1 test". A new form of a level test of the book, checked twice and solved blind, into the learner's generated pack. See `.agents/skills/level-test/SKILL.md`.
 - `mock-exam`: "give me a mock exam". A timed mock in the real format, then marks its writing and speaking. See `.agents/skills/mock-exam/SKILL.md`.
 - `official-papers`: "set up the official papers", "resmî sınavları kur". Downloads the A2 + history past papers after a yes, converts each into items checked against the official key, and makes one mock per paper (`docs/OFFICIAL-PAPERS.md`). See `.agents/skills/official-papers/SKILL.md`.
 - `write-chapter`: "write the chapters for lessons 10–15", "make the outline". The chapters read before each stage's practice: an outline, golden chapters, Sonnet drafts, Opus review. See `.agents/skills/write-chapter/SKILL.md` and `docs/LESSONS.md`.

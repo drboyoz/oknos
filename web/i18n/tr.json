@@ -1164,5 +1164,13 @@
   "mock_wrong": "yanlış",
   "mock_unanswered": "cevaplanmadı",
   "lv_offer_done": "{level} testini son dersinden önce geçtin. {span} bitti sayılsın mı? Kitap bir sonraki seviyeye geçer; onların kelimeleri oturumlarında gelmeye devam eder.",
-  "lv_count_done": "Bitti say"
+  "lv_count_done": "Bitti say",
+  "act_level-test_title": "Yeni bir seviye testi formu yaz",
+  "act_level-test_btn": "Yaz",
+  "act_level-test_desc": "Bulunduğun seviyenin testinden yeni sorularla yeni bir form yazar, iki kez kontrol eder ve cevaplara bakmadan çözer; Sınav ekranındaki yolda görünür.",
+  "lv_ask_form": "Başka bir form iste",
+  "ns_form_ask": "Yeni bir {level} test formu",
+  "ns_form_ask_why": "{level} derslerini bitirdin ve var olan bütün formları çözdün. Koç yeni bir form yazabilir; iki kez kontrol eder ve cevaplara bakmadan çözer.",
+  "ns_form_ask_retake": "{unit} çizginin altında kalalı bir hafta oldu ve bütün {level} formlarını çözdün. Koç tekrar için yeni bir form yazabilir.",
+  "ns_form_ask_go": "Koça sor"
 }

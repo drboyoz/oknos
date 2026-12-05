@@ -1164,5 +1164,13 @@
   "mock_wrong": "wrong",
   "mock_unanswered": "not answered",
   "lv_offer_done": "You passed the {level} test before its last lesson. Count {span} as done? The book then moves on to the next level; their words still come in your sessions.",
-  "lv_count_done": "Count them as done"
+  "lv_count_done": "Count them as done",
+  "act_level-test_title": "Write another level-test form",
+  "act_level-test_btn": "Write",
+  "act_level-test_desc": "Writes a new form of the level test you are at, with new questions, checked twice and solved blind; it appears on the Exam screen's road.",
+  "lv_ask_form": "Ask for another form",
+  "ns_form_ask": "A new {level} test form",
+  "ns_form_ask_why": "You have finished the {level} lessons and taken every form there is. The coach can write a new one, checked twice and solved blind.",
+  "ns_form_ask_retake": "A week has passed since {unit} came out under the line, and you have taken every {level} form. The coach can write a new one for the retake.",
+  "ns_form_ask_go": "Ask the coach"
 }

@@ -60,6 +60,9 @@ ACTIONS: dict[str, Action] = {a.id: a for a in [
     Action("mock", "exam", "agent", "mock-exam", ("plan",), (10, 25), shows="exam",
            task="If the target exam is undecided, use the plan's exam, else b1-keg, and say which in the summary. "
                 "Write the mock only; the learner takes it later."),
+    Action("level-test", "exam", "agent", "level-test", ("plan", "online"), (10, 25), shows="exam",
+           task="Write one new form for the level the report's next_step or level_tests points to, and stop after "
+                "the blind solve and validate. Write the form only; the learner takes it later."),
     Action("dates", "exam", "agent", "watch", ("plan", "online"), (2, 6), shows="home"),
     Action("podcast", "listen", "agent", "podcast", ("plan",), (8, 15), input="stage", shows="podcast",
            deny=NO_RENDER,
