@@ -1,0 +1,60 @@
+{
+  "id": "a2-form-2",
+  "blueprint": "level-a2",
+  "created": "2026-12-05",
+  "title": {
+    "en": "A2 level test · form 2",
+    "tr": "A2 seviye testi · form 2"
+  },
+  "sections": [
+    {
+      "unit": "history",
+      "items": [
+        "level-tests/a2f2-hist-match",
+        "level-tests/a2f2-hist-mcq1",
+        "level-tests/a2f2-hist-mcq2",
+        "level-tests/a2f2-hist-mcq3",
+        "level-tests/a2f2-hist-mcq4",
+        "level-tests/a2f2-hist-mcq5",
+        "level-tests/a2f2-hist-era"
+      ]
+    },
+    {
+      "unit": "listening",
+      "items": [
+        "level-tests/a2f2-listen-fill-cinema",
+        "level-tests/a2f2-listen-places",
+        "level-tests/a2f2-listen-nameday-q1",
+        "level-tests/a2f2-listen-nameday-q2",
+        "level-tests/a2f2-listen-nameday-q3",
+        "level-tests/a2f2-listen-nameday-q4",
+        "level-tests/a2f2-listen-nameday-q5"
+      ]
+    },
+    {
+      "unit": "reading",
+      "items": [
+        "level-tests/a2f2-read-gap-postcard",
+        "level-tests/a2f2-read-museum",
+        "level-tests/a2f2-read-gymnastirio",
+        "level-tests/a2f2-read-ploio",
+        "level-tests/a2f2-read-supermarket",
+        "level-tests/a2f2-read-polykatoikia"
+      ]
+    },
+    {
+      "unit": "writing",
+      "items": [
+        "level-tests/a2f2-write-email"
+      ]
+    },
+    {
+      "unit": "speaking",
+      "items": [
+        "level-tests/a2f2-speak-personal",
+        "level-tests/a2f2-speak-pictures",
+        "level-tests/a2f2-speak-roleplay"
+      ]
+    }
+  ]
+}

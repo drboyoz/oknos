@@ -1,0 +1,934 @@
+[
+  {
+    "id": "a2f2-hist-match",
+    "type": "match",
+    "skill": "history",
+    "exam_task": "a2ltr.history.match",
+    "level": "A2",
+    "topics": [
+      "history"
+    ],
+    "rubric": {
+      "el": "Αντιστοιχίστε τα μέρη των προτάσεων.",
+      "en": "Match the sentence halves.",
+      "tr": "Cümle yarılarını eşleştirin."
+    },
+    "left": [
+      "Ο Δημόκριτος είπε ότι όλα τα πράγματα είναι",
+      "Ο Καλλικράτης ήταν",
+      "Ο Μυστράς, στην Πελοπόννησο, ήταν",
+      "Στο τέλος του 19ου αιώνα πολλοί Έλληνες έφυγαν",
+      "Το 1922 ο στρατός του Μουσταφά Κεμάλ"
+    ],
+    "right": [
+      "νίκησε τους Έλληνες στη Μικρά Ασία.",
+      "ως μετανάστες στις Ηνωμένες Πολιτείες.",
+      "από πολύ μικρά κομμάτια, τα άτομα.",
+      "αρχιτέκτονας της Ακρόπολης.",
+      "μια πόλη με μεγάλη πνευματική ζωή."
+    ],
+    "answer": [
+      2,
+      3,
+      4,
+      1,
+      0
+    ],
+    "explain": {
+      "en": "Democritus said that all things are made of very small pieces, the atoms (\"τα άτομα\"); Kallikrates was an architect of the Acropolis (\"αρχιτέκτονας\"); Mystras, in the Peloponnese, was a Byzantine city of learning (\"πνευματική ζωή\"); at the end of the 19th century many Greeks left as emigrants to the United States (\"ως μετανάστες\"); in 1922 Mustafa Kemal's army beat the Greeks in Asia Minor (\"νίκησε τους Έλληνες\"). Only an army can beat someone, and only a person can be an architect.",
+      "tr": "Demokritos her şeyin çok küçük parçalardan, atomlardan oluştuğunu söyledi (\"τα άτομα\"); Kallikrates Akropolis'in mimarlarından biriydi (\"αρχιτέκτονας\"); Mora'daki Mistra, kültür hayatı zengin bir Bizans kentiydi (\"πνευματική ζωή\"); 19. yüzyılın sonunda birçok Yunan göçmen olarak Amerika'ya gitti (\"ως μετανάστες\"); 1922'de Mustafa Kemal'in ordusu Küçük Asya'da Yunanlıları yendi (\"νίκησε τους Έλληνες\"). Birini yenebilen yalnızca bir ordudur, mimar olabilen de yalnızca bir kişi."
+    },
+    "source": {
+      "syllabus": "Official syllabus «Στοιχεία ελληνικής ιστορίας και ελληνικού πολιτισμού»",
+      "sections": "Ο αρχαίος ελληνικός κόσμος, Γ (Δημόκριτος, Ικτίνος και Καλλικράτης); Βυζάντιο, Α (Μυστράς); Ο ελληνικός 19ος αιώνας, Δ (μετανάστευση); Ο 20ός αιώνας, Β (Κεμάλ)",
+      "note": "Own wording; facts only."
+    }
+  },
+  {
+    "id": "a2f2-hist-mcq1",
+    "type": "mcq",
+    "skill": "history",
+    "exam_task": "a2ltr.history.mcq",
+    "level": "A2",
+    "topics": [
+      "history",
+      "ancient"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη σωστή απάντηση.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seçin."
+    },
+    "prompt": {
+      "el": "Τι ήταν ο κούρος στην αρχαία Ελλάδα;",
+      "en": "What was a kouros in ancient Greece?",
+      "tr": "Antik Yunan'da kouros neydi?"
+    },
+    "options": [
+      "Ένας νόμος της Αθήνας.",
+      "Ένα θεατρικό έργο.",
+      "Ένα άγαλμα νέου άντρα."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "A kouros was a statue (\"άγαλμα\") of a young man: in the 6th century BC statues usually show a young man (\"κούρος\") and a girl (\"κόρη\"). It was not a law or a play.",
+      "tr": "Kouros genç bir adamın heykeliydi (\"άγαλμα\"): MÖ 6. yüzyılda heykeller çoğunlukla genç bir adamı (\"κούρος\") ve genç bir kızı (\"κόρη\") gösterir. Ne bir yasaydı ne de bir oyun."
+    },
+    "source": {
+      "syllabus": "Official syllabus «Στοιχεία ελληνικής ιστορίας και ελληνικού πολιτισμού»",
+      "sections": "Ο αρχαίος ελληνικός κόσμος, Γ (κούρος, κόρη)",
+      "note": "Own wording; facts only."
+    }
+  },
+  {
+    "id": "a2f2-hist-mcq2",
+    "type": "mcq",
+    "skill": "history",
+    "exam_task": "a2ltr.history.mcq",
+    "level": "A2",
+    "topics": [
+      "history",
+      "byzantium"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη σωστή απάντηση.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seçin."
+    },
+    "prompt": {
+      "el": "Οι άνθρωποι του Βυζαντίου έλεγαν ότι είναι…",
+      "en": "The people of Byzantium said they were…",
+      "tr": "Bizans'ın insanları kendilerinin … olduğunu söylerdi."
+    },
+    "options": [
+      "Ρωμαίοι.",
+      "Πέρσες.",
+      "Σλάβοι."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "The Byzantine Empire was the Roman Empire going on: its emperors were \"Αυτοκράτορες των Ρωμαίων\" and its people called themselves \"Ρωμαίοι\". The name Byzantine came much later, from historians. The Persians and the Slavs were other peoples, enemies or neighbours of the empire.",
+      "tr": "Bizans İmparatorluğu Roma İmparatorluğu'nun devamıydı: imparatorlarının unvanı \"Αυτοκράτορες των Ρωμαίων\", halkı da kendine \"Ρωμαίοι\" derdi. Bizans adını çok sonra tarihçiler verdi. Persler ve Slavlar başka halklardı, imparatorluğun düşmanları ya da komşuları."
+    },
+    "source": {
+      "syllabus": "Official syllabus «Στοιχεία ελληνικής ιστορίας και ελληνικού πολιτισμού»",
+      "sections": "Βυζάντιο, Α (η έννοια της αυτοκρατορίας)",
+      "note": "Own wording; facts only."
+    }
+  },
+  {
+    "id": "a2f2-hist-mcq3",
+    "type": "mcq",
+    "skill": "history",
+    "exam_task": "a2ltr.history.mcq",
+    "level": "A2",
+    "topics": [
+      "history",
+      "19th"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη σωστή απάντηση.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seçin."
+    },
+    "prompt": {
+      "el": "Τι ζητούσαν οι περισσότεροι αγρότες στην Ελλάδα του 19ου αιώνα;",
+      "en": "What did most farmers ask for in Greece in the 19th century?",
+      "tr": "19. yüzyıl Yunanistan'ında çiftçilerin çoğu ne istiyordu?"
+    },
+    "options": [
+      "Έναν νέο βασιλιά.",
+      "Γη να καλλιεργήσουν.",
+      "Περισσότερα σχολεία."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "Most people were farmers and many had no land: the \"αγροτικό ζήτημα\" was the main social problem, and they asked for land to work (\"γη να καλλιεργήσουν\").",
+      "tr": "Halkın çoğu çiftçiydi ve birçoğunun toprağı yoktu: \"αγροτικό ζήτημα\" ana toplumsal sorundu ve işleyecek toprak istiyorlardı (\"γη να καλλιεργήσουν\")."
+    },
+    "source": {
+      "syllabus": "Official syllabus «Στοιχεία ελληνικής ιστορίας και ελληνικού πολιτισμού»",
+      "sections": "Ο ελληνικός 19ος αιώνας, Δ (αγροτικό ζήτημα)",
+      "note": "Own wording; facts only."
+    }
+  },
+  {
+    "id": "a2f2-hist-mcq4",
+    "type": "mcq",
+    "skill": "history",
+    "exam_task": "a2ltr.history.mcq",
+    "level": "A2",
+    "topics": [
+      "history",
+      "20th"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη σωστή απάντηση.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seçin."
+    },
+    "prompt": {
+      "el": "Τι ήταν η Κύπρος μέχρι το 1960;",
+      "en": "What was Cyprus until 1960?",
+      "tr": "Kıbrıs 1960'a kadar neydi?"
+    },
+    "options": [
+      "Μια ελληνική επαρχία.",
+      "Μια βρετανική αποικία.",
+      "Ένα ανεξάρτητο κράτος."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "Cyprus was a British colony until 1960 (\"βρετανική αποικία\"); only then did it become independent.",
+      "tr": "Kıbrıs 1960'a kadar bir İngiliz sömürgesiydi (\"βρετανική αποικία\"); ancak o zaman bağımsız oldu."
+    },
+    "source": {
+      "syllabus": "Official syllabus «Στοιχεία ελληνικής ιστορίας και ελληνικού πολιτισμού»",
+      "sections": "Ο 20ός αιώνας, Γλωσσάρι (Κυπριακό)",
+      "note": "Own wording; facts only."
+    }
+  },
+  {
+    "id": "a2f2-hist-mcq5",
+    "type": "mcq",
+    "skill": "history",
+    "exam_task": "a2ltr.history.mcq",
+    "level": "A2",
+    "topics": [
+      "history",
+      "20th",
+      "language"
+    ],
+    "rubric": {
+      "el": "Διαλέξτε τη σωστή απάντηση.",
+      "en": "Choose the right answer.",
+      "tr": "Doğru cevabı seçin."
+    },
+    "prompt": {
+      "el": "Μετά το 1974, η γλώσσα του κράτους και του σχολείου είναι…",
+      "en": "After 1974, the language of the state and of the school is…",
+      "tr": "1974'ten sonra devletin ve okulun dili…"
+    },
+    "options": [
+      "Η καθαρεύουσα.",
+      "Η δημοτική.",
+      "Τα αρχαία ελληνικά."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "After 1974 \"η δημοτική\", the Greek that people speak every day, became the official language of the state. \"Η καθαρεύουσα\", closer to ancient Greek, had been the language of the state and the schools for decades before; ancient Greek was never the language of the modern state.",
+      "tr": "1974'ten sonra insanların her gün konuştuğu Yunanca, \"η δημοτική\", devletin resmî dili oldu. Eski Yunancaya daha yakın olan \"η καθαρεύουσα\" ondan önce onlarca yıl devletin ve okulların diliydi; Eski Yunanca ise modern devletin dili hiç olmadı."
+    },
+    "source": {
+      "syllabus": "Official syllabus «Στοιχεία ελληνικής ιστορίας και ελληνικού πολιτισμού»",
+      "sections": "Ο ελληνικός 19ος αιώνας (το γλωσσικό ζήτημα: καθαρεύουσα, δημοτική); Ο 20ός αιώνας, Ε (Μεταπολίτευση)",
+      "note": "Own wording; facts only."
+    }
+  },
+  {
+    "id": "a2f2-hist-era",
+    "type": "categorise",
+    "skill": "history",
+    "exam_task": "a2ltr.history.era",
+    "level": "A2",
+    "topics": [
+      "history"
+    ],
+    "rubric": {
+      "el": "Βάλτε κάθε πρόσωπο ή γεγονός στη σωστή εποχή.",
+      "en": "Put each person or event in the right era.",
+      "tr": "Her kişiyi ya da olayı doğru döneme yerleştirin."
+    },
+    "categories": [
+      "Αρχαία Ελλάδα",
+      "Βυζάντιο",
+      "1800–1900",
+      "1900–2000"
+    ],
+    "items": [
+      "Ο Θουκυδίδης",
+      "Ο Οδυσσέας Ανδρούτσος",
+      "Η Αυτοκρατορία της Νίκαιας",
+      "Η Συνθήκη των Σεβρών",
+      "Ο Σοφοκλής"
+    ],
+    "answer": [
+      0,
+      2,
+      1,
+      3,
+      0
+    ],
+    "explain": {
+      "en": "Thucydides wrote history in the 5th century BC and Sophocles wrote tragedies then: ancient Greece. Odysseas Androutsos was a hero of 1821 (he died in 1825): 1800–1900. The Empire of Nicaea was a Byzantine state after 1204: Byzantium. The Treaty of Sèvres is of 1920: 1900–2000.",
+      "tr": "Thoukydides MÖ 5. yüzyılda tarih yazdı, Sofokles de o çağda tragedyalar yazdı: Antik Yunan. Odisseas Androutsos 1821'in kahramanıydı (1825'te öldü): 1800–1900. İznik İmparatorluğu 1204'ten sonra bir Bizans devletiydi: Bizans. Sèvres Antlaşması 1920'dedir: 1900–2000."
+    },
+    "source": {
+      "syllabus": "Official syllabus «Στοιχεία ελληνικής ιστορίας και ελληνικού πολιτισμού»",
+      "sections": "Ο αρχαίος ελληνικός κόσμος, Γ (Θουκυδίδης, Σοφοκλής); Βυζάντιο, 1 (Αυτοκρατορία της Νίκαιας); Ο ελληνικός 19ος αιώνας, Β (Ανδρούτσος); Ο 20ός αιώνας, Β (Συνθήκη των Σεβρών)",
+      "note": "Own wording; facts only."
+    }
+  },
+  {
+    "id": "a2f2-listen-fill-cinema",
+    "type": "gap_bank",
+    "skill": "listening",
+    "exam_task": "a2ltr.listening.fill",
+    "level": "A2",
+    "topics": [
+      "friends",
+      "cinema"
+    ],
+    "rubric": {
+      "el": "Ακούστε το μήνυμα και συμπληρώστε τα κενά με λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+      "en": "Listen to the message and fill the gaps with words from the box. Two words are not needed.",
+      "tr": "Mesajı dinleyin ve boşlukları kutudaki kelimelerle doldurun. İki kelime fazladır."
+    },
+    "stimulus": {
+      "tts": "Γεια σου, Σοφία. Είμαι ο Πέτρος. Την Πέμπτη θα πάμε στο σινεμά με τον Κώστα. Η ταινία αρχίζει στις εννιά. Στις επτά και μισή θα φάμε πίτσα στην πλατεία. Η πίτσα κάνει έξι ευρώ. Θα σε περιμένουμε μπροστά στο περίπτερο, δίπλα στο σινεμά. Πες μου αύριο αν έρχεσαι. Γεια!",
+      "plays": 2
+    },
+    "text": "Η Σοφία θα πάει στο σινεμά με τον Πέτρο και τον Κώστα την {1}. Η ταινία αρχίζει στις {2}. Πριν από την ταινία θα φάνε πίτσα στην {3}. Η πίτσα κάνει {4} ευρώ. Ο Πέτρος και ο Κώστας θα περιμένουν τη Σοφία μπροστά στο {5}.",
+    "bank": [
+      "έξι",
+      "Πέμπτη",
+      "περίπτερο",
+      "πλατεία",
+      "εννιά",
+      "Τετάρτη",
+      "επτά"
+    ],
+    "answer": {
+      "1": "Πέμπτη",
+      "2": "εννιά",
+      "3": "πλατεία",
+      "4": "έξι",
+      "5": "περίπτερο"
+    },
+    "explain": {
+      "en": "\"Την Πέμπτη θα πάμε στο σινεμά\": Thursday (Τετάρτη, Wednesday, is never said). \"Η ταινία αρχίζει στις εννιά\": nine; seven is the time of the pizza (\"Στις επτά και μισή θα φάμε πίτσα\"). \"στην πλατεία\"; \"Η πίτσα κάνει έξι ευρώ\"; \"μπροστά στο περίπτερο\".",
+      "tr": "\"Την Πέμπτη θα πάμε στο σινεμά\": perşembe (Τετάρτη, çarşamba, hiç söylenmiyor). \"Η ταινία αρχίζει στις εννιά\": dokuz; yedi pizzanın saati (\"Στις επτά και μισή θα φάμε πίτσα\"). \"στην πλατεία\"; \"Η πίτσα κάνει έξι ευρώ\"; \"μπροστά στο περίπτερο\"."
+    }
+  },
+  {
+    "id": "a2f2-listen-places",
+    "type": "categorise",
+    "skill": "listening",
+    "exam_task": "a2ltr.listening.places",
+    "level": "A2",
+    "topics": [
+      "services",
+      "shops"
+    ],
+    "rubric": {
+      "el": "Ακούστε τους διαλόγους. Πού γίνεται κάθε διάλογος; Δύο μέρη περισσεύουν.",
+      "en": "Listen to the dialogues. Where does each one happen? Two places are not needed.",
+      "tr": "Diyalogları dinleyin. Her diyalog nerede geçiyor? İki yer fazladır."
+    },
+    "stimulus": {
+      "tts": "Διάλογος ένα. — Το τηλέφωνό μου είναι πολύ παλιό. Θέλω ένα καινούργιο. — Έχουμε αυτό για εκατόν πενήντα ευρώ και αυτό για διακόσια. — Θα πάρω το πρώτο, παρακαλώ. Διάλογος δύο. — Ένα εισιτήριο για τον Βόλο, παρακαλώ. Τι ώρα φεύγει το τρένο; — Στις τέσσερις. Κάνει δεκαοχτώ ευρώ. Διάλογος τρία. — Καλησπέρα. Έχετε ένα τραπέζι για τρεις; — Ναι, ελάτε. Ορίστε το μενού. — Θα πάρουμε μια ελληνική σαλάτα και ψάρι. Διάλογος τέσσερα. — Έχετε αυτό το φόρεμα στο μεγάλο μέγεθος; — Ναι, ορίστε. Κάνει εξήντα ευρώ. — Ωραία, θα το πάρω. Διάλογος πέντε. — Καλησπέρα. Πού πάμε; — Στο αεροδρόμιο, παρακαλώ. Πόσο θα κάνει; — Τριάντα ευρώ.",
+      "plays": 2
+    },
+    "categories": [
+      "στον σταθμό",
+      "στο νοσοκομείο",
+      "στην ταβέρνα",
+      "στο ταξί",
+      "στο σούπερ μάρκετ",
+      "στο μαγαζί με τα ρούχα",
+      "στο μαγαζί με τα κινητά"
+    ],
+    "items": [
+      "Διάλογος 1",
+      "Διάλογος 2",
+      "Διάλογος 3",
+      "Διάλογος 4",
+      "Διάλογος 5"
+    ],
+    "answer": [
+      6,
+      0,
+      2,
+      5,
+      3
+    ],
+    "explain": {
+      "en": "\"Το τηλέφωνό μου … Θέλω ένα καινούργιο\" (phone shop); \"Ένα εισιτήριο για τον Βόλο … φεύγει το τρένο\" (station); \"ένα τραπέζι για τρεις … το μενού\" (taverna); \"αυτό το φόρεμα … στο μεγάλο μέγεθος\" (clothes shop); \"Πού πάμε; — Στο αεροδρόμιο\" (taxi: the driver asks where to). Nobody is ill and nobody buys food to take home, so the hospital and the supermarket are not needed.",
+      "tr": "\"Το τηλέφωνό μου … Θέλω ένα καινούργιο\" (telefon dükkânı); \"Ένα εισιτήριο για τον Βόλο … φεύγει το τρένο\" (istasyon); \"ένα τραπέζι για τρεις … το μενού\" (taverna); \"αυτό το φόρεμα … στο μεγάλο μέγεθος\" (giyim dükkânı); \"Πού πάμε; — Στο αεροδρόμιο\" (taksi: şoför nereye gideceğini soruyor). Kimse hasta değil, kimse eve yiyecek almıyor: hastane ve süpermarket fazladır."
+    }
+  },
+  {
+    "id": "a2f2-listen-nameday-q1",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "a2ltr.listening.mcq",
+    "level": "A2",
+    "topics": [
+      "name day",
+      "friends"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "tts": "— Παρακαλώ; — Γεια σου, Νίκο, η Μαρία είμαι. Τι κάνεις; Έχεις λίγο χρόνο; — Ναι, βέβαια. Είμαι στο σπίτι και βλέπω τηλεόραση. Εσύ πώς είσαι; — Πολύ καλά, ευχαριστώ. Την Κυριακή έχω γιορτή και θέλω να έρθεις στο σπίτι μου. — Ευχαριστώ πολύ, ωραία ιδέα! Τι ώρα θα είναι; — Στις οχτώ το βράδυ. Θα έρθουν και οι γείτονές μου και οι φίλοι μου από τη δουλειά. — Ωραία. Θέλεις να φέρω ένα κρασί; — Όχι, κρασί έχω. Φέρε ένα γλυκό, γιατί δουλεύω μέχρι τις έξι και δεν έχω χρόνο. — Εντάξει. Πώς θα έρθω; Το σπίτι σου είναι μακριά και δεν έχω αυτοκίνητο. — Δεν είναι μακριά. Πάρε το μετρό μέχρι την Ομόνοια και μετά περπάτα πέντε λεπτά. — Ωραία. Αλλά θα φύγω νωρίς, γιατί τη Δευτέρα το πρωί έχω δουλειά. — Κανένα πρόβλημα. Σε περιμένω την Κυριακή. Γεια σου!",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Γιατί τηλεφωνεί η Μαρία;",
+      "en": "Why is Maria calling?",
+      "tr": "Maria neden arıyor?"
+    },
+    "options": [
+      "Θέλει να πάνε μαζί βόλτα.",
+      "Θέλει να έρθει ο Νίκος στη γιορτή της.",
+      "Θέλει να τον ρωτήσει για τη δουλειά του."
+    ],
+    "answer": 1,
+    "explain": {
+      "en": "She says \"Την Κυριακή έχω γιορτή και θέλω να έρθεις στο σπίτι μου\": she wants Nikos at her name-day party. A walk is never mentioned, and his work comes up only at the end, as his reason to leave early.",
+      "tr": "\"Την Κυριακή έχω γιορτή και θέλω να έρθεις στο σπίτι μου\" diyor: Nikos'un isim günü partisine gelmesini istiyor. Yürüyüşten hiç söz edilmiyor; onun işi ise yalnızca sonda, erken gitme nedeni olarak geçiyor."
+    }
+  },
+  {
+    "id": "a2f2-listen-nameday-q2",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "a2ltr.listening.mcq",
+    "level": "A2",
+    "topics": [
+      "name day",
+      "friends"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "tts": "— Παρακαλώ; — Γεια σου, Νίκο, η Μαρία είμαι. Τι κάνεις; Έχεις λίγο χρόνο; — Ναι, βέβαια. Είμαι στο σπίτι και βλέπω τηλεόραση. Εσύ πώς είσαι; — Πολύ καλά, ευχαριστώ. Την Κυριακή έχω γιορτή και θέλω να έρθεις στο σπίτι μου. — Ευχαριστώ πολύ, ωραία ιδέα! Τι ώρα θα είναι; — Στις οχτώ το βράδυ. Θα έρθουν και οι γείτονές μου και οι φίλοι μου από τη δουλειά. — Ωραία. Θέλεις να φέρω ένα κρασί; — Όχι, κρασί έχω. Φέρε ένα γλυκό, γιατί δουλεύω μέχρι τις έξι και δεν έχω χρόνο. — Εντάξει. Πώς θα έρθω; Το σπίτι σου είναι μακριά και δεν έχω αυτοκίνητο. — Δεν είναι μακριά. Πάρε το μετρό μέχρι την Ομόνοια και μετά περπάτα πέντε λεπτά. — Ωραία. Αλλά θα φύγω νωρίς, γιατί τη Δευτέρα το πρωί έχω δουλειά. — Κανένα πρόβλημα. Σε περιμένω την Κυριακή. Γεια σου!",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Τι ώρα αρχίζει η γιορτή;",
+      "en": "What time does the party start?",
+      "tr": "Parti saat kaçta başlıyor?"
+    },
+    "options": [
+      "Στις οχτώ.",
+      "Στις έξι.",
+      "Στις εννιά."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "\"Στις οχτώ το βράδυ\", the answer to \"Τι ώρα θα είναι;\". Six is when Maria finishes work (\"δουλεύω μέχρι τις έξι\"), not the time of the party; nine is never said.",
+      "tr": "\"Στις οχτώ το βράδυ\", \"Τι ώρα θα είναι;\" sorusunun cevabı. Altı, Maria'nın işten çıktığı saat (\"δουλεύω μέχρι τις έξι\"), partinin saati değil; dokuz hiç söylenmiyor."
+    }
+  },
+  {
+    "id": "a2f2-listen-nameday-q3",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "a2ltr.listening.mcq",
+    "level": "A2",
+    "topics": [
+      "name day",
+      "friends"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "tts": "— Παρακαλώ; — Γεια σου, Νίκο, η Μαρία είμαι. Τι κάνεις; Έχεις λίγο χρόνο; — Ναι, βέβαια. Είμαι στο σπίτι και βλέπω τηλεόραση. Εσύ πώς είσαι; — Πολύ καλά, ευχαριστώ. Την Κυριακή έχω γιορτή και θέλω να έρθεις στο σπίτι μου. — Ευχαριστώ πολύ, ωραία ιδέα! Τι ώρα θα είναι; — Στις οχτώ το βράδυ. Θα έρθουν και οι γείτονές μου και οι φίλοι μου από τη δουλειά. — Ωραία. Θέλεις να φέρω ένα κρασί; — Όχι, κρασί έχω. Φέρε ένα γλυκό, γιατί δουλεύω μέχρι τις έξι και δεν έχω χρόνο. — Εντάξει. Πώς θα έρθω; Το σπίτι σου είναι μακριά και δεν έχω αυτοκίνητο. — Δεν είναι μακριά. Πάρε το μετρό μέχρι την Ομόνοια και μετά περπάτα πέντε λεπτά. — Ωραία. Αλλά θα φύγω νωρίς, γιατί τη Δευτέρα το πρωί έχω δουλειά. — Κανένα πρόβλημα. Σε περιμένω την Κυριακή. Γεια σου!",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Τι πρέπει να φέρει ο Νίκος;",
+      "en": "What must Nick bring?",
+      "tr": "Nikos ne getirmeli?"
+    },
+    "options": [
+      "Ένα δώρο.",
+      "Ένα κρασί.",
+      "Ένα γλυκό."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "Nikos offers wine, but Maria says \"Όχι, κρασί έχω. Φέρε ένα γλυκό\": a sweet. A present is never mentioned.",
+      "tr": "Nikos şarap getirmeyi öneriyor ama Maria \"Όχι, κρασί έχω. Φέρε ένα γλυκό\" diyor: bir tatlı. Hediyeden hiç söz edilmiyor."
+    }
+  },
+  {
+    "id": "a2f2-listen-nameday-q4",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "a2ltr.listening.mcq",
+    "level": "A2",
+    "topics": [
+      "name day",
+      "friends"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "tts": "— Παρακαλώ; — Γεια σου, Νίκο, η Μαρία είμαι. Τι κάνεις; Έχεις λίγο χρόνο; — Ναι, βέβαια. Είμαι στο σπίτι και βλέπω τηλεόραση. Εσύ πώς είσαι; — Πολύ καλά, ευχαριστώ. Την Κυριακή έχω γιορτή και θέλω να έρθεις στο σπίτι μου. — Ευχαριστώ πολύ, ωραία ιδέα! Τι ώρα θα είναι; — Στις οχτώ το βράδυ. Θα έρθουν και οι γείτονές μου και οι φίλοι μου από τη δουλειά. — Ωραία. Θέλεις να φέρω ένα κρασί; — Όχι, κρασί έχω. Φέρε ένα γλυκό, γιατί δουλεύω μέχρι τις έξι και δεν έχω χρόνο. — Εντάξει. Πώς θα έρθω; Το σπίτι σου είναι μακριά και δεν έχω αυτοκίνητο. — Δεν είναι μακριά. Πάρε το μετρό μέχρι την Ομόνοια και μετά περπάτα πέντε λεπτά. — Ωραία. Αλλά θα φύγω νωρίς, γιατί τη Δευτέρα το πρωί έχω δουλειά. — Κανένα πρόβλημα. Σε περιμένω την Κυριακή. Γεια σου!",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Πώς θα πάει ο Νίκος στο σπίτι της Μαρίας;",
+      "en": "How will Nick get to Maria's house?",
+      "tr": "Nikos Maria'nın evine nasıl gidecek?"
+    },
+    "options": [
+      "Με το μετρό.",
+      "Με το λεωφορείο.",
+      "Με το αυτοκίνητό του."
+    ],
+    "answer": 0,
+    "explain": {
+      "en": "\"Πάρε το μετρό μέχρι την Ομόνοια\": by metro. He has no car (\"δεν έχω αυτοκίνητο\") and no bus is mentioned.",
+      "tr": "\"Πάρε το μετρό μέχρι την Ομόνοια\": metroyla. Arabası yok (\"δεν έχω αυτοκίνητο\") ve otobüsten söz edilmiyor."
+    }
+  },
+  {
+    "id": "a2f2-listen-nameday-q5",
+    "type": "mcq",
+    "skill": "listening",
+    "exam_task": "a2ltr.listening.mcq",
+    "level": "A2",
+    "topics": [
+      "name day",
+      "friends"
+    ],
+    "rubric": {
+      "el": "Ακούστε τον διάλογο δύο φορές και διαλέξτε τη σωστή απάντηση.",
+      "en": "Listen to the dialogue twice and choose the right answer.",
+      "tr": "Diyaloğu iki kez dinleyin ve doğru cevabı seçin."
+    },
+    "stimulus": {
+      "tts": "— Παρακαλώ; — Γεια σου, Νίκο, η Μαρία είμαι. Τι κάνεις; Έχεις λίγο χρόνο; — Ναι, βέβαια. Είμαι στο σπίτι και βλέπω τηλεόραση. Εσύ πώς είσαι; — Πολύ καλά, ευχαριστώ. Την Κυριακή έχω γιορτή και θέλω να έρθεις στο σπίτι μου. — Ευχαριστώ πολύ, ωραία ιδέα! Τι ώρα θα είναι; — Στις οχτώ το βράδυ. Θα έρθουν και οι γείτονές μου και οι φίλοι μου από τη δουλειά. — Ωραία. Θέλεις να φέρω ένα κρασί; — Όχι, κρασί έχω. Φέρε ένα γλυκό, γιατί δουλεύω μέχρι τις έξι και δεν έχω χρόνο. — Εντάξει. Πώς θα έρθω; Το σπίτι σου είναι μακριά και δεν έχω αυτοκίνητο. — Δεν είναι μακριά. Πάρε το μετρό μέχρι την Ομόνοια και μετά περπάτα πέντε λεπτά. — Ωραία. Αλλά θα φύγω νωρίς, γιατί τη Δευτέρα το πρωί έχω δουλειά. — Κανένα πρόβλημα. Σε περιμένω την Κυριακή. Γεια σου!",
+      "plays": 2
+    },
+    "prompt": {
+      "el": "Γιατί θα φύγει νωρίς ο Νίκος;",
+      "en": "Why will Nick leave early?",
+      "tr": "Nikos neden erken ayrılacak?"
+    },
+    "options": [
+      "Γιατί δεν έχει αυτοκίνητο.",
+      "Γιατί το σπίτι είναι μακριά.",
+      "Γιατί τη Δευτέρα το πρωί έχει δουλειά."
+    ],
+    "answer": 2,
+    "explain": {
+      "en": "\"Θα φύγω νωρίς, γιατί τη Δευτέρα το πρωί έχω δουλειά\": he has work on Monday morning. The car and the distance came up earlier, but Maria says the house is not far, and they are not the reason he gives.",
+      "tr": "\"Θα φύγω νωρίς, γιατί τη Δευτέρα το πρωί έχω δουλειά\": pazartesi sabahı işi var. Araba ve uzaklık daha önce geçti ama Maria evin uzak olmadığını söylüyor ve bunlar onun verdiği neden değil."
+    }
+  },
+  {
+    "id": "a2f2-read-gap-postcard",
+    "type": "gap_bank",
+    "skill": "reading",
+    "exam_task": "a2ltr.reading.gapbank",
+    "level": "A2",
+    "topics": [
+      "holiday",
+      "friends"
+    ],
+    "rubric": {
+      "el": "Διαβάστε το κείμενο και συμπληρώστε τα κενά με λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+      "en": "Read the text and fill the gaps with words from the box. Two words are not needed.",
+      "tr": "Metni okuyun ve boşlukları kutudaki kelimelerle doldurun. İki kelime fazladır."
+    },
+    "text": "Αγαπητέ Νίκο, γεια σου από το Ναύπλιο! Την Τρίτη {1} εδώ με το λεωφορείο και βρήκα ένα μικρό ξενοδοχείο κοντά στη {2}. Το δωμάτιο είναι {3} και κάνει σαράντα ευρώ τη νύχτα. Η πόλη είναι μικρή, αλλά έχει πολλά μαγαζιά και καφετέριες. Κάθε πρωί {4} στην παραλία και το βράδυ κάνω βόλτα στην παλιά πόλη. Χθες έφαγα ψάρι σε μια ταβέρνα με {5} θέα. Ο καιρός είναι ζεστός και τα νερά είναι καθαρά. Θα ήθελα να είσαι κι εσύ εδώ! Την Κυριακή θα σου {6} από την Αθήνα. Φιλιά, Άννα",
+    "bank": [
+      "έφτασα",
+      "θάλασσα",
+      "πάω",
+      "ωραία",
+      "καθαρό",
+      "τηλεφωνήσω",
+      "καθαρός",
+      "θάλασσες"
+    ],
+    "answer": {
+      "1": "έφτασα",
+      "2": "θάλασσα",
+      "3": "καθαρό",
+      "4": "πάω",
+      "5": "ωραία",
+      "6": "τηλεφωνήσω"
+    },
+    "translation": {
+      "en": "Dear Nick, hello from Nafplio! On Tuesday I arrived here by bus and found a small hotel near the sea. The room is clean and costs forty euros a night. The town is small, but it has a lot of shops and cafés. Every morning I go to the beach and in the evening I walk in the old town. Yesterday I ate fish in a taverna with a lovely view. The weather is warm and the water is clean. I wish you were here too! On Sunday I will phone you from Athens. Love, Anna",
+      "tr": "Sevgili Nikos, Nafplio'dan merhaba! Salı günü buraya otobüsle geldim ve denizin yakınında küçük bir otel buldum. Oda temiz ve gecesi kırk avro. Kasaba küçük ama çok dükkânı ve kafesi var. Her sabah plaja gidiyorum, akşamları eski kentte dolaşıyorum. Dün güzel manzaralı bir tavernada balık yedim. Hava sıcak ve deniz temiz. Keşke sen de burada olsaydın! Pazar günü seni Atina'dan arayacağım. Sevgiler, Anna"
+    },
+    "explain": {
+      "en": "{1} \"Την Τρίτη … εδώ με το λεωφορείο και βρήκα\": a past form, έφτασα. {2} \"κοντά στη\" + a feminine singular noun: θάλασσα (θάλασσες is plural and would need στις). {3} \"Το δωμάτιο είναι\": a neuter singular adjective, καθαρό (καθαρός is masculine, ωραία does not go with το δωμάτιο). {4} \"Κάθε πρωί … στην παραλία\": something done every day, πάω. {5} \"με … θέα\": a feminine adjective, ωραία. {6} \"θα σου … από την Αθήνα\": τηλεφωνήσω (I will phone you).",
+      "tr": "{1} \"Την Τρίτη … εδώ με το λεωφορείο και βρήκα\": geçmiş biçim, έφτασα. {2} \"κοντά στη\" + tekil dişil isim: θάλασσα (θάλασσες çoğuldur, στις ister). {3} \"Το δωμάτιο είναι\": tekil nötr sıfat, καθαρό (καθαρός eril; ωραία da το δωμάτιο ile gitmez). {4} \"Κάθε πρωί … στην παραλία\": her gün yapılan şey, πάω. {5} \"με … θέα\": dişil sıfat, ωραία. {6} \"θα σου … από την Αθήνα\": τηλεφωνήσω (seni arayacağım)."
+    }
+  },
+  {
+    "id": "a2f2-read-museum",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "a2ltr.reading.notices_tf",
+    "level": "A2",
+    "topics": [
+      "museum"
+    ],
+    "rubric": {
+      "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the notice and mark TRUE or FALSE.",
+      "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Αρχαιολογικό Μουσείο Ιωαννίνων\nΩράριο: κάθε μέρα εκτός από τη Δευτέρα, 9:00–16:00.\nΕισιτήριο: 6 ευρώ. Φοιτητές και παιδιά μπαίνουν χωρίς εισιτήριο.\nΤην πρώτη Κυριακή του μήνα όλοι μπαίνουν χωρίς εισιτήριο."
+    },
+    "statements": [
+      {
+        "el": "Ένας φοιτητής δεν πληρώνει εισιτήριο στο μουσείο.",
+        "en": "A student does not pay for a ticket at the museum.",
+        "tr": "Bir öğrenci müzede bilet için para ödemez.",
+        "answer": true
+      },
+      {
+        "el": "Το μουσείο είναι κλειστό την Τρίτη.",
+        "en": "The museum is closed on Tuesday.",
+        "tr": "Müze salı günü kapalı.",
+        "answer": false
+      }
+    ],
+    "explain": {
+      "en": "\"Φοιτητές και παιδιά μπαίνουν χωρίς εισιτήριο\": students do not pay. The museum is closed only on Monday (\"εκτός από τη Δευτέρα\"), so on Tuesday it is open.",
+      "tr": "\"Φοιτητές και παιδιά μπαίνουν χωρίς εισιτήριο\": öğrenciler para ödemez. Müze yalnızca pazartesi kapalı (\"εκτός από τη Δευτέρα\"); yani salı açık."
+    }
+  },
+  {
+    "id": "a2f2-read-gymnastirio",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "a2ltr.reading.notices_tf",
+    "level": "A2",
+    "topics": [
+      "gym"
+    ],
+    "rubric": {
+      "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the notice and mark TRUE or FALSE.",
+      "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Γυμναστήριο «Άλμα»\nΩράριο: Δευτέρα–Παρασκευή 7:00–23:00. Σάββατο 9:00–14:00. Την Κυριακή το γυμναστήριο είναι κλειστό.\nΓια την πισίνα φέρτε μαζί σας την πετσέτα σας.\nΤηλέφωνο: 2310 000 000."
+    },
+    "statements": [
+      {
+        "el": "Την Κυριακή μπορείτε να πάτε στο γυμναστήριο μέχρι το μεσημέρι.",
+        "en": "On Sunday you can go to the gym until midday.",
+        "tr": "Pazar günü öğlene kadar spor salonuna gidebilirsiniz.",
+        "answer": false
+      },
+      {
+        "el": "Στην πισίνα το γυμναστήριο σάς δίνει πετσέτα.",
+        "en": "At the pool the gym gives you a towel.",
+        "tr": "Havuzda spor salonu size havlu veriyor.",
+        "answer": false
+      }
+    ],
+    "explain": {
+      "en": "\"Την Κυριακή το γυμναστήριο είναι κλειστό\": no hours on Sunday; the short day, until 14:00, is Saturday. \"Για την πισίνα φέρτε μαζί σας την πετσέτα σας\": you bring your own towel, the gym does not give one.",
+      "tr": "\"Την Κυριακή το γυμναστήριο είναι κλειστό\": pazar günü hiç açık değil; 14:00'e kadar açık olan kısa gün cumartesi. \"Για την πισίνα φέρτε μαζί σας την πετσέτα σας\": havlunuzu siz getirirsiniz, spor salonu vermez."
+    }
+  },
+  {
+    "id": "a2f2-read-ploio",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "a2ltr.reading.notices_tf",
+    "level": "A2",
+    "topics": [
+      "travel",
+      "ferry"
+    ],
+    "rubric": {
+      "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the notice and mark TRUE or FALSE.",
+      "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Πλοία για την Ύδρα\nΑπό τον Πειραιά κάθε μέρα στις 8:00, στις 12:00 και στις 18:00. Την Κυριακή δεν έχουμε πλοίο στις 8:00.\nΕισιτήριο: 30 ευρώ. Παιδιά μέχρι 5 χρονών: χωρίς εισιτήριο."
+    },
+    "statements": [
+      {
+        "el": "Την Κυριακή το πρώτο πλοίο φεύγει στις δώδεκα.",
+        "en": "On Sunday the first ship leaves at twelve.",
+        "tr": "Pazar günü ilk gemi on ikide kalkıyor.",
+        "answer": true
+      },
+      {
+        "el": "Για ένα παιδί δύο χρονών πληρώνετε τριάντα ευρώ.",
+        "en": "For a two-year-old child you pay thirty euros.",
+        "tr": "İki yaşında bir çocuk için otuz avro ödersiniz.",
+        "answer": false
+      }
+    ],
+    "explain": {
+      "en": "\"Την Κυριακή δεν έχουμε πλοίο στις 8:00\", so on Sunday the first ship is the one at 12:00. \"Παιδιά μέχρι 5 χρονών: χωρίς εισιτήριο\": a two-year-old travels free.",
+      "tr": "\"Την Κυριακή δεν έχουμε πλοίο στις 8:00\": pazar günü ilk gemi 12:00'deki. \"Παιδιά μέχρι 5 χρονών: χωρίς εισιτήριο\": iki yaşında bir çocuk bilet almaz."
+    }
+  },
+  {
+    "id": "a2f2-read-supermarket",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "a2ltr.reading.notices_tf",
+    "level": "A2",
+    "topics": [
+      "shop"
+    ],
+    "rubric": {
+      "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the notice and mark TRUE or FALSE.",
+      "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Σούπερ μάρκετ «Φρέσκο» – Προσφορά της εβδομάδας\nΤυρί: 8 ευρώ το κιλό. Ντομάτες: 2 ευρώ το κιλό. Γάλα: 3 μπουκάλια 3 ευρώ. Ψωμί: 1 ευρώ.\nΗ προσφορά είναι μέχρι την Κυριακή."
+    },
+    "statements": [
+      {
+        "el": "Ένα μπουκάλι γάλα κάνει ένα ευρώ.",
+        "en": "One bottle of milk costs one euro.",
+        "tr": "Bir şişe süt bir avro.",
+        "answer": true
+      },
+      {
+        "el": "Δύο κιλά ντομάτες κάνουν τέσσερα ευρώ.",
+        "en": "Two kilos of tomatoes cost four euros.",
+        "tr": "İki kilo domates dört avro.",
+        "answer": true
+      }
+    ],
+    "explain": {
+      "en": "\"Γάλα: 3 μπουκάλια 3 ευρώ\": three bottles for three euros is one euro a bottle. \"Ντομάτες: 2 ευρώ το κιλό\": two kilos are four euros.",
+      "tr": "\"Γάλα: 3 μπουκάλια 3 ευρώ\": üç şişe üç avro, yani şişesi bir avro. \"Ντομάτες: 2 ευρώ το κιλό\": iki kilo dört avro."
+    }
+  },
+  {
+    "id": "a2f2-read-polykatoikia",
+    "type": "true_false",
+    "skill": "reading",
+    "exam_task": "a2ltr.reading.notices_tf",
+    "level": "A2",
+    "topics": [
+      "building"
+    ],
+    "rubric": {
+      "el": "Διαβάστε την ανακοίνωση και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+      "en": "Read the notice and mark TRUE or FALSE.",
+      "tr": "Duyuruyu okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+    },
+    "stimulus": {
+      "text": "Ανακοίνωση\nΑπό τη Δευτέρα μέχρι την Τετάρτη δεν έχουμε ασανσέρ, γιατί το φτιάχνουμε. Από την Πέμπτη μπορείτε να το πάρετε.\nΜην αφήνετε ποδήλατα στην είσοδο.\nΕυχαριστούμε πολύ."
+    },
+    "statements": [
+      {
+        "el": "Την Τρίτη το βράδυ μπορείτε να πάρετε το ασανσέρ.",
+        "en": "On Tuesday evening you can take the lift.",
+        "tr": "Salı akşamı asansöre binebilirsiniz.",
+        "answer": false
+      },
+      {
+        "el": "Τρεις μέρες το ασανσέρ δεν δουλεύει.",
+        "en": "For three days the lift does not work.",
+        "tr": "Üç gün asansör çalışmıyor.",
+        "answer": true
+      }
+    ],
+    "explain": {
+      "en": "\"Από τη Δευτέρα μέχρι την Τετάρτη δεν έχουμε ασανσέρ\": Tuesday evening falls in those days; it works again \"Από την Πέμπτη\". Monday, Tuesday and Wednesday are three days.",
+      "tr": "\"Από τη Δευτέρα μέχρι την Τετάρτη δεν έχουμε ασανσέρ\": salı akşamı bu günlerin içinde; asansör \"Από την Πέμπτη\" yeniden çalışıyor. Pazartesi, salı ve çarşamba üç gün eder."
+    }
+  },
+  {
+    "id": "a2f2-write-email",
+    "type": "write",
+    "skill": "writing",
+    "exam_task": "a2ltr.writing.email_friendly",
+    "level": "A2",
+    "topics": [
+      "friends",
+      "apology",
+      "health"
+    ],
+    "rubric": {
+      "el": "Γράψτε ένα e-mail (40–60 λέξεις).",
+      "en": "Write an e-mail (40–60 words).",
+      "tr": "Bir e-posta yazın (40–60 kelime)."
+    },
+    "prompt": {
+      "el": "Το Σάββατο η φίλη σας η Άννα είχε γενέθλια και έκανε πάρτι. Εσείς δεν πήγατε, γιατί είχατε πυρετό. Γράψτε ένα e-mail στην Άννα. Πείτε συγγνώμη και γιατί δεν πήγατε, ρωτήστε πώς ήταν το πάρτι και ρωτήστε αν θέλει να πάτε για καφέ μια μέρα αυτή την εβδομάδα.",
+      "en": "On Saturday your friend Anna had her birthday and gave a party. You did not go, because you had a fever. Write her an e-mail. Say sorry and why you did not go, ask how the party was, and ask if she wants to go for a coffee one day this week.",
+      "tr": "Cumartesi günü arkadaşınız Anna'nın doğum günüydü ve parti verdi. Siz gitmediniz, çünkü ateşiniz vardı. Anna'ya bir e-posta yazın. Özür dileyin ve neden gitmediğinizi söyleyin, partinin nasıl geçtiğini sorun ve bu hafta bir gün kahve içmeye gitmek isteyip istemediğini sorun."
+    },
+    "words": [
+      40,
+      60
+    ],
+    "must_include": [
+      {
+        "en": "sorry, and why you did not go",
+        "tr": "özür ve neden gitmediğiniz"
+      },
+      {
+        "en": "a question about the party",
+        "tr": "parti hakkında bir soru"
+      },
+      {
+        "en": "a coffee together: which day",
+        "tr": "birlikte kahve: hangi gün"
+      }
+    ],
+    "explain": {
+      "en": "A good friendly e-mail opens warmly (\"Γεια σου, Άννα!\"), says sorry and why (\"Συγγνώμη, δεν ήρθα … Ήμουν άρρωστη\"), asks \"Πώς ήταν το πάρτι;\", suggests a day (\"Θέλεις να πάμε για καφέ την Πέμπτη;\") and ends with \"Φιλιά\", in 40–60 words.",
+      "tr": "İyi bir arkadaş e-postası sıcak başlar (\"Γεια σου, Άννα!\"), özür diler ve nedenini söyler (\"Συγγνώμη, δεν ήρθα … Ήμουν άρρωστη\"), \"Πώς ήταν το πάρτι;\" diye sorar, bir gün önerir (\"Θέλεις να πάμε για καφέ την Πέμπτη;\") ve \"Φιλιά\" ile biter; 40–60 kelime."
+    },
+    "source": {
+      "model_answer": "Γεια σου, Άννα! Συγγνώμη, δεν ήρθα στο πάρτι σου το Σάββατο. Ήμουν άρρωστη: είχα πυρετό και έμεινα στο κρεβάτι όλη μέρα. Πώς ήταν το πάρτι; Ήρθαν πολλοί φίλοι; Χρόνια πολλά! Θέλεις να πάμε για καφέ την Πέμπτη στις έξι; Πες μου. Φιλιά, Ελένη"
+    }
+  },
+  {
+    "id": "a2f2-speak-personal",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "a2ltr.speaking.personal",
+    "level": "A2",
+    "topics": [
+      "personal"
+    ],
+    "rubric": {
+      "el": "Απαντήστε στις ερωτήσεις.",
+      "en": "Answer the questions.",
+      "tr": "Soruları cevaplayın."
+    },
+    "prompt": {
+      "el": "Πείτε μας για την οικογένειά σας και για το σπίτι σας. Τι κάνετε συνήθως το πρωί; Πού πήγατε το περασμένο καλοκαίρι;",
+      "en": "Tell us about your family and your home. What do you usually do in the morning? Where did you go last summer?",
+      "tr": "Bize ailenizden ve evinizden söz edin. Sabahları genellikle ne yaparsınız? Geçen yaz nereye gittiniz?"
+    },
+    "seconds": 60,
+    "model": {
+      "el": "Μένω με τους γονείς μου και την αδελφή μου σε ένα διαμέρισμα με δύο υπνοδωμάτια και ένα μπαλκόνι. Το πρωί ξυπνάω στις έξι και μισή, τρώω πρωινό και πάω στη δουλειά με το μετρό. Το περασμένο καλοκαίρι πήγα με τους φίλους μου σε ένα νησί. Κολυμπήσαμε πολύ και φάγαμε ψάρι.",
+      "en": "I live with my parents and my sister in a flat with two bedrooms and a balcony. In the morning I wake up at half past six, have breakfast and go to work by metro. Last summer I went to an island with my friends. We swam a lot and ate fish.",
+      "tr": "Annem, babam ve kız kardeşimle iki yatak odalı ve balkonlu bir dairede oturuyorum. Sabah altı buçukta kalkıyorum, kahvaltı yapıyorum ve işe metroyla gidiyorum. Geçen yaz arkadaşlarımla bir adaya gittim. Çok yüzdük ve balık yedik."
+    },
+    "useful": [
+      "Μένω με…",
+      "Μένουμε σε…",
+      "Το πρωί…",
+      "Πήγα… Φάγαμε…"
+    ],
+    "explain": {
+      "en": "Answer all three questions in full sentences. Use the present for the family and the morning (\"μένω\", \"ξυπνάω\") and the past for the summer (\"πήγα\", \"κολυμπήσαμε\"), and add a detail.",
+      "tr": "Üç soruyu da tam cümlelerle cevaplayın. Aile ve sabah için şimdiki zamanı (\"μένω\", \"ξυπνάω\"), yaz için geçmişi (\"πήγα\", \"κολυμπήσαμε\") kullanın ve bir ayrıntı ekleyin."
+    }
+  },
+  {
+    "id": "a2f2-speak-pictures",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "a2ltr.speaking.pictures",
+    "level": "A2",
+    "topics": [
+      "café",
+      "library"
+    ],
+    "rubric": {
+      "el": "Κοιτάξτε τις δύο φωτογραφίες. Περιγράψτε τις και πείτε τι είναι ίδιο και τι διαφορετικό.",
+      "en": "Look at the two photos. Describe them and say what is the same and what is different.",
+      "tr": "İki fotoğrafa bakın. Onları anlatın ve neyin aynı, neyin farklı olduğunu söyleyin."
+    },
+    "ask": {
+      "en": "Picture α: a woman stands at a café counter with a red bag and a book in it; a man in an apron puts a glass of tea and a bowl on the counter; cups stand on a shelf. Picture β: in a library a woman reads an open book while a man takes a book from a high shelf; there is a desk with a lamp and a chair. Say what you see in each, then compare them: where are the people, and what are they doing?",
+      "tr": "α fotoğrafı: bir kafenin tezgâhında, kırmızı bir çanta ve içinde bir kitapla duran bir kadın; önlüklü bir erkek tezgâha bir bardak çay ve bir kase koyuyor; rafta fincanlar var. β fotoğrafı: bir kütüphanede bir kadın açık bir kitap okuyor, bir erkek yüksek bir raftan kitap alıyor; lambalı bir masa ve bir sandalye var. Her birinde ne gördüğünüzü söyleyin, sonra karşılaştırın: insanlar neredeler ve ne yapıyorlar?"
+    },
+    "stimulus": {
+      "pictures": [
+        "a2f2-scene-ch01-kafe.webp",
+        "a2f2-scene-ch12-vivliothiki.webp"
+      ]
+    },
+    "prompt": {
+      "el": "Τι βλέπετε στην εικόνα α και τι στην εικόνα β; Πού είναι οι άνθρωποι; Τι κάνουν; Τι είναι ίδιο και τι διαφορετικό;",
+      "en": "What do you see in picture α and in picture β? Where are the people? What are they doing? What is the same and what is different?",
+      "tr": "α resminde ne görüyorsunuz, β resminde ne? İnsanlar neredeler? Ne yapıyorlar? Neyin aynı, neyin farklı olduğunu söyleyin."
+    },
+    "seconds": 90,
+    "model": {
+      "el": "Στην εικόνα α βλέπω μια γυναίκα και έναν άντρα σε μια καφετέρια. Ο άντρας δουλεύει εκεί: βάζει ένα τσάι στον πάγκο για τη γυναίκα. Στην εικόνα β υπάρχει μια βιβλιοθήκη. Η γυναίκα διαβάζει ένα βιβλίο και ένας άντρας παίρνει ένα βιβλίο από το ράφι. Και στις δύο εικόνες υπάρχουν δύο άνθρωποι και η γυναίκα έχει μια κόκκινη τσάντα με ένα βιβλίο μέσα. Στην εικόνα α ο άντρας δουλεύει, αλλά στην εικόνα β οι άνθρωποι διαβάζουν.",
+      "en": "In picture α I see a woman and a man in a café. The man works there: he puts a tea on the counter for the woman. In picture β there is a library. The woman reads a book and a man takes a book from the shelf. In both pictures there are two people and the woman has a red bag with a book in it. In picture α the man is working, but in picture β the people are reading.",
+      "tr": "α resminde bir kafede bir kadın ve bir erkek görüyorum. Erkek orada çalışıyor: kadın için tezgâha bir çay koyuyor. β resminde bir kütüphane var. Kadın bir kitap okuyor, bir erkek de raftan bir kitap alıyor. İki resimde de iki kişi var ve kadının içinde kitap olan kırmızı bir çantası var. α resminde erkek çalışıyor, β resminde ise insanlar okuyor."
+    },
+    "useful": [
+      "Στην εικόνα α… στην εικόνα β…",
+      "Βλέπω… Υπάρχει…",
+      "Και στις δύο… αλλά…",
+      "μέσα / δίπλα σε"
+    ],
+    "explain": {
+      "en": "Describe α, describe β, then compare with \"και στις δύο\" (in both) and \"αλλά\" (but): where they are, what they do, and one thing that is the same and one that is different.",
+      "tr": "α'yı anlatın, β'yı anlatın, sonra \"και στις δύο\" (ikisinde de) ve \"αλλά\" (ama) ile karşılaştırın: neredeler, ne yapıyorlar; bir benzerlik, bir fark."
+    },
+    "source": {
+      "doc": "scenes",
+      "pictures": "scenes made by an image model via Codex, reviewed 2026-11-22 (docs/brand/CHARACTERS.md); copied from the open book's café and library scenes"
+    }
+  },
+  {
+    "id": "a2f2-speak-roleplay",
+    "type": "speak",
+    "skill": "speaking",
+    "exam_task": "a2ltr.speaking.roleplay",
+    "level": "A2",
+    "topics": [
+      "housing",
+      "phone"
+    ],
+    "rubric": {
+      "el": "Μιλήστε στο τηλέφωνο.",
+      "en": "Speak on the phone.",
+      "tr": "Telefonda konuşun."
+    },
+    "ask": {
+      "en": "You saw an ad for a flat and you phone. Say hello, say that you are calling about the flat, ask how many bedrooms it has and how much the rent is, ask when you can see it, and say thank you.",
+      "tr": "Bir daire ilanı gördünüz ve telefon ediyorsunuz. Selam verin, daire için aradığınızı söyleyin, kaç yatak odası olduğunu ve kiranın ne kadar olduğunu sorun, ne zaman görebileceğinizi sorun ve teşekkür edin."
+    },
+    "prompt": {
+      "el": "Είδατε μια αγγελία για ένα διαμέρισμα και τηλεφωνείτε. Πείτε καλημέρα, πείτε ότι τηλεφωνείτε για το διαμέρισμα, ρωτήστε πόσα υπνοδωμάτια έχει και πόσο είναι το ενοίκιο, ρωτήστε πότε μπορείτε να το δείτε και πείτε ευχαριστώ.",
+      "en": "You saw an ad for a flat and you phone. Say good morning, say that you are calling about the flat, ask how many bedrooms it has and how much the rent is, ask when you can see it, and say thank you.",
+      "tr": "Bir daire ilanı gördünüz ve telefon ediyorsunuz. Günaydın deyin, daire için aradığınızı söyleyin, kaç yatak odası olduğunu ve kiranın ne kadar olduğunu sorun, ne zaman görebileceğinizi sorun ve teşekkür edin."
+    },
+    "seconds": 60,
+    "model": {
+      "el": "Καλημέρα σας. Τηλεφωνώ για το διαμέρισμα της αγγελίας. … Πόσα υπνοδωμάτια έχει; … Και πόσο είναι το ενοίκιο; … Είναι επιπλωμένο; … Πότε μπορώ να το δω; … Ωραία, το Σάββατο στις δέκα. Ευχαριστώ πολύ.",
+      "en": "Good morning. I'm calling about the flat in the ad. … How many bedrooms does it have? … And how much is the rent? … Is it furnished? … When can I see it? … Good, on Saturday at ten. Thank you very much.",
+      "tr": "Günaydın. İlandaki daire için arıyorum. … Kaç yatak odası var? … Kirası ne kadar? … Eşyalı mı? … Ne zaman görebilirim? … Güzel, cumartesi saat onda. Çok teşekkür ederim."
+    },
+    "useful": [
+      "Τηλεφωνώ για…",
+      "Πόσα υπνοδωμάτια έχει;",
+      "Πόσο είναι το ενοίκιο;",
+      "Πότε μπορώ να το δω;"
+    ],
+    "explain": {
+      "en": "A complete call greets, says why you call (\"Τηλεφωνώ για το διαμέρισμα\"), asks \"Πόσα υπνοδωμάτια έχει;\" and \"Πόσο είναι το ενοίκιο;\", asks \"Πότε μπορώ να το δω;\" and thanks.",
+      "tr": "Tam bir telefon konuşması selamlar, neden aradığını söyler (\"Τηλεφωνώ για το διαμέρισμα\"), \"Πόσα υπνοδωμάτια έχει;\" ve \"Πόσο είναι το ενοίκιο;\" diye sorar, \"Πότε μπορώ να το δω;\" diye sorar ve teşekkür eder."
+    }
+  }
+]
