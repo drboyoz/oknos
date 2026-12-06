@@ -917,6 +917,36 @@ def cmd_shortcut(args) -> int:
     return 0 if created else 1
 
 
+def cmd_usage(args) -> int:
+    """What the agent work cost, from learner/usage.jsonl (src/oknos/usage.py); the runs on disk are added first."""
+    from oknos import usage
+
+    paths.ensure_learner_dir()
+    added = usage.backfill()
+    s = usage.summary(fill=False)
+    if args.json:
+        print(json.dumps(s, ensure_ascii=False, indent=1))
+        return 0
+    if added:
+        print(f"Added {added} earlier runs from the logs.")
+    if not s["first"]:
+        print("No agent runs counted yet.")
+        return 0
+    t = s["totals"]
+    print(f"Counted since {s['first']} (measured since {s['measured_from'] or '-'}); dollars are API-equivalent "
+          "for Claude Code, estimates for Codex, credits for Copilot.")
+    for key, label in (("week", "this week"), ("month", "last 30 days"), ("all", "all")):
+        print(f"  {label:<13} {t[key]['runs']:>4} runs  {t[key]['minutes']:>7.1f} min  ${t[key]['usd']:>8.2f}"
+              + (f"  ({t[key]['estimated']} estimated from minutes)" if t[key]["estimated"] else ""))
+    print("By kind of work:")
+    for g in s["by_kind"]:
+        print(f"  {g['key']:<14} {g['runs']:>4} runs  avg {g['avg_minutes']:>5.1f} min  avg ${g['avg_usd']:>6.2f}  total ${g['usd']:>8.2f}")
+    print("By agent and model:")
+    for g in s["by_agent"]:
+        print(f"  {g['key'][0]:<12} {g['key'][1] or '(not recorded)':<26} {g['runs']:>4} runs  ${g['usd']:>8.2f}")
+    return 0
+
+
 def cmd_guard(args: argparse.Namespace) -> int:
     from oknos import guard
 
@@ -999,6 +1029,10 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--date", default=None, help="material: the day the episode is for (default: tomorrow)")
     p.add_argument("--wait", action="store_true", help="render: wait for a busy voice service instead of using the next one")
     p.set_defaults(func=cmd_podcast)
+
+    p = sub.add_parser("usage", help="what the agent runs and chats cost (learner/usage.jsonl); adds the runs already on disk")
+    p.add_argument("--json", action="store_true", help="the whole summary as JSON")
+    p.set_defaults(func=cmd_usage)
 
     p = sub.add_parser("reload", help="make the running app load new content and coach files")
     p.set_defaults(func=cmd_reload)

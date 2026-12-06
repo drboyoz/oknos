@@ -24,7 +24,7 @@ import uuid
 from collections.abc import Iterator
 from pathlib import Path
 
-from . import db, paths, scheduling
+from . import db, paths, scheduling, usage
 
 AGENTS = scheduling.AGENTS   # claude, codex, antigravity, copilot
 NAMES = {"claude": "Claude Code", "codex": "Codex", "antigravity": "Antigravity", "copilot": "GitHub Copilot"}
@@ -359,7 +359,7 @@ def _claude(base: list[str], thread: dict, system: str, prompt: str, model: str,
     proc = _popen(cmd, paths.REPO_ROOT)
     _running[thread["id"]] = proc
     timer = _watchdog(proc, TURN_TIMEOUT_S)
-    final, failure, started = None, None, time.monotonic()
+    final, failure, started, spent = None, None, time.monotonic(), []
     try:
         proc.stdin.write(prompt.encode("utf-8"))
         proc.stdin.close()
@@ -378,6 +378,7 @@ def _claude(base: list[str], thread: dict, system: str, prompt: str, model: str,
                     if block.get("type") == "tool_use":
                         yield _event("tool", text=_tool_label(block))
             elif kind == "result":
+                spent.append(ev)
                 if ev.get("is_error") or ev.get("subtype") != "success":
                     failure = str(ev.get("result") or ev.get("subtype") or "")
                 else:
@@ -388,6 +389,7 @@ def _claude(base: list[str], thread: dict, system: str, prompt: str, model: str,
         _running.pop(thread["id"], None)
         if proc.poll() is None:
             proc.kill()
+    yield {"spent": usage.measure(spent, "claude")}
     err = (proc.stderr.read() or b"").decode("utf-8", "replace")
     if thread["id"] in _stopped:
         _stopped.discard(thread["id"])
@@ -420,14 +422,15 @@ def _codex(base: list[str], thread: dict, system: str, prompt: str, lang: str) -
     full = system + "\n\nCONVERSATION SO FAR:\n" + ("\n\n".join(past) or "(none)") + "\n\n" + prompt
     with tempfile.TemporaryDirectory(prefix="oknos-chat-") as folder:
         out = Path(folder) / "reply.txt"
-        proc = _popen([*base, *CODEX_FLAGS, "-o", str(out), "-"], Path(folder))
+        proc = _popen([*base, *CODEX_FLAGS, "--json", "-o", str(out), "-"], Path(folder))
         _running[thread["id"]] = proc
         timer = _watchdog(proc, TURN_TIMEOUT_S)
         try:
-            _, err = proc.communicate(full.encode("utf-8"))
+            events, err = proc.communicate(full.encode("utf-8"))
         finally:
             timer.cancel()
             _running.pop(thread["id"], None)
+        yield {"spent": usage.measure(_json_lines(events), "codex")}
         if thread["id"] in _stopped:
             _stopped.discard(thread["id"])
             yield {"stopped": True}
@@ -480,7 +483,7 @@ def _antigravity(base: list[str], thread: dict, system: str, prompt: str, lang: 
                             stderr=subprocess.PIPE, creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
     _running[thread["id"]] = proc
     timer = _watchdog(proc, TURN_TIMEOUT_S)
-    final, failure, t0 = None, None, time.monotonic()
+    final, failure, t0, spent = None, None, time.monotonic(), []
     try:
         for raw in proc.stdout:
             try:
@@ -499,6 +502,7 @@ def _antigravity(base: list[str], thread: dict, system: str, prompt: str, lang: 
                     if label:
                         yield _event("tool", text=label)
             elif kind == "result":
+                spent.append(ev)
                 res = ev.get("result") or {}
                 if res.get("status") == "SUCCESS":
                     final = res.get("response") or ""
@@ -510,6 +514,7 @@ def _antigravity(base: list[str], thread: dict, system: str, prompt: str, lang: 
         _running.pop(thread["id"], None)
         if proc.poll() is None:
             proc.kill()
+    yield {"spent": usage.measure(spent, "antigravity")}
     err = (proc.stderr.read() or b"").decode("utf-8", "replace")
     if thread["id"] in _stopped:
         _stopped.discard(thread["id"])
@@ -550,11 +555,13 @@ def _copilot(base: list[str], thread: dict, system: str, prompt: str, lang: str)
     started = bool(thread.get("started"))
     text = prompt if started else f"{system}\n\n{prompt}"
     session = ["--resume", thread["session"]] if started else ["--session-id", thread["session"]]
-    proc = _popen([*base, "-p", text, *copilot_chat_flags(), *session], paths.REPO_ROOT)
+    used = chats_dir() / f".{thread['id']}.usage.json"   # what the turn spent (AI credits), read and removed after
+    used.unlink(missing_ok=True)
+    proc = _popen([*base, "-p", text, *copilot_chat_flags(), *session, "--usage-output-file", str(used)], paths.REPO_ROOT)
     proc.stdin.close()
     _running[thread["id"]] = proc
     timer = _watchdog(proc, TURN_TIMEOUT_S)
-    final, reply, failure, code, t0 = None, None, None, None, time.monotonic()
+    final, reply, failure, code, t0, spent = None, None, None, None, time.monotonic(), []
     try:
         for raw in proc.stdout:
             try:
@@ -576,12 +583,15 @@ def _copilot(base: list[str], thread: dict, system: str, prompt: str, lang: str)
                 code = ev.get("exitCode")
                 if code in (0, None) and reply is not None:
                     final = reply
+            if kind in ("session.start", "session.model_change", "assistant.usage"):
+                spent.append(ev)
         proc.wait(timeout=10)
     finally:
         timer.cancel()
         _running.pop(thread["id"], None)
         if proc.poll() is None:
             proc.kill()
+    yield {"spent": usage.measure(spent, "copilot") | {"credits": scheduling.copilot_credits([used])}}
     err = (proc.stderr.read() or b"").decode("utf-8", "replace")
     if thread["id"] in _stopped:
         _stopped.discard(thread["id"])
@@ -626,7 +636,7 @@ def turn(thread: dict, message: str, context: dict, *, catalog, profile: dict, l
             thread["title"] = _clip(message.strip().splitlines()[0], 70)
         yield _event("start", thread=thread["id"], agent=NAMES[agent], title=thread["title"])
         model = str((profile.get("chat") or {}).get("model") or DEFAULT_MODEL)
-        result = None
+        result, spent, t_start = None, [], time.monotonic()
         for attempt in range(2):
             run = (_claude(base, thread, system, prompt, model, lang) if agent == "claude"
                    else _antigravity(base, thread, system, prompt, lang) if agent == "antigravity"
@@ -635,6 +645,8 @@ def turn(thread: dict, message: str, context: dict, *, catalog, profile: dict, l
             for ev in run:
                 if isinstance(ev, bytes):
                     yield ev
+                elif "spent" in ev:
+                    spent.append(ev["spent"])
                 else:
                     result = ev
             if result and result.get("lost") and attempt == 0:
@@ -644,6 +656,7 @@ def turn(thread: dict, message: str, context: dict, *, catalog, profile: dict, l
                 thread["session"], thread["started"] = str(uuid.uuid4()), False
                 continue
             break
+        _count(agent, model, spent, ok=bool(result and "final" in result), seconds=time.monotonic() - t_start)
         if not result or "final" not in result:
             if result and result.get("stopped"):
                 yield _event("stopped", text=_t(lang, "stopped"))
@@ -666,6 +679,39 @@ def turn(thread: dict, message: str, context: dict, *, catalog, profile: dict, l
         yield _event("done", text=reply, actions=actions, thread=thread["id"])
     finally:
         _turns.release()
+
+
+def _json_lines(raw: bytes | None) -> list[dict]:
+    out = []
+    for line in (raw or b"").decode("utf-8", "replace").splitlines():
+        if line.startswith("{"):
+            try:
+                out.append(json.loads(line))
+            except json.JSONDecodeError:
+                pass
+    return out
+
+
+def _count(agent: str, model: str, spent: list[dict], *, ok: bool, seconds: float) -> None:
+    """One line in learner/usage.jsonl for the turn (both attempts, when the first found its session gone)."""
+    if not spent:
+        return
+    tok = {"in": 0, "out": 0, "cache_read": 0, "cache_write": 0}
+    merged: dict = {"tokens": tok, "measured": any(s.get("measured") for s in spent)}
+    credits = None
+    for s in spent:
+        for k in tok:
+            tok[k] += int((s.get("tokens") or {}).get(k) or 0)
+        if s.get("usd"):
+            merged["usd"] = round(merged.get("usd", 0) + s["usd"], 4)
+            merged["cost_basis"] = s.get("cost_basis")
+        if s.get("credits") is not None:
+            credits = round((credits or 0) + s["credits"], 2)
+        merged["model"] = s.get("model") or merged.get("model")
+        merged["turns"] = (merged.get("turns") or 0) + (s.get("turns") or 0) or None
+    if agent == "claude" and not merged.get("model"):
+        merged["model"] = model
+    usage.record("chat", agent, origin="chat", ok=ok, seconds=seconds, measured=merged, credits=credits)
 
 
 def stop(thread_id: str) -> bool:

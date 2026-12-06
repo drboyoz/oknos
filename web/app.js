@@ -4560,9 +4560,67 @@ const SETTINGS_BODY = {
         fact("chat", "agents", h("ul", { class: "set-facts" }, Object.entries(st.agents).map(([a, ok]) =>
           h("li", {}, h("span", {}, { claude: "Claude Code", codex: "Codex", antigravity: "Antigravity", copilot: "GitHub Copilot" }[a] || a), yes(ok, "set_found", "set_not_found"))))),
         fact("headphones", "ffmpeg", h("ul", { class: "set-facts" }, h("li", {}, h("code", {}, "ffmpeg"), yes(st.ffmpeg, "set_found", "set_not_found")))),
-        fact("gear", "version", h("ul", { class: "set-facts" }, h("li", {}, h("span", {}, "Oknos"), h("code", {}, st.version))))));
+        fact("gear", "version", h("ul", { class: "set-facts" }, h("li", {}, h("span", {}, "Oknos"), h("code", {}, st.version))))),
+      usageGroup());
   },
 };
+
+// ---------- Settings → This computer: what the agents cost (src/oknos/usage.py, GET /api/usage) ----------
+// Every run and chat turn of the learner's agent is counted on this computer (learner/usage.jsonl). Claude Code's
+// dollars are what the work would cost at API prices (a Pro or Max plan bills no tokens), Codex's are our estimate,
+// Copilot's are its AI credits; the runs logged before the count began are estimated from their minutes.
+
+const AGENT_NAMES = { claude: "Claude Code", codex: "Codex", antigravity: "Antigravity", copilot: "GitHub Copilot" };
+
+function usageGroup() {
+  const box = h("section", { class: "set-group", "aria-labelledby": "usage-title" },
+    h("h2", { id: "usage-title" }, t("usage_title")), h("p", { class: "small muted" }, t("usage_loading")));
+  api("/api/usage").then(u => box.replaceChildren(...usageBody(u))).catch(() =>
+    box.replaceChildren(h("h2", { id: "usage-title" }, t("usage_title")), h("p", { class: "small muted" }, t("set_failed"))));
+  return box;
+}
+
+function usageBody(u) {
+  const usd = (x) => `$${Number(x || 0).toLocaleString(LOCALE(), { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+  const min = (x) => Number(x || 0).toLocaleString(LOCALE(), { maximumFractionDigits: 1 });
+  const day = (iso, opts) => new Date(`${iso}T12:00:00`).toLocaleDateString(LOCALE(), opts);
+  const kind = (k) => (state.strings[`usage_kind_${k}`] ? t(`usage_kind_${k}`) : k);
+  const model = (m) => (m ? String(m).replace("[1m]", " (1M)") : t("usage_model_unknown"));
+  const head = [h("h2", { id: "usage-title" }, t("usage_title")), h("p", { class: "small" }, t("usage_lede"))];
+  if (!u.first) return [...head, h("p", { class: "small muted" }, t("usage_none"))];
+  const tot = u.totals;
+  const stat = (n, label) => h("span", { class: "stat" }, h("b", {}, n), h("span", {}, label));
+  const table = (cols, rows) => h("table", { class: "tbl" },
+    h("thead", {}, h("tr", {}, cols.map((c, i) => h("th", { class: i ? "num" : "" }, c)))),
+    h("tbody", {}, rows.map(r => h("tr", {}, r.map((c, i) => h("td", { class: i ? "num" : "" }, c))))));
+  const sub = (key) => h("div", { class: "panel-head" }, h("h3", {}, t(key)));
+  const weeks = u.weeks.slice(Math.max(u.weeks.findIndex(w => w.runs), 0));  // from the first week with a run
+  const days = u.days.filter(d => d.runs);
+  return [
+    ...head,
+    h("div", { class: "stats" },
+      stat(usd(tot.week.usd), t("usage_week")),
+      stat(usd(tot.month.usd), t("usage_month")),
+      stat(usd(u.per_day_usd), t("usage_per_day")),
+      stat(String(tot.all.runs), t("usage_runs_since", { d: day(u.first, { day: "numeric", month: "short" }) }))),
+    tot.all.estimated ? h("p", { class: "small muted" }, t("usage_estimated", { n: tot.all.estimated, d: day(u.measured_from || u.first, { day: "numeric", month: "long" }) })) : null,
+    sub("usage_by_kind"),
+    table([t("usage_col_kind"), t("usage_col_runs"), t("usage_col_avg_min"), t("usage_col_avg_usd"), t("usage_col_total")],
+      u.by_kind.map(g => [kind(g.key), String(g.runs), min(g.avg_minutes), usd(g.avg_usd), usd(g.usd)])),
+    sub("usage_by_agent"),
+    table([t("usage_col_agent"), t("usage_col_runs"), t("usage_col_basis"), t("usage_col_total")],
+      u.by_agent.map(g => [`${AGENT_NAMES[g.key[0]] || g.key[0]} · ${model(g.key[1])}`, String(g.runs),
+        g.basis.map(b => t(`usage_basis_${b}`)).join(", "), usd(g.usd)])),
+    sub("usage_by_week"),
+    table([t("usage_col_week"), t("usage_col_runs"), t("usage_col_minutes"), t("usage_col_total")],
+      weeks.map(w => [day(w.week, { day: "numeric", month: "short" }), String(w.runs), min(w.minutes), usd(w.usd)])),
+    days.length ? sub("usage_by_day") : null,
+    days.length ? table([t("usage_col_day"), t("usage_col_runs"), t("usage_col_minutes"), t("usage_col_total")],
+      days.slice().reverse().map(d => [day(d.date, { weekday: "short", day: "numeric", month: "short" }), String(d.runs), min(d.minutes), usd(d.usd)])) : null,
+    h("p", { class: "small muted" }, t("usage_where"), " ",
+      h("a", { href: "https://github.com/soulipaco/oknos/blob/main/docs/AGENT-PLANS.md", target: "_blank", rel: "noopener" }, t("usage_plans_link"))),
+  ];
+}
 
 // ---------- Settings → Keys (?settings=keys, src/oknos/keys.py) ----------
 // The learner's own keys, pasted here instead of written into learner/secrets.env by hand. A key goes

@@ -433,6 +433,14 @@ def create_app() -> FastAPI:
             raise HTTPException(422, str(e))
         return settings_mod.current(app.state.catalog, request.url.port)
 
+    # Settings → This computer: what the agent work cost (src/oknos/usage.py). Read only; not in the demo.
+
+    @app.get("/api/usage")
+    def usage_get():
+        _not_in_demo()
+        from oknos import usage as usage_mod
+        return usage_mod.summary()
+
     # Settings → Keys (src/oknos/keys.py): the learner's own keys in learner/secrets.env. A value goes
     # in and is never sent back; only whether it is set, from where, and its last four characters.
 

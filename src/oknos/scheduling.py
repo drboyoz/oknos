@@ -23,6 +23,7 @@ import time
 from pathlib import Path
 
 from oknos import coachfiles, db, paths
+from oknos import usage as usage_mod
 
 SKILLS = ("daily-prep", "watch")          # the skills that can be scheduled
 # The skills that can run headless (scheduled, or tapped on the app's Coach screen: src/oknos/actions.py).
@@ -514,9 +515,10 @@ def _codex_label(item: dict) -> str | None:
 
 def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, *, text: str | None = None,
             online: bool | None = None, deny: tuple[str, ...] = (), job: str | None = None,
-            wait_lock: int = LOCK_WAIT_S, on_start=None) -> dict:
-    """Run one skill headless and log it (runs.log, the run's log file). Returns ok, detail, summary (the agent's
-    last message), denied (writes the permission rules refused), log (relative) and offset."""
+            wait_lock: int = LOCK_WAIT_S, on_start=None, origin: str | None = None) -> dict:
+    """Run one skill headless and log it (runs.log, the run's log file, and what it spent in usage.jsonl). Returns
+    ok, detail, summary (the agent's last message), denied (writes the permission rules refused), log (relative),
+    offset and usage (the line written to usage.jsonl)."""
     agent = runs_agent(agent) or "claude"
     log_dir = paths.log_dir() / "runs"
     log_dir.mkdir(parents=True, exist_ok=True)
@@ -625,7 +627,8 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
     minutes = round((time.monotonic() - started) / 60, 1)
     final, failure = None, None
     copilot_reply, copilot_tools = None, {}
-    for ev in read_events(log_file, out["offset"]):
+    events = read_events(log_file, out["offset"])
+    for ev in events:
         if "exitCode" in ev and ev.get("type") == "result" or str(ev.get("type", "")).startswith(
                 ("session.", "assistant.", "tool.", "user.", "model.")):  # GitHub Copilot (--output-format json)
             data = ev.get("data") or {}
@@ -694,6 +697,11 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
             detail += f" last={' '.join(last.split())[:120]}"
     coachfiles.append_run(skill, ok, detail)
     out |= {"ok": ok, "detail": detail, "summary": final, "minutes": minutes}
+    out["usage"] = usage_mod.record(skill, agent, origin=origin or ("app" if job else "cli"), ok=ok,
+                                    seconds=minutes * 60, measured=usage_mod.measure(events, agent),
+                                    credits=out.get("credits"), quota_before=out.get("quota_before"),
+                                    quota_after=out.get("quota_after"),
+                                    run_id=job or f"log:{log_file.name}:{out['offset']}")
     return out
 
 

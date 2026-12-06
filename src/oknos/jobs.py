@@ -222,7 +222,7 @@ def execute(job_id: str) -> int:
         if a.kind == "agent":
             res = scheduling.execute(a.skill, actions.agent_name(), text=actions.agent_text(a, job.get("input"), job["lang"]),
                                      online=a.skill in scheduling.ONLINE, deny=a.deny, job=job_id, wait_lock=0,
-                                     on_start=lambda log, offset: _note(job, log, offset))
+                                     on_start=lambda log, offset: _note(job, log, offset), origin=job.get("origin"))
             ok, summary = res["ok"], res["summary"]
             job |= {"log": res["log"], "offset": res["offset"], "denied": res["denied"], "agent": res.get("agent"),
                     "minutes": res.get("minutes"), "detail": res["detail"], **_agy_facts(res)}
@@ -323,7 +323,7 @@ def scheduled(skill: str, agent: str | None = None) -> tuple[bool, str]:
         save(job)
     agent = agent or scheduling.runs_agent(None, scheduled=True)  # Antigravity only when asked for by name
     res = scheduling.execute(skill, agent, text=scheduling.prompt(skill, lang=_lang()), job=job["id"] if job else None,
-                             on_start=(lambda log, offset: _note(job, log, offset)) if job else None)
+                             on_start=(lambda log, offset: _note(job, log, offset)) if job else None, origin="schedule")
     if job:
         text, links = _links(res["summary"])
         job |= {"state": "ok" if res["ok"] else "failed", "finished": db.now(), "summary": text, "links": links,
