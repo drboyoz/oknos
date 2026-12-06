@@ -1,6 +1,9 @@
 """OpenCode's rules, environment and output (src/oknos/opencode.py). docs/design/OPENCODE.md has the live probes."""
 
 import json
+import sys
+
+import pytest
 
 from oknos import opencode, paths, usage
 
@@ -58,11 +61,11 @@ def test_no_paid_key_reaches_opencode_and_no_update_check(monkeypatch):
     assert "OPENCODE_DISABLE_PROJECT_CONFIG" not in opencode.config_env({}, base, project=True)
 
 
+@pytest.mark.skipif(sys.platform != "win32", reason="Windows install folders; faking os.name breaks pathlib on Linux")
 def test_the_real_program_comes_before_a_cmd_stand_in(monkeypatch, tmp_path):
     exe = tmp_path / "Local" / "Programs" / "ai.opencode.desktop" / "resources" / "opencode-cli.exe"
     exe.parent.mkdir(parents=True)
     exe.write_bytes(b"")
-    monkeypatch.setattr(opencode.os, "name", "nt")
     monkeypatch.setenv("LOCALAPPDATA", str(tmp_path / "Local"))
     monkeypatch.setenv("APPDATA", str(tmp_path / "Roaming"))
     monkeypatch.setattr(opencode.shutil, "which", lambda name: str(tmp_path / "bin" / "opencode.cmd"))
