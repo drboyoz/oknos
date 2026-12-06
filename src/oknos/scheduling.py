@@ -22,7 +22,7 @@ import sys
 import time
 from pathlib import Path
 
-from oknos import coachfiles, db, paths
+from oknos import coachfiles, db, paths, runsteps, watchgate
 from oknos import usage as usage_mod
 
 SKILLS = ("daily-prep", "watch")          # the skills that can be scheduled
@@ -33,8 +33,23 @@ TASK_PREFIX = "Oknos"
 RUN_TIMEOUT_S = 45 * 60
 LOCK_WAIT_S = 30 * 60
 READ_TOOLS = ("Read", "Glob", "Grep")
-RUN_COMMANDS = ("Bash(uv run oknos:*)", "Bash(uv run --no-sync oknos:*)", "Bash(uv run python scripts/:*)",
-                "Bash(uv run --group speech oknos:*)")
+# Only with `runs.app_steps: false` (the old way, where the agent runs the oknos steps itself): the subcommands a
+# skill needs. `uv run oknos:*` let a run rewrite the tracked schemas (`oknos schema`, 2026-12-03 and 06) and
+# could have stopped the app or changed the schedule; narrowed on 2026-12-06.
+OKNOS_STEPS = ("report", "validate", "reload", "voice build", "podcast check", "podcast render", "podcast prune",
+               "podcast material", "podcast list", "words", "extract")
+RUN_COMMANDS = tuple(f"Bash(uv run {pre}oknos {sub}:*)" for sub in OKNOS_STEPS for pre in ("", "--no-sync ")) + (
+    "Bash(uv run --group speech oknos transcribe:*)",)
+# What a run may use at all (`--tools`): the rest of Claude Code's tools (subagents, workflows, schedules,
+# worktrees, background tasks, PowerShell…) only made its context bigger and its runs longer.
+RUN_TOOLS = ("Read", "Grep", "Glob", "Write", "Edit")
+LIGHT = ("watch",)                      # runs a small model does well (copying dates from official pages)
+STRONGEST = ("mock-exam", "level-test", "official-papers")   # always the agent's own (strongest) model
+MODELS = ("opus", "sonnet", "haiku")
+# Claude Code's aliases name older models (2.1.233, 2026-12-06: `haiku` is Haiku 4.5, `sonnet` Sonnet 5), so a run
+# asks for the model by its full name, with the alias as the fallback when an older Claude Code lacks the name.
+MODEL_IDS = {"opus": "claude-opus-5-5", "sonnet": "claude-sonnet-5-5", "haiku": "claude-haiku-5-5"}
+EFFORTS = ("low", "medium", "high")
 NEVER = ("Read(./learner/secrets.env)", "Read(learner/secrets.env)")
 AGENTS = ("claude", "codex", "antigravity", "copilot")
 EXES = {"antigravity": "agy"}          # the agent's command-line program, where it is not the agent's own name
@@ -76,13 +91,49 @@ def learner_pattern() -> tuple[str, str]:
         return str(learner), "//" + learner.as_posix().lstrip("/") + "/**"
 
 
-def claude_tools(online: bool) -> list[str]:
+def claude_tools(online: bool, commands: bool = False) -> list[str]:
     """What a headless run may do: read the repository, write only in the learner folder and the private
-    content (both gitignored), run the app's own commands, and read the web only when the skill needs it."""
+    content (both gitignored), and read the web only when the skill needs it. The app's own commands only in the
+    old way (`commands`, `runs.app_steps: false`): otherwise the app runs them around the agent."""
     _, mine = learner_pattern()
     tools = [*READ_TOOLS, f"Write({mine})", f"Edit({mine})", "Write(./content/private/**)", "Edit(./content/private/**)",
-             *RUN_COMMANDS]
+             *(RUN_COMMANDS if commands else ())]
     return tools + (["WebFetch", "WebSearch"] if online else [])
+
+
+def runs_settings(profile: dict | None = None) -> dict:
+    """profile.json's `runs`: the model and the effort of a run, and whether the app does the oknos steps."""
+    runs = (profile if profile is not None else _profile()).get("runs")
+    return runs if isinstance(runs, dict) else {}
+
+
+def app_steps(agent: str, profile: dict | None = None) -> bool:
+    """The app runs the oknos steps around the agent: always for Codex, Antigravity and Copilot (they cannot run
+    them), and for Claude Code unless `runs.app_steps` is false (the rollback switch, 2026-12-06)."""
+    return agent != "claude" or runs_settings(profile).get("app_steps", True) is not False
+
+
+def run_model(skill: str, profile: dict | None = None) -> str | None:
+    """The Claude Code model for a run: `runs.model_light` (default haiku) for the light ones, none (the agent's
+    own default) for exams, `runs.model` (default sonnet) for the rest. Sonnet is the default since a blind review
+    of the same daily prep by Opus 5, Sonnet 5.5 and Haiku 5.5 on 2026-12-06 ranked Sonnet's exercises first
+    (docs/AGENT-PLANS.md, "Which model writes the exercises best")."""
+    if skill in STRONGEST:
+        return None
+    r = runs_settings(profile)
+    model = r.get("model_light", "haiku") if skill in LIGHT else r.get("model", "sonnet")
+    return model if isinstance(model, str) and model.strip() else None
+
+
+def run_effort(skill: str, profile: dict | None = None) -> str | None:
+    """How hard the model thinks (`--effort`): `runs.effort` (default medium), low for the light runs, the agent's
+    own default for exams."""
+    if skill in STRONGEST:
+        return None
+    if skill in LIGHT:
+        return "low"
+    effort = runs_settings(profile).get("effort", "medium")
+    return effort if effort in EFFORTS else None
 
 
 _found: dict[str, str | None] = {}
@@ -167,13 +218,21 @@ def agent_command(agent: str, skill: str, text: str | None = None, *, online: bo
         return None
     if agent == "claude":
         online = skill in ONLINE if online is None else online
+        commands = not app_steps("claude")
+        tools = [*RUN_TOOLS, *(["Bash"] if commands else []), *(["WebFetch", "WebSearch"] if online else [])]
+        model, effort = run_model(skill), run_effort(skill)
         # No --permission-mode acceptEdits: it would allow edits anywhere in the folder. In print mode a tool
         # that is not allowed is refused, so the Write/Edit patterns below are the limit (checked 2026-12-02).
-        return [exe, "-p", text, "--output-format", "stream-json", "--verbose",
-                "--allowedTools", *claude_tools(online), "--disallowedTools", *NEVER, *deny]
+        return [exe, "-p", text, "--output-format", "stream-json", "--verbose", "--disable-slash-commands",
+                "--strict-mcp-config", "--tools", ",".join(tools),
+                *(["--model", MODEL_IDS.get(model, model), "--fallback-model", model] if model else []),
+                *(["--effort", effort] if effort else []),
+                "--allowedTools", *claude_tools(online, commands), "--disallowedTools", *NEVER, *deny]
     if agent == "codex":
         online = skill in ONLINE if online is None else online
-        return [exe, "exec", *codex_flags(online), *(["-o", str(result_file)] if result_file else []), text]
+        effort = run_effort(skill)
+        return [exe, "exec", *codex_flags(online), *(["-c", f'model_reasoning_effort="{effort}"'] if effort else []),
+                *(["-o", str(result_file)] if result_file else []), text]
     if agent == "antigravity":
         online = skill in ONLINE if online is None else online
         return [exe, "-p", text, *agy_flags(online)]
@@ -555,31 +614,75 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
             out["offset"] = log.tell()
             if on_start:
                 on_start(rel, out["offset"])
-            if codex:  # its sandbox cannot start uv or Python: the app runs the oknos steps around it
-                cmd[-1] = codex_prompt(skill, cmd[-1], codex_prepare(skill, log))
-            if agy:  # no commands at all: the app runs the oknos steps around it, as for Codex
-                cmd[2] = codex_prompt(skill, cmd[2], codex_prepare(skill, log), agent="antigravity")
-                env = agy_env(env)
-                out["quota_before"] = agy_usage(cmd[0])
-                before = _git_state()
-            if cop:  # no shell: the app runs the oknos steps around it, as for Codex
-                cmd[2] = codex_prompt(skill, cmd[2], codex_prepare(skill, log), agent="copilot")
+            # The app does the oknos steps around the agent (runsteps.py): always for Codex, Antigravity and
+            # Copilot, and for Claude Code unless runs.app_steps is false. A stand-in agent (tests) does none.
+            steps = app_steps(agent) and not paths.env("AGENT_CMD")
+            claude = agent == "claude" and steps
+            out["steps"] = steps
+            today_parts = ""
+            if steps:
+                made, digest = runsteps.prepare(skill, log)
+                skip = None
+                if skill == "daily-prep":
+                    parts = runsteps.daily_parts(digest)
+                    out["parts"] = parts
+                    if parts["none_due"]:
+                        skip = ("nothing is due today: " + parts["items"].get("why", "no exercises due")
+                                + ", nothing to mark, no episode to write")
+                    today_parts = "\n\n" + runsteps.parts_text(parts)
+                if skill == "watch" and origin == "schedule":
+                    go, why = watchgate.should_run(log)
+                    if not go:
+                        skip = why
+                if skip:
+                    log.write(f"[skipped] {skip}\n")
+                    out |= {"ok": True, "skipped": skip, "summary": _skipped_summary(skill, _profile_lang()),
+                            "detail": f"skipped: {skip}", "minutes": 0.0}
+                    coachfiles.append_run(skill, True, f"skipped: {skip}")
+                    return out
+                if claude:
+                    cmd[2] = cmd[2] + today_parts + runsteps.app_prompt(skill, made, "claude")
+                if codex:  # its sandbox cannot start uv or Python: the app runs the oknos steps around it
+                    cmd[-1] = codex_prompt(skill, cmd[-1], made) + today_parts
+                if agy:
+                    cmd[2] = codex_prompt(skill, cmd[2], made, agent="antigravity") + today_parts
+                    env = agy_env(env)
+                    out["quota_before"] = agy_usage(cmd[0])
+                    before = _git_state()
+                if cop:
+                    cmd[2] = codex_prompt(skill, cmd[2], made, agent="copilot") + today_parts
+            if cop:
                 usage.append(log_dir / f".{job or skill}.usage-1.json")
                 usage[0].unlink(missing_ok=True)
                 cmd += ["--usage-output-file", str(usage[0])]
             run_start = time.time()
             code = (_call(cmd, env, log, timeout, cwd=paths.learner_dir()) if agent == "antigravity"
                     else _call(cmd, env, log, timeout))
-            if agy and code == 0:
-                problems = codex_check(skill, run_start, log)
-                session = _agy_conversation(log_file, out["offset"])
-                if problems and session:
+            net = skill in ONLINE if online is None else online
+            expect = skill == "daily-prep" and bool(((out.get("parts") or {}).get("items") or {}).get("due"))
+            if steps and code == 0:  # the app's checks, and one round of fixes in the same conversation
+                problems = runsteps.check(skill, run_start, log, expect_items=expect)
+                again = None
+                if problems:
+                    fix = codex_fix_prompt(problems)
+                    if claude and (session := _claude_session(log_file, out["offset"])):
+                        again = [*cmd[:2], fix, *cmd[3:], "--resume", session]
+                    elif codex and (session := _codex_session(log_file, out["offset"])):
+                        # A resumed session keeps its working folder and sandbox; only the per-call settings again.
+                        again = [cmd[0], "exec", "resume", session, *codex_flags(net)[4:10], "-o", str(result_file), fix]
+                    elif agy and (session := _agy_conversation(log_file, out["offset"])):
+                        again = [cmd[0], "-p", fix, "--conversation", session, *agy_flags(net)]
+                    elif cop and (session := _copilot_session(log_file, out["offset"])):
+                        usage.append(log_dir / f".{job or skill}.usage-2.json")
+                        usage[1].unlink(missing_ok=True)
+                        again = [cmd[0], "-p", fix, "--resume", session, *copilot_flags(net),
+                                 "--usage-output-file", str(usage[1])]
+                if again:
                     log.write(f"\n--- the app's checks found problems: one more round ---\n{problems}\n")
                     log.flush()
-                    net = skill in ONLINE if online is None else online
-                    again = [cmd[0], "-p", codex_fix_prompt(problems), "--conversation", session, *agy_flags(net)]
-                    code = _call(again, env, log, timeout, cwd=paths.learner_dir())
-                    problems = codex_check(skill, run_start, log) if code == 0 else problems
+                    code = (_call(again, env, log, timeout, cwd=paths.learner_dir()) if agy
+                            else _call(again, env, log, timeout))
+                    problems = runsteps.check(skill, run_start, log, expect_items=expect) if code == 0 else problems
                 if problems:
                     out["problems"] = problems
             if agy:
@@ -588,40 +691,10 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
                     log.write("\n--- written outside the learner folder (left as it is, for you to look at) ---\n"
                               + "\n".join(out["outside"]) + "\n")
                 out["quota_after"] = agy_usage(cmd[0])
-                _oknos(["reload"], log)
-            if codex and code == 0:
-                problems = codex_check(skill, run_start, log)
-                session = _codex_session(log_file, out["offset"])
-                if problems and session:
-                    log.write(f"\n--- the app's checks found problems: one more round ---\n{problems}\n")
-                    log.flush()
-                    # A resumed session keeps its working folder and sandbox; only the per-call settings again.
-                    net = skill in ONLINE if online is None else online
-                    again = [cmd[0], "exec", "resume", session, *codex_flags(net)[4:10], "-o", str(result_file),
-                             codex_fix_prompt(problems)]
-                    code = _call(again, env, log, timeout)
-                    problems = codex_check(skill, run_start, log) if code == 0 else problems
-                if problems:
-                    out["problems"] = problems
-                _oknos(["reload"], log)
             if cop:
-                if code == 0:
-                    problems = codex_check(skill, run_start, log)
-                    session = _copilot_session(log_file, out["offset"])
-                    if problems and session:
-                        log.write(f"\n--- the app's checks found problems: one more round ---\n{problems}\n")
-                        log.flush()
-                        net = skill in ONLINE if online is None else online
-                        usage.append(log_dir / f".{job or skill}.usage-2.json")
-                        usage[1].unlink(missing_ok=True)
-                        again = [cmd[0], "-p", codex_fix_prompt(problems), "--resume", session, *copilot_flags(net),
-                                 "--usage-output-file", str(usage[1])]
-                        code = _call(again, env, log, timeout)
-                        problems = codex_check(skill, run_start, log) if code == 0 else problems
-                    if problems:
-                        out["problems"] = problems
                 out["credits"] = copilot_credits(usage)
-                _oknos(["reload"], log)
+            if steps:
+                out["app_steps"] = runsteps.after(skill, run_start, log, audio=code == 0 and not out.get("problems"))
     finally:
         release()
     minutes = round((time.monotonic() - started) / 60, 1)
@@ -690,6 +763,8 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
     if failure is None and out.get("outside"):
         failure = "wrote outside the learner folder: " + ", ".join(out["outside"][:5])
     ok = code == 0 and failure is None
+    if ok and skill == "watch" and out.get("steps"):
+        watchgate.remember()   # the pages as this run saw them: the next scheduled check runs only on a change
     detail = f"exit={code} {minutes}min log={rel}"
     if not ok:
         last = failure or last_plain_line(log_file, out["offset"])  # usually says why ("Not logged in")
@@ -720,48 +795,8 @@ def _call(cmd: list[str], env: dict, log, timeout: int, cwd: Path | None = None)
 
 # ---------- the oknos steps of a Codex run ----------
 
-def _oknos(args: list[str], log, out_file: Path | None = None) -> tuple[int, str]:
-    """Run one of the app's own commands for a Codex run; its output to out_file (or returned)."""
-    env = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8")
-    flags = subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0
-    try:
-        proc = subprocess.run([sys.executable, "-m", "oknos", *args], cwd=paths.REPO_ROOT, env=env, capture_output=True,
-                              timeout=600, creationflags=flags)
-    except (OSError, subprocess.SubprocessError) as e:
-        log.write(f"[oknos {' '.join(args)}] could not run: {e}\n")
-        return 1, ""
-    text = proc.stdout.decode("utf-8", "replace")
-    if out_file is not None:
-        out_file.write_text(text, encoding="utf-8")
-    log.write(f"[oknos {' '.join(args)}] exit={proc.returncode}{f' -> {out_file.name}' if out_file else ''}\n")
-    log.flush()
-    return proc.returncode, text + proc.stderr.decode("utf-8", "replace")
-
-
 def run_dir() -> Path:
     return coachfiles.coach_dir() / "run"
-
-
-def codex_prepare(skill: str, log) -> list[str]:
-    """Before a Codex run: what the skill would ask `uv run oknos` for, written into the learner folder."""
-    folder = run_dir()
-    folder.mkdir(parents=True, exist_ok=True)
-    for old in folder.glob("*"):
-        old.unlink(missing_ok=True)
-    made = []
-    if skill != "watch":
-        _oknos(["report"], log, folder / "report.json")
-        made.append(f"`uv run oknos report` -> {(folder / 'report.json').as_posix()}")
-        if skill in ("coach", "tutor", "daily-prep"):
-            _oknos(["report", "--words"], log, folder / "report-words.json")
-            made.append(f"`uv run oknos report --words` -> {(folder / 'report-words.json').as_posix()}")
-    if skill == "capture":
-        _oknos(["extract"], log, folder / "extract.txt")
-        made.append(f"`uv run oknos extract` -> {(folder / 'extract.txt').as_posix()}")
-    if skill == "daily-prep" and (_profile().get("podcast") or {}).get("personal"):
-        _oknos(["podcast", "material", "daily"], log, folder / "podcast-material.json")
-        made.append(f"`uv run oknos podcast material daily` -> {(folder / 'podcast-material.json').as_posix()}")
-    return made
 
 
 def codex_prompt(skill: str, text: str, made: list[str], agent: str = "codex") -> str:
@@ -783,10 +818,11 @@ def codex_prompt(skill: str, text: str, made: list[str], agent: str = "codex") -
             f"relative to it (this skill's file: {repo}/.agents/skills/{skill}/SKILL.md). " + where
             + no_run +
             f"It has already run these for you; read the files:\n{ready}\n"
-            "Where the skill says to run `oknos validate` or `oknos reload`, skip it: the app validates and reloads "
-            "when you finish, and sends you any problems it finds. It also runs `oknos podcast check` on a script you "
-            "write. Steps that need other oknos commands (voice build, podcast render, transcribe, schedule, health) "
-            "are skipped; say so in the summary only if it matters to the learner. "
+            "Where the skill says to run `oknos report`, read the report file above, once. Where it says to run "
+            "`oknos validate`, `reload`, `voice build`, `podcast check`, `podcast render`, `podcast prune` or "
+            "`transcribe`, skip it: the app validates when you finish and sends you any problems it finds, runs "
+            "`oknos podcast check` on a script you write, then reloads, builds the voice and renders a new episode "
+            "within the free quotas. Read only the parts of long files you need. "
             "Never read learner/secrets.env.")
 
 
@@ -795,20 +831,26 @@ def codex_fix_prompt(problems: str) -> str:
             "then finish again with the short summary for the learner.\n\n" + problems[:6000])
 
 
-def codex_check(skill: str, since: float, log) -> str:
-    """After a Codex run: the checks the skill would have run itself. Returns the problems, or ""."""
-    problems = []
-    code, text = _oknos(["validate", str(paths.learner_dir())], log)
-    if code != 0:
-        problems.append("`oknos validate` of the learner folder:\n" + text.strip()[-3000:])
-    if skill == "podcast":
-        root = paths.learner_dir() / "podcasts"
-        fresh = [p for p in root.glob("*/script.json") if p.stat().st_mtime >= since] if root.is_dir() else []
-        for script in fresh:
-            code, text = _oknos(["podcast", "check", script.parent.name], log)
-            if code != 0:
-                problems.append(f"`oknos podcast check {script.parent.name}`:\n" + text.strip()[-3000:])
-    return "\n\n".join(problems)
+def _claude_session(log_file: Path, offset: int) -> str | None:
+    """The Claude Code session of a run (its init event), for the one round of fixes (`--resume`)."""
+    for ev in read_events(log_file, offset):
+        if ev.get("type") == "system" and ev.get("session_id"):
+            return str(ev["session_id"])
+    return None
+
+
+SKIPPED = {
+    "en": {"daily-prep": "Nothing to prepare today: enough new exercises are waiting for you, nothing waits to be "
+                         "marked and the next episodes are there.",
+           "watch": "The official exam pages have not changed since the last check: no new dates."},
+    "tr": {"daily-prep": "Bugün hazırlanacak bir şey yok: seni bekleyen yeterince yeni alıştırma var, notlanacak bir "
+                         "şey yok ve sıradaki bölümler hazır.",
+           "watch": "Resmî sınav sayfaları son kontrolden beri değişmedi: yeni tarih yok."},
+}
+
+
+def _skipped_summary(skill: str, lang: str | None) -> str:
+    return SKIPPED["tr" if lang == "tr" else "en"].get(skill, "Nothing to do today.")
 
 
 def _agy_conversation(log_file: Path, offset: int) -> str | None:

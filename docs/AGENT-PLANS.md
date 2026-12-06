@@ -75,7 +75,7 @@ Sources: [Anthropic pricing](https://platform.claude.com/docs/en/about-claude/pr
 **Our recommendation, by kind of work** (*estimate*, untested on most of these models):
 
 - **Daily prep, check-in, marking, a podcast script, capture.** These write and judge Greek, so they need a strong model. Use **Sonnet 5.5** on Claude Code; on the same token counts it costs about a quarter of what Opus 5 costs. On Codex, use **Terra**, or Sol for the best Greek.
-  - **Claude Haiku 5.5** costs a tenth of Haiku 4.5 per token, and the whole Opus 5 daily prep would cost $0.24–1.19 on it. It is the first model to try for the daily prep, with its Greek checked before trusting it; keeping the context under 100k tokens a turn keeps it at the low end.
+  - **Claude Haiku 5.5** costs a tenth of Haiku 4.5 per token. Tried on 2026-12-06 (below), its daily prep cost $0.03 but its exercises had wrong answer keys and one taught the wrong case: not for exercises. **Sonnet 5.5** was the best of the three and is Oknos's default for runs.
   - Opus 5 or 5.5 is best kept for writing chapters (maintainer work, not a learner's).
   - Luna and MAI Code 2 Flash are cheap enough for a daily prep, but nobody has checked their Greek. Try one, then look at the items before trusting it.
 - **Exam dates (`watch`)** reads official pages and copies dates. A small model is enough: **Haiku 5.5**, **Luna**, or Copilot's default. Better still, run no agent at all until a page changes (see below).
@@ -152,7 +152,7 @@ Oknos lets the learner choose the chat's model (Settings → Agents), but not ye
 
 ## Work that could run with no agent at all
 
-Some of what the scheduled runs do is plain logic. Done by the app itself, it would cost nothing and spare the agent's quota. This is a list only; nothing here is built.
+Some of what the scheduled runs do is plain logic. Done by the app itself, it costs nothing and spares the agent's quota. Items 1, 2, 3 and 5 were built on 2026-12-06 (see the next section); 4 and 6 are still a list.
 
 1. **Skip a daily prep that has nothing to do.** *Effort: small (half a day).*
    - Before starting the agent, the app can check what the skill already checks first.
@@ -178,6 +178,51 @@ What needs an agent and will keep needing one:
 - turning a captured letter or a class note into practice;
 - the chat;
 - making a plan from the record.
+
+## What was changed to cut the cost, and how to undo it (2026-12-06)
+
+The maintainer read the cost-reduction research and asked for all of it. Each change has a switch that gives the old way back, and the commits are named `Cost: …` (`git log --grep "^Cost:"`), so a change can also be reverted alone if the content gets worse. Anyone who notices weaker exercises, marking or podcasts after this date should start here.
+
+**The baseline to compare against** (5 daily preps on Opus 5, 2026-12-02 to 06, measured; `oknos usage`): **$11.88 API-equivalent, 81 turns, 31 minutes** each. The context started at about 57k tokens and averaged 168k; 62% of the turns and 47% of the cost were steps the app can do. A weekly exam-dates check cost about $4 and found nothing new in 3 runs of 3.
+
+| Change | What it does | Switch back | Expected effect (*estimate*) |
+|---|---|---|---|
+| **The app does the routine steps** (`src/oknos/runsteps.py`) | Before the run the app writes `oknos report --for <skill>`, the podcast material and episode list, and transcribes waiting recordings. After it, it validates (and `podcast check`s a new script), gives the agent one round of fixes in the same conversation (`--resume`), then reloads, builds the voice, renders a new episode within the free quotas and prunes. The agent gets no shell at all. | `runs.app_steps: false` (Settings → Agents, "The app does the routine steps"): Claude Code runs the steps itself, with the commands narrowed. | about 40 fewer turns and 40–45% less a daily prep |
+| **A report for each skill** (`oknos report --for <skill>`) | The sections the skill reads, the curriculum cut to the current stage and the ones ahead, long lists capped: 36 KB for a daily prep instead of 113 KB read in pages. The skills name it too. | `oknos report` still prints everything. | 20–25%, overlapping the row above |
+| **Only the due parts of a daily prep** | The app decides from the record whether exercises (and how many), marking, the personal episode and a chapter episode are due, and tells the agent to skip the rest (and not to read the podcast or mark skill on a day without them). When nothing is due, no agent starts. | Part of `runs.app_steps`. | 5–10%; a skipped run about 1 day in 14 |
+| **A smaller start** | Runs get only the tools they use (`--tools Read,Grep,Glob,Write,Edit`, the web for the skills that read it), no MCP servers and no skills list. `AGENTS.md`'s 58 KB "Current state" moved to `docs/STATE.md`, which every session and run no longer reads on every turn. | Revert the commit. | first turn from about 57k to about 30–35k tokens |
+| **Less thinking** | `--effort medium` for runs (`low` for the exam-dates check); mock exams and level tests keep the default. | `runs.effort: high` (Settings → Agents). | 8–10% and some minutes |
+| **A model per kind of run** | `runs.model` for most runs (**Sonnet 5.5 by default**, after the comparison below), `runs.model_light` (Haiku 5.5 by default) for the exam-dates check; mock exams and level tests always use Claude Code's default. The models are asked for by full name (`claude-sonnet-5-5`), with the alias as the fallback: Claude Code 2.1.233's aliases `sonnet` and `haiku` mean Sonnet 5 and Haiku 4.5. | `runs.model: opus` (Settings → Agents). | measured below |
+| **The exam-dates gate** (`src/oknos/watchgate.py`) | A scheduled check fetches the official pages first and starts its agent only when one changed, the first time, or every five weeks. A check tapped in the app always runs. | `runs.watch_gate: false` (Settings → Agents). Deleting `learner/coach/watch-fingerprints.json` makes the next run a full one. | about $4 a week to a few runs a year |
+| **Narrower commands** | With the old way switched back on, a run may start only the `oknos` subcommands a skill needs; `uv run oknos:*` had let a run rewrite the tracked schemas (`oknos schema`, 2026-12-03 and 06). | — | safety, not cost |
+
+**Not changed:** how often the personal episode is made (the research's change 8, a product choice).
+
+## Which model writes the exercises best (2026-12-06)
+
+The same daily prep, with the changes above, on three copies of the maintainer's record (the same day, the same report; voice and podcast off; `learner/cmp/`, deleted after). Then Claude Opus reviewed the three sets **blind** (set A, B, C) against COACHING §5 and the skill: Greek, answer keys, translations, level and aim, usefulness.
+
+| | Opus 5 (1M), Claude Code's default | **Sonnet 5.5** | Haiku 5.5 |
+|---|---|---|---|
+| Minutes | 9.0 | 1.7 | 2.4 |
+| Turns | 16 | 10 | 10 |
+| API-equivalent | $2.59 | **$0.70** | $0.03 |
+| Items | 12 | 9 | 8 |
+| Greek errors | 2 minor | 1–2 | 1, and 2 words above level |
+| Wrong or ambiguous answer keys | 1 | 1 | 3 (one match item with many right answers) |
+| Explanations | 5–9 sentences each, with several confident wrong claims | short and right | one teaches the wrong case |
+| Errors per 10 items (reviewer) | about 9 | **about 5** | about 11 |
+| Teaching value (reviewer, of 10) | 7 | **7.5** | 4 |
+| Aim | the widest: a news text, a listening item, the best single item | the exact mistakes of the last three days | only the next lessons, behind an unread chapter |
+| Verdict | ready after fixes that touch every item | **ready after small fixes** | not as it is |
+
+Before these changes the same work took **31 minutes, 81 turns and $11.88** on Opus 5 (the average of five real runs). With them, Opus 5 took 9 minutes and $2.59. Its first turn read about 16k tokens of context instead of about 57k.
+
+**So runs use Sonnet 5.5 by default.** It costs about a quarter of Opus here, and its set was the most reliable. Haiku 5.5 is not good enough for exercises (wrong keys, a wrong rule taught) but stays the default for copying exam dates, which needs no Greek judgement. This is **one day's comparison of one run per model**: it says which model to start with, not that one is always better. The ⚑ reports on the coming days' coach items are the check, and `runs.model: opus` is the way back.
+
+Opus's long explanations broke COACHING §5's "one or two sentences" with claims no one checks (for example that ποια and ποιο are "two letters apart"); the same reviewer flagged them. That is worth a line in the skill whichever model writes.
+
+**How to check it worked:** the next scheduled preps' lines in `oknos usage` (Settings → This computer) against the baseline above: turns, minutes and dollars, and in the run's log no denied commands and no `oknos` command by the agent. **How to check nothing got worse:** the ⚑ "wrong" and "confusing" reports on coach items over the next two weeks, and the coach's notes.
 
 ## What was not confirmed
 

@@ -1217,5 +1217,18 @@
   "usage_kind_level-test": "Seviye testi",
   "usage_kind_official-papers": "Resmî sınavlar",
   "usage_kind_chat": "Sohbet",
-  "usage_kind_voice": "Sesli sohbet"
+  "usage_kind_voice": "Sesli sohbet",
+  "set_runs_model": "Çalıştırmaların modeli",
+  "set_runs_model_help": "Koç ekranındaki ve zamanlanmış işler için Claude Code'un modeli: yarının hazırlığı, değerlendirme, notlama, podcast metni. Varsayılan Sonnet: kör bir karşılaştırmada alıştırmaları üçünün en iyisiydi ve Opus'un yaklaşık dörtte biri tuttu. Opus daha çok yazdı ama açıklamaları fazla uzundu; Haiku en ucuzuydu ama alıştırmalarında yanlış cevaplar vardı. Deneme sınavları ve seviye testleri hep Claude Code'un varsayılanını kullanır.",
+  "set_runs_model_light": "Hafif işlerin modeli",
+  "set_runs_model_light_help": "Resmî sayfalardan sınav tarihlerini almak için; bunu küçük bir model iyi yapar.",
+  "set_runs_effort": "Bir çalıştırma ne kadar düşünsün",
+  "set_runs_effort_help": "Daha az düşünmek çalıştırmayı kısaltır ve ucuzlatır. Sınav tarihleri kontrolü hep az düşünür; deneme sınavları ve seviye testleri gerektiği kadar.",
+  "set_effort_low": "Az",
+  "set_effort_medium": "Orta",
+  "set_effort_high": "Çok",
+  "set_runs_app_steps": "Rutin adımları uygulama yapsın",
+  "set_runs_app_steps_help": "Uygulama kaydını okur, ajanın yazdıklarını denetleyip yükler, sesi yapar ve podcast'i oluşturur; ajan yalnızca yazar: çalıştırmalar yaklaşık yarı sürer ve yarı tutar. Kapatırsan Claude Code bu adımları 6 Aralık öncesindeki gibi kendisi yapar.",
+  "set_runs_watch_gate": "Sınav tarihlerine yalnızca sayfa değişince bak",
+  "set_runs_watch_gate_help": "Haftalık kontrol önce resmî sayfaları kendisi okur ve ajanı yalnızca biri değiştiyse (ya da beş haftada bir) başlatır. Kapalıysa ajan her hafta okur."
 }

@@ -66,6 +66,9 @@ def learner(tmp_path, monkeypatch, _open_without_book):
 
     path = tmp_path / "learner"
     monkeypatch.setenv("OKNOS_LEARNER_DIR", str(path))
+    # A run's audio steps (voice build, podcast render) would call the voice services with any key in the
+    # environment: never in a test (src/oknos/runsteps.py).
+    monkeypatch.setenv("OKNOS_RUN_NO_AUDIO", "1")
     _roots(monkeypatch, _open_without_book, tmp_path, path)
     # The clips shipped in content/open-voice/ stay out too; tests of them set this themselves.
     monkeypatch.setattr(voice, "shipped_dir", lambda: tmp_path / "open-voice")

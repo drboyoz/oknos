@@ -1217,5 +1217,18 @@
   "usage_kind_level-test": "Level test",
   "usage_kind_official-papers": "Official papers",
   "usage_kind_chat": "Chat",
-  "usage_kind_voice": "Voice chat"
+  "usage_kind_voice": "Voice chat",
+  "set_runs_model": "The model for runs",
+  "set_runs_model_help": "Claude Code's model for the Coach screen's and the scheduled work: tomorrow's prep, a check-in, marking, a podcast script. Sonnet by default: in a blind comparison its exercises were the best of the three, at about a quarter of Opus's cost. Opus writes more but explained too much; Haiku cost least but its exercises had wrong answers. Mock exams and level tests always use Claude Code's default.",
+  "set_runs_model_light": "The model for light runs",
+  "set_runs_model_light_help": "For copying exam dates from the official pages, which a small model does well.",
+  "set_runs_effort": "How hard a run thinks",
+  "set_runs_effort_help": "Less thinking makes a run shorter and cheaper; the exam-dates check always thinks little, and mock exams and level tests always as much as they need.",
+  "set_effort_low": "Low",
+  "set_effort_medium": "Medium",
+  "set_effort_high": "High",
+  "set_runs_app_steps": "The app does the routine steps",
+  "set_runs_app_steps_help": "The app reads your record, checks and reloads what the agent wrote, builds the voice and renders the podcast, so the agent only writes: runs are about half as long and cost about half. Turn it off to let Claude Code do those steps itself, as before 6 December.",
+  "set_runs_watch_gate": "Check exam dates only when a page changed",
+  "set_runs_watch_gate_help": "The weekly check reads the official pages itself first and starts the agent only when one changed (or every five weeks). Off: the agent reads them every week."
 }

@@ -63,6 +63,12 @@ def _fields(catalog: Catalog | None, profile: dict) -> dict[str, Field]:
         Field("chat.agent", "choice", chat.AGENTS, unset=True),
         Field("chat.model", "choice", models, default=chat.DEFAULT_MODEL, unset=True),
         Field("runs.agent", "choice", chat.AGENTS, unset=True),
+        # A run's Claude Code model and effort, and the two rollback switches of 2026-12-06 (docs/AGENT-PLANS.md).
+        Field("runs.model", "choice", CHAT_MODELS, default="sonnet", unset=True),
+        Field("runs.model_light", "choice", CHAT_MODELS, default="haiku", unset=True),
+        Field("runs.effort", "choice", ("low", "medium", "high"), default="medium", unset=True),
+        Field("runs.app_steps", "bool", default=True),
+        Field("runs.watch_gate", "bool", default=True),
         Field("voice_chat.enabled", "bool", default=False),
         Field("voice_chat.voice", "choice", voicechat.VOICES, default=voicechat.DEFAULT_VOICE, unset=True),
     ]}
