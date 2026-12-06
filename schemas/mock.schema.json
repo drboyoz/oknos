@@ -14,6 +14,21 @@
           "minItems": 1,
           "title": "Items",
           "type": "array"
+        },
+        "points": {
+          "anyOf": [
+            {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Points"
         }
       },
       "required": [

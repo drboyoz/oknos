@@ -33,7 +33,7 @@ def make_learner(folder: Path) -> None:
                    env=env, check=True, stdout=subprocess.DEVNULL)
     (folder / "profile.json").write_text(json.dumps(
         {"ui_lang": "en", "name": "Zeynep", "target_exam": "b1-keg", "minutes": 20, "days_per_week": 6,
-         "welcome_film_seen": True}, ensure_ascii=False), encoding="utf-8")
+         "welcome_film_seen": date.today().isoformat()}, ensure_ascii=False), encoding="utf-8")
     (folder / "coach").mkdir(exist_ok=True)
     (folder / "coach" / "message.json").write_text(json.dumps(
         {"date": date.today().isoformat(),

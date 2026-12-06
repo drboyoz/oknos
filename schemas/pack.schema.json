@@ -122,6 +122,11 @@
       },
       "title": "Replaces",
       "type": "array"
+    },
+    "mock_only": {
+      "default": false,
+      "title": "Mock Only",
+      "type": "boolean"
     }
   },
   "required": [

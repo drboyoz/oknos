@@ -212,6 +212,14 @@
           ],
           "default": null,
           "title": "Words"
+        },
+        "accepts": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Accepts",
+          "type": "array"
         }
       },
       "required": [
@@ -383,6 +391,15 @@
       "title": "Id",
       "type": "string"
     },
+    "kind": {
+      "default": "exam",
+      "enum": [
+        "exam",
+        "level"
+      ],
+      "title": "Kind",
+      "type": "string"
+    },
     "title": {
       "$ref": "#/$defs/Text"
     },
@@ -412,13 +429,21 @@
       "type": "number"
     },
     "hours_estimate": {
-      "items": {
-        "type": "integer"
-      },
-      "maxItems": 2,
-      "minItems": 2,
-      "title": "Hours Estimate",
-      "type": "array"
+      "anyOf": [
+        {
+          "items": {
+            "type": "integer"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Hours Estimate"
     },
     "pass_rule": {
       "$ref": "#/$defs/PassRule"
@@ -451,7 +476,15 @@
       "type": "array"
     },
     "watch": {
-      "$ref": "#/$defs/WatchSpec"
+      "anyOf": [
+        {
+          "$ref": "#/$defs/WatchSpec"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
     },
     "beyond_a2": {
       "default": [],
@@ -460,6 +493,41 @@
       },
       "title": "Beyond A2",
       "type": "array"
+    },
+    "after_stage": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "After Stage"
+    },
+    "exam": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Exam"
+    },
+    "note": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Text"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
     }
   },
   "required": [
@@ -470,10 +538,8 @@
     "task_prefix",
     "checked_at",
     "total_points",
-    "hours_estimate",
     "pass_rule",
-    "units",
-    "watch"
+    "units"
   ],
   "title": "Blueprint",
   "type": "object"
