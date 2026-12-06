@@ -431,55 +431,104 @@ def by_the_numbers(t, n):
     return W, H, "".join(b), "Oknos by the numbers, counted from the repository"
 
 
+AGENTS = (("Claude Code", "claude", 128), ("Codex", "codex", 84), ("GitHub Copilot", "code", 140),
+          ("OpenCode", "code", 104), ("Antigravity (experimental)", "code", 216))
+
+
 def harness(t):
-    W, H = 900, 520
+    W, H = 900, 540
     b = []
-    # the harnesses read one instruction file and one set of skills
-    for x, w, name, kind in ((90, 140, "Claude Code", "claude"), (244, 110, "Codex", "codex"),
-                             (368, 230, "Antigravity (experimental)", "code"),
-                             (612, 198, "any AGENTS.md agent", "code")):
-        b.append(chip(x, 62, w, 42, name, t, kind, size=15))
+    # five harnesses read one instruction file and one set of skills
+    x = 90
+    for name, kind, w in AGENTS:
+        b.append(chip(x, 62, w, 42, name, t, kind, size=14))
         b.append(f'<line x1="{num(x + w / 2)}" y1="104" x2="{num(x + w / 2)}" y2="138" stroke="{LINE[t]}" stroke-width="2"/>')
-    b.append(box(90, 138, 720, 104, t))
-    b.append(place(104, 150, 64, "2 2 96 116", donkey(INK[t], "working")))
-    skills = len(list((ROOT / ".agents" / "skills").glob("*/SKILL.md")))
-    b.append(label(480, 168, f"AGENTS.md  +  {skills} skills in .agents/skills/", t, 16, 600))
-    b.append(label(480, 196, "setup · import-material · coach · capture · mark · tutor · plan", t, 13, mono=True))
-    b.append(label(480, 218, "mock-exam · daily-prep · watch · rebuild-imported · write-chapter · podcast", t, 13,
-                   mono=True))
+        x += w + 12
+    b.append(box(90, 138, 720, 112, t))
+    b.append(place(104, 152, 64, "2 2 96 116", donkey(INK[t], "working")))
+    names = sorted(p.parent.name for p in (ROOT / ".agents" / "skills").glob("*/SKILL.md"))
+    b.append(label(480, 166, f"AGENTS.md  +  {len(names)} skills in .agents/skills/", t, 16, 600))
+    half = (len(names) + 1) // 2
+    b.append(label(480, 194, " · ".join(names[:half]), t, 12, mono=True))
+    b.append(label(480, 214, " · ".join(names[half:]), t, 12, mono=True))
+    b.append(label(480, 238, "one copy for every agent; the same fence for every run", t, 12, colour=MUTED[t]))
     # the files between the agent and the app
-    b.append(box(40, 330, 210, 100, t))
-    b.append(place(54, 344, 40, "0 0 100 100", ring_mark(AEGEAN[t], f"harness-ring-{t}")))
-    b.append(label(104, 366, "The app", t, 16, 600, anchor="start"))
-    b.append(label(54, 398, "browser + SQLite", t, 13, anchor="start", colour=MUTED[t]))
-    b.append(label(54, 416, "needs no agent to study", t, 13, anchor="start", colour=MUTED[t]))
-    b.append(box(340, 330, 220, 100, t, fill=PAPER[t]))
-    b.append(f'<rect x="340" y="330" width="220" height="100" rx="14" fill="none" stroke="{AEGEAN[t]}" '
+    b.append(box(40, 338, 210, 100, t))
+    b.append(place(54, 352, 40, "0 0 100 100", ring_mark(AEGEAN[t], f"harness-ring-{t}")))
+    b.append(label(104, 374, "The app", t, 16, 600, anchor="start"))
+    b.append(label(54, 406, "browser + SQLite", t, 13, anchor="start", colour=MUTED[t]))
+    b.append(label(54, 424, "needs no agent to study", t, 13, anchor="start", colour=MUTED[t]))
+    b.append(box(340, 338, 220, 100, t, fill=PAPER[t]))
+    b.append(f'<rect x="340" y="338" width="220" height="100" rx="14" fill="none" stroke="{AEGEAN[t]}" '
              'stroke-width="1.5" stroke-dasharray="5 5"/>')
-    b.append(label(450, 362, "learner/", t, 16, 600, mono=True))
-    b.append(label(450, 390, "progress, answers, writing", t, 13, colour=MUTED[t]))
-    b.append(label(450, 408, "and the coach's files", t, 13, colour=MUTED[t]))
-    b.append(arrow(244, 380, 334, 380, t, both=True))
-    b.append(label(289, 368, "saves", t, 12, colour=MUTED[t]))
-    b.append(label(289, 400, "takes in", t, 12, colour=MUTED[t]))
-    b.append(arrow(410, 324, 410, 248, t))
-    b.append(label(400, 278, "reads", t, 13, anchor="end", colour=MUTED[t]))
-    b.append(label(400, 296, "oknos report", t, 13, anchor="end", mono=True))
-    b.append(arrow(490, 248, 490, 324, t))
-    b.append(label(500, 278, "writes packs, feedback, a plan", t, 13, anchor="start", colour=MUTED[t]))
-    b.append(label(500, 296, "checked by oknos validate", t, 13, anchor="start", colour=MUTED[t]))
-    b.append(box(640, 330, 230, 100, t))
-    b.append(label(658, 358, "Coach runs", t, 16, 600, anchor="start"))
-    b.append(label(658, 382, "a tap on the Coach screen,", t, 13, anchor="start", colour=MUTED[t]))
-    b.append(label(658, 401, "or a schedule (daily-prep)", t, 13, anchor="start", colour=MUTED[t]))
-    b.append(label(658, 420, "claude -p · codex exec · agy -p", t, 11, anchor="start", mono=True, colour=MUTED[t]))
-    b.append(arrow(800, 324, 800, 248, t))
-    b.append(label(810, 290, "after a yes", t, 12, anchor="start", colour=MUTED[t]))
-    b.append(label(40, 478, "The coach writes files, never the database. Nothing about the learner leaves the computer.",
+    b.append(label(450, 370, "learner/", t, 16, 600, mono=True))
+    b.append(label(450, 398, "progress, answers, writing", t, 13, colour=MUTED[t]))
+    b.append(label(450, 416, "and the coach's files", t, 13, colour=MUTED[t]))
+    b.append(arrow(244, 388, 334, 388, t, both=True))
+    b.append(label(289, 376, "saves", t, 12, colour=MUTED[t]))
+    b.append(label(289, 408, "takes in", t, 12, colour=MUTED[t]))
+    b.append(arrow(410, 332, 410, 256, t))
+    b.append(label(400, 286, "reads", t, 13, anchor="end", colour=MUTED[t]))
+    b.append(label(400, 304, "oknos report --for", t, 13, anchor="end", mono=True))
+    b.append(arrow(490, 256, 490, 332, t))
+    b.append(label(500, 286, "writes packs, feedback, a plan", t, 13, anchor="start", colour=MUTED[t]))
+    b.append(label(500, 304, "checked by oknos validate", t, 13, anchor="start", colour=MUTED[t]))
+    b.append(box(640, 338, 230, 100, t))
+    b.append(label(658, 364, "Coach runs", t, 16, 600, anchor="start"))
+    b.append(label(658, 386, "a tap, or a schedule, after a yes", t, 12, anchor="start", colour=MUTED[t]))
+    b.append(label(658, 406, "claude -p · codex exec ·", t, 11, anchor="start", mono=True, colour=MUTED[t]))
+    b.append(label(658, 422, "copilot -p · opencode run · agy -p", t, 11, anchor="start", mono=True, colour=MUTED[t]))
+    b.append(arrow(800, 332, 800, 256, t))
+    b.append(label(40, 486, "The coach writes files, never the database. A run writes only in learner/ and content/private/,",
                    t, 14, anchor="start", colour=MUTED[t]))
-    return W, H, "".join(b), (f"The harness: Claude Code, Codex, Antigravity or any agent reads AGENTS.md and {skills} skills, "
-                              "reads the learner's report and writes files the app takes in; a run starts from the "
-                              "Coach screen or a schedule")
+    b.append(label(40, 506, "has no shell and cannot read the keys file. Nothing about the learner leaves the computer.",
+                   t, 14, anchor="start", colour=MUTED[t]))
+    return W, H, "".join(b), (f"The harness: Claude Code, Codex, GitHub Copilot, OpenCode or Antigravity reads AGENTS.md "
+                              f"and {len(names)} skills, reads the learner's report and writes files the app takes in; "
+                              "a run starts from the Coach screen or a schedule")
+
+
+# A daily prep, measured (docs/AGENT-PLANS.md, "What was changed to cut the cost"): the baseline is the average of
+# five real runs on Opus 5 (2026-12-02 to 06); the other two are one run each on a frozen copy of the same day's
+# record, with the app doing the routine steps (2026-12-06). API-equivalent dollars, as Claude Code reports them.
+PREP_RUNS = (("Before: Opus 5, the agent did every step", "average of 5 real runs", 11.88, 81, 31),
+             ("Opus 5, the app does the routine steps", "1 run, a frozen copy", 2.59, 16, 9),
+             ("Sonnet 5.5, the default now", "1 run, a frozen copy", 0.70, 10, 1.7))
+
+
+def run_steps(t):
+    W, H = 900, 560
+    b = []
+    cols = (("The app, before", "code", ("oknos report --for <skill>", "what is due today", "transcribe recordings")),
+            ("The agent", "claude", ("write the exercises", "mark the writing", "write a podcast script")),
+            ("The app, after", "code", ("oknos validate", "one round of fixes", "reload, voice, podcast")))
+    for i, (title, kind, steps) in enumerate(cols):
+        x = 40 + i * 290
+        b.append(label(x, 74, title, t, 15, 600, anchor="start"))
+        for j, step in enumerate(steps):
+            b.append(chip(x, 88 + j * 50, 240, 40, step, t, kind, size=13, mono=step.startswith("oknos")))
+        if i < 2:
+            b.append(arrow(x + 246, 163, x + 284, 163, t))
+    b.append(label(40, 266, "The agent gets no shell and only the judgement. When nothing is due, no agent starts.",
+                   t, 13, anchor="start", colour=MUTED[t]))
+    b.append(f'<line x1="40" y1="290" x2="860" y2="290" stroke="{LINE[t]}" stroke-width="1.5"/>')
+    b.append(label(40, 322, "A daily prep, measured", t, 15, 600, anchor="start"))
+    top = max(r[2] for r in PREP_RUNS)
+    for i, (name, how, usd, turns, minutes) in enumerate(PREP_RUNS):
+        y = 344 + i * 58
+        b.append(label(40, y + 14, name, t, 13, 600, anchor="start"))
+        b.append(label(40, y + 32, how, t, 12, anchor="start", colour=MUTED[t]))
+        w = max(4, 430 * usd / top)
+        b.append(f'<rect x="330" y="{num(y)}" width="{num(w)}" height="22" rx="5" fill="{AEGEAN[t]}"'
+                 f'{"" if i == len(PREP_RUNS) - 1 else " fill-opacity=\"0.45\""}/>')
+        b.append(label(330 + w + 8, y + 16, f"${usd:.2f}", t, 14, 700, anchor="start"))
+        b.append(label(330, y + 40, f"{turns} turns · {minutes:g} minutes", t, 12, anchor="start", colour=MUTED[t]))
+    b.append(label(40, 530, "API-equivalent dollars: what the tokens would cost at API prices (a subscription bills none "
+                   "of it per token).", t, 12, anchor="start", colour=MUTED[t]))
+    b.append(label(40, 548, "Opus 5, not 5.5: an older command-line Claude Code ran it. One run per model is a first "
+                   "measure: docs/AGENT-PLANS.md.", t, 12, anchor="start", colour=MUTED[t]))
+    return W, H, "".join(b), ("A coach run: the app prepares and checks, the agent only judges; a daily prep went from "
+                              "$11.88, 81 turns and 31 minutes to $0.70, 10 turns and 1.7 minutes on a frozen copy")
 
 
 def pipelines(t, n):
@@ -558,6 +607,7 @@ def developer_diagrams():
     for t in ("light", "dark"):
         diagram("by-the-numbers", t, by_the_numbers(t, n))
         diagram("harness", t, harness(t))
+        diagram("run-steps", t, run_steps(t))
         diagram("who-made-what", t, pipelines(t, n))
         diagram("how-it-is-built", t, build_loop(t, n))
 

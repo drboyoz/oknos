@@ -15,7 +15,7 @@
 <h3 align="center">Learn Greek the lazy way. Your agent does the rest.</h3>
 <p align="center"><em>You plait the rope. The donkey carries the load.</em></p>
 
-<p align="center"><a href="#quick-start"><b>I want to learn Greek</b></a> &nbsp;·&nbsp; <a href="#built-and-run-by-agents"><b>I want to see how agents build it</b></a></p>
+<p align="center"><a href="#only-in-oknos"><b>I want to learn Greek</b></a> &nbsp;·&nbsp; <a href="#built-and-run-by-agents"><b>I build with agents</b></a> &nbsp;·&nbsp; <a href="docs/FOR-RECRUITERS.md"><b>I'm hiring: Oknos in two minutes</b></a></p>
 
 <p align="center">
   <a href="https://github.com/soulipaco/oknos/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/soulipaco/oknos/ci.yml?branch=main&style=flat-square&label=CI&labelColor=1e2a32" alt="CI status on Ubuntu and Windows"></a>
@@ -26,7 +26,7 @@
   <img src="https://img.shields.io/badge/runs-on_your_computer_only-1f5f8b?style=flat-square&labelColor=1e2a32" alt="Runs on your computer only">
 </p>
 
-**Oknos** is a Greek learning app for people who live in Greece and need a certificate: the **A2 + history** exam for long-term residence, or **Ελληνομάθεια B1**. It is made for people who tried before and stopped. It runs **only on your own computer**, and the coding agent you already use (Claude Code, Codex, GitHub Copilot or Antigravity) installs it, runs it and **coaches you from inside the app**.
+**Oknos** is a Greek learning app for people who live in Greece and need a certificate: the **A2 + history** exam for long-term residence, or **Ελληνομάθεια B1**. It is made for people who tried before and stopped. It runs **only on your own computer**, and the coding agent you already use (Claude Code, Codex, GitHub Copilot, OpenCode or Antigravity) installs it, runs it and **coaches you from inside the app**.
 
 <p align="center"><a href="https://oknos-demo.onrender.com"><b>▶ Try the live demo</b></a> (nothing to install; it may take a minute to wake up) &nbsp;·&nbsp; <a href="CHANGELOG.md">What's new in 0.6.0</a></p>
 
@@ -88,11 +88,25 @@ A level test is advice, not a certificate, and the scores for writing and speaki
 
 **Just want to look first?** Open the [live demo](https://oknos-demo.onrender.com). It is the whole app with a demo learner who has practised for 24 days: the book, the practice, the exam screens, the progress, the podcasts and the films. Everyone shares that learner, nothing you type is kept, and it starts afresh every day. The free server sleeps when nobody visits, so the first visit can take a minute. What the demo leaves out is the coach and the chat.
 
-**With an agent** (the easiest way): install an agent such as the Claude desktop app (Claude Code) or Codex, sign in, and say:
+**With an agent** (the easiest way): install an agent such as the Claude desktop app (Claude Code) or Codex and sign in, or, with no account at all, OpenCode. Then say:
 
 > **"Download `https://github.com/soulipaco/oknos` and set it up for me."**
 
 The agent installs what is needed, starts the app and puts an **Oknos** shortcut on your desktop. After that, double-click **Oknos** whenever you want to study; you don't need the agent open for that. (Already have the code? Open the folder in your agent and say "set this up for me". The agent's steps are in [`.agents/skills/setup/SKILL.md`](.agents/skills/setup/SKILL.md).)
+
+### What an agent costs
+
+Oknos is free, and studying with it needs no agent. The coach runs on the agent you install, on that agent's own plan:
+
+| Agent | On its free plan | The cheapest plan for a daily prep every evening |
+|---|---|---|
+| **OpenCode** | Free models, no account: the chat, and a short run now and then | Not advised on the free models |
+| **GitHub Copilot** | Free plan with an unpublished monthly allowance: the chat and some runs | Copilot Pro, $10 a month |
+| **Antigravity** (experimental) | A small weekly quota: the chat and an occasional run | Google AI Pro, $19.99 a month |
+| **Claude Code** | Not on the free plan | Claude Pro, $20 a month |
+| **Codex** | Unclear on ChatGPT's free plan | ChatGPT Plus, $20 a month |
+
+Prices are from the vendors' own pages on 2026-12-06; what fits a plan is our estimate, worked out in [docs/AGENT-PLANS.md](docs/AGENT-PLANS.md). On a free plan, leave the daily prep off or run it a few times a week: everything else in the app works without it. The app counts what every run and chat turn used (Settings → This computer → "What your agents cost"), and your voice-service keys go in Settings → Keys, tested with one tap. One daily prep on Claude Code with Sonnet 5.5 took 1.7 minutes and about $0.70 of usage at API prices (measured once, on a copy of a learner's record).
 
 ### Without an agent
 
@@ -233,24 +247,42 @@ Two short painted films (about 45 seconds each) tell the story: **Oknos and the 
 
 <img src="docs/brand/donkey-ready-light.svg" alt="" width="64" align="right">
 
-Oknos is a working example of an app that coding agents build, install and run. Claude Code wrote the code, the tests, the docs, both books and the design system. Codex drew the pictures and the films. Google's speech services voiced everything the repo ships. The maintainer decided what to build, listened, looked, and said yes or no. Every step is in the repo, with numbers you can check.
+Oknos is one person's project, built and run by coding agents. The maintainer decided what to build, looked, listened and said yes or no. Claude Code wrote the code, the tests, the docs and both books; Codex drew the pictures; Google's voices read what ships. It is not a demo of agents for their own sake: its maintainer studies with it every day. The parts below are what a developer can take away. *(Hiring? [Oknos in two minutes](docs/FOR-RECRUITERS.md).)*
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/by-the-numbers-dark.svg">
-  <img src="docs/img/by-the-numbers-light.svg" alt="Oknos by the numbers: chapters in two open books, words with meanings, word pictures, scenes and film frames, shipped voice clips, agent skills, tests and commits, all counted from the repository by scripts/make_brand.py.">
+  <img src="docs/img/by-the-numbers-light.svg" alt="Oknos by the numbers: 38 chapters in two open books, 2,780 words with meanings, 1,251 word pictures, 48 scenes and film frames, 10,561 shipped voice clips, 15 agent skills, 607 tests and 215 commits since 2026-11-15, all counted from the repository by scripts/make_brand.py.">
 </picture>
 
 ### One harness, any agent
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/harness-dark.svg">
-  <img src="docs/img/harness-light.svg" alt="Claude Code, Codex, Antigravity (experimental) or any agent that reads AGENTS.md uses the same 13 skills. The agent reads the learner's report with oknos report and writes packs, feedback and a plan into the learner folder, which oknos validate checks and the app takes in. A coach run starts from a tap on the Coach screen or from a schedule such as daily-prep, as claude -p, codex exec or agy -p, after the learner says yes.">
+  <img src="docs/img/harness-light.svg" alt="Claude Code, Codex, GitHub Copilot, OpenCode and Antigravity (experimental) read the same AGENTS.md and 15 skills. The agent reads the learner's report with oknos report --for a skill and writes packs, feedback and a plan into the learner folder, which oknos validate checks and the app takes in. A coach run starts from a tap or a schedule, after a yes, as claude -p, codex exec, copilot -p, opencode run or agy -p. A run writes only in learner/ and content/private/, has no shell and cannot read the keys file.">
 </picture>
 
-- **[`AGENTS.md`](AGENTS.md)** is the one instruction file for every harness (`CLAUDE.md` only imports it). It holds the current state, the commands and the rules, and is updated as the work lands.
-- **14 skills** in [`.agents/skills/`](.agents/skills/), one copy each, for every agent alike: from `setup` and `coach` to `write-chapter` and `podcast`. A learner says "coach" or "make me a plan", or taps it on the Coach screen, and the skill says what to do.
-- **The coach works only through files.** It reads one JSON report (`oknos report`) and writes item packs, feedback and a plan; `oknos validate` checks them and the app takes them in. It never touches the database, and studying never needs it.
-- **Runs from the app, fenced per agent.** The Coach screen starts a run headless (`claude -p`, `codex exec`, `copilot -p`, `opencode run` or `agy -p`) after a sheet with its time and cost. Claude Code may write only in the learner folder; Codex runs in its own sandbox there; GitHub Copilot by its allow and deny rules, with no shell; OpenCode by its rules for that call only, with no shell and a `git status` check; Antigravity, experimental, runs under deny rules and a `git status` check that fails the run if anything else changed. `daily-prep` and `watch` can also run on a schedule, after the learner's yes.
+- **One instruction file, skills in plain Markdown.** [`AGENTS.md`](AGENTS.md) is read by every harness (`CLAUDE.md` only imports it); the long detail lives in [`docs/STATE.md`](docs/STATE.md), so it is not read again on every turn. **15 skills** in [`.agents/skills/`](.agents/skills/) start from what a learner would say ("coach", "mark my writing", "bu dersin podcast'ini yap"); one copy each, and a test keeps Claude Code's pointers in step.
+- **The agent works only through files.** It reads one JSON report (`oknos report --for <skill>`, cut to what that skill reads) and writes item packs, feedback and a plan. `oknos validate` checks them, the Greek included, and the app takes them in. The agent never touches the database, so any harness that can read and write files can coach, and an agent's mistake cannot damage a learner's record.
+- **Five agents behind one fence.** Every run writes only in the learner's folders, has no shell, cannot read the keys file, and reaches the web only for the skills that read it; the chat only reads. Each agent holds that fence its own way, and each fence was probed (writes outside, commands, the keys file) before it was trusted ([docs/DEVELOPING.md](docs/DEVELOPING.md)):
+
+  | Agent | How the fence is held | Tried with |
+  |---|---|---|
+  | **Claude Code** (`claude -p`) | a fixed list of tools, writes allowed in the learner's folders only | the scheduled runs, every day |
+  | **Codex** (`codex exec`) | its own sandbox, writable in the learner folder only | the chat and coach runs |
+  | **GitHub Copilot** (`copilot -p`) | allow and deny rules, at most 300 AI credits a run | two chat turns, one run |
+  | **OpenCode** (`opencode run`) | deny-first rules for that call only, then a `git status` check | two chat turns, one run, on a free model |
+  | **Antigravity** (`agy -p`), experimental | deny rules, then a `git status` check; it cannot stop a new file outside the repository | one chat turn, one run |
+
+### The app does the routine, the agent does the judgement
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/run-steps-dark.svg">
+  <img src="docs/img/run-steps-light.svg" alt="A coach run in three columns. The app, before: oknos report for the skill, what is due today, transcribe recordings. The agent: write the exercises, mark the writing, write a podcast script. The app, after: oknos validate, one round of fixes, reload, voice and podcast. Below, a daily prep measured: before, Opus 5 doing every step, $11.88, 81 turns and 31 minutes (average of 5 real runs); Opus 5 with the app's steps, $2.59, 16 turns, 9 minutes; Sonnet 5.5, the default now, $0.70, 10 turns, 1.7 minutes (one run each on a frozen copy). API-equivalent dollars. Opus 5, not 5.5: an older command-line Claude Code ran it.">
+</picture>
+
+- **Measured first.** Every run and chat turn adds a line to `learner/usage.jsonl`: the agent, the model, turns, tokens, seconds, and dollars with what they mean (API-equivalent, an estimate, AI credits or a quota meter). Settings and `oknos usage` show it. The first count showed where a daily prep's money went: 62% of its turns, and 47% of its cost, were steps the app could do, each one re-reading a context that averaged about 168k tokens.
+- **Then cut.** Before a run, the app writes the skill's report, decides what is due today (and starts no agent when nothing is) and transcribes recordings. After it, the app validates, gives the agent one round of fixes in the same conversation, then reloads, builds the voice and renders the podcast. A scheduled exam-dates check fetches the official pages first and starts its agent only when one changed. Each change has a switch back.
+- **The model chosen by measurement, not by default.** The same daily prep on Opus 5, Sonnet 5.5 and Haiku 5.5, the three sets reviewed blind by Opus: Sonnet's was the most reliable at about a quarter of Opus 5's cost; Haiku's had wrong answer keys and taught a wrong rule. So runs use Sonnet 5.5, and Haiku only copies exam dates. One run per model is a first measure, and the learner's ⚑ reports on the coming days are the check. Every Opus figure here is **Opus 5, not Opus 5.5**: the command-line Claude Code on the maintainer's machine was too old for 5.5 and fell back to it, now fixed. Opus 5.5 would cost about 57% of Opus 5 on the same tokens (an estimate); how it would rank is not measured. Everything is in [docs/AGENT-PLANS.md](docs/AGENT-PLANS.md), with what each vendor's free plan can do.
 
 ### Who made what
 
@@ -261,27 +293,24 @@ Oknos is a working example of an app that coding agents build, install and run. 
 
 | | What it did here |
 |---|---|
-| **Claude Code** (Opus) | The app, the tests, the docs and the skills; the golden chapters and the review of every other one; the review of every picture; the podcast scripts; the "Defter" design, from three directions the maintainer chose between. Every commit. |
-| **Claude Code subagents** (Sonnet) | The drafts of the book chapters, 3–5 at a time, and the meanings of the book's words. |
+| **Claude Code** (Opus) | The app, the tests, the docs and the skills; the golden chapters and the review of every other one; the review of every picture; the podcast scripts; the "Defter" design, from three directions the maintainer chose between. Nearly every commit. |
+| **Claude Code subagents** (Sonnet) | The drafts of the book chapters, 3–5 at a time, the level tests' forms, and the meanings of the book's words. |
 | **Codex** (an image model) | The word pictures, the story's scenes and the films' frames, from Claude's prompts, started headless with `codex exec`. |
 | **Google** (Chirp 3 HD, Gemini TTS) | The voice clips and podcast episodes the repo ships, and the films' narration. |
 | **Plain code** | The film player, the films' wind and cicadas (made from numbers), these diagrams and the screenshots. |
 
-The Oknos book was first written to follow a commercial textbook's syllabus. Before it was opened, its text was checked against that textbook and the passages too close to it were rewritten. The voices were chosen by listening tests, and the repo's guard refuses audio from a service whose terms do not allow sharing it.
+Every draft a model wrote was reviewed by another pass before it shipped: Opus reviewed each chapter against a written checklist (170 Greek fixes and 191 teaching fixes across the Oknos book), solved each level test blind, and looked at every picture. The Oknos book was first written to follow a commercial textbook's syllabus; before it was opened, its text was checked against that textbook and the passages too close to it were rewritten. The voices were chosen by listening tests, and the repo's guard refuses audio from a service whose terms do not allow sharing it.
 
-<details>
-<summary><b>How the code is built: parallel sessions in git worktrees</b></summary>
-<br>
+### Parallel sessions, one checked `main`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/how-it-is-built-dark.svg">
   <img src="docs/img/how-it-is-built-light.svg" alt="One coordinating Claude Code session starts side sessions, each in its own git worktree and branch. Their work passes the checks (oknos guard, pytest, oknos validate), then main moves forward by fast-forward only. A push happens only when the maintainer asks, and CI runs on Ubuntu and Windows.">
 </picture>
 
-One Claude Code session coordinates; side sessions do one task each (a batch of pictures, the book's voice, the design system, a release), each in its own git worktree. Their work lands on `main` by fast-forward after three checks: `oknos guard` (nothing private, no local paths, only publishable audio), `pytest`, and `oknos validate` on the open content. CI runs the same three on Ubuntu and Windows. A release is a tag on `main` with its [changelog](CHANGELOG.md) entry, published only with the maintainer's yes.
-</details>
+One Claude Code session coordinates, often steered from the maintainer's phone; side sessions do one task each (a batch of pictures, the book's voice, the design system, this README), each in its own git worktree or on its own files, and leave hand-over notes outside the repo. Their work lands on `main` by fast-forward after three checks: `oknos guard` (nothing from a learner, no private content, no local paths, only publishable audio), `pytest`, and `oknos validate` on the open content. A pre-push hook runs the guard, and CI runs all three on Ubuntu and Windows. A push, a tag or a release waits for the maintainer's yes.
 
-**The full story**, with the costs, the review numbers and what no person has checked: [docs/BUILT-WITH-AGENTS.md](docs/BUILT-WITH-AGENTS.md).
+**The full story**, with the review numbers and what no person has checked: [docs/BUILT-WITH-AGENTS.md](docs/BUILT-WITH-AGENTS.md).
 
 ## Honest by design
 

@@ -12,11 +12,12 @@ The numbers are counted from the repository by `scripts/make_brand.py` when the 
 ## Contents
 
 1. [Two jobs for agents](#1-two-jobs-for-agents)
-2. [The harness: one instruction file, 14 skills](#2-the-harness-one-instruction-file-14-skills)
-3. [Who made what](#3-who-made-what)
-4. [How the code is built: parallel sessions](#4-how-the-code-is-built-parallel-sessions)
-5. [What the agents may not do](#5-what-the-agents-may-not-do)
-6. [What is not checked by a person](#6-what-is-not-checked-by-a-person)
+2. [The harness: one instruction file, 15 skills](#2-the-harness-one-instruction-file-15-skills)
+3. [What a run costs, and how it was cut](#3-what-a-run-costs-and-how-it-was-cut)
+4. [Who made what](#4-who-made-what)
+5. [How the code is built: parallel sessions](#5-how-the-code-is-built-parallel-sessions)
+6. [What the agents may not do](#6-what-the-agents-may-not-do)
+7. [What is not checked by a person](#7-what-is-not-checked-by-a-person)
 
 ## 1. Two jobs for agents
 
@@ -25,15 +26,15 @@ An agent works on Oknos in two roles, and the repo is laid out for both:
 - **Building it.** The maintainer develops the app with Claude Code. The app was built phase by phase from written prompts (`docs/prompts/`, from the spec to the podcasts), and every decision is in `docs/DESIGN.md` and `docs/SPEC.md`.
 - **Running it for a learner.** A learner with no technical background clones the repo and tells their agent "set this up for me". From then on the agent installs, starts and updates the app, and acts as the learner's Greek coach. The app itself never needs an agent: the daily study session is the web app alone.
 
-## 2. The harness: one instruction file, 14 skills
+## 2. The harness: one instruction file, 15 skills
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/harness-dark.svg">
-  <img src="img/harness-light.svg" alt="Claude Code, Codex, Antigravity (experimental) or any agent that reads AGENTS.md uses the same 13 skills. The agent reads the learner's report with oknos report and writes packs, feedback and a plan into the learner folder, which oknos validate checks and the app takes in. A coach run starts from a tap on the Coach screen or from a schedule such as daily-prep, as claude -p, codex exec or agy -p, after the learner says yes.">
+  <img src="img/harness-light.svg" alt="Claude Code, Codex, GitHub Copilot, OpenCode and Antigravity (experimental) read the same AGENTS.md and 15 skills. The agent reads the learner's report with oknos report --for a skill and writes packs, feedback and a plan into the learner folder, which oknos validate checks and the app takes in. A coach run starts from a tap or a schedule, after a yes, as claude -p, codex exec, copilot -p, opencode run or agy -p. A run writes only in learner/ and content/private/, has no shell and cannot read the keys file.">
 </picture>
 
-- **One instruction file for every harness.** [`AGENTS.md`](../AGENTS.md) is the canonical file; `CLAUDE.md` only imports it. It holds the current state, the commands and the guardrails, and it is kept up to date as the work goes on, so a new session starts from the facts.
-- **14 skills, one copy each.** The canonical copy of each skill is `.agents/skills/<name>/SKILL.md`, the folder Codex and other harnesses read. `.claude/skills/<name>/SKILL.md` only points to it for Claude Code, and `tests/test_skills.py` keeps the two in step. Each skill starts from what a learner would say ("coach", "mark my writing", "bu dersin podcast'ini yap"):
+- **One instruction file for every harness.** [`AGENTS.md`](../AGENTS.md) is the canonical file; `CLAUDE.md` only imports it. It holds a short current state, the commands and the guardrails; the long account of what is built is in [`docs/STATE.md`](STATE.md), read only when needed, because every session and every run reads `AGENTS.md` again on every turn. Both are kept up to date as the work goes on, so a new session starts from the facts.
+- **15 skills, one copy each.** The canonical copy of each skill is `.agents/skills/<name>/SKILL.md`, the folder Codex and other harnesses read. `.claude/skills/<name>/SKILL.md` only points to it for Claude Code, and `tests/test_skills.py` keeps the two in step. Each skill starts from what a learner would say ("coach", "mark my writing", "bu dersin podcast'ini yap"):
 
   | Skill | What it does |
   |---|---|
@@ -45,6 +46,7 @@ An agent works on Oknos in two roles, and the repo is laid out for both:
   | `tutor` | live conversation practice and role-play, also from a phone |
   | `plan` | a week-by-week plan to a real exam date, with an honest verdict |
   | `mock-exam` | a timed mock in the real format, then marks it |
+  | `level-test` | another form of a level test of the book, checked twice and solved blind |
   | `official-papers` | the real past papers, downloaded after a yes, as private timed mocks checked against the official key |
   | `daily-prep` | tomorrow's practice, on a schedule |
   | `watch` | exam and course dates from the official pages |
@@ -53,12 +55,32 @@ An agent works on Oknos in two roles, and the repo is laid out for both:
   | `podcast` | a podcast lesson: a script first, then checked, cast and voiced |
 
   The coaching skills share one rulebook, [`docs/COACHING.md`](COACHING.md).
-- **The coach works only through files.** The agent never touches the database. It reads one JSON document, `uv run oknos report` (readiness per exam unit, coverage, the plan's progress, chapters read, recent mistakes). It writes files into the learner's folder: item packs, `feedback/<id>.json`, `coach/plan.json`, a note for the home screen. `uv run oknos validate learner` checks them, including a lint for the Greek, and the app takes them in. So any harness that can read and write files can coach, and a learner's history is never at the mercy of an agent's mistake.
+- **The coach works only through files.** The agent never touches the database. It reads one JSON document, `uv run oknos report` (readiness per exam unit, coverage, the plan's progress, chapters read, recent mistakes); a run gets `oknos report --for <skill>`, only the sections that skill reads. It writes files into the learner's folder: item packs, `feedback/<id>.json`, `coach/plan.json`, a note for the home screen. `uv run oknos validate learner` checks them, including a lint for the Greek, and the app takes them in. So any harness that can read and write files can coach, and a learner's history is never at the mercy of an agent's mistake.
 - **Runs from the app, and on a schedule.** The Coach screen (`?coach`) lists what the agent can do for the learner (a check-in, marking, tomorrow's practice, a plan, a mock exam, a podcast script) and starts one on a tap, after a sheet that says its time and cost; the server starts it as its own process, one run at a time, and shows the agent's current step and, at the end, its summary. With the learner's yes, `uv run oknos schedule add` sets up `daily-prep` (every evening) and `watch` (once a week) in the computer's own scheduler: Windows Task Scheduler, cron, or launchd (the last two written but untested). Every run is logged, and a failed one shows on the home screen.
-- **Three agents, each fenced its own way.** A run is headless: `claude -p`, `codex exec` or `agy -p`, the one the learner chose in Settings → Agents (Claude Code when none is chosen). Claude Code gets a fixed list of allowed tools, with writes only in the learner folder and `content/private/`. Codex runs in its own sandbox in the learner folder; as the sandbox cannot start the app's Python, the app does the `oknos` steps before and after it (the report in, `oknos validate` out, one round of fixes). Antigravity is experimental: its own modes did not keep a headless run in its folder when probed, so a run is fenced by deny rules (no commands, no keys file, writes refused everywhere in the repository but those two folders), and the app compares `git status` before and after and fails the run if anything else changed. How each was probed is in [`docs/DEVELOPING.md`](DEVELOPING.md#antigravity).
+- **Five agents behind one fence.** A run is headless: `claude -p`, `codex exec`, `copilot -p`, `opencode run` or `agy -p`, the one the learner chose in Settings → Agents (Claude Code when none is chosen). Whatever the agent, a run writes only in the learner folder and `content/private/`, has no shell (the app runs every `oknos` step around it), cannot read the keys file, and reaches the web only for the skills that read it. Each agent holds that its own way:
+  - **Claude Code:** a fixed list of tools (`Read, Grep, Glob, Write, Edit`, plus the web for the skills that read it), writes allowed only in those two folders, no MCP servers.
+  - **Codex:** its own sandbox, writable only in the learner folder (and `content/private/`).
+  - **GitHub Copilot:** allow and deny rules, with a cap of 300 AI credits a run; its result card shows the credits spent.
+  - **OpenCode:** deny-first rules for that call only (`--standalone`, as the shared background server ignored a call's rules in a probe), API keys kept out of its environment, and a `git status` check after the run.
+  - **Antigravity**, experimental: its own modes did not keep a headless run in its folder when probed, so a run is fenced by deny rules and the app compares `git status` before and after and fails the run if anything else changed. It cannot stop a new file outside the repository, and the screen says so.
+
+  How each was probed is in [`docs/DEVELOPING.md`](DEVELOPING.md) (Antigravity, GitHub Copilot, OpenCode).
 - **The chat and the voice chat.** A panel beside every screen lets the learner talk to their own agent; each message carries what is on screen, the agent only reads, and what it can do it offers as buttons the learner taps. The voice chat is a spoken conversation through Codex's realtime voice (`codex app-server`), which Codex marks experimental; it is off until the learner's yes, because their voice goes to OpenAI.
 
-## 3. Who made what
+## 3. What a run costs, and how it was cut
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/run-steps-dark.svg">
+  <img src="img/run-steps-light.svg" alt="A coach run in three columns. The app, before: oknos report for the skill, what is due today, transcribe recordings. The agent: write the exercises, mark the writing, write a podcast script. The app, after: oknos validate, one round of fixes, reload, voice and podcast. Below, a daily prep measured: before, Opus 5 doing every step, $11.88, 81 turns and 31 minutes (average of 5 real runs); Opus 5 with the app's steps, $2.59, 16 turns, 9 minutes; Sonnet 5.5, the default now, $0.70, 10 turns, 1.7 minutes (one run each on a frozen copy). API-equivalent dollars. Opus 5, not 5.5: an older command-line Claude Code ran it.">
+</picture>
+
+- **Everything is counted.** Every agent run and every chat turn adds one line to `learner/usage.jsonl` (`src/oknos/usage.py`): when, what, the agent and model, seconds, turns, tokens (in, out, cache read, cache write), and dollars with what they are: `api` for Claude Code's own `total_cost_usd` (what the tokens would cost at API prices; a Pro or Max plan bills none of it per token), `estimate` for Codex, `credits` for Copilot, `quota` for Antigravity's weekly meter. Settings → This computer and `uv run oknos usage` show it by week, by kind of work and by model.
+- **The first count** (2026-12-06, the maintainer's machine, all on Claude Code with Opus 5, not Opus 5.5: the command-line Claude Code there was 2.1.233, too old for 5.5, so its default and its `opus` alias both ran Opus 5; it was updated on 2026-12-07, and Oknos now asks for Opus 5.5 by its full name): 18 runs since 2026-11-20, about $143 API-equivalent. A daily prep averaged **$11.88, 81 turns and 31 minutes**. What it wrote was small (about 85k output tokens); the cost was the context read again on every turn, which started at about 57k tokens and averaged about 168k. **62% of the turns and 47% of the cost were steps the app could do.**
+- **The cut** (`src/oknos/runsteps.py`, `src/oknos/watchgate.py`). Before a run the app writes `oknos report --for <skill>`, decides from the record which parts of a daily prep are due (exercises and how many, marking, the personal and chapter episodes), tells the agent to skip the rest, and starts no agent when nothing is due. After it, the app validates (and checks a new podcast script), gives the agent one round of fixes in the same conversation, then reloads, builds the voice and renders the episode. Runs get a smaller start: only the tools they use, no MCP servers, `--effort medium`, and an `AGENTS.md` whose long state moved to `docs/STATE.md`. A scheduled exam-dates check fetches the official pages first and starts its agent only when one changed (or every five weeks). Each change has a switch back in Settings → Agents.
+- **The model, chosen by a blind review.** The same daily prep, with the changes, on three copies of the same day's record: Opus 5 took 9 minutes and $2.59, Sonnet 5.5 1.7 minutes and $0.70, Haiku 5.5 2.4 minutes and $0.03. Opus reviewed the three sets blind against the coaching rules: Sonnet's had about 5 errors per 10 items, Opus 5's about 9 (long explanations with confident wrong claims), Haiku's about 11, with wrong answer keys and one wrong rule taught. So runs use Sonnet 5.5 by default, asked for by full name, and Haiku 5.5 only copies exam dates. Opus 5.5 was not in the comparison: on the same tokens it would cost about 57% of Opus 5 (an estimate), and whether it would rank above Sonnet 5.5 is not measured.
+- **What is not shown yet.** These are one run per model on a frozen copy. The next scheduled runs' lines in `oknos usage` are the check on the cost, and the learner's ⚑ reports on the coach's items over the next two weeks are the check on the quality. The full account, with what each vendor's free plan can do: [`docs/AGENT-PLANS.md`](AGENT-PLANS.md).
+
+## 4. Who made what
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/who-made-what-dark.svg">
@@ -67,7 +89,7 @@ An agent works on Oknos in two roles, and the repo is laid out for both:
 
 | Tool | What it did here |
 |---|---|
-| **Claude Code** (Opus) | Wrote the app (Python, FastAPI, SQLite, a no-build front end), the tests, the docs and the skills. Coordinates the work across sessions. Wrote the golden chapters and reviewed every other chapter. Reviews every picture. Writes the podcast scripts. Every commit in this repo was made with it. |
+| **Claude Code** (Opus) | Wrote the app (Python, FastAPI, SQLite, a no-build front end), the tests, the docs and the skills. Coordinates the work across sessions. Wrote the golden chapters and reviewed every other chapter. Reviews every picture. Writes the podcast scripts. Nearly every commit in this repo was made with it (210 of the first 215). |
 | **Claude Code subagents** (Sonnet) | Drafted the book chapters from an approved outline, 3–5 at a time. Wrote the meanings of the book's 2,780 words, and the glossary of the words the open content shows. |
 | **Codex** (its image model) | Drew the word pictures, the story's scenes and the films' frames. Claude Code starts it headless with a short brief. |
 | **Google Cloud Text-to-Speech** (Chirp 3 HD) | Voiced every Greek text of the open content: the clips in `content/open-voice/`, so a fresh clone sounds right with no key. Voices the book's shipped podcast episodes (`content/open-podcasts/`). |
@@ -110,7 +132,7 @@ The background sound is **made from numbers**. `scripts/film_ambience.py` builds
 
 An episode is a script first (`script.json`: parts, lines in Greek, Turkish or English, speakers, speed, pauses, gaps to repeat). The agent writes it with the `podcast` skill from the chapter. `uv run oknos podcast check` checks it and prints the characters a render will spend. `render` casts each person a voice of their own (`src/oknos/casting.py`), voices the lines a service can act together as one dialogue, and joins it all with ffmpeg into one mp3 for the app's Podcast page. A learner's episodes are made with their own keys and stay in `learner/`. The book's 26 chapter episodes also ship with the repo (`content/open-podcasts/`), voiced by Google only, so a fresh clone can listen with no key.
 
-## 4. How the code is built: parallel sessions
+## 5. How the code is built: parallel sessions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/how-it-is-built-dark.svg">
@@ -123,7 +145,7 @@ An episode is a script first (`script.json`: parts, lines in Greek, Turkish or E
 - **Releases.** Changes land on `main` as they always did; a release names a point on it. The first is 0.5.0 (2026-12-03): the version in `pyproject.toml`, `CHANGELOG.md` in Keep a Changelog style, a tag and a GitHub Release, published only with the maintainer's yes ([`docs/DEVELOPING.md`](DEVELOPING.md#making-a-release)).
 - **The agent's memory is the repo.** `AGENTS.md` is updated as the work lands (the current state, the numbers, the known limits), so the next session, in any harness, starts from what is true now.
 
-## 5. What the agents may not do
+## 6. What the agents may not do
 
 These are rules in `AGENTS.md`, and the code holds most of them:
 
@@ -133,9 +155,9 @@ These are rules in `AGENTS.md`, and the code holds most of them:
 - **Commit private material.** The guard stops it, in the tests, the pre-push hook and CI.
 - **Push, or set up a schedule, without a yes.** Scheduled runs wait for the learner's yes, and pushes wait for the maintainer's.
 
-Antigravity, Google's agent, is an option in the app since 0.5.0: the chat's agent (read-only) and, experimental, the agent of the coach's runs. Nothing in this repo was made with it.
+Antigravity (since 0.5.0), GitHub Copilot (0.6.0) and OpenCode (after 0.6.0) are options in the app: the chat's agent, read-only, and the agent of the coach's runs (experimental for Antigravity). They were probed and tried for that; nothing in this repo was made with them.
 
-## 6. What is not checked by a person
+## 7. What is not checked by a person
 
 Said plainly, so nobody mistakes it for more:
 
@@ -144,5 +166,6 @@ Said plainly, so nobody mistakes it for more:
 - The pictures were reviewed by Claude Code, and by the maintainer where they looked.
 - The readiness scores for writing and speaking are the coach's estimates, labelled as such, because neither exam publishes its full marking.
 - The voice chat rests on an interface Codex marks experimental and does not document. A shipped Greek clip played into it was heard and answered by voice; a full conversation through a real microphone has not been tried yet.
-- Coach runs with Codex and Antigravity were each checked with one real run (a tutor-save run of 1.9 and 0.9 minutes). Antigravity's fences were found by probing one version (agy 1.5.17), and what it cannot stop, a new file outside the repository, is said on the screen.
+- Coach runs with Codex and Antigravity were each checked with one real run (a tutor-save run of 1.9 and 0.9 minutes), GitHub Copilot and OpenCode with one marking run each (0.4 and 0.5 minutes).
+- The cost cut and the choice of Sonnet 5.5 rest on one run per model on a frozen copy of one day's record, reviewed blind by Opus, not by a person. Antigravity's fences were found by probing one version (agy 1.5.17), and what it cannot stop, a new file outside the repository, is said on the screen.
 - The screens of 0.5.0 were checked in the browser by Claude Code at desktop and phone widths, in light and dark, not by a group of learners.
