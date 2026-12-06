@@ -49,6 +49,9 @@ MODELS = ("opus", "sonnet", "haiku")
 # Claude Code's aliases name older models (2.1.233, 2026-12-06: `haiku` is Haiku 4.5, `sonnet` Sonnet 5), so a run
 # asks for the model by its full name, with the alias as the fallback when an older Claude Code lacks the name.
 MODEL_IDS = {"opus": "claude-opus-5-5", "sonnet": "claude-sonnet-5-5", "haiku": "claude-haiku-5-5"}
+# The oldest Claude Code that knows a model's full name. 2.1.233 refuses claude-opus-5-5 with a 400 ("2.1.280 or newer
+# is required"), and --fallback-model does not catch that: on an older one the alias is asked for instead (2026-12-07).
+MODEL_MIN_CLAUDE = {"opus": (2, 1, 280)}
 EFFORTS = ("low", "medium", "high")
 NEVER = ("Read(./learner/secrets.env)", "Read(learner/secrets.env)")
 AGENTS = ("claude", "codex", "antigravity", "copilot", "opencode")
@@ -114,12 +117,12 @@ def app_steps(agent: str, profile: dict | None = None) -> bool:
 
 
 def run_model(skill: str, profile: dict | None = None) -> str | None:
-    """The Claude Code model for a run: `runs.model_light` (default haiku) for the light ones, none (the agent's
-    own default) for exams, `runs.model` (default sonnet) for the rest. Sonnet is the default since a blind review
+    """The Claude Code model for a run: `runs.model_light` (default haiku) for the light ones, Opus for exams,
+    `runs.model` (default sonnet) for the rest. Sonnet is the default since a blind review
     of the same daily prep by Opus 5, Sonnet 5.5 and Haiku 5.5 on 2026-12-06 ranked Sonnet's exercises first
     (docs/AGENT-PLANS.md, "Which model writes the exercises best")."""
     if skill in STRONGEST:
-        return None
+        return "opus"  # by name: the agent's default turned out to be Opus 5, not 5.5 (2026-12-07)
     r = runs_settings(profile)
     model = r.get("model_light", "haiku") if skill in LIGHT else r.get("model", "sonnet")
     return model if isinstance(model, str) and model.strip() else None
@@ -137,6 +140,32 @@ def run_effort(skill: str, profile: dict | None = None) -> str | None:
 
 
 _found: dict[str, str | None] = {}
+_claude_version: dict[str, tuple[int, ...] | None] = {}
+
+
+def claude_version(exe: str) -> tuple[int, ...] | None:
+    """Claude Code's version as numbers (2, 1, 233), from `claude --version`; None if it cannot be read."""
+    if exe not in _claude_version:
+        try:
+            out = subprocess.run([exe, "--version"], capture_output=True, text=True, timeout=20).stdout
+            m = re.search(r"(\d+)\.(\d+)\.(\d+)", out or "")
+            _claude_version[exe] = tuple(int(x) for x in m.groups()) if m else None
+        except (OSError, subprocess.SubprocessError):
+            _claude_version[exe] = None
+    return _claude_version[exe]
+
+
+def claude_model_args(model: str | None, exe: str) -> list[str]:
+    """`--model` for Claude Code: the full name (claude-opus-5-5), with the alias as the fallback; the alias alone
+    when this Claude Code is too old for the full name (it says so in `oknos health`: run `claude update`)."""
+    if not model:
+        return []
+    if model not in MODEL_IDS:
+        return ["--model", model]
+    need, have = MODEL_MIN_CLAUDE.get(model), claude_version(exe)
+    if need and have and have < need:
+        return ["--model", model]
+    return ["--model", MODEL_IDS[model], "--fallback-model", model]
 
 
 def find_agent(agent: str) -> str | None:
@@ -232,7 +261,7 @@ def agent_command(agent: str, skill: str, text: str | None = None, *, online: bo
         # that is not allowed is refused, so the Write/Edit patterns below are the limit (checked 2026-12-02).
         return [exe, "-p", text, "--output-format", "stream-json", "--verbose", "--disable-slash-commands",
                 "--strict-mcp-config", "--tools", ",".join(tools),
-                *(["--model", MODEL_IDS.get(model, model), "--fallback-model", model] if model else []),
+                *claude_model_args(model, exe),
                 *(["--effort", effort] if effort else []),
                 "--allowedTools", *claude_tools(online, commands), "--disallowedTools", *NEVER, *deny]
     if agent == "codex":

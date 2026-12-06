@@ -358,8 +358,7 @@ def _claude(base: list[str], thread: dict, system: str, prompt: str, model: str,
     cmd = [*base, "-p", "--output-format", "stream-json", "--verbose", "--include-partial-messages",
            # A full model name: Claude Code's aliases still mean the older models (sonnet = Sonnet 5); the alias
            # stays as the fallback, as for runs (scheduling.MODEL_IDS).
-           "--model", scheduling.MODEL_IDS.get(model, model),
-           *(["--fallback-model", model] if model in scheduling.MODEL_IDS else []),
+           *scheduling.claude_model_args(model, base[0]),
            "--strict-mcp-config", "--append-system-prompt", system,
            "--allowedTools", *CLAUDE_ALLOWED, "--disallowedTools", *CLAUDE_DENIED, *session]
     proc = _popen(cmd, paths.REPO_ROOT)

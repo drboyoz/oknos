@@ -23,6 +23,7 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ### Fixed
 
+- **Exams and `runs.model: opus` ask for Opus 5.5 by its full name.** Left to Claude Code's default or the `opus` alias, they ran on Opus 5. A Claude Code too old to know Opus 5.5 (it needs 2.1.280) gets the alias instead of an error, and `oknos health` says to run `claude update`.
 - **The chat on Claude Code uses Sonnet 5.5**, asked for by its full name (`claude-sonnet-5-5`, the alias `sonnet` as the fallback): the alias alone still meant Sonnet 5, as the runs had found.
 - **A card no longer gives its answer away in the meaning.** Many meanings carry Greek ("gitmek (πήγα, θα πάω)", "seven (7); also written επτά"): asked for πάω, the question said θα πάω. A card now asks and offers the meaning without its Greek parts; the learn card keeps the whole line. It fixes 188 meanings of the books at once.
 - **Alphabet cards show the letters and ask the sound.** ι, η, υ, ει and οι all say "i", so "which letters make i?" had five right answers.

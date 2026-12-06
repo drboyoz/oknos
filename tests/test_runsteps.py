@@ -49,7 +49,19 @@ def test_a_claude_run_has_no_shell_and_a_medium_effort(learner, monkeypatch):
     assert _arg(watch, "--model") == "claude-haiku-5-5" and _arg(watch, "--fallback-model") == "haiku"
     assert _arg(watch, "--effort") == "low"
     mock = scheduling.agent_command("claude", "mock-exam", "x")
-    assert "--model" not in mock and "--effort" not in mock         # exams: the strongest, as it thinks best
+    # exams: Opus 5.5 by name (the default turned out to be Opus 5, 2026-12-07), thinking as it sees fit
+    assert _arg(mock, "--model") == "claude-opus-5-5" and _arg(mock, "--fallback-model") == "opus"
+    assert "--effort" not in mock
+
+
+def test_an_older_claude_code_gets_the_alias_for_a_model_it_does_not_know(monkeypatch):
+    # Claude Code 2.1.233 answers --model claude-opus-5-5 with a 400 ("2.1.280 or newer is required"), which
+    # --fallback-model does not catch: the alias is asked for instead, and `oknos health` says to update.
+    monkeypatch.setattr(scheduling, "_claude_version", {"old.exe": (2, 1, 233), "new.exe": (2, 1, 280)})
+    assert scheduling.claude_model_args("opus", "old.exe") == ["--model", "opus"]
+    assert scheduling.claude_model_args("opus", "new.exe") == ["--model", "claude-opus-5-5", "--fallback-model", "opus"]
+    assert scheduling.claude_model_args("sonnet", "old.exe") == ["--model", "claude-sonnet-5-5", "--fallback-model", "sonnet"]
+    assert scheduling.claude_model_args(None, "old.exe") == []
 
 
 def test_the_rollback_switch_gives_the_old_commands_back_narrowed(learner, monkeypatch):

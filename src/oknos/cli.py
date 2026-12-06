@@ -297,6 +297,13 @@ def cmd_health(args) -> int:
         line(None, "No Greek voice installed; the speaker button stays hidden until one is added")
     else:
         line(None, "Greek voice: cannot tell on this system; the app hides the speaker button if there is none")
+    from oknos import scheduling
+    claude = scheduling.find_agent("claude")
+    have = scheduling.claude_version(claude) if claude else None
+    need = scheduling.MODEL_MIN_CLAUDE["opus"]
+    if have and have < need:
+        line(None, f"Claude Code {'.'.join(map(str, have))} cannot use Opus 5.5 (it needs {'.'.join(map(str, need))}); "
+                   "exam runs use the older Opus until you run: claude update")
     print("All good." if ok else "Something is not right; see the FAIL lines above.")
     return 0 if ok else 1
 
