@@ -236,3 +236,104 @@ def test_copilot_answers_read_only_and_keeps_its_session(client, learner, tmp_pa
     assert os.path.samefile(first["cwd"], paths.REPO_ROOT)
     rows = client.get("/api/chat/threads").json()["threads"]
     assert rows[0]["resume"] == f"copilot --resume={session}"
+
+
+# ---------- OpenCode (opencode run --standalone --format json): read-only, one OpenCode session per thread ----------
+
+OPENCODE = textwrap.dedent('''
+    import json, os, sys
+    args = sys.argv[1:]
+    prompt = sys.stdin.buffer.read().decode("utf-8")
+    with open(os.environ["OC_LOG"], "a", encoding="utf-8") as f:
+        f.write(json.dumps({"args": args, "cwd": os.getcwd(), "prompt": prompt,
+                            "config": os.environ.get("OPENCODE_CONFIG_CONTENT"),
+                            "no_project": os.environ.get("OPENCODE_DISABLE_PROJECT_CONFIG"),
+                            "openai_key": os.environ.get("OPENAI_API_KEY")}) + "\\n")
+    model = args[args.index("-m") + 1]
+    sid = args[args.index("--session") + 1] if "--session" in args else "ses_" + model.split("/")[-1][:6]
+    def out(kind, **kw):
+        sys.stdout.buffer.write((json.dumps({"type": kind, "sessionID": sid, **kw}, ensure_ascii=False) + "\\n").encode("utf-8"))
+        sys.stdout.flush()
+    out("step_start", part={"type": "step-start"})
+    if model == os.environ.get("OC_LIMITED"):
+        out("error", error={"type": "provider.free-limit", "message": "Free usage limit reached.", "status": 429})
+        sys.exit(1)
+    out("text", part={"type": "text", "text": "Bakayım."})
+    out("tool_use", part={"type": "tool", "tool": "read", "state": {"status": "completed",
+        "input": {"path": "C:/repo/content/x/lesson-01.json"}, "output": "..."}})
+    out("step_finish", part={"type": "step-finish", "reason": "tool-calls", "cost": 0,
+        "tokens": {"input": 1000, "output": 20, "reasoning": 5, "cache": {"read": 300, "write": 0}}})
+    out("text", part={"type": "text", "text": "Καλημέρα demek günaydın.\\n<<oknos {\\"do\\":\\"ask\\",\\"text\\":\\"Bir örnek daha?\\"}>>"})
+    out("step_finish", part={"type": "step-finish", "reason": "stop", "cost": 0,
+        "tokens": {"input": 200, "output": 30, "reasoning": 0, "cache": {"read": 1300, "write": 0}}})
+''')
+
+
+def _opencode(tmp_path, monkeypatch):
+    script = tmp_path / "fake_opencode.py"
+    script.write_text(OPENCODE, encoding="utf-8")
+    log = tmp_path / "oc.log"
+    monkeypatch.delenv("OKNOS_CHAT_CMD", raising=False)
+    monkeypatch.setenv("OC_LOG", str(log))
+    monkeypatch.setenv("OPENAI_API_KEY", "would-bill-per-token")
+    monkeypatch.setattr(chat, "pick", lambda profile: ("opencode", [sys.executable, str(script)]))
+    return log
+
+
+def test_opencode_answers_read_only_and_keeps_its_session(client, learner, tmp_path, monkeypatch):
+    from oknos import opencode, paths, usage
+
+    log = _opencode(tmp_path, monkeypatch)
+    evs = send(client, "Καλημέρα ne demek?")
+    assert evs[0]["type"] == "start" and evs[-1]["type"] == "done", evs
+    assert evs[0]["agent"] == "OpenCode"
+    assert next(e for e in evs if e["type"] == "tool")["text"] == "Read: lesson-01.json"
+    assert evs[-1]["text"] == "Καλημέρα demek günaydın." and evs[-1]["actions"] == [{"do": "ask", "text": "Bir örnek daha?"}]
+    thread = evs[-1]["thread"]
+    send(client, "Bir örnek daha?", thread=thread)
+    first, second = (json.loads(line) for line in log.read_text(encoding="utf-8").splitlines())
+    assert first["args"][:4] == ["run", "--standalone", "--format", "json"]   # never the shared background server
+    assert first["args"][first["args"].index("-m") + 1] == opencode.DEFAULT_MODEL
+    rules = json.loads(first["config"])["permissions"]
+    assert rules[0] == {"action": "*", "resource": "*", "effect": "deny"}      # the last match wins: deny comes first
+    allowed = {r["action"] for r in rules if r["effect"] == "allow"}
+    assert allowed == {"read", "glob"}                                         # no edit, shell, grep, web, skill
+    assert rules[-1]["effect"] == "deny" and rules[-1]["resource"].endswith("secrets.env")
+    assert first["no_project"] == "1" and not first["openai_key"]              # no AGENTS.md, no paid key
+    assert "--session" not in first["args"] and "Oknos" in first["prompt"]     # the rules go with the first turn only
+    assert second["args"][second["args"].index("--session") + 1] == "ses_hy4-fl"
+    assert "Oknos" not in second["prompt"]
+    assert os.path.samefile(first["cwd"], paths.REPO_ROOT)
+    rows = client.get("/api/chat/threads").json()["threads"]
+    assert rows[0]["resume"] == "opencode -s ses_hy4-fl"
+    counted = [r for r in usage.rows() if r["agent"] == "opencode"]
+    assert counted[0]["basis"] == "free" and counted[0]["usd"] == 0 and counted[0]["model"] == opencode.DEFAULT_MODEL
+    assert counted[0]["tokens"] == {"in": 1200, "out": 55, "cache_read": 1600, "cache_write": 0}
+
+
+def test_opencode_hands_a_turn_to_the_next_free_model_at_its_limit(client, learner, tmp_path, monkeypatch):
+    from oknos import opencode
+
+    log = _opencode(tmp_path, monkeypatch)
+    monkeypatch.setenv("OC_LIMITED", opencode.DEFAULT_MODEL)
+    evs = send(client, "Καλημέρα ne demek?")
+    assert evs[-1]["type"] == "done", evs
+    assert opencode.FREE_MODELS[1] in evs[-1]["text"]                         # says which model answered
+    calls = [json.loads(line) for line in log.read_text(encoding="utf-8").splitlines()]
+    assert [c["args"][c["args"].index("-m") + 1] for c in calls] == list(opencode.FREE_MODELS)
+    assert "--session" not in calls[1]["args"]                               # a session of its own
+    thread = evs[-1]["thread"]
+    monkeypatch.setenv("OC_LIMITED", "")
+    send(client, "Bir örnek daha?", thread=thread)
+    third = json.loads(log.read_text(encoding="utf-8").splitlines()[-1])
+    assert third["args"][third["args"].index("--session") + 1] == "ses_deepse"
+
+
+def test_opencode_says_when_every_free_model_is_at_its_limit(client, learner, tmp_path, monkeypatch):
+    from oknos import opencode
+
+    _opencode(tmp_path, monkeypatch)
+    monkeypatch.setattr(opencode, "FREE_MODELS", ("opencode/hy4-flash-free",))
+    monkeypatch.setenv("OC_LIMITED", "opencode/hy4-flash-free")
+    evs = send(client, "Καλημέρα ne demek?")
+    assert evs[-1]["type"] == "error" and "OpenCode" in evs[-1]["text"]

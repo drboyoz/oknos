@@ -1,5 +1,5 @@
-"""The chat beside the app: the learner talks to their own agent (Claude Code, Codex, Antigravity or GitHub Copilot)
-on this computer.
+"""The chat beside the app: the learner talks to their own agent (Claude Code, Codex, Antigravity, GitHub Copilot or
+OpenCode) on this computer.
 
 Each message goes with a picture of the screen it was sent from (the exercise and the answer given, the
 chapter section and the line picked), so "why is this wrong?" needs no copying. The agent only reads: it may
@@ -9,7 +9,8 @@ form for the item on screen, a screen to open), and only the learner's tap acts 
 
 Conversations are kept in `learner/chats/` (never tracked). With Claude Code each conversation is one Claude
 Code session, so the learner can go on with it in a terminal (`claude --resume <id>`); with Antigravity one
-Antigravity conversation (`agy -r <id>`); with GitHub Copilot one Copilot session (`copilot --resume=<id>`).
+Antigravity conversation (`agy -r <id>`); with GitHub Copilot one Copilot session (`copilot --resume=<id>`); with
+OpenCode one OpenCode session (`opencode -s <id>`).
 """
 from __future__ import annotations
 
@@ -24,12 +25,13 @@ import uuid
 from collections.abc import Iterator
 from pathlib import Path
 
-from . import db, paths, scheduling, usage
+from . import db, opencode, paths, scheduling, usage
 
-AGENTS = scheduling.AGENTS   # claude, codex, antigravity, copilot
-NAMES = {"claude": "Claude Code", "codex": "Codex", "antigravity": "Antigravity", "copilot": "GitHub Copilot"}
+AGENTS = tuple(dict.fromkeys((*scheduling.AGENTS, "opencode")))   # claude, codex, antigravity, copilot, opencode
+NAMES = {"claude": "Claude Code", "codex": "Codex", "antigravity": "Antigravity", "copilot": "GitHub Copilot",
+         "opencode": "OpenCode"}
 RESUME = {"claude": "claude --resume {id}", "antigravity": "agy -r {id}",   # go on in a terminal
-          "copilot": "copilot --resume={id}"}
+          "copilot": "copilot --resume={id}", "opencode": "opencode -s {id}"}
 DEFAULT_MODEL = "sonnet"     # Claude Code's model for the chat: quick enough to talk to
 TURN_TIMEOUT_S = 180
 MAX_THREADS = 40
@@ -50,7 +52,7 @@ _turns = threading.BoundedSemaphore(2)
 
 TEXT = {
     "tr": {
-        "none": "Bu bilgisayarda Claude Code, Codex, Antigravity ya da GitHub Copilot bulunamadı.",
+        "none": "Bu bilgisayarda Claude Code, Codex, Antigravity, GitHub Copilot ya da OpenCode bulunamadı.",
         "busy": "Ajan başka bir mesajı yanıtlıyor. Biraz sonra tekrar gönder.",
         "timeout": "Ajan zamanında yanıt vermedi. Mesajını tekrar gönderebilirsin.",
         "failed": "{agent} yanıt veremedi. Oturumunun açık olduğunu kontrol edip tekrar dene.",
@@ -59,7 +61,7 @@ TEXT = {
         "stopped": "Durduruldu.",
     },
     "en": {
-        "none": "None of Claude Code, Codex, Antigravity or GitHub Copilot was found on this computer.",
+        "none": "None of Claude Code, Codex, Antigravity, GitHub Copilot or OpenCode was found on this computer.",
         "busy": "The agent is answering another message. Send it again in a moment.",
         "timeout": "The agent took too long. You can send your message again.",
         "failed": "{agent} could not answer. Check that it is signed in and try again.",
@@ -77,7 +79,7 @@ def _t(lang: str, key: str, **kw) -> str:
 # ---------- which agent ----------
 
 def find(agent: str) -> str | None:
-    return scheduling.find_agent(agent)
+    return opencode.find() if agent == "opencode" else scheduling.find_agent(agent)
 
 
 def pick(profile: dict) -> tuple[str | None, list[str] | None]:
@@ -610,6 +612,84 @@ def _copilot(base: list[str], thread: dict, system: str, prompt: str, lang: str)
     yield {"error": _t(lang, _error_kind(detail), agent=NAMES["copilot"], cmd="copilot login")}
 
 
+def _opencode(base: list[str], thread: dict, system: str, prompt: str, lang: str, model: str) -> Iterator[bytes | dict]:
+    """One OpenCode turn (`opencode run --standalone --format json`, the message on stdin). It only reads (its rules
+    in OPENCODE_CONFIG_CONTENT, src/oknos/opencode.py) and runs from the repository without AGENTS.md read in. The
+    thread keeps OpenCode's session id, so the learner can go on in a terminal (`opencode -s <id>`). The first turn
+    carries the rules. A free model at its limit hands the turn once to the next free model."""
+    started = bool(thread.get("started"))
+    text = prompt if started else f"{system}\n\n{prompt}"
+    env = opencode.config_env(opencode.chat_config(), dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8",
+                                                           OKNOS_CHAT="1"), project=False)
+    t0, spent, failure, final, used = time.monotonic(), [], None, None, model
+    for attempt_model in [model, opencode.fallback(model)]:
+        if not attempt_model:
+            break
+        used = attempt_model
+        session = ["--session", thread["session"]] if started else []
+        cmd = [*base, *opencode.BASE_FLAGS, "-m", attempt_model, *session]
+        proc = subprocess.Popen(cmd, cwd=paths.REPO_ROOT, env=env, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+                                stderr=subprocess.PIPE, creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
+        _running[thread["id"]] = proc
+        timer = _watchdog(proc, TURN_TIMEOUT_S)
+        texts, failure, limited = [], None, False
+        try:
+            proc.stdin.write(text.encode("utf-8"))
+            proc.stdin.close()
+            for raw in proc.stdout:
+                try:
+                    ev = json.loads(raw.decode("utf-8", "replace"))
+                except json.JSONDecodeError:
+                    continue
+                kind, part = ev.get("type"), ev.get("part") or {}
+                if ev.get("sessionID") and not started:
+                    thread["session"] = str(ev["sessionID"])   # a new session (a second attempt makes its own)
+                if kind == "text" and str(part.get("text") or "").strip():
+                    yield _event("text", text=("\n\n" if texts else "") + part["text"])
+                    texts.append(part["text"])
+                elif kind == "tool_use":
+                    texts = []   # what it said before looking something up was thinking aloud
+                    label = opencode.label(part)
+                    if label:
+                        yield _event("tool", text=label)
+                elif kind == "step_finish":
+                    spent.append(ev)
+                elif kind == "error":
+                    limited = opencode.free_limit(ev)
+                    failure = opencode.error_kind(ev)
+            proc.wait(timeout=10)
+        finally:
+            timer.cancel()
+            _running.pop(thread["id"], None)
+            if proc.poll() is None:
+                proc.kill()
+        if thread["id"] in _stopped:
+            break
+        if failure is None and proc.returncode == 0 and texts:
+            final = "\n\n".join(texts)
+            if attempt_model != model:
+                final += "\n\n" + (f"({attempt_model} yanıtladı: {model} şu an kullanım sınırında.)" if lang == "tr"
+                                   else f"({attempt_model} answered: {model} is at its usage limit now.)")
+            break
+        if not limited:
+            break
+    measured = usage.measure(spent, "opencode") | {"model": used}
+    if opencode.free(used) and measured.get("measured"):
+        measured["cost_basis"] = "free"
+    yield {"spent": measured}
+    if thread["id"] in _stopped:
+        _stopped.discard(thread["id"])
+        yield {"stopped": True}
+        return
+    if final is not None:
+        yield {"final": final}
+        return
+    if time.monotonic() - t0 >= TURN_TIMEOUT_S - 1:
+        yield {"error": _t(lang, "timeout")}
+        return
+    yield {"error": _t(lang, failure or "failed", agent=NAMES["opencode"], cmd="opencode auth login")}
+
+
 def turn(thread: dict, message: str, context: dict, *, catalog, profile: dict, lang: str) -> Iterator[bytes]:
     """Stream one turn as NDJSON events: start, text (deltas), tool, then done or error. The thread is saved
     with the learner's message and the reply."""
@@ -635,12 +715,14 @@ def turn(thread: dict, message: str, context: dict, *, catalog, profile: dict, l
         if not thread["title"]:
             thread["title"] = _clip(message.strip().splitlines()[0], 70)
         yield _event("start", thread=thread["id"], agent=NAMES[agent], title=thread["title"])
-        model = str((profile.get("chat") or {}).get("model") or DEFAULT_MODEL)
+        model = (opencode.model_for(profile) if agent == "opencode"
+                 else str((profile.get("chat") or {}).get("model") or DEFAULT_MODEL))
         result, spent, t_start = None, [], time.monotonic()
         for attempt in range(2):
             run = (_claude(base, thread, system, prompt, model, lang) if agent == "claude"
                    else _antigravity(base, thread, system, prompt, lang) if agent == "antigravity"
                    else _copilot(base, thread, system, prompt, lang) if agent == "copilot"
+                   else _opencode(base, thread, system, prompt, lang, model) if agent == "opencode"
                    else _codex(base, thread, system, prompt, lang))
             for ev in run:
                 if isinstance(ev, bytes):
@@ -702,14 +784,14 @@ def _count(agent: str, model: str, spent: list[dict], *, ok: bool, seconds: floa
     for s in spent:
         for k in tok:
             tok[k] += int((s.get("tokens") or {}).get(k) or 0)
-        if s.get("usd"):
+        if s.get("usd") is not None:   # OpenCode's free models: 0, and said so
             merged["usd"] = round(merged.get("usd", 0) + s["usd"], 4)
-            merged["cost_basis"] = s.get("cost_basis")
+            merged["cost_basis"] = s.get("cost_basis") or merged.get("cost_basis")
         if s.get("credits") is not None:
             credits = round((credits or 0) + s["credits"], 2)
         merged["model"] = s.get("model") or merged.get("model")
         merged["turns"] = (merged.get("turns") or 0) + (s.get("turns") or 0) or None
-    if agent == "claude" and not merged.get("model"):
+    if agent in ("claude", "opencode") and not merged.get("model"):
         merged["model"] = model
     usage.record("chat", agent, origin="chat", ok=ok, seconds=seconds, measured=merged, credits=credits)
 

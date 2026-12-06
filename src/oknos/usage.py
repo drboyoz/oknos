@@ -13,6 +13,8 @@ What each agent reports, and so what a line holds:
   estimate from OpenAI's API price for its default model (PRICES), labelled as one.
 - Antigravity: the weekly quota left before and after (`agy -p /usage`), and the result's usage when it has one.
 - GitHub Copilot: the AI credits spent (`--usage-output-file`; 1 credit = $0.01).
+- OpenCode (`--format json`): each step's tokens and its cost in dollars (`step_finish`), OpenCode's own figure: 0 on
+  its free models (basis "free") and on a plan's sign-in, a real price on a provider's API key.
 
 Nothing here leaves the computer. A line never holds what the learner wrote or said, only sizes and costs.
 """
@@ -38,7 +40,7 @@ VOICE_USD_PER_MINUTE = 0.05  # OpenAI: Codex voice uses the Codex budget at $0.0
 
 KINDS = ("daily-prep", "watch", "coach", "mark", "capture", "plan", "mock-exam", "podcast", "tutor", "level-test",
          "official-papers", "chat", "voice")
-BASIS = {"claude": "api", "codex": "estimate", "copilot": "credits", "antigravity": "quota"}
+BASIS = {"claude": "api", "codex": "estimate", "copilot": "credits", "antigravity": "quota", "opencode": "opencode"}
 
 
 def log_path() -> Path:
@@ -87,6 +89,18 @@ def measure(events: list[dict], agent: str | None) -> dict:
             tok["out"] += _int(u.get("output_tokens"))
             turns += 1
             seen = True
+        elif kind == "step_finish" and isinstance((ev.get("part") or {}).get("tokens"), dict):  # OpenCode, per step
+            part = ev["part"]
+            t = part["tokens"]
+            cache = t.get("cache") if isinstance(t.get("cache"), dict) else {}
+            tok["in"] += _int(t.get("input"))
+            tok["out"] += _int(t.get("output")) + _int(t.get("reasoning"))
+            tok["cache_read"] += _int(cache.get("read"))
+            tok["cache_write"] += _int(cache.get("write"))
+            if isinstance(part.get("cost"), (int, float)):
+                cost += float(part["cost"])
+            turns += 1
+            seen = True
         elif ev.get("event") == "result" and isinstance((ev.get("result") or {}).get("usage"), dict):  # Antigravity
             u = ev["result"]["usage"]
             for key, val in u.items():
@@ -114,7 +128,10 @@ def measure(events: list[dict], agent: str | None) -> dict:
         out["turns"] = turns
     if cost:
         out["usd"] = round(cost, 4)
-    elif agent == "codex" and seen:
+    if agent == "opencode" and seen:   # its own figure: 0 on a free model and on a plan's sign-in
+        out["usd"] = round(cost, 4)
+        out["cost_basis"] = "opencode"
+    elif not cost and agent == "codex" and seen:
         out["usd"] = estimate_codex(tok)
         out["cost_basis"] = "estimate"
     out["measured"] = seen
