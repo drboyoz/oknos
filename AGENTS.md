@@ -204,7 +204,7 @@ On the roadmap (2026-11-20, `docs/prompts/`):
   - the public-repo check (phase 6 step 5): nothing from `learner/` or `content/private/` ever committed, no keys, every open pack, the shipped voice, podcasts and films under CC BY-SA 4.0, MIT for code;
   - the history rewritten with the maintainer's yes (`git filter-repo`): every commit's e-mail is the GitHub no-reply address (`84861921+soulipaco@users.noreply.github.com`, also this repo's `user.email`), and the Windows user name in three old doc revisions became `C:\Users\you`; file contents unchanged;
   - the README and SPEC name the real repository (which also lets the coach's one star ask happen), and the README has a "Without an agent" part, with `docs/MANUAL.md` for running it by hand.
-  - Left to the maintainer: upload `docs/brand/social-preview.png` in the repo's Settings → General → Social preview.
+  - The social preview is uploaded (checked 2026-12-06: GitHub's copy is the same file as `docs/brand/social-preview.png`). GitHub keeps its own copy, so it is uploaded again (Settings → General → Social preview) only when `scripts/readme_images.py` makes a different one.
 
 ## Two kinds of people use this repo
 
