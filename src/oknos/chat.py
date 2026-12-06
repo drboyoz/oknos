@@ -27,7 +27,7 @@ from pathlib import Path
 
 from . import db, opencode, paths, scheduling, usage
 
-AGENTS = tuple(dict.fromkeys((*scheduling.AGENTS, "opencode")))   # claude, codex, antigravity, copilot, opencode
+AGENTS = scheduling.AGENTS   # claude, codex, antigravity, copilot, opencode
 NAMES = {"claude": "Claude Code", "codex": "Codex", "antigravity": "Antigravity", "copilot": "GitHub Copilot",
          "opencode": "OpenCode"}
 RESUME = {"claude": "claude --resume {id}", "antigravity": "agy -r {id}",   # go on in a terminal
@@ -79,7 +79,7 @@ def _t(lang: str, key: str, **kw) -> str:
 # ---------- which agent ----------
 
 def find(agent: str) -> str | None:
-    return opencode.find() if agent == "opencode" else scheduling.find_agent(agent)
+    return scheduling.find_agent(agent)
 
 
 def pick(profile: dict) -> tuple[str | None, list[str] | None]:
@@ -356,7 +356,11 @@ def _claude(base: list[str], thread: dict, system: str, prompt: str, model: str,
     """Run one Claude Code turn; yield stream events, and finally {"final": text} or {"error": text}."""
     session = ["--resume", thread["session"]] if thread.get("started") else ["--session-id", thread["session"]]
     cmd = [*base, "-p", "--output-format", "stream-json", "--verbose", "--include-partial-messages",
-           "--model", model, "--strict-mcp-config", "--append-system-prompt", system,
+           # A full model name: Claude Code's aliases still mean the older models (sonnet = Sonnet 5); the alias
+           # stays as the fallback, as for runs (scheduling.MODEL_IDS).
+           "--model", scheduling.MODEL_IDS.get(model, model),
+           *(["--fallback-model", model] if model in scheduling.MODEL_IDS else []),
+           "--strict-mcp-config", "--append-system-prompt", system,
            "--allowedTools", *CLAUDE_ALLOWED, "--disallowedTools", *CLAUDE_DENIED, *session]
     proc = _popen(cmd, paths.REPO_ROOT)
     _running[thread["id"]] = proc

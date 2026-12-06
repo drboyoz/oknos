@@ -18,6 +18,7 @@ FAKE = textwrap.dedent('''
     prompt = sys.stdin.buffer.read().decode("utf-8")
     args = sys.argv[1:]
     session = args[args.index("--resume") + 1] if "--resume" in args else "new:" + args[args.index("--session-id") + 1]
+    model = args[args.index("--model") + 1] + "|" + args[args.index("--fallback-model") + 1]
     def out(o):
         sys.stdout.buffer.write((json.dumps(o, ensure_ascii=False) + "\\n").encode("utf-8"))
         sys.stdout.flush()
@@ -28,7 +29,7 @@ FAKE = textwrap.dedent('''
              "<<oknos {\\"do\\":\\"ask\\",\\"text\\":\\"Bir örnek daha?\\"}>>\\n"
              "<<oknos {\\"do\\":\\"report\\",\\"reason\\":\\"audio\\",\\"note\\":\\"Ses yanlış okuyor.\\"}>>")
     out({"type": "result", "subtype": "success", "is_error": False,
-         "result": reply + "\\nSESSION=" + session + "\\nSAW_ITEM=" + str("είμαι" in prompt and "SCREEN" in prompt)})
+         "result": reply + "\\nSESSION=" + session + "\\nMODEL=" + model + "\\nSAW_ITEM=" + str("είμαι" in prompt and "SCREEN" in prompt)})
 ''')
 
 
@@ -59,6 +60,7 @@ def test_the_reply_streams_and_the_conversation_is_kept(client, agent, learner):
     done = evs[-1]
     # The action lines are taken out of the prose and come back as actions.
     assert "<<oknos" not in done["text"] and "SAW_ITEM=True" in done["text"]
+    assert "MODEL=claude-sonnet-5-5|sonnet" in done["text"]   # the full name; the alias still means an older Sonnet
     assert {"do": "ask", "text": "Bir örnek daha?"} in done["actions"]
     assert {"do": "report", "reason": "audio", "note": "Ses yanlış okuyor."} in done["actions"]
     thread_id = done["thread"]
