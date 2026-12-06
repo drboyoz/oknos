@@ -142,8 +142,9 @@ export async function confirmAction(O, id, input = null, { from = "app" } = {}) 
   facts.push(fact(O, "clock", O.t("cf_time"), O.h("p", {}, timeLine || "–")));
   const costs = [];
   const agy = f.agent_id === "antigravity";
-  const plan = agy ? "cf_plan_agy" : f.agent_id === "copilot" ? "cf_plan_copilot" : "cf_plan";
-  if (f.cost.includes("plan")) costs.push(O.h("p", {}, O.t(plan, { agent: agent || "Claude Code" })));
+  const plan = agy ? "cf_plan_agy" : f.agent_id === "copilot" ? "cf_plan_copilot"
+    : f.agent_id === "opencode" ? (f.free ? "cf_plan_opencode" : "cf_plan_opencode_paid") : "cf_plan";
+  if (f.cost.includes("plan")) costs.push(O.h("p", {}, O.t(plan, { agent: agent || "Claude Code", model: f.model || "" }))));
   if (agy) costs.push(O.h("p", { class: "small co-quota" }, f.quota
     ? O.t("cf_quota_left", { left: pct(O, f.quota), reset: f.quota.reset ? O.fmtDate(f.quota.reset) : "?" })
     : O.t("cf_quota_unknown")));

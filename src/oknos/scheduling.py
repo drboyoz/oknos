@@ -22,7 +22,7 @@ import sys
 import time
 from pathlib import Path
 
-from oknos import coachfiles, db, paths, runsteps, watchgate
+from oknos import coachfiles, db, opencode, paths, runsteps, watchgate
 from oknos import usage as usage_mod
 
 SKILLS = ("daily-prep", "watch")          # the skills that can be scheduled
@@ -51,7 +51,7 @@ MODELS = ("opus", "sonnet", "haiku")
 MODEL_IDS = {"opus": "claude-opus-5-5", "sonnet": "claude-sonnet-5-5", "haiku": "claude-haiku-5-5"}
 EFFORTS = ("low", "medium", "high")
 NEVER = ("Read(./learner/secrets.env)", "Read(learner/secrets.env)")
-AGENTS = ("claude", "codex", "antigravity", "copilot")
+AGENTS = ("claude", "codex", "antigravity", "copilot", "opencode")
 EXES = {"antigravity": "agy"}          # the agent's command-line program, where it is not the agent's own name
 # Keys that would switch Antigravity from the learner's Google sign-in to the paid Gemini API: never passed on.
 PAID_KEYS = ("GEMINI_API_KEY", "GOOGLE_API_KEY")
@@ -145,6 +145,11 @@ def find_agent(agent: str) -> str | None:
     (Windows Store) keeps its command-line program inside the app's own folder."""
     if agent in _found:
         return _found[agent]
+    if agent == "opencode":  # the real program before a .cmd stand-in (src/oknos/opencode.py)
+        exe = opencode.find()
+        if exe:
+            _found[agent] = exe
+        return exe
     name = EXES.get(agent, agent)
     exe = shutil.which(name)
     if exe and "copilot-shim" in exe.replace("\\", "/").lower():
@@ -193,12 +198,14 @@ def runs_agent(explicit: str | None = None, profile: dict | None = None, *, sche
     always there (the maintainer, 2026-12-02); a learner who wants the ChatGPT plan to carry the long runs
     chooses Codex. Antigravity (experimental) runs only when chosen, and never for a scheduled run unless asked
     for by name: its weekly quota is small (docs/DEVELOPING.md, "Antigravity"). GitHub Copilot runs only when
-    chosen, as it is paid by AI credits (each run capped at COPILOT_RUN_CREDITS)."""
+    chosen, as it is paid by AI credits (each run capped at COPILOT_RUN_CREDITS). OpenCode too runs only when chosen,
+    and, like Antigravity, never for a scheduled run unless asked for by name: a free model's limit is unpublished
+    (docs/DEVELOPING.md, "OpenCode")."""
     if explicit:
         return explicit
     profile = _profile() if profile is None else profile
     chosen = (profile.get("runs") or {}).get("agent")
-    if scheduled and chosen == "antigravity":
+    if scheduled and chosen in ("antigravity", "opencode"):
         chosen = None
     for agent in [chosen, "claude", "codex"]:
         if agent in AGENTS and find_agent(agent):
@@ -239,6 +246,8 @@ def agent_command(agent: str, skill: str, text: str | None = None, *, online: bo
     if agent == "copilot":
         online = skill in ONLINE if online is None else online
         return [exe, "-p", text, *copilot_flags(online)]
+    if agent == "opencode":  # the prompt goes on stdin (execute): a long argument breaks through a .cmd stand-in
+        return [exe, *opencode.BASE_FLAGS, "--archived", "-m", opencode.model_for(_profile())]
     return None
 
 
@@ -516,6 +525,8 @@ def activity(log_file: Path, offset: int = 0) -> str | None:
             label = _agy_label(ev.get("step_update") or {}) or label
         elif ev.get("type") == "tool.execution_start":  # GitHub Copilot (--output-format json)
             label = copilot_label(ev.get("data") or {}) or label
+        elif ev.get("type") == "tool_use" and "sessionID" in ev:  # OpenCode (--format json)
+            label = opencode.label(ev.get("part") or {}) or label
     return label
 
 
@@ -587,12 +598,16 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
     codex = agent == "codex" and not paths.env("AGENT_CMD")
     agy = agent == "antigravity" and not paths.env("AGENT_CMD")
     cop = agent == "copilot" and not paths.env("AGENT_CMD")
+    oc = agent == "opencode" and not paths.env("AGENT_CMD")
+    oc_text = None           # OpenCode's prompt, given on stdin
     usage: list[Path] = []   # Copilot's usage files (--usage-output-file), one per call: the AI credits spent
     text = text or prompt(skill, lang=_profile_lang())
     cmd = agent_command(agent, skill, text, online=online, deny=deny, result_file=result_file)
     out = {"ok": False, "detail": "", "summary": None, "denied": [], "log": rel, "offset": 0, "agent": agent}
-    if agent == "antigravity":
+    if agent in ("antigravity", "opencode"):
         out["outside"] = []
+    if oc and cmd is not None:
+        oc_text, out["model"] = text, cmd[cmd.index("-m") + 1]
     if cmd is None:
         out["detail"] = f"the agent '{agent}' was not found on this computer"
         coachfiles.append_run(skill, False, out["detail"])
@@ -651,13 +666,21 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
                     before = _git_state()
                 if cop:
                     cmd[2] = codex_prompt(skill, cmd[2], made, agent="copilot") + today_parts
+                if oc:
+                    oc_text = oc_text + today_parts + runsteps.app_prompt(skill, made, "opencode")
+            if oc:  # its rules for this call only (src/oknos/opencode.py), and the check after it, as for Antigravity
+                env = opencode.config_env(opencode.run_config(skill in ONLINE if online is None else online), env,
+                                          project=True)
+                before = _git_state()
             if cop:
                 usage.append(log_dir / f".{job or skill}.usage-1.json")
                 usage[0].unlink(missing_ok=True)
                 cmd += ["--usage-output-file", str(usage[0])]
             run_start = time.time()
             code = (_call(cmd, env, log, timeout, cwd=paths.learner_dir()) if agent == "antigravity"
-                    else _call(cmd, env, log, timeout))
+                    else _call(cmd, env, log, timeout, **({"stdin": oc_text} if oc else {})))
+            if oc:
+                code = _opencode_go_on(cmd, env, log, log_file, out, code, timeout)
             net = skill in ONLINE if online is None else online
             expect = skill == "daily-prep" and bool(((out.get("parts") or {}).get("items") or {}).get("due"))
             if steps and code == 0:  # the app's checks, and one round of fixes in the same conversation
@@ -672,6 +695,8 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
                         again = [cmd[0], "exec", "resume", session, *codex_flags(net)[4:10], "-o", str(result_file), fix]
                     elif agy and (session := _agy_conversation(log_file, out["offset"])):
                         again = [cmd[0], "-p", fix, "--conversation", session, *agy_flags(net)]
+                    elif oc and (session := _opencode_session(log_file, out["offset"])):
+                        again = [*cmd, "--session", session]
                     elif cop and (session := _copilot_session(log_file, out["offset"])):
                         usage.append(log_dir / f".{job or skill}.usage-2.json")
                         usage[1].unlink(missing_ok=True)
@@ -681,15 +706,16 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
                     log.write(f"\n--- the app's checks found problems: one more round ---\n{problems}\n")
                     log.flush()
                     code = (_call(again, env, log, timeout, cwd=paths.learner_dir()) if agy
-                            else _call(again, env, log, timeout))
+                            else _call(again, env, log, timeout, **({"stdin": fix} if oc else {})))
                     problems = runsteps.check(skill, run_start, log, expect_items=expect) if code == 0 else problems
                 if problems:
                     out["problems"] = problems
-            if agy:
+            if agy or oc:
                 out["outside"] = outside_writes(before, _git_state())
                 if out["outside"]:
                     log.write("\n--- written outside the learner folder (left as it is, for you to look at) ---\n"
                               + "\n".join(out["outside"]) + "\n")
+            if agy:
                 out["quota_after"] = agy_usage(cmd[0])
             if cop:
                 out["credits"] = copilot_credits(usage)
@@ -700,8 +726,24 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
     minutes = round((time.monotonic() - started) / 60, 1)
     final, failure = None, None
     copilot_reply, copilot_tools = None, {}
+    oc_texts: list[str] = []
     events = read_events(log_file, out["offset"])
     for ev in events:
+        if "sessionID" in ev and ev.get("type") in ("step_start", "text", "tool_use", "step_finish", "error"):  # OpenCode
+            part, kind = ev.get("part") or {}, ev.get("type")
+            if kind == "text" and str(part.get("text") or "").strip():
+                oc_texts.append(part["text"])
+            elif kind == "tool_use":
+                oc_texts = []   # what it said before a tool was thinking aloud
+                refused = opencode.denied(part)
+                if refused:
+                    out["denied"].append(refused)
+            elif kind == "step_finish" and part.get("reason") == "stop" and oc_texts:
+                final, failure = "\n\n".join(oc_texts), None   # the last one wins: a fix round comes after the first
+                oc_texts = []
+            elif kind == "error":
+                failure = str((ev.get("error") or {}).get("message") or "OpenCode failed")
+            continue
         if "exitCode" in ev and ev.get("type") == "result" or str(ev.get("type", "")).startswith(
                 ("session.", "assistant.", "tool.", "user.", "model.")):  # GitHub Copilot (--output-format json)
             data = ev.get("data") or {}
@@ -772,21 +814,27 @@ def execute(skill: str, agent: str | None = None, timeout: int = RUN_TIMEOUT_S, 
             detail += f" last={' '.join(last.split())[:120]}"
     coachfiles.append_run(skill, ok, detail)
     out |= {"ok": ok, "detail": detail, "summary": final, "minutes": minutes}
+    measured = usage_mod.measure(events, agent)
+    if agent == "opencode" and out.get("model"):
+        measured["model"] = out["model"]
+        if opencode.free(out["model"]) and measured.get("measured"):
+            measured["cost_basis"] = "free"
     out["usage"] = usage_mod.record(skill, agent, origin=origin or ("app" if job else "cli"), ok=ok,
-                                    seconds=minutes * 60, measured=usage_mod.measure(events, agent),
+                                    seconds=minutes * 60, measured=measured,
                                     credits=out.get("credits"), quota_before=out.get("quota_before"),
                                     quota_after=out.get("quota_after"),
                                     run_id=job or f"log:{log_file.name}:{out['offset']}")
     return out
 
 
-def _call(cmd: list[str], env: dict, log, timeout: int, cwd: Path | None = None):
+def _call(cmd: list[str], env: dict, log, timeout: int, cwd: Path | None = None, stdin: str | None = None):
     try:
         flags = subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0
         if cwd is not None:
             cwd.mkdir(parents=True, exist_ok=True)
-        return subprocess.run(cmd, cwd=cwd or paths.REPO_ROOT, env=env, stdin=subprocess.DEVNULL, stdout=log,
-                              stderr=subprocess.STDOUT, timeout=timeout, creationflags=flags).returncode
+        feed = {"input": stdin.encode("utf-8")} if stdin is not None else {"stdin": subprocess.DEVNULL}
+        return subprocess.run(cmd, cwd=cwd or paths.REPO_ROOT, env=env, stdout=log, stderr=subprocess.STDOUT,
+                              timeout=timeout, creationflags=flags, **feed).returncode
     except subprocess.TimeoutExpired:
         return "timeout"
     except OSError as e:
@@ -857,6 +905,39 @@ def _agy_conversation(log_file: Path, offset: int) -> str | None:
     for ev in read_events(log_file, offset):
         if ev.get("event") == "init" and ev.get("conversation_id"):
             return str(ev["conversation_id"])
+    return None
+
+
+OPENCODE_GO_ON = ("OpenCode's service stopped you at a usage limit for a moment. Go on with the same task from where "
+                  "you stopped, under the same rules, then finish with the short summary for the learner.")
+
+
+def _opencode_go_on(cmd: list[str], env: dict, log, log_file: Path, out: dict, code, timeout: int):
+    """A free model's `provider.free-limit` comes and goes (on 2026-12-06 a request was refused and a larger one a
+    moment later was answered), so a run stopped by it goes on in the same session, at most twice: on the same model,
+    then on the other free one. Returns the last exit code."""
+    model = cmd[cmd.index("-m") + 1]
+    for attempt in (model, opencode.fallback(model) or model):
+        log.flush()
+        events = read_events(log_file, out["offset"])
+        if code == 0 or not events or not opencode.free_limit(events[-1]):
+            return code
+        session = _opencode_session(log_file, out["offset"])
+        if not session:
+            return code
+        log.write(f"\n--- {attempt}: going on after a free usage limit ---\n")
+        log.flush()
+        again = list(cmd)
+        again[again.index("-m") + 1] = attempt
+        code = _call([*again, "--session", session], env, log, timeout, stdin=OPENCODE_GO_ON)
+        out["model"] = attempt
+    return code
+
+
+def _opencode_session(log_file: Path, offset: int) -> str | None:
+    for ev in read_events(log_file, offset):
+        if ev.get("sessionID") and ev.get("type") in ("step_start", "text", "tool_use", "step_finish"):
+            return str(ev["sessionID"])
     return None
 
 

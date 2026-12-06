@@ -16,7 +16,7 @@ import shutil
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from . import chat, coachfiles, db, extract, paths, scheduling
+from . import chat, coachfiles, db, extract, opencode, paths, scheduling
 
 
 @dataclass(frozen=True)
@@ -295,10 +295,13 @@ def preview(a: Action, value, conn, catalog) -> dict:
     if a.kind == "agent":
         agent = agent_name()
         if not agent:
-            raise ActionError("no agent (Claude Code, Codex, Antigravity or GitHub Copilot) on this computer")
+            raise ActionError("no agent (Claude Code, Codex, Antigravity, GitHub Copilot or OpenCode) on this computer")
         facts["agent"] = chat.NAMES.get(agent, agent)
         facts["agent_id"] = agent
         facts["online"] = a.skill in scheduling.ONLINE
+        if agent == "opencode":  # its model, and whether it is a free one with an unpublished limit
+            facts["model"] = opencode.model_for(_profile())
+            facts["free"] = opencode.free(facts["model"])
         if agent == "antigravity":  # experimental: the sheet says what it cannot fence, and the week's quota
             facts["quota"] = scheduling.agy_usage()
     if a.id == "mark":

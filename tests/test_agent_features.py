@@ -555,3 +555,116 @@ def test_vs_codes_copilot_stand_in_is_not_the_cli(monkeypatch, tmp_path):
     (real / ("copilot.exe" if os.name == "nt" else "copilot")).write_text("", encoding="utf-8")
     assert scheduling.find_agent("copilot").endswith(("copilot.exe", "copilot"))
     assert "copilot-shim" not in scheduling.find_agent("copilot")
+
+
+# ---------- OpenCode runs (opencode run --standalone --format json: rules in its environment, no shell) ----------
+
+def test_an_opencode_run_is_fenced_and_never_scheduled_unless_named(learner, monkeypatch):
+    from oknos import opencode
+
+    monkeypatch.delenv("OKNOS_AGENT_CMD", raising=False)
+    monkeypatch.setattr(scheduling, "find_agent", lambda agent: f"{agent}.exe")
+    cmd = scheduling.agent_command("opencode", "mark", "x")
+    assert cmd == ["opencode.exe", "run", "--standalone", "--format", "json", "--archived", "-m", opencode.DEFAULT_MODEL]
+    assert "x" not in cmd                                   # the prompt goes on stdin
+    learner.mkdir(parents=True, exist_ok=True)
+    (learner / "profile.json").write_text(json.dumps({"runs": {"agent": "opencode"},
+                                                       "opencode": {"model": "opencode/deepseek-v4.1-flash-free"}}),
+                                          encoding="utf-8")
+    assert scheduling.agent_command("opencode", "mark", "x")[-1] == "opencode/deepseek-v4.1-flash-free"
+    assert scheduling.runs_agent() == "opencode"
+    assert scheduling.runs_agent(scheduled=True) == "claude"
+    assert scheduling.runs_agent("opencode", scheduled=True) == "opencode"
+
+
+def test_an_opencode_run_gets_its_steps_done_a_fix_round_and_its_count(learner, monkeypatch):
+    from oknos import opencode
+
+    monkeypatch.delenv("OKNOS_AGENT_CMD", raising=False)
+    monkeypatch.setenv("OPENAI_API_KEY", "would-bill-per-token")
+    monkeypatch.setattr(scheduling, "find_agent", lambda agent: "opencode.exe")
+    calls = []
+
+    def ev(kind, **kw):
+        return json.dumps({"type": kind, "sessionID": "ses_42", **kw}) + "\n"
+
+    def fake_call(cmd, env, log, timeout, cwd=None, stdin=None):  # stands in for opencode.exe
+        calls.append({"cmd": cmd, "stdin": stdin, "env": env, "cwd": cwd})
+        coach = learner / "coach"
+        coach.mkdir(parents=True, exist_ok=True)
+        log.write(ev("step_start", part={"type": "step-start"}))
+        if "--session" in cmd:
+            (coach / "message.json").unlink()
+            log.write(ev("text", part={"type": "text", "text": "Düzelttim."}))
+        else:
+            log.write(ev("tool_use", part={"tool": "write", "state": {"status": "completed",
+                                                                      "input": {"path": str(coach / "message.json")}}}))
+            log.write(ev("tool_use", part={"tool": "write", "state": {"status": "error", "input": {"path": "C:/r/AGENTS.md"},
+                                                                      "error": "Permission denied: edit"}}))
+            (coach / "message.json").write_text("{not json", encoding="utf-8")
+            log.write(ev("text", part={"type": "text", "text": "Notunu yazdım."}))
+        log.write(ev("step_finish", part={"reason": "stop", "cost": 0,
+                                          "tokens": {"input": 1000, "output": 50, "reasoning": 0, "cache": {"read": 500, "write": 0}}}))
+        log.flush()
+        return 0
+
+    monkeypatch.setattr(scheduling, "_call", fake_call)
+    res = scheduling.execute("mark", "opencode", text="Run the mark skill.", wait_lock=0)
+    assert res["ok"], res
+    first, again = calls
+    assert first["stdin"].startswith("Run the mark skill.") and "may not run any command" in first["stdin"]
+    assert "report.json" in first["stdin"] and first["cwd"] is None          # from the repository's root
+    rules = json.loads(first["env"]["OPENCODE_CONFIG_CONTENT"])["permissions"]
+    assert rules[0] == {"action": "*", "resource": "*", "effect": "deny"}
+    assert {r["action"] for r in rules if r["effect"] == "allow"} == {"read", "glob", "skill", "edit",
+                                                                      *(["external_directory"] if any(
+                                                                          r["action"] == "external_directory" for r in rules) else [])}
+    assert "OPENAI_API_KEY" not in first["env"] and "OPENCODE_DISABLE_PROJECT_CONFIG" not in first["env"]  # AGENTS.md read
+    assert again["cmd"][again["cmd"].index("--session") + 1] == "ses_42" and "message.json" in again["stdin"]
+    assert res["summary"] == "Düzelttim."
+    assert res["denied"] == ["write: C:/r/AGENTS.md"] and res["outside"] == []
+    assert scheduling.activity(learner / res["log"], res["offset"]) == "Write: AGENTS.md"   # the last tool it tried
+    assert res["usage"]["agent"] == "opencode" and res["usage"]["model"] == opencode.DEFAULT_MODEL
+    assert res["usage"]["basis"] == "free" and res["usage"]["usd"] == 0
+    assert res["usage"]["tokens"] == {"in": 2000, "out": 100, "cache_read": 1000, "cache_write": 0}
+
+
+def _limited_opencode(monkeypatch, answer_on: int | None):
+    """A stand-in for opencode.exe that hits a free limit, and answers on call number `answer_on` (1-based)."""
+    monkeypatch.delenv("OKNOS_AGENT_CMD", raising=False)
+    monkeypatch.setattr(scheduling, "find_agent", lambda agent: "opencode.exe")
+    calls = []
+
+    def fake_call(cmd, env, log, timeout, cwd=None, stdin=None):
+        calls.append({"model": cmd[cmd.index("-m") + 1], "session": "--session" in cmd, "stdin": stdin})
+        log.write(json.dumps({"type": "step_start", "sessionID": "ses_1", "part": {}}) + "\n")
+        if len(calls) == answer_on:
+            log.write(json.dumps({"type": "text", "sessionID": "ses_1", "part": {"text": "Bakılacak bir şey yok."}}) + "\n")
+            log.write(json.dumps({"type": "step_finish", "sessionID": "ses_1", "part": {"reason": "stop", "cost": 0,
+                                                                                      "tokens": {"input": 10}}}) + "\n")
+            return 0
+        log.write(json.dumps({"type": "error", "sessionID": "ses_1", "error": {
+            "type": "provider.free-limit", "message": "Free usage limit reached.", "status": 429}}) + "\n")
+        return 1
+
+    monkeypatch.setattr(scheduling, "_call", fake_call)
+    return calls
+
+
+def test_an_opencode_run_goes_on_after_a_free_limit(learner, monkeypatch):
+    from oknos import opencode
+
+    calls = _limited_opencode(monkeypatch, answer_on=3)
+    res = scheduling.execute("mark", "opencode", text="Run the mark skill.", wait_lock=0)
+    assert res["ok"], res
+    assert [c["model"] for c in calls] == [opencode.DEFAULT_MODEL, opencode.DEFAULT_MODEL, opencode.FREE_MODELS[1]]
+    assert [c["session"] for c in calls] == [False, True, True] and "Go on" in calls[1]["stdin"]
+    assert res["summary"] == "Bakılacak bir şey yok." and res["usage"]["model"] == opencode.FREE_MODELS[1]
+
+
+def test_an_opencode_run_at_its_free_limit_fails_and_says_why(learner, monkeypatch):
+    calls = _limited_opencode(monkeypatch, answer_on=None)
+    res = scheduling.execute("mark", "opencode", text="Run the mark skill.", wait_lock=0)
+    assert not res["ok"] and "Free usage limit reached." in res["detail"] and len(calls) == 3
+    from oknos import jobs
+    assert jobs._why(res["detail"]) == "limit"

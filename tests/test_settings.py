@@ -32,7 +32,7 @@ def test_status_says_which_keys_are_there_never_their_values(client, learner):
     assert st["keys"]["GOOGLE_TTS_API_KEY"] is True and st["keys"]["ELEVENLABS_API_KEY"] is False
     assert "secret-value-123" not in r.text
     assert st["tailscale"]["installed"] is False and st["schedule"] == []
-    assert set(st["agents"]) == {"claude", "codex", "antigravity", "copilot"}
+    assert set(st["agents"]) == {"claude", "codex", "antigravity", "copilot", "opencode"}
     from oknos import __version__
     assert st["version"] == __version__
 

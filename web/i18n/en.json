@@ -1230,5 +1230,14 @@
   "set_runs_app_steps": "The app does the routine steps",
   "set_runs_app_steps_help": "The app reads your record, checks and reloads what the agent wrote, builds the voice and renders the podcast, so the agent only writes: runs are about half as long and cost about half. Turn it off to let Claude Code do those steps itself, as before 6 December.",
   "set_runs_watch_gate": "Check exam dates only when a page changed",
-  "set_runs_watch_gate_help": "The weekly check reads the official pages itself first and starts the agent only when one changed (or every five weeks). Off: the agent reads them every week."
+  "set_runs_watch_gate_help": "The weekly check reads the official pages itself first and starts the agent only when one changed (or every five weeks). Off: the agent reads them every week.",
+  "set_opencode_model": "OpenCode's model",
+  "set_opencode_model_help": "For OpenCode only, in the chat and in runs. The free models of OpenCode's own service need no account and cost nothing, but each has a usage limit it does not publish: when one is reached, the chat tries the other free model once. Hy4 flash wrote the best Greek of the free models tried.",
+  "set_recommended": "recommended",
+  "set_opencode_note": "OpenCode sends what you write in the chat to OpenCode's service and the model's provider; the two suggested free models keep nothing, by OpenCode's own terms. Oknos keeps API keys from your environment away from OpenCode, so nothing is billed by surprise; a paid model is one you sign in to inside OpenCode itself.",
+  "set_runs_opencode_note": "With OpenCode, a run may not run commands and writes only in your learner folder; the app does the rest and checks the folder after every run. On a free model a long run, such as tomorrow's prep, may stop at the model's limit, so scheduled runs keep using Claude Code or Codex unless OpenCode is named.",
+  "cf_plan_opencode": "Uses {model}, a free model of OpenCode's own service: no payment. It has a usage limit it does not publish; if it is reached the run stops and says so.",
+  "cf_plan_opencode_paid": "Uses {model} through OpenCode, on the account you signed in to inside OpenCode: its own price or plan applies.",
+  "usage_basis_opencode": "OpenCode's figure",
+  "usage_basis_free": "free model"
 }

@@ -1230,5 +1230,14 @@
   "set_runs_app_steps": "Rutin adımları uygulama yapsın",
   "set_runs_app_steps_help": "Uygulama kaydını okur, ajanın yazdıklarını denetleyip yükler, sesi yapar ve podcast'i oluşturur; ajan yalnızca yazar: çalıştırmalar yaklaşık yarı sürer ve yarı tutar. Kapatırsan Claude Code bu adımları 6 Aralık öncesindeki gibi kendisi yapar.",
   "set_runs_watch_gate": "Sınav tarihlerine yalnızca sayfa değişince bak",
-  "set_runs_watch_gate_help": "Haftalık kontrol önce resmî sayfaları kendisi okur ve ajanı yalnızca biri değiştiyse (ya da beş haftada bir) başlatır. Kapalıysa ajan her hafta okur."
+  "set_runs_watch_gate_help": "Haftalık kontrol önce resmî sayfaları kendisi okur ve ajanı yalnızca biri değiştiyse (ya da beş haftada bir) başlatır. Kapalıysa ajan her hafta okur.",
+  "set_opencode_model": "OpenCode'un modeli",
+  "set_opencode_model_help": "Yalnızca OpenCode için, sohbette ve çalıştırmalarda. OpenCode'un kendi servisindeki ücretsiz modeller hesap istemez ve para tutmaz, ama her birinin yayımlanmayan bir kullanım sınırı vardır: biri sınıra gelince sohbet diğer ücretsiz modeli bir kez dener. Denenen ücretsiz modeller içinde en iyi Yunancayı Hy4 flash yazdı.",
+  "set_recommended": "önerilen",
+  "set_opencode_note": "OpenCode, sohbette yazdıklarını OpenCode'un servisine ve modelin sağlayıcısına gönderir; önerilen iki ücretsiz model, OpenCode'un kendi koşullarına göre hiçbir şey saklamaz. Oknos, ortamındaki API anahtarlarını OpenCode'dan uzak tutar, böylece habersiz bir ücret çıkmaz; ücretli bir model, OpenCode'un içinde kendin oturum açtığın bir modeldir.",
+  "set_runs_opencode_note": "OpenCode ile bir çalıştırma komut çalıştıramaz ve yalnızca öğrenci klasörüne yazar; gerisini uygulama yapar ve her çalıştırmadan sonra klasörü kontrol eder. Ücretsiz bir modelde yarının hazırlığı gibi uzun bir çalıştırma modelin sınırında durabilir; bu yüzden zamanlanmış çalıştırmalar, OpenCode adıyla istenmedikçe Claude Code ya da Codex ile yapılır.",
+  "cf_plan_opencode": "OpenCode'un kendi servisindeki ücretsiz bir model olan {model} kullanılır: ödeme yok. Yayımlanmayan bir kullanım sınırı vardır; sınıra gelinirse çalıştırma durur ve bunu söyler.",
+  "cf_plan_opencode_paid": "{model} OpenCode üzerinden, OpenCode'un içinde oturum açtığın hesapla kullanılır: o hesabın fiyatı ya da planı geçerlidir.",
+  "usage_basis_opencode": "OpenCode'un rakamı",
+  "usage_basis_free": "ücretsiz model"
 }

@@ -10,6 +10,7 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 - **What your agents cost** (Settings → This computer, `oknos usage`, `GET /api/usage`): every agent run (scheduled, from the Coach screen, offered in the chat) and every chat turn leaves one line in `learner/usage.jsonl`: when, what, which agent and model, seconds, tokens in, out and cached, the cost and the quota meter before and after. Claude Code's dollars are its own figure at API prices (on Pro or Max nothing is billed per token), Codex's our estimate from its tokens, Copilot's its AI credits; the voice chat's own count is read in. The view sums it this week, over 30 days and per day on average, by kind of work, by agent and model, week by week and day by day. The runs already on disk are added from their logs once; those logged as plain text before 2 December get a cost estimated from their minutes, and say so. Nothing leaves the computer.
 - `docs/AGENT-PLANS.md`: what a free (and the cheapest) plan of Claude Code, Codex, Antigravity and GitHub Copilot can do for Oknos, from the measured runs and the vendors' own pages, and which work could run with no agent at all.
+- **OpenCode, a fifth agent** for the chat and the Coach screen's runs (Settings → Agents, `docs/DEVELOPING.md` "OpenCode"). It runs on OpenCode's free models with no account and no key: `opencode/hy4-flash-free` by default, chosen as `opencode.model`; at a free model's limit, which comes and goes, the chat tries the other free one once and a run goes on in the same session. The chat only reads; a run may write only in the learner folder and `content/private/`, has no shell (the app does the `oknos` steps) and is checked with `git status` afterwards; scheduled runs never use it unless named. Every call gets its own private OpenCode server and rules for that call only, and no API key from the environment. What it spends is counted per step (free models as "free model"). The probes behind each rule are in `docs/design/OPENCODE.md`.
 - `oknos podcast material next`: which personal episode is due tomorrow (a daily one Monday to Friday, the weekly one on Saturday, a missed weekly one on Sunday), decided by the app from the profile and the weekday instead of by the agent.
 
 ### Changed
@@ -22,6 +23,7 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ### Fixed
 
+- **The chat on Claude Code uses Sonnet 5.5**, asked for by its full name (`claude-sonnet-5-5`, the alias `sonnet` as the fallback): the alias alone still meant Sonnet 5, as the runs had found.
 - **A card no longer gives its answer away in the meaning.** Many meanings carry Greek ("gitmek (πήγα, θα πάω)", "seven (7); also written επτά"): asked for πάω, the question said θα πάω. A card now asks and offers the meaning without its Greek parts; the learn card keeps the whole line. It fixes 188 meanings of the books at once.
 - **Alphabet cards show the letters and ask the sound.** ι, η, υ, ει and οι all say "i", so "which letters make i?" had five right answers.
 - **A gap text keeps its line breaks**, so a headline no longer runs into the first sentence.

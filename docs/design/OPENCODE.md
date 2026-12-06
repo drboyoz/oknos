@@ -1,6 +1,6 @@
 # OpenCode as a fifth agent (plan, 2026-12-06)
 
-Status: **stage 1, research and plan.** Nothing here is built yet. The maintainer decides the open choices at the end, then stage 2 builds it.
+Status: **built on 2026-12-06** (`src/oknos/opencode.py`, `docs/DEVELOPING.md` "OpenCode"). The maintainer's answers to the open choices are at the end. Two things changed from the plan while building: OpenCode's model is one field, `opencode.model`, for its chat and its runs (the `runs.model` choices are Claude Code's), and a run stopped by a free model's limit, which turned out to come and go, goes on in the same session, at most twice.
 
 OpenCode is an open-source coding agent with a terminal, a desktop app and a command-line program. Unlike the other four, it is not tied to one vendor's models: it talks to many providers, and its own service (OpenCode Zen) offers a few **free models that need no account and no key**. That makes it the first agent with which a learner with no subscription at all can use Oknos's chat and an occasional run.
 
@@ -124,6 +124,10 @@ The free models' list and terms change ("free for a limited time"); the zero-ret
 - Live once in stage 2: a chat turn and a second turn that remembers, and a `tutor-save` or `mark` run with nothing to do, on a throwaway learner and another port (never 8642).
 
 ## Open choices for the maintainer
+
+Answered on 2026-12-06: (1) yes; (2) the default model was left to the build: Hy4 flash Free, with other sessions using OpenCode the same day, so limits were expected; (3) scheduled runs never use OpenCode unless named; (4) runs read `AGENTS.md`; (5) no ChatGPT sign-in in OpenCode: the ChatGPT plan stays with Codex.
+
+The questions as they were asked:
 
 1. **Go ahead with OpenCode for the chat and for runs**, fenced as above?
 2. **The default model:** `opencode/hy4-flash-free` (recommended), or another?

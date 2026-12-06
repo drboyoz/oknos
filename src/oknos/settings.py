@@ -14,7 +14,7 @@ import shutil
 from dataclasses import dataclass, field
 from typing import Any
 
-from oknos import __version__, chat, coachfiles, curriculum, paths, tailnet, voice, voicechat
+from oknos import __version__, chat, coachfiles, curriculum, opencode, paths, tailnet, voice, voicechat
 from oknos.packs import Catalog
 
 LEVELS = ("A1", "A2", "B1")
@@ -45,6 +45,9 @@ def _fields(catalog: Catalog | None, profile: dict) -> dict[str, Field]:
     providers = tuple(voice.providers())
     model_now = (profile.get("chat") or {}).get("model")
     models = CHAT_MODELS + ((model_now,) if isinstance(model_now, str) and model_now and model_now not in CHAT_MODELS else ())
+    oc_now = (profile.get("opencode") or {}).get("model")   # another model the coach set stays a choice
+    oc_models = opencode.FREE_MODELS + ((oc_now,) if isinstance(oc_now, str) and "/" in oc_now
+                                        and oc_now not in opencode.FREE_MODELS else ())
     return {f.key: f for f in [
         Field("ui_lang", "choice", ("tr", "en"), default="en"),
         Field("minutes", "int", default=10, lo=1, hi=120),
@@ -63,6 +66,8 @@ def _fields(catalog: Catalog | None, profile: dict) -> dict[str, Field]:
         Field("chat.agent", "choice", chat.AGENTS, unset=True),
         Field("chat.model", "choice", models, default=chat.DEFAULT_MODEL, unset=True),
         Field("runs.agent", "choice", chat.AGENTS, unset=True),
+        # OpenCode's model, for its chat and its runs: a free one of OpenCode's own service by default.
+        Field("opencode.model", "choice", oc_models, default=opencode.DEFAULT_MODEL, unset=True),
         # A run's Claude Code model and effort, and the two rollback switches of 2026-12-06 (docs/AGENT-PLANS.md).
         Field("runs.model", "choice", CHAT_MODELS, default="sonnet", unset=True),
         Field("runs.model_light", "choice", CHAT_MODELS, default="haiku", unset=True),
