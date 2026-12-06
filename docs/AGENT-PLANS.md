@@ -1,6 +1,6 @@
 # What your agent's plan can do for Oknos
 
-Oknos's daily study needs no agent. The agent prepares tomorrow's exercises, marks writing, checks exam dates, answers in the chat beside the app, and writes podcast scripts. That work runs on the learner's own agent and plan: Claude Code, Codex, Antigravity or GitHub Copilot. This page says what each plan allows, and how far that goes for Oknos. It covers the free plan, the cheapest paid plan, and which model costs what for each kind of work.
+Oknos's daily study needs no agent. The agent prepares tomorrow's exercises, marks writing, checks exam dates, answers in the chat beside the app, and writes podcast scripts. That work runs on the learner's own agent and plan: Claude Code, Codex, Antigravity, GitHub Copilot or OpenCode. This page says what each plan allows, and how far that goes for Oknos. It covers the free plan, the cheapest paid plan, and which model costs what for each kind of work.
 
 - **Plans and prices** come only from the vendors' own pages, read on **2026-12-06**. They change often: the date matters.
 - **What Oknos uses** comes from the maintainer's own runs, counted by the app (`learner/usage.jsonl`, Settings → This computer → "What your agents cost").
@@ -14,11 +14,12 @@ Oknos's daily study needs no agent. The agent prepares tomorrow's exercises, mar
 | **Codex** | Unclear. OpenAI's pages disagree on whether the CLI is in Free and Go. | **ChatGPT Plus**, $20 a month. *Estimate:* a daily prep every day fits, on Sol or Terra. |
 | **Antigravity** | Yes, with a small weekly quota on one model (Gemini 4 Hydrogen). *Estimate:* chat and an occasional run, not a daily prep. | **Google AI Pro**, $19.99 a month (quota refreshed every five hours). |
 | **GitHub Copilot** | Yes, with an unstated monthly allowance of AI credits and automatic model choice. *Estimate:* runs are cheap on its small model, but the allowance is not published. | **Copilot Pro**, $10 a month (1,500 AI credits). *Estimate:* a daily prep every day on a small model; about 6 a month on Claude Haiku. |
+| **OpenCode** | Yes, with no account at all: OpenCode Zen's free models, each with its own unpublished limit. *Estimate:* the chat and a short run, not a daily prep. | **OpenCode Go**, $10 a month, or a model on a plan you already have (ChatGPT, Copilot), signed in inside OpenCode. |
 
 What to tell a new learner:
 
 - **Codex or Claude Code on a $20 plan** is the simple, safe choice for a daily prep every evening.
-- **On no budget at all,** install **GitHub Copilot** (free, CLI included) or **Antigravity** (free, CLI included). Use them for the chat and for a run now and then: a check-in, marking a piece of writing.
+- **On no budget at all,** install **GitHub Copilot** (free, CLI included), **Antigravity** (free, CLI included) or **OpenCode** (free models, no account needed). Use them for the chat and for a run now and then: a check-in, marking a piece of writing.
 - **Leave the daily prep off** on a free plan, or run it a few times a week. The app works without it: the books, the reviews and the open packs are all there.
 
 ## What Oknos's agent work costs, measured
@@ -46,6 +47,7 @@ These are the maintainer's runs from 2026-11-20 to 2026-12-06. They were all on 
 - **Copilot:** a marking run with nothing to mark took 0.4 minutes and 1.17 AI credits (on Copilot Free's automatic model, MAI Code 2 Flash).
 - **Antigravity:** a tutor-save run with nothing to save took 0.9 minutes and **7% of the free weekly quota**. Short probes of 15–25k tokens took about 2% each.
 - **Codex:** no run measured yet.
+- **OpenCode:** two chat turns on Hy4 flash Free cost nothing (1,671 and 316 input tokens, the second reading 1,536 from the cache).
 
 **Not measured yet: the chat.** No chat turn was counted before 2026-12-06. From now on each turn has its own line. *Estimate* until then: a chat turn on Claude Code with Sonnet costs a few cents to about $0.20, API-equivalent. The first turn of a thread costs most, because it writes the context to the cache.
 
@@ -150,6 +152,16 @@ Oknos lets the learner choose the chat's model (Settings → Agents), but not ye
   - On MAI Code 2 Flash a daily prep's tokens cost about 10 credits. Even a small free allowance could carry one most days, but that model's Greek is untried.
   - On Copilot Pro with Claude Haiku 4.5 (about 240 credits a prep), 1,500 credits make **about 6 daily preps a month**. With a small model, a daily prep every day.
 
+### OpenCode
+
+- **Free: yes, with no account.** OpenCode's own service, Zen, offers free models ([Zen](https://opencode.ai/docs/zen)): on 2026-12-06 among them DeepSeek V4.1 Flash Free, Hy4 flash Free, MiMo V2.6 Flash Free, Nemotron 3.5 Lightning and Super VL Free, Big Pickle and a few alphas, most "free for a limited time". They work only in OpenCode itself.
+  - **Limits:** not published. Each free model has its own: on 2026-12-06 one answered `provider.free-limit` after about 20 short probes (other OpenCode use on the same computer that day may have counted), with a wait of about 3.3 hours; the others went on answering.
+  - **What is kept:** the docs say Zen's providers keep nothing and train on nothing, except some free models (Big Pickle, Flint 40B Free and the Nemotron trial among them). Oknos suggests only Hy4 flash Free and DeepSeek V4.1 Flash Free, which are not among the exceptions, because the chat carries the learner's own words.
+- **OpenCode Go:** $10 a month. **Zen's paid models:** pay as you go per million tokens, credits bought with a fee of 4.6% + $0.31.
+- **Your own plans:** OpenCode can sign in to ChatGPT Plus or Pro ("usage counts against your plan, so these models show no cost") and to GitHub Copilot, or take a provider's API key. Oknos never signs in for the learner, and keeps API keys from the environment out of OpenCode's reach so nothing is billed by surprise. The maintainer keeps the ChatGPT plan for Codex.
+- **Headless runs:** `opencode run` is documented to "submit a prompt without opening the interactive interface" ([CLI](https://opencode.ai/docs/cli)).
+- ***Estimate* for Oknos on the free models:** the chat (a few thousand tokens a turn without `AGENTS.md`) and a short run (marking one piece of writing, saving a chat's words). **A daily prep is not advised:** 65–110 turns would likely meet a free model's limit. Their Greek: Hy4 flash Free was good on a first try, MiMo poor; nobody has checked them at length.
+
 ## Work that could run with no agent at all
 
 Some of what the scheduled runs do is plain logic. Done by the app itself, it costs nothing and spares the agent's quota. Items 1, 2, 3 and 5 were built on 2026-12-06 (see the next section); 4 and 6 are still a list.
@@ -228,7 +240,7 @@ Opus's long explanations broke COACHING §5's "one or two sentences" with claims
 
 - Whether Codex's CLI works on ChatGPT Free and Go, and their limits.
 - Codex's default model when signed in with ChatGPT.
-- Any number for Claude Pro or Max limits, Antigravity's quotas, or Copilot Free's monthly credits.
+- Any number for Claude Pro or Max limits, Antigravity's quotas, Copilot Free's monthly credits, or OpenCode's free models' limits.
 - An official statement that unattended scheduled runs on a consumer subscription are fine. What exists is the documented headless modes and the terms quoted above.
 - How Oknos's runs behave on any model but Claude Opus 5: the per-model table above is a price comparison on the same token counts, not a measurement.
 
