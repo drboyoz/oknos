@@ -398,7 +398,6 @@ function go(name, arg = null, { replace = false } = {}) {
   if (replace) history.replaceState({ name, arg }, "", url);
   else if (!here) history.pushState({ name, arg }, "", url);
   state.route = { name, arg };
-  podHandOver();
   const shown = SCREENS[name](arg);
   Promise.resolve(shown).finally(screenChanged);
   return shown;
@@ -415,7 +414,6 @@ function rerender() {
 window.addEventListener("popstate", () => {
   if (state.mock?.timer) return rerender();  // a timed section: the back button does not leave it
   state.route = parseRoute();
-  podHandOver();
   rerender();
 });
 
@@ -3717,25 +3715,13 @@ function podCard(ep, current, stage = null) {
   return card;
 }
 
-// ---------- playing an episode from its card: one dock at the bottom of the window ----------
-// Any <audio data-pod> (the episode page's player or the dock) keeps the cards' Play buttons and the
-// open texts in step; starting one pauses the others.
+// ---------- the one podcast player: a dock fixed to the bottom of the window ----------
+// Every episode plays in the dock, on every screen, its own page included: the page's parts, speed and
+// script drive the dock's <audio>, so the player never scrolls out of view and nothing is handed over
+// when the screen changes (2026-12-06: a second player on the episode's page scrolled away, and the
+// dock came and went as the learner moved between screens). The dock stays until it is closed.
 
 const podDock = { el: null, audio: null, title: null, ep: null, startAt: null };
-let podPageEp = null;  // the episode whose page is open, if any
-
-function podHandOver() {
-  // Leaving an episode's page while it plays: the dock at the bottom carries on from the same place,
-  // so the learner can move around the app and still pause or close it.
-  const a = document.querySelector("audio.pod-audio");
-  if (!a || a.paused || !podPageEp || a.dataset.pod !== podPageEp.id) return;
-  const at = a.currentTime;
-  a.pause();
-  const dock = podDockLoad(podPageEp);
-  podDock.startAt = at;
-  if (dock.readyState >= 1) { dock.currentTime = at; podDock.startAt = null; }
-  dock.play().catch(() => {});
-}
 const podTexts = new Map();  // episode id -> its lines, fetched once
 
 function podAudioFor(id) {
@@ -3824,6 +3810,13 @@ function podDockLoad(ep) {
         audio));
     podDock.audio = audio;
     document.body.append(podDock.el);
+    if ("mediaSession" in navigator) {
+      // The phone's lock screen: its skip buttons move the dock.
+      try {
+        navigator.mediaSession.setActionHandler("seekbackward", () => { audio.currentTime = Math.max(0, audio.currentTime - 10); });
+        navigator.mediaSession.setActionHandler("seekforward", () => { audio.currentTime += 10; });
+      } catch { /* not every browser has these */ }
+    }
   }
   if (podDock.ep?.id !== ep.id) {
     podDock.audio.pause();
@@ -3841,14 +3834,23 @@ function podDockLoad(ep) {
 }
 
 function podPlay(ep, at = null) {
-  // Play or pause this episode where it already is (the page's player or the dock), else in the dock;
-  // with `at`, play from that second.
-  const a = podAudioFor(ep.id) || podDockLoad(ep);
+  // Play or pause this episode in the dock (loading it there if another one is in it); with `at`, play
+  // from that second.
+  const a = podDockLoad(ep);
   if (at !== null) {
-    a.currentTime = Math.max(0, at);
+    at = Math.max(0, at);
+    if (a.readyState >= 1) a.currentTime = at;
+    else podDock.startAt = at;  // the dock's loadedmetadata puts it there
     a.play().catch(() => {});
   } else if (a.paused) a.play().catch(() => {});
   else a.pause();
+}
+
+function podSkip(ep, secs) {
+  // Ten seconds back or on, in this episode (it starts playing if it was not).
+  const a = podAudioFor(ep.id);
+  if (!a || a.readyState < 1) return podPlay(ep);  // not loaded yet: start where the learner stopped
+  podPlay(ep, a.currentTime + secs);
 }
 
 function podLineItems(lines, jump) {
@@ -3948,11 +3950,10 @@ async function renderPodcast(id) {
       h("h1", {}, ep ? podTitle(ep) : t("pod_title")),
       h("p", { class: "muted" }, ep ? [t("pod_minutes", { n: Math.max(1, Math.round(ep.seconds / 60)) }), t(`pod_lang_${ep.lang}`)].join(" · ")
         : t("pod_lede"))));
-  // Opening the page of the episode the dock is playing carries on here, from the same place.
-  const carryOn = !!ep && podDock.ep?.id === ep.id && !podDock.audio.paused;
-  if (ep && podDock.ep?.id === ep.id) podDockClose();
-  const player = ep ? podPlayer(ep, carryOn) : null;
-  podPageEp = ep || null;
+  // The episode goes into the dock (paused, where the learner stopped), unless another one is playing
+  // there: that one carries on until this page's Play is pressed.
+  if (ep && (!podDock.ep || podDock.audio.paused)) podDockLoad(ep);
+  const player = ep ? podPlayer(ep) : null;
   const { sections, next } = podSections(all, cur, ep);
   const after = ep ? h("div", { class: "tile-actions pod-after" },
     epStage?.chapter ? navLink("lesson", [icon("book"), t("pod_read_chapter")], epStage.id, "secondary-link") : null,
@@ -3962,31 +3963,19 @@ async function renderPodcast(id) {
   podSyncButtons();
 }
 
-function podPlayer(ep, autoplay = false) {
-  const audio = h("audio", { class: "pod-audio", "data-pod": ep.id, src: `/podcasts/${encodeURIComponent(ep.id)}.mp3`, preload: "metadata", controls: "" });
-  const saved = podStore(ep.id);
+function podPlayer(ep) {
+  // The episode's page: Play, skips, speed, its parts and its script. The sound itself is the dock's
+  // (podDockLoad), which also keeps the place and starts where the learner stopped.
   let rate = Number(podStore("rate")) || 1;
   if (!POD_RATES.includes(rate)) rate = 1;
-  audio.addEventListener("loadedmetadata", () => {
-    audio.playbackRate = rate;
-    // Start where the learner stopped (unless it was the very end or the episode was made again since).
-    if (saved && saved.rendered === ep.rendered && saved.t > 5 && saved.t < audio.duration - 10) audio.currentTime = saved.t;
-    if (autoplay) audio.play().catch(() => {});
-  });
-  let lastSave = 0;
-  const save = () => podStore(ep.id, { t: audio.currentTime, rendered: ep.rendered });
-  audio.addEventListener("pause", save);
-  audio.addEventListener("ended", () => podStore(ep.id, { t: 0, rendered: ep.rendered }));
-
-  const jump = (secs) => {
-    audio.currentTime = Math.max(0, secs);
-    audio.play().catch(() => {});
-  };
+  const jump = (secs) => podPlay(ep, secs);
+  const play = h("button", { type: "button", class: "primary pod-play", "data-pod": ep.id, "aria-pressed": "false",
+    onclick: () => podPlay(ep) }, icon("play"), t("pod_play"));
   const rates = h("div", { class: "pod-rates", role: "group", "aria-label": t("pod_speed") },
     POD_RATES.map(r => h("button", { type: "button", class: `chip-btn${r === rate ? " on" : ""}`, "aria-pressed": String(r === rate),
       onclick: (e) => {
         rate = r;
-        audio.playbackRate = r;
+        if (podDock.audio) podDock.audio.playbackRate = r;
         podStore("rate", r);
         for (const b of e.currentTarget.parentNode.children) {
           const on = b === e.currentTarget;
@@ -3994,9 +3983,9 @@ function podPlayer(ep, autoplay = false) {
           b.setAttribute("aria-pressed", String(on));
         }
       } }, `${String(r).replace(".", state.lang === "tr" ? "," : ".")}×`)));
-  const skips = h("div", { class: "pod-skips" },
-    h("button", { type: "button", class: "secondary small-btn", onclick: () => jump(audio.currentTime - 10) }, t("pod_back10")),
-    h("button", { type: "button", class: "secondary small-btn", onclick: () => jump(audio.currentTime + 10) }, t("pod_fwd10")));
+  const skips = h("div", { class: "pod-skips" }, play,
+    h("button", { type: "button", class: "secondary small-btn", onclick: () => podSkip(ep, -10) }, t("pod_back10")),
+    h("button", { type: "button", class: "secondary small-btn", onclick: () => podSkip(ep, 10) }, t("pod_fwd10")));
 
   const parts = (ep.parts || []).map((p, i) => {
     const li = h("li", {}, h("button", { type: "button", class: "pod-part", onclick: () => jump(p.t) },
@@ -4010,12 +3999,18 @@ function podPlayer(ep, autoplay = false) {
   const lines = podLineItems(ep.lines, jump);
   const script = h("details", { class: "pod-script" }, h("summary", {}, t("pod_script")), h("ol", {}, lines));
 
-  // Follow the playback: the current part and line are marked; the position is kept every few seconds.
+  // Follow the dock while it plays this episode: the current part and line are marked. The listener
+  // goes once this page is left.
   let curPart = -1;
   let curLine = -1;
-  audio.addEventListener("timeupdate", () => {
+  const audio = podDock.audio;
+  const follow = new AbortController();
+  let drawn = false;
+  const mark = () => {
+    if (!script.isConnected) return drawn ? follow.abort() : undefined;
+    drawn = true;
+    if (audio.dataset.pod !== ep.id) return;
     const now = audio.currentTime;
-    if (Math.abs(now - lastSave) > 5) { lastSave = now; save(); }
     let p = -1;
     (ep.parts || []).forEach((x, i) => { if (x.t <= now + 0.2) p = i; });
     if (p !== curPart) {
@@ -4028,20 +4023,12 @@ function podPlayer(ep, autoplay = false) {
       lines.forEach((li, i) => li.classList.toggle("now", i === l));
       curLine = l;
     }
-  });
-
-  if ("mediaSession" in navigator && "MediaMetadata" in window) {
-    // The title on the phone's lock screen, and its skip buttons.
-    navigator.mediaSession.metadata = new MediaMetadata({ title: podTitle(ep), artist: "Oknos", album: t("pod_title") });
-    try {
-      navigator.mediaSession.setActionHandler("seekbackward", () => jump(audio.currentTime - 10));
-      navigator.mediaSession.setActionHandler("seekforward", () => jump(audio.currentTime + 10));
-    } catch { /* not every browser has these */ }
-  }
+  };
+  audio.addEventListener("timeupdate", mark, { signal: follow.signal });
+  queueMicrotask(mark);  // once the page is drawn: mark where the dock already is
 
   return h("section", { class: "pod-player" },
     ep.stale ? h("p", { class: "small warn" }, t("pod_stale")) : null,
-    audio,
     h("div", { class: "pod-controls" }, skips, rates),
     parts.length ? h("div", { class: "pod-parts-wrap" }, h("h2", {}, t("pod_parts")), partList) : null,
     script,

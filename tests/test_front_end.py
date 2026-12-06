@@ -66,3 +66,18 @@ def test_wide_tables_fade_where_they_scroll_on():
 def test_the_table_hint_goes_once_the_table_is_answered():
     src = _renderer(_js(), "table_fill")
     assert "hint.remove()" in src
+
+
+def test_a_podcast_plays_only_in_the_dock_at_the_bottom():
+    # 2026-12-06: the episode's page had its own <audio>, which scrolled out of view, and the dock at the
+    # bottom came and went as the learner moved between screens (a hand-over on every route change). Now
+    # there is one player, the dock, fixed to the bottom on every screen; the page's buttons drive it.
+    js = _js()
+    dock = js[js.index("function podDockLoad("):]
+    assert 'h("audio", { controls: "", preload: "metadata" })' in dock[:dock.index("\n}\n")]
+    player = js[js.index("function podPlayer("):]
+    player = player[:player.index("\n}\n")]
+    assert 'h("audio"' not in player and "podDock.audio" in player
+    assert "podHandOver" not in js and "pod-audio" not in js
+    css = (paths.WEB_DIR / "style.css").read_text(encoding="utf-8")
+    assert re.search(r"\.pod-dock \{ position: fixed;[^}]*bottom: 0", css)

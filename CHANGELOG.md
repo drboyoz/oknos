@@ -16,6 +16,7 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ### Fixed
 
+- **The podcast bar stays at the bottom of the window.** An episode now plays in that one bar on every screen, its own page included, until you close it: the page's Play, skips, speed, parts and script drive the bar. Before, the episode's page had a second player that scrolled out of view, and the bar came and went as you moved between screens.
 - Daily prep made a daily episode for a Saturday, and on the next day left the weekend's episode without audio by ending the run while a background render went on. Prep now asks the app which episode is due and renders in the foreground.
 
 ## [0.6.0] - 2026-12-05
