@@ -111,7 +111,7 @@ Oknos lets the learner choose the chat's model (Settings → Agents), but not ye
   - The [pricing page](https://learn.chatgpt.com/docs/pricing) gives Free ($0) and Go ($8 a month) only GPT-6 Luna "in the desktop app", with no numbers, and first lists the CLI for Plus.
   - Try `codex exec` once on a Free account before promising anything.
 - **Plus:** $20 a month. Local messages every five hours, by model (OpenAI's own estimates): Sol 15–180, Terra 35–285, Luna 350–3,000. "Weekly limits may also apply." Extra use can be bought as ChatGPT credits.
-- **Pro:** $100, $200 or $500 a month, "no five-hour limit". The maintainer's plan.
+- **Pro:** $100, $200 or $500 a month, "no five-hour limit".
 - **Default model:** "a recommended model". The CLI page's picture shows `gpt-6.1-sol`, and OpenAI's advice for Free and Go is GPT-6 Luna. Codex's `--json` output reports tokens but not the model, so Oknos prices Codex runs at gpt-6.1-sol's API price and labels them "our estimate".
 - **Headless runs.** `codex exec` "reuses saved CLI authentication" and is meant for "scheduled jobs" among others ([non-interactive mode](https://learn.chatgpt.com/docs/non-interactive-mode)).
   - The warning against signing in with ChatGPT "for public or open-source repositories" is about CI runners sharing `auth.json`. It does not cover a learner's own computer.
