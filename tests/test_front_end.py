@@ -81,3 +81,19 @@ def test_a_podcast_plays_only_in_the_dock_at_the_bottom():
     assert "podHandOver" not in js and "pod-audio" not in js
     css = (paths.WEB_DIR / "style.css").read_text(encoding="utf-8")
     assert re.search(r"\.pod-dock \{ position: fixed;[^}]*bottom: 0", css)
+
+
+def test_every_script_parses():
+    # 2026-12-07: one extra ")" in coach.js (9ae3896) left the Coach screen blank, and no Python test saw it.
+    # Each file is parsed as the module the browser loads, with Node when it is there.
+    import shutil
+    import subprocess
+
+    import pytest
+
+    node = shutil.which("node")
+    if not node:
+        pytest.skip("Node is not installed")
+    for f in sorted(paths.WEB_DIR.glob("*.js")):
+        done = subprocess.run([node, "--input-type=module", "--check"], input=f.read_bytes(), capture_output=True)
+        assert done.returncode == 0, f"{f.name}: {done.stderr.decode('utf-8', 'replace')[-400:]}"

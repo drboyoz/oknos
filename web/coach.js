@@ -144,7 +144,7 @@ export async function confirmAction(O, id, input = null, { from = "app" } = {}) 
   const agy = f.agent_id === "antigravity";
   const plan = agy ? "cf_plan_agy" : f.agent_id === "copilot" ? "cf_plan_copilot"
     : f.agent_id === "opencode" ? (f.free ? "cf_plan_opencode" : "cf_plan_opencode_paid") : "cf_plan";
-  if (f.cost.includes("plan")) costs.push(O.h("p", {}, O.t(plan, { agent: agent || "Claude Code", model: f.model || "" }))));
+  if (f.cost.includes("plan")) costs.push(O.h("p", {}, O.t(plan, { agent: agent || "Claude Code", model: f.model || "" })));
   if (agy) costs.push(O.h("p", { class: "small co-quota" }, f.quota
     ? O.t("cf_quota_left", { left: pct(O, f.quota), reset: f.quota.reset ? O.fmtDate(f.quota.reset) : "?" })
     : O.t("cf_quota_unknown")));
