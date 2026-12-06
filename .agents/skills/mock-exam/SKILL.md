@@ -11,7 +11,7 @@ A mock exam is the only evidence the app has that the learner can do the exam **
 
 ## 1. Choose the exam and the sections
 
-1. Run `uv run oknos report`. Note `profile.target_exam`, `readiness`, `coverage` and `mocks` (mocks already defined, and past runs).
+1. Run `uv run oknos report --for mock-exam` (the sections this skill reads; in a headless run the app has already written it to a file: read that instead). Note `profile.target_exam`, `readiness`, `coverage` and `mocks` (mocks already defined, and past runs).
 2. **Which exam.** Use the plan's target (`coach/plan.json` `exam`) or `profile.target_exam`. If it is `undecided`, ask which one, in one line.
 3. **Which units.**
    - A full mock has every unit of the blueprint.

@@ -15,7 +15,7 @@ The learner wrote or recorded something in the app (a `write` or `speak` card). 
 
 ## 1. Find what is waiting
 
-Run `uv run oknos report` and look at `submissions.pending`. Each entry has:
+Run `uv run oknos report --for mark` and look at `submissions.pending`. Each entry has:
 
 - `submission_id` and `item_key`;
 - `task` (the prompt, word range and required points);

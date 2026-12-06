@@ -16,7 +16,7 @@ The learner has done some sessions in the app, opened you and said one word. The
 ## 1. Look before you talk
 
 1. Send one short line in their language, so they know you are on it: "Looking at your last two weeks…" or "Son iki haftana bakıyorum…".
-2. Run `uv run oknos report`. Note `learner_dir`, the UI language (`profile.ui_lang`), `app_url` and `profile_missing`.
+2. Run `uv run oknos report --for coach` (the sections this skill reads; in a headless run the app has already written it to a file: read that instead). Note `learner_dir`, the UI language (`profile.ui_lang`), `app_url` and `profile_missing`.
 3. Read `coach/notes.md` if it exists. It is your memory of earlier check-ins: what you promised, what they told you.
 
 ## 2. First run: the profile

@@ -14,7 +14,7 @@ Fresh content every day, without the learner having to open you. This skill runs
 
 ## Steps
 
-1. Run `uv run oknos report`. Read `coach/notes.md`.
+1. Run `uv run oknos report --for daily-prep` (the sections this skill reads; in a headless run the app has already written it to a file: read that instead). Read `coach/notes.md`.
 2. **Mark pending writing** with `.agents/skills/mark/SKILL.md`.
    - In a scheduled run, transcribe speaking whenever the model is already downloaded: run `uv run --group speech oknos transcribe` without `--download` (no yes is needed to use what is already on this computer). Only if it says the model is not downloaded, leave it for the check-in, where the learner can be asked.
 3. **Decide how much to write:**

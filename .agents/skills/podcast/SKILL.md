@@ -9,7 +9,7 @@ A chapter episode is a lesson to listen to on the way to work: the chapter's dia
 
 ## 1. Which episode
 
-- Default: the learner's **current lesson** (`uv run oknos report` → `curriculum.current`), or the one they name.
+- Default: the learner's **current lesson** (`uv run oknos report --for podcast` → `curriculum.current`), or the one they name.
 - **Language:** `podcast.lang` in `profile.json`, else the app's language (`ui_lang`). The maintainer's: Turkish.
 - **Id:** `<source>.<stage>.<lang>`: `book.lesson-03.tr` for the Oknos book, `open.shopping.en` for the open book. The folder is `<learner_dir>/podcasts/<id>/`, the script `script.json` in it.
 - If a script already exists, improve it (raise `version`) rather than starting over, unless asked.

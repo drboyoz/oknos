@@ -11,7 +11,7 @@ The learner will decide which session to book, and when, from this plan and the 
 
 ## 1. Get the facts
 
-1. Run `uv run oknos report`. You need:
+1. Run `uv run oknos report --for plan` (the sections this skill reads; in a headless run the app has already written it to a file: read that instead). You need:
    - `plan_inputs`: candidate sessions from `watch.json` (date, registration window, `weeks_left`, `hours_at_pace`, `hours_needed`, `hint`), the real pace, the budget and `exams_without_announced_date`;
    - `readiness`: the state of each unit of each exam, and the verdict;
    - `coverage`: what has and has not been practised per exam task, and B1's `beyond_a2` list;

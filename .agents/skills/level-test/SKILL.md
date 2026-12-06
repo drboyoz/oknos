@@ -11,7 +11,7 @@ The book's level tests (`docs/design/EXAM-AND-LEVEL-TESTS.md`) are optional, sho
 
 ## 1. Which level
 
-1. Run `uv run oknos report`. Read `level_tests` and `next_step`.
+1. Run `uv run oknos report --for level-test` (the sections this skill reads; in a headless run the app has already written it to a file: read that instead). Read `level_tests` and `next_step`.
 2. Write for the level the learner asked for. Otherwise: the level whose road column is "you are here", or the level of a part `below` or `close_below` (the learner retakes that part from a new form).
 3. If that level still has a form in state `new`, say so in one line and stop: there is one to take.
 

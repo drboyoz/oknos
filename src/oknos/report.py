@@ -476,3 +476,67 @@ def parse_days(text: str) -> int:
     if not 1 <= days <= 365:
         raise ValueError("the window must be 1 to 365 days")
     return days
+
+
+# ---------- a report for one skill (`oknos report --for <skill>`) ----------
+# A headless run used to read the whole report (113 KB, pretty-printed for its Read tool) and page through it five
+# to eight times, every page then riding along in each later turn (docs/AGENT-PLANS.md, cost-reduction research,
+# 2026-12-06). Each skill gets the sections it reads, with the long lists cut to what it uses.
+
+FOR_SKILL: dict[str, tuple[str, ...]] = {
+    "daily-prep": ("today", "learner_dir", "profile", "activity", "accuracy", "recent_wrong", "hardest", "due",
+                   "open_flags", "submissions", "generated_stock", "inbox", "coach", "curriculum", "pace",
+                   "plan_progress", "next_step"),
+    "coach": ("today", "learner_dir", "profile", "profile_missing", "activity", "accuracy", "recent_wrong", "hardest",
+              "lookups", "covered", "due", "open_flags", "submissions", "generated_stock", "inbox", "coach",
+              "curriculum", "chapters", "pace", "readiness", "coverage", "plan_inputs", "plan_progress", "mocks",
+              "level_tests", "next_step", "star", "app_url"),
+    "mark": ("today", "learner_dir", "profile", "submissions", "coach", "open_flags", "curriculum", "recent_wrong",
+             "mocks"),
+    "plan": ("today", "learner_dir", "profile", "activity", "accuracy", "curriculum", "pace", "readiness",
+             "readiness_rules", "coverage", "plan_inputs", "plan_progress", "mocks", "level_tests", "next_step"),
+    "mock-exam": ("today", "learner_dir", "profile", "readiness", "coverage", "mocks", "level_tests", "plan_inputs",
+                  "curriculum", "covered", "recent_wrong"),
+    "level-test": ("today", "learner_dir", "profile", "level_tests", "next_step", "curriculum", "covered",
+                   "recent_wrong"),
+    "capture": ("today", "learner_dir", "profile", "inbox", "coach", "curriculum", "covered"),
+    "podcast": ("today", "learner_dir", "profile", "curriculum", "chapters", "pace"),
+    "tutor": ("today", "learner_dir", "profile", "covered", "recent_wrong", "hardest", "lookups", "curriculum"),
+}
+LIST_CAP = {"recent_wrong": 15, "hardest": 10, "lookups": 20}
+
+
+def for_skill(data: dict, skill: str) -> dict:
+    """The report cut to what `skill` reads: its sections only; the curriculum as its current stage, the stages
+    ahead and a one-line row for each other stage; long lists capped."""
+    wanted = FOR_SKILL.get(skill)
+    if wanted is None:
+        return data
+    out = {"report_version": data.get("report_version"), "for_skill": skill}
+    for key in wanted:
+        if key not in data:
+            continue
+        val = data[key]
+        if key in LIST_CAP and isinstance(val, list):
+            val = val[:LIST_CAP[key]]
+        if key == "curriculum" and isinstance(val, dict):
+            val = _curriculum_short(val, set((data.get("pace") or {}).get("ahead") or []))
+        if key == "chapters" and isinstance(val, dict):
+            val = {k: v for k, v in val.items() if k != "stages"} | {
+                "stages": [{k: s.get(k) for k in ("stage", "opened_at", "finished_at")} for s in val.get("stages") or []]}
+        out[key] = val
+    return out
+
+
+def _curriculum_short(cur: dict, ahead: set[str]) -> dict:
+    current = (cur.get("current") or {}).get("id")
+    short = {k: v for k, v in cur.items() if k != "stages"}
+    stages = []
+    for s in cur.get("stages") or []:
+        if s.get("id") == current or s.get("id") in ahead:
+            stages.append(s)
+        else:
+            stages.append({k: s.get(k) for k in ("id", "level", "share", "mastered", "passed_check")}
+                          | {"read": (s.get("chapter") or {}).get("read")})
+    short["stages"] = stages
+    return short

@@ -516,6 +516,8 @@ def cmd_report(args) -> int:
         conn.close()
     port = running_port()
     data["app_url"] = _url(port) if port else None
+    if args.for_skill:
+        data = report.for_skill(data, args.for_skill)
     if args.only:
         # A headless run cannot open one long line with its tools: --only keeps the report small enough to read
         wanted = [k.strip() for k in args.only.split(",") if k.strip()]
@@ -995,6 +997,9 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--words", action="store_true", help="also list every word the learner has met")
     p.add_argument("--pretty", action="store_true", help="indent the JSON")
     p.add_argument("--only", default=None, help="print only these sections, comma-separated (e.g. open_flags,pace)")
+    p.add_argument("--for", dest="for_skill", default=None,
+                   help="only what one skill reads (daily-prep, coach, mark, plan, mock-exam, level-test, capture, "
+                        "podcast, tutor), with long lists cut: what a headless run is given")
     p.set_defaults(func=cmd_report)
 
     p = sub.add_parser("raw", help="show raw imported exercises of a private pack, for rebuilding")
