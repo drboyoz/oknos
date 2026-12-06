@@ -26,6 +26,8 @@ What to tell a new learner:
 
 These are the maintainer's runs from 2026-11-20 to 2026-12-06. They were all on Claude Code with **Opus 5 (1M context)**, the model it chose by default, on a **Claude Max** plan.
 
+**Why Opus 5 and not Opus 5.5** (found 2026-12-07): Oknos's runs and chat use the command-line Claude Code (`~/.local/bin/claude.exe`), not the copy inside the Claude desktop app. On this machine the command-line one had stayed at 2.1.233 while the desktop app's was 2.1.335. Version 2.1.233 does not know Opus 5.5: its default and its `opus` alias both meant Opus 5, and `--model claude-opus-5-5` was refused ("2.1.280 or newer is required"). It was updated to 2.1.337 the same day; since then the default and `claude-opus-5-5` both run Opus 5.5. **Every Opus figure on this page is Opus 5.** The Opus 5.5 figures are estimates on the same token counts, not measurements; the maintainer chose not to measure again.
+
 - **What the dollars mean:** Claude Code's own `total_cost_usd`. That is what the same tokens would cost at Anthropic's API prices. **On Max nothing was billed per token.** The plan's limits are what got used up.
 - **Measured vs estimated:** runs before 2 December were logged as plain text, so their cost is estimated from their minutes.
 
@@ -84,7 +86,7 @@ Sources: [Anthropic pricing](https://platform.claude.com/docs/en/about-claude/pr
 - **The chat:** Sonnet, the app's default for Claude Code. Use Haiku 5.5 for quick word questions.
 - **A level test or a mock exam** is made rarely and must be right. Use the strongest model the plan has.
 
-Oknos lets the learner choose the chat's model (Settings → Agents), but not yet the model for runs. A run uses the agent's own default, which is Opus on Claude Code. Adding that choice is the biggest saving Oknos could make (a follow-up).
+Oknos lets the learner choose the chat's model and, since 2026-12-06, the model for runs (Settings → Agents: `runs.model`, Sonnet 5.5 by default, and `runs.model_light`, Haiku 5.5 for the exam-dates check); exams use Opus 5.5. See "What was changed to cut the cost" below.
 
 ## Each agent's plans, from the official pages (read 2026-12-06)
 
@@ -204,7 +206,7 @@ The maintainer read the cost-reduction research and asked for all of it. Each ch
 | **Only the due parts of a daily prep** | The app decides from the record whether exercises (and how many), marking, the personal episode and a chapter episode are due, and tells the agent to skip the rest (and not to read the podcast or mark skill on a day without them). When nothing is due, no agent starts. | Part of `runs.app_steps`. | 5–10%; a skipped run about 1 day in 14 |
 | **A smaller start** | Runs get only the tools they use (`--tools Read,Grep,Glob,Write,Edit`, the web for the skills that read it), no MCP servers and no skills list. `AGENTS.md`'s 58 KB "Current state" moved to `docs/STATE.md`, which every session and run no longer reads on every turn. | Revert the commit. | first turn from about 57k to about 30–35k tokens |
 | **Less thinking** | `--effort medium` for runs (`low` for the exam-dates check); mock exams and level tests keep the default. | `runs.effort: high` (Settings → Agents). | 8–10% and some minutes |
-| **A model per kind of run** | `runs.model` for most runs (**Sonnet 5.5 by default**, after the comparison below), `runs.model_light` (Haiku 5.5 by default) for the exam-dates check; mock exams and level tests always use Claude Code's default. The models are asked for by full name (`claude-sonnet-5-5`), with the alias as the fallback: Claude Code 2.1.233's aliases `sonnet` and `haiku` mean Sonnet 5 and Haiku 4.5. | `runs.model: opus` (Settings → Agents). | measured below |
+| **A model per kind of run** | `runs.model` for most runs (**Sonnet 5.5 by default**, after the comparison below), `runs.model_light` (Haiku 5.5 by default) for the exam-dates check; mock exams, level tests and the official papers ask for Opus by name (`claude-opus-5-5`; until 2026-12-07 they took Claude Code's default, which was Opus 5). The models are asked for by full name (`claude-sonnet-5-5`), with the alias as the fallback: Claude Code 2.1.233's aliases `sonnet` and `haiku` mean Sonnet 5 and Haiku 4.5. An older Claude Code that refuses the full name gets the alias, and `oknos health` says to run `claude update`. | `runs.model: opus` (Settings → Agents). | measured below |
 | **The exam-dates gate** (`src/oknos/watchgate.py`) | A scheduled check fetches the official pages first and starts its agent only when one changed, the first time, or every five weeks. A check tapped in the app always runs. | `runs.watch_gate: false` (Settings → Agents). Deleting `learner/coach/watch-fingerprints.json` makes the next run a full one. | about $4 a week to a few runs a year |
 | **Narrower commands** | With the old way switched back on, a run may start only the `oknos` subcommands a skill needs; `uv run oknos:*` had let a run rewrite the tracked schemas (`oknos schema`, 2026-12-03 and 06). | — | safety, not cost |
 
@@ -230,7 +232,7 @@ The same daily prep, with the changes above, on three copies of the maintainer's
 
 Before these changes the same work took **31 minutes, 81 turns and $11.88** on Opus 5 (the average of five real runs). With them, Opus 5 took 9 minutes and $2.59. Its first turn read about 16k tokens of context instead of about 57k.
 
-**So runs use Sonnet 5.5 by default.** It costs about a quarter of Opus here, and its set was the most reliable. Haiku 5.5 is not good enough for exercises (wrong keys, a wrong rule taught) but stays the default for copying exam dates, which needs no Greek judgement. This is **one day's comparison of one run per model**: it says which model to start with, not that one is always better. The ⚑ reports on the coming days' coach items are the check, and `runs.model: opus` is the way back.
+**So runs use Sonnet 5.5 by default.** It costs about a quarter of Opus 5 here (at Opus 5.5's lower price, estimated, about half), and its set was the most reliable. Haiku 5.5 is not good enough for exercises (wrong keys, a wrong rule taught) but stays the default for copying exam dates, which needs no Greek judgement. This is **one day's comparison of one run per model**: it says which model to start with, not that one is always better. The ⚑ reports on the coming days' coach items are the check, and `runs.model: opus` is the way back.
 
 Opus's long explanations broke COACHING §5's "one or two sentences" with claims no one checks (for example that ποια and ποιο are "two letters apart"); the same reviewer flagged them. That is worth a line in the skill whichever model writes.
 
@@ -242,6 +244,6 @@ Opus's long explanations broke COACHING §5's "one or two sentences" with claims
 - Codex's default model when signed in with ChatGPT.
 - Any number for Claude Pro or Max limits, Antigravity's quotas, Copilot Free's monthly credits, or OpenCode's free models' limits.
 - An official statement that unattended scheduled runs on a consumer subscription are fine. What exists is the documented headless modes and the terms quoted above.
-- How Oknos's runs behave on any model but Claude Opus 5: the per-model table above is a price comparison on the same token counts, not a measurement.
+- How Oknos's runs behave on Opus 5.5: the comparison's Opus leg ran on Opus 5 (an old command-line Claude Code, see the top of the page), and Opus 5.5 was not measured again. Its figures above are the same token counts at its price, not a measurement, and whether the blind ranking would change is not known.
 
 Check this page again before relying on it: the vendors change plans and prices every few months. The figures from your own computer are in Settings → This computer → "What your agents cost", or `uv run oknos usage`.
