@@ -8,7 +8,7 @@ so no private material can reach a tracked image. It never touches learner/:
    (English, B1, 20 minutes) and a coach's note, as the agent would write it;
 2. a demo coach pack copies the open exam-format items three times, and the demo learner answers
    them once, about half right, so the exam screen has evidence to show (the open content alone has
-   too few such items for numbers, AGENTS.md "Known limits"; a real learner gets them from the coach);
+   too few such items for numbers, docs/STATE.md "Known limits"; a real learner gets them from the coach);
 3. the app runs on its own port (8690, never the maintainer's) with that folder; the demo learner aims
    at A2 + history, takes the reading and listening parts of the A1 level test early, and hands in an
    e-mail, which is marked as the `mark` skill marks one (a feedback file and three exercises from its
