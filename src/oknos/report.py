@@ -292,15 +292,25 @@ def submissions(conn: sqlite3.Connection, catalog: Catalog) -> dict:
 
 def generated_stock(conn: sqlite3.Connection, catalog: Catalog) -> list[dict]:
     seen = {r[0] for r in conn.execute("SELECT item_key FROM review_state UNION SELECT DISTINCT item_key FROM attempts")}
+    try:
+        prog = curriculum.progress(conn, catalog)
+    except Exception:
+        prog = None
     out = []
     for pack in catalog.packs:
         if pack.manifest.visibility != "generated":
             continue
         keys = [f"{pack.id}/{i}" for i in pack.items]
         unseen = [k for k in keys if k not in seen]
-        out.append({"pack": pack.id, "items": len(keys), "unseen": len(unseen),
-                    "unseen_by_type": dict(Counter(catalog.items[k][1].type for k in unseen)),
-                    "needs_review": sum(1 for i in pack.items.values() if i.status != "ok")})
+        row = {"pack": pack.id, "items": len(keys), "unseen": len(unseen),
+               "unseen_by_type": dict(Counter(catalog.items[k][1].type for k in unseen)),
+               "needs_review": sum(1 for i in pack.items.values() if i.status != "ok")}
+        if prog is not None:
+            # what a session can show now: the rest wait for their lesson to be reached and its chapter read,
+            # so "more than 40 unseen" is counted on these (2026-12-06: 19 of 39 sat on unread chapters)
+            row["unseen_servable"] = sum(1 for k in unseen if catalog.items[k][1].status == "ok"
+                                         and prog.unlocked(k) and prog.introducible(k))
+        out.append(row)
     return out
 
 

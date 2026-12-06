@@ -477,7 +477,7 @@ input.typed.wrong { border-color: var(--bad); background: var(--bad-soft); }
 .cue { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; margin: 0 0 14px; }
 .cue-lemma { font-family: var(--font-greek); font-size: var(--t-read); font-weight: 600; }
 
-.sentence { font-family: var(--font-greek); font-size: var(--t-read); line-height: 1.9; text-align: center; margin: 0 0 6px; }
+.sentence { font-family: var(--font-greek); font-size: var(--t-read); line-height: 1.9; text-align: center; margin: 0 0 6px; white-space: pre-line; }
 .gap { display: inline-block; min-width: 4.5em; padding: 0 10px; margin: 0 2px; border: 2px dashed var(--line); border-radius: var(--r-xs); background: var(--paper); font: inherit; line-height: 1.5; color: var(--ink); }
 .gap.empty { color: var(--muted); }
 .gap.active { border-color: var(--accent); border-style: solid; }

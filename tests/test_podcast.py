@@ -893,3 +893,32 @@ def test_with_the_queue_on_renders_leave_elevenlabs_out_and_the_queue_spends_it_
     out = capsys.readouterr().out
     assert "The queue is on" in out and pid in out and "0 requests" in out
     assert main(["podcast", "queue", "drop", pid]) == 0 and podcast.read_queue() == []
+
+
+def test_a_host_who_sets_up_a_scene_is_never_in_the_scenes_request():
+    # Flag 30 (2026-12-06): Ada's "İlk sahne…" was acted in one ElevenLabs request with the scene's
+    # characters and came out inside the scene, muffled and far off. Hosts and characters part.
+    s = podcast.parse(script(cast=SCENE, segments=[
+        {"part": "Sahne"},
+        {"lang": "tr", "say": "İlk sahne. Ayşe ile Nikos tanışıyor.", "who": "ada"},
+        {"lang": "el", "say": "Γεια σου, Αϊσέ!", "who": "nikos"},
+        {"lang": "el", "say": "Γεια σου, Νίκο!", "who": "ayse"},
+        {"lang": "tr", "say": "Duydun mu?", "who": "ada"},
+    ]))
+    _, who_of = casting.speakers(s)
+    units = [u for u in podcast.plan(s, who_of, speakers=10) if isinstance(u, podcast.Unit)]
+    assert [sorted(u.ids()) for u in units] == [["ada"], ["ayse", "nikos"], ["ada"]]
+
+
+def test_greek_inside_turkish_goes_to_the_next_service_that_can_say_it():
+    # The first ready service reads line by line (Azure) and cannot say a mixed line: the render is cast
+    # by the next one that can, instead of refusing.
+    class Plain(voice.Provider):
+        def ready(self, keys, profile):
+            return None
+    plain = Plain("azure", {"f": "a", "m": "b"}, None, label="azure", family="microsoft")
+    mixed = podcast.parse(cast_script())
+    simple = podcast.parse(script())
+    assert podcast._cast_path([plain, Actor()], {}, {}, mixed)
+    assert not podcast._cast_path([plain, Actor()], {}, {}, simple)
+    assert not podcast._cast_path([plain], {}, {}, mixed)

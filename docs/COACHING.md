@@ -71,7 +71,7 @@ The fields you will use most:
 | `due` | What the app will show tomorrow without you. |
 | `open_flags` | Items they said are wrong or confusing, with the full item. Review every one (section 6). |
 | `submissions.pending` | Writing and speaking waiting for marking, with the task and their text or transcript. |
-| `generated_stock` | Your unseen items per coach pack. Do not pile on: if there are more than about 40 unseen, write fewer. |
+| `generated_stock` | Your unseen items per coach pack, and `unseen_servable`: those a session can show now (the rest wait for their lesson and its chapter). Do not pile on: if more than about 40 are servable, write fewer. |
 | `inbox` | Files they dropped in `learner/inbox/`, for `capture`. |
 | `coach` | Your last check-in date, the age of `watch.json`, tutor logs, scheduled-run results and problems. |
 | `app_url` | Where the app is running, or `null`. |

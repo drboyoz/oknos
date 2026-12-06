@@ -516,7 +516,15 @@ def cmd_report(args) -> int:
         conn.close()
     port = running_port()
     data["app_url"] = _url(port) if port else None
-    print(json.dumps(data, ensure_ascii=False, indent=1 if args.pretty else None))
+    if args.only:
+        # A headless run cannot open one long line with its tools: --only keeps the report small enough to read
+        wanted = [k.strip() for k in args.only.split(",") if k.strip()]
+        unknown = [k for k in wanted if k not in data]
+        if unknown:
+            print(f"--only: no section {', '.join(unknown)}; the sections are: {', '.join(data)}", file=sys.stderr)
+            return 2
+        data = {"report_version": data.get("report_version"), **{k: data[k] for k in wanted}}
+    print(json.dumps(data, ensure_ascii=False, indent=1 if args.pretty or args.only else None))
     return 0
 
 
@@ -616,6 +624,8 @@ def cmd_voice(args) -> int:
     result = voice.build(packs.load_all(), limit=args.limit, wait=args.wait, redo=args.redo, progress=progress)
     made = ", ".join(f"{k} {v:,}" for k, v in result["made"].items()) or "nothing"
     print(f"Made: {made}. Not made (the browser voice stays): {result['failed']:,}. Texts in all: {result['total']:,}.")
+    for name, why in (result.get("skipped") or {}).items():
+        print(f"Left out after its first refusal: {name} ({why[:160]})")
     return 0
 
 
@@ -954,6 +964,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--since", default="14d", help="the window, e.g. 14d or 3w (default 14d)")
     p.add_argument("--words", action="store_true", help="also list every word the learner has met")
     p.add_argument("--pretty", action="store_true", help="indent the JSON")
+    p.add_argument("--only", default=None, help="print only these sections, comma-separated (e.g. open_flags,pace)")
     p.set_defaults(func=cmd_report)
 
     p = sub.add_parser("raw", help="show raw imported exercises of a private pack, for rebuilding")

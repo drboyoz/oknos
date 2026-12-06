@@ -192,6 +192,20 @@ class Refused(Exception):
     """The provider could not make this text now (an error, throttling, no key); try the next one."""
 
 
+_SPENT_WORDS = ("quota", "credit", "insufficient", "exceeded", "billing", "payment")
+
+
+def _spent(reason: str) -> bool:
+    """Whether a refusal will repeat for every text: the key is refused, or the month's credits or
+    quota are gone. Such a provider is skipped for the rest of a run: `voice build` once spent seven
+    attempts per clip on an ElevenLabs with no credits before reaching a voice that worked (2026-12-06).
+    Throttling ("429 Too Many Requests" with no word of a quota) is not this: it passes."""
+    code = reason.split(" ", 1)[0]
+    if code in ("401", "402", "403"):
+        return True
+    return code == "429" and any(w in reason.lower() for w in _SPENT_WORDS)
+
+
 @dataclass
 class Provider:
     name: str
@@ -202,6 +216,7 @@ class Provider:
     family: str = ""                # providers of one family share voices (Azure and edge: Athina, Nestoras)
     lang_voices: dict[str, dict[str, str]] = field(default_factory=dict)  # "tr"/"en" -> role -> voice
     _last: float = field(default=float("-inf"), repr=False)  # never used yet: not busy, whatever the clock says
+    _out: str | None = field(default=None, repr=False)  # refused for the rest of this run (no credits, bad key)
 
     # What a podcast can ask of it (docs/PODCASTS.md, "The voices"):
     named = False         # speaks with a voice chosen by name from the casting pool (src/oknos/casting.json)
@@ -677,7 +692,7 @@ def make(text: str, role: str = "f", *, chain: list[Provider] | None = None, key
     used = usage()
     target = file_for(text, role, lang=lang)
     for p in chain:
-        if p.ready(keys, profile) or (own and p.name == "edge") or not p.speaks(lang):
+        if p._out or p.ready(keys, profile) or (own and p.name == "edge") or not p.speaks(lang):
             continue
         if p.free_chars is not None and used.get(p.name, 0) + len(text) > QUOTA_SHARE * p.free_chars:
             continue
@@ -693,7 +708,9 @@ def make(text: str, role: str = "f", *, chain: list[Provider] | None = None, key
             data = p.make(text, role, keys) if lang == "el" else p.make(text, role, keys, lang=lang)
             if data[:4] == b"RIFF":  # Gemini's PCM: the app's clips are mp3
                 data = to_mp3(data)
-        except Refused:
+        except Refused as e:
+            if _spent(str(e)):
+                p._out = str(e)  # no credits left, or the key is refused: not asked again in this run
             continue
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(data)
@@ -837,7 +854,11 @@ def build(catalog, *, limit: int | None = None, wait: bool = False, redo: str | 
                 progress(done_n + len(still) if i == 0 else done_n, len(todo), who)
         left = still
     _write_index(index)
-    return {"todo": len(todo), "made": made, "failed": len(left), "total": len(pairs)}
+    out = {"todo": len(todo), "made": made, "failed": len(left), "total": len(pairs)}
+    skipped = {p.name: p._out for p in chain if p._out}
+    if skipped:
+        out["skipped"] = skipped  # services left out after their first refusal of this kind
+    return out
 
 
 def status(catalog=None) -> dict:

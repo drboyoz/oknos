@@ -23,7 +23,7 @@ from datetime import date, timedelta
 from typing import Any
 
 from oknos import coachfiles, db, greek, paths, scheduler
-from oknos.checking import meaning, meaning_lang
+from oknos.checking import meaning, meaning_lang, quiz_meaning
 from oknos.packs import (
     OPEN_TASKS,
     SELECTION_TASKS,
@@ -122,13 +122,17 @@ class Distractors:
             self.by_pack_pos[(pack.id, item.pos)].append(item)
             self.by_pack[pack.id].append(item)
 
-    def pick(self, pack: Pack, item: VocabItem, values, right: str, rng: random.Random, lang: str | None = None) -> list[str]:
+    def pick(self, pack: Pack, item: VocabItem, values, right: str, rng: random.Random, lang: str | None = None,
+             skip=None) -> list[str]:
         """Up to three wrong options. With `lang`, only words that have a meaning in that language
-        (no English among Turkish options, which would give the answer away)."""
+        (no English among Turkish options, which would give the answer away). `skip` leaves out words
+        that would be a second right answer."""
         out: list[str] = []
         for pool in (self.by_pack_pos[(pack.id, item.pos)], self.by_pack[pack.id]):
             if lang:
                 pool = [x for x in pool if getattr(x, lang, None)]
+            if skip:
+                pool = [x for x in pool if not skip(x)]
             candidates = [v for v in (values(x) for x in rng.sample(pool, min(len(pool), 40)) if x is not item)
                           if v and v != right and v not in out]
             out += candidates[: OPTIONS_PER_CARD - 1 - len(out)]
@@ -195,6 +199,10 @@ def learn_part(item: VocabItem, lang: str, catalog: Catalog | None) -> dict:
 
 def vocab_card(item_key: str, pack: Pack, item: VocabItem, lang: str, direction: str, distract: Distractors,
                rng: random.Random, state: scheduler.State | None, catalog: Catalog | None = None) -> dict:
+    if direction in ("meaning_el", "meaning_el_typed") and "alphabet" in (item.topics or []):
+        # a sound has several spellings (ι, η, υ, ει, οι are all "i"), so "which letters make i?" has more
+        # than one right answer: an alphabet card always shows the letters and asks the sound (flag 27)
+        direction = "el_meaning"
     card = {"item_key": item_key, "type": "vocab", "direction": direction, "lang": lang, "speak": item.say or item.el,
             "el": item.el, "reps": state.reps if state else 0, "pos": item.pos}
     picture = picture_url(item)
@@ -217,17 +225,21 @@ def vocab_card(item_key: str, pack: Pack, item: VocabItem, lang: str, direction:
         rng.shuffle(options)
         card.update(direction="el_picture", prompt=item.el, options=options, meaning=meaning(item, lang))
         return card
+    # quiz_meaning: a meaning's Greek parts ("gitmek (πήγα, θα πάω)") would give the answer away (flag 29)
     if direction in ("el_meaning", "audio_meaning"):
-        right = meaning(item, lang)
+        right = quiz_meaning(item, lang)
         card["prompt"] = item.el if direction == "el_meaning" else None
-        values = lambda v: meaning(v, lang)  # noqa: E731
+        values = lambda v: quiz_meaning(v, lang)  # noqa: E731
     else:
         right = item.el
-        card["prompt"] = meaning(item, lang)
+        card["prompt"] = quiz_meaning(item, lang)
         values = lambda v: v.el  # noqa: E731
     if direction != "meaning_el_typed":
         same_lang = lang if direction in ("el_meaning", "audio_meaning") and getattr(item, lang, None) else None
-        options = distract.pick(pack, item, values, right, rng, same_lang) + [right]
+        # asked with a meaning: never offer a second word that this meaning also fits (εσύ; and εσένα; are
+        # both "and you?" once their Greek notes are left out)
+        skip = None if same_lang else (lambda x: quiz_meaning(x, lang) == card["prompt"])
+        options = distract.pick(pack, item, values, right, rng, same_lang, skip) + [right]
         rng.shuffle(options)
         card["options"] = options
     return card

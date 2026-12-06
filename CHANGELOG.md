@@ -8,14 +8,23 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ### Added
 
+- **What your agents cost** (Settings → This computer, `oknos usage`, `GET /api/usage`): every agent run (scheduled, from the Coach screen, offered in the chat) and every chat turn leaves one line in `learner/usage.jsonl`: when, what, which agent and model, seconds, tokens in, out and cached, the cost and the quota meter before and after. Claude Code's dollars are its own figure at API prices (on Pro or Max nothing is billed per token), Codex's our estimate from its tokens, Copilot's its AI credits; the voice chat's own count is read in. The view sums it this week, over 30 days and per day on average, by kind of work, by agent and model, week by week and day by day. The runs already on disk are added from their logs once; those logged as plain text before 2 December get a cost estimated from their minutes, and say so. Nothing leaves the computer.
+- `docs/AGENT-PLANS.md`: what a free (and the cheapest) plan of Claude Code, Codex, Antigravity and GitHub Copilot can do for Oknos, from the measured runs and the vendors' own pages, and which work could run with no agent at all.
 - `oknos podcast material next`: which personal episode is due tomorrow (a daily one Monday to Friday, the weekly one on Saturday, a missed weekly one on Sunday), decided by the app from the profile and the weekday instead of by the agent.
 
 ### Changed
 
+- `oknos report --only <sections>` prints only those sections, indented, which a headless run can read; `generated_stock` adds `unseen_servable`, the unseen coach items a session can show now, which the daily prep counts against its limit.
 - B1 speaking is marked against the Centre for the Greek Language's published criteria (October 2025: five criteria, 1 / 2–3 / 4–5 points each at B1), all but pronunciation, which a transcript cannot show. The blueprint, SPEC, the coaching rules and the `mark` skill say so; how the points split between the parts is still unpublished.
 
 ### Fixed
 
+- **A card no longer gives its answer away in the meaning.** Many meanings carry Greek ("gitmek (πήγα, θα πάω)", "seven (7); also written επτά"): asked for πάω, the question said θα πάω. A card now asks and offers the meaning without its Greek parts; the learn card keeps the whole line. It fixes 188 meanings of the books at once.
+- **Alphabet cards show the letters and ask the sound.** ι, η, υ, ει and οι all say "i", so "which letters make i?" had five right answers.
+- **A gap text keeps its line breaks**, so a headline no longer runs into the first sentence.
+- **A host's line that sets up a scene is no longer acted inside it.** Made in one request with the scene's people, it came out muffled and far off; hosts and characters are now made apart.
+- `oknos voice build` leaves a service out for the rest of the run once it refuses for lack of credits or a bad key, instead of trying it for every clip; a podcast with Greek inside a Turkish line goes to the next service that can cast it instead of refusing.
+- Smaller: the cue of one lesson 2 card asked for the wrong person; the Greek lint read a letter pair such as τσ in a list as a misspelt word.
 - **The podcast bar stays at the bottom of the window.** An episode now plays in that one bar on every screen, its own page included, until you close it: the page's Play, skips, speed, parts and script drive the bar. Before, the episode's page had a second player that scrolled out of view, and the bar came and went as you moved between screens.
 - Daily prep made a daily episode for a Saturday, and on the next day left the weekend's episode without audio by ending the run while a background render went on. Prep now asks the app which episode is due and renders in the foreground.
 

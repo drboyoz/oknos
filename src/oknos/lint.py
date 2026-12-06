@@ -65,8 +65,11 @@ def check_text(text: str, fragment: bool = False) -> tuple[list[str], list[str]]
     if mixed:
         problems.append(f"mixes Latin and Greek letters in {', '.join(sorted(set(mixed))[:5])} (look-alike letters)")
     if _SIGMA_END.search(text) and not fragment:
-        bad = [w for w in greek.words(text) if w.endswith("σ") and len(w) > 1]
-        problems.append(f"ends a word with σ instead of ς: {', '.join(sorted(set(bad))[:5])}")
+        # a letter pair named in prose ("κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ") is not a word: two consonants
+        bad = [w for w in greek.words(text) if w.endswith("σ") and len(w) > 1
+               and not (len(w) == 2 and w[0].lower() in _CONSONANTS)]
+        if bad:
+            problems.append(f"ends a word with σ instead of ς: {', '.join(sorted(set(bad))[:5])}")
     if _FINAL_INSIDE.search(text):
         bad = [w for w in greek.words(text) if "ς" in w[:-1]]
         problems.append(f"has ς inside a word: {', '.join(sorted(set(bad))[:5])}")
@@ -76,6 +79,9 @@ def check_text(text: str, fragment: bool = False) -> tuple[list[str], list[str]]
     if unaccented:
         notes.append(f"no accent on {', '.join(sorted(set(unaccented))[:5])}")
     return problems, notes
+
+
+_CONSONANTS = set("βγδζθκλμνξπρστφχψ")
 
 
 # Two-syllable words that are written without an accent in monotonic spelling.

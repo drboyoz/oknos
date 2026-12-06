@@ -243,7 +243,7 @@ The full list, with how the code is laid out, is in `docs/DEVELOPING.md`. The RE
 - `uv run oknos validate <pack>`: checks a content pack and explains any problems.
 - `uv run oknos import <mapping> --source <folder>`: imports someone's own material as a private pack (`docs/IMPORTING.md`).
 - `uv run oknos schema`: writes the pack JSON Schemas to `schemas/`.
-- `uv run oknos report [--since 14d] [--words]`: the learner's record as one JSON document. This is the coach's only view of the database.
+- `uv run oknos report [--since 14d] [--words] [--only <sections>]`: the learner's record as one JSON document. This is the coach's only view of the database; `--only open_flags,pace` prints just those sections.
 - `uv run oknos validate learner`: checks coach-written packs (including the Greek lint) and the coach's files.
 - `uv run oknos words <pack> [--write] [--json <file>]`: lists the tappable words that find no meaning; `--write` maps inflected forms to their word in the pack's `glossary.json`.
 - `uv run oknos reload`: makes the running app load new content and coach files.

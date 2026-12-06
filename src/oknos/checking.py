@@ -7,6 +7,7 @@ accent-tolerant and report a missing or wrong accent instead of failing it.
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field
 from typing import Any
 
@@ -54,6 +55,27 @@ def meaning(item: VocabItem, lang: str) -> str:
     """The item's meaning in the UI language, falling back tr -> en -> the other."""
     value = getattr(item, lang, None) if lang in ("en", "tr") else None
     return value or item.en or item.tr or ""
+
+
+_GREEK = re.compile("[Ͱ-Ͽἀ-῿]")
+_PAREN = re.compile(r"\s*\([^()]*\)")
+
+
+def quiz_meaning(item: VocabItem, lang: str) -> str:
+    """The meaning as a card asks with it or offers it: without the parts that hold Greek.
+
+    A meaning often carries forms in Greek ("gitmek (πήγα, θα πάω)", "seven (7); also written επτά").
+    On a card that is the answer given away: asked for πάω, the prompt says θα πάω; asked what πάω
+    means, one option holds πάω (flag 29, 2026-12-06). So a bracket or a ";" part with Greek letters
+    is left out here; the learn card and the word lists keep the whole meaning.
+    """
+    full = meaning(item, lang)
+    if not _GREEK.search(full):
+        return full
+    text = _PAREN.sub(lambda m: "" if _GREEK.search(m.group(0)) else m.group(0), full)
+    parts = [p.strip() for p in text.split(";")]
+    kept = "; ".join(p for p in parts if p and not _GREEK.search(p)).strip(" ,;")
+    return kept or full
 
 
 def _same(a: str, b: str) -> bool:
@@ -131,8 +153,10 @@ def check(item: Item, card: dict[str, Any], response: dict[str, Any]) -> Result:
             if right is None:
                 raise CheckError("this word has no picture")
             return Result(score=1.0 if choice == right else 0.0, correct=choice == right, answer=right)
-        right = item.el if direction == "meaning_el" else meaning(item, card.get("lang", "en"))
-        ok = _same(choice, right)
+        lang = card.get("lang", "en")
+        right = item.el if direction == "meaning_el" else quiz_meaning(item, lang)
+        # a plan made before quiz_meaning offered the whole meaning: that choice is still right
+        ok = _same(choice, right) or (direction != "meaning_el" and _same(choice, meaning(item, lang)))
         return Result(score=1.0 if ok else 0.0, correct=ok, answer=right)
 
     if isinstance(item, FormItem):

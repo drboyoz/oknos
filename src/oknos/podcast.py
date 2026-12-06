@@ -384,11 +384,16 @@ def queue_run(progress: Callable[[str, int, int], None] | None = None) -> dict:
     return {"done": done, "stopped": stopped}
 
 
-def _cast_path(chain: list[voice.Provider], profile: dict, keys: dict) -> bool:
+def _cast_path(chain: list[voice.Provider], profile: dict, keys: dict, script: "Script | None" = None) -> bool:
     """Episodes are cast (a voice per person, exchanges, the jingle) when the first ready service has
-    named voices; otherwise each line is a clip of the app's female or male voice, as before."""
-    first = next((p for p in chain if not p.ready(keys, profile) and p.name != "edge"), None)
-    return bool(first and first.named)
+    named voices; otherwise each line is a clip of the app's female or male voice, as before. A script
+    with Greek inside a Turkish or English line, which only a cast voice can say, is cast by the next
+    ready service that can, instead of refusing because the first one cannot (2026-12-06)."""
+    ready = [p for p in chain if not p.ready(keys, profile) and p.name != "edge"]
+    if ready and ready[0].named:
+        return True
+    needs_cast = script is not None and any(isinstance(s, Say) and _mixed(s) for s in script.segments)
+    return needs_cast and any(p.named for p in ready)
 
 
 def cost(script: Script) -> dict:
@@ -397,7 +402,7 @@ def cost(script: Script) -> dict:
     profile, keys = voice.read_profile(), voice.secrets()
     chain = _chain(profile, keys)
     used = voice.usage()
-    if _cast_path(chain, profile, keys):
+    if _cast_path(chain, profile, keys, script):
         return _cast_cost(script, chain, profile, keys, used)
     todo = [(t, r, lang) for t, r, lang in lines(script) if voice.find(t, r, lang) is None]
     by_lang: dict[str, dict] = {}
@@ -498,7 +503,7 @@ def render(pid: str, *, wait: bool = False, progress: Callable[[str, int, int], 
             and "elevenlabs" in ((profile.get("podcast") or {}).get("providers") or [])
             and eleven_need(pid)[0]):
         queue_add(pid, "made with the next service while ElevenLabs waits")
-    if _cast_path(chain, profile, keys):
+    if _cast_path(chain, profile, keys, script):
         return _render_cast(pid, script, exe, chain, profile, keys, progress)
     mixed = [s.say for s in script.segments if isinstance(s, Say) and s.lang != "el" and greek.has_greek(s.say)]
     if mixed:
@@ -630,6 +635,9 @@ def plan(script: Script, who_of: dict[int, str], acts: bool = True, speakers: in
     items: list = []
     cur: Unit | None = None
     segs = script.segments
+    # A scene's characters and the show's hosts are never one request: acted together, a host's line
+    # that sets up a scene came out inside the scene, muffled and far off (flag 30, 2026-12-06).
+    scene = {c.id for c in script.cast if c.role == "character"}
     for i, seg in enumerate(segs):
         if not isinstance(seg, Say):
             items.append(seg)
@@ -638,7 +646,7 @@ def plan(script: Script, who_of: dict[int, str], acts: bool = True, speakers: in
         mid = who_of[i]
         solo = not acts and (seg.speed < 0.999 or (i + 1 < len(segs) and isinstance(segs[i + 1], Echo)))
         if (cur is not None and not solo and len(cur.ids() | {mid}) <= speakers and len(cur.lines) < MAX_TURNS
-                and cur.chars() + len(seg.say) <= max_chars):
+                and cur.chars() + len(seg.say) <= max_chars and (mid in scene) == (cur.lines[0][1] in scene)):
             cur.lines.append((seg, mid))
             continue
         cur = Unit([(seg, mid)], solo=solo)
