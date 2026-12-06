@@ -26,15 +26,67 @@
   <img src="https://img.shields.io/badge/runs-on_your_computer_only-1f5f8b?style=flat-square&labelColor=1e2a32" alt="Runs on your computer only">
 </p>
 
-**Oknos** is a Greek learning app for people who live in Greece and need a certificate: the **A2 + history** exam for long-term residence, or **Ελληνομάθεια B1**. It is made for people who tried before and stopped. It runs **only on your own computer**, and your coding agent (Claude Code, Codex or Antigravity) installs it, runs it and **coaches you from inside the app**. The app itself, the two books, the pictures and the voices were made with AI agents and checked step by step, as [the developer section](#built-and-run-by-agents) shows.
+**Oknos** is a Greek learning app for people who live in Greece and need a certificate: the **A2 + history** exam for long-term residence, or **Ελληνομάθεια B1**. It is made for people who tried before and stopped. It runs **only on your own computer**, and the coding agent you already use (Claude Code, Codex, GitHub Copilot or Antigravity) installs it, runs it and **coaches you from inside the app**.
 
 <p align="center"><a href="https://oknos-demo.onrender.com"><b>▶ Try the live demo</b></a> (nothing to install; it may take a minute to wake up) &nbsp;·&nbsp; <a href="CHANGELOG.md">What's new in 0.6.0</a></p>
 
 > **Türkçe:** Uygulama Türkçe ve İngilizce. Bu sayfayı Türkçe okumak için ajanına "README'yi Türkçeye çevir" demen yeterli.
 
+## Only in Oknos
+
+Flashcard apps give you cards. Oknos also gives you a coach: your agent reads how you have been doing, on your own computer, and its work shows up in the app.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/img/loop-dark.webp">
+    <img src="docs/img/loop-light.webp" alt="Three steps, one after another. 1, you write the e-mail in the app: a card asks for an e-mail to the building manager about a broken lift, and a Greek e-mail is typed in. 2, your agent marks it against the exam: about 7.5 of 10 on the A2 exam scale, with points for the task, the language, the register and length. 3, your mistakes come back as practice: a card asks for the verb after να, and the right answer, καλέσετε, is chosen with a one-line why." width="640">
+  </picture>
+</p>
+
+- **Your e-mail, marked like the exam.** Write the exam's e-mail in the app. Your agent corrects it, explains the two or three mistakes that matter, estimates the score on the exam's scale, and writes short exercises from your mistakes. They are waiting in your next session.
+- **A letter from the tax office becomes a lesson.** Drop a photo of a letter, a bill or a class handout on the Coach screen, or say "today in class we did…". Its words, a reading task and its verbs come in your next sessions, with names and numbers replaced.
+- **Tomorrow, prepared tonight.** If you say yes, your agent prepares tomorrow's practice every evening by itself and marks what you handed in. With a voice key of your own, it can add a short daily podcast of your own weak words.
+- **A chat that sees your screen.** Ask "why is this wrong?" and the chat already knows the card and the answer you gave. It only reads: what it suggests is a button, and nothing changes until you tap it.
+- **An honest plan to a real date.** Your agent checks the official pages for the next exam dates, plans week by week from your real pace, and says plainly when a date is too close and what to drop.
+
+The app works without an agent too: the book, the practice, the exam screens and everything below. These five are what an agent adds ([what needs one](#without-an-agent)).
+
+## Exam preparation
+
+Oknos tracks both exams side by side, part by part, against each one's **real pass rule**, from facts checked against the official sources: **A2 + history and culture** (at least 50 of 100 points, and half the points in four of its five parts) and **Ελληνομάθεια B1** (at least 15 of 25 in each of its four skills).
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-exam-dark.webp"><img src="docs/img/app-exam-light.webp" alt="The Exam screen, titled Your way to the exam, for A2 + history: a next-step card says the learner is at A1 while the exam is at A2, so the book is the exam preparation for now, with Start and Try the A1 test early; below it the road of level tests, A1 marked you are here, with reading and listening taken early, and A2 and B1 later, three forms each."></picture></td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-ready-dark.webp"><img src="docs/img/app-ready-light.webp" alt="Would you pass today? A table of the five parts of the A2 + history exam: history, listening and reading above the line, each with points and a range on a small bar; writing and speaking not enough evidence yet, with what would change each row; under it the verdict: can't tell yet."></picture></td>
+  </tr>
+  <tr>
+    <td align="center"><b>One next step, and the road.</b> <sub>What to do now and why, then a level test at the end of A1, A2 and B1.</sub></td>
+    <td align="center"><b>Would you pass today?</b> <sub>Part by part, with a range, and what would change each row.</sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-answers-dark.webp"><img src="docs/img/app-answers-light.webp" alt="An A1 level test, form 1, after two parts: reading 20 of 20 and listening 16 of 20, pass line 12. The listening answers are open: each question with a dot for right or wrong, the right answer in bold, and a line on why."></picture></td>
+    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-marked-dark.webp"><img src="docs/img/app-marked-light.webp" alt="A marked e-mail: the coach's summary, about 7.5 of 10 on the A2 exam scale with points per criterion, the e-mail as written beside the corrected one with every change highlighted, the three mistakes that matter with why, and a button to practise the three exercises made from them."></picture></td>
+  </tr>
+  <tr>
+    <td align="center"><b>See the answers.</b> <sub>After each part of a test or mock: the right answer to every question, and why.</sub></td>
+    <td align="center"><b>Writing marked on the exam's scale.</b> <sub>By your agent, labelled as an estimate.</sub></td>
+  </tr>
+</table>
+
+- **One next step.** The Exam screen opens with what to do now, why, and which part of the exam it moves. Before your lessons reach the exam's level it says so plainly and sends you to the next chapter, instead of showing empty bars.
+- **Level tests at the end of A1, A2 and B1.** In the real exam's format at about half its length, one timed part at a time; one part a day is fine. Three forms per level come with the app, and your agent writes another when you have taken them all. Take one early as a map of what to learn: failing never stops you reading on, and passing early can count that level's lessons done, if you want.
+- **See the answers** after every part: each question with the right answer and why.
+- **"Would you pass today?"** for each part of each exam, with a range. Only your first try at each exam-format question counts, at the exam's level, and with too little evidence it says "not enough evidence" instead of a number.
+- **Practice for every part of A2 + history:** 120 history questions on the official syllabus's facts, in our own words, and 114 listening and reading questions in the exam's formats (voice messages, dialogues, places, public notices, gap texts).
+- **Timed mocks**, section by section, on the real times; the clock keeps running if you leave, as in the exam. Your agent writes them to the anatomy of the official papers, never with their questions.
+- **The official past papers, on your computer.** Say "set up the official papers" to your agent. After your yes to the size (about 75 MB a session) and the source, it downloads the Ministry's past A2 + history papers, converts each one, checks every auto-marked answer against the official key (and answers each question again itself; what it cannot reconcile is left out), and makes each paper a timed mock with the official recording and the oral paper's photos. Their questions never appear in practice, so each mock is a first sight, and the next step keeps two of them unseen for your last six weeks. This repository holds no paper. The B1 sample papers are only pointed to, because their publisher does not allow adapting them. Details: [docs/OFFICIAL-PAPERS.md](docs/OFFICIAL-PAPERS.md).
+
+A level test is advice, not a certificate, and the scores for writing and speaking are estimates: see [Honest by design](#honest-by-design).
+
 ## Quick start
 
-**Just want to look first?** Open the [live demo](https://oknos-demo.onrender.com). It is the whole app with a demo learner who has practised for 24 days: the book, the practice, the progress, the podcasts and the films. Everyone shares that learner, nothing you type is kept, and it starts afresh every day. The free server sleeps when nobody visits, so the first visit can take a minute. What the demo leaves out is the coach and the chat.
+**Just want to look first?** Open the [live demo](https://oknos-demo.onrender.com). It is the whole app with a demo learner who has practised for 24 days: the book, the practice, the exam screens, the progress, the podcasts and the films. Everyone shares that learner, nothing you type is kept, and it starts afresh every day. The free server sleeps when nobody visits, so the first visit can take a minute. What the demo leaves out is the coach and the chat.
 
 **With an agent** (the easiest way): install an agent such as the Claude desktop app (Claude Code) or Codex, sign in, and say:
 
@@ -80,11 +132,11 @@ Comfortable in a terminal? [docs/MANUAL.md](docs/MANUAL.md) shows how to do most
     <td align="center"><b>Then practise.</b> <sub>A session sized to your time, with a natural voice and pictures for the words. Reviews come back just before you would forget.</sub></td>
   </tr>
   <tr>
-    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-exam-dark.webp"><img src="docs/img/app-exam-light.webp" alt="The exam screen, titled Your way to the exam: a next-step card says the learner is at A1 while the exam is at B1, so the book is the preparation for now, with buttons to start today's session or try the A1 level test early; below it, the road of level tests begins with A1, three forms ready."></picture></td>
-    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-progress-dark.webp"><img src="docs/img/app-progress-light.webp" alt="The Progress screen of a demo learner: twelve days in a row, minutes this week against the plan, words learned, answers and days of study, above a calendar of the last six months where each studied day is shaded by its minutes."></picture></td>
+    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-coach-dark.webp"><img src="docs/img/app-coach-light.webp" alt="The Coach screen, titled What your coach can do for you: your coach, Claude Code on this computer, does the work; nothing starts until you tap. A suggestion, Make my plan, with its time and a button, then the list: check in with your coach, mark my writing and speaking, and more, each with its time."></picture></td>
+    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/app-progress-dark.webp"><img src="docs/img/app-progress-light.webp" alt="The Progress screen of a demo learner: days in a row, minutes this week against the plan, words learned, answers and days of study, above a calendar of the last six months where each studied day is shaded by its minutes."></picture></td>
   </tr>
   <tr>
-    <td align="center"><b>Your way to the exam.</b> <sub>One next step, level tests at the end of each level, and an honest answer per part against each exam's real pass rule.</sub></td>
+    <td align="center"><b>Your coach, one tap away.</b> <sub>Everything your agent can do for you, each with its time and cost. Nothing starts until you tap.</sub></td>
     <td align="center"><b>Your record, all of it.</b> <sub>Days, minutes, words, every lesson's ring and readiness week by week, drawn from what you did on this computer.</sub></td>
   </tr>
 </table>
@@ -107,21 +159,7 @@ Comfortable in a terminal? [docs/MANUAL.md](docs/MANUAL.md) shows how to do most
 </table>
 </details>
 
-Screens from a demo learner with the open content only, made by [`scripts/readme_images.py`](scripts/readme_images.py). Light or dark follows your system.
-
-## New in 0.6.0
-
-([All the changes](CHANGELOG.md); what came in 0.5.0, the first release, is there too.)
-
-- **Your way to the exam.** The Exam screen now opens with one next step: what to do, why, and which part of the exam it moves. Before your lessons reach the exam's level it says so plainly, instead of showing empty bars.
-- **Level tests.** An optional test at the end of A1, A2 and B1, in the real exam's format at about half its length, one timed part at a time. Three forms per level, and your agent writes another when you have taken them all. Failing one never stops you from reading on; passing one early can count that level's lessons done, if you want.
-- **The answers after each part.** Hand in a part of a test or a mock, and every question shows the right answer and why.
-- **More exam practice for A2 + history:** 120 history questions on the official syllabus's facts, in our own words, and 114 listening and reading questions in the exam's format. Every part of that exam can now reach an estimate.
-- **The official past papers, on your own computer.** Say "set up the official papers" to your agent: it downloads the Ministry's A2 + history papers (after your yes), checks every answer against the official key and makes each paper a timed mock. They stay on your computer; this repository holds no paper.
-- **Keys from the app.** Paste and test your voice-service keys in Settings → Keys, instead of editing a file.
-- **Four agents.** GitHub Copilot joins Claude Code, Codex and Antigravity for the chat and the coach's runs.
-- **Docker**, for a home server, a NAS or a Raspberry Pi: one file, one command ([docs/DOCKER.md](docs/DOCKER.md)).
-- **Safer by default.** The app answers only by its own names and refuses other sites' pages, so a web page cannot reach it (DNS rebinding included).
+Screens from a demo learner with the open content only, made by [`scripts/readme_images.py`](scripts/readme_images.py); the marked e-mail and its exercises were written there the way the `mark` skill writes them. Light or dark follows your system.
 
 ## What you learn
 
@@ -133,9 +171,24 @@ Screens from a demo learner with the open content only, made by [`scripts/readme
 - **The Oknos book**, an open course in 26 stages: reading Greek, 24 lessons and a bridge to B1. Each starts with a chapter to read, and its practice opens after it. A new word is shown and explained before it is ever tested. A shorter course of 12 chapters, with a story running through it, is there too and adds its words and scenes to the book's lessons.
 - **Pictures and a voice.** More than a thousand pictures for words, drawn for Oknos, and painted scenes of the story. Every Greek text of both books comes with a natural recorded voice, so it sounds right from the first day with no setup. With your own key for a voice service (Azure, Google, Gemini, ElevenLabs or OpenAI) the agent can voice everything else too, in the voices you like best.
 - **Podcast lessons** to listen to on the go: one for each of the book's 26 chapters ships with the app, in Greek with explanations in Turkish, and your agent can make more, including a short daily review of your own words.
-- **Exam practice in the real formats**, **level tests** at the end of each level, timed **mock exams** (the official past papers too, on your own computer), the next step to take, and an honest answer to **"would you pass today?"** for each part of each exam.
+- **The exam, from the first lesson**: its task formats in the practice, level tests, mocks and an honest "would you pass today?" ([Exam preparation](#exam-preparation)).
 - **Your own material**, if you have it. Import a coursebook you own, a word list or handouts, and they become your course. They stay private, on your computer.
 - **On your phone too**, if you want: through your own private network (Tailscale), never the open internet. See [docs/HOSTING.md](docs/HOSTING.md).
+
+## Say it to your agent
+
+Tap it on the Coach screen, or open your agent in the Oknos folder and say:
+
+| You say | What happens |
+|---|---|
+| **"coach"** or "how am I doing?" | How it is going, your two or three weakest areas, feedback on your writing, and next week's exercises already in the app. |
+| **"today in class we did…"** | Practice built from your lesson, or from a letter or photo you drop on the Coach screen. |
+| **"mark my writing"** | Corrections and an exam score, shown in the app next to what you wrote. |
+| **"make me a plan"** | A week-by-week plan to a real exam date, which says plainly whether it is realistic. |
+| **"give me a mock exam"** or "set up the official papers" | A timed mock in the exam's format, then marked; or the real past papers as mocks, on your computer. |
+| **"tutor"** or "role-play the landlord" | A short conversation in Greek at your level, also from your phone. |
+
+The Coach screen lists the rest: podcasts, exam dates, importing your own book.
 
 ## How it works
 
@@ -146,28 +199,23 @@ Screens from a demo learner with the open content only, made by [`scripts/readme
 
 - The app runs at `http://127.0.0.1:8642`, only on your computer. Your progress, mistakes and writing stay in a local folder. There are no accounts and nothing is uploaded.
 - You study in the app every day. The agent is not needed for that.
-- When you want your coach, open the Coach screen or the chat in the app, or your agent itself. It reads how you have been doing, makes new exercises around your weak spots and from your own life, marks your writing against the exam's criteria, and turns what you did in class, or a letter you received, into practice. If you agree, it also prepares tomorrow's exercises every evening by itself.
+- When you want your coach, open the Coach screen or the chat in the app, or your agent itself. It reads a report of how you have been doing and writes exercises, feedback and a plan as files, which the app takes in. It never touches your record directly.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/a-day-dark.svg">
   <img src="docs/img/a-day-light.svg" alt="A day with Oknos: 1. Read the chapter. 2. Today's session. 3. Tap any word. 4. Once a week, write or speak. 5. The donkey (your agent) marks your writing and prepares tomorrow.">
 </picture>
 
-### Say it to your agent
+## New in 0.6.0
 
-Tap it on the Coach screen, or open your agent in the Oknos folder and say:
+The exam release: the next step, the level tests, the answers after each part, the A2 + history practice and the official papers above. Also:
 
-| You say | What happens |
-|---|---|
-| **"coach"** or "how am I doing?" | How it is going, your two or three weakest areas, feedback on your writing, and next week's exercises already in the app. |
-| **"tutor"** or "role-play the landlord" | A short conversation in Greek at your level, also from your phone. |
-| **"today in class we did…"** | Practice built from your lesson, or from a letter or photo you drop on the Coach screen. |
-| **"mark my writing"** | Corrections and an exam score, shown in the app next to what you wrote. |
-| **"make me a plan"** | A week-by-week plan to a real exam date, which says plainly whether it is realistic. |
-| **"give me a mock exam"** | A full mock in the exam's format, timed, then marked. |
-| **"make the podcast for this lesson"** | An audio lesson of the chapter, on the app's Podcast page. |
-| **"any exam dates?"** | The official pages are checked and the next dates go on the home screen. |
-| **"import my book"** | Your own material becomes a private course. |
+- **Keys from the app.** Paste and test your voice-service keys in Settings → Keys, instead of editing a file.
+- **Four agents.** GitHub Copilot joins Claude Code, Codex and Antigravity for the chat and the coach's runs.
+- **Docker**, for a home server, a NAS or a Raspberry Pi: one file, one command ([docs/DOCKER.md](docs/DOCKER.md)).
+- **Safer by default.** The app answers only by its own names and refuses other sites' pages, so a web page cannot reach it (DNS rebinding included).
+
+[All the changes](CHANGELOG.md), and what came in 0.5.0, the first release.
 
 ## Why "Oknos"?
 
