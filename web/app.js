@@ -2246,20 +2246,35 @@ async function renderBook() {
     h("section", { class: "bk-head" },
       h("div", { class: "bk-head-text" }, h("p", { class: "eyebrow" }, t("bk_eyebrow")), h("h1", {}, tr(cur.title)),
         h("p", { class: "muted" }, t("book_line", { n: cur.stages.filter(s => s.chapter).length, total: cur.stages.length })),
-        h("p", { class: "bk-films" }, navLink("films", [icon("film"), t("films_link_book")], null, "tile-link"))),
+        h("p", { class: "bk-films" }, navLink("films", [icon("film"), t("films_link_book")], null, "tile-link")),
+        coursePicker(cur.courses)),
       h("div", { class: "bk-total" }, h("span", {}, h("strong", {}, `${cur.stages_done} / ${cur.stages_total}`), " ",
         h("span", { class: "muted" }, t("bk_lessons_done"))), ropeBar(cur.stages_done, cur.stages_total))),
-    hero, ...sections, nextCourseCard(cur.next_course));
+    ...(cur.next_course?.ready ? [nextCourseCard(cur.next_course), hero, ...sections] : [hero, ...sections, nextCourseCard(cur.next_course)]));
+}
+
+async function switchCourse(id) {
+  // Only profile.curriculum changes: answers are kept per item and chapter reads per course.
+  try { await api("/api/settings", { changes: { curriculum: id } }); } catch { return showError(); }
+  renderBook();
+}
+
+function coursePicker(courses) {
+  // The courses linked one after another (the Oknos book, Oknos B1, Oknos B2): any of them, earlier ones too.
+  if (!courses || courses.length < 2) return null;
+  return h("nav", { class: "bk-courses", "aria-label": t("bk_courses") },
+    h("span", { class: "small muted" }, t("bk_courses")),
+    h("div", { class: "bk-course-list" }, courses.map(c => c.active
+      ? h("span", { class: "bk-course active", "aria-current": "true" }, tr(c.title))
+      : h("button", { class: "bk-course", type: "button", title: t("bk_course_switch", { course: tr(c.title) }),
+          onclick: () => switchCourse(c.id) }, tr(c.title)))));
 }
 
 function nextCourseCard(next) {
   // The course that continues this one (Oknos B1 after the book): offered first once every lesson is done,
-  // and always open to a learner who wants to move on sooner. Settings → Course switches back.
+  // and at the end for a learner who wants to move on sooner. The course picker at the top goes back.
   if (!next) return null;
-  const go_ = async () => {
-    try { await api("/api/settings", { changes: { curriculum: next.id } }); } catch { return showError(); }
-    renderBook();
-  };
+  const go_ = () => switchCourse(next.id);
   return h("section", { class: `bk-next${next.ready ? " ready" : ""}` },
     h("p", { class: "eyebrow" }, t(next.ready ? "bk_next_ready" : "bk_next_later")),
     h("h2", {}, tr(next.title)),

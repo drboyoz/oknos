@@ -30,6 +30,7 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ### Fixed
 
+- **The Book screen switches courses both ways.** Its card only offered the next course, so from Oknos B2 there was no way back to B1 or the Oknos book there. A small course picker at the top now lists the whole chain (the Oknos book, Oknos B1, Oknos B2) with the active one marked; the next-course card stays, first once a course is finished. Switching keeps every answer and chapter read.
 - **Exams and `runs.model: opus` ask for Opus 5.5 by its full name.** Left to Claude Code's default or the `opus` alias, they ran on Opus 5. A Claude Code too old to know Opus 5.5 (it needs 2.1.280) gets the alias instead of an error, and `oknos health` says to run `claude update`.
 - **The chat on Claude Code uses Sonnet 5.5**, asked for by its full name (`claude-sonnet-5-5`, the alias `sonnet` as the fallback): the alias alone still meant Sonnet 5, as the runs had found.
 - **A card no longer gives its answer away in the meaning.** Many meanings carry Greek ("gitmek (πήγα, θα πάω)", "seven (7); also written επτά"): asked for πάω, the question said θα πάω. A card now asks and offers the meaning without its Greek parts; the learn card keeps the whole line. It fixes 188 meanings of the books at once.

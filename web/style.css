@@ -736,6 +736,11 @@ details.verb summary .el { font-size: var(--t-lg); }
 .bk-next { margin-top: 24px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; display: grid; gap: 8px; justify-items: start; }
 .bk-next.ready { border-color: var(--accent); background: var(--accent-soft); }
 .bk-next h2 { margin: 0; }
+.bk-courses { margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.bk-course-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.bk-course { font: inherit; font-size: 0.9rem; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: inherit; cursor: pointer; }
+button.bk-course:hover { border-color: var(--accent); }
+.bk-course.active { border-color: var(--accent); background: var(--accent-soft); font-weight: 600; cursor: default; }
 .ch-table figcaption { font-weight: 600; margin-bottom: 6px; }
 .ch-table table { border-collapse: collapse; width: 100%; background: var(--surface); border-radius: var(--r-sm); overflow: hidden; }
 .ch-table th, .ch-table td { padding: 8px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }

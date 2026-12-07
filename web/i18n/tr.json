@@ -453,6 +453,8 @@
   "bk_next_ready": "Bu kursu bitirdin. Sırada:",
   "bk_next_later": "Bu kurstan sonra",
   "bk_next_go": "{course} ile devam et",
+  "bk_courses": "Kurslar",
+  "bk_course_switch": "{course} kursuna geç",
   "bk_lessons_done": "ders bitti",
   "lvl_a1": "İlk adımlar",
   "lvl_a2": "Gündelik hayat",

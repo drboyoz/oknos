@@ -78,6 +78,37 @@ def test_a_learner_can_choose_the_b1_course(full_catalog, open_book):
     assert curriculum.active(full_catalog).id == "oknos-b1"
 
 
+def test_the_book_screen_lists_the_chain_and_switches_back(full_catalog, open_book):
+    """From Oknos B2 the Book screen reaches B1 and the book again (2026-12-08: the switch went one way only);
+    a chapter read in the book survives the round trip."""
+    from oknos import db, settings
+
+    def courses():
+        conn = db.open_db()
+        try:
+            out = curriculum.summary(conn, full_catalog)
+        finally:
+            conn.close()
+        return out["curriculum"], [(c["id"], c["active"]) for c in out["courses"]]
+
+    conn = db.open_db()
+    try:
+        first = curriculum.progress(conn, full_catalog).stages[0]["id"]
+        curriculum.mark_read(conn, "oknos-book", first, 1, finished=True)
+    finally:
+        conn.close()
+    assert courses() == ("oknos-book", [("oknos-book", True), ("oknos-b1", False), ("oknos-b2", False)])
+    settings.apply({"curriculum": "oknos-b2"}, full_catalog)
+    assert courses() == ("oknos-b2", [("oknos-book", False), ("oknos-b1", False), ("oknos-b2", True)])
+    settings.apply({"curriculum": "oknos-book"}, full_catalog)
+    assert courses()[0] == "oknos-book"
+    conn = db.open_db()
+    try:
+        assert curriculum.chapter_reads(conn, "oknos-book")[first]["finished_at"]
+    finally:
+        conn.close()
+
+
 def test_a_sigma_before_an_apostrophe_or_a_hyphen_is_not_a_words_end():
     assert lint.check_text("Δώσ' μου το κινητό. θά-λασ-σα, το θέμα -ησ-") == ([], [])
     assert lint.check_text("Ο φίλοσ μου")[0]

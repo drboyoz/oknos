@@ -454,7 +454,30 @@ def summary(conn: sqlite3.Connection, catalog: Catalog) -> dict | None:
     cur = p.stages[p.current]
     return {"curriculum": p.curriculum.id, "title": p.curriculum.title.model_dump(), "current": cur,
             "stages_done": p.current, "stages_total": len(p.stages), "stages": p.stages,
-            "secure_days": SECURE_DAYS, "mastery": MASTERY, "next_course": next_course(p, catalog)}
+            "secure_days": SECURE_DAYS, "mastery": MASTERY, "next_course": next_course(p, catalog),
+            "courses": course_chain(p.curriculum, catalog)}
+
+
+def course_chain(cur: Curriculum, catalog: Catalog) -> list[dict]:
+    """The courses linked by `after` around this one (the Oknos book, Oknos B1, Oknos B2), first to last,
+    each whose pack is here: the Book screen's course picker, which switches back as well as forward.
+    Switching changes only profile.curriculum; answers are per item and reads per curriculum, so none is lost."""
+    loaded = {pk.id for pk in catalog.packs}
+    usable = {k: c for k, c in available(catalog).items() if not c.for_pack or c.for_pack in loaded}
+    usable[cur.id] = cur
+    chain = [cur]
+    seen = {cur.id}
+    while chain[0].after in usable and chain[0].after not in seen:
+        chain.insert(0, usable[chain[0].after])
+        seen.add(chain[0].id)
+    while True:
+        nxt = next((c for c in sorted(usable.values(), key=lambda c: c.id)
+                    if c.after == chain[-1].id and c.id not in seen), None)
+        if nxt is None:
+            break
+        chain.append(nxt)
+        seen.add(nxt.id)
+    return [{"id": c.id, "title": c.title.model_dump(), "active": c.id == cur.id} for c in chain]
 
 
 def next_course(p: "Progress", catalog: Catalog) -> dict | None:
