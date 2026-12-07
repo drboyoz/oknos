@@ -1,0 +1,1118 @@
+{
+  "id": "oknos-b2.b2-03",
+  "curriculum": "oknos-b2",
+  "stage": "b2-03",
+  "level": "B2",
+  "title": {
+    "tr": "Ev bakıyoruz: binalar, daireler ve komşular",
+    "en": "Flat hunting: buildings, homes and neighbours"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde bir binayı ya da daireyi odaları, malzemeleri ve durumuyla anlatacaksın. Ev bakarken doğru soruları soracak, evleri karşılaştıracak ve bir komşudan özür dileyeceksin.\n\nAnahtar nokta: Yunancada isim yalnızca çoğulda değil, **-ın / -in** anlamı veren genitifte de biçim değiştirebilir (*το φως → του φωτός*). Küçük bir ek ise evin boyunu da senin tavrını da gösterir (*σπιτάκι, σπιταρόνα*).",
+          "en": "In this chapter you will describe a building or a flat: its rooms, materials and condition. You will ask the right questions at a viewing, compare homes and apologise to a neighbour.\n\nThe key point: a Greek noun can change shape not only in the plural but also in the genitive (*το φως → του φωτός*, *of the light*). And one small ending shows both the size of a home and your attitude to it (*σπιτάκι, σπιταρόνα*)."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Okumadan önce kendi evini düşün ve yüksek sesle cevap ver:\n*Μένεις σε διαμέρισμα ή σε μονοκατοικία;*\n*Τι σου αρέσει στο σπίτι σου και τι θα ήθελες να αλλάξεις;*\n*Πότε ζήτησες τελευταία φορά συγγνώμη από έναν γείτονα;*",
+          "en": "Before you read, think about your own home and answer aloud:\n*Μένεις σε διαμέρισμα ή σε μονοκατοικία;*\n*Τι σου αρέσει στο σπίτι σου και τι θα ήθελες να αλλάξεις;*\n*Πότε ζήτησες τελευταία φορά συγγνώμη από έναν γείτονα;*"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Bir cumartesi, üç ev",
+        "en": "One Saturday, three homes"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "İzmirli değişim öğrencisi Yusuf Selanik'te ev arıyor; Kostas da belki onunla aynı eve çıkacak. Eleni yardıma geliyor. Önce sahile yakın minicik bir stüdyo gördüler, şimdi sırada eski bir konaktaki daire var. [[φυσικό αέριο]] doğal gaz, [[διπλά τζάμια]] çift cam (şimdilik kalıp), [[λεκές]] leke, [[πειθώ]] ikna gücü, [[παραλίγο να]] az kalsın demek. *Επιπλωμένο, ανακαινισμένο, εξοπλισμένη με* (mobilyalı, yenilenmiş, … ile donatılmış) sözlerini şimdilik sıfat gibi öğren; nasıl kurulduklarını B2 · 9'da göreceksin.",
+          "en": "Yusuf, an exchange student from Izmir, is looking for a home in Thessaloniki, and Kostas may share it with him. Eleni comes to help. They have already seen a tiny studio near the sea front; now it is a flat in an old mansion. [[φυσικό αέριο]] is natural gas, [[διπλά τζάμια]] double glazing (a set phrase for now), [[λεκές]] a stain, [[πειθώ]] persuasiveness, [[παραλίγο να]] nearly. Learn *επιπλωμένο, ανακαινισμένο, εξοπλισμένη με* (furnished, renovated, equipped with) as ordinary adjectives for now; how they are built comes in B2 · 9."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "1930'lardan kalma, yenilenmiş bir konak. Emlakçı Lazaros kapıyı açıyor.",
+            "en": "A renovated mansion from the 1930s. Lazaros, the estate agent, opens the door."
+          },
+          "lines": [
+            {
+              "who": "Λάζαρος",
+              "el": "Περάστε, παρακαλώ. Το μέγαρο χτίστηκε το 1932 και ανακαινίστηκε πέρσι. Το διαμέρισμα είναι ογδόντα πέντε τετραγωνικά, με σαλόνι και δύο υπνοδωμάτια.",
+              "tr": "Buyurun, girin. Konak 1932'de yapıldı, geçen yıl da yenilendi. Daire seksen beş metrekare; bir salonu ve iki yatak odası var.",
+              "en": "Do come in. The mansion was built in 1932 and renovated last year. The flat is eighty-five square metres, with a living room and two bedrooms."
+            },
+            {
+              "who": "Ελένη",
+              "el": "Τι ωραίο ταβάνι! Πόσο ψηλό είναι;",
+              "tr": "Ne güzel bir tavan! Yüksekliği ne kadar?",
+              "en": "What a lovely ceiling! How high is it?"
+            },
+            {
+              "who": "Λάζαρος",
+              "el": "Σχεδόν τέσσερα μέτρα. Με τέτοιο ύψος, το σαλόνι είναι γεμάτο φως.",
+              "tr": "Neredeyse dört metre. Bu yükseklikte salon ışıkla doluyor.",
+              "en": "Almost four metres. With a height like that, the living room is full of light."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Και το δάπεδο; Είναι καινούριο;",
+              "tr": "Ya zemin? Yeni mi?",
+              "en": "And the floor? Is it new?"
+            },
+            {
+              "who": "Λάζαρος",
+              "el": "Όχι, είναι το παλιό ξύλινο παρκέ. Στην είσοδο έχει μάρμαρο.",
+              "tr": "Hayır, eski ahşap parke. Girişte ise mermer var.",
+              "en": "No, it's the old wooden parquet. The entrance has marble."
+            },
+            {
+              "who": "Γιουσούφ",
+              "el": "Τι θέρμανση έχει; Και με τον θόρυβο τι γίνεται;",
+              "tr": "Isıtma nasıl? Peki gürültü durumu ne?",
+              "en": "What heating does it have? And what about noise?"
+            },
+            {
+              "who": "Λάζαρος",
+              "el": "Κεντρική θέρμανση με φυσικό αέριο. Οι τοίχοι έχουν καινούρια μόνωση και τα παράθυρα διπλά τζάμια.",
+              "tr": "Doğal gazlı merkezi ısıtma. Duvarlarda yeni yalıtım, pencerelerde çift cam var.",
+              "en": "Gas central heating. The walls have new insulation and the windows double glazing."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Αυτός ο λεκές στη γωνία τι είναι; Υγρασία;",
+              "tr": "Köşedeki bu leke ne? Rutubet mi?",
+              "en": "What's that stain in the corner? Damp?"
+            },
+            {
+              "who": "Λάζαρος",
+              "el": "Όχι, όχι! Ένα μικρό πραγματάκι. Θα φύγει με το βάψιμο.",
+              "tr": "Yok, yok! Ufacık bir şey. Boyayla gider.",
+              "en": "No, no! Just a little something. It will go with the painting."
+            },
+            {
+              "who": "Ελένη",
+              "el": "Πόσα είναι τα κοινόχρηστα;",
+              "tr": "Aidat ne kadar?",
+              "en": "How much are the service charges?"
+            },
+            {
+              "who": "Λάζαρος",
+              "el": "Τον χειμώνα γύρω στα εκατό ευρώ τον μήνα, μαζί με τη θέρμανση.",
+              "tr": "Kışın ısıtma dahil ayda yüz avro civarı.",
+              "en": "In winter about a hundred euros a month, heating included."
+            },
+            {
+              "who": "Γιουσούφ",
+              "el": "Είναι επιπλωμένο;",
+              "tr": "Mobilyalı mı?",
+              "en": "Is it furnished?"
+            },
+            {
+              "who": "Λάζαρος",
+              "el": "Έχει δύο κρεβάτια, δύο γραφειάκια και ντουλάπες. Η κουζίνα είναι εξοπλισμένη με ψυγείο και πλυντήριο. Το ενοίκιο είναι εξακόσια πενήντα ευρώ. Η γραμματέας μου θα σας στείλει όλα τα στοιχεία το απόγευμα.",
+              "tr": "İki yatak, iki küçük çalışma masası ve dolaplar var. Mutfak buzdolabı ve çamaşır makinesiyle donatılmış. Kira altı yüz elli avro. Sekreterim öğleden sonra size bütün bilgileri gönderecek.",
+              "en": "It has two beds, two little desks and wardrobes. The kitchen is equipped with a fridge and a washing machine. The rent is six hundred and fifty euros. My secretary will send you all the details this afternoon."
+            },
+            {
+              "who": "Ελένη",
+              "el": "Αυτός ο άνθρωπος έχει μεγάλη πειθώ. Παραλίγο να υπογράψω αμέσως!",
+              "tr": "Bu adamın ikna gücü müthiş. Az kalsın hemen imzayı atıyordum!",
+              "en": "That man is very persuasive. I nearly signed on the spot!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Günün son durağı doğu banliyölerinde, Kalamaria'da iki katlı bir evdi. Akşamüstü kahve içerken üçü gördüklerini karşılaştırıyor. [[νεροχύτη]] (νεροχύτης) mutfak evyesi, [[διανομείς]] (διανομέας) kuryeler demek.",
+          "en": "The last stop of the day was a two-storey house in Kalamaria, in the eastern suburbs. Over an afternoon coffee the three compare what they saw. [[νεροχύτη]] (νεροχύτης) is the kitchen sink, [[διανομείς]] (διανομέας) delivery riders."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Sahilde bir kafe.",
+            "en": "A café on the sea front."
+          },
+          "lines": [
+            {
+              "who": "Ελένη",
+              "el": "Λοιπόν, τρία σπίτια σε μία μέρα. Ποιο σας άρεσε; Κώστα, εσύ πρώτος.",
+              "tr": "Evet bakalım, bir günde üç ev. Hangisini beğendiniz? Kostas, önce sen.",
+              "en": "Well, three homes in one day. Which did you like? Kostas, you first."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Εμένα μου άρεσε η γκαρσονιέρα στην παραλία. Ξυπνάς και βλέπεις τη θάλασσα. Και το ενοίκιο είναι μόνο τριακόσια ευρώ.",
+              "tr": "Ben sahildeki stüdyoyu beğendim. Uyanıyorsun, karşında deniz. Kirası da sadece üç yüz avro.",
+              "en": "I liked the studio on the sea front. You wake up and you see the sea. And the rent is only three hundred euros."
+            },
+            {
+              "who": "Γιουσούφ",
+              "el": "Από το κρεβάτι βλέπεις και τον νεροχύτη! Είναι είκοσι πέντε τετραγωνικά, με μια κουζινίτσα, ένα μπαλκονάκι και μια πορτούλα για το μπάνιο.",
+              "tr": "Yataktan evyeyi de görüyorsun! Yirmi beş metrekare; minicik bir mutfak, ufak bir balkon ve banyoya açılan küçük bir kapı.",
+              "en": "From the bed you see the sink too! It's twenty-five square metres, with a tiny kitchen, a little balcony and a tiny door to the bathroom."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Λεπτομέρειες. Εκεί οι διανομείς φέρνουν σουβλάκια σε δέκα λεπτά.",
+              "tr": "Ayrıntı bunlar. Oraya kuryeler on dakikada suvlaki getiriyor.",
+              "en": "Details. Delivery riders bring souvlaki there in ten minutes."
+            },
+            {
+              "who": "Ελένη",
+              "el": "Για μένα η καλύτερη λύση είναι το διώροφο στην Καλαμαριά, για δύο λόγους: έχει αυλή και έχει ησυχία. Δεν είναι σπίτι, είναι σπιταρόνα!",
+              "tr": "Bence en iyi çözüm Kalamaria'daki iki katlı ev, iki nedenle: avlusu var ve sessiz. Ev değil, ev mi ev!",
+              "en": "For me the best option is the two-storey house in Kalamaria, for two reasons: it has a yard and it's quiet. It's not a house, it's a whopper of a house!"
+            },
+            {
+              "who": "Γιουσούφ",
+              "el": "Ναι, αλλά η κουζίνα και το μπάνιο είναι κοινόχρηστα. Πέντε άτομα και ένα ψυγείο! Και το τελευταίο λεωφορείο φεύγει από το κέντρο τα μεσάνυχτα.",
+              "tr": "Evet ama mutfak ve banyo ortak. Beş kişiye bir buzdolabı! Üstelik son otobüs merkezden gece yarısı kalkıyor.",
+              "en": "Yes, but the kitchen and bathroom are shared. Five people and one fridge! And the last bus leaves the centre at midnight."
+            },
+            {
+              "who": "Ελένη",
+              "el": "Εσύ τι προτιμάς, τελικά;",
+              "tr": "Peki sonuçta sen neyi tercih ediyorsun?",
+              "en": "So which do you prefer, in the end?"
+            },
+            {
+              "who": "Γιουσούφ",
+              "el": "Το διαμέρισμα στο μέγαρο. Είναι πιο ακριβό από την γκαρσονιέρα, αλλά έχει μόνωση, κεντρική θέρμανση και δύο υπνοδωμάτια. Κώστα, αν το νοικιάσουμε μαζί, βγαίνει τριακόσια είκοσι πέντε ο καθένας.",
+              "tr": "Konaktaki daireyi. Stüdyodan daha pahalı ama yalıtımı, merkezi ısıtması ve iki yatak odası var. Kostas, birlikte tutarsak kişi başı üç yüz yirmi beş avroya gelir.",
+              "en": "The flat in the mansion. It's more expensive than the studio, but it has insulation, central heating and two bedrooms. Kostas, if we rent it together, it comes to three hundred and twenty-five each."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Σωστά λόγια! Εντάξει, με έπεισες. Θα τηλεφωνήσω στον μεσίτη.",
+              "tr": "Doğru söze ne denir! Tamam, ikna ettin beni. Emlakçıyı arayacağım.",
+              "en": "Well said! All right, you've convinced me. I'll phone the agent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Alt kattaki komşu",
+        "en": "The neighbour downstairs"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bir hafta sonra Yusuf ile Kostas taşındı. Yusuf alt kattaki komşunun zilini çalıyor. [[λουκούμια]] lokum, [[καροτσάκι]] bebek arabası demek.",
+          "en": "A week later Yusuf and Kostas have moved in. Yusuf rings the bell of the neighbour downstairs. [[λουκούμια]] is Turkish delight, [[καροτσάκι]] a pram."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Konağın birinci katı.",
+            "en": "The first floor of the mansion."
+          },
+          "lines": [
+            {
+              "who": "Γιουσούφ",
+              "el": "Καλησπέρα σας. Ο διαχειριστής μού είπε ότι αυτή είναι η πόρτα της κυρίας Αργυρώς.",
+              "tr": "İyi akşamlar. Apartman yöneticisi burasının Argiro Hanım'ın kapısı olduğunu söyledi.",
+              "en": "Good evening. The building manager told me this is Mrs Argyro's door."
+            },
+            {
+              "who": "Αργυρώ",
+              "el": "Εγώ είμαι. Εσείς μένετε από πάνω; Χθες το βράδυ, μετά τα μεσάνυχτα, κάτι έπεσε και πετάχτηκα από τον ύπνο μου.",
+              "tr": "Benim. Siz üst katta mı oturuyorsunuz? Dün gece yarısından sonra bir şey düştü, uykumdan fırladım.",
+              "en": "That's me. Do you live upstairs? Last night, after midnight, something fell and I woke with a start."
+            },
+            {
+              "who": "Γιουσούφ",
+              "el": "Ήρθα να σας ζητήσω συγγνώμη για την ενόχληση. Στήναμε μια βιβλιοθήκη και μας έπεσε. Δεν θα ξαναγίνει.",
+              "tr": "Verdiğimiz rahatsızlık için özür dilemeye geldim. Bir kitaplık kuruyorduk, elimizden düştü. Bir daha olmayacak.",
+              "en": "I've come to apologise for the disturbance. We were putting up a bookcase and we dropped it. It won't happen again."
+            },
+            {
+              "who": "Αργυρώ",
+              "el": "Δεν πειράζει, παιδί μου. Μετακόμιση είναι, συμβαίνουν αυτά.",
+              "tr": "Önemli değil yavrum. Taşınma bu, olur böyle şeyler.",
+              "en": "Never mind, dear. It's a move, these things happen."
+            },
+            {
+              "who": "Γιουσούφ",
+              "el": "Σας έφερα ένα κουτί λουκούμια από τη Σμύρνη.",
+              "tr": "Size İzmir'den bir kutu lokum getirdim.",
+              "en": "I've brought you a box of Turkish delight from Izmir."
+            },
+            {
+              "who": "Αργυρώ",
+              "el": "Δεν χρειαζόταν! Περάστε να πιούμε ένα καφεδάκι.",
+              "tr": "Ne gerek vardı! Buyurun, birer kahve içelim.",
+              "en": "You shouldn't have! Come in and let's have a little coffee."
+            },
+            {
+              "who": "Γιουσούφ",
+              "el": "Τι όμορφη κορνίζα! Ποιοι είναι στη φωτογραφία;",
+              "tr": "Ne güzel bir çerçeve! Fotoğraftakiler kim?",
+              "en": "What a beautiful frame! Who is in the photo?"
+            },
+            {
+              "who": "Αργυρώ",
+              "el": "Εδώ βλέπετε το μέγαρο το 1960. Μπροστά στην πόρτα στέκεται ο πατέρας μου και δίπλα του, στο καροτσάκι, εγώ. Τότε δεν υπήρχε κεντρική θέρμανση και τον χειμώνα κοιμόμασταν με δύο παπλώματα!",
+              "tr": "Burada konağın 1960'taki halini görüyorsunuz. Kapının önünde duran babam, yanındaki bebek arabasında da ben. O zaman merkezi ısıtma yoktu, kışın iki yorganla uyurduk!",
+              "en": "Here you see the mansion in 1960. My father is standing in front of the door and next to him, in the pram, is me. There was no central heating then, and in winter we slept under two quilts!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Özür dilemek ve özrü kabul etmek için kalıplar:",
+          "en": "Phrases for apologising and for accepting an apology:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Συγγνώμη για την ενόχληση.",
+              "tr": "Rahatsızlık için özür dilerim.",
+              "en": "Sorry for the disturbance."
+            },
+            {
+              "el": "Με συγχωρείτε, δεν το ήθελα.",
+              "tr": "Kusura bakmayın, isteyerek olmadı.",
+              "en": "Forgive me, I didn't mean to."
+            },
+            {
+              "el": "Δεν πειράζει, μη στενοχωριέστε.",
+              "tr": "Önemli değil, üzülmeyin.",
+              "en": "It doesn't matter, don't worry."
+            },
+            {
+              "el": "Δεν έγινε τίποτα.",
+              "tr": "Bir şey olmadı.",
+              "en": "No harm done."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metne göre:",
+          "en": "According to the text:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch03-q-preference",
+            "oknos-b2/ch03-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "-έας ile biten eriller, -ω ile biten dişiller",
+        "en": "Masculines in -έας, feminines in -ω"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "*Η γραμματέας μου*, *οι διανομείς*: **-έας** ile biten isimlerin tekili *-ας* isimleri gibidir ama çoğulu **-είς**, çoğul genitifi **-έων** olur. Sık görülenler: *γραμματέας, διανομέας, συγγραφέας,* [[κουρέας]] (berber). Kadın için de aynı biçim kullanılır: *η γραμματέας*.\n\n*Της κυρίας Αργυρώς*: **-ω** ile biten az sayıdaki dişil isim (çoğu kadın adı) genitifte yalnızca **-ς** alır. *Η πειθώ* (ikna gücü) resmi bir sözcüktür, genitifi *της πειθούς*. Bu isimler tekil kullanılır.",
+          "en": "*Η γραμματέας μου*, *οι διανομείς*: nouns in **-έας** behave like other *-ας* nouns in the singular, but the plural is **-είς** and the genitive plural **-έων**. Frequent ones: *γραμματέας, διανομέας, συγγραφέας,* [[κουρέας]] (barber). A woman takes the same form: *η γραμματέας*.\n\n*Της κυρίας Αργυρώς*: a few feminines in **-ω**, mostly women's names, just add **-ς** in the genitive. *Η πειθώ* (persuasiveness) is a formal word with the genitive *της πειθούς*. These nouns are used in the singular."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "tekil",
+              "en": "singular"
+            },
+            {
+              "tr": "çoğul",
+              "en": "plural"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın",
+                "en": "nominative"
+              },
+              "ο διανομέας",
+              "οι διανομείς"
+            ],
+            [
+              {
+                "tr": "genitif",
+                "en": "genitive"
+              },
+              "του διανομέα",
+              "των διανομέων"
+            ],
+            [
+              {
+                "tr": "belirtme",
+                "en": "accusative"
+              },
+              "τον διανομέα",
+              "τους διανομείς"
+            ],
+            [
+              {
+                "tr": "seslenme",
+                "en": "vocative"
+              },
+              "διανομέα",
+              "διανομείς"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "ad",
+              "en": "name"
+            },
+            {
+              "tr": "ad",
+              "en": "name"
+            },
+            {
+              "tr": "soyut isim",
+              "en": "abstract noun"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın",
+                "en": "nominative"
+              },
+              "η Αργυρώ",
+              "η Φρόσω",
+              "η πειθώ"
+            ],
+            [
+              {
+                "tr": "genitif",
+                "en": "genitive"
+              },
+              "της Αργυρώς",
+              "της Φρόσως",
+              "της πειθούς"
+            ],
+            [
+              {
+                "tr": "belirtme",
+                "en": "accusative"
+              },
+              "την Αργυρώ",
+              "τη Φρόσω",
+              "την πειθώ"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Οι δύο γραμματείς του γραφείου απαντούν στα τηλέφωνα.",
+              "tr": "Ofisin iki sekreteri telefonlara bakıyor.",
+              "en": "The two secretaries at the office answer the phones."
+            },
+            {
+              "el": "Ο συγγραφέας του βιβλίου έμενε σε αυτό το μέγαρο.",
+              "tr": "Kitabın yazarı bu konakta otururdu.",
+              "en": "The author of the book used to live in this mansion."
+            },
+            {
+              "el": "Το μπαλκόνι της Φρόσως είναι γεμάτο λουλούδια.",
+              "tr": "Froso'nun balkonu çiçek dolu.",
+              "en": "Froso's balcony is full of flowers."
+            },
+            {
+              "el": "Με την πειθώ του, ο μεσίτης νοίκιασε ακόμα και το υπόγειο.",
+              "tr": "Emlakçı ikna gücüyle bodrum katını bile kiraya verdi.",
+              "en": "With his powers of persuasion, the agent even let the basement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Genitifte uzayan ya da değişen nötr isimler",
+        "en": "Neuters that change or grow in the genitive"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Genitif çoğu zaman Türkçedeki *-ın / -in* ekinin işini görür: *η υγρασία του εδάφους* (zeminin rutubeti). Bu nötr isimlerde dikkat et:\n**-ος**: genitif *-ους*, çoğul *-η*, çoğul genitif **-ών**. *Το ύψος, το μέγεθος, το μέρος* de böyledir.\n**-μα** ve **-ιμο**: genitifte ve çoğulda **-ματ-** hecesi görülür.\n**-ς** ve **-ν**: araya **-τ-** ya da **-ντ-** girer.\n\nVurgu yer değiştirebilir: *πάπλωμα → παπλώματα*.",
+          "en": "The genitive often does the job of English *of* or *'s*: *η υγρασία του εδάφους* (the dampness of the ground). Watch these neuters:\n**-ος**: genitive *-ους*, plural *-η*, genitive plural **-ών**. *Το ύψος, το μέγεθος, το μέρος* work the same way.\n**-μα** and **-ιμο**: the genitive and the plural show a syllable **-ματ-**.\n**-ς** and **-ν**: a **-τ-** or **-ντ-** comes in.\n\nThe stress may move: *πάπλωμα → παπλώματα*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "-ος",
+            "-μα",
+            "-ιμο"
+          ],
+          "rows": [
+            [
+              {
+                "tr": "tekil",
+                "en": "singular"
+              },
+              "το έδαφος",
+              "το κτίσμα",
+              "το πλύσιμο"
+            ],
+            [
+              {
+                "tr": "tekil genitif",
+                "en": "genitive sg."
+              },
+              "του εδάφους",
+              "του κτίσματος",
+              "του πλυσίματος"
+            ],
+            [
+              {
+                "tr": "çoğul",
+                "en": "plural"
+              },
+              "τα εδάφη",
+              "τα κτίσματα",
+              "τα πλυσίματα"
+            ],
+            [
+              {
+                "tr": "çoğul genitif",
+                "en": "genitive pl."
+              },
+              "των εδαφών",
+              "των κτισμάτων",
+              "των πλυσιμάτων"
+            ]
+          ],
+          "note": {
+            "tr": "*Το έδαφος* zemin, toprak; *το κτίσμα* yapı; *το πλύσιμο* yıkama demek.",
+            "en": "*Το έδαφος* is the ground, *το κτίσμα* a structure, *το πλύσιμο* washing."
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "-ς",
+            "-ς",
+            "-ν"
+          ],
+          "rows": [
+            [
+              {
+                "tr": "tekil",
+                "en": "singular"
+              },
+              "το φως",
+              "το κρέας",
+              "το προϊόν"
+            ],
+            [
+              {
+                "tr": "tekil genitif",
+                "en": "genitive sg."
+              },
+              "του φωτός",
+              "του κρέατος",
+              "του προϊόντος"
+            ],
+            [
+              {
+                "tr": "çoğul",
+                "en": "plural"
+              },
+              "τα φώτα",
+              "τα κρέατα",
+              "τα προϊόντα"
+            ],
+            [
+              {
+                "tr": "çoğul genitif",
+                "en": "genitive pl."
+              },
+              "των φώτων",
+              "των κρεάτων",
+              "των προϊόντων"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Το κόστος του βαψίματος είναι τριακόσια ευρώ.",
+              "tr": "Boyama işinin maliyeti üç yüz avro.",
+              "en": "The cost of the painting is three hundred euros."
+            },
+            {
+              "el": "Τα ταβάνια των παλιών κτισμάτων έχουν μεγάλο ύψος.",
+              "tr": "Eski yapıların tavanları çok yüksektir.",
+              "en": "The ceilings of old buildings are very high."
+            },
+            {
+              "el": "Αυτόν τον μήνα ο λογαριασμός του φωτός ήρθε τεράστιος.",
+              "tr": "Bu ay elektrik faturası çok kabarık geldi.",
+              "en": "This month's electricity bill was huge."
+            },
+            {
+              "el": "Το πλύσιμο των τζαμιών θέλει μία ολόκληρη μέρα.",
+              "tr": "Camları silmek koca bir gün alıyor.",
+              "en": "Washing the windows takes a whole day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Küçültme ve büyütme ekleri",
+        "en": "Diminutives and augmentatives"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**-άκι** en sık küçültme ekidir ve sözcüğü hep **nötr** yapar. **-ούλα** ve **-ίτσα** dişildir. **-άρα** ve **-αρόνα** büyütür ve dişil isim yapar. Vurgu ekin üstündedir.\n\nKüçültme her zaman «küçük» demek değildir. Sevgi gösterir (*γιαγιούλα*), ricayı yumuşatır (*ένα λεπτάκι*) ya da bir şeyi önemsiz gösterir: emlakçı lekeye *ένα πραγματάκι* diyor. Bazen de alay eder (*Ένα κουτάκι είναι.*). Büyütmeler samimi dile aittir: hayranlık da alay da taşıyabilir.",
+          "en": "**-άκι** is the commonest diminutive and always makes the word **neuter**. **-ούλα** and **-ίτσα** are feminine. **-άρα** and **-αρόνα** make things bigger and give feminine nouns. The stress is on the ending.\n\nA diminutive does not always mean *small*. It can show affection (*γιαγιούλα*), soften a request (*ένα λεπτάκι*), or play something down, as the agent does when he calls the stain *ένα πραγματάκι*. It can also mock (*Ένα κουτάκι είναι.*). Augmentatives belong to informal speech and can admire or mock."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Küçültme",
+            "en": "Smaller"
+          },
+          "head": [
+            {
+              "tr": "sözcük",
+              "en": "word"
+            },
+            {
+              "tr": "küçültülmüş",
+              "en": "diminutive"
+            }
+          ],
+          "rows": [
+            [
+              "το σπίτι",
+              "το σπιτάκι"
+            ],
+            [
+              "το γραφείο",
+              "το γραφειάκι"
+            ],
+            [
+              "ο καφές",
+              "το καφεδάκι"
+            ],
+            [
+              "η πόρτα",
+              "η πορτούλα"
+            ],
+            [
+              "η κουζίνα",
+              "η κουζινίτσα"
+            ]
+          ],
+          "note": {
+            "tr": "*-ές* ile biten isimlerde *-εδ-* görülür (*καφεδάκι*), *-μα* ile bitenlerde *-ματ-* (*πράγμα → πραγματάκι*). *-άκι* isimlerinin çoğulu *-άκια*.",
+            "en": "Nouns in *-ές* show *-εδ-* (*καφεδάκι*), nouns in *-μα* show *-ματ-* (*πράγμα → πραγματάκι*). The plural of *-άκι* is *-άκια*."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Büyütme",
+            "en": "Bigger"
+          },
+          "head": [
+            {
+              "tr": "sözcük",
+              "en": "word"
+            },
+            {
+              "tr": "büyütülmüş",
+              "en": "augmentative"
+            }
+          ],
+          "rows": [
+            [
+              "το σπίτι",
+              "η σπιταρόνα"
+            ],
+            [
+              "το μπαλκόνι",
+              "η μπαλκονάρα"
+            ],
+            [
+              "η κουζίνα",
+              "η κουζινάρα"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Έχουμε ένα μπαλκονάκι με δύο καρεκλίτσες.",
+              "tr": "İki minik sandalyeli ufak bir balkonumuz var.",
+              "en": "We have a little balcony with two little chairs."
+            },
+            {
+              "el": "Περιμένετε ένα λεπτάκι, να βρω τα κλειδιά.",
+              "tr": "Bir dakikacık bekleyin, anahtarları bulayım.",
+              "en": "Wait just a moment while I find the keys."
+            },
+            {
+              "el": "Το διαμέρισμά τους έχει μια μπαλκονάρα που βλέπει όλη την πόλη!",
+              "tr": "Dairelerinde bütün şehre bakan kocaman bir balkon var!",
+              "en": "Their flat has a huge balcony that looks out over the whole city!"
+            },
+            {
+              "el": "Σπίτι το λες αυτό; Ένα κουτάκι είναι.",
+              "tr": "Buna ev mi diyorsun? Kutucuk bu.",
+              "en": "You call that a home? It's a little box."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Sayısı ya da cinsi şaşırtan isimler",
+        "en": "Surprises in number and gender"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bazı eril isimlerin anlamı farklı iki çoğulu vardır: *για δύο **λόγους*** (iki nedenle), ama *σωστά **λόγια*** (doğru sözler). Bazıları yalnızca çoğul kullanılır: *τα μεσάνυχτα*. *Τα κοινόχρηστα* (aidat) da hep çoğuldur.\n\n**-άκι** isimlerinin genitifi genellikle kullanılmaz. *Του σπιτακιού* yerine *του μικρού σπιτιού* de. (*Του παιδακιού* gibi birkaç biçim duyabilirsin.)\n\nMiktar bildirirken ikinci isim genitif olmaz: *ένα κουτί λουκούμια*.",
+          "en": "Some masculine nouns have two plurals with different meanings: *για δύο **λόγους*** (for two reasons), but *σωστά **λόγια*** (true words, well said). Some are used only in the plural: *τα μεσάνυχτα*. *Τα κοινόχρηστα* (a block's service charges) are always plural too.\n\nNouns in **-άκι** usually have no genitive. Instead of *του σπιτακιού*, say *του μικρού σπιτιού*. (You will hear a few, such as *του παιδακιού*.)\n\nIn a measure phrase the second noun is not genitive: *ένα κουτί λουκούμια* (a box of Turkish delight)."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "tekil",
+              "en": "singular"
+            },
+            {
+              "tr": "çoğul",
+              "en": "plural"
+            },
+            {
+              "tr": "çoğulun anlamı",
+              "en": "meaning of the plural"
+            }
+          ],
+          "rows": [
+            [
+              "ο λόγος",
+              "οι λόγοι",
+              {
+                "tr": "nedenler; konuşmalar",
+                "en": "reasons; speeches"
+              }
+            ],
+            [
+              "ο λόγος",
+              "τα λόγια",
+              {
+                "tr": "sözler",
+                "en": "words (what someone says)"
+              }
+            ],
+            [
+              "ο χρόνος",
+              "τα χρόνια",
+              {
+                "tr": "yıllar",
+                "en": "years"
+              }
+            ],
+            [
+              "ο χρόνος",
+              "οι χρόνοι",
+              {
+                "tr": "dilbilgisinde zamanlar",
+                "en": "tenses"
+              }
+            ],
+            [
+              "η διακοπή",
+              "οι διακοπές",
+              {
+                "tr": "tatil (tekili: kesinti)",
+                "en": "holidays (singular: interruption)"
+              }
+            ],
+            [
+              "—",
+              "τα μεσάνυχτα",
+              {
+                "tr": "gece yarısı",
+                "en": "midnight"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Miktar ve kap",
+            "en": "Contents and containers"
+          },
+          "head": [
+            {
+              "tr": "söz",
+              "en": "phrase"
+            },
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "ένα κουτί σπίρτα",
+              {
+                "tr": "bir kutu kibrit",
+                "en": "a box of matches"
+              }
+            ],
+            [
+              "ένα ποτήρι νερό",
+              {
+                "tr": "bir bardak su",
+                "en": "a glass of water"
+              }
+            ],
+            [
+              "ένα ποτήρι του νερού",
+              {
+                "tr": "su bardağı",
+                "en": "a water glass"
+              }
+            ],
+            [
+              "ένα κουτί από ξύλο",
+              {
+                "tr": "ahşap bir kutu",
+                "en": "a box made of wood"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Τα γλυκά λόγια του ιδιοκτήτη δεν με έπεισαν.",
+              "tr": "Ev sahibinin tatlı sözleri beni ikna etmedi.",
+              "en": "The owner's sweet words did not convince me."
+            },
+            {
+              "el": "Μένουμε σε αυτή την πολυκατοικία εδώ και δέκα χρόνια.",
+              "tr": "On yıldır bu apartmanda oturuyoruz.",
+              "en": "We have been living in this block for ten years."
+            },
+            {
+              "el": "Η αυλή του μικρού σπιτιού είναι γεμάτη γάτες.",
+              "tr": "Küçük evin avlusu kedi dolu.",
+              "en": "The yard of the little house is full of cats."
+            },
+            {
+              "el": "Φέρε μου ένα κουτί καρφιά και ένα ποτήρι νερό.",
+              "tr": "Bana bir kutu çivi ve bir bardak su getir.",
+              "en": "Bring me a box of nails and a glass of water."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Yazım ve ses: son -ν, heceleme, benzer sözcükler",
+        "en": "Spelling and sound: final -ν, syllables, look-alikes"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**Son -ν.** *Τον* ve *έναν* -ν harfini hep korur. *Την* (ve *στην*) ise yalnızca ünlüden ve aşağıdaki tabloda gösterilen ünsüzlerden önce korur; öteki ünsüzlerden önce *τη, στη* olur. Okul kuralı *δεν* ve *μην* için de aynıdır; ama *δεν* günlük yazıda çoğu zaman her yerde -ν ile yazılır.\n\n**Heceleme.** Tek ünsüz sonraki heceye gider. İki ünsüzle bir Yunanca sözcük başlayabiliyorsa ikisi birlikte gider; başlayamıyorsa ayrılır. Çift ünsüz ayrılır; *μπ, ντ, γκ* ayrılmaz.\n\n**Okunuş.** Sözcük başında *μπ, ντ, γκ* = b, d, g. Sözcük içinde birçok kişi önüne hafif bir m ya da n sesi ekler.",
+          "en": "**Final -ν.** *Τον* and *έναν* always keep it. *Την* (and *στην*) keep it only before a vowel and before the consonants shown in the table below; before any other consonant they become *τη, στη*. The school rule is the same for *δεν* and *μην*, but in everyday writing *δεν* very often keeps its -ν everywhere.\n\n**Syllables.** A single consonant goes with the next syllable. Two consonants go together if a Greek word can begin with them; if not, they split. Double consonants split; *μπ, ντ, γκ* do not.\n\n**Reading.** At the start of a word *μπ, ντ, γκ* sound like b, d, g. Inside a word many speakers add a light m or n before them."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Son -ν",
+            "en": "Final -ν"
+          },
+          "head": [
+            {
+              "tr": "sonraki ses",
+              "en": "what follows"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "ünlü",
+                "en": "a vowel"
+              },
+              "την είσοδο"
+            ],
+            [
+              "κ, π, τ, ξ, ψ",
+              "την πόρτα"
+            ],
+            [
+              "μπ, ντ, γκ, τσ, τζ",
+              "την γκαρσονιέρα"
+            ],
+            [
+              {
+                "tr": "başka ünsüz",
+                "en": "another consonant"
+              },
+              "τη βεράντα"
+            ],
+            [
+              {
+                "tr": "eril: hep -ν",
+                "en": "masculine: always -ν"
+              },
+              "τον θόρυβο"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Heceleme",
+            "en": "Syllables"
+          },
+          "head": [
+            {
+              "tr": "sözcük",
+              "en": "word"
+            },
+            {
+              "tr": "heceler",
+              "en": "syllables"
+            }
+          ],
+          "rows": [
+            [
+              "πατρίδα",
+              "πα-τρί-δα"
+            ],
+            [
+              "κορνίζα",
+              "κορ-νί-ζα"
+            ],
+            [
+              "θάλασσα",
+              "θά-λασ-σα"
+            ],
+            [
+              "πέντε",
+              "πέ-ντε"
+            ]
+          ],
+          "note": {
+            "tr": "*Τρένο* sözcüğü *τρ* ile başlar, o yüzden *τρ* ayrılmaz. *Ρν* ile sözcük başlamaz, o yüzden ayrılır.",
+            "en": "*Τρένο* begins with *τρ*, so *τρ* stays together. No word begins with *ρν*, so it splits."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Benzer yazılan, farklı sözcükler",
+            "en": "Look-alike words"
+          },
+          "head": [
+            {
+              "tr": "sözcük",
+              "en": "word"
+            },
+            {
+              "tr": "heceler",
+              "en": "syllables"
+            },
+            {
+              "tr": "anlam",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "η δουλειά",
+              "δου-λειά",
+              {
+                "tr": "iş",
+                "en": "work, job"
+              }
+            ],
+            [
+              "η δουλεία",
+              "δου-λεί-α",
+              {
+                "tr": "kölelik",
+                "en": "slavery"
+              }
+            ],
+            [
+              "η άδεια",
+              "ά-δει-α",
+              {
+                "tr": "izin, ruhsat",
+                "en": "leave, permit"
+              }
+            ],
+            [
+              "άδεια",
+              "ά-δεια",
+              {
+                "tr": "boş",
+                "en": "empty"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Κλείσε την πόρτα και μην ξεχάσεις τη θέρμανση.",
+              "tr": "Kapıyı kapat, ısıtmayı da unutma.",
+              "en": "Shut the door and don't forget the heating."
+            },
+            {
+              "el": "Ψάχνω δουλειά, γιατί το ενοίκιο είναι ακριβό.",
+              "tr": "Kira pahalı olduğu için iş arıyorum.",
+              "en": "I'm looking for a job, because the rent is high."
+            },
+            {
+              "el": "Για να βάψουμε το κτίριο, χρειαζόμαστε άδεια.",
+              "tr": "Binayı boyamak için izin almamız gerekiyor.",
+              "en": "To paint the building we need a permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b2/ch03-ktirio",
+            "oknos-b2/ch03-megaro",
+            "oknos-b2/ch03-diorofos",
+            "oknos-b2/ch03-gkarsoniera",
+            "oknos-b2/ch03-tetragonikos",
+            "oknos-b2/ch03-dapedo",
+            "oknos-b2/ch03-parke",
+            "oknos-b2/ch03-marmaro",
+            "oknos-b2/ch03-tavani",
+            "oknos-b2/ch03-tzami",
+            "oknos-b2/ch03-monosi",
+            "oknos-b2/ch03-kentriki-thermansi",
+            "oknos-b2/ch03-ygrasia",
+            "oknos-b2/ch03-epiplomenos",
+            "oknos-b2/ch03-anakainismenos",
+            "oknos-b2/ch03-koinochristos",
+            "oknos-b2/ch03-mesitis",
+            "oknos-b2/ch03-diacheiristis",
+            "oknos-b2/ch03-grammateas",
+            "oknos-b2/ch03-geitonissa",
+            "oknos-b2/ch03-enochlisi",
+            "oknos-b2/ch03-grafeiaki",
+            "oknos-b2/ch03-korniza",
+            "oknos-b2/ch03-paploma"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Tanıdık sözcükler.** *Το τζάμι* «cam», *το ταβάνι* «tavan», *το λουκούμι* «lokum» sözcüklerinden gelir.\n\n**Aynı mantık.** «Bir kutu kibrit», «bir bardak su» derken ek kullanmazsın; Yunanca da öyle: *ένα κουτί σπίρτα, ένα ποτήρι νερό*. Küçültme de tanıdık: *-άκι*, Türkçedeki *-cik* gibi hem küçüklük hem sevgi anlatır.",
+          "en": "**Close to English.** Like *doggie* or *a little coffee*, a Greek diminutive often carries warmth rather than size: *ένα καφεδάκι* is a normal cup of coffee, offered kindly.\n\n**Service charges.** *Τα κοινόχρηστα* are what a block's residents pay each month for shared costs, often including heating. Always ask about them at a viewing."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Üç tipik hata.**\n1. Miktarda genitif kullanma: *ένα κουτί σπίρτα*, *ένα κουτί σπίρτων* değil.\n2. *-ιμο* isimlerinin genitifi uzar: *του βαψίματος*, *του βάψιμου* değil.\n3. Erilde -ν düşmez: *βλέπω τον διαχειριστή*, *το διαχειριστή* değil.",
+          "en": "**Three typical mistakes.**\n1. No genitive in a measure phrase: *ένα κουτί σπίρτα*, not *ένα κουτί σπίρτων*.\n2. The genitive of *-ιμο* nouns grows: *του βαψίματος*, not *του βάψιμου*.\n3. The masculine keeps its -ν: *βλέπω τον διαχειριστή*, not *το διαχειριστή*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda.** Dinleme bölümünde üç kişinin tartışmasını dinleyip tabloyu doldurursun. Kayıttan önce satır ve sütun başlıklarını oku: her boşlukta ne tür bilgi gerektiğini (fiyat, neden, sorun) önceden bil. Kimin konuştuğunu adlardan takip et ve bir ile üç sözcük arasında kısa notlar al.",
+          "en": "**In the exam.** In the listening paper you hear a discussion between three people and complete a table. Read the row and column headings before the recording, so you know what each gap needs (a price, a reason, a problem). Follow who is speaking by the names, and write short notes of one to three words.",
+          "exam_task": "b2keg.listening.compare"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch03-try-eas",
+            "oknos-b2/ch03-try-neuter",
+            "oknos-b2/ch03-try-diminutive",
+            "oknos-b2/ch03-try-number",
+            "oknos-b2/ch03-try-final-n"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -364,6 +364,13 @@ button:disabled { cursor: default; }
 .statement .el { font-family: var(--font-greek); font-size: var(--t-lg); margin: 0 0 8px; }
 .statement .translation { margin: -4px 0 8px; }
 .tf { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+/* odd_word: every word of a line is a button that reads as text until it is tapped */
+.odd-line .el { line-height: 2; }
+.odd-w { font: inherit; color: inherit; background: none; border: 1px solid transparent; border-radius: 6px; padding: 0 3px; margin: 0; cursor: pointer; }
+.odd-w:hover { border-color: var(--line); }
+.odd-w[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); text-decoration: line-through; }
+.odd-w.right { border-color: var(--good); background: var(--good-soft); text-decoration: line-through; }
+.odd-w.wrong { border-color: var(--bad); }
 .tf button {
   border: 1.5px solid var(--line); background: var(--surface);
   border-radius: var(--r-pill); padding: 6px 16px; font-size: var(--t-sm); letter-spacing: .03em; }
@@ -725,6 +732,10 @@ details.verb summary .el { font-size: var(--t-lg); }
 .said-el .el { font-size: var(--t-lg); line-height: 1.5; }
 .said .translation, .ch-examples .translation { margin: 2px 0 0; }
 .ch-table { margin: 8px 0 18px; }
+/* the Book screen's last card: the course that continues this one */
+.bk-next { margin-top: 24px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; display: grid; gap: 8px; justify-items: start; }
+.bk-next.ready { border-color: var(--accent); background: var(--accent-soft); }
+.bk-next h2 { margin: 0; }
 .ch-table figcaption { font-weight: 600; margin-bottom: 6px; }
 .ch-table table { border-collapse: collapse; width: 100%; background: var(--surface); border-radius: var(--r-sm); overflow: hidden; }
 .ch-table th, .ch-table td { padding: 8px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }

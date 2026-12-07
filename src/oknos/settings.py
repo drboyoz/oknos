@@ -17,8 +17,8 @@ from typing import Any
 from oknos import __version__, chat, coachfiles, curriculum, opencode, paths, tailnet, voice, voicechat
 from oknos.packs import Catalog
 
-LEVELS = ("A1", "A2", "B1")
-EXAMS = ("b1-keg", "a2ltr", "undecided")
+LEVELS = ("A1", "A2", "B1", "B2")
+EXAMS = ("b1-keg", "a2ltr", "b2-keg", "undecided")
 CHAT_MODELS = ("sonnet", "opus", "haiku")
 KEY_NAMES = voice.KEY_NAMES
 TEXT_MAX = 200

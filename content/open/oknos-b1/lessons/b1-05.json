@@ -1,0 +1,1049 @@
+{
+  "id": "oknos-b1.b1-05",
+  "curriculum": "oknos-b1",
+  "stage": "b1-05",
+  "level": "B1",
+  "title": {
+    "tr": "Patra'da daha ucuz bir ev: ev gezmek, tamir ve komşular",
+    "en": "A cheaper flat in Patras: viewings, repairs and neighbours"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde Eleni ile ev arıyorsun. Ev görmek için randevu almayı, kirayı ve giderleri sormayı, bozulan bir şeyi bildirip tamir ayarlamayı ve iki semti karşılaştırmayı öğreneceksin. Sonunda ev arkadaşı arayan bir ilan da yazacaksın.\n\nAnahtar nokta: Yunancada mastar (*görmek, ödemek*) yok. Onun yerine *να* ile çekimli bir fiil gelir. Tek seferlik bir iş için fiilin **ikinci kökünü** kullanırsın: *θέλω να **δω** το σπίτι*.",
+          "en": "In this chapter you go flat-hunting with Eleni. You will learn to arrange a viewing, ask about rent and bills, report something broken and arrange a repair, and compare two neighbourhoods. At the end you will also write a notice to find a flatmate.\n\nThe key point: Greek has no infinitive (*to see, to pay*). It uses *να* with a conjugated verb instead. For a single, complete action you need the verb's **second stem**: *θέλω να **δω** το σπίτι* «I want to see the house»."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi oturduğun evi düşün. En çok neyini seviyorsun, neyi değiştirmek istiyorsun? Yeni bir ev ararken ev sahibine ilk hangi soruyu sorarsın?",
+          "en": "Think about where you live now. What do you like most about it, and what would you change? When you look for a new place, what is the first thing you ask the landlord?"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Eleni taşınıyor",
+        "en": "Eleni is moving"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Eleni, Patra'da genç bir öğretmen. Merkezde, arkadaşı Danai ile aynı evde kalıyor. Kira yüksek olduğu için merkeze daha uzak bir yer arıyor. Bir ilan görüyor ve ev sahibi Manolis Bey'i arıyor.\n[[Θα ήθελα να κλείσουμε ένα ραντεβού]] «bir randevu ayarlamak istiyorum» demek; *θα ήθελα* 9. aşamada anlatılacak. [[ασανσέρ]] asansör, [[ενοικιαστής]] kiracı, [[καναπές]] kanepe, [[ντουλάπα]] dolap, [[κατάσταση]] durum, [[βιαστικά]] aceleyle.",
+          "en": "Eleni is a young teacher in Patras. She shares a flat in the centre with her friend Danai. The rent is high, so she is looking further out. She sees an advert and phones the landlord, Mr Manolis.\n[[Θα ήθελα να κλείσουμε ένα ραντεβού]] means «I'd like to arrange an appointment»; *θα ήθελα* is explained in stage 9. [[ασανσέρ]] is a lift, [[ενοικιαστής]] a tenant, [[καναπές]] a sofa, [[ντουλάπα]] a wardrobe, [[κατάσταση]] condition, [[βιαστικά]] hastily."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Önce telefonda, ertesi gün de Eglikada semtindeki dairede.",
+            "en": "First on the phone, then the next day at the flat in Eglykada."
+          },
+          "lines": [
+            {
+              "who": "Ελένη",
+              "el": "Καλησπέρα σας. Τηλεφωνώ για την αγγελία. Το διαμέρισμα στην Εγλυκάδα είναι ακόμα ελεύθερο;",
+              "tr": "İyi akşamlar. İlan için arıyorum. Eglikada'daki daire hâlâ boş mu?",
+              "en": "Good evening. I'm calling about the advert. Is the flat in Eglykada still free?"
+            },
+            {
+              "who": "Μανώλης",
+              "el": "Ναι, είναι ελεύθερο. Θέλετε να το δείτε;",
+              "tr": "Evet, boş. Görmek ister misiniz?",
+              "en": "Yes, it is. Would you like to see it?"
+            },
+            {
+              "who": "Ελένη",
+              "el": "Ναι, φυσικά. Θα ήθελα να κλείσουμε ένα ραντεβού. Μπορώ να έρθω αύριο μετά το σχολείο;",
+              "tr": "Evet, tabii. Bir randevu ayarlamak istiyorum. Yarın okuldan sonra gelebilir miyim?",
+              "en": "Yes, of course. I'd like to arrange a viewing. Can I come tomorrow after school?"
+            },
+            {
+              "who": "Μανώλης",
+              "el": "Βεβαίως, στις πέντε. Είναι στον δεύτερο όροφο, χωρίς ασανσέρ.",
+              "tr": "Tabii, saat beşte. İkinci katta, asansör yok.",
+              "en": "Of course, at five. It's on the second floor, with no lift."
+            },
+            {
+              "who": "Ελένη",
+              "el": "Τι ωραίο μπαλκόνι! Η πολυκατοικία είναι ήσυχη;",
+              "tr": "Ne güzel bir balkon! Apartman sessiz mi?",
+              "en": "What a lovely balcony! Is the building quiet?"
+            },
+            {
+              "who": "Μανώλης",
+              "el": "Πολύ ήσυχη. Εδώ δεν υπάρχει θόρυβος. Και η θέρμανση είναι καινούρια.",
+              "tr": "Çok sessiz. Burada gürültü yok. Kalorifer de yeni.",
+              "en": "Very quiet. There's no noise here. And the heating is new."
+            },
+            {
+              "who": "Ελένη",
+              "el": "Πόσο είναι το ενοίκιο;",
+              "tr": "Kira ne kadar?",
+              "en": "How much is the rent?"
+            },
+            {
+              "who": "Μανώλης",
+              "el": "Τριακόσια πενήντα ευρώ τον μήνα. Τα κοινόχρηστα είναι περίπου είκοσι πέντε.",
+              "tr": "Ayda üç yüz elli avro. Aidat da yirmi beş avro kadar.",
+              "en": "Three hundred and fifty euros a month. The building charges are about twenty-five."
+            },
+            {
+              "who": "Ελένη",
+              "el": "Και οι λογαριασμοί για το ρεύμα και το νερό;",
+              "tr": "Peki elektrik ve su faturaları?",
+              "en": "And the electricity and water bills?"
+            },
+            {
+              "who": "Μανώλης",
+              "el": "Αυτούς τους πληρώνει ο ενοικιαστής.",
+              "tr": "Onları kiracı öder.",
+              "en": "The tenant pays those."
+            },
+            {
+              "who": "Ελένη",
+              "el": "Τα έπιπλα είναι δικά σας;",
+              "tr": "Mobilyalar sizin mi?",
+              "en": "Is the furniture yours?"
+            },
+            {
+              "who": "Μανώλης",
+              "el": "Το κρεβάτι και η ντουλάπα είναι δικά μου. Ο καναπές όχι: είναι του παλιού ενοικιαστή και θα τον πάρει την Παρασκευή.",
+              "tr": "Yatak ve dolap benim. Kanepe değil: eski kiracının, cuma günü alacak.",
+              "en": "The bed and the wardrobe are mine. Not the sofa: it's the old tenant's, and he's taking it on Friday."
+            },
+            {
+              "who": "Ελένη",
+              "el": "Ωραία, γιατί έχω δικό μου καναπέ. Σε τι κατάσταση είναι ο θερμοσίφωνας;",
+              "tr": "İyi, çünkü benim kendi kanepem var. Termosifon ne durumda?",
+              "en": "Good, because I have a sofa of my own. What condition is the water heater in?"
+            },
+            {
+              "who": "Μανώλης",
+              "el": "Είναι λίγο παλιός, αλλά δουλεύει κανονικά. Ζητάω και ένα ενοίκιο εγγύηση.",
+              "tr": "Biraz eski ama normal çalışıyor. Ayrıca bir kira tutarında depozito istiyorum.",
+              "en": "It's a bit old, but it works fine. I also ask for one month's rent as a deposit."
+            },
+            {
+              "who": "Ελένη",
+              "el": "Μπορώ να σας απαντήσω την Πέμπτη; Θέλω να δω και ένα άλλο σπίτι, για να μην αποφασίσω βιαστικά.",
+              "tr": "Size perşembe günü cevap verebilir miyim? Aceleyle karar vermemek için bir ev daha görmek istiyorum.",
+              "en": "Can I give you an answer on Thursday? I want to see one other place, so that I don't decide in a hurry."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Akşam Eleni iki evi Danai'ye anlatıyor. [[αυλή]] avlu demek. [[η μόνη που ξέρει]] «bilen tek kişi» demek.",
+          "en": "In the evening Eleni tells Danai about the two places. [[αυλή]] is a yard. [[η μόνη που ξέρει]] means «the only one who knows»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Merkezdeki ortak evin mutfağı.",
+            "en": "The kitchen of the shared flat in the centre."
+          },
+          "lines": [
+            {
+              "who": "Δανάη",
+              "el": "Λοιπόν; Είδες και τα δύο σπίτια;",
+              "tr": "Ee? İki evi de gördün mü?",
+              "en": "So? Did you see both places?"
+            },
+            {
+              "who": "Ελένη",
+              "el": "Ναι. Το δεύτερο είναι μια παλιά μονοκατοικία με μικρή αυλή, κοντά στο λιμάνι. Είναι πιο όμορφη, αλλά το διαμέρισμα είναι πιο φτηνό και πιο ήσυχο. Θα πάρω το διαμέρισμα.",
+              "tr": "Evet. İkincisi limana yakın, küçük avlulu, eski bir müstakil ev. O daha güzel ama daire daha ucuz ve daha sessiz. Daireyi tutacağım.",
+              "en": "Yes. The second is an old detached house with a small yard, near the harbour. It's prettier, but the flat is cheaper and quieter. I'm taking the flat."
+            },
+            {
+              "who": "Δανάη",
+              "el": "Εδώ όμως στο κέντρο τα έχουμε όλα δίπλα μας. Από εκεί πόση ώρα χρειάζεσαι για να φτάσεις στο σχολείο;",
+              "tr": "Ama burada merkezde her şey yanı başımızda. Oradan okula ne kadar sürede varırsın?",
+              "en": "But here in the centre we have everything right next to us. How long do you need to get to school from there?"
+            },
+            {
+              "who": "Ελένη",
+              "el": "Μισή ώρα με το λεωφορείο. Τώρα φτάνω πιο γρήγορα, αλλά εδώ πληρώνω περισσότερα και κοιμάμαι χειρότερα.",
+              "tr": "Otobüsle yarım saat. Şimdi daha çabuk varıyorum ama burada daha çok para veriyorum ve daha kötü uyuyorum.",
+              "en": "Half an hour by bus. I get there faster now, but here I pay more and sleep worse."
+            },
+            {
+              "who": "Δανάη",
+              "el": "Και η γειτονιά;",
+              "tr": "Ya semt?",
+              "en": "And the neighbourhood?"
+            },
+            {
+              "who": "Ελένη",
+              "el": "Μου άρεσε πολύ. Οι άνθρωποι εκεί ζουν πιο ήσυχα και περπατάνε πιο αργά.",
+              "tr": "Çok beğendim. Orada insanlar daha sakin yaşıyor, daha yavaş yürüyor.",
+              "en": "I liked it a lot. People there live more quietly and walk more slowly."
+            },
+            {
+              "who": "Δανάη",
+              "el": "Και θα είσαι μόνη σου;",
+              "tr": "Orada tek başına mı olacaksın?",
+              "en": "And will you be on your own?"
+            },
+            {
+              "who": "Ελένη",
+              "el": "Ναι, μόνη μου, πρώτη φορά στη ζωή μου! Εσύ είσαι η μόνη που ξέρει. Στους δικούς μου δεν είπα ακόμα τίποτα.",
+              "tr": "Evet, tek başıma, hayatımda ilk kez! Bir tek sen biliyorsun. Bizimkilere daha bir şey söylemedim.",
+              "en": "Yes, on my own, for the first time in my life! You're the only one who knows. I haven't told my family anything yet."
+            },
+            {
+              "who": "Δανάη",
+              "el": "Και το δωμάτιό σου; Τον άλλο μήνα δεν μπορώ να πληρώσω μόνη μου όλο το ενοίκιο.",
+              "tr": "Peki senin odan? Gelecek ay kiranın hepsini tek başıma ödeyemem.",
+              "en": "And your room? Next month I can't pay the whole rent by myself."
+            },
+            {
+              "who": "Ελένη",
+              "el": "Δεν θέλω να φύγω χωρίς να βρω συγκάτοικο για σένα. Θα γράψω μια αγγελία.",
+              "tr": "Sana bir ev arkadaşı bulmadan gitmek istemiyorum. Bir ilan yazacağım.",
+              "en": "I don't want to leave without finding you a flatmate. I'll write an advert."
+            },
+            {
+              "who": "Δανάη",
+              "el": "Εντάξει. Εγώ θέλω μόνο έναν άνθρωπο που πλένει τα δικά του πιάτα!",
+              "tr": "Tamam. Benim tek istediğim kendi bulaşığını yıkayan biri!",
+              "en": "All right. All I want is someone who washes their own dishes!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Eleni ekimin birinde taşınıyor. Üç hafta sonra termosifon bozuluyor. [[σχολάω]] okuldan ya da işten çıkmak, [[συμφωνώ]] aynı fikirde olmak.",
+          "en": "Eleni moves in on the first of October. Three weeks later the water heater breaks down. [[σχολάω]] means to finish work or school, [[συμφωνώ]] to agree."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Sabah erken saatte, telefonda.",
+            "en": "Early in the morning, on the phone."
+          },
+          "lines": [
+            {
+              "who": "Ελένη",
+              "el": "Κύριε Μανώλη, συγγνώμη για την ώρα. Χάλασε ο θερμοσίφωνας και δεν έχω ζεστό νερό.",
+              "tr": "Manolis Bey, bu saatte aradığım için kusura bakmayın. Termosifon bozuldu, sıcak suyum yok.",
+              "en": "Mr Manolis, sorry about the hour. The water heater has broken and I have no hot water."
+            },
+            {
+              "who": "Μανώλης",
+              "el": "Μήπως δεν τον ανάψατε;",
+              "tr": "Yoksa açmadınız mı?",
+              "en": "Maybe you didn't switch it on?"
+            },
+            {
+              "who": "Ελένη",
+              "el": "Τον άναψα πριν από δύο ώρες. Το νερό είναι ακόμα κρύο.",
+              "tr": "İki saat önce açtım. Su hâlâ soğuk.",
+              "en": "I switched it on two hours ago. The water is still cold."
+            },
+            {
+              "who": "Μανώλης",
+              "el": "Τότε μάλλον εσείς τον χαλάσατε.",
+              "tr": "O zaman herhalde siz bozdunuz.",
+              "en": "Then you've probably broken it."
+            },
+            {
+              "who": "Ελένη",
+              "el": "Δεν συμφωνώ. Μένω εδώ μόνο τρεις εβδομάδες και ο θερμοσίφωνας είναι πολύ παλιός. Και είναι δικός σας, όχι δικός μου. Ποιος θα πληρώσει την επισκευή;",
+              "tr": "Katılmıyorum. Sadece üç haftadır buradayım ve termosifon çok eski. Hem de o sizin, benim değil. Tamirin parasını kim ödeyecek?",
+              "en": "I don't agree. I've only been living here for three weeks, and the heater is very old. And it's yours, not mine. Who is going to pay for the repair?"
+            },
+            {
+              "who": "Μανώλης",
+              "el": "Καλά… Θέλω πρώτα να δω τι έχει. Ο ξάδερφός μου είναι υδραυλικός.",
+              "tr": "Peki… Önce nesi olduğuna bir bakmak istiyorum. Kuzenim tesisatçı.",
+              "en": "Well… First I want to see what's wrong with it. My cousin is a plumber."
+            },
+            {
+              "who": "Ελένη",
+              "el": "Ωραία, αλλά χρειάζεται να έρθει σήμερα. Σχολάω στις δύο. Μπορεί να περάσει στις τρεις;",
+              "tr": "Güzel, ama bugün gelmesi gerekiyor. Okuldan ikide çıkıyorum. Üçte uğrayabilir mi?",
+              "en": "Good, but he needs to come today. I finish at two. Can he come by at three?"
+            },
+            {
+              "who": "Μανώλης",
+              "el": "Ναι, θα του τηλεφωνήσω τώρα. Και την επισκευή θα την πληρώσω εγώ.",
+              "tr": "Evet, onu şimdi arayacağım. Tamirin parasını da ben ödeyeceğim.",
+              "en": "Yes, I'll phone him now. And I'll pay for the repair."
+            },
+            {
+              "who": "Ελένη",
+              "el": "Σας ευχαριστώ πολύ.",
+              "tr": "Çok teşekkür ederim.",
+              "en": "Thank you very much."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Eleni'nin, Danai'yle oturduğu evdeki odası için astığı ilan aşağıda. İlanlarda çok geçen iki kalıbı bütün olarak öğren: [[Ζητείται]] «aranıyor», [[Νοικιάζεται]] «kiralık». [[φωτεινός]] aydınlık, [[άτομο]] kişi.",
+          "en": "Here is the notice Eleni puts up for her room in the flat she shares with Danai. Learn two advert formulas whole: [[Ζητείται]] «wanted», [[Νοικιάζεται]] «to let». [[φωτεινός]] means bright, [[άτομο]] a person."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ζητείται συγκάτοικος!",
+              "tr": "Ev arkadaşı aranıyor!",
+              "en": "Flatmate wanted!"
+            },
+            {
+              "el": "Νοικιάζεται δωμάτιο στο κέντρο της Πάτρας, δίπλα στην πλατεία Γεωργίου.",
+              "tr": "Patra merkezde, Georgiou Meydanı'nın yanında kiralık oda.",
+              "en": "Room to let in the centre of Patras, next to Georgiou Square."
+            },
+            {
+              "el": "Το δωμάτιο είναι φωτεινό, επιπλωμένο και έχει δικό του μπαλκόνι.",
+              "tr": "Oda aydınlık, eşyalı ve kendine ait balkonu var.",
+              "en": "The room is bright, furnished and has its own balcony."
+            },
+            {
+              "el": "Ενοίκιο διακόσια είκοσι ευρώ τον μήνα, μαζί με τα κοινόχρηστα.",
+              "tr": "Kira ayda iki yüz yirmi avro, aidat dahil.",
+              "en": "Rent two hundred and twenty euros a month, building charges included."
+            },
+            {
+              "el": "Για να δείτε το δωμάτιο, μπορείτε να τηλεφωνήσετε στη Δανάη μετά τις έξι.",
+              "tr": "Odayı görmek için saat altıdan sonra Danai'yi arayabilirsiniz.",
+              "en": "To see the room, you can phone Danai after six."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Diyaloglara göre:",
+          "en": "According to the dialogues:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch05-q-why-wait",
+            "oknos-b1/ch05-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Kimin? μου, σου ve δικός μου",
+        "en": "Whose? μου, σου and δικός μου"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Türkçede iyelik bir ektir: *ev-im*. Yunancada kısa, vurgusuz bir kelime isimden **sonra** gelir ve artikel kalır: *το σπίτι μου, ο γείτονάς σου*. Bu kelime **sahibe** göre seçilir: *μου, σου, του, της, μας, σας, τους*. Vurgusu sondan üçüncü hecede olan isimler ikinci bir vurgu alır: *το διαμέρισμα → το διαμέρισμά μου*.\nSahibi vurgulamak istediğinde ya da isim olmadan «benimki» dediğinde **δικός** + *μου* kullanırsın: *έχω δικό μου καναπέ, είναι δικός σας*. *Δικός* **sahip olunan şeye** uyar, *μου / σας* ise sahibe.",
+          "en": "English puts «my» before the noun and drops «the». Greek puts a short, unstressed word **after** the noun and keeps the article: *το σπίτι μου, ο γείτονάς σου*. That word is chosen by the **owner**: *μου, σου, του, της, μας, σας, τους*. A noun stressed on the third syllable from the end takes a second accent: *το διαμέρισμα → το διαμέρισμά μου*.\nTo stress the owner, or to say «mine» with no noun, use **δικός** + *μου*: *έχω δικό μου καναπέ, είναι δικός σας*. *Δικός* agrees with **the thing owned**, while *μου / σας* shows the owner."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "eril",
+              "en": "masculine"
+            },
+            {
+              "tr": "dişil",
+              "en": "feminine"
+            },
+            {
+              "tr": "nötr",
+              "en": "neuter"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "tekil, yalın",
+                "en": "singular, subject"
+              },
+              "δικός μου",
+              "δική μου",
+              "δικό μου"
+            ],
+            [
+              {
+                "tr": "tekil, -i hâli",
+                "en": "singular, object"
+              },
+              "δικό μου",
+              "δική μου",
+              "δικό μου"
+            ],
+            [
+              {
+                "tr": "çoğul, yalın",
+                "en": "plural, subject"
+              },
+              "δικοί μου",
+              "δικές μου",
+              "δικά μου"
+            ],
+            [
+              {
+                "tr": "çoğul, -i hâli",
+                "en": "plural, object"
+              },
+              "δικούς μου",
+              "δικές μου",
+              "δικά μου"
+            ]
+          ],
+          "note": {
+            "tr": "Konuşmada *δική μου* yerine *δικιά μου* de duyarsın. Sahip değişince yalnızca ikinci kelime değişir: *δικό σου, δικό της, δικό μας*.",
+            "en": "In speech you also hear *δικιά μου* for *δική μου*. When the owner changes, only the second word changes: *δικό σου, δικό της, δικό μας*."
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "Yunanca",
+              "en": "Greek"
+            },
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "το σπίτι μου",
+              {
+                "tr": "evim",
+                "en": "my house"
+              }
+            ],
+            [
+              "το δικό μου σπίτι",
+              {
+                "tr": "benim evim (seninki değil)",
+                "en": "my house (not yours)"
+              }
+            ],
+            [
+              "δικό μου σπίτι",
+              {
+                "tr": "kendime ait bir ev",
+                "en": "a house of my own"
+              }
+            ],
+            [
+              "είναι δικό μου",
+              {
+                "tr": "o benim",
+                "en": "it is mine"
+              }
+            ],
+            [
+              "οι δικοί μου",
+              {
+                "tr": "ailem, bizimkiler",
+                "en": "my family, my folks"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Το διαμέρισμά μου είναι μικρό, αλλά το μπαλκόνι του είναι μεγάλο.",
+              "tr": "Dairem küçük ama balkonu büyük.",
+              "en": "My flat is small, but its balcony is big.",
+              "note": {
+                "tr": "*διαμέρισμά μου*: ikinci vurgu.",
+                "en": "*διαμέρισμά μου*: the second accent."
+              }
+            },
+            {
+              "el": "— Αυτός ο καναπές είναι δικός σας; — Δικός μου; Όχι, της κόρης μου.",
+              "tr": "— Bu kanepe sizin mi? — Benim mi? Hayır, kızımın.",
+              "en": "— Is this sofa yours? — Mine? No, it's my daughter's.",
+              "note": {
+                "tr": "*καναπές* eril olduğu için *δικός*.",
+                "en": "*Δικός* because *καναπές* is masculine."
+              }
+            },
+            {
+              "el": "Η κουζίνα μας είναι παλιά. Η δική σας είναι καινούρια.",
+              "tr": "Bizim mutfak eski. Sizinki yeni.",
+              "en": "Our kitchen is old. Yours is new."
+            },
+            {
+              "el": "Το Σάββατο θα έρθουν οι δικοί μου για να δουν το σπίτι.",
+              "tr": "Cumartesi bizimkiler evi görmeye gelecek.",
+              "en": "On Saturday my family are coming to see the house."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "μόνος: tek başına ve tek olan",
+        "en": "μόνος: alone and the only one"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "*Μόνος* + *μου, σου, του…* «tek başıma, yalnız» demek: *θα είμαι μόνη μου*. «Kimsenin yardımı olmadan, kendim» anlamı da vardır: *το έφτιαξα μόνη μου*. *Μόνος* kişinin cinsiyetine ve sayısına uyar, ikinci kelime de aynı kişiyi gösterir.\nArtikelle birlikte «tek» olur: *η μόνη που ξέρει* «bilen tek kişi (kadın)». Buradaki *που* şimdilik kalıp; kuralı 13. aşamada.\nHiç değişmeyen *μόνο* ise «sadece» demek: *μόνο τρεις εβδομάδες*.",
+          "en": "*Μόνος* + *μου, σου, του…* means «alone, on my own»: *θα είμαι μόνη μου*. It also means «by myself, without help»: *το έφτιαξα μόνη μου*. *Μόνος* agrees with the person's gender and number, and the second word points to the same person.\nWith the article it means «the only»: *η μόνη που ξέρει* «the only one (woman) who knows». Take this *που* as a set phrase for now; the rule comes in stage 13.\nThe unchanging *μόνο* means «only»: *μόνο τρεις εβδομάδες*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "erkek",
+              "en": "male"
+            },
+            {
+              "tr": "kadın",
+              "en": "female"
+            }
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "μόνος μου",
+              "μόνη μου"
+            ],
+            [
+              "εσύ",
+              "μόνος σου",
+              "μόνη σου"
+            ],
+            [
+              "αυτός / αυτή",
+              "μόνος του",
+              "μόνη της"
+            ],
+            [
+              "εμείς",
+              "μόνοι μας",
+              "μόνες μας"
+            ],
+            [
+              "εσείς",
+              "μόνοι σας",
+              "μόνες σας"
+            ],
+            [
+              "αυτοί / αυτές",
+              "μόνοι τους",
+              "μόνες τους"
+            ]
+          ],
+          "note": {
+            "tr": "Nötr isimlerle: *το παιδί μόνο του, τα παιδιά μόνα τους*. Tek bir kişiye resmî hitapta *μόνος* tekil kalır: *Μένετε μόνη σας;*",
+            "en": "With neuter nouns: *το παιδί μόνο του, τα παιδιά μόνα τους*. In polite address to one person *μόνος* stays singular: *Μένετε μόνη σας;*"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Κυρία Φωτεινή, μένετε μόνη σας;",
+              "tr": "Fotini Hanım, yalnız mı oturuyorsunuz?",
+              "en": "Mrs Fotini, do you live alone?"
+            },
+            {
+              "el": "Ο κύριος Μανώλης δεν έφτιαξε τον θερμοσίφωνα μόνος του.",
+              "tr": "Manolis Bey termosifonu kendisi tamir etmedi.",
+              "en": "Mr Manolis didn't fix the water heater himself."
+            },
+            {
+              "el": "Τα παιδιά της γειτόνισσας πηγαίνουν μόνα τους στο σχολείο.",
+              "tr": "Komşu kadının çocukları okula kendi başlarına gidiyor.",
+              "en": "The neighbour's children walk to school by themselves.",
+              "note": {
+                "tr": "*τα παιδιά* nötr: *μόνα τους*.",
+                "en": "*τα παιδιά* is neuter: *μόνα τους*."
+              }
+            },
+            {
+              "el": "Είμαι η μόνη δασκάλα στην πολυκατοικία.",
+              "tr": "Apartmandaki tek öğretmen benim.",
+              "en": "I'm the only teacher in the building."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "İkinci kök: να γράψω, να δω",
+        "en": "The second stem: να γράψω, να δω"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Çoğu Yunanca fiilin iki kökü vardır. Şimdiki zaman kökü (*γράφ-*) süren ya da tekrarlanan işler içindir. İkinci kök (*γράψ-*) bir kez olup biten işler içindir. Bu kökten *να γράψω*, *θα γράψω* ve geçmiş zaman *έγραψα* kurulur.\nBaştaki *έ-* yalnızca geçmiş zamanda görülür: *έγραψα* ama *να γράψω*. Sık kullanılan bazı fiillerin kökü tamamen değişir; bunları tek tek ezberle.",
+          "en": "Most Greek verbs have two stems. The present stem (*γράφ-*) is for ongoing or repeated actions. The second stem (*γράψ-*) is for something done once and finished. It gives *να γράψω*, *θα γράψω* and the past *έγραψα*.\nThe added *έ-* appears only in the past: *έγραψα* but *να γράψω*. Some very common verbs change their stem completely; learn them one by one."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Düzenli kalıplar",
+            "en": "Regular patterns"
+          },
+          "head": [
+            {
+              "tr": "şimdiki",
+              "en": "present"
+            },
+            "να …",
+            {
+              "tr": "geçmiş",
+              "en": "past"
+            }
+          ],
+          "rows": [
+            [
+              "πληρώνω",
+              "να πληρώσω",
+              "πλήρωσα"
+            ],
+            [
+              "νοικιάζω",
+              "να νοικιάσω",
+              "νοίκιασα"
+            ],
+            [
+              "ανοίγω",
+              "να ανοίξω",
+              "άνοιξα"
+            ],
+            [
+              "φτιάχνω",
+              "να φτιάξω",
+              "έφτιαξα"
+            ],
+            [
+              "γράφω",
+              "να γράψω",
+              "έγραψα"
+            ],
+            [
+              "δουλεύω",
+              "να δουλέψω",
+              "δούλεψα"
+            ],
+            [
+              "μιλάω",
+              "να μιλήσω",
+              "μίλησα"
+            ],
+            [
+              "φοράω",
+              "να φορέσω",
+              "φόρεσα"
+            ]
+          ],
+          "note": {
+            "tr": "-νω ve çoğu -ζω fiili **σ**; -γω ve -χνω **ξ**; -φω ve -εύω **ψ** alır. -άω fiillerinin çoğu **-ήσω** olur, ama *φορέσω* gibi istisnalar var. Bazı -ζω fiilleri de ξ alır: *αλλάζω → να αλλάξω*.",
+            "en": "-νω and most -ζω verbs take **σ**; -γω and -χνω take **ξ**; -φω and -εύω take **ψ**. Most -άω verbs give **-ήσω**, with exceptions such as *φορέσω*. A few -ζω verbs take ξ: *αλλάζω → να αλλάξω*."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Düzensiz fiiller",
+            "en": "Irregular verbs"
+          },
+          "head": [
+            {
+              "tr": "şimdiki",
+              "en": "present"
+            },
+            "να …",
+            {
+              "tr": "geçmiş",
+              "en": "past"
+            }
+          ],
+          "rows": [
+            [
+              "βλέπω",
+              "να δω",
+              "είδα"
+            ],
+            [
+              "λέω",
+              "να πω",
+              "είπα"
+            ],
+            [
+              "βρίσκω",
+              "να βρω",
+              "βρήκα"
+            ],
+            [
+              "μπαίνω",
+              "να μπω",
+              "μπήκα"
+            ],
+            [
+              "παίρνω",
+              "να πάρω",
+              "πήρα"
+            ],
+            [
+              "έρχομαι",
+              "να έρθω",
+              "ήρθα"
+            ],
+            [
+              "φεύγω",
+              "να φύγω",
+              "έφυγα"
+            ],
+            [
+              "μένω",
+              "να μείνω",
+              "έμεινα"
+            ]
+          ],
+          "note": {
+            "tr": "*Να δω, να δεις, να δει, να δούμε, να δείτε, να δουν*. *Να πω, να βρω, να μπω* da aynı ekleri alır.",
+            "en": "*Να δω, να δεις, να δει, να δούμε, να δείτε, να δουν*. *Να πω, να βρω, να μπω* take the same endings."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Θέλω να πληρώσω το ενοίκιο σήμερα. Τα κοινόχρηστα τα πλήρωσα χθες.",
+              "tr": "Kirayı bugün ödemek istiyorum. Aidatı dün ödedim.",
+              "en": "I want to pay the rent today. I paid the building charges yesterday."
+            },
+            {
+              "el": "Μπορώ να δω ξανά το μπάνιο; Το είδα μόνο για ένα λεπτό.",
+              "tr": "Banyoyu tekrar görebilir miyim? Sadece bir dakika gördüm.",
+              "en": "May I see the bathroom again? I only saw it for a minute."
+            },
+            {
+              "el": "Δεν μπορώ να βρω τα κλειδιά για να μπω στο σπίτι.",
+              "tr": "Eve girmek için anahtarları bulamıyorum.",
+              "en": "I can't find the keys to get into the house."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "να ve για να: istemek, yapabilmek, amaç",
+        "en": "να and για να: wanting, being able, purpose"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "*Θέλω, μπορώ, χρειάζεται* ve *χωρίς* ifadelerinden sonra *να* + fiil gelir. İki fiil de çekilir. Yapan kişi farklıysa ikinci fiil ona uyar: *θέλω να **έρθετε*** «gelmenizi istiyorum». Olumsuzu *να μη(ν)* ile kurulur, *δεν* ile değil. Kısa zamir *να* ile fiilin arasına girer: *να το δω*.\nAmaç söylemek için **για να** kullanılır: *για να δούμε το σπίτι* «evi görmek için». Burada tek seferlik işleri çalışıyoruz; tekrarlanan işlerde *να* sonrasını 10. aşamada göreceksin.",
+          "en": "*Θέλω, μπορώ, χρειάζεται* and *χωρίς* are followed by *να* + verb. Both verbs are conjugated. With a different doer, the second verb follows that person: *θέλω να **έρθετε*** «I want you to come». The negative is *να μη(ν)*, never *δεν*. A short pronoun goes between *να* and the verb: *να το δω*.\nTo give a purpose use **για να**: *για να δούμε το σπίτι* «in order to see the house». Here we work on single actions; *να* with repeated actions comes in stage 10."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "kalıp",
+              "en": "pattern"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            },
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "θέλω να",
+              "θέλω να το δω",
+              {
+                "tr": "onu görmek istiyorum",
+                "en": "I want to see it"
+              }
+            ],
+            [
+              "μπορώ να",
+              "μπορείτε να έρθετε;",
+              {
+                "tr": "gelebilir misiniz?",
+                "en": "can you come?"
+              }
+            ],
+            [
+              "χρειάζεται να",
+              "χρειάζεται να φύγω",
+              {
+                "tr": "gitmem gerekiyor",
+                "en": "I need to leave"
+              }
+            ],
+            [
+              "χωρίς να",
+              "χωρίς να ρωτήσω",
+              {
+                "tr": "sormadan",
+                "en": "without asking"
+              }
+            ],
+            [
+              "για να",
+              "για να βρω σπίτι",
+              {
+                "tr": "ev bulmak için",
+                "en": "to find a house"
+              }
+            ],
+            [
+              "για να μην",
+              "για να μην αργήσω",
+              {
+                "tr": "gecikmemek için",
+                "en": "so as not to be late"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "İsimden önce yalnızca *για* (*για το σπίτι*), fiilden önce *για να* (*για να δω το σπίτι*). Gitme gelme fiillerinden sonra tek *να* yeter: *πάω να πάρω ψωμί*.",
+            "en": "Before a noun use *για* alone (*για το σπίτι*), before a verb *για να* (*για να δω το σπίτι*). After verbs of going and coming, *να* alone is enough: *πάω να πάρω ψωμί*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Τηλεφωνώ για να κλείσουμε ένα ραντεβού.",
+              "tr": "Randevu ayarlamak için arıyorum.",
+              "en": "I'm calling to arrange an appointment."
+            },
+            {
+              "el": "Θέλω να έρθει ο υδραυλικός σήμερα.",
+              "tr": "Tesisatçının bugün gelmesini istiyorum.",
+              "en": "I want the plumber to come today.",
+              "note": {
+                "tr": "İsteyen *ben*, gelen *tesisatçı*.",
+                "en": "*I* want, *the plumber* comes."
+              }
+            },
+            {
+              "el": "Δεν θέλω να νοικιάσω σπίτι χωρίς να το δω.",
+              "tr": "Görmeden ev kiralamak istemiyorum.",
+              "en": "I don't want to rent a place without seeing it."
+            },
+            {
+              "el": "Μιλάμε σιγά, για να μην ξυπνήσουμε τους γείτονες.",
+              "tr": "Komşuları uyandırmamak için alçak sesle konuşuyoruz.",
+              "en": "We're talking quietly so as not to wake the neighbours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Daha rahat, daha iyi: zarfları karşılaştırmak",
+        "en": "More comfortably, better: comparing adverbs"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Zarf, bir işin **nasıl** yapıldığını söyler ve değişmez: *ήσυχα, άνετα, καλά*. Karşılaştırmak için başına *πιο* koy: *πιο άνετα*. Birçok zarfın tek kelimelik biçimi de var: *φτηνότερα, καλύτερα*. İkisini birden kullanma.\n«-den» için isim ya da zamirden önce *από* (*από μένα*), yer, zaman ya da cümleden önce *απ' ό,τι* gelir: *απ' ό,τι στο κέντρο*.\nSıfatla karıştırma: *το σπίτι είναι πιο ήσυχο* (ev nasıl?), *κοιμάμαι πιο ήσυχα* (nasıl uyuyorum?).",
+          "en": "An adverb says **how** something is done and never changes: *ήσυχα, άνετα, καλά*. To compare, put *πιο* before it: *πιο άνετα*. Many adverbs also have a one-word form: *φτηνότερα, καλύτερα*. Never use both at once.\nFor «than», use *από* before a noun or pronoun (*από μένα*) and *απ' ό,τι* before a place, a time or a clause: *απ' ό,τι στο κέντρο*.\nDon't confuse it with the adjective: *το σπίτι είναι πιο ήσυχο* (what is the house like?), *κοιμάμαι πιο ήσυχα* (how do I sleep?)."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "zarf",
+              "en": "adverb"
+            },
+            "πιο …",
+            {
+              "tr": "tek kelime",
+              "en": "one word"
+            }
+          ],
+          "rows": [
+            [
+              "ακριβά",
+              "πιο ακριβά",
+              "ακριβότερα"
+            ],
+            [
+              "γρήγορα",
+              "πιο γρήγορα",
+              "γρηγορότερα"
+            ],
+            [
+              "νωρίς",
+              "πιο νωρίς",
+              "νωρίτερα"
+            ],
+            [
+              "αργά",
+              "πιο αργά",
+              "αργότερα"
+            ],
+            [
+              "καλά",
+              "πιο καλά",
+              "καλύτερα"
+            ],
+            [
+              "άσχημα",
+              "πιο άσχημα",
+              "χειρότερα"
+            ],
+            [
+              "πολύ",
+              "πιο πολύ",
+              "περισσότερο"
+            ],
+            [
+              "λίγο",
+              "πιο λίγο",
+              "λιγότερο"
+            ]
+          ],
+          "note": {
+            "tr": "«Çok» için *πολύ* ya da *πάρα πολύ*: *πολύ ήσυχα*. «En» için *απ' όλους*: *φτάνει πιο νωρίς απ' όλους* «herkesten erken gelir».",
+            "en": "For «very» use *πολύ* or *πάρα πολύ*: *πολύ ήσυχα*. For «the most» add *απ' όλους*: *φτάνει πιο νωρίς απ' όλους* «arrives earliest of all»."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Στην Εγλυκάδα κοιμάμαι καλύτερα απ' ό,τι στο κέντρο.",
+              "tr": "Eglikada'da merkezde uyuduğumdan daha iyi uyuyorum.",
+              "en": "In Eglykada I sleep better than in the centre."
+            },
+            {
+              "el": "Τώρα ξυπνάω νωρίτερα απ' ό,τι πριν.",
+              "tr": "Artık eskisinden daha erken kalkıyorum.",
+              "en": "I wake up earlier now than before."
+            },
+            {
+              "el": "Η Δανάη μαγειρεύει καλύτερα από μένα.",
+              "tr": "Danai benden daha iyi yemek yapıyor.",
+              "en": "Danai cooks better than I do."
+            },
+            {
+              "el": "Στο καινούριο σπίτι ζω πιο άνετα, αλλά βγαίνω λιγότερο.",
+              "tr": "Yeni evde daha rahat yaşıyorum ama daha az dışarı çıkıyorum.",
+              "en": "In the new place I live more comfortably, but I go out less."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b1/ch05-diamerisma",
+            "oknos-b1/ch05-polykatoikia",
+            "oknos-b1/ch05-monokatoikia",
+            "oknos-b1/ch05-enoikio",
+            "oknos-b1/ch05-noikiazo",
+            "oknos-b1/ch05-idioktitis",
+            "oknos-b1/ch05-koinochrista",
+            "oknos-b1/ch05-logariasmos",
+            "oknos-b1/ch05-engyisi",
+            "oknos-b1/ch05-epipla",
+            "oknos-b1/ch05-epiplomenos",
+            "oknos-b1/ch05-thermansi",
+            "oknos-b1/ch05-thermosifonas",
+            "oknos-b1/ch05-chalao",
+            "oknos-b1/ch05-episkevi",
+            "oknos-b1/ch05-ydravlikos",
+            "oknos-b1/ch05-metakomizo",
+            "oknos-b1/ch05-metakomisi",
+            "oknos-b1/ch02-geitonas",
+            "oknos-b1/ch05-geitonia",
+            "oknos-b1/ch05-thoryvos",
+            "oknos-b1/ch05-sygkatoikos",
+            "oknos-b1/ch05-angelia"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Türkçe köprü.** *δικός μου* çoğu zaman «benim, benimki, kendi …-m» demek. *μόνος μου* «kendi başıma, yalnız». *η μόνη που…* «…-en tek kişi». *για να* ise «-mek için»: *για να δω* «görmek için». Dikkat: Türkçede «görmek» hiç çekilmez; Yunancada *να* sonrasındaki fiil her zaman kişiye göre değişir: *για να δω, για να δεις, για να δούμε*.",
+          "en": "**A bridge from English.** *δικός μου* is «mine» or «my own»; *μόνος μου* is «by myself»; *η μόνη που…* is «the only one who»; *για να* is «in order to». The difference: English keeps «to see» unchanged, but the Greek verb after *να* always shows the person: *για να δω, για να δεις, για να δούμε*."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Sık hatalar.** «να είδα» yanlış; *να δω* de (geçmişte bile: *ήθελα να δω*). «θέλω πάω» yanlış; *θέλω να πάω*. «πιο καλύτερα» yanlış; *καλύτερα* ya da *πιο καλά*. «μου σπίτι» yanlış; *το σπίτι μου*. Bir kadının eşyası için *δικό του* değil, *δικό της*.",
+          "en": "**Typical mistakes.** Not «να είδα» but *να δω* (even in the past: *ήθελα να δω*). Not «θέλω πάω» but *θέλω να πάω*. Not «πιο καλύτερα» but *καλύτερα* or *πιο καλά*. Not «μου σπίτι» but *το σπίτι μου*. For something a woman owns, say *δικό της*, not *δικό του*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda: arkadaşça mektup, duyuru ya da ilan (yaklaşık 150 kelime).** Önce sorudaki maddeleri işaretle ve her birine en az iki cümle yaz. İlanda şunlar olsun: ne, nerede, ne kadar, kimi arıyorsun, nasıl ulaşılır. Mektupta selamla başla (*Γεια σου, …*), soru ya da davet ekle, vedayla bitir (*Φιλιά*). *για να* ve *πιο … από* ile cümlelerini zenginleştir.",
+          "en": "**In the exam: a friendly letter, notice or advert (about 150 words).** First mark the points in the task and write at least two sentences on each. An advert needs: what, where, how much, whom you want, how to get in touch. A letter opens with a greeting (*Γεια σου, …*), includes a question or an invitation, and ends with a sign-off (*Φιλιά*). Enrich your sentences with *για να* and *πιο … από*.",
+          "exam_task": "b1keg.writing.friendly"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch05-try-dikos",
+            "oknos-b1/ch05-try-monos",
+            "oknos-b1/ch05-try-stems",
+            "oknos-b1/ch05-try-gia-na",
+            "oknos-b1/ch05-try-adverb"
+          ]
+        }
+      ]
+    }
+  ]
+}

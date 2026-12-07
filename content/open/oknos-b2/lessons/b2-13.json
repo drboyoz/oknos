@@ -1,0 +1,903 @@
+{
+  "id": "oknos-b2.b2-13",
+  "curriculum": "oknos-b2",
+  "stage": "b2-13",
+  "level": "B2",
+  "title": {
+    "tr": "Yeni bir iş kurmak: emir kipi, zaman bağlaçları ve dolaylı anlatım",
+    "en": "Starting something new: the imperative, time conjunctions and reported speech"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde net talimat verecek, birini bir şeye teşvik edecek ya da vazgeçireceksin. Bir işin nasıl kurulduğunu olayları sıraya koyarak anlatacak, başkalarının söylediklerini, sorduklarını ve öğütlerini aktaracaksın.\n\nAnahtar nokta: Yunancada aktarılan cümle her zaman bir bağlayıcıyla başlar: bilgi için **ότι / πως**, öğüt ve rica için **να**, evet-hayır sorusu için **αν**.",
+          "en": "In this chapter you will give clear instructions and urge or dissuade someone. You will tell how a business started, putting events in order, and report what others said, asked and advised.\n\nThe key point: a reported clause in Greek always starts with a linking word: **ότι / πως** for information, **να** for advice and requests, **αν** for a yes/no question."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Okumadan önce yüksek sesle cevap ver:\n*Θα άνοιγες ποτέ δική σου επιχείρηση;*\n*Τι θα πουλούσες;*\n*Ποια συμβουλή σού έχουν δώσει για τη δουλειά;*",
+          "en": "Before you read, answer aloud:\n*Θα άνοιγες ποτέ δική σου επιχείρηση;*\n*Τι θα πουλούσες;*\n*Ποια συμβουλή σού έχουν δώσει για τη δουλειά;*"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Kariyer fuarında bir stant",
+        "en": "A stand at the careers fair"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Lefkoşa'da bir kariyer ve eğitim fuarı ([[έκθεση]]). Son sınıf öğrencisi Andreas bir standın önünde duruyor. [[σαπούνι]] sabun, [[ελαιόλαδο]] zeytinyağı, [[εργαστήριο]] atölye, [[παραγωγή]] üretim (burada: bir seferde üretilen parti), [[στεγνώνω]] kurumak, [[ξεχωρίζω]] öne çıkmak, [[χημεία]] kimya, [[ανάρτηση]] (sosyal medyada) paylaşım, [[συνοδευτική επιστολή]] ön yazı demek.",
+          "en": "A careers and education fair ([[έκθεση]]) in Nicosia. Andreas, a final-year student, stops at a stand. [[σαπούνι]] is soap, [[ελαιόλαδο]] olive oil, [[εργαστήριο]] a workshop, [[παραγωγή]] production (here: a batch), [[στεγνώνω]] to dry, [[ξεχωρίζω]] to stand out, [[χημεία]] chemistry, [[ανάρτηση]] a (social media) post, [[συνοδευτική επιστολή]] a cover letter."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Marina ile Stelios, Kıbrıs zeytinyağından doğal sabun üretiyor.",
+            "en": "Marina and Stelios make natural soap from Cypriot olive oil."
+          },
+          "lines": [
+            {
+              "who": "Μαρίνα",
+              "el": "Καλημέρα! Έλα πιο κοντά. Πάρε ένα δείγμα και μύρισέ το.",
+              "tr": "Günaydın! Yaklaş. Bir numune al ve kokla.",
+              "en": "Good morning! Come closer. Take a sample and smell it."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Ευχαριστώ, μυρίζει υπέροχα! Εσείς το φτιάχνετε;",
+              "tr": "Teşekkürler, harika kokuyor! Bunu siz mi yapıyorsunuz?",
+              "en": "Thank you, it smells wonderful! Do you make it yourselves?"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Ναι, από κυπριακό ελαιόλαδο. Κάθισε ένα λεπτό και θα σου πούμε πώς ξεκινήσαμε.",
+              "tr": "Evet, Kıbrıs zeytinyağından. Bir dakika otur, sana nasıl başladığımızı anlatalım.",
+              "en": "Yes, from Cypriot olive oil. Sit down for a minute and we'll tell you how we started."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Με χαρά. Πότε ιδρύσατε την επιχείρηση;",
+              "tr": "Memnuniyetle. İşletmeyi ne zaman kurdunuz?",
+              "en": "With pleasure. When did you found the business?"
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Πριν από δύο χρόνια. Αφού τελειώσαμε τις σπουδές μας, ψάχναμε δουλειά για μήνες. Μια μέρα, καθώς βοηθούσα τη γιαγιά μου να φτιάξει σαπούνι, σκέφτηκα: γιατί να μην το πουλήσουμε;",
+              "tr": "İki yıl önce. Okulu bitirdikten sonra aylarca iş aradık. Bir gün büyükannemin sabun yapmasına yardım ederken düşündüm: Neden bunu satmayalım?",
+              "en": "Two years ago. After we finished our studies, we looked for work for months. One day, as I was helping my grandmother make soap, I thought: why don't we sell it?"
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Και ξεκινήσατε αμέσως;",
+              "tr": "Peki hemen başladınız mı?",
+              "en": "And did you start straight away?"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Όχι. Πριν ξοδέψουμε χρήματα, ρωτήσαμε φίλους και γείτονες, για να δούμε αν υπάρχει ζήτηση. Μόλις πήραμε θετικές απαντήσεις, νοικιάσαμε ένα μικρό εργαστήριο.",
+              "tr": "Hayır. Para harcamadan önce talep var mı diye arkadaşlara ve komşulara sorduk. Olumlu cevaplar alır almaz küçük bir atölye kiraladık.",
+              "en": "No. Before spending any money, we asked friends and neighbours, to see whether there was demand. As soon as we got positive answers, we rented a small workshop."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Ποιος σας χρηματοδότησε;",
+              "tr": "Sizi kim finanse etti?",
+              "en": "Who funded you?"
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Οι γονείς μου. Επένδυσαν τρεις χιλιάδες ευρώ, μεγάλη επένδυση για την οικογένειά μας.",
+              "tr": "Annemle babam. Üç bin avro yatırdılar; ailemiz için büyük bir yatırımdı.",
+              "en": "My parents. They invested three thousand euros, a big investment for our family."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Πήγαν όλα καλά από την αρχή;",
+              "tr": "Her şey baştan beri yolunda gitti mi?",
+              "en": "Did everything go well from the start?"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Καθόλου! Η πρώτη παραγωγή χάλασε, γιατί δεν περιμέναμε μέχρι να στεγνώσουν τα σαπούνια. Ο προμηθευτής μας αργούσε συνέχεια, ώσπου βρήκαμε άλλον. Και τον πρώτο χρόνο δεν είχαμε καθόλου κέρδος.",
+              "tr": "Hiç de değil! İlk parti bozuldu, çünkü sabunların kurumasını beklemedik. Tedarikçimiz sürekli gecikiyordu, ta ki başka birini bulana kadar. İlk yıl da hiç kâr etmedik.",
+              "en": "Not at all! The first batch was ruined, because we didn't wait until the soaps had dried. Our supplier was always late, until we found another one. And in the first year we made no profit at all."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Το σαπούνι δεν είναι καινούριο προϊόν. Ποια είναι η καινοτομία σας, πιο συγκεκριμένα;",
+              "tr": "Sabun yeni bir ürün değil. Sizin getirdiğiniz yenilik tam olarak ne?",
+              "en": "Soap isn't a new product. What exactly is your innovation?"
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Δεν χρησιμοποιούμε πλαστικό και πάνω σε κάθε σαπούνι γράφουμε από ποιο χωριό είναι το λάδι. Η αγορά είναι πολύ ανταγωνιστική και πρέπει να ξεχωρίζεις.",
+              "tr": "Plastik kullanmıyoruz ve her sabunun üstüne yağın hangi köyden geldiğini yazıyoruz. Piyasa çok rekabetçi, öne çıkman gerekiyor.",
+              "en": "We use no plastic, and on every soap we write which village the oil comes from. The market is very competitive and you have to stand out."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Και πώς κάνετε την προώθηση;",
+              "tr": "Peki tanıtımı nasıl yapıyorsunuz?",
+              "en": "And how do you do your promotion?"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Με αναρτήσεις και με δικτύωση. Αφότου πήγαμε σε ένα συνέδριο στη Λεμεσό, οι πωλήσεις έχουν διπλασιαστεί.",
+              "tr": "Paylaşımlarla ve çevre edinerek. Limasol'da bir konferansa gittiğimizden beri satışlar ikiye katlandı.",
+              "en": "With posts and with networking. Since we went to a conference in Limassol, sales have doubled."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Έχω κι εγώ μια ιδέα: μια εφαρμογή για φοιτητές που ψάχνουν σπίτι. Φοβάμαι όμως το ρίσκο.",
+              "tr": "Benim de bir fikrim var: ev arayan öğrenciler için bir uygulama. Ama riskten korkuyorum.",
+              "en": "I have an idea too: an app for students who are looking for a place to live. But I'm afraid of the risk."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Μην το φοβάσαι τόσο. Γράψε πρώτα ένα σύντομο επιχειρηματικό σχέδιο και μίλησε με είκοσι φοιτητές προτού ξοδέψεις έστω κι ένα ευρώ.",
+              "tr": "Bu kadar korkma. Önce kısa bir iş planı yaz ve tek bir avro bile harcamadan yirmi öğrenciyle konuş.",
+              "en": "Don't be so afraid of it. First write a short business plan, and talk to twenty students before you spend even one euro."
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Και βρες έναν συνεργάτη με άλλη ειδικότητα. Εγώ σπούδασα χημεία κι ο Στέλιος μάρκετινγκ. Αν ήμασταν και οι δύο χημικοί, δεν θα πουλούσαμε τίποτα!",
+              "tr": "Bir de uzmanlığı farklı bir ortak bul. Ben kimya okudum, Stelios pazarlama. İkimiz de kimyacı olsaydık hiçbir şey satamazdık!",
+              "en": "And find a partner with a different specialism. I studied chemistry and Stelios marketing. If we were both chemists, we wouldn't sell a thing!"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Α, και κάτι ακόμα: ψάχνουμε κάποιον για πρακτική άσκηση το καλοκαίρι. Μας αρέσουν οι άνθρωποι με πρωτοβουλία. Στείλε μας το βιογραφικό σου. Θα περιμένουμε μέχρι το τέλος του μήνα.",
+              "tr": "Ha, bir şey daha: yazın staj yapacak birini arıyoruz. İnisiyatif alan insanları severiz. Bize özgeçmişini gönder. Ay sonuna kadar bekleyeceğiz.",
+              "en": "Oh, and one more thing: we're looking for someone for a summer internship. We like people who take the initiative. Send us your CV. We'll wait until the end of the month."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Σοβαρά; Θα χρειαστεί και συνοδευτική επιστολή;",
+              "tr": "Ciddi misiniz? Ön yazı da gerekecek mi?",
+              "en": "Really? Will you need a cover letter too?"
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Ναι, μια σύντομη. Πες μας γιατί σε ενδιαφέρει η θέση και θυμήσου να επισυνάψεις το βιογραφικό σου. Και ετοιμάσου για ερωτήσεις στη συνέντευξη!",
+              "tr": "Evet, kısa bir tane. Bu pozisyonla neden ilgilendiğini anlat ve özgeçmişini eklemeyi unutma. Görüşmede sorulacak sorulara da hazırlan!",
+              "en": "Yes, a short one. Tell us why the position interests you, and remember to attach your CV. And get ready for questions at the interview!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "O akşam Andreas arkadaşı Sofia'ya yazıyor. Duyduklarını nasıl aktardığına dikkat et. [[πληροφορική]] bilişim demek.",
+          "en": "That evening Andreas writes to his friend Sofia. Notice how he reports what he heard. [[πληροφορική]] is computer science."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Andreas'ın Sofia'ya mesajı",
+            "en": "Andreas's message to Sofia"
+          },
+          "lines": [
+            {
+              "who": "Ανδρέας",
+              "el": "Σοφία, γεια σου! Σήμερα στην έκθεση γνώρισα δύο παιδιά που φτιάχνουν σαπούνι από ελαιόλαδο.",
+              "tr": "Selam Sofia! Bugün fuarda zeytinyağından sabun yapan iki gençle tanıştım.",
+              "en": "Hi Sofia! At the fair today I met two young people who make soap from olive oil."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Μου είπαν ότι η ιδέα γεννήθηκε καθώς η Μαρίνα βοηθούσε τη γιαγιά της.",
+              "tr": "Fikrin, Marina büyükannesine yardım ederken doğduğunu söylediler.",
+              "en": "They told me the idea was born as Marina was helping her grandmother."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Μου εξήγησαν ότι οι γονείς της Μαρίνας είχαν επενδύσει τρεις χιλιάδες ευρώ, και ο Στέλιος παραδέχτηκε ότι η πρώτη παραγωγή είχε χαλάσει.",
+              "tr": "Marina'nın ailesinin üç bin avro yatırdığını anlattılar; Stelios da ilk partinin bozulduğunu itiraf etti.",
+              "en": "They explained that Marina's parents had invested three thousand euros, and Stelios admitted that the first batch had been ruined."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Όταν τους μίλησα για την εφαρμογή μου, μου είπαν να μη φοβάμαι το ρίσκο και να βρω έναν συνεργάτη.",
+              "tr": "Onlara uygulamamdan söz edince riskten korkmamamı ve bir ortak bulmamı söylediler.",
+              "en": "When I told them about my app, they told me not to be afraid of the risk and to find a partner."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Εσύ σπουδάζεις πληροφορική… Σκέψου το!",
+              "tr": "Sen bilişim okuyorsun… Bir düşün!",
+              "en": "You're studying computer science… Think about it!"
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Μου πρότειναν και να κάνω αίτηση για πρακτική άσκηση. Είπαν ότι θα περίμεναν το βιογραφικό μου μέχρι το τέλος του μήνα.",
+              "tr": "Bir de staja başvurmamı önerdiler. Özgeçmişimi ay sonuna kadar bekleyeceklerini söylediler.",
+              "en": "They also suggested that I apply for an internship. They said they would wait for my CV until the end of the month."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Ρώτησα αν θα χρειαζόταν συνοδευτική επιστολή και μου απάντησαν ότι ήθελαν μια σύντομη.",
+              "tr": "Ön yazı gerekip gerekmeyeceğini sordum, kısa bir tane istediklerini söylediler.",
+              "en": "I asked whether a cover letter would be needed, and they answered that they wanted a short one."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Πες μου, σε παρακαλώ: μπορείς να τη διαβάσεις προτού τη στείλω; Φιλιά!",
+              "tr": "Söyle lütfen: Göndermeden önce okuyabilir misin? Öpüyorum!",
+              "en": "Tell me, please: can you read it before I send it? Love!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Rica etmek (sade, kibar, ısrarcı), cevap vermek, teşvik etmek, vazgeçirmek ve ön yazı için kalıplar. *Σας επισυνάπτω το βιογραφικό μου* ve *Με εκτίμηση* resmî yazının hazır kalıplarıdır.",
+          "en": "Phrases for requests (neutral, polite, insistent), replies, urging, dissuading and a cover letter. *Σας επισυνάπτω το βιογραφικό μου* and *Με εκτίμηση* are fixed phrases of formal writing."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Στείλτε μου, παρακαλώ, το πρόγραμμα του συνεδρίου.",
+              "tr": "Lütfen bana konferans programını gönderin.",
+              "en": "Please send me the conference programme."
+            },
+            {
+              "el": "Θα μπορούσατε να μου πείτε πιο συγκεκριμένα τι θα κάνω;",
+              "tr": "Ne yapacağımı biraz daha ayrıntılı söyleyebilir misiniz?",
+              "en": "Could you tell me more specifically what I will be doing?"
+            },
+            {
+              "el": "Σας παρακαλώ πολύ, απαντήστε μας μέχρι την Παρασκευή.",
+              "tr": "Çok rica ediyorum, cumaya kadar bize cevap verin.",
+              "en": "I really must ask you to answer us by Friday."
+            },
+            {
+              "el": "Βεβαίως, θα σας το στείλω σήμερα. / Λυπάμαι, δυστυχώς δεν γίνεται.",
+              "tr": "Tabii, bugün gönderirim. / Üzgünüm, maalesef mümkün değil.",
+              "en": "Certainly, I'll send it to you today. / I'm sorry, unfortunately that's not possible."
+            },
+            {
+              "el": "Τόλμησέ το! / Μην το κάνεις ακόμα, περίμενε λίγο.",
+              "tr": "Cesaret et, yap! / Henüz yapma, biraz bekle.",
+              "en": "Go for it! / Don't do it yet, wait a little."
+            },
+            {
+              "el": "Σας επισυνάπτω το βιογραφικό μου.",
+              "tr": "Özgeçmişimi ekte sunuyorum.",
+              "en": "Please find my CV attached."
+            },
+            {
+              "el": "Με εκτίμηση, Ανδρέας Γεωργίου",
+              "tr": "Saygılarımla, Andreas Georgiu",
+              "en": "Kind regards, Andreas Georgiou"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metne göre:",
+          "en": "According to the text:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch13-q-spoiled",
+            "oknos-b2/ch13-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Emir kipi (etken): bir kez yapılacak iş",
+        "en": "The active imperative: one complete action"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bir kez yapılıp bitecek bir iş için **αόριστος gövdesinden** emir kurulur: *έγραψα → γράψε* (sen), *γράψτε* (siz). Geçmiş zamanın başındaki *ε-* düşer. Tekil biçimde sözcük yeterince uzunsa vurgu sondan üçüncü hecededir: *δοκίμασε*, *άνοιξε*.\n\nSürekli ya da tekrarlanan işte şimdiki zaman gövdesi kullanılır: *γράφε*.\n\nOlumsuz emir yoktur; **μη(ν) + υποτακτική** (istek kipi) kullanılır: *μη γράψεις, μη γράψετε*.",
+          "en": "For an action to be done once and completed, the imperative is built on the **aorist stem**: *έγραψα → γράψε* (one person), *γράψτε* (plural or polite). The past-tense *ε-* drops. In the singular, if the word is long enough, the stress is on the third syllable from the end: *δοκίμασε*, *άνοιξε*.\n\nFor an ongoing or repeated action, the present stem is used: *γράφε*.\n\nThere is no negative imperative; use **μη(ν) + subjunctive**: *μη γράψεις, μη γράψετε*."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Düzenli biçimler",
+            "en": "Regular forms"
+          },
+          "head": [
+            {
+              "tr": "şimdiki zaman",
+              "en": "present"
+            },
+            "εσύ",
+            "εσείς"
+          ],
+          "rows": [
+            [
+              "γράφω",
+              "γράψε",
+              "γράψτε"
+            ],
+            [
+              "ανοίγω",
+              "άνοιξε",
+              "ανοίξτε"
+            ],
+            [
+              "κλείνω",
+              "κλείσε",
+              "κλείστε"
+            ],
+            [
+              "δοκιμάζω",
+              "δοκίμασε",
+              "δοκιμάστε"
+            ],
+            [
+              "μιλάω",
+              "μίλησε",
+              "μιλήστε"
+            ],
+            [
+              "στέλνω",
+              "στείλε",
+              "στείλτε"
+            ],
+            [
+              "φέρνω",
+              "φέρε",
+              "φέρτε"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Ezberlenecek düzensizler",
+            "en": "Irregular forms to learn by heart"
+          },
+          "head": [
+            {
+              "tr": "şimdiki zaman",
+              "en": "present"
+            },
+            "εσύ",
+            "εσείς"
+          ],
+          "rows": [
+            [
+              "λέω",
+              "πες",
+              "πείτε"
+            ],
+            [
+              "βλέπω",
+              "δες",
+              "δείτε"
+            ],
+            [
+              "βρίσκω",
+              "βρες",
+              "βρείτε"
+            ],
+            [
+              "μπαίνω",
+              "μπες",
+              "μπείτε"
+            ],
+            [
+              "παίρνω",
+              "πάρε",
+              "πάρτε"
+            ],
+            [
+              "τρώω",
+              "φάε",
+              "φάτε"
+            ],
+            [
+              "έρχομαι",
+              "έλα",
+              "ελάτε"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Δοκίμασε το καινούριο σαπούνι και πες μας τη γνώμη σου.",
+              "tr": "Yeni sabunu dene ve fikrini söyle.",
+              "en": "Try the new soap and tell us what you think."
+            },
+            {
+              "el": "Γράψτε το όνομά σας εδώ και πάρτε ένα δείγμα.",
+              "tr": "Adınızı buraya yazın ve bir numune alın.",
+              "en": "Write your name here and take a sample."
+            },
+            {
+              "el": "Μη στείλεις το βιογραφικό χωρίς να το διαβάσεις ξανά.",
+              "tr": "Özgeçmişini bir daha okumadan gönderme.",
+              "en": "Don't send your CV without reading it again."
+            },
+            {
+              "el": "Γράφε κάθε μέρα τα έξοδά σου.",
+              "tr": "Masraflarını her gün yaz.",
+              "en": "Write down your expenses every day.",
+              "note": {
+                "tr": "Her gün tekrarlanıyor: *γράφε*, *γράψε* değil.",
+                "en": "It is repeated every day: *γράφε*, not *γράψε*."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Edilgen biçimli fiillerde emir ve zamirlerin yeri",
+        "en": "The non-active imperative and where pronouns go"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "*-ομαι, -άμαι* ile biten fiillerde tekil emir **-σου** ile biter: *ετοιμάσου, θυμήσου*. Çoğulda edilgen αόριστος gövdesine **-είτε** eklenir: *ετοιμάστηκα → ετοιμαστείτε*. *Κάθομαι* ve *γίνομαι* bu kalıba uymaz.\n\nZayıf zamirler (*μου, το, τη…*) olumlu emirden **sonra** gelir: *πείτε μου*. Olumsuzda ise fiilden **önce**: *μη μου πείτε*. Vurgu sondan üçüncü hecedeyse zamirden önce ikinci bir vurgu yazılır: *διάβασέ το*. Konuşmada *το, τη* önünde *-ε* düşebilir: *στείλ' το*.",
+          "en": "For verbs in *-ομαι, -άμαι*, the singular imperative ends in **-σου**: *ετοιμάσου, θυμήσου*. The plural adds **-είτε** to the passive aorist stem: *ετοιμάστηκα → ετοιμαστείτε*. *Κάθομαι* and *γίνομαι* do not follow this pattern.\n\nWeak pronouns (*μου, το, τη…*) come **after** a positive imperative: *πείτε μου*. In the negative they come **before** the verb: *μη μου πείτε*. If the stress is on the third syllable from the end, a second accent is written before the pronoun: *διάβασέ το*. In speech the *-ε* can drop before *το, τη*: *στείλ' το*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "şimdiki zaman",
+              "en": "present"
+            },
+            "εσύ",
+            "εσείς"
+          ],
+          "rows": [
+            [
+              "ετοιμάζομαι",
+              "ετοιμάσου",
+              "ετοιμαστείτε"
+            ],
+            [
+              "σκέφτομαι",
+              "σκέψου",
+              "σκεφτείτε"
+            ],
+            [
+              "θυμάμαι",
+              "θυμήσου",
+              "θυμηθείτε"
+            ],
+            [
+              "γράφομαι",
+              "γράψου",
+              "γραφτείτε"
+            ],
+            [
+              "στέκομαι",
+              "στάσου",
+              "σταθείτε"
+            ],
+            [
+              "κάθομαι",
+              "κάθισε",
+              "καθίστε"
+            ],
+            [
+              "γίνομαι",
+              "γίνε",
+              "γίνετε"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Zamirli emir",
+            "en": "The imperative with a pronoun"
+          },
+          "head": [
+            {
+              "tr": "olumlu",
+              "en": "positive"
+            },
+            {
+              "tr": "olumsuz",
+              "en": "negative"
+            }
+          ],
+          "rows": [
+            [
+              "Πείτε μου.",
+              "Μη μου πείτε."
+            ],
+            [
+              "Διάβασέ το.",
+              "Μην το διαβάσεις."
+            ],
+            [
+              "Στείλ' το.",
+              "Μην το στείλεις."
+            ],
+            [
+              "Θυμήσου με.",
+              "Μη με ξεχάσεις."
+            ]
+          ],
+          "note": {
+            "tr": "Son satırda olumsuz biçim başka bir fiille: «beni hatırla / beni unutma».",
+            "en": "The last row uses a different verb in the negative: “remember me / don't forget me”."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ετοιμάσου καλά πριν από τη συνέντευξη.",
+              "tr": "Görüşmeden önce iyi hazırlan.",
+              "en": "Prepare well before the interview."
+            },
+            {
+              "el": "Γραφτείτε στο συνέδριο μέχρι την Τρίτη.",
+              "tr": "Salıya kadar konferansa kaydolun.",
+              "en": "Register for the conference by Tuesday."
+            },
+            {
+              "el": "Καθίστε, παρακαλώ. Θα σας δούμε σε λίγο.",
+              "tr": "Oturun lütfen. Birazdan sizinle görüşeceğiz.",
+              "en": "Please sit down. We'll see you shortly."
+            },
+            {
+              "el": "Σκέψου το καλά και μη βιαστείς.",
+              "tr": "İyi düşün, acele etme.",
+              "en": "Think it over carefully and don't rush."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Zaman bağlaçları: önce, sonra, -iken, -inceye kadar",
+        "en": "Time conjunctions: before, after, while, until"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Zaman cümlesi **gelecekten** söz ediyorsa içinde **θα olmaz**: *Μόλις φτάσω, θα σου τηλεφωνήσω.* *Θα* ana cümlede kalır. **Geçmişte** ise haber kipi kullanılır: *μόλις έφτασα*.\n\nİstisna: **πριν (να)**, **προτού** ve **μέχρι να** geçmişte de υποτακτική ister: *πριν φύγει*, *δεν περιμέναμε μέχρι να στεγνώσουν*. **Ώσπου** ise geçmişte αόριστος alabilir: *ώσπου βρήκαμε άλλον*.\n\n**Καθώς** süren bir eylem ister (*καθώς έβγαινα*); **αφότου** «o zamandan beri» demektir. **Αφού** «-dikten sonra» anlamındadır, ama B2 · 2'deki gibi «madem, çünkü» de olabilir.",
+          "en": "When the time clause is about the **future**, it has **no θα**: *Μόλις φτάσω, θα σου τηλεφωνήσω.* The *θα* stays in the main clause. In the **past** the indicative is used: *μόλις έφτασα*.\n\nThe exception: **πριν (να)**, **προτού** and **μέχρι να** take the subjunctive even in the past: *πριν φύγει*, *δεν περιμέναμε μέχρι να στεγνώσουν*. **Ώσπου**, on the other hand, can take the aorist in the past: *ώσπου βρήκαμε άλλον*.\n\n**Καθώς** takes an ongoing action (*καθώς έβγαινα*); **αφότου** means “ever since”. **Αφού** means “after”, but it can also mean “since, because”, as in B2 · 2."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "bağlaç",
+              "en": "conjunction"
+            },
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            },
+            {
+              "tr": "gelecek",
+              "en": "future"
+            },
+            {
+              "tr": "geçmiş",
+              "en": "past"
+            }
+          ],
+          "rows": [
+            [
+              "μόλις",
+              {
+                "tr": "-ir -mez",
+                "en": "as soon as"
+              },
+              "μόλις φτάσω",
+              "μόλις έφτασα"
+            ],
+            [
+              "αφού",
+              {
+                "tr": "-dikten sonra",
+                "en": "after"
+              },
+              "αφού φάμε",
+              "αφού φάγαμε"
+            ],
+            [
+              "πριν / προτού",
+              {
+                "tr": "-meden önce",
+                "en": "before"
+              },
+              "πριν φύγω",
+              "πριν φύγω"
+            ],
+            [
+              "μέχρι να",
+              {
+                "tr": "-ene kadar",
+                "en": "until"
+              },
+              "μέχρι να έρθεις",
+              "μέχρι να έρθεις"
+            ],
+            [
+              "ώσπου",
+              {
+                "tr": "ta ki … -ene kadar",
+                "en": "until"
+              },
+              "ώσπου να έρθεις",
+              "ώσπου ήρθες"
+            ],
+            [
+              "καθώς",
+              {
+                "tr": "-irken",
+                "en": "as, while"
+              },
+              "καθώς φεύγεις",
+              "καθώς έφευγα"
+            ],
+            [
+              "αφότου",
+              {
+                "tr": "-diğinden beri",
+                "en": "ever since"
+              },
+              "—",
+              "αφότου ήρθα"
+            ]
+          ],
+          "note": {
+            "tr": "*Πριν, προτού* ve *μέχρι να* satırlarında iki sütun aynıdır: geçmiş bir olayda da υποτακτική kalır. *Καθώς* gelecekte de şimdiki zamanla kurulur: *Καθώς φεύγεις, κλείσε την πόρτα.*",
+            "en": "In the *πριν, προτού* and *μέχρι να* rows the two columns are the same: the subjunctive stays even for a past event. *Καθώς* about the future takes the present: *Καθώς φεύγεις, κλείσε την πόρτα.*"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Όταν τελειώσω τις σπουδές μου, θα ιδρύσω τη δική μου επιχείρηση.",
+              "tr": "Okulu bitirince kendi işletmemi kuracağım.",
+              "en": "When I finish my studies, I'll found my own business."
+            },
+            {
+              "el": "Προτού ανοίξει το δικό του μαγαζί, ο Νίκος έκανε έρευνα αγοράς.",
+              "tr": "Nikos kendi dükkânını açmadan önce pazar araştırması yaptı.",
+              "en": "Before opening his own shop, Nikos did some market research."
+            },
+            {
+              "el": "Δεν θα επενδύσουμε άλλα χρήματα μέχρι να δούμε κέρδος.",
+              "tr": "Kâr görene kadar başka para yatırmayacağız.",
+              "en": "We won't invest any more money until we see a profit."
+            },
+            {
+              "el": "Καθώς έφευγα από την έκθεση, με φώναξε ο Στέλιος.",
+              "tr": "Fuardan çıkarken Stelios bana seslendi.",
+              "en": "As I was leaving the fair, Stelios called me."
+            },
+            {
+              "el": "Αφότου βρήκαμε συνεργάτη, όλα πάνε καλύτερα.",
+              "tr": "Bir ortak bulduğumuzdan beri her şey daha iyi gidiyor.",
+              "en": "Ever since we found a partner, everything has been going better."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Dolaylı anlatım: ne dedi, ne sordu, ne öğütledi?",
+        "en": "Reported speech: what was said, asked and advised"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Önce aktarma fiili gelir (*είπε, ρώτησε*), sonra bağlayıcı:\n**ότι / πως** + bilgi\n**να / να μην** + öğüt, rica, emir\n**αν** + evet-hayır sorusu\nSoru sözcüklü sorularda sözcük aynen kalır: *πότε, πού, τι*.\n\nKişiler de değişir: «βιογραφικό **σου**» → *το βιογραφικό **μου***.\n\nAktarma fiili **geçmişteyse** zaman çoğunlukla bir adım geri gider: *θα έρθω → θα ερχόταν*. Aktarma fiili şimdiki zamandaysa hiçbir şey kaymaz: *Λέει ότι θα έρθει.*",
+          "en": "The reporting verb comes first (*είπε, ρώτησε*), then the linking word:\n**ότι / πως** + information\n**να / να μην** + advice, request, order\n**αν** + a yes/no question\nA question with a question word keeps it: *πότε, πού, τι*.\n\nPersons change too: «βιογραφικό **σου**» → *το βιογραφικό **μου***.\n\nAfter a **past** reporting verb, the tense usually moves one step back: *θα έρθω → θα ερχόταν*. After a present reporting verb nothing moves: *Λέει ότι θα έρθει.*"
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Hangi bağlayıcı?",
+            "en": "Which linking word?"
+          },
+          "head": [
+            {
+              "tr": "doğrudan",
+              "en": "direct"
+            },
+            {
+              "tr": "dolaylı",
+              "en": "reported"
+            }
+          ],
+          "rows": [
+            [
+              "«Το λάδι είναι κυπριακό.»",
+              "Είπε ότι το λάδι ήταν κυπριακό."
+            ],
+            [
+              "«Στείλε το βιογραφικό σου.»",
+              "Μου είπε να στείλω το βιογραφικό μου."
+            ],
+            [
+              "«Έχεις εμπειρία;»",
+              "Με ρώτησε αν είχα εμπειρία."
+            ],
+            [
+              "«Πότε θα αρχίσεις;»",
+              "Με ρώτησε πότε θα άρχιζα."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Geçmiş aktarma fiilinden sonra zaman kayması",
+            "en": "Tense shift after a past reporting verb"
+          },
+          "head": [
+            {
+              "tr": "söylenen",
+              "en": "said"
+            },
+            {
+              "tr": "aktarılan (Είπε ότι…)",
+              "en": "reported (Είπε ότι…)"
+            }
+          ],
+          "rows": [
+            [
+              "«Φτιάχνω σαπούνι.»",
+              "έφτιαχνε σαπούνι"
+            ],
+            [
+              "«Έχω βρει συνεργάτη.»",
+              "είχε βρει συνεργάτη"
+            ],
+            [
+              "«Άργησα.»",
+              "άργησε / είχε αργήσει"
+            ],
+            [
+              "«Θα έρθω.»",
+              "θα ερχόταν"
+            ]
+          ],
+          "note": {
+            "tr": "Hâlâ geçerli bir durum şimdiki zamanda kalabilir: *Μου είπαν ότι φτιάχνουν σαπούνι.* Başka bir gün aktarırken *σήμερα → εκείνη τη μέρα, αύριο → την επόμενη μέρα, εδώ → εκεί* olur.",
+            "en": "Something still true can stay in the present: *Μου είπαν ότι φτιάχνουν σαπούνι.* When you report on another day, *σήμερα → εκείνη τη μέρα, αύριο → την επόμενη μέρα, εδώ → εκεί*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ο Στέλιος μου είπε να μη βιαστώ.",
+              "tr": "Stelios acele etmememi söyledi.",
+              "en": "Stelios told me not to rush."
+            },
+            {
+              "el": "Με ρώτησαν πότε θα τελείωνα τις σπουδές μου.",
+              "tr": "Okulu ne zaman bitireceğimi sordular.",
+              "en": "They asked me when I would finish my studies."
+            },
+            {
+              "el": "Ρώτησα τι να γράψω στην επιστολή.",
+              "tr": "Mektuba ne yazmam gerektiğini sordum.",
+              "en": "I asked what I should write in the letter."
+            },
+            {
+              "el": "Η Μαρίνα λέει ότι θα πάει στο συνέδριο.",
+              "tr": "Marina konferansa gideceğini söylüyor.",
+              "en": "Marina says she will go to the conference."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b2/ch13-epicheirisi",
+            "oknos-b2/ch13-idryo",
+            "oknos-b2/ch13-epicheirimatikos",
+            "oknos-b2/ch13-protovoulia",
+            "oknos-b2/ch13-kainotomia",
+            "oknos-b2/ch13-risko",
+            "oknos-b2/ch13-ependysi",
+            "oknos-b2/ch13-ependyo",
+            "oknos-b2/ch13-chrimatodoto",
+            "oknos-b2/ch13-kerdos",
+            "oknos-b2/ch13-zitisi",
+            "oknos-b2/ch13-polisi",
+            "oknos-b2/ch13-proothisi",
+            "oknos-b2/ch13-antagonistikos",
+            "oknos-b2/ch13-promitheftis",
+            "oknos-b2/ch13-synergatis",
+            "oknos-b2/ch13-deigma",
+            "oknos-b2/ch13-synedrio",
+            "oknos-b2/ch13-diktyosi",
+            "oknos-b2/ch13-eidikotita",
+            "oknos-b2/ch13-praktiki",
+            "oknos-b2/ch13-episynapto"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "Türkçede aktarılan söz fiilden önce gelir: «gel **dedi**», «gelip gelmeyeceğimi **sordu**», «talep var mı **diye** sorduk». Yunancada sıra tersidir: önce fiil, sonra bağlayıcı: *Με ρώτησε αν θα έρθω.*\n\nZaman bağlaçları da Türkçedeki ekler gibi sona değil, cümlenin **başına** gelir: *πριν φύγω* = çıkmadan önce.\n\nTürkçede «yapacağını söyledi» derken zaman değişmez; Yunancada geçmiş fiilden sonra çoğu zaman *θα ερχόταν* gibi geri kayar.",
+          "en": "English helps you here: *told me to* is *μου είπε να*, and *asked whether* is *ρώτησε αν*. Greek moves tenses back much as English does (*would come* = *θα ερχόταν*), but less strictly.\n\nOne difference: English *as soon as I arrive* uses the present, while Greek needs the aorist-stem subjunctive: *μόλις φτάσω*."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Dört tipik hata.**\n1. *Μόλις θα φτάσω* değil, **μόλις φτάσω**.\n2. *Μου είπε ότι στείλω* değil, **μου είπε να στείλω**.\n3. *Μη στείλε* değil, **μη στείλεις**.\n4. *Θυμήσε* değil, **θυμήσου**.\n\n*Πώς* (nasıl) vurguludur, *πως* (ki, -diğini) vurgusuz.",
+          "en": "**Four typical mistakes.**\n1. Not *μόλις θα φτάσω* but **μόλις φτάσω**.\n2. Not *μου είπε ότι στείλω* but **μου είπε να στείλω**.\n3. Not *μη στείλε* but **μη στείλεις**.\n4. Not *θυμήσε* but **θυμήσου**.\n\n*Πώς* (how) has an accent; *πως* (that) does not."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda.** Boşluk doldurmada 7 boşluk ve 5 fazla kelime vardır. Her metne yaklaşık on dakika ayır. Önce boşluğun neyi istediğine bak: isim mi, bağlaç mı, fiil mi? Sonra yanındakileri oku: *να* varsa υποτακτική, geçmiş bir *είπε ότι*'den sonra çoğunlukla *θα* + παρατατικός, *ρώτησε*'den sonra *αν* ya da soru sözcüğü gelir.",
+          "en": "**In the exam.** The gap-fill has 7 gaps and 5 extra words. Give each text about ten minutes. First decide what the gap needs: a noun, a conjunction or a verb. Then read around it: after *να* comes the subjunctive; after a past *είπε ότι* you often need *θα* + imperfect; after *ρώτησε* comes *αν* or a question word.",
+          "exam_task": "b2keg.use.gap_fill"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch13-try-imperative",
+            "oknos-b2/ch13-try-passive-imperative",
+            "oknos-b2/ch13-try-clitic",
+            "oknos-b2/ch13-try-time",
+            "oknos-b2/ch13-try-reported"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1232 @@
+{
+  "id": "oknos-b1.b1-04",
+  "curriculum": "oknos-b1",
+  "stage": "b1-04",
+  "level": "B1",
+  "title": {
+    "tr": "Selanik'te yol bulmak: büfe, otobüs, metro ve belediye",
+    "en": "Finding your way in Thessaloniki: kiosk, bus, metro and town hall"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde yol sormayı ve tarif etmeyi, bilet almayı ve bir resmî dairede hangi belgelerin gerektiğini sormayı öğreneceksin. Şehir hayatının sana nasıl geldiğini de anlatacaksın: yoruluyor musun, sıkılıyor musun, eziyet mi çekiyorsun?\n\nAnahtar nokta: Yunancada birçok günlük fiil **-μαι** ile biter: *χρειάζομαι, θυμάμαι, βαριέμαι, ταλαιπωρούμαι*. Bunların kendi çekim ekleri vardır.",
+          "en": "In this chapter you ask for and give directions, buy tickets and find out which documents a public office needs. You also say how city life feels: do you get tired, bored or worn out by the hassle?\n\nThe key point: many everyday Greek verbs end in **-μαι**: *χρειάζομαι, θυμάμαι, βαριέμαι, ταλαιπωρούμαι*. They have their own set of endings."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Yeni bir şehre ilk geldiğinde yolu nasıl buluyorsun: telefondan mı, birine sorarak mı? Hiç yanlış otobüse bindiğin oldu mu?",
+          "en": "When you arrive in a new city, how do you find your way: with your phone or by asking someone? Have you ever got on the wrong bus?"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Selin'in belgesi",
+        "en": "Selin's certificate"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Selin İzmirli bir yüksek lisans öğrencisi. Selanik'e yeni geldi ve belediyeden ikametgâh belgesi alması gerekiyor. Önce bir büfede ([[περίπτερο]]) yolu soruyor; büfeciye [[περιπτεράς]] denir. Şu kalıpları şimdilik bütün olarak öğren: [[Μήπως ξέρετε…;]] (Acaba biliyor musunuz…?), [[Πώς μπορώ να πάω;]] (Nasıl gidebilirim?). *να* ile kurulan yapının kuralı 5. aşamada gelecek. Yol tarifinde: [[ευθεία]] (dümdüz), [[στρίβετε]] (dönüyorsunuz), [[δεξιά]] (sağa). [[με τα πόδια]] «yürüyerek», [[προσοχή]] «dikkat», [[Λευκός Πύργος]] ise Selanik'in ünlü Beyaz Kule'si.",
+          "en": "Selin is a master's student from Izmir. She has just arrived in Thessaloniki and needs a residence certificate from the town hall. First she asks the way at a kiosk ([[περίπτερο]]). The kiosk owner is the [[περιπτεράς]]. Learn these whole for now: [[Μήπως ξέρετε…;]] (Do you happen to know…?), [[Πώς μπορώ να πάω;]] (How can I get there?). The rule for *να* comes in stage 5. For directions: [[ευθεία]] (straight on), [[στρίβετε]] (you turn), [[δεξιά]] (right). [[με τα πόδια]] is «on foot», [[προσοχή]] «careful», and the [[Λευκός Πύργος]] is Thessaloniki's famous White Tower."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Sabah. Selin bir büfenin önünde.",
+            "en": "Morning. Selin stands at a kiosk."
+          },
+          "lines": [
+            {
+              "who": "Σελίν",
+              "el": "Καλημέρα σας. Μήπως ξέρετε πού είναι το δημαρχείο;",
+              "tr": "Günaydın. Acaba belediye binasının nerede olduğunu biliyor musunuz?",
+              "en": "Good morning. Do you happen to know where the town hall is?"
+            },
+            {
+              "who": "Περιπτεράς",
+              "el": "Βέβαια. Είναι κοντά στον Λευκό Πύργο, αρκετά μακριά από εδώ. Με τα πόδια κουράζεστε.",
+              "tr": "Tabii. Beyaz Kule'nin yakınında, buradan epey uzak. Yürürseniz yorulursunuz.",
+              "en": "Of course. It's near the White Tower, quite far from here. On foot you'll get tired."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Και πώς μπορώ να πάω;",
+              "tr": "Peki nasıl gidebilirim?",
+              "en": "So how can I get there?"
+            },
+            {
+              "who": "Περιπτεράς",
+              "el": "Με το λεωφορείο. Βλέπετε εκείνο το φανάρι; Πηγαίνετε ευθεία μέχρι το φανάρι και εκεί στρίβετε δεξιά. Η στάση είναι απέναντι από την τράπεζα. Παίρνετε το πέντε.",
+              "tr": "Otobüsle. Şu trafik ışığını görüyor musunuz? Işığa kadar dümdüz gidiyorsunuz, orada sağa dönüyorsunuz. Durak bankanın karşısında. Beş numaraya biniyorsunuz.",
+              "en": "By bus. Do you see that traffic light? Go straight on as far as the light and turn right there. The stop is opposite the bank. You take the number five."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Ωραία. Υπάρχουν εισιτήρια εδώ;",
+              "tr": "Güzel. Burada bilet var mı?",
+              "en": "Great. Are there tickets here?"
+            },
+            {
+              "who": "Περιπτεράς",
+              "el": "Υπάρχουν. Αυτό εδώ το εισιτήριο είναι για μία διαδρομή.",
+              "tr": "Var. Bu bilet tek yolculuk için.",
+              "en": "There are. This ticket here is for one journey."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Δύο, παρακαλώ. Πόσο κάνουν;",
+              "tr": "İki tane lütfen. Ne kadar?",
+              "en": "Two, please. How much are they?"
+            },
+            {
+              "who": "Περιπτεράς",
+              "el": "Ένα ευρώ και είκοσι. Και προσοχή: το πέντε, όχι το δεκαπέντε!",
+              "tr": "Bir avro yirmi sent. Dikkat edin: beş numara, on beş değil!",
+              "en": "One euro twenty. And careful: the five, not the fifteen!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Selin otobüse biniyor ama bir terslik var. Yolculardan birine soruyor. [[κοπέλα μου]] «kızım» gibi samimi bir hitap, [[κατεύθυνση]] «yön», [[επόμενη]] «bir sonraki», [[περπατάτε]] «yürüyorsunuz», [[καθυστέρηση]] «gecikme». [[Σιντριβάνι]] bir metro istasyonu, [[Εθνικής Αμύνης]] ise bir bulvar. [[πιο γρήγορα]] «daha hızlı» (zarfların karşılaştırması 5. aşamada).",
+          "en": "Selin gets on a bus, but something is wrong. She asks another passenger. [[κοπέλα μου]] is a friendly «my girl», [[κατεύθυνση]] «direction», [[επόμενη]] «next», [[περπατάτε]] «you walk», [[καθυστέρηση]] «delay». [[Σιντριβάνι]] is a metro station and [[Εθνικής Αμύνης]] an avenue. [[πιο γρήγορα]] is «faster» (comparing adverbs comes in stage 5)."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Otobüsün içinde.",
+            "en": "On the bus."
+          },
+          "lines": [
+            {
+              "who": "Σελίν",
+              "el": "Συγγνώμη, αυτό το λεωφορείο πηγαίνει στο δημαρχείο;",
+              "tr": "Pardon, bu otobüs belediyeye gidiyor mu?",
+              "en": "Excuse me, does this bus go to the town hall?"
+            },
+            {
+              "who": "Επιβάτισσα",
+              "el": "Στο δημαρχείο; Όχι, κοπέλα μου. Αυτό είναι το δεκαπέντε και πηγαίνει προς την άλλη κατεύθυνση.",
+              "tr": "Belediyeye mi? Yok kızım. Bu on beş numara, öbür yöne gidiyor.",
+              "en": "The town hall? No, my girl. This is the fifteen and it's going the other way."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Αχ, όχι! Πάντα ταλαιπωρούμαι με τα λεωφορεία.",
+              "tr": "Ah, olamaz! Otobüslerle hep eziyet çekiyorum.",
+              "en": "Oh no! I always have such trouble with buses."
+            },
+            {
+              "who": "Επιβάτισσα",
+              "el": "Δεν πειράζει. Κατεβαίνετε στην επόμενη στάση και παίρνετε το μετρό. Η είσοδος του μετρό είναι δίπλα στη στάση.",
+              "tr": "Önemli değil. Sonraki durakta inip metroya biniyorsunuz. Metronun girişi durağın yanında.",
+              "en": "Never mind. Get off at the next stop and take the metro. The metro entrance is next to the stop."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Και με το μετρό πηγαίνω εύκολα στο δημαρχείο;",
+              "tr": "Metroyla belediyeye kolayca gidebiliyor muyum?",
+              "en": "And can I get to the town hall easily by metro?"
+            },
+            {
+              "who": "Επιβάτισσα",
+              "el": "Πολύ εύκολα. Κατεβαίνετε στο Σιντριβάνι και περπατάτε στη λεωφόρο Εθνικής Αμύνης, προς τη θάλασσα. Είναι περίπου ένα τέταρτο.",
+              "tr": "Çok kolay. Sintrivani'de inip Ethnikis Amynis Bulvarı'ndan denize doğru yürüyorsunuz. Aşağı yukarı on beş dakika.",
+              "en": "Very easily. Get off at Sintrivani and walk along Ethnikis Amynis Avenue, towards the sea. It's about a quarter of an hour."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Τα λεωφορεία έχουν συχνά καθυστέρηση;",
+              "tr": "Otobüsler sık sık gecikir mi?",
+              "en": "Are the buses often late?"
+            },
+            {
+              "who": "Επιβάτισσα",
+              "el": "Πολύ συχνά. Εγώ βαριέμαι στη στάση, γι' αυτό διαβάζω. Με το μετρό πάτε πιο γρήγορα.",
+              "tr": "Hem de çok sık. Ben durakta sıkılıyorum, o yüzden bir şeyler okuyorum. Metroyla daha hızlı gidersiniz.",
+              "en": "Very often. I get bored at the stop, so I read. You'll get there faster by metro."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Σιντριβάνι, Εθνικής Αμύνης… Τα γράφω, γιατί δεν θυμάμαι εύκολα τα ονόματα.",
+              "tr": "Sintrivani, Ethnikis Amynis… Yazıyorum, çünkü isimleri kolay kolay hatırlayamıyorum.",
+              "en": "Sintrivani, Ethnikis Amynis… I'm writing them down, because I don't remember names easily."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Belediyede Selin masadan masaya gönderiliyor. [[Θα ήθελα]] bir şey istemenin kibar yolu; şimdilik kalıp olarak öğren, kuralı 9. aşamada. [[βεβαίωση κατοικίας]] «ikametgâh belgesi», [[ασανσέρ]] «asansör», [[ασχολούμαστε]] «ilgileniyoruz», [[γέννησης]] «doğum» (*πιστοποιητικό γέννησης*: doğum belgesi), [[φαίνεστε]] «görünüyorsunuz», [[διαβατήριο]] «pasaport», [[μισθωτήριο]] «kira sözleşmesi», [[λογαριασμό ρεύματος]] «elektrik faturası», [[υπεύθυνη δήλωση]] «imzalı beyan», [[ιδιοκτήτη]] «ev sahibinin», [[σπουδών]] «öğrenim», [[ηλεκτρονικά]] «internetten», [[εξηγείτε]] «anlatıyorsunuz, açıklıyorsunuz».",
+          "en": "At the town hall Selin is sent from desk to desk. [[Θα ήθελα]] is the polite way to ask for something; learn it as a set phrase for now, the rule comes in stage 9. [[βεβαίωση κατοικίας]] is «residence certificate», [[ασανσέρ]] «lift», [[ασχολούμαστε]] «we deal with», [[γέννησης]] «of birth» (*πιστοποιητικό γέννησης*: birth certificate), [[φαίνεστε]] «you look, you seem», [[διαβατήριο]] «passport», [[μισθωτήριο]] «rental contract», [[λογαριασμό ρεύματος]] «electricity bill», [[υπεύθυνη δήλωση]] «signed statement», [[ιδιοκτήτη]] «of the owner», [[σπουδών]] «of studies», [[ηλεκτρονικά]] «online», [[εξηγείτε]] «you explain»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Belediye binası: girişte, sonra birinci katta.",
+            "en": "The town hall: at the entrance, then on the first floor."
+          },
+          "lines": [
+            {
+              "who": "Σελίν",
+              "el": "Καλημέρα σας. Θα ήθελα μια βεβαίωση κατοικίας.",
+              "tr": "Günaydın. Bir ikametgâh belgesi almak istiyorum.",
+              "en": "Good morning. I'd like a residence certificate."
+            },
+            {
+              "who": "Υπάλληλος στην είσοδο",
+              "el": "Αυτή η υπηρεσία δεν είναι εδώ. Πηγαίνετε στο γραφείο τρία, στον πρώτο όροφο.",
+              "tr": "Bu hizmet burada verilmiyor. Birinci kattaki üç numaralı büroya gidiyorsunuz.",
+              "en": "That service isn't here. Go to office three, on the first floor."
+            },
+            {
+              "who": "Υπάλληλος στο γραφείο 3",
+              "el": "Βεβαίωση κατοικίας; Εμείς εδώ ασχολούμαστε μόνο με τα πιστοποιητικά γέννησης. Βλέπετε εκείνη την πόρτα, δίπλα στο ασανσέρ;",
+              "tr": "İkametgâh belgesi mi? Biz burada yalnızca doğum belgeleriyle ilgileniyoruz. Asansörün yanındaki şu kapıyı görüyor musunuz?",
+              "en": "A residence certificate? Here we only deal with birth certificates. Do you see that door, next to the lift?"
+            },
+            {
+              "who": "Κυρία Φωτεινή",
+              "el": "Καλημέρα. Γιατί δεν κάθεστε; Φαίνεστε κουρασμένη.",
+              "tr": "Günaydın. Neden oturmuyorsunuz? Yorgun görünüyorsunuz.",
+              "en": "Good morning. Why don't you sit down? You look tired."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Λίγο, ναι. Από το πρωί πηγαίνω από γραφείο σε γραφείο.",
+              "tr": "Biraz, evet. Sabahtan beri büro büro dolaşıyorum.",
+              "en": "A little, yes. I've been going from office to office since this morning."
+            },
+            {
+              "who": "Κυρία Φωτεινή",
+              "el": "Έτσι ταλαιπωρούνται πολλοί. Τώρα όμως είστε στο σωστό γραφείο. Χρειάζεστε μια αίτηση και τρία δικαιολογητικά: το διαβατήριό σας, το μισθωτήριο και έναν λογαριασμό ρεύματος.",
+              "tr": "Çok kişi böyle eziyet çekiyor. Ama şimdi doğru bürodasınız. Bir başvuru formu ve üç belge gerekiyor: pasaportunuz, kira sözleşmesi ve bir elektrik faturası.",
+              "en": "Lots of people have that trouble. But now you're at the right desk. You need an application and three supporting documents: your passport, the rental contract and an electricity bill."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Το διαβατήριο και το μισθωτήριο τα έχω μαζί μου. Λογαριασμό όμως δεν έχω, γιατί μένω σε αυτό το σπίτι μόνο δύο εβδομάδες.",
+              "tr": "Pasaport ve kira sözleşmesi yanımda. Ama faturam yok, çünkü bu evde sadece iki haftadır oturuyorum.",
+              "en": "I have the passport and the contract with me. But I don't have a bill, because I've only been living in this flat for two weeks."
+            },
+            {
+              "who": "Κυρία Φωτεινή",
+              "el": "Τότε χρειαζόμαστε μια υπεύθυνη δήλωση του ιδιοκτήτη και ένα πιστοποιητικό σπουδών από το πανεπιστήμιο.",
+              "tr": "O zaman ev sahibinden imzalı bir beyan ve üniversiteden bir öğrenci belgesi gerekiyor.",
+              "en": "In that case we need a signed statement from the owner and a certificate of studies from the university."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Η αίτηση γίνεται μόνο εδώ;",
+              "tr": "Başvuru sadece burada mı yapılıyor?",
+              "en": "Can the application only be made here?"
+            },
+            {
+              "who": "Κυρία Φωτεινή",
+              "el": "Όχι, γίνεται και ηλεκτρονικά. Και μιλάτε πολύ καλά ελληνικά!",
+              "tr": "Hayır, internetten de yapılıyor. Bu arada Yunancayı çok iyi konuşuyorsunuz!",
+              "en": "No, it can be done online too. And you speak Greek very well!"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Ευχαριστώ! Κι εσείς τα εξηγείτε όλα πολύ ωραία.",
+              "tr": "Teşekkürler! Siz de her şeyi çok güzel anlatıyorsunuz.",
+              "en": "Thank you! And you explain everything very nicely."
+            },
+            {
+              "who": "Κυρία Φωτεινή",
+              "el": "Παρακαλώ. Βλεπόμαστε την άλλη εβδομάδα!",
+              "tr": "Rica ederim. Haftaya görüşürüz!",
+              "en": "You're welcome. See you next week!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Diyaloglara göre:",
+          "en": "According to the dialogues:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch04-q-wrong-bus",
+            "oknos-b1/ch04-q-documents"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Bu ve o: αυτός, εκείνος",
+        "en": "This and that: αυτός, εκείνος"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**αυτός** yakındaki şeyi gösterir («bu»), **εκείνος** uzaktakini («o»). Türkçede üç kelime var (bu, şu, o), Yunancada iki. Türkçede «bu durak» dersin. Yunancada araya **artikel** de girer: *αυτή η στάση*. İşaret kelimesi ve artikel, isimle aynı cinsiyette, sayıda ve hâlde olur.\nYer için *εδώ* (burada) ve *εκεί* (orada), zaman için *τώρα* (şimdi) ve *τότε* (o zaman) kullanılır. Cevapta *Τότε…* «o hâlde» anlamına da gelir.",
+          "en": "**αυτός** points to something near («this»), **εκείνος** to something far («that»). Unlike English, Greek keeps the **article** as well: *αυτή η στάση*, literally «this the stop». The demonstrative and the article match the noun in gender, number and case.\nFor place you have *εδώ* (here) and *εκεί* (there), for time *τώρα* (now) and *τότε* (then, at that time). In a reply, *Τότε…* can also mean «in that case»."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "yakın",
+              "en": "near"
+            },
+            {
+              "tr": "uzak",
+              "en": "far"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "eril",
+                "en": "masculine"
+              },
+              "αυτός ο δρόμος",
+              "εκείνος ο δρόμος"
+            ],
+            [
+              {
+                "tr": "dişil",
+                "en": "feminine"
+              },
+              "αυτή η στάση",
+              "εκείνη η στάση"
+            ],
+            [
+              {
+                "tr": "nötr",
+                "en": "neuter"
+              },
+              "αυτό το κτίριο",
+              "εκείνο το κτίριο"
+            ],
+            [
+              {
+                "tr": "eril, -i hâli",
+                "en": "masculine, accusative"
+              },
+              "αυτόν τον δρόμο",
+              "εκείνον τον δρόμο"
+            ],
+            [
+              {
+                "tr": "dişil, -i hâli",
+                "en": "feminine, accusative"
+              },
+              "αυτή τη στάση",
+              "εκείνη τη στάση"
+            ],
+            [
+              {
+                "tr": "çoğul",
+                "en": "plural"
+              },
+              "αυτά τα κτίρια",
+              "εκείνα τα κτίρια"
+            ]
+          ],
+          "note": {
+            "tr": "İsim olmadan da kullanılır: *Θέλω εκείνο* «Şunu istiyorum». Vurgu için: *αυτό εδώ το εισιτήριο, εκείνο εκεί το κτίριο*.",
+            "en": "They can also stand alone: *Θέλω εκείνο* «I want that one». For extra pointing: *αυτό εδώ το εισιτήριο, εκείνο εκεί το κτίριο*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Αυτή η στάση είναι για το πέντε. Εκείνη η στάση απέναντι είναι για το δεκαπέντε.",
+              "tr": "Bu durak beş numara için. Karşıdaki şu durak on beş için.",
+              "en": "This stop is for the five. That stop across the road is for the fifteen."
+            },
+            {
+              "el": "Βλέπετε εκείνον τον κύριο στο περίπτερο; Αυτός ξέρει όλη τη γειτονιά.",
+              "tr": "Büfedeki şu beyi görüyor musunuz? O bütün mahalleyi bilir.",
+              "en": "Do you see that man at the kiosk? He knows the whole neighbourhood.",
+              "note": {
+                "tr": "Tek başına *αυτός* «o (kişi)» demektir.",
+                "en": "On its own, *αυτός* means «he»."
+              }
+            },
+            {
+              "el": "Αυτή την εβδομάδα έχω μάθημα κάθε μέρα.",
+              "tr": "Bu hafta her gün dersim var.",
+              "en": "This week I have class every day."
+            },
+            {
+              "el": "Τότε η Θεσσαλονίκη δεν είχε μετρό. Τώρα έχει.",
+              "tr": "O zamanlar Selanik'te metro yoktu. Şimdi var.",
+              "en": "Back then Thessaloniki had no metro. Now it does."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Var mı, nerede mi? υπάρχει ve είναι",
+        "en": "Is there, or where is it? υπάρχει and είναι"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Türkçedeki «var» çoğu zaman **υπάρχει** (tekil) ya da **υπάρχουν** (çoğul), «yok» ise **δεν υπάρχει** olur. Bununla yeni bir şeyi tanıtırsın: *Υπάρχει ένα φαρμακείο εδώ κοντά.*\nBilinen, belirli bir şeyin **nerede** olduğunu ise **είναι** ile söylersin: *Το φαρμακείο είναι στη γωνία.* İpucu: isim *ο, η, το* ile geliyorsa ve yerini söylüyorsan *είναι* kullan.",
+          "en": "**υπάρχει** (singular) and **υπάρχουν** (plural) are «there is» and «there are». They bring in something new: *Υπάρχει ένα φαρμακείο εδώ κοντά.*\nTo say **where** a known, definite thing is, use **είναι**: *Το φαρμακείο είναι στη γωνία.* A good clue: if the noun has *ο, η, το* and you are giving its location, use *είναι*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "tekil",
+              "en": "singular"
+            },
+            {
+              "tr": "çoğul",
+              "en": "plural"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "var",
+                "en": "there is / are"
+              },
+              "υπάρχει ένας φούρνος",
+              "υπάρχουν δύο φούρνοι"
+            ],
+            [
+              {
+                "tr": "yok",
+                "en": "there isn't / aren't"
+              },
+              "δεν υπάρχει φούρνος",
+              "δεν υπάρχουν φούρνοι"
+            ],
+            [
+              {
+                "tr": "nerede",
+                "en": "where it is"
+              },
+              "ο φούρνος είναι εκεί",
+              "οι φούρνοι είναι εκεί"
+            ],
+            [
+              {
+                "tr": "geçmiş: vardı",
+                "en": "past: there was / were"
+              },
+              "υπήρχε",
+              "υπήρχαν"
+            ]
+          ],
+          "note": {
+            "tr": "Var olan şey cümlenin öznesidir, yalın hâlde durur: *υπάρχει ένας σταθμός* (*έναν* değil). Konuşmada *έχει* de «var» anlamında duyulur, ama o zaman isim -i hâline girer: *Στο κέντρο έχει πολλούς τουρίστες.*",
+            "en": "What exists is the subject, so it is in the nominative: *υπάρχει ένας σταθμός* (not *έναν*). In speech you also hear *έχει* for «there is», but then the noun is accusative: *Στο κέντρο έχει πολλούς τουρίστες.*"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "— Υπάρχει περίπτερο εδώ κοντά; — Ναι. Το περίπτερο είναι δίπλα στη στάση.",
+              "tr": "— Yakında büfe var mı? — Evet. Büfe durağın yanında.",
+              "en": "— Is there a kiosk near here? — Yes. The kiosk is next to the stop."
+            },
+            {
+              "el": "Στην πλατεία υπάρχουν δύο τράπεζες και ένας φούρνος.",
+              "tr": "Meydanda iki banka ve bir fırın var.",
+              "en": "There are two banks and a bakery in the square."
+            },
+            {
+              "el": "Σε αυτόν τον δρόμο δεν υπάρχει φαρμακείο.",
+              "tr": "Bu sokakta eczane yok.",
+              "en": "There is no chemist's in this street."
+            },
+            {
+              "el": "Η υπηρεσία είναι στον πρώτο όροφο.",
+              "tr": "Daire birinci katta.",
+              "en": "The department is on the first floor.",
+              "note": {
+                "tr": "Belirli isim (*η υπηρεσία*) + yer: *είναι*.",
+                "en": "A definite noun (*η υπηρεσία*) plus a place: *είναι*."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Nerede? Yer bildiren ifadeler",
+        "en": "Where? Place phrases"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "*σε, από, μέχρι, προς* edatlarından sonra isim **-i hâline** (accusative) girer. *σε* artikelle birleşir: *στον, στη(ν), στο*. Türkçede yer kelimesi isimden sonra gelir (bankanın karşısında); Yunancada önce yer kelimesi, sonra edat, sonra isim gelir: *απέναντι από την τράπεζα*.\n*δίπλα, κοντά* ve *ανάμεσα* kelimelerinden sonra *σε*, *απέναντι, μακριά* ve *πίσω* kelimelerinden sonra *από* gelir.",
+          "en": "After *σε, από, μέχρι, προς* the noun is in the **accusative**. *σε* merges with the article: *στον, στη(ν), στο*. To place something, put the place word first, then the preposition, then the noun: *απέναντι από την τράπεζα* «opposite the bank».\n*δίπλα, κοντά* and *ανάμεσα* take *σε*; *απέναντι, μακριά* and *πίσω* take *από*."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Yer ifadeleri",
+            "en": "Place phrases"
+          },
+          "head": [
+            "",
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              "σε",
+              {
+                "tr": "-de, -e",
+                "en": "in, at, to"
+              },
+              "στη γωνία"
+            ],
+            [
+              "από",
+              {
+                "tr": "-den",
+                "en": "from"
+              },
+              "από τον σταθμό"
+            ],
+            [
+              "μέχρι",
+              {
+                "tr": "-e kadar",
+                "en": "as far as"
+              },
+              "μέχρι το φανάρι"
+            ],
+            [
+              "προς",
+              {
+                "tr": "-e doğru",
+                "en": "towards"
+              },
+              "προς τη θάλασσα"
+            ],
+            [
+              "δίπλα σε",
+              {
+                "tr": "yanında",
+                "en": "next to"
+              },
+              "δίπλα στο ασανσέρ"
+            ],
+            [
+              "κοντά σε",
+              {
+                "tr": "yakınında",
+                "en": "near"
+              },
+              "κοντά στην πλατεία"
+            ],
+            [
+              "ανάμεσα σε",
+              {
+                "tr": "arasında",
+                "en": "between"
+              },
+              "ανάμεσα στα δύο σπίτια"
+            ],
+            [
+              "μακριά από",
+              {
+                "tr": "uzağında",
+                "en": "far from"
+              },
+              "μακριά από το κέντρο"
+            ],
+            [
+              "απέναντι από",
+              {
+                "tr": "karşısında",
+                "en": "opposite"
+              },
+              "απέναντι από την τράπεζα"
+            ],
+            [
+              "πίσω από",
+              {
+                "tr": "arkasında",
+                "en": "behind"
+              },
+              "πίσω από το δημαρχείο"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Πηγαίνετε μέχρι την πλατεία και στρίβετε αριστερά.",
+              "tr": "Meydana kadar gidip sola dönüyorsunuz.",
+              "en": "Go as far as the square and turn left."
+            },
+            {
+              "el": "Το δημαρχείο είναι ανάμεσα στο μουσείο και στο πάρκο.",
+              "tr": "Belediye binası müze ile parkın arasında.",
+              "en": "The town hall is between the museum and the park."
+            },
+            {
+              "el": "Ο φούρνος είναι κοντά στο σπίτι μου, αλλά μακριά από τη στάση.",
+              "tr": "Fırın evime yakın ama duraktan uzak.",
+              "en": "The bakery is near my home but far from the stop."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Dişil ama -ος: η οδός, η λεωφόρος",
+        "en": "Feminine in -ος: η οδός, η λεωφόρος"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "*η οδός* (sokak, cadde) ve *η λεωφόρος* (bulvar) eril gibi görünür ama **dişildir**. Ekleri *ο δρόμος* gibidir; artikel ve sıfat ise dişil kalır: *η μεγάλη λεωφόρος*. Bu kelimeler yol tarifinde ve adreslerde çok geçer.",
+          "en": "*η οδός* (street) and *η λεωφόρος* (avenue) look masculine but are **feminine**. Their endings are those of *ο δρόμος*, but the article and adjective stay feminine: *η μεγάλη λεωφόρος*. You meet them all the time in directions and addresses."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Dişil -ος: η λεωφόρος",
+            "en": "A feminine -ος noun: η λεωφόρος"
+          },
+          "head": [
+            "",
+            {
+              "tr": "tekil",
+              "en": "singular"
+            },
+            {
+              "tr": "çoğul",
+              "en": "plural"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın",
+                "en": "nominative"
+              },
+              "η λεωφόρος",
+              "οι λεωφόροι"
+            ],
+            [
+              {
+                "tr": "-i hâli",
+                "en": "accusative"
+              },
+              "τη λεωφόρο",
+              "τις λεωφόρους"
+            ],
+            [
+              {
+                "tr": "-in hâli",
+                "en": "genitive"
+              },
+              "της λεωφόρου",
+              "των λεωφόρων"
+            ]
+          ],
+          "note": {
+            "tr": "*η οδός* aynı şekilde: *της οδού, οι οδοί, τις οδούς*. *η είσοδος* (giriş) ve *η έξοδος* (çıkış) da dişildir; -in hâlinde vurgu kayar: *της εισόδου, της εξόδου*. Adreste sokağın adı -in hâlindedir: *στην οδό Αριστοτέλους*.",
+            "en": "*η οδός* works the same way: *της οδού, οι οδοί, τις οδούς*. *η είσοδος* (entrance) and *η έξοδος* (exit) are feminine too; the stress moves in the genitive: *της εισόδου, της εξόδου*. In an address the street name is in the genitive: *στην οδό Αριστοτέλους*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Το γραφείο μου είναι στην οδό Αριστοτέλους.",
+              "tr": "Ofisim Aristotelous Sokağı'nda.",
+              "en": "My office is in Aristotelous Street."
+            },
+            {
+              "el": "Η στάση είναι στο τέλος της μεγάλης λεωφόρου.",
+              "tr": "Durak büyük bulvarın sonunda.",
+              "en": "The stop is at the end of the big avenue.",
+              "note": {
+                "tr": "Sıfat dişil (*μεγάλης*), isim *-ου* ile (*λεωφόρου*).",
+                "en": "The adjective is feminine (*μεγάλης*); the noun ends in *-ου* (*λεωφόρου*)."
+              }
+            },
+            {
+              "el": "Στη Θεσσαλονίκη υπάρχουν πολλές μεγάλες λεωφόροι.",
+              "tr": "Selanik'te birçok büyük bulvar var.",
+              "en": "There are many big avenues in Thessaloniki.",
+              "note": {
+                "tr": "Sıfat dişil çoğul (*μεγάλες*), isim *-οι* ile (*λεωφόροι*).",
+                "en": "The adjective is feminine plural (*μεγάλες*); the noun ends in *-οι* (*λεωφόροι*)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Nasıl? Sıfattan zarf yapmak",
+        "en": "How? Making adverbs from adjectives"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bir işin **nasıl** yapıldığını söylemek için sıfatın sonundaki *-ος* yerine **-α** koy: *γρήγορος → γρήγορα*. Zarf hiç değişmez. Türkçede «hızlı araba» ve «hızlı gidiyor» aynı kelimedir; Yunancada değil: *ένα γρήγορο λεωφορείο*, ama *πηγαίνει γρήγορα*. Vurgu sıfattaki yerinde kalır.",
+          "en": "To say **how** something is done, replace the *-ος* of the adjective with **-α**: *γρήγορος → γρήγορα*. It is the Greek «-ly», and it never changes: *ένα γρήγορο λεωφορείο* «a fast bus», but *πηγαίνει γρήγορα* «it goes fast». The stress stays where it is in the adjective."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "sıfat",
+              "en": "adjective"
+            },
+            {
+              "tr": "zarf",
+              "en": "adverb"
+            },
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "ήσυχος",
+              "ήσυχα",
+              {
+                "tr": "sakince",
+                "en": "quietly"
+              }
+            ],
+            [
+              "γρήγορος",
+              "γρήγορα",
+              {
+                "tr": "hızlıca",
+                "en": "quickly"
+              }
+            ],
+            [
+              "αργός",
+              "αργά",
+              {
+                "tr": "yavaşça; geç",
+                "en": "slowly; late"
+              }
+            ],
+            [
+              "εύκολος",
+              "εύκολα",
+              {
+                "tr": "kolayca",
+                "en": "easily"
+              }
+            ],
+            [
+              "συχνός",
+              "συχνά",
+              {
+                "tr": "sık sık",
+                "en": "often"
+              }
+            ],
+            [
+              "ευγενικός",
+              "ευγενικά",
+              {
+                "tr": "kibarca",
+                "en": "politely"
+              }
+            ],
+            [
+              "καλός",
+              "καλά",
+              {
+                "tr": "iyi",
+                "en": "well"
+              }
+            ],
+            [
+              "ωραίος",
+              "ωραία",
+              {
+                "tr": "güzelce",
+                "en": "nicely"
+              }
+            ],
+            [
+              "πολύς",
+              "πολύ",
+              {
+                "tr": "çok",
+                "en": "very, a lot"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "*πολύ* kuraldışıdır. Hâl hatır cevabında zarf kullanılır: *Είμαι καλά* «İyiyim».",
+            "en": "*πολύ* is the exception. To say how you are, use the adverb: *Είμαι καλά* «I'm fine»."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Η υπάλληλος μιλάει αργά και ευγενικά.",
+              "tr": "Memur yavaş ve kibar konuşuyor.",
+              "en": "The clerk speaks slowly and politely."
+            },
+            {
+              "el": "Σε αυτή τη γειτονιά ζούμε ήσυχα.",
+              "tr": "Bu mahallede sakin bir hayat yaşıyoruz.",
+              "en": "We live quietly in this neighbourhood."
+            },
+            {
+              "el": "Τα λεωφορεία περνάνε συχνά.",
+              "tr": "Otobüsler sık geçiyor.",
+              "en": "The buses come often."
+            },
+            {
+              "el": "Με το μετρό πάμε πιο γρήγορα.",
+              "tr": "Metroyla daha hızlı gideriz.",
+              "en": "We get there faster by metro.",
+              "note": {
+                "tr": "*πιο γρήγορα* şimdilik kalıp; kuralı 5. aşamada.",
+                "en": "*πιο γρήγορα* is a set phrase for now; the rule comes in stage 5."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "-μαι ile biten fiiller: dört tip",
+        "en": "Verbs in -μαι: four types"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "*έρχομαι* ve *κάθομαι* fiillerini biliyorsun. Bu **-μαι** ailesinin dört tipi var: *-ομαι* (*χρειάζομαι*), *-άμαι* (*θυμάμαι*), *-ιέμαι* (*βαριέμαι*) ve *-ούμαι* (*ταλαιπωρούμαι*). Hepsinde «biz» biçimi *-μαστε*, «onlar» biçimi *-νται* ile biter. *-ομαι* ve *-άμαι* tiplerinde «biz» biçiminde vurgu *-ό-* hecesine kayar: *χρειαζόμαστε, θυμόμαστε*.",
+          "en": "You already know *έρχομαι* and *κάθομαι*. This **-μαι** family has four types: *-ομαι* (*χρειάζομαι*), *-άμαι* (*θυμάμαι*), *-ιέμαι* (*βαριέμαι*) and *-ούμαι* (*ταλαιπωρούμαι*). In all of them «we» ends in *-μαστε* and «they» in *-νται*. In the *-ομαι* and *-άμαι* types the stress of «we» moves to *-ό-*: *χρειαζόμαστε, θυμόμαστε*."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "-ομαι: χρειάζομαι",
+            "en": "-ομαι: χρειάζομαι"
+          },
+          "head": [
+            "",
+            "χρειάζομαι"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "χρειάζομαι"
+            ],
+            [
+              "εσύ",
+              "χρειάζεσαι"
+            ],
+            [
+              "αυτός, αυτή",
+              "χρειάζεται"
+            ],
+            [
+              "εμείς",
+              "χρειαζόμαστε"
+            ],
+            [
+              "εσείς",
+              "χρειάζεστε / χρειαζόσαστε"
+            ],
+            [
+              "αυτοί, αυτές",
+              "χρειάζονται"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "-άμαι: θυμάμαι",
+            "en": "-άμαι: θυμάμαι"
+          },
+          "head": [
+            "",
+            "θυμάμαι"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "θυμάμαι"
+            ],
+            [
+              "εσύ",
+              "θυμάσαι"
+            ],
+            [
+              "αυτός, αυτή",
+              "θυμάται"
+            ],
+            [
+              "εμείς",
+              "θυμόμαστε"
+            ],
+            [
+              "εσείς",
+              "θυμάστε / θυμόσαστε"
+            ],
+            [
+              "αυτοί, αυτές",
+              "θυμούνται"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "-ιέμαι: βαριέμαι",
+            "en": "-ιέμαι: βαριέμαι"
+          },
+          "head": [
+            "",
+            "βαριέμαι"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "βαριέμαι"
+            ],
+            [
+              "εσύ",
+              "βαριέσαι"
+            ],
+            [
+              "αυτός, αυτή",
+              "βαριέται"
+            ],
+            [
+              "εμείς",
+              "βαριόμαστε"
+            ],
+            [
+              "εσείς",
+              "βαριέστε / βαριόσαστε"
+            ],
+            [
+              "αυτοί, αυτές",
+              "βαριούνται"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "-ούμαι: ταλαιπωρούμαι",
+            "en": "-ούμαι: ταλαιπωρούμαι"
+          },
+          "head": [
+            "",
+            "ταλαιπωρούμαι"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "ταλαιπωρούμαι"
+            ],
+            [
+              "εσύ",
+              "ταλαιπωρείσαι"
+            ],
+            [
+              "αυτός, αυτή",
+              "ταλαιπωρείται"
+            ],
+            [
+              "εμείς",
+              "ταλαιπωρούμαστε"
+            ],
+            [
+              "εσείς",
+              "ταλαιπωρείστε"
+            ],
+            [
+              "αυτοί, αυτές",
+              "ταλαιπωρούνται"
+            ]
+          ],
+          "note": {
+            "tr": "Bu tipte «ben, biz, onlar» biçimleri *ου*, «sen, o, siz» biçimleri *ει* ile yazılır.",
+            "en": "In this type «I, we, they» are spelt with *ου*, and «you, he/she, you plural» with *ει*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Χρειάζομαι δύο εισιτήρια.",
+              "tr": "İki bilete ihtiyacım var.",
+              "en": "I need two tickets.",
+              "note": {
+                "tr": "*χρειάζομαι* doğrudan nesne alır.",
+                "en": "*χρειάζομαι* takes a direct object."
+              }
+            },
+            {
+              "el": "— Θυμάστε τον αριθμό του λεωφορείου; — Όχι, δεν τον θυμάμαι.",
+              "tr": "— Otobüsün numarasını hatırlıyor musunuz? — Hayır, hatırlamıyorum.",
+              "en": "— Do you remember the bus number? — No, I don't."
+            },
+            {
+              "el": "Στην ουρά όλοι βαριούνται και κουράζονται.",
+              "tr": "Kuyrukta herkes sıkılıyor ve yoruluyor.",
+              "en": "In the queue everyone gets bored and tired.",
+              "note": {
+                "tr": "[[ουρά]] «kuyruk».",
+                "en": "[[ουρά]] means «queue»."
+              }
+            },
+            {
+              "el": "Εμείς ταλαιπωρούμαστε κάθε πρωί στη στάση.",
+              "tr": "Biz her sabah durakta eziyet çekiyoruz.",
+              "en": "We have a hard time at the stop every morning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "-ω ve -μαι: aynı fiilin iki yüzü",
+        "en": "-ω and -μαι: two sides of one verb"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bazı fiillerin hem *-ω* hem *-μαι* biçimi var. *-ω* biçimi bir başkasına ya da bir şeye yapılan işi anlatır: *χτενίζω την κόρη μου* «kızımın saçını tarıyorum». *-μαι* biçimi üç şey anlatabilir: işi **kendine** yapmak (*χτενίζομαι* «saçımı tarıyorum»), işi **birbirine** yapmak (*βλεπόμαστε* «görüşüyoruz») ya da **edilgen** bir anlam (*τα εισιτήρια πουλιούνται* «biletler satılıyor»).\nBazı fiillerin ise *-ω* biçimi hiç yok: *έρχομαι, χρειάζομαι, θυμάμαι*. Bunlar biçimce *-μαι* ama anlamca etkendir (işi özne yapar); olduğu gibi öğren.",
+          "en": "Some verbs have both an *-ω* and a *-μαι* form. The *-ω* form acts on someone or something else: *χτενίζω την κόρη μου* «I comb my daughter's hair». The *-μαι* form can mean three things: doing it to **yourself** (*χτενίζομαι* «I comb my hair»), doing it to **each other** (*βλεπόμαστε* «we see each other»), or a **passive** (*τα εισιτήρια πουλιούνται* «tickets are sold»).\nOther verbs have no *-ω* form at all: *έρχομαι, χρειάζομαι, θυμάμαι*. They look like the rest but are active in meaning; learn them as they are."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "-ω ve -μαι çiftleri",
+            "en": "-ω and -μαι pairs"
+          },
+          "head": [
+            "-ω",
+            "-μαι",
+            {
+              "tr": "-μαι biçiminin anlamı",
+              "en": "meaning of the -μαι form"
+            }
+          ],
+          "rows": [
+            [
+              "χτενίζω",
+              "χτενίζομαι",
+              {
+                "tr": "saçımı tarıyorum",
+                "en": "I comb my hair"
+              }
+            ],
+            [
+              "κουράζω",
+              "κουράζομαι",
+              {
+                "tr": "yoruluyorum",
+                "en": "I get tired"
+              }
+            ],
+            [
+              "ταλαιπωρώ",
+              "ταλαιπωρούμαι",
+              {
+                "tr": "eziyet çekiyorum",
+                "en": "I go through hassle"
+              }
+            ],
+            [
+              "βλέπω",
+              "βλεπόμαστε",
+              {
+                "tr": "görüşüyoruz",
+                "en": "we see each other"
+              }
+            ],
+            [
+              "πουλάω",
+              "πουλιέται",
+              {
+                "tr": "satılıyor",
+                "en": "it is sold"
+              }
+            ],
+            [
+              "—",
+              "έρχομαι",
+              {
+                "tr": "geliyorum",
+                "en": "I come"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ο υπάλληλος ταλαιπωρεί τον κόσμο. Ο κόσμος ταλαιπωρείται.",
+              "tr": "Memur insanları uğraştırıyor. İnsanlar eziyet çekiyor.",
+              "en": "The clerk gives people a hard time. People suffer.",
+              "note": {
+                "tr": "Aynı fiil, iki biçim: eziyet **eden** ve eziyet **çeken**.",
+                "en": "One verb, two forms: the one who **causes** the hassle and the one who **has** it."
+              }
+            },
+            {
+              "el": "Πρώτα χτενίζω την κόρη μου και μετά χτενίζομαι.",
+              "tr": "Önce kızımın saçını tarıyorum, sonra kendi saçımı.",
+              "en": "First I comb my daughter's hair, then my own.",
+              "note": {
+                "tr": "*-ω* + nesne: başkasına; *-μαι*: kendine.",
+                "en": "*-ω* + object: to someone else; *-μαι*: to yourself."
+              }
+            },
+            {
+              "el": "Τα εισιτήρια πουλιούνται στο περίπτερο.",
+              "tr": "Biletler büfede satılıyor.",
+              "en": "Tickets are sold at the kiosk.",
+              "note": {
+                "tr": "*πουλάω* «satmak» → *πουλιούνται* «satılıyorlar»: *-ιέμαι* tipi.",
+                "en": "*πουλάω* «sell» → *πουλιούνται* «they are sold»: the *-ιέμαι* type."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b1/ch04-sygkoinonia",
+            "oknos-b1/ch04-leoforeio",
+            "oknos-b1/ch04-metro",
+            "oknos-b1/ch04-eisitirio",
+            "oknos-b1/ch04-diadromi",
+            "oknos-b1/ch04-stasi",
+            "oknos-b1/ch04-katevaino",
+            "oknos-b1/ch04-odos",
+            "oknos-b1/ch04-leoforos",
+            "oknos-b1/ch04-plateia",
+            "oknos-b1/ch04-gonia",
+            "oknos-b1/ch04-fanari",
+            "oknos-b1/ch04-dimos",
+            "oknos-b1/ch04-dimarcheio",
+            "oknos-b1/ch04-ypiresia",
+            "oknos-b1/ch04-ypallilos",
+            "oknos-b1/ch04-aitisi",
+            "oknos-b1/ch04-vevaiosi",
+            "oknos-b1/ch04-pistopoiitiko",
+            "oknos-b1/ch04-dikaiologitiko",
+            "oknos-b1/ch04-chreiazomai",
+            "oknos-b1/ch04-kourazomai",
+            "oknos-b1/ch04-variemai",
+            "oknos-b1/ch04-talaiporoumai"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Türkçedeki -il-, -in-, -iş- ekleri yardım eder.** *κουράζομαι* «yorulmak», *χτενίζομαι* «taranmak», *βλεπόμαστε* «görüşmek», *πουλιέται* «satılmak». Ama her zaman birebir değil: *έρχομαι* sadece «gelmek» demek, *θυμάμαι* «hatırlamak». Hâl ekine de dikkat: Türkçede «köpek**ten** korkmak», Yunancada edat yok: *φοβάμαι τα σκυλιά*.",
+          "en": "**The -μαι form often matches an English «get» or «be …ed».** *κουράζομαι* «get tired», *ντύνομαι* «get dressed», *πουλιέται* «is sold». But not always: *έρχομαι* is simply «come» and *θυμάμαι* «remember». And no preposition where English has one: *φοβάμαι τα σκυλιά* «I'm afraid **of** dogs»."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Sık yapılan hatalar.** Artikeli unutma: «αυτό στάση» değil, *αυτή η στάση*. «ο λεωφόρος» değil, *η λεωφόρος*. «σε το κέντρο» değil, *στο κέντρο*. «Biz» biçiminde vurgu kayar: «έρχομαστε» değil, *ερχόμαστε*; «θυμάμαστε» değil, *θυμόμαστε*.",
+          "en": "**Typical mistakes.** Do not drop the article: not «αυτό στάση» but *αυτή η στάση*. Not «ο λεωφόρος» but *η λεωφόρος*. Not «σε το κέντρο» but *στο κέντρο*. In the «we» form the stress moves: not «έρχομαστε» but *ερχόμαστε*; not «θυμάμαστε» but *θυμόμαστε*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda: Doğru mu, Yanlış mı?** Önce cümleleri oku, sonra metinde ilgili yeri bul. Metin ve cümle çoğu zaman aynı şeyi farklı kelimelerle söyler (*δωρεάν* = para ödemiyorsun). *μόνο, και, όχι, δεν* kelimelerine dikkat et. Metinde gördüğün bir sayı başka bir şeyin sayısı olabilir: gün mü, saat mi, avro mu?",
+          "en": "**In the exam: true or false.** Read the statements first, then find the matching place in the text. The statement often says the same thing in other words (*δωρεάν* = you pay nothing). Watch *μόνο, και, όχι, δεν*. A number you saw in the text may count something else: days, hours or euros?",
+          "exam_task": "b1keg.reading.tf"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch04-try-demonstrative",
+            "oknos-b1/ch04-try-yparxei",
+            "oknos-b1/ch04-try-place",
+            "oknos-b1/ch04-try-adverb",
+            "oknos-b1/ch04-try-mediopassive"
+          ]
+        }
+      ]
+    }
+  ]
+}

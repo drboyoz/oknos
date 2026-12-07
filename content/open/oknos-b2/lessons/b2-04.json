@@ -1,0 +1,847 @@
+{
+  "id": "oknos-b2.b2-04",
+  "curriculum": "oknos-b2",
+  "stage": "b2-04",
+  "level": "B2",
+  "title": {
+    "tr": "Herkese bir çatı: kira, yurt ve iki ayrı gelecek zaman",
+    "en": "A roof for everyone: rent, student halls and two kinds of future"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde barınma sorunlarını konuşacaksın: planlarını ve tahminlerini anlatacak, öğüt verecek, bir ofisi telefonla arayacak ve resmî bir şikâyet yazısı yazacaksın.\n\nAnahtar nokta: Yunancada gelecek zaman ikiye ayrılır. **θα ψάξω** tek bir işi, **θα ψάχνω** ise süren ya da tekrarlanan işi anlatır.",
+          "en": "In this chapter you will talk about housing problems: you will talk about your plans and predictions, give advice, phone an office and write a formal complaint.\n\nThe key point: Greek has two futures. **θα ψάξω** is for one complete action, **θα ψάχνω** for an action that goes on or repeats."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Okumadan önce kendi şehrini düşün ve yüksek sesle cevap ver:\n*Πού μένουν οι φοιτητές στην πόλη σου;*\n*Πόσο κοστίζει ένα μικρό διαμέρισμα;*\n*Τι νομίζεις ότι θα γίνει με τα ενοίκια σε πέντε χρόνια;*",
+          "en": "Before you read, think about your own town and answer aloud:\n*Πού μένουν οι φοιτητές στην πόλη σου;*\n*Πόσο κοστίζει ένα μικρό διαμέρισμα;*\n*Τι νομίζεις ότι θα γίνει με τα ενοίκια σε πέντε χρόνια;*"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Maria bir çatı arıyor",
+        "en": "Maria is looking for a roof"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Maria Patras'ta birinci sınıfta; yurtta henüz yeri yok. [[πρωτοετής]] birinci sınıf öğrencisi, [[βεβαίωση σπουδών]] öğrenci belgesi, [[εκκαθαριστικό]] vergi dairesinin gelir dökümü demek. *Θα ήθελα…* ve *Καλό θα ήταν να…* (…iyi olur) şimdilik kalıp olarak öğren; bu kipin kuralı B2 · 8 bölümünde. *Περιμένετε στη γραμμή* (hatta kalın) da hazır bir telefon kalıbı.",
+          "en": "Maria is a first-year student in Patras and has no place in the student halls yet. [[πρωτοετής]] means first-year, [[βεβαίωση σπουδών]] a certificate of studies, [[εκκαθαριστικό]] a tax statement showing income. Learn *Θα ήθελα…* and *Καλό θα ήταν να…* (it would be a good idea to…) as set phrases for now; the rule for this mood comes in B2 · 8. *Περιμένετε στη γραμμή* (hold the line) is a stock telephone phrase."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Maria üniversitenin barınma ofisini arıyor.",
+            "en": "Maria phones the university housing office."
+          },
+          "lines": [
+            {
+              "who": "Υπάλληλος",
+              "el": "Γραφείο Στέγασης, καλημέρα σας.",
+              "tr": "Barınma Ofisi, günaydın.",
+              "en": "Housing Office, good morning."
+            },
+            {
+              "who": "Μαρία",
+              "el": "Καλημέρα σας. Λέγομαι Μαρία Αντωνίου και είμαι πρωτοετής στο Φυσικό. Θα ήθελα να μιλήσω με την κυρία Ζέρβα, την υπεύθυνη για τις εστίες.",
+              "tr": "Günaydın. Adım Maria Andoniu, Fizik bölümünde birinci sınıftayım. Yurtlardan sorumlu Bayan Zerva ile görüşmek istiyordum.",
+              "en": "Good morning. My name is Maria Antoniou and I'm a first-year physics student. I'd like to speak to Mrs Zerva, who is in charge of the halls."
+            },
+            {
+              "who": "Υπάλληλος",
+              "el": "Περιμένετε στη γραμμή, παρακαλώ… Λυπάμαι, η κυρία Ζέρβα έχει συνάντηση. Θέλετε να αφήσετε μήνυμα ή μπορώ να σας βοηθήσω εγώ;",
+              "tr": "Hatta kalın lütfen… Üzgünüm, Bayan Zerva toplantıda. Mesaj mı bırakmak istersiniz, yoksa ben yardımcı olabilir miyim?",
+              "en": "Hold the line, please… I'm sorry, Mrs Zerva is in a meeting. Would you like to leave a message, or can I help you?"
+            },
+            {
+              "who": "Μαρία",
+              "el": "Ίσως μπορείτε κι εσείς. Περιμένω απάντηση για την εστία εδώ και τρεις εβδομάδες.",
+              "tr": "Belki siz de yardımcı olabilirsiniz. Üç haftadır yurt için cevap bekliyorum.",
+              "en": "Perhaps you can. I've been waiting for an answer about the halls for three weeks."
+            },
+            {
+              "who": "Υπάλληλος",
+              "el": "Τα αποτελέσματα θα ανακοινωθούν την Παρασκευή. Θα τα βρείτε στην ιστοσελίδα μας.",
+              "tr": "Sonuçlar cuma günü açıklanacak. İnternet sayfamızda bulacaksınız.",
+              "en": "The results will be announced on Friday. You'll find them on our website."
+            },
+            {
+              "who": "Μαρία",
+              "el": "Θα πάρω θέση, τι λέτε;",
+              "tr": "Sizce yer alabilecek miyim?",
+              "en": "Will I get a place, do you think?"
+            },
+            {
+              "who": "Υπάλληλος",
+              "el": "Δεν μπορώ να σας το υποσχεθώ. Οι αιτήσεις είναι πολλές, οπότε μάλλον θα μπείτε στη λίστα αναμονής.",
+              "tr": "Buna söz veremem. Başvuru çok, o yüzden büyük ihtimalle bekleme listesine gireceksiniz.",
+              "en": "I can't promise you that. There are a lot of applications, so you'll probably go on the waiting list."
+            },
+            {
+              "who": "Μαρία",
+              "el": "Και ως τότε; Με τέτοια ενοίκια δεν θα μπορώ να πληρώνω σπίτι κάθε μήνα.",
+              "tr": "Peki o zamana kadar? Bu kiralarla her ay ev parası ödeyemem.",
+              "en": "And until then? With rents like these I won't be able to pay for a flat every month."
+            },
+            {
+              "who": "Υπάλληλος",
+              "el": "Σας καταλαβαίνω. Καλό θα ήταν να ρωτήσετε και στον δήμο. Ο δήμος ξεκινάει ένα νέο πρόγραμμα: άδεια δημοτικά κτίρια θα γίνουν διαμερίσματα με προσιτό ενοίκιο.",
+              "tr": "Sizi anlıyorum. Belediyeye de sormanız iyi olur. Belediye yeni bir program başlatıyor: boş belediye binaları uygun kiralı dairelere dönüşecek.",
+              "en": "I understand. It would be a good idea to ask at the town hall too. The municipality is starting a new programme: empty municipal buildings will become flats at an affordable rent."
+            },
+            {
+              "who": "Μαρία",
+              "el": "Πότε θα είναι έτοιμα;",
+              "tr": "Ne zaman hazır olacaklar?",
+              "en": "When will they be ready?"
+            },
+            {
+              "who": "Υπάλληλος",
+              "el": "Τα πρώτα κλειδιά θα δοθούν του χρόνου. Εκεί θα στεγάζονται φοιτητές και οικογένειες με χαμηλό εισόδημα.",
+              "tr": "İlk anahtarlar gelecek yıl teslim edilecek. Oralarda öğrenciler ve düşük gelirli aileler barınacak.",
+              "en": "The first keys will be handed over next year. Students and families on low incomes will be housed there."
+            },
+            {
+              "who": "Μαρία",
+              "el": "Υπάρχουν προϋποθέσεις;",
+              "tr": "Şartları var mı?",
+              "en": "Are there any conditions?"
+            },
+            {
+              "who": "Υπάλληλος",
+              "el": "Βέβαια. Θα χρειαστείτε βεβαίωση σπουδών και το εκκαθαριστικό των γονιών σας. Τη λίστα με τα δικαιολογητικά θα σας τη στείλω σήμερα.",
+              "tr": "Elbette. Öğrenci belgesi ve anne babanızın vergi dökümü gerekecek. Gerekli belgelerin listesini size bugün göndereceğim.",
+              "en": "Of course. You'll need a certificate of studies and your parents' tax statement. I'll send you the list of documents today."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Ertesi gün Maria evsizler için açılan bir gündüz merkezine uğruyor. [[ξενώνας]] barınma evi, [[κλειδαριά]] kilit, [[κουβέρτες]] battaniyeler demek. *Ας τον πούμε…* (diyelim ki adı…) şimdilik kalıp; *ας* konusu B2 · 12 bölümünde. *Οι άστεγοι* (evsizler) da şimdilik böyle öğren; sıfatın isim gibi kullanılması B2 · 10 bölümünde.",
+          "en": "The next day Maria drops in at a day centre for homeless people. [[ξενώνας]] is a hostel, [[κλειδαριά]] a lock, [[κουβέρτες]] blankets. *Ας τον πούμε…* (let's call him…) is a set phrase for now; *ας* comes in B2 · 12. Learn *οι άστεγοι* (the homeless) as it is, too; adjectives used as nouns come in B2 · 10."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Gönüllü Thodoris beş yıldır merkezde çalışıyor.",
+            "en": "Thodoris has been volunteering at the centre for five years."
+          },
+          "lines": [
+            {
+              "who": "Μαρία",
+              "el": "Τι ακριβώς προσφέρει το κέντρο;",
+              "tr": "Merkez tam olarak ne sunuyor?",
+              "en": "What exactly does the centre offer?"
+            },
+            {
+              "who": "Θοδωρής",
+              "el": "Το πρωί οι άστεγοι μπορούν να κάνουν ντους, να πλύνουν τα ρούχα τους και να φάνε ένα ζεστό πιάτο. Το βράδυ όμως κλείνουμε και πολλοί δεν έχουν πού να κοιμηθούν.",
+              "tr": "Sabahları evsizler duş alabiliyor, çamaşırlarını yıkayabiliyor ve sıcak bir yemek yiyebiliyor. Ama akşam kapatıyoruz ve birçoğunun uyuyacak yeri yok.",
+              "en": "In the mornings homeless people can have a shower, wash their clothes and eat a hot meal. But in the evening we close, and many have nowhere to sleep."
+            },
+            {
+              "who": "Μαρία",
+              "el": "Πώς βρίσκεται κάποιος στον δρόμο;",
+              "tr": "İnsan nasıl sokakta kalır?",
+              "en": "How does someone end up on the street?"
+            },
+            {
+              "who": "Θοδωρής",
+              "el": "Θα σου πω για έναν άντρα, ας τον πούμε Στέλιο. Έχει δουλειά, έχει σπίτι, όλα πάνε καλά. Και ξαφνικά η εταιρεία του κλείνει. Ψάχνει παντού, αλλά δεν βρίσκει τίποτα. Το ενοίκιο δεν μπορεί πια να το πληρώνει, και ένα βράδυ γυρίζει και βλέπει καινούρια κλειδαριά στην πόρτα.",
+              "tr": "Sana bir adamı anlatayım, adı Stelios olsun. İşi var, evi var, her şey yolunda. Ve birden şirketi kapanıyor. Her yerde iş arıyor ama hiçbir şey bulamıyor. Kirayı artık ödeyemiyor ve bir akşam dönünce kapıda yeni bir kilit görüyor.",
+              "en": "Let me tell you about a man, let's call him Stelios. He has a job, he has a home, everything is fine. And suddenly his company closes down. He looks everywhere but finds nothing. He can't pay the rent any more, and one evening he comes home and sees a new lock on the door."
+            },
+            {
+              "who": "Μαρία",
+              "el": "Τι θα γίνει τώρα με αυτόν;",
+              "tr": "Şimdi ona ne olacak?",
+              "en": "What will happen to him now?"
+            },
+            {
+              "who": "Θοδωρής",
+              "el": "Από τον Ιανουάριο θα μένει σε έναν ξενώνα του δήμου και θα ψάχνει δουλειά. Νομίζω ότι θα τα καταφέρει.",
+              "tr": "Ocaktan itibaren belediyenin bir barınma evinde kalacak ve iş arayacak. Bence başaracak.",
+              "en": "From January he'll be living in a municipal hostel and looking for work. I think he'll make it."
+            },
+            {
+              "who": "Μαρία",
+              "el": "Και οι άλλοι;",
+              "tr": "Ya diğerleri?",
+              "en": "And the others?"
+            },
+            {
+              "who": "Θοδωρής",
+              "el": "Χωρίς παρέμβαση του κράτους, οι άστεγοι μάλλον θα γίνουν περισσότεροι. Η ανεργία και η ανασφάλεια δεν θα εξαφανιστούν από τη μια μέρα στην άλλη. Οι άνθρωποι χρειάζονται στήριξη και επιδότηση ενοικίου. Η ευθύνη δεν είναι μόνο των εθελοντών.",
+              "tr": "Devlet müdahale etmezse evsizlerin sayısı büyük ihtimalle artacak. İşsizlik ve güvencesizlik bir günde yok olmayacak. İnsanların desteğe ve kira yardımına ihtiyacı var. Sorumluluk yalnız gönüllülerin değil.",
+              "en": "Without action from the state, there will probably be more homeless people. Unemployment and insecurity won't disappear overnight. People need support and a rent subsidy. The responsibility isn't only the volunteers'."
+            },
+            {
+              "who": "Μαρία",
+              "el": "Μπορώ να βοηθήσω κι εγώ;",
+              "tr": "Ben de yardım edebilir miyim?",
+              "en": "Can I help too?"
+            },
+            {
+              "who": "Θοδωρής",
+              "el": "Φυσικά. Το Σάββατο μοιράζουμε κουβέρτες. Θα έρθεις;",
+              "tr": "Tabii. Cumartesi battaniye dağıtıyoruz. Gelecek misin?",
+              "en": "Of course. On Saturday we're handing out blankets. Will you come?"
+            },
+            {
+              "who": "Μαρία",
+              "el": "Θα έρθω. Και από τον άλλο μήνα θα έρχομαι κάθε Σάββατο.",
+              "tr": "Geleceğim. Gelecek aydan itibaren de her cumartesi geleceğim.",
+              "en": "I'll come. And from next month I'll be coming every Saturday."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "İki hafta geçiyor, sonuç yok. Maria resmî bir şikâyet yazısı yazıyor. [[Αξιότιμοι]] Sayın, [[υπέβαλα]] (resmen) verdim, [[πρυτανεία]] rektörlük, [[θα απευθυνθώ]] başvuracağım, [[με εκτίμηση]] saygılarımla demek.",
+          "en": "Two weeks go by with no results. Maria writes a formal complaint. [[Αξιότιμοι]] means Dear (very formal), [[υπέβαλα]] I submitted, [[πρυτανεία]] the rector's office, [[θα απευθυνθώ]] I will turn to, [[με εκτίμηση]] yours faithfully."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Προς: Γραφείο Στέγασης του Πανεπιστημίου",
+              "tr": "Kime: Üniversite Barınma Ofisi",
+              "en": "To: The University Housing Office"
+            },
+            {
+              "el": "Θέμα: Καθυστέρηση των αποτελεσμάτων για τις φοιτητικές εστίες",
+              "tr": "Konu: Öğrenci yurdu sonuçlarındaki gecikme",
+              "en": "Subject: Delay in the results for the student halls"
+            },
+            {
+              "el": "Αξιότιμες κυρίες, αξιότιμοι κύριοι,",
+              "tr": "Sayın yetkililer,",
+              "en": "Dear Sir or Madam,"
+            },
+            {
+              "el": "Ονομάζομαι Μαρία Αντωνίου και είμαι πρωτοετής φοιτήτρια. Σας γράφω για να διαμαρτυρηθώ για την καθυστέρηση των αποτελεσμάτων.",
+              "tr": "Adım Maria Andoniu, birinci sınıf öğrencisiyim. Sonuçlardaki gecikmeden şikâyetçi olmak için yazıyorum.",
+              "en": "My name is Maria Antoniou and I am a first-year student. I am writing to complain about the delay in the results."
+            },
+            {
+              "el": "Υπέβαλα την αίτησή μου τον Σεπτέμβριο, με όλα τα δικαιολογητικά. Στο τηλέφωνο μου είπαν «την Παρασκευή», αλλά πέρασαν δύο εβδομάδες και απάντηση δεν πήρα.",
+              "tr": "Başvurumu eylülde bütün belgelerle birlikte verdim. Telefonda bana «cuma günü» dediler ama iki hafta geçti, hâlâ cevap alamadım.",
+              "en": "I submitted my application in September, with all the documents. On the phone I was told \"Friday\", but two weeks have passed and I have had no answer."
+            },
+            {
+              "el": "Εξαιτίας της καθυστέρησης κοιμάμαι στον καναπέ μιας φίλης και δεν μπορώ να οργανώσω τις σπουδές μου. Είμαι πολύ δυσαρεστημένη.",
+              "tr": "Gecikme yüzünden bir arkadaşımın kanepesinde uyuyorum ve derslerimi düzene koyamıyorum. Hiç memnun değilim.",
+              "en": "Because of the delay I am sleeping on a friend's sofa and cannot organise my studies. I am very dissatisfied."
+            },
+            {
+              "el": "Σας παρακαλώ να ανακοινώσετε τα αποτελέσματα μέχρι το τέλος του μήνα. Διαφορετικά, θα απευθυνθώ στην πρυτανεία.",
+              "tr": "Sonuçları ay sonuna kadar açıklamanızı rica ediyorum. Aksi takdirde rektörlüğe başvuracağım.",
+              "en": "I ask you to announce the results by the end of the month. Otherwise, I will take the matter to the rector's office."
+            },
+            {
+              "el": "Με εκτίμηση,\nΜαρία Αντωνίου",
+              "tr": "Saygılarımla,\nMaria Andoniu",
+              "en": "Yours faithfully,\nMaria Antoniou"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Telefon, tahmin, öğüt, gereklilik ve şikâyet için işine yarayacak cümleler:",
+          "en": "Useful sentences for phoning, guessing, advising, saying what is necessary and complaining:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Μπορώ να αφήσω ένα μήνυμα;",
+              "tr": "Mesaj bırakabilir miyim?",
+              "en": "May I leave a message?"
+            },
+            {
+              "el": "Μάλλον θα βρεθεί λύση ως τον Δεκέμβριο.",
+              "tr": "Büyük ihtimalle aralığa kadar bir çözüm bulunur.",
+              "en": "A solution will probably be found by December."
+            },
+            {
+              "el": "Καλό θα ήταν να ρωτήσεις και στον δήμο.",
+              "tr": "Belediyeye de sorsan iyi olur.",
+              "en": "It would be a good idea to ask at the town hall too."
+            },
+            {
+              "el": "Πρέπει οπωσδήποτε να καταθέσεις την αίτηση ως την Παρασκευή.",
+              "tr": "Başvurunu cumaya kadar mutlaka vermelisin.",
+              "en": "You absolutely must hand in the application by Friday."
+            },
+            {
+              "el": "Δεν είμαι καθόλου ικανοποιημένος με την εξυπηρέτηση.",
+              "tr": "Hizmetten hiç memnun değilim.",
+              "en": "I am not at all satisfied with the service."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metne göre:",
+          "en": "According to the text:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch04-q-buildings",
+            "oknos-b2/ch04-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "İki gelecek zaman: θα ψάξω mı, θα ψάχνω mı?",
+        "en": "Two futures: θα ψάξω or θα ψάχνω?"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Yunancada iki gelecek zaman da **θα** ile kurulur.\n**Süreklilik bildiren gelecek** = θα + şimdiki zaman. Süren ya da tekrarlanan iş içindir: *θα ψάχνω* (arayıp duracağım). Yanında çoğu zaman *κάθε μέρα, όλο τον μήνα, από τον Οκτώβριο* görürsün.\n**Bir kerelik gelecek** = θα + αόριστος gövdesi. Başı sonu belli tek bir iş içindir: *θα ψάξω*. Yanında *αύριο, την Παρασκευή, μέχρι τις πέντε* gibi sözler olur.\nEdilgende de aynı ayrım var. Bir kerelik edilgen biçim, edilgen αόριστος gövdesinden gelir (*στεγάστηκα → θα στεγαστώ*) ve vurgu eke geçer.",
+          "en": "Both Greek futures are made with **θα**.\n**The continuous future** = θα + the present. It is for what goes on or repeats: *θα ψάχνω* (I will be looking). It often comes with *κάθε μέρα, όλο τον μήνα, από τον Οκτώβριο*.\n**The simple future** = θα + the aorist stem. It is for one complete action: *θα ψάξω*. It goes with words like *αύριο, την Παρασκευή, μέχρι τις πέντε*.\nThe passive makes the same split. The simple passive form comes from the passive aorist stem (*στεγάστηκα → θα στεγαστώ*), and the stress moves to the ending."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "şimdiki zaman",
+              "en": "present"
+            },
+            {
+              "tr": "sürekli",
+              "en": "continuous"
+            },
+            {
+              "tr": "bir kerelik",
+              "en": "simple"
+            }
+          ],
+          "rows": [
+            [
+              "ψάχνω",
+              "θα ψάχνω",
+              "θα ψάξω"
+            ],
+            [
+              "πληρώνω",
+              "θα πληρώνω",
+              "θα πληρώσω"
+            ],
+            [
+              "βοηθάω",
+              "θα βοηθάω",
+              "θα βοηθήσω"
+            ],
+            [
+              "στεγάζομαι",
+              "θα στεγάζομαι",
+              "θα στεγαστώ"
+            ],
+            [
+              "ανακοινώνομαι",
+              "θα ανακοινώνομαι",
+              "θα ανακοινωθώ"
+            ],
+            [
+              "ενημερώνομαι",
+              "θα ενημερώνομαι",
+              "θα ενημερωθώ"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Edilgen bir kerelik geleceğin ekleri",
+            "en": "Endings of the passive simple future"
+          },
+          "head": [
+            "",
+            "στεγάζομαι"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "θα στεγαστώ"
+            ],
+            [
+              "εσύ",
+              "θα στεγαστείς"
+            ],
+            [
+              "αυτός, αυτή",
+              "θα στεγαστεί"
+            ],
+            [
+              "εμείς",
+              "θα στεγαστούμε"
+            ],
+            [
+              "εσείς",
+              "θα στεγαστείτε"
+            ],
+            [
+              "αυτοί, αυτές",
+              "θα στεγαστούν"
+            ]
+          ],
+          "note": {
+            "tr": "Sürekli biçim ise şimdiki zamanın aynısıdır: *θα στεγάζομαι, θα στεγάζεσαι, … θα στεγάζονται*.",
+            "en": "The continuous form is simply the present: *θα στεγάζομαι, θα στεγάζεσαι, … θα στεγάζονται*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Αύριο θα ψάξω στις αγγελίες. Όλο τον μήνα θα ψάχνω σπίτι.",
+              "tr": "Yarın ilanlara bakacağım. Bütün ay ev arayacağım.",
+              "en": "Tomorrow I'll look through the ads. All month I'll be looking for a flat."
+            },
+            {
+              "el": "Τη Δευτέρα θα πληρώσω την εγγύηση. Μετά θα πληρώνω ενοίκιο κάθε μήνα.",
+              "tr": "Pazartesi depozitoyu ödeyeceğim. Sonra her ay kira ödeyeceğim.",
+              "en": "On Monday I'll pay the deposit. After that I'll pay rent every month."
+            },
+            {
+              "el": "Τον Σεπτέμβριο σαράντα φοιτητές θα στεγαστούν στο παλιό ξενοδοχείο.",
+              "tr": "Eylülde kırk öğrenci eski otele yerleştirilecek.",
+              "en": "In September forty students will be housed in the old hotel."
+            },
+            {
+              "el": "Στο κτίριο αυτό θα στεγάζονται κάθε χρόνο σαράντα φοιτητές.",
+              "tr": "Bu binada her yıl kırk öğrenci barınacak.",
+              "en": "This building will house forty students every year."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Düzensiz biçimler: θα έρθω, θα βρεθεί, θα χρειαστεί",
+        "en": "Irregular forms: θα έρθω, θα βρεθεί, θα χρειαστεί"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bazı çok sık fiillerin bir kerelik geleceği ezberlenir. Sürekli biçimde sorun yok: şimdiki zamanı al, başına *θα* koy.\nŞimdiki zamanda **-ομαι** ile biten ama anlamı edilgen olmayan fiillere dikkat et: *έρχομαι → θα **έρθω***, *γίνομαι → θα **γίνω*** (ekleri etken gibi), ama *χρειάζομαι → θα **χρειαστώ*** (ekleri edilgen gibi).",
+          "en": "The simple future of some very common verbs has to be learned. The continuous form is no trouble: put *θα* before the present.\nWatch the verbs that end in **-ομαι** in the present without being passive in meaning: *έρχομαι → θα **έρθω***, *γίνομαι → θα **γίνω*** (active-type endings), but *χρειάζομαι → θα **χρειαστώ*** (passive-type endings)."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "şimdiki zaman",
+              "en": "present"
+            },
+            "εγώ",
+            "εμείς"
+          ],
+          "rows": [
+            [
+              "έρχομαι",
+              "θα έρθω",
+              "θα έρθουμε"
+            ],
+            [
+              "γίνομαι",
+              "θα γίνω",
+              "θα γίνουμε"
+            ],
+            [
+              "βρίσκω",
+              "θα βρω",
+              "θα βρούμε"
+            ],
+            [
+              "βρίσκομαι",
+              "θα βρεθώ",
+              "θα βρεθούμε"
+            ],
+            [
+              "χρειάζομαι",
+              "θα χρειαστώ",
+              "θα χρειαστούμε"
+            ],
+            [
+              "δίνομαι",
+              "θα δοθώ",
+              "θα δοθούμε"
+            ],
+            [
+              "μπαίνω",
+              "θα μπω",
+              "θα μπούμε"
+            ],
+            [
+              "λέω",
+              "θα πω",
+              "θα πούμε"
+            ],
+            [
+              "βλέπω",
+              "θα δω",
+              "θα δούμε"
+            ]
+          ],
+          "note": {
+            "tr": "*Βρίσκω* «bulmak», *βρίσκομαι* ise «bulunmak» demektir: *Θα βρω λύση* (çözüm bulacağım), *Θα βρεθεί λύση* (çözüm bulunacak).",
+            "en": "*Βρίσκω* is to find, *βρίσκομαι* is to be found: *Θα βρω λύση* (I'll find a solution), *Θα βρεθεί λύση* (a solution will be found)."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Θα έρθω στο κέντρο το Σάββατο.",
+              "tr": "Cumartesi merkeze geleceğim.",
+              "en": "I'll come to the centre on Saturday."
+            },
+            {
+              "el": "Μην ανησυχείς, θα βρεθεί λύση.",
+              "tr": "Merak etme, bir çözüm bulunur.",
+              "en": "Don't worry, a solution will be found."
+            },
+            {
+              "el": "Θα χρειαστούμε δύο φωτογραφίες και μια βεβαίωση.",
+              "tr": "İki fotoğrafa ve bir belgeye ihtiyacımız olacak.",
+              "en": "We'll need two photos and a certificate."
+            },
+            {
+              "el": "Το παλιό σχολείο θα γίνει φοιτητική εστία.",
+              "tr": "Eski okul öğrenci yurdu olacak.",
+              "en": "The old school will become a student hall of residence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Şimdiki zaman her zaman «şimdi» değil",
+        "en": "The present is not always about now"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**1. Kararlaştırılmış gelecek.** Plan ya da program kesinse şimdiki zaman yeter: *Αύριο υπογράφουμε.* (Yarın imzalıyoruz.) Zamanı belirten bir söz ekle.\n**2. Hikâyede canlandırma.** Geçmişteki bir olayı gözünün önündeymiş gibi anlatırsın: *Και ξαφνικά μπαίνει ο ιδιοκτήτης…* Thodoris, Stelios'un hikâyesini böyle anlattı. Bu anlatıma başladıysan, aynı olay zincirinde geçmiş zamana (αόριστος) geri dönme.\nAyrıca geçmişte başlayıp hâlâ süren şeyler de **εδώ και** ile şimdiki zamanda söylenir: *Περιμένω εδώ και τρεις εβδομάδες.*",
+          "en": "**1. A settled future.** If the plan or timetable is fixed, the present is enough: *Αύριο υπογράφουμε.* (We're signing tomorrow.) Add a time word.\n**2. Bringing a story to life.** You tell a past event as if it were in front of you: *Και ξαφνικά μπαίνει ο ιδιοκτήτης…* This is how Thodoris told the story of Stelios. Once you start, do not jump back to the aorist inside the same chain of events.\nAlso, what started earlier and still goes on takes the present with **εδώ και**: *Περιμένω εδώ και τρεις εβδομάδες.*"
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "kullanım",
+              "en": "use"
+            },
+            {
+              "tr": "ipucu",
+              "en": "signal"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "plan, program",
+                "en": "plan, timetable"
+              },
+              "αύριο, στις εννιά",
+              "Αύριο υπογράφουμε."
+            ],
+            [
+              {
+                "tr": "canlı anlatım",
+                "en": "vivid story"
+              },
+              "ξαφνικά, μια μέρα",
+              "Ξαφνικά χτυπάει το κουδούνι."
+            ],
+            [
+              {
+                "tr": "hâlâ süren",
+                "en": "still going on"
+              },
+              "εδώ και",
+              "Μένω εδώ και έναν χρόνο."
+            ]
+          ],
+          "note": {
+            "tr": "Tahmin söylerken şimdiki zaman kullanma, *θα* ekle: *Τα ενοίκια θα ανέβουν.*",
+            "en": "Do not use the present for a guess; add *θα*: *Τα ενοίκια θα ανέβουν.*"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Το γραφείο ανοίγει αύριο στις εννιά.",
+              "tr": "Ofis yarın dokuzda açılıyor.",
+              "en": "The office opens at nine tomorrow."
+            },
+            {
+              "el": "Την άλλη εβδομάδα μετακομίζω.",
+              "tr": "Haftaya taşınıyorum.",
+              "en": "I'm moving next week."
+            },
+            {
+              "el": "Χθες το απόγευμα πίνουμε ήσυχοι τον καφέ μας και ξαφνικά μπαίνει ο ιδιοκτήτης: «Σε έναν μήνα φεύγετε!»",
+              "tr": "Dün öğleden sonra sakin sakin kahvemizi içiyoruz, birden ev sahibi giriyor: «Bir ay sonra çıkıyorsunuz!»",
+              "en": "Yesterday afternoon we're quietly drinking our coffee and suddenly in walks the landlord: \"You're out in a month!\""
+            },
+            {
+              "el": "Το δημοτικό κτίριο μένει άδειο εδώ και δέκα χρόνια.",
+              "tr": "Belediye binası on yıldır boş duruyor.",
+              "en": "The municipal building has been standing empty for ten years."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Söz dizimi: zayıf zamirin yeri sabit",
+        "en": "Word order: the weak pronoun has a fixed place"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Yunancada sözcüklerin yeri oldukça serbesttir ama **zayıf zamirler** (*μου, σου, το, την, τα…*) serbest değildir. Çekimli fiilin hemen önüne gelirler; *θα, να, δεν, μην* onlardan da önce durur. İki zamir varsa önce «kime», sonra «neyi»: *θα **σας το** στείλουμε*. Olumlu emirde ise zamir fiilden sonra gelir: *Στείλτε το.*\n\n**Nesneyi başa almak.** Zaten konuşulan, belirli bir nesneyi cümlenin başına alırsan onu zamirle tekrar edersin: ***Το συμβόλαιο το** υπογράψαμε χθες.*",
+          "en": "Greek word order is quite free, but the **weak pronouns** (*μου, σου, το, την, τα…*) are not. They go directly before a finite verb, and *θα, να, δεν, μην* come before them. With two pronouns, \"to whom\" comes first and \"what\" second: *θα **σας το** στείλουμε*. In a positive command the pronoun follows the verb: *Στείλτε το.*\n\n**Moving the object to the front.** When you put a definite object that is already being talked about at the start, you repeat it with a pronoun: ***Το συμβόλαιο το** υπογράψαμε χθες.*"
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Zamirin yeri",
+            "en": "Where the pronoun goes"
+          },
+          "head": [
+            {
+              "tr": "yapı",
+              "en": "structure"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "şimdiki, geçmiş",
+                "en": "present, past"
+              },
+              "Σας το έστειλα."
+            ],
+            [
+              {
+                "tr": "gelecek",
+                "en": "future"
+              },
+              "Θα σας το στείλω."
+            ],
+            [
+              "να",
+              "Θέλω να σας το στείλω."
+            ],
+            [
+              {
+                "tr": "olumsuz",
+                "en": "negative"
+              },
+              "Δεν θα σας το στείλω."
+            ],
+            [
+              {
+                "tr": "olumlu emir",
+                "en": "positive command"
+              },
+              "Στείλτε το."
+            ],
+            [
+              {
+                "tr": "olumsuz emir",
+                "en": "negative command"
+              },
+              "Μην το στείλετε."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Nesne başa gelince",
+            "en": "When the object comes first"
+          },
+          "head": [
+            {
+              "tr": "düz sıra",
+              "en": "neutral order"
+            },
+            {
+              "tr": "nesne başta",
+              "en": "object first"
+            }
+          ],
+          "rows": [
+            [
+              "Υπογράψαμε το συμβόλαιο.",
+              "Το συμβόλαιο το υπογράψαμε."
+            ],
+            [
+              "Θα πληρώσω την εγγύηση.",
+              "Την εγγύηση θα την πληρώσω."
+            ],
+            [
+              "Θα φέρω τα κλειδιά.",
+              "Τα κλειδιά θα τα φέρω."
+            ],
+            [
+              "Τηλεφώνησα στη Μαρία.",
+              "Στη Μαρία της τηλεφώνησα."
+            ]
+          ],
+          "note": {
+            "tr": "Başa alınan nesne artikelsizse zamir gelmez: *Απάντηση δεν πήρα.* Maria'nın yazısında böyle geçiyor.",
+            "en": "A fronted object without an article takes no pronoun: *Απάντηση δεν πήρα*, as in Maria's letter."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Θα σας το στείλουμε αύριο.",
+              "tr": "Onu size yarın göndereceğiz.",
+              "en": "We'll send it to you tomorrow."
+            },
+            {
+              "el": "Τα δικαιολογητικά θα τα φέρω τη Δευτέρα.",
+              "tr": "Belgeleri pazartesi getireceğim.",
+              "en": "The documents I'll bring on Monday."
+            },
+            {
+              "el": "Τον ιδιοκτήτη δεν τον ξέρω καθόλου.",
+              "tr": "Ev sahibini hiç tanımıyorum.",
+              "en": "I don't know the landlord at all."
+            },
+            {
+              "el": "Την αίτηση μην την ξεχάσεις!",
+              "tr": "Başvuruyu sakın unutma!",
+              "en": "Don't forget the application!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b2/ch04-stegi",
+            "oknos-b2/ch04-stegasi",
+            "oknos-b2/ch04-stegazo",
+            "oknos-b2/ch04-estia",
+            "oknos-b2/ch04-foititikos",
+            "oknos-b2/ch04-prositos",
+            "oknos-b2/ch04-astegos",
+            "oknos-b2/ch04-eggyisi",
+            "oknos-b2/ch04-eisodima",
+            "oknos-b2/ch04-epidotisi",
+            "oknos-b2/ch04-proypothesi",
+            "oknos-b2/ch04-dikaiologitiko",
+            "oknos-b2/ch04-lista-anamonis",
+            "oknos-b2/ch04-kathysterisi",
+            "oknos-b2/ch04-diamartyromai",
+            "oknos-b2/ch04-tilefonima",
+            "oknos-b2/ch04-anergia",
+            "oknos-b2/ch04-anasfaleia",
+            "oknos-b2/ch04-stirixi",
+            "oknos-b2/ch04-paremvasi",
+            "oknos-b2/ch04-efthyni",
+            "oknos-b2/ch04-dimotikos",
+            "oknos-b2/ch04-metatrepo",
+            "oknos-b2/ch04-ethelontis"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**-ecek ikisini de karşılar.** «Arayacağım» hem *θα τηλεφωνήσω* hem *θα τηλεφωνώ* olabilir. Kendine sor: bir kez mi, sürekli mi? «Yarın arayacağım» = *θα τηλεφωνήσω*; «Her akşam arayacağım» = *θα τηλεφωνώ*.\n\n**Tanıdık olan.** «Yarın taşınıyorum» dediğin gibi Yunancada da *Αύριο μετακομίζω* dersin.\n\n**Nesne başta.** «Sözleşmeyi dün imzaladık» cümlesinde *-yi* eki nesneyi gösterir. Yunancada bu işi tekrar edilen zamir de üstlenir: *Το συμβόλαιο **το** υπογράψαμε χθες.*",
+          "en": "**Will do or will be doing.** Greek always marks a difference that English marks only sometimes: *I'll call you tomorrow* is *θα σου τηλεφωνήσω*; *I'll be calling you every evening* is *θα σου τηλεφωνώ*. Note that Greek needs the continuous form even where English says plain *will*: *I'll call every evening*.\n\n**Familiar ground.** *We're signing tomorrow* = *Αύριο υπογράφουμε*.\n\n**Object first.** English can say *The contract, we signed it yesterday* in casual speech. In Greek this is perfectly normal, and the *it* is required: *Το συμβόλαιο **το** υπογράψαμε χθες.*"
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Dört tipik hata.**\n1. Edilgende vurgu ektedir: *θα στεγαστώ*, *θα στεγάστω* değil.\n2. *θα*'dan sonra geçmiş biçim gelmez: *Αύριο θα ψάξω*, *θα έψαξα* değil.\n3. Alışkanlıkta bir kerelik biçim kullanma: *Θα σου τηλεφωνώ κάθε βράδυ.*\n4. Zamir fiilden önce gelir: *Θα σας το στείλω*, *Θα στείλω σας το* değil.",
+          "en": "**Four typical mistakes.**\n1. In the passive the stress is on the ending: *θα στεγαστώ*, not *θα στεγάστω*.\n2. No past form after *θα* for the future: *Αύριο θα ψάξω*, not *θα έψαξα*.\n3. Do not use the simple form for a habit: *Θα σου τηλεφωνώ κάθε βράδυ.*\n4. The pronoun comes before the verb: *Θα σας το στείλω*, not *Θα στείλω σας το*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda.** Yazma bölümünde resmî bir metin (bilgi, gerekçeli izin isteği ya da gerekçeli şikâyet) yazman istenebilir: 180–220 kelime. Dört paragraf planla:\n1. Kimsin, neden yazıyorsun (*Σας γράφω για να…*).\n2. Ne oldu (αόριστος).\n3. Bunun sonucu ne (*Εξαιτίας…, με αποτέλεσμα να…*).\n4. Ne istiyorsun, ne zamana kadar (*Σας παρακαλώ να…*).\nBaşa *Προς* ve *Θέμα*, sona *Με εκτίμηση* yaz. Kâğıda gerçek adını yazma; görevde verilen adı kullan ya da imza atma.",
+          "en": "**In the exam.** The writing paper may ask for a formal text (information, a reasoned request for leave or a reasoned complaint) of 180–220 words. Plan four paragraphs:\n1. Who you are and why you are writing (*Σας γράφω για να…*).\n2. What happened (aorist).\n3. What the result is (*Εξαιτίας…, με αποτέλεσμα να…*).\n4. What you ask for, and by when (*Σας παρακαλώ να…*).\nStart with *Προς* and *Θέμα*, and end with *Με εκτίμηση*. Never write your real name; use the name the task gives, or none.",
+          "exam_task": "b2keg.writing.formal"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch04-try-aspect",
+            "oknos-b2/ch04-try-irregular",
+            "oknos-b2/ch04-try-present",
+            "oknos-b2/ch04-try-clitics",
+            "oknos-b2/ch04-try-fronted"
+          ]
+        }
+      ]
+    }
+  ]
+}

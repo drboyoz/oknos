@@ -1,0 +1,956 @@
+{
+  "id": "oknos-b2.b2-06",
+  "curriculum": "oknos-b2",
+  "stage": "b2-06",
+  "level": "B2",
+  "title": {
+    "tr": "Adalar ve kaplumbağalar: sayılar, κατά ve «-e rağmen»",
+    "en": "Islands and turtles: numbers, κατά and \"although\""
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde bir adanın kıyısını ve iklimini betimleyecek, sayı ve oran verecek, karşı görüşü de kabul ederek fikrini savunacak ve insanları doğayı korumaya çağıracaksın.\n\nAnahtar nokta: **διπλός** «çift, iki parçalı» demek, **διπλάσιος** ise «iki katı». Bir de şu: **ούτε … ούτε** fiilden sonra gelirse fiil ayrıca **δεν** ister.",
+          "en": "In this chapter you will describe an island's coast and climate, give figures and proportions, argue your point while admitting the other side, and urge people to protect nature.\n\nThe key point: **διπλός** means \"double, in two parts\", while **διπλάσιος** means \"twice as much\". Also: when **ούτε … ούτε** follows the verb, the verb still needs **δεν**."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Okumadan önce yüksek sesle cevap ver:\n*Ποιο νησί ή ποια ακτή σου αρέσει πολύ;*\n*Τι ζώα ζουν εκεί;*\n*Τι κάνει κακό στη φύση εκεί;*",
+          "en": "Before you read, answer aloud:\n*Ποιο νησί ή ποια ακτή σου αρέσει πολύ;*\n*Τι ζώα ζουν εκεί;*\n*Τι κάνει κακό στη φύση εκεί;*"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Zakintos'ta gönüllüler",
+        "en": "Volunteers on Zakynthos"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Temmuz ayı, Zakintos. Nikos bir deniz kaplumbağası koruma grubunda gönüllü. Dinle, sonra oku. [[κορδέλα]] şerit, [[βάρδια]] vardiya, [[φακό]] el feneri, [[δύση του ήλιου]] gün batımı demek. *Απαγορεύεται η είσοδος* (girmek yasaktır) tabelalarda gördüğün kalıp söz.",
+          "en": "July on Zakynthos. Nikos volunteers with a sea-turtle protection group. Listen, then read. [[κορδέλα]] is tape, [[βάρδια]] a shift, [[φακό]] a torch, [[δύση του ήλιου]] sunset. *Απαγορεύεται η είσοδος* (no entry) is the set wording you see on signs."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Akşamüstü kumsal. Nikos ve grubun sorumlusu Fotini yeni bir yuvayı işaretliyor. Sofia adlı bir tatilci yaklaşıyor.",
+            "en": "The beach, late afternoon. Nikos and Fotini, the group's coordinator, are marking a new nest. Sofia, a holidaymaker, comes over."
+          },
+          "lines": [
+            {
+              "who": "Φωτεινή",
+              "el": "Νίκο, να μια καινούρια φωλιά. Βάλε γύρω της τέσσερα ξύλα και τριπλή κορδέλα, για να φαίνεται από μακριά.",
+              "tr": "Nikos, işte yeni bir yuva. Uzaktan görünsün diye çevresine dört çubuk dik, üç sıra şerit çek.",
+              "en": "Nikos, here's a new nest. Put four sticks round it and a triple line of tape, so that it can be seen from far off."
+            },
+            {
+              "who": "Νίκος",
+              "el": "Έγινε. Είναι η τρίτη φωλιά αυτή την εβδομάδα, έτσι;",
+              "tr": "Tamam. Bu haftaki üçüncü yuva, değil mi?",
+              "en": "Done. It's the third nest this week, right?"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Η τέταρτη! Πριν από δέκα χρόνια μετρήσαμε εδώ σαράντα φωλιές. Φέτος έχουμε ήδη ογδόντα, δηλαδή διπλάσιες. Και μην ξεχνάς, απόψε έχεις διπλή βάρδια.",
+              "tr": "Dördüncü! On yıl önce burada kırk yuva saymıştık. Bu yıl şimdiden seksen oldu, yani iki katı. Unutma, bu gece çift vardiyan var.",
+              "en": "The fourth! Ten years ago we counted forty nests here. This year we already have eighty, that is, twice as many. And don't forget, tonight you have a double shift."
+            },
+            {
+              "who": "Σοφία",
+              "el": "Συγγνώμη, τι είναι αυτά τα ξύλα; Μπορώ να βάλω την ομπρέλα μου εδώ;",
+              "tr": "Affedersiniz, bu çubuklar ne? Şemsiyemi buraya koyabilir miyim?",
+              "en": "Excuse me, what are these sticks? Can I put my umbrella here?"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Όχι εδώ, αλλά λίγο πιο πέρα, αν γίνεται. Κάτω από την άμμο υπάρχουν αυγά της καρέτα-καρέτα. Κατά μέσο όρο, μια φωλιά έχει γύρω στα εκατό.",
+              "tr": "Buraya değil, mümkünse biraz öteye. Kumun altında caretta caretta yumurtaları var. Bir yuvada ortalama yüz kadar yumurta olur.",
+              "en": "Not here, but a bit further along, if possible. Under the sand there are loggerhead eggs. On average a nest has about a hundred."
+            },
+            {
+              "who": "Σοφία",
+              "el": "Εκατό αυγά! Απόψε λέμε να κάνουμε μια βόλτα με φακό, μήπως δούμε καμιά χελώνα.",
+              "tr": "Yüz yumurta! Bu gece fenerle bir yürüyüş yapalım diyoruz, belki bir kaplumbağa görürüz.",
+              "en": "A hundred eggs! We're thinking of taking a walk with a torch tonight, in case we see a turtle."
+            },
+            {
+              "who": "Νίκος",
+              "el": "Σας καταλαβαίνω, αλλά μετά τη δύση του ήλιου απαγορεύεται η είσοδος στην παραλία. Ούτε με φακό ούτε χωρίς.",
+              "tr": "Sizi anlıyorum ama gün battıktan sonra kumsala girmek yasak. Ne fenerle ne fenersiz.",
+              "en": "I understand, but after sunset no one is allowed on the beach. Neither with a torch nor without."
+            },
+            {
+              "who": "Σοφία",
+              "el": "Ακόμα κι αν καθίσουμε ήσυχα σε μια γωνιά;",
+              "tr": "Bir köşede sessizce otursak bile mi?",
+              "en": "Even if we sit quietly in a corner?"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Ακόμα κι αν δεν κάνετε τον παραμικρό θόρυβο. Η χελώνα βγαίνει από τη θάλασσα για να γεννήσει τα αυγά της. Αν δει φώτα ή ανθρώπους, μπορεί να γυρίσει πίσω.",
+              "tr": "En ufak bir ses çıkarmasanız bile. Kaplumbağa yumurtlamak için denizden çıkar. Işık ya da insan görürse geri dönebilir.",
+              "en": "Even if you don't make the slightest noise. The turtle comes out of the sea to lay her eggs. If she sees lights or people, she may turn back."
+            },
+            {
+              "who": "Σοφία",
+              "el": "Και τα μικρά;",
+              "tr": "Peki ya yavrular?",
+              "en": "And the little ones?"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Βγαίνουν συνήθως τη νύχτα και πάνε προς τη θάλασσα, επειδή εκεί έχει πιο πολύ φως. Τα φώτα των μαγαζιών τα μπερδεύουν. Γι' αυτό, αν μένετε κοντά, ή σβήστε το φως του μπαλκονιού ή κλείστε τις κουρτίνες.",
+              "tr": "Genellikle gece çıkarlar ve denize doğru giderler, çünkü orası daha aydınlıktır. Dükkânların ışıkları onları şaşırtır. O yüzden yakında kalıyorsanız ya balkon ışığını söndürün ya da perdeleri kapatın.",
+              "en": "They usually come out at night and head for the sea, because it is brighter there. The shop lights confuse them. So if you're staying nearby, either switch off the balcony light or close the curtains."
+            },
+            {
+              "who": "Σοφία",
+              "el": "Με πείσατε. Αν και ήρθα για διακοπές, δεν θέλω να κάνω κακό.",
+              "tr": "Beni ikna ettiniz. Tatile gelmiş olsam da zarar vermek istemem.",
+              "en": "You've convinced me. Although I came on holiday, I don't want to do any harm."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Uyarmak ve çağrıda bulunmak için işine yarayacak cümleler:",
+          "en": "Useful sentences for warning and urging people:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Προσοχή! Μην περνάτε την κορδέλα.",
+              "tr": "Dikkat! Şeridi geçmeyin.",
+              "en": "Careful! Don't go past the tape."
+            },
+            {
+              "el": "Σας παρακαλούμε να μην ανάβετε φώτα τη νύχτα.",
+              "tr": "Lütfen geceleri ışık yakmayın.",
+              "en": "Please don't switch on lights at night."
+            },
+            {
+              "el": "Καλύτερα να μην αγγίξετε τίποτα.",
+              "tr": "Hiçbir şeye dokunmasanız iyi olur.",
+              "en": "You'd better not touch anything."
+            },
+            {
+              "el": "Βοηθήστε κι εσείς: η ακτή είναι όλων μας.",
+              "tr": "Siz de yardım edin: kıyı hepimizin.",
+              "en": "Do your bit too: the coast belongs to all of us."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Grup şimdi adanın kıyısını anlatan internet sayfasını hazırlıyor. İşte taslak. [[λόφος]] tepe, [[θάμνοι]] çalılar, [[στα ανοιχτά]] açıkta (denizde) demek. *Απειλούμενο είδος* (tehdit altındaki tür) ve *προστατευόμενο είδος* (koruma altındaki tür) şimdilik hazır terimler; nasıl kurulduklarını 9. bölümde göreceksin.",
+          "en": "The group is now preparing a web page about the island's coast. Here is the draft. [[λόφος]] is a hill, [[θάμνοι]] bushes, [[στα ανοιχτά]] offshore. *Απειλούμενο είδος* (threatened species) and *προστατευόμενο είδος* (protected species) are fixed terms for now; how they are formed comes in chapter 9."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Κατά μήκος της ακτής μας απλώνονται μικρές αμμουδιές και απότομοι βράχοι.",
+              "tr": "Kıyımız boyunca küçük kumsallar ve dik kayalıklar uzanır.",
+              "en": "Along our coast stretch small sandy beaches and steep rocks."
+            },
+            {
+              "el": "Πίσω από την παραλία υψώνεται ένας λόφος με υψόμετρο διακοσίων μέτρων και πυκνή βλάστηση: πεύκα, ελιές και θάμνοι.",
+              "tr": "Kumsalın ardında iki yüz metre yüksekliğinde, bitki örtüsü sık bir tepe yükselir: çamlar, zeytinler ve çalılar.",
+              "en": "Behind the beach rises a hill two hundred metres high, with thick vegetation: pines, olive trees and bushes."
+            },
+            {
+              "el": "Το κλίμα είναι εύκρατο, με ήπιους χειμώνες και ζεστά, ξερά καλοκαίρια.",
+              "tr": "İklim ılımandır; kışlar yumuşak, yazlar sıcak ve kurak geçer.",
+              "en": "The climate is temperate, with mild winters and hot, dry summers."
+            },
+            {
+              "el": "Στα ανοιχτά, ένας μικρός ύφαλος με κοράλλια φιλοξενεί δεκάδες είδη ψαριών.",
+              "tr": "Açıkta, mercanlı küçük bir resif onlarca balık türünü barındırır.",
+              "en": "Offshore, a small reef with corals is home to dozens of kinds of fish."
+            },
+            {
+              "el": "Η καρέτα-καρέτα είναι απειλούμενο και προστατευόμενο είδος. Πριν από δέκα χρόνια μετρήσαμε σαράντα φωλιές· φέτος έχουμε ήδη διπλάσιες.",
+              "tr": "Caretta caretta tehdit altında ve koruma altında bir türdür. On yıl önce kırk yuva saymıştık; bu yıl şimdiden iki katı var.",
+              "en": "The loggerhead is a threatened and protected species. Ten years ago we counted forty nests; this year there are already twice as many."
+            },
+            {
+              "el": "Ωστόσο, τα απορρίμματα, οι ρύποι και τα δυνατά φώτα την απειλούν ακόμα.",
+              "tr": "Yine de çöpler, kirletici maddeler ve güçlü ışıklar onu hâlâ tehdit ediyor.",
+              "en": "However, rubbish, pollutants and bright lights still threaten it."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Metin hazır, sıra başlıkta. [[πιασάρικος]] akılda kalıcı, dikkat çekici; [[εκστρατεία]] kampanya demek.",
+          "en": "The text is ready; now for the title. [[πιασάρικος]] means catchy, [[εκστρατεία]] a campaign."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Akşam, grubun küçük ofisi. Fotini, Nikos ve İzmirli gönüllü Deniz başlığı tartışıyor.",
+            "en": "Evening, the group's little office. Fotini, Nikos and Deniz, a volunteer from Izmir, are discussing the title."
+          },
+          "lines": [
+            {
+              "who": "Φωτεινή",
+              "el": "Το κείμενο είναι έτοιμο και, εν τω μεταξύ, διάλεξα και τις φωτογραφίες. Μένει μόνο ο τίτλος. Ιδέες;",
+              "tr": "Metin hazır, bu arada fotoğrafları da seçtim. Bir tek başlık kaldı. Fikri olan?",
+              "en": "The text is ready and, meanwhile, I've picked the photos too. Only the title is left. Any ideas?"
+            },
+            {
+              "who": "Νίκος",
+              "el": "«Διπλάσιες φωλιές: η χελώνα σώθηκε!» Θα το διαβάσουν χιλιάδες άνθρωποι.",
+              "tr": "«Yuvalar iki katına çıktı: kaplumbağa kurtuldu!» Binlerce kişi okur.",
+              "en": "\"Twice as many nests: the turtle is saved!\" Thousands of people will read it."
+            },
+            {
+              "who": "Ντενίζ",
+              "el": "Κατά τη γνώμη μου, δεν είναι σωστό. Παρόλο που τα νούμερα είναι καλά, το είδος κινδυνεύει ακόμα.",
+              "tr": "Bence doğru değil. Rakamlar iyi olsa da tür hâlâ tehlikede.",
+              "en": "In my opinion, that's not right. Even though the numbers are good, the species is still in danger."
+            },
+            {
+              "who": "Νίκος",
+              "el": "Ναι, αλλά ο κόσμος θέλει καλά νέα. Δεν διαβάζει ούτε προειδοποιήσεις ούτε στατιστικές.",
+              "tr": "Evet ama insanlar iyi haber istiyor. Ne uyarı okuyorlar ne istatistik.",
+              "en": "Yes, but people want good news. They read neither warnings nor statistics."
+            },
+            {
+              "who": "Ντενίζ",
+              "el": "Έστω κι αν έχεις δίκιο, ο τίτλος πρέπει να λέει την αλήθεια. Τι λέτε για το «Σβήστε τα φώτα»;",
+              "tr": "Haklı olsan bile başlık doğruyu söylemeli. «Işıkları söndürün» başlığına ne dersiniz?",
+              "en": "Even if you're right, the title has to tell the truth. What do you say to \"Switch off the lights\"?"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Δυνατός τίτλος. Ωστόσο, η σελίδα δεν μιλάει μόνο για τα φώτα. Μιλάει και για την ακτή, τον ύφαλο, τα απορρίμματα.",
+              "tr": "Güçlü bir başlık. Ancak sayfa yalnızca ışıklardan söz etmiyor. Kıyıyı, resifi, çöpleri de anlatıyor.",
+              "en": "A strong title. However, the page isn't only about the lights. It's also about the coast, the reef, the rubbish."
+            },
+            {
+              "who": "Νίκος",
+              "el": "Τότε κάτι πιο γενικό: «Η ακτή μας, σπίτι της καρέτα-καρέτα».",
+              "tr": "O zaman daha genel bir şey: «Kıyımız, caretta carettanın evi».",
+              "en": "Then something broader: \"Our coast, home of the loggerhead\"."
+            },
+            {
+              "who": "Ντενίζ",
+              "el": "Μου αρέσει. Να προσθέσουμε και «ευθύνη όλων μας», για να μη νομίζει κανείς ότι τελείωσε η δουλειά.",
+              "tr": "Bu hoşuma gitti. Bir de «hepimizin sorumluluğu» ekleyelim ki kimse iş bitti sanmasın.",
+              "en": "I like it. Let's add \"a responsibility for us all\", so that nobody thinks the job is done."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Είμαστε όλοι υπέρ;",
+              "tr": "Hepimiz bundan yana mıyız?",
+              "en": "Are we all in favour?"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Υπέρ, αν και ο δικός μου τίτλος ήταν πιο πιασάρικος!",
+              "tr": "Ben de, gerçi benim başlığım daha çarpıcıydı!",
+              "en": "In favour, although my title was catchier!"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Ωραία. Και το Σάββατο ξεκινάμε εκστρατεία κατά των απορριμμάτων. Ή θα έρθουμε όλοι νωρίς ή θα μας κάψει ο ήλιος!",
+              "tr": "Güzel. Cumartesi de çöplere karşı bir kampanya başlatıyoruz. Ya hepimiz erken geliriz ya da güneş bizi kavurur!",
+              "en": "Good. And on Saturday we're starting a campaign against litter. Either we all come early or the sun will roast us!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "**Başlık seçerken:** iyi bir başlık metnin **tamamını** kapsar (yalnızca bir ayrıntıyı değil) ve metnin söylediğinden fazlasını vaat etmez.",
+          "en": "**Choosing a title:** a good title covers the **whole** text (not just one detail) and promises no more than the text says."
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metne göre:",
+          "en": "According to the text:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch06-q-night",
+            "oknos-b2/ch06-q-title"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Sayı sıfatları: kaçıncı, kaç kat",
+        "en": "Numeral adjectives: which one, how many times"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Aynı sayıdan birkaç sözcük çıkar:\n**Sıra** (kaçıncı?): *τρίτος*.\n**Yapı** (kaç parçalı, kaç sıralı?): *τριπλός*. *Τριπλή κορδέλα* = üç sıra şerit.\n**Oran** (başka bir miktarın kaç katı?): *τριπλάσιος*. Karşılaştırdığın şey **από** ile gelir.\n**Grup adı**: *η δεκάδα, η εκατοντάδα*. Çoğulu yaklaşık miktar verir: *δεκάδες* (onlarca), *εκατοντάδες* (yüzlerce), *χιλιάδες* (binlerce).\nİlk üçü sıfattır, ada uyar.",
+          "en": "One number gives several words:\n**Position** (which one?): *τρίτος*.\n**Make-up** (how many parts or layers?): *τριπλός*. *Τριπλή κορδέλα* = three lines of tape.\n**Proportion** (how many times another amount?): *τριπλάσιος*. What you compare with follows **από**.\n**Group noun**: *η δεκάδα, η εκατοντάδα*. The plural gives a rough quantity: *δεκάδες* (dozens), *εκατοντάδες* (hundreds), *χιλιάδες* (thousands).\nThe first three are adjectives and agree with their noun."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "sayı",
+              "en": "number"
+            },
+            {
+              "tr": "sıra",
+              "en": "position"
+            },
+            {
+              "tr": "yapı",
+              "en": "make-up"
+            },
+            {
+              "tr": "oran",
+              "en": "proportion"
+            },
+            {
+              "tr": "grup",
+              "en": "group"
+            }
+          ],
+          "rows": [
+            [
+              "1",
+              "πρώτος",
+              "απλός",
+              "—",
+              "η μονάδα"
+            ],
+            [
+              "2",
+              "δεύτερος",
+              "διπλός",
+              "διπλάσιος",
+              "η δυάδα"
+            ],
+            [
+              "3",
+              "τρίτος",
+              "τριπλός",
+              "τριπλάσιος",
+              "η τριάδα"
+            ],
+            [
+              "4",
+              "τέταρτος",
+              "τετραπλός",
+              "τετραπλάσιος",
+              "η τετράδα"
+            ],
+            [
+              "10",
+              "δέκατος",
+              "δεκαπλός",
+              "δεκαπλάσιος",
+              "η δεκάδα"
+            ],
+            [
+              "100",
+              "εκατοστός",
+              "εκατονταπλός",
+              "εκατονταπλάσιος",
+              "η εκατοντάδα"
+            ]
+          ],
+          "note": {
+            "tr": "Dişiller: *διπλή*, ama *διπλάσια*. Bileşik sıra sayısında her parça sıra sayısıdır ve uyum gösterir: *η εικοστή πρώτη θέση*. Tarihte yalnızca ayın biri sıra sayısı alır: *η πρώτη Μαΐου*, ama *στις δύο Μαΐου*.",
+            "en": "Feminines: *διπλή*, but *διπλάσια*. In a compound ordinal every part is an ordinal and agrees: *η εικοστή πρώτη θέση*. In dates only the first of the month is an ordinal: *η πρώτη Μαΐου*, but *στις δύο Μαΐου*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Κλείσαμε ένα δωμάτιο με διπλό κρεβάτι.",
+              "tr": "Çift kişilik yataklı bir oda ayırttık.",
+              "en": "We booked a room with a double bed."
+            },
+            {
+              "el": "Ο Αύγουστος έχει τριπλάσιους τουρίστες από τον Μάιο.",
+              "tr": "Ağustosta mayısın üç katı turist olur.",
+              "en": "August has three times as many tourists as May."
+            },
+            {
+              "el": "Για το ίδιο δωμάτιο πλήρωσα τα διπλάσια.",
+              "tr": "Aynı oda için iki katını ödedim.",
+              "en": "I paid twice as much for the same room."
+            },
+            {
+              "el": "Εκατοντάδες άνθρωποι υπέγραψαν για την προστασία της ακτής.",
+              "tr": "Kıyının korunması için yüzlerce kişi imza attı.",
+              "en": "Hundreds of people signed for the protection of the coast."
+            },
+            {
+              "el": "Φέτος είναι το εικοστό πρώτο καλοκαίρι της ομάδας.",
+              "tr": "Bu, grubun yirmi birinci yazı.",
+              "en": "This is the group's twenty-first summer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "κατά: durum anlamı değiştirir",
+        "en": "κατά: the case changes the meaning"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**κατά + αιτιατική** (belirtme hâli) günlük anlamların neredeyse hepsini verir: «-e göre», «sırasında», «sularında», «… kadar/oranında».\n**κατά + γενική** (tamlayan hâli) ise «-e karşı» demektir ve daha çok haberlerde, resmî dilde görülür.\nBazı kalıpları tek bir sözcük gibi öğren. *Κατά μήκος της ακτής* içinde *μήκος* belirtme hâlindedir, ardından gelen *της ακτής* ise «neyin boyunca?» sorusunun cevabıdır.",
+          "en": "**κατά + accusative** covers almost all the everyday meanings: \"according to\", \"during\", \"around\" (a time), \"by\" (an amount).\n**κατά + genitive** means \"against\" and belongs mostly to news and formal language.\nLearn some phrases as single words. In *κατά μήκος της ακτής*, *μήκος* is the accusative after κατά, and *της ακτής* says along what."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "anlam",
+              "en": "meaning"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "-e göre",
+                "en": "according to"
+              },
+              "κατά τη γνώμη μου"
+            ],
+            [
+              {
+                "tr": "sırasında",
+                "en": "during"
+              },
+              "κατά τη διάρκεια της νύχτας"
+            ],
+            [
+              {
+                "tr": "sularında",
+                "en": "around (time)"
+              },
+              "κατά τις εννιά"
+            ],
+            [
+              {
+                "tr": "boyunca (yer)",
+                "en": "along"
+              },
+              "κατά μήκος της ακτής"
+            ],
+            [
+              {
+                "tr": "… oranında",
+                "en": "by (amount)"
+              },
+              "κατά δέκα τοις εκατό"
+            ],
+            [
+              {
+                "tr": "ortalama",
+                "en": "on average"
+              },
+              "κατά μέσο όρο"
+            ],
+            [
+              {
+                "tr": "yanlışlıkla",
+                "en": "by mistake"
+              },
+              "κατά λάθος"
+            ],
+            [
+              {
+                "tr": "-e karşı (tamlayan hâli)",
+                "en": "against (genitive)"
+              },
+              "κατά του κυνηγιού"
+            ]
+          ],
+          "note": {
+            "tr": "*Κατά τις εννιά* «dokuz sularında» demek; tam saat için *στις εννιά* de. *Τοις εκατό* (yüzde) donmuş bir kalıptır.",
+            "en": "*Κατά τις εννιά* means \"around nine\"; for the exact time say *στις εννιά*. *Τοις εκατό* (per cent) is a frozen phrase."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Θα βρεθούμε κατά τις εφτά στο λιμάνι.",
+              "tr": "Yedi gibi limanda buluşuruz.",
+              "en": "We'll meet at the port around seven."
+            },
+            {
+              "el": "Οι επισκέπτες αυξήθηκαν κατά είκοσι τοις εκατό.",
+              "tr": "Ziyaretçi sayısı yüzde yirmi arttı.",
+              "en": "Visitor numbers rose by twenty per cent."
+            },
+            {
+              "el": "Πολλοί κάτοικοι είναι κατά του νέου δρόμου.",
+              "tr": "Birçok sakin yeni yola karşı.",
+              "en": "Many residents are against the new road."
+            },
+            {
+              "el": "Κατά λάθος πάτησα την κορδέλα.",
+              "tr": "Yanlışlıkla şeride bastım.",
+              "en": "I stepped on the tape by mistake."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Resmî edatlar ve dört işlem",
+        "en": "Learned prepositions and arithmetic"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Eski Yunancadan kalan birkaç edat bugün haberlerde, resmî yazılarda ve bazı günlük kalıplarda yaşıyor. **υπέρ** («-den yana») ve **προ** («önce») tamlayan hâli ister. Diğer kalıpları olduğu gibi ezberle: sonları hiç değişmez. Şimdilik bunları **tanıman** yeterli.",
+          "en": "A few prepositions inherited from older Greek live on in the news, in official texts and in some everyday phrases. **υπέρ** (\"in favour of\") and **προ** (\"before, ago\") take the genitive. Learn the other phrases whole: their endings never change. For now it is enough to **recognise** them."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "resmî",
+              "en": "formal"
+            },
+            {
+              "tr": "günlük karşılığı",
+              "en": "everyday equivalent"
+            },
+            {
+              "tr": "anlam",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "υπέρ της ιδέας",
+              "συμφωνώ με την ιδέα",
+              {
+                "tr": "fikirden yana",
+                "en": "in favour of the idea"
+              }
+            ],
+            [
+              "προ ημερών",
+              "πριν από μέρες",
+              {
+                "tr": "günler önce",
+                "en": "some days ago"
+              }
+            ],
+            [
+              "εν τω μεταξύ",
+              "στο μεταξύ",
+              {
+                "tr": "bu arada",
+                "en": "meanwhile"
+              }
+            ],
+            [
+              "υπό κατασκευή",
+              "χτίζεται ακόμα",
+              {
+                "tr": "yapım aşamasında",
+                "en": "under construction"
+              }
+            ],
+            [
+              "εκ των προτέρων",
+              "από πριν",
+              {
+                "tr": "önceden",
+                "en": "in advance"
+              }
+            ],
+            [
+              "εκ των υστέρων",
+              "μετά",
+              {
+                "tr": "sonradan",
+                "en": "afterwards, in hindsight"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "İşlem okurken",
+            "en": "Reading sums aloud"
+          },
+          "head": [
+            {
+              "tr": "işaret",
+              "en": "sign"
+            },
+            {
+              "tr": "Yunanca",
+              "en": "Greek"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              "+",
+              "συν",
+              "τρία συν δύο"
+            ],
+            [
+              "−",
+              "μείον",
+              "εννιά μείον ένα"
+            ],
+            [
+              "×",
+              "επί",
+              "πέντε επί τρία"
+            ],
+            [
+              "÷",
+              "διά",
+              "δώδεκα διά τέσσερα"
+            ],
+            [
+              "=",
+              "ίσον",
+              "ίσον πέντε"
+            ]
+          ],
+          "note": {
+            "tr": "Konuşurken *ίσον* yerine sık sık *κάνει* denir.",
+            "en": "In speech *κάνει* often replaces *ίσον*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Είμαστε όλοι υπέρ της προστασίας της ακτής.",
+              "tr": "Hepimiz kıyının korunmasından yanayız.",
+              "en": "We are all in favour of protecting the coast."
+            },
+            {
+              "el": "Προ ημερών βρήκαμε μια νέα φωλιά.",
+              "tr": "Birkaç gün önce yeni bir yuva bulduk.",
+              "en": "A few days ago we found a new nest."
+            },
+            {
+              "el": "Το νέο κέντρο ενημέρωσης είναι υπό κατασκευή.",
+              "tr": "Yeni bilgilendirme merkezi yapım aşamasında.",
+              "en": "The new information centre is under construction."
+            },
+            {
+              "el": "Τις θέσεις στο καραβάκι τις κλείνουμε εκ των προτέρων.",
+              "tr": "Teknedeki yerleri önceden ayırtıyoruz.",
+              "en": "We book the places on the boat in advance."
+            },
+            {
+              "el": "Σαράντα επί δύο ίσον ογδόντα.",
+              "tr": "Kırk çarpı iki eşittir seksen.",
+              "en": "Forty times two equals eighty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Karşıtlık: «-e rağmen» demenin yolları",
+        "en": "Concession: ways of saying \"although\""
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "İyi bir argüman önce karşı tarafı kabul eder, sonra kendi fikrini söyler: *Αν και ο τουρισμός φέρνει δουλειές, κατά τη γνώμη μου χρειάζεται όρια.*\n**αν και, παρόλο που** + fiilli cümle: gerçek bir durum.\n**έστω κι αν** (ya da **ακόμα κι αν**) + fiil: «… olsa bile».\n**ωστόσο, παρ' όλα αυτά**: iki ayrı cümleyi bağlar, ikincinin başına gelir.\nArdından yalnızca bir ad geliyorsa **παρά** + belirtme hâli kullan: *παρά τη ζέστη*.",
+          "en": "A good argument first grants the other side, then states its own view: *Αν και ο τουρισμός φέρνει δουλειές, κατά τη γνώμη μου χρειάζεται όρια.*\n**αν και, παρόλο που** + a clause with a verb: a real fact.\n**έστω κι αν** (or **ακόμα κι αν**) + verb: \"even if\".\n**ωστόσο, παρ' όλα αυτά**: link two separate statements and open the second.\nBefore a noun use **παρά** + accusative: *παρά τη ζέστη*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "bağlayıcı",
+              "en": "connector"
+            },
+            {
+              "tr": "ardından",
+              "en": "followed by"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              "αν και",
+              {
+                "tr": "cümle",
+                "en": "clause"
+              },
+              "αν και βρέχει"
+            ],
+            [
+              "παρόλο που",
+              {
+                "tr": "cümle",
+                "en": "clause"
+              },
+              "παρόλο που άργησα"
+            ],
+            [
+              "έστω κι αν",
+              {
+                "tr": "olasılık",
+                "en": "possibility"
+              },
+              "έστω κι αν βρέξει"
+            ],
+            [
+              "παρά",
+              {
+                "tr": "ad",
+                "en": "noun"
+              },
+              "παρά τη βροχή"
+            ],
+            [
+              "ωστόσο",
+              {
+                "tr": "yeni cümle",
+                "en": "new sentence"
+              },
+              "Ωστόσο, πήγαμε."
+            ],
+            [
+              "παρ' όλα αυτά",
+              {
+                "tr": "yeni cümle",
+                "en": "new sentence"
+              },
+              "Παρ' όλα αυτά, πήγαμε."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Παρόλο που υπάρχουν πινακίδες, μερικοί μπαίνουν τη νύχτα στην παραλία.",
+              "tr": "Tabelalar olmasına rağmen bazıları geceleri kumsala giriyor.",
+              "en": "Even though there are signs, some people go onto the beach at night."
+            },
+            {
+              "el": "Ο τουρισμός φέρνει δουλειές. Ωστόσο, χρειάζεται όρια.",
+              "tr": "Turizm iş getiriyor. Yine de sınırlara ihtiyaç var.",
+              "en": "Tourism brings jobs. However, it needs limits."
+            },
+            {
+              "el": "Θα πάω στη βάρδια, έστω κι αν κοιμηθώ μόνο δύο ώρες.",
+              "tr": "Yalnızca iki saat uyusam bile vardiyaya gideceğim.",
+              "en": "I'll go to my shift, even if I only get two hours' sleep."
+            },
+            {
+              "el": "Δεν κοιμήθηκα καθόλου. Παρ' όλα αυτά, στις έξι ήμουν στην παραλία.",
+              "tr": "Hiç uyumadım. Buna rağmen altıda kumsaldaydım.",
+              "en": "I didn't sleep at all. Nevertheless, I was on the beach at six."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "İkili bağlaçlar: ne … ne, ya … ya, ister … ister",
+        "en": "Paired words: neither … nor, either … or, whether … or"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**ούτε … ούτε** fiilden **sonra** gelirse fiil **δεν** ister (**να** ile birlikteyse **μην**): *Δεν διαβάζει ούτε προειδοποιήσεις ούτε στατιστικές.* Fiilden **önce** gelirse *δεν* genellikle kullanılmaz.\n**ή … ή**: ikisinden yalnızca biri.\n**είτε … είτε**: hangisi olursa olsun sonuç aynı.\n**όχι** fiili değil, tek bir parçayı olumsuz yapar: *όχι εδώ, αλλά πιο πέρα*.",
+          "en": "When **ούτε … ούτε** comes **after** the verb, the verb needs **δεν** (or **μην** with **να**): *Δεν διαβάζει ούτε προειδοποιήσεις ούτε στατιστικές.* When it comes **before** the verb, *δεν* is normally left out.\n**ή … ή**: only one of the two.\n**είτε … είτε**: whichever it is, the result is the same.\n**όχι** negates one part of the sentence, not the verb: *όχι εδώ, αλλά πιο πέρα*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "yapı",
+              "en": "pattern"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              "δεν … ούτε … ούτε",
+              "Δεν τρώω ούτε κρέας ούτε ψάρι."
+            ],
+            [
+              "ούτε … ούτε",
+              "Ούτε φώτα ούτε μουσική επιτρέπονται."
+            ],
+            [
+              "δεν … ούτε",
+              "Δεν καπνίζει ούτε πίνει."
+            ],
+            [
+              "ή … ή",
+              "Ή φεύγουμε τώρα ή χάνουμε το πλοίο."
+            ],
+            [
+              "είτε … είτε",
+              "Είτε βρέχει είτε όχι, θα πάμε."
+            ],
+            [
+              "όχι … αλλά",
+              "όχι στην παραλία, αλλά πιο πέρα"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Χθες το βράδυ δεν είδαμε ούτε χελώνα ούτε δελφίνι.",
+              "tr": "Dün gece ne kaplumbağa gördük ne yunus.",
+              "en": "Last night we saw neither a turtle nor a dolphin."
+            },
+            {
+              "el": "Να μην αγγίζετε ούτε τα αυγά ούτε τα μικρά.",
+              "tr": "Ne yumurtalara dokunun ne yavrulara.",
+              "en": "Don't touch either the eggs or the hatchlings."
+            },
+            {
+              "el": "Είτε είσαι τουρίστας είτε ντόπιος, ο κανόνας είναι ο ίδιος.",
+              "tr": "İster turist ol ister yerli, kural aynı.",
+              "en": "Whether you are a tourist or a local, the rule is the same."
+            },
+            {
+              "el": "— Δεν κοιμήθηκα καλά. — Ούτε κι εγώ.",
+              "tr": "— İyi uyuyamadım. — Ben de.",
+              "en": "\"I didn't sleep well.\" \"Neither did I.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b2/ch06-akti",
+            "oknos-b2/ch06-paralia",
+            "oknos-b2/ch06-ammoudia",
+            "oknos-b2/ch06-yfalos",
+            "oknos-b2/ch06-koralli",
+            "oknos-b2/ch06-ypsometro",
+            "oknos-b2/ch06-vlastisi",
+            "oknos-b2/ch06-efkratos",
+            "oknos-b2/ch06-chelona",
+            "oknos-b2/ch06-kareta",
+            "oknos-b2/ch06-eidos-exafanisi",
+            "oknos-b2/ch06-apeiloumenos",
+            "oknos-b2/ch06-prostatevomenos",
+            "oknos-b2/ch06-diatirisi",
+            "oknos-b2/ch06-rypos",
+            "oknos-b2/ch06-aporrimma",
+            "oknos-b2/ch04-ethelontis",
+            "oknos-b2/ch06-triplos",
+            "oknos-b2/ch06-diplasios",
+            "oknos-b2/ch06-dekada",
+            "oknos-b2/ch06-ekatontada",
+            "oknos-b2/ch06-mesos-oros",
+            "oknos-b2/ch06-ostoso"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**İki kat mı, çift mi?** Türkçedeki ayrım burada işine yarar: «çift kişilik yatak» = *διπλό κρεβάτι*, «iki katını ödedim» = *πλήρωσα τα διπλάσια*.\n\n**Ne … ne.** Türkçede «Ne o geldi ne bu» olumlu fiille kurulur. Yunancada fiil önce gelirse olumsuzluk da ister: *Δεν ήρθε ούτε ο ένας ούτε ο άλλος.*\n\n**κατά.** Aynı sözcük hem «bana göre» (*κατά τη γνώμη μου*) hem «avcılığa karşı» (*κατά του κυνηγιού*) anlamını verir; farkı ad durumu belli eder.",
+          "en": "**Double or twice?** English \"double\" covers two Greek words: a double bed is *διπλό κρεβάτι*, but double the money is *τα διπλάσια*.\n\n**Neither … nor.** English needs only one negative. Greek adds *δεν* when the verb comes first: *Δεν ήρθε ούτε ο ένας ούτε ο άλλος.*\n\n**κατά.** The same word gives both \"in my opinion\" (*κατά τη γνώμη μου*) and \"against hunting\" (*κατά του κυνηγιού*); the case tells them apart."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Dört tipik hata.**\n1. *διπλός από* değil, **διπλάσιος από**.\n2. *Είδα ούτε … ούτε* değil, **Δεν είδα ούτε … ούτε**.\n3. *παρά* doğrudan fiilli cümlenin önüne gelmez: **αν και βρέχει** ya da **παρά τη βροχή**.\n4. **η παραλία** (plaj) ile **τα παράλια** (kıyı bölgesi) aynı şey değil; vurguya dikkat et.",
+          "en": "**Four typical mistakes.**\n1. Not *διπλός από* but **διπλάσιος από**.\n2. Not *Είδα ούτε … ούτε* but **Δεν είδα ούτε … ούτε**.\n3. *παρά* cannot stand directly before a clause: say **αν και βρέχει** or **παρά τη βροχή**.\n4. **η παραλία** (beach) and **τα παράλια** (coastal areas) are different; watch the stress."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda: fazla sözcüğü bul.** Resmî bir metnin her satırına fazladan bir sözcük sokulur. Çoğu zaman bu bir bağlaç, artikel ya da zamirdir. Satırı içinden «sesli» oku ve cümlenin nerede takıldığına bak.\nÖrnek: *Παρόλο που έβρεχε, αλλά βγήκαμε.* Fazla olan **αλλά**: *παρόλο που* karşıtlığı zaten kuruyor.\nKalıpları bütün olarak tanı: *κατά μέσο όρο* ve *υπό κατασκευή* içinde artikel yoktur.",
+          "en": "**In the exam: find the extra word.** Each line of a formal text has one word that does not belong. It is usually a connector, an article or a pronoun. \"Read\" the line aloud in your head and notice where the sentence trips.\nExample: *Παρόλο που έβρεχε, αλλά βγήκαμε.* The extra word is **αλλά**: *παρόλο που* already makes the contrast.\nKnow your fixed phrases whole: *κατά μέσο όρο* and *υπό κατασκευή* have no article.",
+          "exam_task": "b2keg.use.extra_word"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch06-try-numerals",
+            "oknos-b2/ch06-try-kata",
+            "oknos-b2/ch06-try-learned",
+            "oknos-b2/ch06-try-concession",
+            "oknos-b2/ch06-try-oute"
+          ]
+        }
+      ]
+    }
+  ]
+}

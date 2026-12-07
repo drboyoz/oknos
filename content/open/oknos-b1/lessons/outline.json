@@ -1,0 +1,440 @@
+{
+ "curriculum": "oknos-b1",
+ "status": "approved by the maintainer on 2026-12-07",
+ "written": "2026-12-07",
+ "sources": [
+  "knowledge/syllabus/B1.json and knowledge/grammar-index-B1.json (what the B1 coursebooks teach)",
+  "knowledge/grammar/B1 (grammar points)",
+  "exams/b1-keg.json"
+ ],
+ "grammar_order_check": "The books' sequence falls into three bands. Early ids are placed in b1-01 to b1-05, middle ids in b1-06 to b1-10 and late ids in b1-11 to b1-13. Within a band, an id was moved only where the topic needed it. I then checked every grammar example and set phrase in each stage against the ids taught after it. Any later form that appears earlier is either A2 material the Oknos book already teaches (listed under assumes) or a set phrase with a note naming the stage that teaches it.",
+ "stages": [
+  {
+   "stage": "b1-01",
+   "objectives": [
+    "Introduce yourself and others formally and informally, with job, family and contact details.",
+    "Make a phone call, ask for someone and leave a clear message.",
+    "Note down names, numbers and times from a phone message.",
+    "Choose strong or weak pronouns for emphasis and contrast."
+   ],
+   "grammar": [
+    "Review of είμαι (present and past) and present verbs in -ω, -άω, -ώ, plus λέω, τρώω, πάω",
+    "Formal and informal address: είσαι/είστε, ξέρεις/ξέρετε; polite plural with a singular adjective (είστε κουρασμένος;)",
+    "Strong and weak pronouns: εμένα/με, εσένα/σε, αυτόν/τον; weak objects before the verb and after δεν and θα (του το είπα, δεν τη βρήκα)",
+    "Numbers that agree: τρεις/τρία, τέσσερις/τέσσερα, διακόσιες/διακόσια; ordinals and dates (στις τρεις Μαΐου)",
+    "Connected speech: elision and synizesis (μου 'πε, σ' αγαπώ, τ' όνομα) and endings that sound alike (-ει in verbs, -η and -οι in nouns, -αι/-ε)"
+   ],
+   "assumes": [
+    "a2: present tense of regular and common irregular verbs",
+    "a2: personal pronouns and basic weak object pronouns",
+    "a2: simple future with θα",
+    "a2: cardinal numbers, days and months"
+   ],
+   "set_phrases": [
+    "Θα σας πάρω αργότερα. — simple future, revisited in depth in b1-08; used here as a fixed phone promise.",
+    "Να του πω να σας πάρει; — να + subjunctive, reviewed in b1-05; learn it whole as an offer to pass on a message.",
+    "Μπορείτε να το επαναλάβετε; — fixed request for repetition.",
+    "Εκ μέρους ποιου; — fixed phone formula ('who is calling?')."
+   ],
+   "words": "Personal details, family members and relatives, jobs, the telephone and messages, days, dates and phone numbers.",
+   "scenario": {
+    "en": "Defne, a physiotherapist from Bursa, starts work at a rehabilitation clinic in Limassol. On her first morning she phones the HR office about her contract and leaves a voicemail for a colleague who is away. Then she meets the team over coffee, switching between polite and friendly address.",
+    "tr": "Bursalı fizyoterapist Defne, Limasol'daki bir rehabilitasyon kliniğinde işe başlıyor. İlk sabah sözleşmesi için insan kaynaklarını arıyor ve izinde olan bir meslektaşına sesli mesaj bırakıyor. Ardından kahve molasında ekiple tanışıyor ve bu sırada resmî ve samimi hitap arasında gidip geliyor."
+   },
+   "exam_task": "b1keg.listening.notes",
+   "notes": "Turkish learners know the sen/siz distinction, so formal address maps well. The trap is the plural verb with a singular adjective for one polite addressee. Turkish has no weak object pronouns, so drill where they go, especially two together (μου το, σας τα). Gender agreement of 1, 3, 4 and the hundreds is new for both audiences. Build the text as a phone sequence followed by a meeting. The listening task is a voicemail with a name, a number and a time to note down."
+  },
+  {
+   "stage": "b1-02",
+   "objectives": [
+    "Describe a person's appearance and character in detail.",
+    "Say whose relative someone is and who they look like, using the genitive.",
+    "Describe a portrait or a photo of people.",
+    "Decide when a name, job or nationality takes an article."
+   ],
+   "grammar": [
+    "Article forms in all cases, and when Greek drops the article: είναι γιατρός, ο Νίκος, μια φίλη μου",
+    "Noun classes by case and number: ο φοιτητής/των φοιτητών, η πόλη/των πόλεων, το όνομα/των ονομάτων",
+    "The genitive for owner, family and age: η κόρη της Μαρίας, ένα παιδί δέκα χρονών; accusative for time (κάθε Κυριακή)",
+    "Masculine nouns that gain a syllable in the plural: ο παππούς/οι παππούδες, ο ψαράς/οι ψαράδες, ο καφετζής/οι καφετζήδες",
+    "Adjectives in -ος/-η/-ο and -ος/-α/-ο agreeing with every noun class: ψηλή γυναίκα, ωραία μάτια, ήσυχοι παππούδες"
+   ],
+   "assumes": [
+    "b1-01: είμαι, strong and weak pronouns, numbers for ages",
+    "a2: nominative and accusative of common nouns",
+    "a2: basic adjectives of appearance"
+   ],
+   "set_phrases": [
+    "μοιάζει στη μητέρα του — fixed pattern μοιάζω σε/με, no new grammar.",
+    "επειδή / γιατί for a quick reason — causal clauses are taught in b1-03.",
+    "γεννήθηκε το… — mediopassive aorist, taught in b1-08; use as a fixed phrase in short biographies."
+   ],
+   "words": "Appearance (height, build, hair, eyes), personality adjectives, family and relatives, painting and portraits.",
+   "scenario": {
+    "en": "In a small gallery in Chania, Nikos shows his visiting friend Can a series of portraits by a local painter. Most of the sitters are Nikos's relatives and neighbours. He tells Can who each one is, what they are like in real life and which family members look alike.",
+    "tr": "Hanya'daki küçük bir galeride Nikos, ziyarete gelen arkadaşı Can'a yerel bir ressamın yaptığı portreleri gösteriyor. Resimdekilerin çoğu Nikos'un akrabaları ve komşuları. Nikos her birinin kim olduğunu, gerçekte nasıl biri olduğunu ve ailede kimin kime benzediğini anlatıyor."
+   },
+   "exam_task": "b1keg.reading.match",
+   "notes": "Turkish has no articles and no gender, so choosing an article or leaving it out is a known stumbling block. A job after είμαι takes no article, while a name takes one. The Greek genitive follows its noun (η κόρη της Μαρίας), the reverse of Turkish 'Maria'nın kızı'. Keep -ης/-α/-ικο character adjectives (γκρινιάρης, πεισματάρης) for b1-03. Reading task: match short profiles to the people they describe."
+  },
+  {
+   "stage": "b1-03",
+   "objectives": [
+    "Buy, try on and exchange clothes, asking about sizes, colours and prices.",
+    "Compare products and shops and say which you prefer and why.",
+    "Express contrast and concession while weighing up a purchase.",
+    "Describe shopping habits and types of shopper."
+   ],
+   "grammar": [
+    "Adjectives in -ης/-α/-ικο for character (τσιγκούνης, τσιγκούνα, τσιγκούνικο) and in -ύς/-ιά/-ύ for size (φαρδύς, φαρδιά, φαρδύ)",
+    "Colour words: θαλασσής/θαλασσιά/θαλασσί, βυσσινής; indeclinable μπλε, μωβ, καφέ",
+    "Comparison: πιο φτηνός, φτηνότερος, ο πιο ακριβός, ακριβότατος; καλύτερος, χειρότερος; όσο πιο φτηνό, τόσο χειρότερο",
+    "αρέσει/αρέσουν, μου πάει, μου κάνει with weak genitive pronouns",
+    "Reasons and results: επειδή, γιατί, αφού, καθώς, γι' αυτό; concession: αν και, παρόλο που, ενώ, παρά"
+   ],
+   "assumes": [
+    "b1-02: adjective agreement and the genitive",
+    "b1-01: weak pronouns, numbers for prices and sizes",
+    "a2: basic comparison with πιο"
+   ],
+   "set_phrases": [
+    "λόγω της τιμής — preposition with the genitive, taught in b1-12; use as a fixed reason phrase.",
+    "αυτό εδώ / εκείνο εκεί — demonstratives, reviewed in b1-04.",
+    "Θα ήθελα να το αλλάξω. — polite θα ήθελα, explained with hypothetical conditionals in b1-09."
+   ],
+   "words": "Clothes and shoes, sizes and fit, colours, prices, sales and receipts, consumer types.",
+   "scenario": {
+    "en": "During the January sales in Athens, two flatmates go looking for a winter coat. One checks every price and hates waste, while the other buys on impulse. They try coats in two shops and look at an online offer on a phone. The next day one of them goes back to exchange a coat that turned out too tight.",
+    "tr": "Ocak indirimlerinde Atina'da aynı evi paylaşan iki arkadaş kışlık mont aramaya çıkıyor. Biri her fiyatı karşılaştırıyor ve israftan nefret ediyor, öteki ise ani kararlarla alışveriş yapıyor. İki mağazada mont deniyor, telefondan bir internet kampanyasına bakıyorlar. Ertesi gün biri, dar gelen montu değiştirmek için mağazaya geri dönüyor."
+   },
+   "exam_task": "b1keg.reading.compare",
+   "notes": "Turkish 'daha' maps neatly onto πιο, but one-word comparatives and the irregular forms need drilling. όσο…τόσο mirrors Turkish -dıkça. With αρέσει the thing liked is the subject (μου αρέσουν τα παπούτσια), so Turkish 'hoşuma gidiyor' is a better bridge than 'sevmek'. Reading task: complete a table comparing three shops or offers."
+  },
+  {
+   "stage": "b1-04",
+   "objectives": [
+    "Ask for and give directions and say where places are.",
+    "Use public transport: buy tickets and ask about routes and delays.",
+    "Handle a simple procedure at a public office: ask which documents are needed and where to go.",
+    "Say how city life feels, using mediopassive verbs (κουράζομαι, βαριέμαι, ταλαιπωρούμαι)."
+   ],
+   "grammar": [
+    "αυτός/εκείνος with article and noun, near and far: αυτή η στάση, εκείνο το κτίριο; εδώ, εκεί, τώρα, τότε",
+    "υπάρχει/υπάρχουν vs είναι: υπάρχει φαρμακείο εδώ κοντά; το φαρμακείο είναι στη γωνία",
+    "Prepositions with the accusative and place phrases: στο, από, μέχρι το, δίπλα σε, απέναντι από; feminine nouns in -ος: η οδός, της οδού, η λεωφόρος",
+    "Adverbs from adjectives: ήσυχος → ήσυχα, γρήγορος → γρήγορα, ευγενικός → ευγενικά",
+    "Mediopassive present in -ομαι (χρειάζομαι), -άμαι (θυμάμαι), -ιέμαι (βαριέμαι), -ούμαι (ταλαιπωρούμαι); active/mediopassive pairs such as χτενίζω/χτενίζομαι, βλέπω/βλεπόμαστε"
+   ],
+   "assumes": [
+    "b1-02: noun declension and the genitive",
+    "b1-03: comparison of adjectives",
+    "a2: σε + article (στο, στη, στον)",
+    "a2: common mediopassive verbs έρχομαι, κάθομαι, λέγομαι"
+   ],
+   "set_phrases": [
+    "Πρέπει να πάω στο δημαρχείο. — πρέπει να is taught in b1-11; A2 learners know it as a phrase.",
+    "Πώς μπορώ να πάω…; — να + subjunctive, reviewed in b1-05.",
+    "πιο γρήγορα με το μετρό — comparison of adverbs, taught in b1-05.",
+    "Μήπως ξέρετε…; — polite opener; μήπως comes back in fear clauses in b1-09."
+   ],
+   "words": "City places and streets, public transport and tickets, directions, public offices and documents.",
+   "scenario": {
+    "en": "Selin, a master's student from Izmir, has just arrived in Thessaloniki and needs a residence certificate from the town hall. She asks a kiosk owner the way, takes the wrong bus and switches to the metro. At the town hall she is sent from desk to desk until a helpful clerk lists the documents she still needs.",
+    "tr": "İzmirli yüksek lisans öğrencisi Selin Selanik'e yeni gelmiş ve belediyeden ikamet belgesi alması gerekiyor. Bir büfeciye yolu soruyor, yanlış otobüse biniyor ve metroya geçiyor. Belediyede masadan masaya gönderiliyor; sonunda yardımsever bir memur eksik belgelerini tek tek sayıyor."
+   },
+   "exam_task": "b1keg.reading.tf",
+   "notes": "Mediopassive verbs are the large new block here. Turkish -il-, -in- and -iş- help explain passive, reflexive and reciprocal meanings, but deponents such as έρχομαι have no active partner and simply have to be learnt. η οδός looks masculine, so point out that its article and adjectives stay feminine. Reading task: true/false on a town hall information page about a procedure."
+  },
+  {
+   "stage": "b1-05",
+   "objectives": [
+    "Arrange a viewing and ask about rent, bills and the condition of a flat.",
+    "Report a household problem and arrange a repair.",
+    "Compare two neighbourhoods and say where you would rather live.",
+    "Write a notice or advert to find a flatmate."
+   ],
+   "grammar": [
+    "Weak possessives and δικός: το σπίτι μου, δικό μου σπίτι, είναι δικό μας, οι δικοί μου",
+    "μόνος: μένω μόνος μου, το έφτιαξα μόνη μου, η μόνη που ξέρει",
+    "Perfective stems: γράφω/γράψω, ανοίγω/ανοίξω, πληρώνω/πληρώσω, φορώ/φορέσω; irregular βλέπω/δω, παίρνω/πάρω, λέω/πω, βρίσκω/βρω, μπαίνω/μπω",
+    "Simple subjunctive after θέλω, μπορώ, χρειάζεται, χωρίς να; purpose with για να: για να δούμε το σπίτι",
+    "Comparing adverbs: πιο άνετα, πιο ήσυχα, καλύτερα, χειρότερα"
+   ],
+   "assumes": [
+    "b1-04: adverbs from adjectives, υπάρχει vs είναι, prepositions of place",
+    "b1-03: comparison of adjectives, όσο…τόσο",
+    "a2: aorist of common verbs"
+   ],
+   "set_phrases": [
+    "Θα ήθελα να κλείσουμε ένα ραντεβού. — θα ήθελα, explained in b1-09.",
+    "η μόνη που… — relative που, taught fully in b1-13; A2 learners already use it after simple nouns.",
+    "Πότε θα έρθει ο υδραυλικός; — simple future, deepened in b1-08."
+   ],
+   "words": "Types of housing, rooms and furniture, rent and shared bills, neighbours, repairs and tradespeople, moving house.",
+   "scenario": {
+    "en": "Eleni, a young teacher in Patras, is moving to a cheaper flat further from the centre. She views two flats and argues with the landlord about who pays for a broken water heater. She compares the noisy centre with the quiet new area, and puts up a notice to find someone to take her room in the old shared flat.",
+    "tr": "Patralı genç öğretmen Eleni, merkeze daha uzak ve daha ucuz bir daireye taşınıyor. İki daire geziyor ve bozulan termosifonu kimin ödeyeceği konusunda ev sahibiyle tartışıyor. Gürültülü merkezle sakin yeni semti karşılaştırıyor ve eski ortak evdeki odasına birini bulmak için bir ilan asıyor."
+   },
+   "exam_task": "b1keg.writing.friendly",
+   "notes": "Turkish shows possession with suffixes and 'kendi'. δικός μου ≈ 'kendi(m)', μόνος μου ≈ 'kendi başıma', η μόνη που ≈ 'tek … olan', and για να ≈ '-mek için'. The subjunctive itself is A2. The B1 work is choosing the right perfective stem without the augment, including irregular stems (να δω, not να είδα). Writing task: a notice or advert for the room (150 words)."
+  },
+  {
+   "stage": "b1-06",
+   "objectives": [
+    "Book a table, order and ask about dishes.",
+    "Complain politely about food, service or the bill.",
+    "Tell what happened at a meal, using the aorist.",
+    "Explain a simple recipe with quantities."
+   ],
+   "grammar": [
+    "Active aorist: augment and stress (έφαγα but φάγαμε, παράγγειλα, πλήρωσαν); asking about completed events",
+    "Feminine nouns in -ά/-ού (η γιαγιά/οι γιαγιάδες, η αλεπού/οι αλεπούδες) and the neuters το κρέας/του κρέατος, το γάλα/του γάλακτος",
+    "πολύς, πολλή, πολύ vs the adverb πολύ: πολλή ζάχαρη, πολύ αλάτι, but πολύ αλμυρό",
+    "ίδιος and άλλος: το ίδιο πιάτο, ο ίδιος ο μάγειρας, άλλο ένα ποτήρι, ένα άλλο τραπέζι"
+   ],
+   "assumes": [
+    "b1-05: perfective stems and irregular verbs",
+    "b1-03: causal clauses for giving reasons",
+    "b1-01: numbers and polite address"
+   ],
+   "set_phrases": [
+    "Θα ήθελα να κλείσω ένα τραπέζι. — θα ήθελα, explained in b1-09.",
+    "Φέρτε μας τον λογαριασμό. — imperative with a pronoun, taught in b1-11; A2 learners know φέρτε.",
+    "Τι μας προτείνετε; — fixed question to a waiter."
+   ],
+   "words": "Restaurants and tavernas, dishes and ingredients, quantities, the bill, complaints, cooking verbs.",
+   "scenario": {
+    "en": "Colleagues at a shipping office in Piraeus book a fish taverna for a farewell dinner. The table is not ready, one dish arrives cold and the bill includes things nobody ordered. The next morning the organiser tells a friend what happened and writes to the owner.",
+    "tr": "Pire'deki bir denizcilik ofisinde çalışan meslektaşlar, veda yemeği için bir balık tavernasında yer ayırtıyor. Masa hazır değil, bir yemek soğuk geliyor ve hesapta kimsenin sipariş etmediği şeyler var. Ertesi sabah organizatör olanları bir arkadaşına anlatıyor ve taverna sahibine yazıyor."
+   },
+   "exam_task": "b1keg.writing.formal",
+   "notes": "This stage opens the middle band with the full aorist. Most forms are A2, so the focus is stress on the third syllable from the end and the augment that comes and goes (έφαγα/φάγαμε). Turkish -di matches the aorist well; save the -iyordu contrast for b1-07. Turkish 'çok' covers both πολύς and πολύ, so learners overuse πολύ before nouns. Writing task: a formal complaint with reasons (150 words)."
+  },
+  {
+   "stage": "b1-07",
+   "objectives": [
+    "Describe what life was like and what you used to do as a child.",
+    "Tell a story, separating background from events.",
+    "Compare life in the past with life today.",
+    "Describe an old photograph."
+   ],
+   "grammar": [
+    "Imperfect of A, B1 and B2 verbs and irregulars: έπαιζα, μιλούσα, έτρωγα, έλεγα, πήγαινα",
+    "Imperfect vs aorist: habits and background (κάθε καλοκαίρι πηγαίναμε) against single events (μια μέρα ήρθε)",
+    "Temporal clauses: όταν, ενώ, όσο καιρό, την ώρα που; μέχρι να / ώσπου να + subjunctive",
+    "Linking a story: πρώτα, μετά, ύστερα, στο μεταξύ, τελικά, ωστόσο, είτε… είτε"
+   ],
+   "assumes": [
+    "b1-06: active aorist",
+    "b1-05: simple subjunctive",
+    "b1-03: causal and concessive linkers",
+    "a2: past of είμαι and έχω"
+   ],
+   "set_phrases": [
+    "γεννήθηκα το… — mediopassive aorist, taught in b1-08.",
+    "θυμάμαι ότι… — mediopassive present from b1-04 with a clause."
+   ],
+   "words": "Childhood, village and neighbourhood life, games, school, family routines, change over the decades.",
+   "scenario": {
+    "en": "For a school project, Ioanna records her grandmother in a mountain village near Ioannina. Looking at old photographs, the grandmother describes summers in the 1970s: the long walk to school, the only television in the café, and the day the first asphalt road reached the village and everything began to change.",
+    "tr": "Ioanna bir okul projesi için Yanya yakınlarındaki bir dağ köyünde büyükannesiyle yaptığı konuşmayı kaydediyor. Eski fotoğraflara bakan büyükanne 1970'lerin yazlarını anlatıyor: okula uzun yürüyüşü, kahvehanedeki tek televizyonu ve köye ilk asfalt yolun ulaştığı, her şeyin değişmeye başladığı günü."
+   },
+   "exam_task": "b1keg.listening.notes",
+   "notes": "Turkish -iyordu/-di maps very well onto imperfect/aorist, and past -erdi onto habits, so use that contrast explicitly. Learners often stress B-verb imperfects wrongly (μιλούσα, not μίλουσα). English speakers need the 'used to / was doing' link. Listening task: take notes from an interview with an older person."
+  },
+  {
+   "stage": "b1-08",
+   "objectives": [
+    "Describe the weather and understand a forecast.",
+    "Make plans and predictions for the weekend.",
+    "Set conditions: say what you will do if something happens.",
+    "Talk about an unspecified person or thing, or about nobody and nothing."
+   ],
+   "grammar": [
+    "Simple future with θα: θα βρέξει, θα πάμε, δεν θα το κλείσουμε, θα σου το στείλω",
+    "Mediopassive aorist and future: κουράστηκα/θα κουραστώ, χάρηκα/θα χαρώ, κοιμήθηκα/θα κοιμηθώ, συναντηθήκαμε",
+    "Real conditions: αν/άμα + simple form (αν βρέξει, θα μείνουμε) or + present, followed by θα, να or an imperative",
+    "κάποιος, κάτι, κάπου, κάποτε vs κανείς, τίποτα, πουθενά, ποτέ, καθόλου in questions and negatives"
+   ],
+   "assumes": [
+    "b1-04: mediopassive present",
+    "b1-05: perfective stems",
+    "b1-07: connectives and the imperfect"
+   ],
+   "set_phrases": [
+    "Ας πάμε το Σάββατο. — ας for suggestions, taught in b1-10.",
+    "Πάρε ομπρέλα! — simple imperative, reviewed in b1-11; A2 learners already use it.",
+    "Τι λες να…; — fixed suggestion formula."
+   ],
+   "words": "Weather and seasons, temperature, forecasts, outdoor activities and excursions.",
+   "scenario": {
+    "en": "Four friends in Thessaloniki want to spend a weekend hiking on Mount Olympus. They follow a forecast that keeps changing, argue about what they will do if a storm comes and try to find someone with a car. In the end they change the plan to a day at the beach in Halkidiki.",
+    "tr": "Selanik'teki dört arkadaş bir hafta sonunu Olimpos Dağı'nda yürüyüş yaparak geçirmek istiyor. Sürekli değişen hava tahminini takip ediyor, fırtına çıkarsa ne yapacaklarını tartışıyor ve arabası olan birini bulmaya çalışıyorlar. Sonunda planı değiştirip Halkidiki'de bir günlük plaj gezisine karar veriyorlar."
+   },
+   "exam_task": "b1keg.reading.tf",
+   "notes": "The mediopassive aorist (-θηκα, -στηκα) is the hardest new form here, because Turkish has no comparable stem change. Negative concord (δεν ήρθε κανείς) matches Turkish 'kimse gelmedi', which helps. Warn that κανείς and τίποτα mean 'anyone' and 'anything' in questions. Reading task: true/false on a forecast and a weekend events listing."
+  },
+  {
+   "stage": "b1-09",
+   "objectives": [
+    "Talk about new habits you will keep up from now on.",
+    "Report questions someone asked you.",
+    "Imagine what you would do in a different situation and express wishes.",
+    "Express fear and concern about the environment."
+   ],
+   "grammar": [
+    "Continuous future: θα ανακυκλώνω κάθε μέρα vs θα ανακυκλώσω αυτό το κουτί",
+    "Indirect questions: με ρώτησε αν…, δεν ξέρω πού / πότε / γιατί…",
+    "Hypothetical present: αν είχαμε…, θα πηγαίναμε; polite θα ήθελα; μακάρι να + imperfect or subjunctive",
+    "Fear: φοβάμαι μήπως / μη(ν) βρέξει, φοβάμαι ότι, φοβάμαι να οδηγώ, ο φόβος για",
+    "Word families: ανακυκλώνω → ανακύκλωση, καταναλώνω → κατανάλωση → καταναλωτής, ρυπαίνω → ρύπανση"
+   ],
+   "assumes": [
+    "b1-08: simple future and real conditionals",
+    "b1-07: imperfect",
+    "b1-05: simple subjunctive"
+   ],
+   "set_phrases": [
+    "θα πρέπει να… — modal πρέπει, taught in b1-11.",
+    "Ας κάνει ο καθένας κάτι. — ας, taught in b1-10."
+   ],
+   "words": "Environment, recycling and waste, energy and consumption, climate and natural disasters, worries.",
+   "scenario": {
+    "en": "After a summer wildfire near their town, a local radio station on Rhodes invites a recycling volunteer, a hotel owner and a retired firefighter. Listeners phone in with questions, and the guests say what they will be doing differently from now on. Each guest then says what they would change if they ran the island.",
+    "tr": "Kasabalarının yakınında çıkan bir yaz yangınından sonra Rodos'ta yerel bir radyo, bir geri dönüşüm gönüllüsünü, bir otel sahibini ve emekli bir itfaiyeciyi programa çağırıyor. Dinleyiciler telefonla soru soruyor, konuklar da bundan sonra neleri farklı yapacaklarını anlatıyor. Ardından her konuk, adayı yönetiyor olsaydı neyi değiştireceğini söylüyor."
+   },
+   "exam_task": "b1keg.listening.compare",
+   "notes": "Turkish -ecek has no aspect contrast, so teach θα + present vs θα + perfective through meaning (repeated vs single). Indirect questions with αν mirror Turkish '-ip -mediğini'. After φοβάμαι, μήπως and μη(ν) mean 'that it will happen', not 'that it won't', which trips up both audiences. Listening task: complete a table of the three guests' views."
+  },
+  {
+   "stage": "b1-10",
+   "objectives": [
+    "Give and take advice on exercise and diet.",
+    "Make suggestions and accept or turn them down.",
+    "Say how often and how much you eat or train.",
+    "Describe an extreme degree and its result (τόσο κουρασμένος που…)."
+   ],
+   "grammar": [
+    "Continuous subjunctive and aspect after να: θέλω να τρέχω κάθε μέρα vs θέλω να τρέξω σήμερα",
+    "να and ας for suggestions and advice: να πας για κολύμπι, ας ξεκινήσουμε, γιατί να μην…;",
+    "τόσος/τέτοιος and result with που: έφαγα τόσο πολύ που…, τέτοια κούραση",
+    "Quantity words: μερικοί/μερικές/μερικά, λίγος/λίγη/λίγο, άλλος",
+    "Neuter nouns in -ος: το βάρος/του βάρους/τα βάρη, το λίπος, το έδαφος"
+   ],
+   "assumes": [
+    "b1-09: continuous vs simple future (the same aspect contrast)",
+    "b1-06: πολύς and άλλος",
+    "b1-05: simple subjunctive"
+   ],
+   "set_phrases": [
+    "Δεν πρέπει να τρως αργά το βράδυ. — πρέπει να, taught in b1-11.",
+    "Έχεις δοκιμάσει…; — present perfect, taught in b1-12."
+   ],
+   "words": "Sports and exercise, the gym, diet and nutrition, body and health, quantities.",
+   "scenario": {
+    "en": "After a routine check-up, Andreas, a 45-year-old bank clerk in Larnaca, is told to lose weight. A gym trainer and a dietitian give him advice, and his friends suggest sports they could do together. A month later he reports how much he has managed to change.",
+    "tr": "Larnaka'da 45 yaşındaki banka memuru Andreas'a rutin bir kontrolden sonra kilo vermesi söyleniyor. Spor salonundaki antrenör ve bir diyetisyen ona tavsiyeler veriyor, arkadaşları da birlikte yapabilecekleri sporlar öneriyor. Bir ay sonra Andreas ne kadarını değiştirebildiğini anlatıyor."
+   },
+   "exam_task": "b1keg.reading.match",
+   "notes": "Aspect after να is the core difficulty, because Turkish uses one infinitive (-mek) for both. Teach it through clear pairs. ας ≈ Turkish '-elim/-sin', and τόσο… που ≈ 'o kadar … ki', a very close match. Reading task: match people's needs to sports clubs or diet plans."
+  },
+  {
+   "stage": "b1-11",
+   "objectives": [
+    "Describe an accident and follow instructions from emergency staff.",
+    "Say what is allowed, forbidden, possible or necessary.",
+    "Give instructions and advice with positive and negative commands.",
+    "Write a formal complaint to a bank or a public service."
+   ],
+   "grammar": [
+    "πρέπει να / μπορεί να in present and past: πρέπει να μείνετε, έπρεπε να περιμένουμε, μπορεί να άργησε",
+    "δεν vs μη(ν): δεν πονάει πια / να μην κουνηθείτε, χωρίς να μην ξέρω? → χωρίς να ξέρω",
+    "Simple imperative: γράψε/γράψτε, πάρε/πάρτε, έλα/ελάτε; with pronouns: δώσ' το μου, πείτε μου, διάβασέ το",
+    "Continuous imperative for ongoing or repeated actions: ξεκουράζου, πίνετε πολύ νερό, κρατάτε την απόδειξη",
+    "Negative commands: μην κουνηθείς, μη μου το πεις, μην ξεχάσετε"
+   ],
+   "assumes": [
+    "b1-10: aspect after να",
+    "b1-08: mediopassive aorist (κουνηθείτε)",
+    "b1-01: weak pronoun order",
+    "a2: imperatives of common verbs"
+   ],
+   "set_phrases": [
+    "Έχω χάσει την κάρτα μου. — present perfect, taught in b1-12.",
+    "εξαιτίας του ατυχήματος — preposition with the genitive, taught in b1-12."
+   ],
+   "words": "Accidents and injuries, hospital and emergency services, traffic rules and fines, banks, cards and bills, tax office and public services.",
+   "scenario": {
+    "en": "Kostas, a food-delivery rider in Heraklion, slips on his scooter in the rain. Paramedics tell him what to do and what not to do, and a doctor gives him instructions for the coming week. While he is off work his bank card is blocked twice. He calls the bank, follows the clerk's steps and finally writes a formal complaint.",
+    "tr": "Heraklion'da yemek kuryesi olarak çalışan Kostas yağmurda motosikletiyle kayıp düşüyor. Sağlık ekibi ona ne yapması ve ne yapmaması gerektiğini söylüyor, doktor da gelecek hafta için talimatlar veriyor. O işten uzakken banka kartı iki kez bloke oluyor. Bankayı arıyor, memurun söylediği adımları izliyor ve sonunda resmî bir şikâyet yazıyor."
+   },
+   "exam_task": "b1keg.writing.formal",
+   "notes": "Most imperative forms are A2. The B1 work is aspect (continuous vs simple imperative), pronoun position (after the verb, but before it after μην) and the extra stress (διάβασέ το). Turkish polite '-in/-iniz' maps to the plural forms. Writing task: a formal complaint with reasons (150 words)."
+  },
+  {
+   "stage": "b1-12",
+   "objectives": [
+    "Talk about experiences you have had or have never had.",
+    "Say what had already happened before another past event.",
+    "Imagine how things could have turned out differently.",
+    "Choose the right past tense when talking about your free time."
+   ],
+   "grammar": [
+    "Present perfect, έχω + invariant form: έχω δοκιμάσει, δεν έχω πάει ποτέ, έχεις τελειώσει ήδη;",
+    "Pluperfect, είχα + invariant form: όταν έφτασα, είχε ήδη αρχίσει",
+    "Choosing aorist, imperfect, present perfect or pluperfect in context",
+    "Past counterfactuals: αν είχα δεχτεί, θα είχα μείνει / θα έμενα",
+    "Prepositions with the genitive: κατά τη διάρκεια του αγώνα, εξαιτίας της ζέστης, μεταξύ μας, υπέρ του"
+   ],
+   "assumes": [
+    "b1-07: imperfect vs aorist",
+    "b1-09: hypothetical present conditionals",
+    "b1-03: λόγω as a fixed phrase",
+    "b1-08: ποτέ and other negative words"
+   ],
+   "set_phrases": [
+    "όποιος θέλει — indefinite relative, taught in b1-13."
+   ],
+   "words": "Hobbies and pastimes, volunteering, outdoor activities, games, cultural events, time words such as ήδη, ακόμα, κιόλας, μόλις.",
+   "scenario": {
+    "en": "Members of a volunteer group in Athens meet after helping at the city marathon. Over drinks they compare what they have tried and what they never have. One tells how the race had already started by the time she found her post. Another wonders what his life would have been like if he had taken a job in Germany years ago.",
+    "tr": "Atina'daki bir gönüllü grubunun üyeleri, şehir maratonunda görev yaptıktan sonra buluşuyor. Bir şeyler içerken neleri denediklerini ve neleri hiç denemediklerini karşılaştırıyorlar. Biri, görev yerini bulduğunda yarışın çoktan başlamış olduğunu anlatıyor. Bir diğeri de yıllar önce Almanya'daki işi kabul etseydi hayatının nasıl olacağını merak ediyor."
+   },
+   "exam_task": "b1keg.listening.compare",
+   "notes": "Turkish -mış marks hearsay, not 'experience', so it does not map onto the Greek present perfect. English speakers overuse the present perfect, because Greek uses it far less. Fix it to clear contexts (ποτέ, ήδη, ακόμα, μέχρι τώρα). The genitive prepositions fit the race story (κατά τη διάρκεια, εξαιτίας). Listening task: complete a table of who has done what from a discussion."
+  },
+  {
+   "stage": "b1-13",
+   "objectives": [
+    "Plan a trip, compare offers and ask for detailed information.",
+    "Say what will be done by a certain time.",
+    "Describe customs and give wishes for holidays and name days.",
+    "Link ideas with relative clauses and participles."
+   ],
+   "grammar": [
+    "Future perfect: μέχρι την Παρασκευή θα έχουμε κλείσει δωμάτιο",
+    "Adverbs in -ως: αμέσως, ευτυχώς, δυστυχώς, ακριβώς, βεβαίως",
+    "Active participle: φτάνοντας στο λιμάνι, μιλώντας με τους ντόπιους, μη θέλοντας να…",
+    "ποιος/ποια/ποιο and πόσος in all cases: ποιανού είναι; πόσες μέρες; σε ποια στάση;",
+    "Relative που (το σπίτι που μείναμε) and indefinite relatives: όποιος θέλει, όσα θέλεις, ό,τι σου αρέσει vs ότι"
+   ],
+   "assumes": [
+    "b1-12: present perfect (same invariant form)",
+    "b1-08: simple future",
+    "b1-04: public transport",
+    "b1-09: wishes with μακάρι"
+   ],
+   "set_phrases": [
+    "Χρόνια πολλά! / Καλό Πάσχα! / Καλή Ανάσταση! — fixed wishes for holidays and name days; learn them whole.",
+    "Καλό ταξίδι! / Καλή διαμονή! — fixed wishes for travellers."
+   ],
+   "words": "Travel and booking, ferries, flights and timetables, accommodation, sights, Easter and name-day customs, wishes.",
+   "scenario": {
+    "en": "A family from Istanbul decides to spend Greek Easter on Corfu. They compare a ferry-and-car package with a flight and ask a travel agent detailed questions. On the island they join their landlady's family for the local Easter customs and learn which wishes to give and when.",
+    "tr": "İstanbullu bir aile Ortodoks Paskalyası'nı Korfu'da geçirmeye karar veriyor. Feribot ve araba paketini uçakla karşılaştırıyor, bir seyahat acentesine ayrıntılı sorular soruyorlar. Adada ev sahiplerinin ailesiyle birlikte yerel Paskalya geleneklerine katılıyor, hangi dileğin ne zaman söylendiğini öğreniyorlar."
+   },
+   "exam_task": "b1keg.reading.compare",
+   "notes": "The -οντας/-ώντας participle matches Turkish -erek/-ken and never changes form, which makes it easy for Turkish speakers. ό,τι vs ότι is a spelling and meaning point ('ne … -se' vs 'ki'). Use ποιος/πόσος for commuting talk (which line, how many stops, how much a pass costs). Reading task: complete a table comparing two travel packages."
+  }
+ ]
+}

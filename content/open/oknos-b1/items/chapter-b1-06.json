@@ -1,0 +1,1429 @@
+[
+ {
+  "id": "ch06-estiatorio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το εστιατόριο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "εστιατόριο",
+  "en": "restaurant",
+  "tr": "restoran; lokanta",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Το εστιατόριο κλείνει στις δώδεκα.",
+   "en": "The restaurant closes at twelve.",
+   "tr": "Restoran saat on ikide kapanıyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-taverna",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η ταβέρνα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ταβέρνα",
+  "en": "taverna",
+  "tr": "taverna; lokanta",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Χθες φάγαμε σε μια ταβέρνα κοντά στο λιμάνι.",
+   "en": "Yesterday we ate at a taverna near the harbour.",
+   "tr": "Dün limanın yakınındaki bir tavernada yemek yedik."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-kratisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η κράτηση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "κράτηση",
+  "en": "reservation, booking",
+  "tr": "rezervasyon",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Έκανα μια κράτηση για δύο άτομα.",
+   "en": "I made a booking for two.",
+   "tr": "İki kişilik rezervasyon yaptırdım."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-parangelno",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "παραγγέλνω",
+  "pos": "verb",
+  "lemma": "παραγγέλνω",
+  "en": "to order",
+  "tr": "sipariş vermek; ısmarlamak",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Παραγγείλαμε δύο πίτσες με το τηλέφωνο.",
+   "en": "We ordered two pizzas by phone.",
+   "tr": "Telefonla iki pizza sipariş ettik."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-parangelia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η παραγγελία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "παραγγελία",
+  "en": "order",
+  "tr": "sipariş",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Η παραγγελία σας είναι έτοιμη.",
+   "en": "Your order is ready.",
+   "tr": "Siparişiniz hazır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-servitoros",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο σερβιτόρος",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "σερβιτόρος",
+  "en": "waiter (a waitress is η σερβιτόρα)",
+  "tr": "garson (kadın garson: η σερβιτόρα)",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Ο σερβιτόρος μάς έφερε νερό.",
+   "en": "The waiter brought us water.",
+   "tr": "Garson bize su getirdi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-chreono",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "χρεώνω",
+  "pos": "verb",
+  "lemma": "χρεώνω",
+  "en": "to charge",
+  "tr": "ücret almak; hesaba yazmak",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Μας χρέωσαν και το ψωμί.",
+   "en": "They charged us for the bread too.",
+   "tr": "Ekmeği de hesaba yazdılar."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-kernao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "κερνάω",
+  "pos": "verb",
+  "lemma": "κερνάω",
+  "en": "to treat (someone to food or drink)",
+  "tr": "ısmarlamak; ikram etmek",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Σήμερα κερνάω εγώ!",
+   "en": "It's on me today!",
+   "tr": "Bugün hesap benden!"
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-parapono",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το παράπονο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "παράπονο",
+  "en": "complaint",
+  "tr": "şikâyet",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Έχω ένα παράπονο: η σούπα είναι κρύα.",
+   "en": "I have a complaint: the soup is cold.",
+   "tr": "Bir şikâyetim var: çorba soğuk."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-kathysterisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η καθυστέρηση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "καθυστέρηση",
+  "en": "delay",
+  "tr": "gecikme",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Το φαγητό ήρθε με μεγάλη καθυστέρηση.",
+   "en": "The food came after a long delay.",
+   "tr": "Yemek büyük bir gecikmeyle geldi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-mageiras",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο μάγειρας",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "μάγειρας",
+  "en": "cook (a woman cook is η μαγείρισσα)",
+  "tr": "aşçı (kadın aşçı: η μαγείρισσα)",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Ο μάγειρας φτιάχνει πολύ καλή σούπα.",
+   "en": "The cook makes very good soup.",
+   "tr": "Aşçı çok güzel çorba yapıyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-merida",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η μερίδα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "μερίδα",
+  "en": "portion",
+  "tr": "porsiyon",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Μία μερίδα πατάτες φτάνει για δύο.",
+   "en": "One portion of potatoes is enough for two.",
+   "tr": "Bir porsiyon patates iki kişiye yeter."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-poikilia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η ποικιλία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ποικιλία",
+  "en": "mixed platter; variety",
+  "tr": "karışık tabak; çeşit",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Παραγγείλαμε μια ποικιλία για τέσσερα άτομα.",
+   "en": "We ordered a platter for four.",
+   "tr": "Dört kişilik karışık bir tabak söyledik."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-mezes",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο μεζές",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "μεζές",
+  "en": "meze, small dish (plural: μεζέδες)",
+  "tr": "meze (çoğulu: μεζέδες)",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Με το ούζο φάγαμε πολλούς μεζέδες.",
+   "en": "We had lots of meze with the ouzo.",
+   "tr": "Uzonun yanında bir sürü meze yedik."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-kreas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το κρέας",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "κρέας",
+  "en": "meat",
+  "tr": "et",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Τις Τετάρτες δεν τρώω κρέας.",
+   "en": "I don't eat meat on Wednesdays.",
+   "tr": "Çarşamba günleri et yemem."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-gala",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το γάλα",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "γάλα",
+  "en": "milk",
+  "tr": "süt",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Πίνω τον καφέ μου με λίγο γάλα.",
+   "en": "I take my coffee with a little milk.",
+   "tr": "Kahvemi biraz sütle içerim."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-gefsi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η γεύση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "γεύση",
+  "en": "taste, flavour",
+  "tr": "tat; lezzet",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Αυτή η σάλτσα έχει ωραία γεύση.",
+   "en": "This sauce tastes nice.",
+   "tr": "Bu sosun tadı güzel."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-almyros",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "αλμυρός",
+  "pos": "adjective",
+  "lemma": "αλμυρός",
+  "en": "salty",
+  "tr": "tuzlu",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Αυτό το τυρί είναι πολύ αλμυρό.",
+   "en": "This cheese is very salty.",
+   "tr": "Bu peynir çok tuzlu."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-syntagi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η συνταγή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "συνταγή",
+  "en": "recipe; prescription",
+  "tr": "yemek tarifi; reçete",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Μου δίνεις τη συνταγή για αυτή την πίτα;",
+   "en": "Will you give me the recipe for this pie?",
+   "tr": "Bu böreğin tarifini verir misin?"
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-yliko",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το υλικό",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "υλικό",
+  "en": "ingredient; material",
+  "tr": "malzeme",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Αγόρασα όλα τα υλικά για το γλυκό.",
+   "en": "I bought all the ingredients for the dessert.",
+   "tr": "Tatlının bütün malzemelerini aldım."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-koutalia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η κουταλιά",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "κουταλιά",
+  "en": "spoonful",
+  "tr": "kaşık dolusu",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Βάζω μία κουταλιά μέλι στο τσάι.",
+   "en": "I put a spoonful of honey in my tea.",
+   "tr": "Çayıma bir kaşık bal koyarım."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-vrazo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "βράζω",
+  "pos": "verb",
+  "lemma": "βράζω",
+  "en": "to boil",
+  "tr": "kaynatmak; haşlamak",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Βράζουμε τα μακαρόνια για δέκα λεπτά.",
+   "en": "We boil the pasta for ten minutes.",
+   "tr": "Makarnayı on dakika haşlıyoruz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-psino",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ψήνω",
+  "pos": "verb",
+  "lemma": "ψήνω",
+  "en": "to bake, roast or grill",
+  "tr": "fırında ya da ızgarada pişirmek",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Χθες έψησα ψάρι στον φούρνο.",
+   "en": "Yesterday I baked fish in the oven.",
+   "tr": "Dün fırında balık pişirdim."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-anakatevo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ανακατεύω",
+  "pos": "verb",
+  "lemma": "ανακατεύω",
+  "en": "to stir, to mix",
+  "tr": "karıştırmak",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "example": {
+   "el": "Ανακατεύω συχνά τη σούπα.",
+   "en": "I stir the soup often.",
+   "tr": "Çorbayı sık sık karıştırırım."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-q-wait",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Γιατί περίμεναν η Σελίν και οι συνάδελφοί της;",
+   "en": "Why did Selin and her colleagues wait?",
+   "tr": "Selin ve iş arkadaşları neden bekledi?"
+  },
+  "options": [
+   "Έφτασαν πολύ νωρίς.",
+   "Το τραπέζι τους δεν ήταν έτοιμο.",
+   "Δεν έκλεισαν τραπέζι."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "The waiter says «το τραπέζι σας δεν είναι έτοιμο ακόμα». They had booked on Monday and arrived at nine, the time of the booking.",
+   "tr": "Garson «το τραπέζι σας δεν είναι έτοιμο ακόμα» diyor. Pazartesi yer ayırtmışlardı ve rezervasyon saati olan dokuzda geldiler."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Η Δέσποινα παράγγειλε ψάρι.",
+    "en": "Despina ordered fish.",
+    "tr": "Despina balık sipariş etti.",
+    "answer": false
+   },
+   {
+    "el": "Στην ταβέρνα ήπιαν μόνο δύο μπουκάλια κρασί.",
+    "en": "At the taverna they drank only two bottles of wine.",
+    "tr": "Tavernada yalnızca iki şişe şarap içtiler.",
+    "answer": true
+   },
+   {
+    "el": "Ο μάγειρας έδωσε στη Σελίν μια συνταγή.",
+    "en": "The cook gave Selin a recipe.",
+    "tr": "Aşçı Selin'e bir tarif verdi.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "Despina says «δεν τρώω ψάρι» and orders lamb. Selin says «ήπιαμε μόνο δύο», and later «Μου έδωσε και τη συνταγή».",
+   "tr": "Despina «δεν τρώω ψάρι» deyip kuzu istiyor. Selin «ήπιαμε μόνο δύο» diyor, sonra da «Μου έδωσε και τη συνταγή»."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-try-aorist",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.aorist"
+  ],
+  "text": "Χθες εμείς {1} σε μια ταβέρνα. Εγώ {2} ψάρι και ο Φώτης {3} τον λογαριασμό.",
+  "answer": {
+   "1": [
+    "φάγαμε"
+   ],
+   "2": [
+    "έφαγα"
+   ],
+   "3": [
+    "πλήρωσε"
+   ]
+  },
+  "options": {
+   "1": [
+    "φάγαμε",
+    "φάγατε",
+    "έφαγαν"
+   ],
+   "2": [
+    "έφαγα",
+    "έφαγε",
+    "έτρωσα"
+   ],
+   "3": [
+    "πλήρωσε",
+    "πλήρωσα",
+    "πληρώσε"
+   ]
+  },
+  "translation": {
+   "en": "Yesterday we ate at a taverna. I had fish and Fotis paid the bill.",
+   "tr": "Dün biz bir tavernada yemek yedik. Ben balık yedim, hesabı Fotis ödedi."
+  },
+  "explain": {
+   "en": "1: εμείς takes -αμε, and the word is long enough without έ-: φάγαμε. 2: εγώ: έφαγα, with έ-; «έτρωσα» does not exist. 3: Φώτης is third person, stressed on the third syllable from the end: πλήρωσε.",
+   "tr": "1: εμείς için -αμε; kelime yeterince uzun, έ- gelmez: φάγαμε. 2: εγώ: έ- ile έφαγα; «έτρωσα» diye bir biçim yok. 3: Fotis üçüncü tekil kişi, vurgu sondan üçüncü hecede: πλήρωσε."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-try-nouns",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "noun.plural",
+   "case.genitive"
+  ],
+  "text": "Οι δύο {1} μου μαγειρεύουν πολύ ωραία. Η τιμή του {2} ανέβηκε πάλι.",
+  "answer": {
+   "1": [
+    "γιαγιάδες"
+   ],
+   "2": [
+    "κρέατος"
+   ]
+  },
+  "options": {
+   "1": [
+    "γιαγιάδες",
+    "γιαγιές",
+    "γιαγιάς"
+   ],
+   "2": [
+    "κρέατος",
+    "κρέα",
+    "κρέατα"
+   ]
+  },
+  "translation": {
+   "en": "My two grandmothers cook very well. The price of meat has gone up again.",
+   "tr": "İki ninem de çok güzel yemek yapar. Et fiyatı yine yükseldi."
+  },
+  "explain": {
+   "en": "1: η γιαγιά gains a syllable in the plural: γιαγιάδες (γιαγιάς is the genitive singular). 2: after του the genitive of το κρέας is κρέατος.",
+   "tr": "1: η γιαγιά çoğulda bir hece kazanır: γιαγιάδες (γιαγιάς tekil -in hâlidir). 2: του sözcüğünden sonra το κρέας için -in hâli gelir: κρέατος."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-try-poly",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "adjective.agreement"
+  ],
+  "text": "Το γλυκό έχει {1} ζάχαρη. Είναι {2} νόστιμο! Απόψε ήρθαν {3} πελάτες.",
+  "answer": {
+   "1": [
+    "πολλή"
+   ],
+   "2": [
+    "πολύ"
+   ],
+   "3": [
+    "πολλοί"
+   ]
+  },
+  "options": {
+   "1": [
+    "πολλή",
+    "πολύ",
+    "πολλά"
+   ],
+   "2": [
+    "πολύ",
+    "πολλή",
+    "πολλά"
+   ],
+   "3": [
+    "πολλοί",
+    "πολύ",
+    "πολλούς"
+   ]
+  },
+  "translation": {
+   "en": "The dessert has a lot of sugar. It's very tasty! A lot of customers came tonight.",
+   "tr": "Tatlıda çok şeker var. Çok lezzetli! Bu akşam çok müşteri geldi."
+  },
+  "explain": {
+   "en": "1: with the feminine noun ζάχαρη: πολλή. 2: with an adjective (νόστιμο) the adverb πολύ. 3: πελάτες is the masculine plural subject: πολλοί.",
+   "tr": "1: dişil isim ζάχαρη ile: πολλή. 2: sıfatın (νόστιμο) yanında zarf: πολύ. 3: πελάτες eril çoğul özne: πολλοί."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-try-one-more",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή φράση.",
+   "en": "Choose the right phrase.",
+   "tr": "Doğru ifadeyi seç."
+  },
+  "ask": {
+   "tr": "Suyun bitti ve bir bardak daha istiyorsun.",
+   "en": "You have finished your water and want one more glass."
+  },
+  "prompt": {
+   "el": "Τι λέτε στον σερβιτόρο;",
+   "en": "What do you say to the waiter?",
+   "tr": "Garsona ne dersiniz?"
+  },
+  "options": [
+   "Το ίδιο ποτήρι, παρακαλώ.",
+   "Το άλλο ποτήρι, παρακαλώ.",
+   "Άλλο ένα ποτήρι, παρακαλώ."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "«Άλλο ένα» means one more. «Το άλλο ποτήρι» is the other glass of two, and «το ίδιο ποτήρι» is the same glass.",
+   "tr": "«Άλλο ένα» «bir tane daha» demek. «Το άλλο ποτήρι» öbür bardak, «το ίδιο ποτήρι» aynı bardaktır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-try-ask",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή ερώτηση.",
+   "en": "Choose the right question.",
+   "tr": "Doğru soruyu seç."
+  },
+  "ask": {
+   "tr": "Arkadaşın Vangelis'e dün akşam ne sipariş ettiğini soruyorsun. Onunla senli benlisin.",
+   "en": "You ask your friend Vangelis what he ordered last night. You say εσύ to him."
+  },
+  "prompt": {
+   "el": "Τι ρωτάτε τον Βαγγέλη;",
+   "en": "What do you ask Vangelis?",
+   "tr": "Vangelis'e ne sorarsınız?"
+  },
+  "options": [
+   "Τι παραγγέλνεις χθες το βράδυ;",
+   "Τι παράγγειλες χθες το βράδυ;",
+   "Τι παράγγειλα χθες το βράδυ;"
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "A finished event yesterday takes the aorist, and «you» takes -ες: παράγγειλες. παραγγέλνεις is present; παράγγειλα means «I ordered».",
+   "tr": "Dün olup bitmiş bir olay aorist ister, «sen» eki -ες: παράγγειλες. παραγγέλνεις şimdiki zaman; παράγγειλα «ben sipariş ettim» demek."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-pr-match",
+  "type": "match",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω τις φράσεις με τις απαντήσεις.",
+   "en": "Match each line with its reply.",
+   "tr": "Her sözü cevabıyla eşleştir."
+  },
+  "left": [
+   "Για πόσα άτομα;",
+   "Τι μας προτείνετε;",
+   "Το φαγητό μου είναι κρύο.",
+   "Σε ποιο όνομα;",
+   "Δεν παραγγείλαμε αστακό."
+  ],
+  "right": [
+   "Με συγχωρείτε, το ζεσταίνω αμέσως.",
+   "Στο όνομα Αϊντίν.",
+   "Έχετε δίκιο, τον βγάζω από τον λογαριασμό.",
+   "Για έξι.",
+   "Την ποικιλία με θαλασσινούς μεζέδες."
+  ],
+  "answer": [
+   3,
+   4,
+   0,
+   1,
+   2
+  ],
+  "explain": {
+   "en": "«Πόσα άτομα» asks for a number; a recommendation names a dish; cold food is warmed up; «ποιο όνομα» asks for a name; and an unordered lobster (ο αστακός, so «τον») is taken off the bill.",
+   "tr": "«Πόσα άτομα» sayı sorar; öneri bir yemek söyler; soğuk yemek ısıtılır; «ποιο όνομα» isim sorar; sipariş edilmeyen ıstakoz (ο αστακός, bu yüzden «τον») hesaptan çıkarılır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-pr-irregular",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.aorist"
+  ],
+  "text": "Εγώ {1} τον λογαριασμό και {2}: «Έχει λάθος». Μετά ο σερβιτόρος μάς {3} έναν άλλο.",
+  "answer": {
+   "1": [
+    "είδα"
+   ],
+   "2": [
+    "είπα"
+   ],
+   "3": [
+    "έφερε"
+   ]
+  },
+  "options": {
+   "1": [
+    "είδα",
+    "έβλεψα",
+    "είδε"
+   ],
+   "2": [
+    "είπα",
+    "έλεσα",
+    "είπε"
+   ],
+   "3": [
+    "έφερε",
+    "έφερα",
+    "φέρε"
+   ]
+  },
+  "translation": {
+   "en": "I saw the bill and said, \"There's a mistake.\" Then the waiter brought us another one.",
+   "tr": "Hesabı gördüm ve «Bir yanlış var» dedim. Sonra garson bize başka bir hesap getirdi."
+  },
+  "explain": {
+   "en": "βλέπω → είδα and λέω → είπα are irregular; with εγώ they end in -α. The waiter is third person: έφερε.",
+   "tr": "βλέπω → είδα ve λέω → είπα düzensizdir; εγώ ile -α alır. Garson üçüncü tekil kişi: έφερε."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-pr-idios",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "adjective.agreement",
+   "syntax.article"
+  ],
+  "text": "Δεν βγήκε ο σερβιτόρος. Βγήκε ο {1} ο μάγειρας. Θέλετε {2} ένα ποτήρι; Ο Φώτης κι εγώ φάγαμε {3} ψάρι.",
+  "answer": {
+   "1": [
+    "ίδιος"
+   ],
+   "2": [
+    "άλλο"
+   ],
+   "3": [
+    "το ίδιο"
+   ]
+  },
+  "options": {
+   "1": [
+    "ίδιος",
+    "ίδια",
+    "ίδιο"
+   ],
+   "2": [
+    "άλλο",
+    "άλλη",
+    "άλλον"
+   ],
+   "3": [
+    "το ίδιο",
+    "τον ίδιο",
+    "την ίδια"
+   ]
+  },
+  "translation": {
+   "en": "It wasn't the waiter who came out. The cook himself came out. Would you like one more glass? Fotis and I ate the same fish.",
+   "tr": "Garson çıkmadı. Aşçının kendisi çıktı. Bir bardak daha ister misiniz? Fotis'le aynı balığı yedik."
+  },
+  "explain": {
+   "en": "1: μάγειρας is masculine: ο ίδιος ο μάγειρας. 2: ποτήρι is neuter: άλλο ένα. 3: ψάρι is neuter: το ίδιο.",
+   "tr": "1: μάγειρας eril: ο ίδιος ο μάγειρας. 2: ποτήρι nötr: άλλο ένα. 3: ψάρι nötr: το ίδιο."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-pr-poly-sort",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "rubric": {
+   "el": "Ποια λέξη λείπει: πολύς, πολλή ή πολύ;",
+   "en": "Which word is missing: πολύς, πολλή or πολύ?",
+   "tr": "Eksik kelime hangisi: πολύς, πολλή mi, πολύ mü?"
+  },
+  "categories": [
+   "πολύς",
+   "πολλή",
+   "πολύ"
+  ],
+  "items": [
+   "… κόσμος",
+   "… ζάχαρη",
+   "… αλάτι",
+   "… αλμυρός",
+   "… δουλειά",
+   "Φάγαμε …"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   2,
+   1,
+   2
+  ],
+  "explain": {
+   "en": "κόσμος (masculine noun): πολύς. ζάχαρη and δουλειά (feminine nouns): πολλή. αλάτι is a neuter noun: πολύ. Before the adjective αλμυρός and after a verb (φάγαμε) it is the adverb πολύ.",
+   "tr": "κόσμος (eril isim): πολύς. ζάχαρη ve δουλειά (dişil isim): πολλή. αλάτι nötr isim: πολύ. αλμυρός sıfatından önce ve fiilden (φάγαμε) sonra zarf olan πολύ gelir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-pr-recipe",
+  "type": "gap_bank",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τη συνταγή. Δύο λέξεις περισσεύουν.",
+   "en": "Complete the recipe. Two words are not needed.",
+   "tr": "Tarifi tamamla. İki kelime fazla."
+  },
+  "text": "Για το ρυζόγαλο θέλουμε λίγα {1}: ρύζι, γάλα και ζάχαρη. Πρώτα {2} το ρύζι σε ένα ποτήρι νερό για δέκα λεπτά. Μετά βάζουμε ένα λίτρο γάλα και {3} συχνά. Στο τέλος βάζουμε πέντε {4} ζάχαρη.",
+  "bank": [
+   "υλικά",
+   "βράζουμε",
+   "ανακατεύουμε",
+   "κουταλιές",
+   "χρεώνουμε",
+   "παράπονα"
+  ],
+  "answer": {
+   "1": "υλικά",
+   "2": "βράζουμε",
+   "3": "ανακατεύουμε",
+   "4": "κουταλιές"
+  },
+  "translation": {
+   "en": "For rice pudding we need only a few ingredients: rice, milk and sugar. First we boil the rice in a glass of water for ten minutes. Then we add a litre of milk and stir often. At the end we add five spoonfuls of sugar.",
+   "tr": "Sütlaç için az malzeme gerekiyor: pirinç, süt ve şeker. Önce pirinci bir bardak suda on dakika kaynatıyoruz. Sonra bir litre süt ekleyip sık sık karıştırıyoruz. En son beş kaşık şeker koyuyoruz."
+  },
+  "explain": {
+   "en": "Rice, milk and sugar are υλικά (ingredients); rice is boiled (βράζουμε) in water for ten minutes; «συχνά» goes with stirring (ανακατεύουμε); sugar is measured in κουταλιές. χρεώνουμε (we charge) and παράπονα (complaints) belong to the bill, not the pot.",
+   "tr": "Pirinç, süt ve şeker υλικά (malzeme); pirinç suda on dakika kaynatılır (βράζουμε); «συχνά» karıştırmaya gider (ανακατεύουμε); şeker kaşıkla ölçülür (κουταλιές). χρεώνουμε (hesaba yazmak) ve παράπονα (şikâyetler) tencerenin değil hesabın işidir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-pr-reviews",
+  "type": "table_fill",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "rubric": {
+   "el": "Διαβάστε τα δύο κείμενα και συμπληρώστε τον πίνακα.",
+   "en": "Read the two texts and complete the table.",
+   "tr": "İki metni okuyun ve tabloyu doldurun."
+  },
+  "stimulus": {
+   "text": "Η Μάρθα: Το Σάββατο πήγαμε σε μια ταβέρνα στο Πασαλιμάνι. Ήμασταν τέσσερα άτομα. Καθίσαμε αμέσως και παραγγείλαμε μια ποικιλία και ψάρι. Το φαγητό ήρθε γρήγορα και ήταν πολύ νόστιμο. Πληρώσαμε ογδόντα ευρώ και ο ιδιοκτήτης μάς κέρασε φρούτα.\n\nΟ Ηλίας: Την Κυριακή έφαγα με τους γονείς μου σε ένα εστιατόριο στο κέντρο. Περιμέναμε πολλή ώρα για το τραπέζι. Η μητέρα μου παράγγειλε κρέας, ο πατέρας μου μακαρόνια και εγώ μια σαλάτα. Το κρέας ήρθε κρύο. Στο τέλος πλήρωσα εγώ: εξήντα πέντε ευρώ."
+  },
+  "columns": [
+   "Η Μάρθα",
+   "Ο Ηλίας"
+  ],
+  "rows": [
+   "Ποια μέρα",
+   "Πόσα άτομα ήταν",
+   "Λογαριασμός (€)"
+  ],
+  "answer": [
+   [
+    [
+     "Σάββατο",
+     "το Σάββατο"
+    ],
+    [
+     "Κυριακή",
+     "την Κυριακή",
+     "η Κυριακή"
+    ]
+   ],
+   [
+    [
+     "4",
+     "τέσσερα",
+     "τέσσερα άτομα",
+     "4 άτομα"
+    ],
+    [
+     "3",
+     "τρία",
+     "τρία άτομα",
+     "3 άτομα"
+    ]
+   ],
+   [
+    [
+     "80",
+     "80 €",
+     "80€",
+     "80 ευρώ",
+     "ογδόντα",
+     "ογδόντα ευρώ"
+    ],
+    [
+     "65",
+     "65 €",
+     "65€",
+     "65 ευρώ",
+     "εξήντα πέντε",
+     "εξήντα πέντε ευρώ"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "Martha went on Saturday, there were «τέσσερα άτομα» and they paid «ογδόντα ευρώ». Ilias went on Sunday with both parents, so three people, and paid «εξήντα πέντε ευρώ».",
+   "tr": "Martha cumartesi gitti, «τέσσερα άτομα» idiler ve «ογδόντα ευρώ» ödediler. Ilias pazar günü anne ve babasıyla gitti, yani üç kişiydiler; «εξήντα πέντε ευρώ» ödedi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-pr-listen",
+  "type": "mcq",
+  "skill": "listening",
+  "level": "B1",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "rubric": {
+   "el": "Ακούστε το μήνυμα και διαλέξτε τη σωστή απάντηση.",
+   "en": "Listen to the message and choose the right answer.",
+   "tr": "Mesajı dinleyin ve doğru cevabı seçin."
+  },
+  "stimulus": {
+   "tts": "Καλησπέρα σας. Είμαι η Μαρία Νικολάου. Χθες έκλεισα ένα τραπέζι για έξι άτομα, για το Σάββατο στις εννιά. Τελικά ερχόμαστε οκτώ άτομα, και όχι στις εννιά αλλά στις εννιά και μισή. Μπορείτε να αλλάξετε την κράτηση; Ευχαριστώ πολύ.",
+   "plays": 2
+  },
+  "prompt": {
+   "el": "Τι αλλάζει στην κράτηση;",
+   "en": "What changes in the booking?",
+   "tr": "Rezervasyonda ne değişiyor?"
+  },
+  "options": [
+   "Μόνο η ώρα.",
+   "Μόνο τα άτομα.",
+   "Τα άτομα και η ώρα."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "Six people become eight («ερχόμαστε οκτώ άτομα») and nine o'clock becomes half past nine; the day stays Saturday.",
+   "tr": "Altı kişi sekiz oluyor («ερχόμαστε οκτώ άτομα») ve saat dokuz yerine dokuz buçuk; gün yine cumartesi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-write-complaint",
+  "type": "write",
+  "skill": "writing",
+  "exam_task": "b1keg.writing.formal",
+  "level": "B1",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα επίσημο email (περίπου 150 λέξεις).",
+   "en": "Write a formal email (about 150 words).",
+   "tr": "Resmî bir e-posta yazın (yaklaşık 150 kelime)."
+  },
+  "prompt": {
+   "el": "Παραγγείλατε φαγητό από ένα εστιατόριο. Το φαγητό έφτασε πολύ αργά και κρύο, και ένα πιάτο έλειπε, αλλά το πληρώσατε. Γράψτε στον διευθυντή: πείτε τι παραγγείλατε και πότε, εξηγήστε τα προβλήματα και πείτε τι ζητάτε.",
+   "en": "You ordered food from a restaurant. It arrived very late and cold, and one dish was missing, but you paid for it. Write to the manager: say what you ordered and when, explain the problems and say what you are asking for.",
+   "tr": "Bir restorandan yemek sipariş ettiniz. Yemek çok geç ve soğuk geldi, bir yemek de eksikti ama parasını ödediniz. Müdüre yazın: ne zaman ne sipariş ettiğinizi söyleyin, sorunları açıklayın ve ne istediğinizi belirtin."
+  },
+  "words": [
+   140,
+   170
+  ],
+  "must_include": [
+   {
+    "en": "what you ordered and when",
+    "tr": "ne zaman ne sipariş ettiğiniz"
+   },
+   {
+    "en": "the problems, with reasons or details",
+    "tr": "sorunlar, nedenleri ya da ayrıntılarıyla"
+   },
+   {
+    "en": "what you ask the manager to do",
+    "tr": "müdürden ne istediğiniz"
+   },
+   {
+    "en": "a formal greeting and closing",
+    "tr": "resmî bir hitap ve kapanış"
+   }
+  ],
+  "explain": {
+   "en": "Open with «Αξιότιμε κύριε διευθυντή», tell the events in the aorist, add reasons with γιατί / γι' αυτό / επιπλέον, ask with «Θα ήθελα να…» and close with «Με εκτίμηση». Use εσείς throughout.",
+   "tr": "«Αξιότιμε κύριε διευθυντή» ile başlayın, olayları aorist ile anlatın, γιατί / γι' αυτό / επιπλέον ile nedenlerinizi ekleyin, «Θα ήθελα να…» ile isteğinizi söyleyin ve «Με εκτίμηση» ile bitirin. Baştan sona εσείς kullanın."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft",
+   "model_answer": "Αξιότιμε κύριε διευθυντή,\nονομάζομαι Εμρέ Καγιά και σας γράφω για να κάνω ένα παράπονο σχετικά με την παραγγελία μου από το εστιατόριό σας. Την Πέμπτη το βράδυ παράγγειλα με το τηλέφωνο δύο μερίδες κοτόπουλο, μια χωριάτικη σαλάτα και ένα ρυζόγαλο. Η υπάλληλός σας μου είπε ότι το φαγητό έρχεται σε σαράντα λεπτά. Δυστυχώς, περίμενα μιάμιση ώρα. Επιπλέον, το κοτόπουλο έφτασε κρύο και πολύ αλμυρό, και στη σακούλα δεν βρήκα το ρυζόγαλο. Το πλήρωσα όμως, γιατί ήταν στον λογαριασμό. Τηλεφώνησα αμέσως δύο φορές, αλλά δεν πήρα απάντηση.\nΕίμαι πελάτης σας εδώ και τρία χρόνια και το φαγητό σας μου αρέσει πολύ. Γι' αυτό λυπάμαι ακόμα πιο πολύ. Θα ήθελα να μου επιστρέψετε τα χρήματα για το γλυκό και να προσέχετε περισσότερο τις παραγγελίες.\nΠεριμένω την απάντησή σας.\nΜε εκτίμηση,\nΕμρέ Καγιά"
+  }
+ },
+ {
+  "id": "ch06-write-request",
+  "type": "write",
+  "skill": "writing",
+  "exam_task": "b1keg.writing.formal",
+  "level": "B1",
+  "topics": [
+   "unit:b1-06",
+   "stage:b1-06"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα επίσημο email (περίπου 150 λέξεις).",
+   "en": "Write a formal email (about 150 words).",
+   "tr": "Resmî bir e-posta yazın (yaklaşık 150 kelime)."
+  },
+  "prompt": {
+   "el": "Η εταιρεία σας θέλει να κάνει ένα δείπνο σε ένα εστιατόριο. Γράψτε στην ιδιοκτήτρια, την κυρία Βλάχου: ζητήστε κράτηση (μέρα, ώρα, άτομα), εξηγήστε γιατί διαλέξατε το εστιατόριό της και ζητήστε δύο ή τρία ειδικά πράγματα, με τους λόγους.",
+   "en": "Your company wants to hold a dinner at a restaurant. Write to the owner, Mrs Vlachou: ask for a booking (day, time, number of people), explain why you chose her restaurant and ask for two or three special things, with reasons.",
+   "tr": "Şirketiniz bir restoranda akşam yemeği düzenlemek istiyor. Restoranın sahibi Bayan Vlahu'ya yazın: rezervasyon isteyin (gün, saat, kişi sayısı), neden onun restoranını seçtiğinizi açıklayın ve gerekçeleriyle iki ya da üç özel istekte bulunun."
+  },
+  "words": [
+   140,
+   170
+  ],
+  "must_include": [
+   {
+    "en": "the day, the time and the number of people",
+    "tr": "gün, saat ve kişi sayısı"
+   },
+   {
+    "en": "why you chose this restaurant",
+    "tr": "bu restoranı neden seçtiğiniz"
+   },
+   {
+    "en": "two or three special requests with reasons",
+    "tr": "gerekçeli iki ya da üç özel istek"
+   },
+   {
+    "en": "a formal greeting and closing",
+    "tr": "resmî bir hitap ve kapanış"
+   }
+  ],
+  "explain": {
+   "en": "Open with «Αξιότιμη κυρία Βλάχου», state the booking clearly, give reasons with επειδή / γιατί, make requests with «Θα ήθελα να…» or «Μπορείτε να…;» and close with «Με εκτίμηση».",
+   "tr": "«Αξιότιμη κυρία Βλάχου» ile başlayın, rezervasyon bilgisini açıkça yazın, επειδή / γιατί ile neden belirtin, «Θα ήθελα να…» ya da «Μπορείτε να…;» ile isteyin ve «Με εκτίμηση» ile bitirin."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-06",
+   "by": "opus-draft",
+   "model_answer": "Αξιότιμη κυρία Βλάχου,\nονομάζομαι Ελίφ Ντεμίρ και εργάζομαι σε μια ναυτιλιακή εταιρεία στον Πειραιά. Σας γράφω για να ζητήσω μια κράτηση στο εστιατόριό σας για το δείπνο της εταιρείας μας, την Παρασκευή δεκαοχτώ Δεκεμβρίου, στις εννιά το βράδυ. Είμαστε δεκαέξι άτομα. Διαλέξαμε το εστιατόριό σας, επειδή πέρσι φάγαμε εκεί και το φαγητό ήταν εξαιρετικό.\nΘα ήθελα να σας ζητήσω τρία πράγματα. Πρώτον, χρειαζόμαστε ένα ήσυχο μέρος, γιατί ο διευθυντής μας θέλει να πει λίγα λόγια. Δεύτερον, τρεις συνάδελφοι δεν τρώνε κρέας και μία συνάδελφος έχει πρόβλημα με το γάλα. Μπορείτε να ετοιμάσετε άλλα πιάτα γι' αυτούς; Τέλος, θέλουμε έναν λογαριασμό για όλους, γιατί πληρώνει η εταιρεία.\nΘα ήθελα επίσης να μου στείλετε το μενού και τις τιμές, για να αποφασίσουμε.\nΣας ευχαριστώ πολύ και περιμένω τα νέα σας.\nΜε εκτίμηση,\nΕλίφ Ντεμίρ"
+  }
+ }
+]

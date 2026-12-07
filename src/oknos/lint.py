@@ -28,7 +28,9 @@ from oknos import greek
 _POLYTONIC = re.compile(r"[ἀ-῿]")
 _GREEK = r"Ͱ-Ͽἀ-῿"
 _MIXED = re.compile(rf"\b(?=[\w]*[{_GREEK}])(?=[\w]*[A-Za-z])[\w]+\b")
-_SIGMA_END = re.compile(rf"[{_GREEK}]σ(?![{_GREEK}\w])")
+# σ before an apostrophe (Δώσ' μου, elided) or a hyphen (θά-λασ-σα, the stem -ησ-) is not a word's end
+_SIGMA_END = re.compile(rf"[{_GREEK}]σ(?![{_GREEK}\w'’-])")
+_SIGMA_WORD = re.compile(rf"(?<![{_GREEK}\w'’-])[{_GREEK}]*σ(?![{_GREEK}\w'’-])")
 _FINAL_INSIDE = re.compile(rf"ς(?=[{_GREEK}])")
 # Fields that are identifiers or tags, never shown as Greek text.
 _SKIP_KEYS = {"id", "type", "skill", "level", "exam_task", "topics", "grammar", "status", "source",
@@ -66,7 +68,7 @@ def check_text(text: str, fragment: bool = False) -> tuple[list[str], list[str]]
         problems.append(f"mixes Latin and Greek letters in {', '.join(sorted(set(mixed))[:5])} (look-alike letters)")
     if _SIGMA_END.search(text) and not fragment:
         # a letter pair named in prose ("κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ") is not a word: two consonants
-        bad = [w for w in greek.words(text) if w.endswith("σ") and len(w) > 1
+        bad = [w for w in _SIGMA_WORD.findall(text) if len(w) > 1
                and not (len(w) == 2 and w[0].lower() in _CONSONANTS)]
         if bad:
             problems.append(f"ends a word with σ instead of ς: {', '.join(sorted(set(bad))[:5])}")
@@ -184,8 +186,8 @@ def unfamiliar_words(pack, known: set[str]) -> list[str]:
 
 # ---------- exam-task tags (coverage, SPEC §1.5) ----------
 
-TASK_ITEM_TYPES = {"mcq", "true_false", "match", "gap_bank", "categorise", "table_fill", "write", "speak"}
-LEVEL_RANK = {"A1": 0, "A2": 1, "B1": 2}
+TASK_ITEM_TYPES = {"mcq", "true_false", "match", "gap_bank", "categorise", "table_fill", "odd_word", "write", "speak"}
+LEVEL_RANK = {"A1": 0, "A2": 1, "B1": 2, "B2": 3}
 
 
 def lint_tags(pack) -> tuple[list[str], list[str]]:

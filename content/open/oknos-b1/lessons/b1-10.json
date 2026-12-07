@@ -1,0 +1,924 @@
+{
+  "id": "oknos-b1.b1-10",
+  "curriculum": "oknos-b1",
+  "stage": "b1-10",
+  "level": "B1",
+  "title": {
+    "tr": "Formda ve sağlıklı: tavsiye, öneri ve yeni alışkanlıklar",
+    "en": "Fit and healthy: advice, suggestions and new habits"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde egzersiz ve beslenme konusunda tavsiye almayı ve vermeyi öğreneceksin. Öneride bulunacak, bir öneriyi kabul edecek ya da geri çevirecek, ne sıklıkta ve ne kadar yediğini anlatacaksın.\n\nAnahtar nokta: *να* sözcüğünden sonra Yunanca seni seçim yapmaya zorlar. *Θέλω να τρέξω* «(bir kez) koşmak istiyorum», *Θέλω να τρέχω* «(düzenli olarak) koşmak istiyorum» demek.",
+          "en": "In this chapter you learn to take and give advice about exercise and diet. You make suggestions, accept them or turn them down, and say how often and how much you eat or train.\n\nThe key point: after *να*, Greek makes you choose. *Θέλω να τρέξω* is «I want to go for a run (once)», while *Θέλω να τρέχω* is «I want to run (regularly)»."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Haftada kaç gün hareket ediyorsun? Beslenmende neyi değiştirmek isterdin? Bir arkadaşın sana «birlikte spor yapalım» dese hangisini seçerdin: yürüyüş, yüzme, bisiklet?",
+          "en": "How many days a week are you active? What would you like to change in your diet? If a friend said «let's do some sport together», which would you pick: walking, swimming or cycling?"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Andreas'ın yeni başlangıcı",
+        "en": "Andreas makes a fresh start"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Andreas 45 yaşında, Larnaka'da ([[Λάρνακα]]) bir bankada çalışıyor. Rutin tahlillerden ([[εξετάσεις]]) sonra doktor ona kilo vermesini söylüyor. Andreas spor salonuna gidiyor ve antrenör Stella ile konuşuyor. Yeni sözcükler: [[να πετύχεις]] (başarman, elde etmen), [[καναπές]] (kanepe), [[σιγά σιγά]] (yavaş yavaş), [[Θα τα καταφέρω]] (başaracağım, üstesinden geleceğim), [[με τα πόδια]] (yürüyerek), [[να ξεκουραστείς]] (dinlenmen). *Πρέπει να* («-meli, -mem gerek») şimdilik kalıp: kuralı 11. aşamada.",
+          "en": "Andreas is 45 and works at a bank in Larnaca ([[Λάρνακα]]). After some routine tests ([[εξετάσεις]]), the doctor tells him to lose weight. He goes to a gym and talks to Stella, a trainer. New words: [[να πετύχεις]] (to achieve), [[καναπές]] (sofa), [[σιγά σιγά]] (little by little), [[Θα τα καταφέρω]] (I'll manage it), [[με τα πόδια]] (on foot), [[να ξεκουραστείς]] (to rest). Treat *πρέπει να* («I must») as a set phrase for now: its rule comes in stage 11."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Spor salonunda ilk gün.",
+            "en": "The first day at the gym."
+          },
+          "lines": [
+            {
+              "who": "Στέλλα",
+              "el": "Γεια σου, Ανδρέα! Εδώ μιλάμε στον ενικό, εντάξει; Λοιπόν, τι θέλεις να πετύχεις;",
+              "tr": "Merhaba Andreas! Burada senli benli konuşuruz, tamam mı? Eee, neyi başarmak istiyorsun?",
+              "en": "Hi, Andreas! We say εσύ here, all right? So, what do you want to achieve?"
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Πρέπει να χάσω βάρος. Οι εξετάσεις μου δεν ήταν και τόσο καλές.",
+              "tr": "Kilo vermem gerekiyor. Tahlillerim pek iyi çıkmadı.",
+              "en": "I have to lose weight. My test results weren't all that good."
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Γυμνάζεσαι καθόλου;",
+              "tr": "Hiç spor yapıyor musun?",
+              "en": "Do you exercise at all?"
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Όχι. Κάθομαι όλη μέρα στην τράπεζα και το βράδυ έχω τέτοια κούραση που κοιμάμαι στον καναπέ.",
+              "tr": "Hayır. Bütün gün bankada oturuyorum, akşam da öyle bir yorgunluk çöküyor ki kanepede uyuyakalıyorum.",
+              "en": "No. I sit at the bank all day, and in the evening I'm so tired that I fall asleep on the sofa."
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Τότε ας ξεκινήσουμε σιγά σιγά. Να έρχεσαι εδώ τρεις φορές την εβδομάδα και να περπατάς μισή ώρα κάθε μέρα.",
+              "tr": "O zaman yavaş yavaş başlayalım. Haftada üç kez buraya gel ve her gün yarım saat yürü.",
+              "en": "Then let's start gently. Come here three times a week and walk for half an hour every day."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Κάθε μέρα; Δεν ξέρω αν θα τα καταφέρω.",
+              "tr": "Her gün mü? Başarabilir miyim bilmiyorum.",
+              "en": "Every day? I don't know if I'll manage."
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Γιατί να μην πηγαίνεις στη δουλειά με τα πόδια;",
+              "tr": "Neden işe yürüyerek gitmiyorsun?",
+              "en": "Why not walk to work?"
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Καλή ιδέα. Και σήμερα τι να κάνω;",
+              "tr": "İyi fikir. Peki bugün ne yapayım?",
+              "en": "Good idea. And what should I do today?"
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Σήμερα να δοκιμάσεις το ποδήλατο για είκοσι λεπτά. Μετά την προπόνηση να πιεις νερό και αύριο να ξεκουραστείς.",
+              "tr": "Bugün yirmi dakika bisikleti dene. Antrenmandan sonra su iç, yarın da dinlen.",
+              "en": "Today try the bike for twenty minutes. Have some water after the session, and rest tomorrow."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Aynı salonda diyetisyen Marina da çalışıyor. Andreas ile resmî konuşuyorlar. [[συνηθισμένος]] (sıradan, alışılmış), [[στομάχι]] (mide), [[πρωινό]] (kahvaltı), [[να πεινάτε]] (aç kalmanız), [[λαχανικά]] (sebzeler), [[να προσέχετε]] (dikkat etmeniz), [[κομμάτι]] (parça, dilim), [[να μετράτε]] (saymanız). *Δεν πρέπει να…* («-memelisiniz») yine kalıp.",
+          "en": "Marina, a dietitian, works at the same gym. She and Andreas use the polite form. [[συνηθισμένος]] (ordinary, usual), [[στομάχι]] (stomach), [[πρωινό]] (breakfast), [[να πεινάτε]] (to go hungry), [[λαχανικά]] (vegetables), [[να προσέχετε]] (to be careful with), [[κομμάτι]] (piece), [[να μετράτε]] (to count). *Δεν πρέπει να…* («you mustn't») is again a set phrase."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Diyetisyenin odasında.",
+            "en": "In the dietitian's office."
+          },
+          "lines": [
+            {
+              "who": "Μαρίνα",
+              "el": "Κύριε Ανδρέα, τι τρώτε σε μια συνηθισμένη μέρα;",
+              "tr": "Andreas Bey, sıradan bir günde ne yersiniz?",
+              "en": "Andreas, what do you eat on an ordinary day?"
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Το πρωί μόνο καφέ, το μεσημέρι μια τυρόπιτα στο γραφείο. Το βράδυ όμως τρώω τόσο πολύ που πονάει το στομάχι μου.",
+              "tr": "Sabah sadece kahve, öğlen ofiste bir peynirli börek. Ama akşam o kadar çok yiyorum ki midem ağrıyor.",
+              "en": "Just coffee in the morning and a cheese pie at the office at lunchtime. But in the evening I eat so much that my stomach hurts."
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Αυτό είναι το πρώτο λάθος. Δεν πρέπει να τρώτε τόσο αργά και τόσο πολύ.",
+              "tr": "İşte ilk hata bu. Bu kadar geç ve bu kadar çok yememelisiniz.",
+              "en": "That's the first mistake. You mustn't eat so late and so much."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Τι με συμβουλεύετε; Να ξεκινήσω δίαιτα και να τρώω μόνο σαλάτες;",
+              "tr": "Bana ne tavsiye edersiniz? Rejime başlayıp hep salata mı yiyeyim?",
+              "en": "What do you advise? Should I start a diet and eat nothing but salads?"
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Όχι τέτοια δίαιτα! Θέλω να αλλάξετε τη διατροφή σας, όχι να πεινάτε. Να τρώτε κάθε μέρα ένα υγιεινό πρωινό.",
+              "tr": "Öyle bir rejim değil! Beslenmenizi değiştirmenizi istiyorum, aç kalmanızı değil. Her gün sağlıklı bir kahvaltı yapın.",
+              "en": "Not that kind of diet! I want you to change the way you eat, not to go hungry. Have a healthy breakfast every day."
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Να τρώτε λαχανικά κάθε μέρα, όσπρια δύο φορές την εβδομάδα και λίγο κόκκινο κρέας. Και να προσέχετε το λίπος.",
+              "tr": "Her gün sebze, haftada iki kez baklagil, az da kırmızı et yiyin. Yağa da dikkat edin.",
+              "en": "Eat vegetables every day, pulses twice a week and only a little red meat. And watch the fat."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Και τα γλυκά; Στην τράπεζα μερικοί συνάδελφοι φέρνουν γλυκά σχεδόν κάθε μέρα.",
+              "tr": "Ya tatlılar? Bankada bazı iş arkadaşları neredeyse her gün tatlı getiriyor.",
+              "en": "And sweets? At the bank some colleagues bring sweets almost every day."
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Να παίρνετε ένα μικρό κομμάτι μόνο την Παρασκευή. Και να μη μετράτε συνέχεια θερμίδες.",
+              "tr": "Sadece cuma günleri küçük bir dilim alın. Sürekli kalori de saymayın.",
+              "en": "Have one small piece, on Fridays only. And don't keep counting calories."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Εντάξει, θα προσπαθήσω.",
+              "tr": "Tamam, deneyeceğim.",
+              "en": "All right, I'll try."
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Μπράβο σας. Με σωστή διατροφή και άσκηση ανεβαίνει και το προσδόκιμο ζωής!",
+              "tr": "Aferin size. Doğru beslenme ve egzersizle beklenen yaşam süresi de uzar!",
+              "en": "Well done. With the right diet and exercise, life expectancy goes up too!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Akşam Andreas arkadaşları Kiryakos ve Elina ile buluşuyor. *Έχεις δοκιμάσει…;* («hiç denedin mi?») şimdilik kalıp: kuralı 12. aşamada. [[Σύμφωνοι]] (anlaştık), [[σώμα]] (vücut), [[ας είναι]] (hadi öyle olsun), [[πεζοπορία]] (doğa yürüyüşü).",
+          "en": "In the evening Andreas meets his friends Kyriakos and Elina. Treat *Έχεις δοκιμάσει…;* («have you tried…?») as a set phrase: its rule comes in stage 12. [[Σύμφωνοι]] (agreed), [[σώμα]] (body), [[ας είναι]] (so be it), [[πεζοπορία]] (hiking)."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Arkadaşlar birlikte yapacakları bir spor arıyor.",
+            "en": "The friends look for a sport to do together."
+          },
+          "lines": [
+            {
+              "who": "Κυριάκος",
+              "el": "Ανδρέα, έχεις δοκιμάσει ποδηλασία; Ας βγούμε την Κυριακή με τα ποδήλατα!",
+              "tr": "Andreas, bisiklet sporunu hiç denedin mi? Pazar günü bisikletlerle çıkalım!",
+              "en": "Andreas, have you tried cycling? Let's go out on our bikes on Sunday!"
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Με τέτοια ζέστη; Καλύτερα όχι.",
+              "tr": "Bu sıcakta mı? Yok, kalsın.",
+              "en": "In heat like this? Better not."
+            },
+            {
+              "who": "Ελίνα",
+              "el": "Τότε γιατί να μην πάμε για κολύμπι; Το κολύμπι είναι άθλημα για όλο το σώμα.",
+              "tr": "O zaman neden yüzmeye gitmiyoruz? Yüzme bütün vücudu çalıştıran bir spor.",
+              "en": "Then why don't we go swimming? Swimming is a sport for the whole body."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Αυτό μ' αρέσει! Να πάμε το Σάββατο το πρωί;",
+              "tr": "Bu hoşuma gitti! Cumartesi sabahı gidelim mi?",
+              "en": "I like that! Shall we go on Saturday morning?"
+            },
+            {
+              "who": "Ελίνα",
+              "el": "Σύμφωνοι! Μόνο μετά ας μην πάμε για τυρόπιτες!",
+              "tr": "Anlaştık! Yalnız sonrasında börek yemeye gitmeyelim!",
+              "en": "Agreed! Only let's not go for cheese pies afterwards!"
+            },
+            {
+              "who": "Κυριάκος",
+              "el": "Εντάξει, ας είναι κολύμπι. Αλλά την άλλη Κυριακή ας κάνουμε πεζοπορία.",
+              "tr": "Peki, yüzme olsun bakalım. Ama öbür pazar doğa yürüyüşü yapalım.",
+              "en": "All right, swimming it is. But the following Sunday let's go hiking."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Bir ay sonra Andreas, Marina'ya ne kadarını başardığını anlatıyor. [[διαφορά]] (fark), [[να σηκώσω]] (kaldırmak).",
+          "en": "A month later Andreas tells Marina how much he has managed. [[διαφορά]] (difference), [[να σηκώσω]] (to lift)."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Bir ay sonra.",
+            "en": "A month later."
+          },
+          "lines": [
+            {
+              "who": "Μαρίνα",
+              "el": "Λοιπόν, πώς πήγε ο πρώτος μήνας; Αδυνατίσατε λίγο!",
+              "tr": "Eee, ilk ay nasıl geçti? Biraz zayıflamışsınız!",
+              "en": "So, how did the first month go? You've lost a bit of weight!"
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Ναι, έχασα τρία κιλά. Περπατάω σχεδόν κάθε μέρα και πηγαίνω στο γυμναστήριο δύο φορές την εβδομάδα.",
+              "tr": "Evet, üç kilo verdim. Neredeyse her gün yürüyorum, haftada iki kez de spor salonuna gidiyorum.",
+              "en": "Yes, I've lost three kilos. I walk almost every day and I go to the gym twice a week."
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Μπράβο σας! Και τα γλυκά;",
+              "tr": "Aferin! Peki tatlılar?",
+              "en": "Well done! And the sweets?"
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Ε… μερικές φορές τρώω γλυκό και την Τρίτη.",
+              "tr": "Şey… bazen salı günü de tatlı yiyorum.",
+              "en": "Er… sometimes I have a sweet on Tuesday too."
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Δεν πειράζει. Με το κολύμπι τι γίνεται;",
+              "tr": "Önemli değil. Yüzme işi ne oldu?",
+              "en": "Never mind. How is the swimming going?"
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Το Σάββατο κολύμπησα τόσο πολύ που την Κυριακή δεν μπορούσα να σηκώσω τα χέρια μου!",
+              "tr": "Cumartesi o kadar çok yüzdüm ki pazar günü kollarımı kaldıramıyordum!",
+              "en": "On Saturday I swam so much that on Sunday I couldn't lift my arms!"
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Στην αρχή να μην κολυμπάτε τόσες ώρες. Άλλος ένας τέτοιος μήνας και θα δείτε μεγάλη διαφορά.",
+              "tr": "İlk başlarda bu kadar uzun yüzmeyin. Böyle bir ay daha geçsin, büyük fark göreceksiniz.",
+              "en": "Don't swim for so many hours at the beginning. One more month like this and you'll see a big difference."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Diyaloglara göre:",
+          "en": "According to the dialogues:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch10-q-every-day",
+            "oknos-b1/ch10-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "να'dan sonra: να τρέξω mu, να τρέχω mu?",
+        "en": "After να: να τρέξω or να τρέχω?"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Türkçede «koşmak istiyorum» tek biçimdir. Yunancada *να*'dan sonra iki biçim var. **Basit biçim** eylemi bir bütün olarak, genellikle bir kez gösterir: *Σήμερα να δοκιμάσεις το ποδήλατο.* **Sürekli biçim** tekrar eden, alışkanlık olan ya da süren eylemi gösterir: *Να περπατάς κάθε μέρα.* Sürekli biçim, *να* + bildiğin şimdiki zamandır. 9. aşamadaki *θα τρέξω / θα τρέχω* farkının aynısı.\nİpucu: **κάθε μέρα, συχνά, συνέχεια, τρεις φορές την εβδομάδα** sürekli biçimi ister; **σήμερα, απόψε, αύριο, μία φορά** çoğunlukla basit biçimi. *Αρχίζω, σταματάω, συνεχίζω*'dan ve «-mayı bilmek» anlamındaki *ξέρω να*'dan sonra sürekli biçim gelir. Olumsuzu *δεν* ile değil, **μην / μη** ile yapılır.",
+          "en": "English says «to run» for both. Greek has two forms after *να*. The **simple** form shows the action as one whole event, usually once: *Σήμερα να δοκιμάσεις το ποδήλατο.* The **continuous** form shows something repeated, habitual or ongoing: *Να περπατάς κάθε μέρα.* The continuous is just *να* + the present you already know. It is the same contrast as *θα τρέξω / θα τρέχω* in stage 9.\nClues: **κάθε μέρα, συχνά, συνέχεια, τρεις φορές την εβδομάδα** call for the continuous; **σήμερα, απόψε, αύριο, μία φορά** usually call for the simple. After *αρχίζω, σταματάω, συνεχίζω* and after *ξέρω να* (know how to) use the continuous. The negative takes **μην / μη**, never *δεν*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "fiil",
+              "en": "verb"
+            },
+            {
+              "tr": "basit: bir kez",
+              "en": "simple: once"
+            },
+            {
+              "tr": "sürekli: düzenli",
+              "en": "continuous: regularly"
+            }
+          ],
+          "rows": [
+            [
+              "τρέχω",
+              "να τρέξω",
+              "να τρέχω"
+            ],
+            [
+              "περπατάω",
+              "να περπατήσω",
+              "να περπατάω"
+            ],
+            [
+              "κολυμπάω",
+              "να κολυμπήσω",
+              "να κολυμπάω"
+            ],
+            [
+              "τρώω",
+              "να φάω",
+              "να τρώω"
+            ],
+            [
+              "πηγαίνω",
+              "να πάω",
+              "να πηγαίνω"
+            ],
+            [
+              "γυμνάζομαι",
+              "να γυμναστώ",
+              "να γυμνάζομαι"
+            ],
+            [
+              "κοιμάμαι",
+              "να κοιμηθώ",
+              "να κοιμάμαι"
+            ]
+          ],
+          "note": {
+            "tr": "*-ομαι* ile biten bir fiilin sürekli biçimi: να γυμνάζομαι, να γυμνάζεσαι, να γυμνάζεται, να γυμναζόμαστε, να γυμνάζεστε, να γυμνάζονται. *Είμαι, έχω, ξέρω* tek biçimlidir; seçim yapman gerekmez.",
+            "en": "A verb in *-ομαι* in the continuous: να γυμνάζομαι, να γυμνάζεσαι, να γυμνάζεται, να γυμναζόμαστε, να γυμνάζεστε, να γυμνάζονται. *Είμαι, έχω, ξέρω* have only one form, so there is nothing to choose."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Θέλω να τρέχω κάθε πρωί.",
+              "tr": "Her sabah koşmak istiyorum.",
+              "en": "I want to run every morning."
+            },
+            {
+              "el": "Θέλω να τρέξω σήμερα το απόγευμα.",
+              "tr": "Bugün öğleden sonra bir koşmak istiyorum.",
+              "en": "I want to go for a run this afternoon."
+            },
+            {
+              "el": "Προσπαθώ να κοιμάμαι πριν από τις δώδεκα, αλλά απόψε θέλω να κοιμηθώ στις δέκα.",
+              "tr": "Genelde on ikiden önce uyumaya çalışıyorum ama bu akşam onda uyumak istiyorum.",
+              "en": "I try to get to sleep before twelve, but tonight I want to go to sleep at ten."
+            },
+            {
+              "el": "Σταμάτησα να τρώω αργά το βράδυ.",
+              "tr": "Akşamları geç yemeyi bıraktım.",
+              "en": "I've stopped eating late in the evening.",
+              "note": {
+                "tr": "*σταματάω να* + sürekli biçim.",
+                "en": "*σταματάω να* + continuous."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Öneri ve tavsiye: να ve ας",
+        "en": "Suggestions and advice: να and ας"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**Ας** + «biz» biçimi Türkçedeki *-elim* gibidir: *ας ξεκινήσουμε* «başlayalım». **Να** ile soru sorarsan onay istersin: *Να πάμε;* «Gidelim mi?». «Sen/siz» ile *να* yumuşak bir tavsiyedir: *να ξεκουραστείς*. Dostça öneri için **γιατί να μην…;** kullanılır.\nDikkat: *γιατί να πάμε;* «niye gidelim ki?» diye itirazdır. Öneri için *μην* şart. Zayıf zamir *να / ας* ile fiilin arasına girer: *να μου τηλεφωνήσεις, ας το δούμε*.\nKabul etmek için: *Καλή ιδέα! Σύμφωνοι! Γιατί όχι;* Geri çevirmek için: *Καλύτερα όχι. Λυπάμαι, δεν μπορώ. Ας το αφήσουμε για άλλη φορά.*",
+          "en": "**Ας** + the «we» form is «let's»: *ας ξεκινήσουμε*. A question with **να** asks for agreement: *Να πάμε;* «Shall we go?». With «you», *να* gives gentle advice: *να ξεκουραστείς*. For a friendly suggestion use **γιατί να μην…;** «why not…?».\nCareful: *γιατί να πάμε;* is an objection, «why should we go?». A suggestion needs *μην*. A weak pronoun goes between *να / ας* and the verb: *να μου τηλεφωνήσεις, ας το δούμε*.\nTo accept: *Καλή ιδέα! Σύμφωνοι! Γιατί όχι;* To turn down: *Καλύτερα όχι. Λυπάμαι, δεν μπορώ. Ας το αφήσουμε για άλλη φορά.*"
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "ne yapıyorsun?",
+              "en": "what you are doing"
+            },
+            {
+              "tr": "kalıp",
+              "en": "pattern"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "«-elim» demek",
+                "en": "saying «let's»"
+              },
+              {
+                "tr": "ας + biz",
+                "en": "ας + we"
+              },
+              "Ας περπατήσουμε."
+            ],
+            [
+              {
+                "tr": "onay istemek",
+                "en": "asking for agreement"
+              },
+              {
+                "tr": "να + ben/biz ;",
+                "en": "να + I/we ;"
+              },
+              "Να πάμε;"
+            ],
+            [
+              {
+                "tr": "fikir sormak",
+                "en": "asking what to do"
+              },
+              {
+                "tr": "soru sözcüğü + να",
+                "en": "question word + να"
+              },
+              "Τι να φάω;"
+            ],
+            [
+              {
+                "tr": "tavsiye vermek",
+                "en": "giving advice"
+              },
+              {
+                "tr": "να + sen/siz",
+                "en": "να + you"
+              },
+              "Να πίνεις νερό."
+            ],
+            [
+              {
+                "tr": "dostça önermek",
+                "en": "a friendly suggestion"
+              },
+              "γιατί να μην",
+              "Γιατί να μην έρθεις;"
+            ],
+            [
+              {
+                "tr": "razı olmak",
+                "en": "letting it happen"
+              },
+              {
+                "tr": "ας + o/onlar",
+                "en": "ας + he/she/they"
+              },
+              "Ας έρθει κι αυτός."
+            ]
+          ],
+          "note": {
+            "tr": "Olumsuz: *να μην πας, ας μη φύγουμε*. *Μην* ünlülerden ve κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ'den önce; diğer ünsüzlerden önce *μη*. Basit mi sürekli mi? Önceki bölümdeki kural burada da geçerli.",
+            "en": "Negative: *να μην πας, ας μη φύγουμε*. Use *μην* before vowels and κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ; *μη* before other consonants. Simple or continuous? The rule from the section above applies here too."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "— Γιατί να μην πάμε για πεζοπορία; — Καλή ιδέα!",
+              "tr": "— Neden doğa yürüyüşüne gitmiyoruz? — İyi fikir!",
+              "en": "— Why don't we go hiking? — Good idea!"
+            },
+            {
+              "el": "Να μου τηλεφωνήσεις το βράδυ.",
+              "tr": "Akşam beni ara.",
+              "en": "Give me a call this evening."
+            },
+            {
+              "el": "Να μην ξεχάσεις τα παπούτσια σου.",
+              "tr": "Ayakkabılarını unutma.",
+              "en": "Don't forget your shoes."
+            },
+            {
+              "el": "— Να κάνουμε ποδήλατο; — Καλύτερα όχι. Ας περπατήσουμε.",
+              "tr": "— Bisiklete binelim mi? — Bence binmeyelim. Yürüyelim.",
+              "en": "— Shall we cycle? — Better not. Let's walk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "τόσος ve τέτοιος: o kadar… ki",
+        "en": "τόσος and τέτοιος: so… that"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**Τόσος** miktar ya da derece bildirir («bu kadar, o kadar»): *τόση ζέστη, τόσες ώρες*. **Τέτοιος** tür bildirir («böyle, öyle»): *μια τέτοια δίαιτα*. İkisi de sıfat gibi isme uyar. Ama sıfat, zarf ya da fiilin yanında **τόσο** hiç değişmez: *τόσο κουρασμένη, τόσο αργά, έφαγα τόσο*.\nSonucu **που** ile söylersin: *Ήταν τόσο κουρασμένος που κοιμήθηκε.* Burada *ότι* ya da *να* kullanılmaz. Yazıda *που*'dan önce çoğu zaman virgül konur.",
+          "en": "**Τόσος** is about amount or degree («so much, so many»): *τόση ζέστη, τόσες ώρες*. **Τέτοιος** is about kind («such, like this»): *μια τέτοια δίαιτα*. Both agree with the noun like adjectives. Next to an adjective, an adverb or a verb, though, **τόσο** never changes: *τόσο κουρασμένη, τόσο αργά, έφαγα τόσο*.\nState the result with **που**: *Ήταν τόσο κουρασμένος που κοιμήθηκε.* Do not use *ότι* or *να* here. In writing a comma often comes before *που*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "eril",
+              "en": "masculine"
+            },
+            {
+              "tr": "dişil",
+              "en": "feminine"
+            },
+            {
+              "tr": "nötr",
+              "en": "neuter"
+            }
+          ],
+          "rows": [
+            [
+              "1",
+              "τόσος",
+              "τόση",
+              "τόσο"
+            ],
+            [
+              "2+",
+              "τόσοι",
+              "τόσες",
+              "τόσα"
+            ],
+            [
+              "1",
+              "τέτοιος",
+              "τέτοια",
+              "τέτοιο"
+            ],
+            [
+              "2+",
+              "τέτοιοι",
+              "τέτοιες",
+              "τέτοια"
+            ]
+          ],
+          "note": {
+            "tr": "1 = tekil, 2+ = çoğul. Dişil *τέτοια* (*τέτοιη* değil), ama *τόση*. Nesne olarak eril: *τόσους μήνες, τέτοιους ανθρώπους*. «Böyle bir» derken *ένας* önce gelir: *ένα τέτοιο πρωινό*.",
+            "en": "1 = singular, 2+ = plural. The feminine is *τέτοια* (not *τέτοιη*), but *τόση*. Masculine as an object: *τόσους μήνες, τέτοιους ανθρώπους*. In «such a», *ένας* comes first: *ένα τέτοιο πρωινό*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Έτρεξα τόσο πολύ που πονάνε τα πόδια μου.",
+              "tr": "O kadar çok koştum ki bacaklarım ağrıyor.",
+              "en": "I ran so much that my legs hurt."
+            },
+            {
+              "el": "Έχω τόση δουλειά που τρώω στο γραφείο.",
+              "tr": "O kadar işim var ki ofiste yemek yiyorum.",
+              "en": "I have so much work that I eat at my desk."
+            },
+            {
+              "el": "Έκανε τέτοια ζέστη που δεν πήγαμε για τρέξιμο.",
+              "tr": "Öyle bir sıcak vardı ki koşuya gitmedik.",
+              "en": "It was so hot that we didn't go running."
+            },
+            {
+              "el": "Δεν θέλω μια τέτοια δίαιτα.",
+              "tr": "Böyle bir rejim istemiyorum.",
+              "en": "I don't want a diet like that."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Ne kadar, ne sıklıkta: μερικοί, λίγος, άλλος",
+        "en": "How much, how often: μερικοί, λίγος, άλλος"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**Μερικοί** («bazı, birkaç») yalnızca çoğuldur ve sayılabilen şeyler için kullanılır: *μερικά φρούτα*. Sayılamayan şeyler için **λίγος**'un tekilini kullan: *λίγο νερό, λίγη ζάχαρη*. Çoğulda *λίγοι* «az sayıda» demektir. **Άλλος** «başka, diğer» anlamındadır; *άλλος ένας* «bir tane daha» demektir. Türkçeden farkı: isim de çoğul olur, *μερικές μέρες* «birkaç gün».\nNe sıklıkta: *κάθε μέρα, σχεδόν κάθε μέρα, δύο φορές την εβδομάδα, μερικές φορές, ποτέ*.",
+          "en": "**Μερικοί** («some, a few») is plural only and goes with things you can count: *μερικά φρούτα*. For things you cannot count use the singular of **λίγος**: *λίγο νερό, λίγη ζάχαρη*. In the plural *λίγοι* means «few» or «a few». **Άλλος** is «other, another»; *άλλος ένας* is «one more».\nHow often: *κάθε μέρα, σχεδόν κάθε μέρα, δύο φορές την εβδομάδα, μερικές φορές, ποτέ*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "eril",
+              "en": "masculine"
+            },
+            {
+              "tr": "dişil",
+              "en": "feminine"
+            },
+            {
+              "tr": "nötr",
+              "en": "neuter"
+            }
+          ],
+          "rows": [
+            [
+              "2+",
+              "μερικοί",
+              "μερικές",
+              "μερικά"
+            ],
+            [
+              "1",
+              "λίγος",
+              "λίγη",
+              "λίγο"
+            ],
+            [
+              "2+",
+              "λίγοι",
+              "λίγες",
+              "λίγα"
+            ],
+            [
+              "1",
+              "άλλος",
+              "άλλη",
+              "άλλο"
+            ],
+            [
+              "2+",
+              "άλλοι",
+              "άλλες",
+              "άλλα"
+            ]
+          ],
+          "note": {
+            "tr": "1 = tekil, 2+ = çoğul. Nesne olarak eril: *μερικούς, λίγους, άλλους μήνες; άλλον έναν καφέ*. «Biraz» anlamındaki zarf *λίγο* değişmez: *είμαι λίγο κουρασμένη*.",
+            "en": "1 = singular, 2+ = plural. Masculine as an object: *μερικούς, λίγους, άλλους μήνες; άλλον έναν καφέ*. The adverb *λίγο* («a bit») never changes: *είμαι λίγο κουρασμένη*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Μερικοί γυμνάζονται κάθε μέρα, άλλοι ποτέ.",
+              "tr": "Bazıları her gün spor yapar, bazıları hiç yapmaz.",
+              "en": "Some people work out every day, others never."
+            },
+            {
+              "el": "Βάζω λίγη ζάχαρη στον καφέ.",
+              "tr": "Kahveye biraz şeker koyuyorum.",
+              "en": "I put a little sugar in my coffee."
+            },
+            {
+              "el": "Τρώω μερικά φρούτα κάθε μέρα.",
+              "tr": "Her gün birkaç meyve yiyorum.",
+              "en": "I eat a few pieces of fruit every day."
+            },
+            {
+              "el": "Θέλετε άλλον έναν καφέ;",
+              "tr": "Bir kahve daha ister misiniz?",
+              "en": "Would you like another coffee?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "-ος ile biten nötr isimler: το βάρος, τα βάρη",
+        "en": "Neuter nouns in -ος: το βάρος, τα βάρη"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "*Το βάρος, το λίπος, το λάθος* eril gibi görünür ama **nötrdür**: artikel hep *το*. Çoğulda **-η** alır (*τα βάρη*), -in hâlinde **-ους** (*του βάρους*), çoğul -in hâlinde vurgulu **-ών** (*των βαρών*). Vurgu sondan üçüncü hecedeyse (*έδαφος* «zemin»), diğer biçimlerde bir hece sağa kayar: *εδάφους, εδάφη*.",
+          "en": "*Το βάρος, το λίπος, το λάθος* look masculine but are **neuter**: the article is always *το*. The plural ends in **-η** (*τα βάρη*), the genitive in **-ους** (*του βάρους*) and the genitive plural in a stressed **-ών** (*των βαρών*). If the stress is on the third syllable from the end (*έδαφος* «ground»), it moves one syllable to the right in the other forms: *εδάφους, εδάφη*."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Vurgu sondan ikinci hecede: το βάρος",
+            "en": "Stress on the second-to-last syllable: το βάρος"
+          },
+          "head": [
+            "",
+            {
+              "tr": "tekil",
+              "en": "singular"
+            },
+            {
+              "tr": "çoğul",
+              "en": "plural"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın",
+                "en": "nominative"
+              },
+              "το βάρος",
+              "τα βάρη"
+            ],
+            [
+              {
+                "tr": "-i hâli",
+                "en": "accusative"
+              },
+              "το βάρος",
+              "τα βάρη"
+            ],
+            [
+              {
+                "tr": "-in hâli",
+                "en": "genitive"
+              },
+              "του βάρους",
+              "των βαρών"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Vurgu sondan üçüncü hecede: το έδαφος",
+            "en": "Stress on the third-to-last syllable: το έδαφος"
+          },
+          "head": [
+            "",
+            {
+              "tr": "tekil",
+              "en": "singular"
+            },
+            {
+              "tr": "çoğul",
+              "en": "plural"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın",
+                "en": "nominative"
+              },
+              "το έδαφος",
+              "τα εδάφη"
+            ],
+            [
+              {
+                "tr": "-i hâli",
+                "en": "accusative"
+              },
+              "το έδαφος",
+              "τα εδάφη"
+            ],
+            [
+              {
+                "tr": "-in hâli",
+                "en": "genitive"
+              },
+              "του εδάφους",
+              "των εδαφών"
+            ]
+          ],
+          "note": {
+            "tr": "Aynı grup: *το λίπος, το λάθος, το μέρος* (yer), *το ύψος* (boy, yükseklik), *το δάσος* (orman). Sıfat normal nötr ekini alır: *τα μεγάλα λάθη* (*μεγάλη* değil). *Τα βάρη* spor salonundaki ağırlıklardır.",
+            "en": "The same group: *το λίπος, το λάθος, το μέρος* (place), *το ύψος* (height), *το δάσος* (forest). Adjectives keep ordinary neuter endings: *τα μεγάλα λάθη* (not *μεγάλη*). *Τα βάρη* are the weights at the gym."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Στο γυμναστήριο σηκώνω βάρη δύο φορές την εβδομάδα.",
+              "tr": "Spor salonunda haftada iki kez ağırlık kaldırıyorum.",
+              "en": "I lift weights at the gym twice a week."
+            },
+            {
+              "el": "Ο γιατρός μετράει το ύψος και το βάρος μου.",
+              "tr": "Doktor boyumu ve kilomu ölçüyor.",
+              "en": "The doctor measures my height and weight."
+            },
+            {
+              "el": "Έκανα δύο μεγάλα λάθη: έτρωγα αργά και δεν περπατούσα.",
+              "tr": "İki büyük hata yaptım: geç yiyordum ve yürümüyordum.",
+              "en": "I made two big mistakes: I used to eat late and I didn't walk."
+            },
+            {
+              "el": "Τρέχω στο πάρκο, γιατί το έδαφος είναι μαλακό.",
+              "tr": "Parkta koşuyorum, çünkü zemin yumuşak.",
+              "en": "I run in the park because the ground is soft."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b1/ch10-gymnazomai",
+            "oknos-b1/ch10-gymnastirio",
+            "oknos-b1/ch10-athlima",
+            "oknos-b1/ch10-askisi",
+            "oknos-b1/ch10-proponisi",
+            "oknos-b1/ch10-treximo",
+            "oknos-b1/ch10-perpatima",
+            "oknos-b1/ch10-kolympi",
+            "oknos-b1/ch10-podilasia",
+            "oknos-b1/ch10-diatrofi",
+            "oknos-b1/ch10-diaita",
+            "oknos-b1/ch10-diaitologos",
+            "oknos-b1/ch10-thermida",
+            "oknos-b1/ch10-lipos",
+            "oknos-b1/ch10-ospria",
+            "oknos-b1/ch10-varos",
+            "oknos-b1/ch10-adynatizo",
+            "oknos-b1/ch10-ygieinos",
+            "oknos-b1/ch10-ygeia",
+            "oknos-b1/ch10-exetasi",
+            "oknos-b1/ch10-kourasi",
+            "oknos-b1/ch10-symvouli",
+            "oknos-b1/ch10-symvoulevo",
+            "oknos-b1/ch10-merikoi",
+            "oknos-b1/ch10-prosdokimo"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Türkçe burada çok işine yarar.** *Ας πάμε* = «gidelim», *ας έρθει* = «gelsin». *Τόσο κουρασμένος που…* = «o kadar yorgun ki…»: *που* tam «ki»nin durduğu yerde durur. Fark şurada: «yürümek istiyorum» için Yunancada önce karar ver: bir kez mi (*να περπατήσω*), hep mi (*να περπατάω*)?",
+          "en": "**Two handy parallels.** *Ας πάμε* is «let's go» and *ας έρθει* «let him come». *Τόσο κουρασμένος που…* is «so tired that…», with *που* where English has *that*. The difference: where English says «to walk», Greek makes you decide first: once (*να περπατήσω*) or as a habit (*να περπατάω*)?"
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Üç sık hata.** 1) «Θέλω να κολυμπήσω κάθε μέρα» değil, *να κολυμπάω κάθε μέρα*. 2) «να δεν τρως» değil, *να μην τρως*. 3) «τόσο ζέστη» değil, *τόση ζέστη*; ama «τόση ωραία μέρα» değil, *τόσο ωραία μέρα*.",
+          "en": "**Three common mistakes.** 1) Not «Θέλω να κολυμπήσω κάθε μέρα» but *να κολυμπάω κάθε μέρα*. 2) Not «να δεν τρως» but *να μην τρως*. 3) Not «τόσο ζέστη» but *τόση ζέστη*; yet not «τόση ωραία μέρα» but *τόσο ωραία μέρα*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda: eşleştirme.** Kişilerin ihtiyaçlarını kulüp ya da program ilanlarıyla eşleştirirsin. Önce kişiyi oku ve koşulların altını çiz: ne istiyor, hangi gün, kaç yaşında, ne yapamıyor? Metinde aynı sözcüğü arama; aynı anlam başka sözcüklerle gelir (*βράδυ* ↔ *μέχρι τα μεσάνυχτα*). Bir ilan tek bir koşula bile uymuyorsa ele.",
+          "en": "**In the exam: matching.** You match people's needs to notices from clubs or programmes. Read the person first and underline the conditions: what they want, which day, what age, what they cannot do. Do not hunt for the same word: the meaning comes in other words (*βράδυ* ↔ *μέχρι τα μεσάνυχτα*). Rule out a notice that fails even one condition.",
+          "exam_task": "b1keg.reading.match"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch10-try-aspect",
+            "oknos-b1/ch10-try-suggest",
+            "oknos-b1/ch10-try-tosos",
+            "oknos-b1/ch10-try-quantity",
+            "oknos-b1/ch10-try-neuter"
+          ]
+        }
+      ]
+    }
+  ]
+}

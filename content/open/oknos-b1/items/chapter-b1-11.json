@@ -1,0 +1,1561 @@
+[
+ {
+  "id": "ch11-atychima",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το ατύχημα",
+  "lemma": "ατύχημα",
+  "pos": "noun",
+  "gender": "n",
+  "en": "accident",
+  "tr": "kaza",
+  "example": {
+   "el": "Στη στροφή έγινε ένα μικρό ατύχημα.",
+   "en": "There was a small accident on the bend.",
+   "tr": "Virajda küçük bir kaza oldu."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-asthenoforo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το ασθενοφόρο",
+  "lemma": "ασθενοφόρο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "ambulance",
+  "tr": "ambulans",
+  "example": {
+   "el": "Το ασθενοφόρο έφτασε σε δέκα λεπτά.",
+   "en": "The ambulance arrived in ten minutes.",
+   "tr": "Ambulans on dakikada geldi."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-nosokomeio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το νοσοκομείο",
+  "lemma": "νοσοκομείο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "hospital",
+  "tr": "hastane",
+  "example": {
+   "el": "Η γιαγιά μου έμεινε δύο μέρες στο νοσοκομείο.",
+   "en": "My grandmother stayed in hospital for two days.",
+   "tr": "Ninem iki gün hastanede kaldı."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-diasostis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο διασώστης",
+  "lemma": "διασώστης",
+  "pos": "noun",
+  "gender": "m",
+  "en": "paramedic, rescuer (a woman: η διασώστρια)",
+  "tr": "sağlık görevlisi, kurtarma görevlisi (kadın: η διασώστρια)",
+  "example": {
+   "el": "Οι διασώστες τον έβαλαν στο ασθενοφόρο.",
+   "en": "The paramedics put him into the ambulance.",
+   "tr": "Sağlık görevlileri onu ambulansa aldı."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-aktinografia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η ακτινογραφία",
+  "lemma": "ακτινογραφία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "X-ray",
+  "tr": "röntgen",
+  "example": {
+   "el": "Πρέπει να κάνετε μια ακτινογραφία στο πόδι.",
+   "en": "You need to have an X-ray of your leg.",
+   "tr": "Bacağınızın röntgenini çektirmeniz gerekiyor."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-karpos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο καρπός",
+  "lemma": "καρπός",
+  "pos": "noun",
+  "gender": "m",
+  "en": "wrist",
+  "tr": "el bileği",
+  "example": {
+   "el": "Από χθες με πονάει ο καρπός μου.",
+   "en": "My wrist has been hurting since yesterday.",
+   "tr": "Dünden beri bileğim ağrıyor."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-pafsipono",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το παυσίπονο",
+  "lemma": "παυσίπονο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "painkiller",
+  "tr": "ağrı kesici",
+  "example": {
+   "el": "Πήρα ένα παυσίπονο και κοιμήθηκα.",
+   "en": "I took a painkiller and went to sleep.",
+   "tr": "Bir ağrı kesici alıp uyudum."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-kounieme",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "κουνιέμαι",
+  "lemma": "κουνιέμαι",
+  "pos": "verb",
+  "en": "to move (oneself)",
+  "tr": "kıpırdamak, hareket etmek",
+  "example": {
+   "el": "Μην κουνιέστε όση ώρα βγάζουμε την ακτινογραφία.",
+   "en": "Don't move while we're taking the X-ray.",
+   "tr": "Röntgen çekerken kıpırdamayın."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-glistrao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "γλιστράω",
+  "lemma": "γλιστράω",
+  "pos": "verb",
+  "en": "to slip, to skid; to be slippery",
+  "tr": "kaymak; kaygan olmak",
+  "example": {
+   "el": "Πρόσεχε, ο δρόμος γλιστράει!",
+   "en": "Careful, the road is slippery!",
+   "tr": "Dikkat et, yol kaygan!"
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-dianomeas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο/η διανομέας",
+  "lemma": "διανομέας",
+  "pos": "noun",
+  "en": "delivery rider, delivery person",
+  "tr": "kurye, dağıtıcı",
+  "example": {
+   "el": "Ο διανομέας έφερε την πίτσα σε είκοσι λεπτά.",
+   "en": "The delivery rider brought the pizza in twenty minutes.",
+   "tr": "Kurye pizzayı yirmi dakikada getirdi."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-michanaki",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το μηχανάκι",
+  "lemma": "μηχανάκι",
+  "pos": "noun",
+  "gender": "n",
+  "en": "scooter, moped",
+  "tr": "küçük motosiklet",
+  "example": {
+   "el": "Η Μαρία πηγαίνει στη δουλειά με το μηχανάκι.",
+   "en": "Maria goes to work on her scooter.",
+   "tr": "Maria işe motosikletle gidiyor."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-kranos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το κράνος",
+  "lemma": "κράνος",
+  "pos": "noun",
+  "gender": "n",
+  "en": "helmet",
+  "tr": "kask",
+  "example": {
+   "el": "Μην ανεβαίνεις στο μηχανάκι χωρίς κράνος.",
+   "en": "Don't get on the scooter without a helmet.",
+   "tr": "Kasksız motosiklete binme."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-trochaia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η τροχαία",
+  "lemma": "τροχαία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "traffic police",
+  "tr": "trafik polisi",
+  "example": {
+   "el": "Μετά το ατύχημα καλέσαμε την τροχαία.",
+   "en": "After the accident we called the traffic police.",
+   "tr": "Kazadan sonra trafik polisini çağırdık."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-prostimo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το πρόστιμο",
+  "lemma": "πρόστιμο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "fine, penalty",
+  "tr": "para cezası",
+  "example": {
+   "el": "Πάρκαρε στη στάση του λεωφορείου και πλήρωσε πρόστιμο.",
+   "en": "He parked at the bus stop and paid a fine.",
+   "tr": "Otobüs durağına park etti ve ceza ödedi."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-apagorevetai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "απαγορεύεται",
+  "lemma": "απαγορεύεται",
+  "pos": "verb",
+  "en": "it is forbidden",
+  "tr": "yasaktır",
+  "example": {
+   "el": "Μέσα στο νοσοκομείο απαγορεύεται το κάπνισμα.",
+   "en": "Smoking is forbidden inside the hospital.",
+   "tr": "Hastanenin içinde sigara içmek yasaktır."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-epitrepetai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "επιτρέπεται",
+  "lemma": "επιτρέπεται",
+  "pos": "verb",
+  "en": "it is allowed",
+  "tr": "serbesttir, izin verilir",
+  "example": {
+   "el": "Εδώ δεν επιτρέπεται να παρκάρετε.",
+   "en": "You are not allowed to park here.",
+   "tr": "Buraya park etmenize izin verilmiyor."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-odigia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η οδηγία",
+  "lemma": "οδηγία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "instruction",
+  "tr": "talimat",
+  "example": {
+   "el": "Ακολουθήστε τις οδηγίες του γιατρού.",
+   "en": "Follow the doctor's instructions.",
+   "tr": "Doktorun talimatlarına uyun."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-asfaleia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η ασφάλεια",
+  "lemma": "ασφάλεια",
+  "pos": "noun",
+  "gender": "f",
+  "en": "insurance; safety",
+  "tr": "sigorta; güvenlik",
+  "example": {
+   "el": "Η ασφάλεια θα πληρώσει για το μηχανάκι.",
+   "en": "The insurance will pay for the scooter.",
+   "tr": "Motosikletin masrafını sigorta ödeyecek."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-trapeza",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η τράπεζα",
+  "lemma": "τράπεζα",
+  "pos": "noun",
+  "gender": "f",
+  "en": "bank",
+  "tr": "banka",
+  "example": {
+   "el": "Η τράπεζα είναι ανοιχτή μέχρι τις δύο.",
+   "en": "The bank is open until two.",
+   "tr": "Banka saat ikiye kadar açık."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-karta",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η κάρτα",
+  "lemma": "κάρτα",
+  "pos": "noun",
+  "gender": "f",
+  "en": "card",
+  "tr": "kart",
+  "example": {
+   "el": "Μπορώ να πληρώσω με κάρτα;",
+   "en": "Can I pay by card?",
+   "tr": "Kartla ödeyebilir miyim?"
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-kodikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο κωδικός",
+  "lemma": "κωδικός",
+  "pos": "noun",
+  "gender": "m",
+  "en": "code, PIN, password",
+  "tr": "şifre, kod",
+  "example": {
+   "el": "Άλλαξα τον κωδικό μου χθες το βράδυ.",
+   "en": "I changed my password last night.",
+   "tr": "Dün akşam şifremi değiştirdim."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-synallagi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η συναλλαγή",
+  "lemma": "συναλλαγή",
+  "pos": "noun",
+  "gender": "f",
+  "en": "transaction",
+  "tr": "işlem",
+  "example": {
+   "el": "Η συναλλαγή δεν έγινε. Δοκιμάστε ξανά.",
+   "en": "The transaction did not go through. Try again.",
+   "tr": "İşlem gerçekleşmedi. Tekrar deneyin."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-blokaro",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "μπλοκάρω",
+  "lemma": "μπλοκάρω",
+  "pos": "verb",
+  "en": "to block",
+  "tr": "bloke etmek",
+  "example": {
+   "el": "Η τράπεζα μπλόκαρε την κάρτα μου.",
+   "en": "The bank blocked my card.",
+   "tr": "Banka kartımı bloke etti."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-eforia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η εφορία",
+  "lemma": "εφορία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "tax office",
+  "tr": "vergi dairesi",
+  "example": {
+   "el": "Αύριο πρέπει να πάω στην εφορία με τα χαρτιά μου.",
+   "en": "Tomorrow I have to go to the tax office with my papers.",
+   "tr": "Yarın evraklarımla vergi dairesine gitmem gerekiyor."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-diamartyromai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "διαμαρτύρομαι",
+  "lemma": "διαμαρτύρομαι",
+  "pos": "verb",
+  "en": "to complain, to protest",
+  "tr": "şikâyet etmek, itiraz etmek",
+  "example": {
+   "el": "Οι γείτονες διαμαρτύρονται για τον θόρυβο.",
+   "en": "The neighbours are complaining about the noise.",
+   "tr": "Komşular gürültüden şikâyet ediyor."
+  },
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-q-why-hospital",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Γιατί η διασώστρια θέλει να πάει τον Κώστα στο νοσοκομείο;",
+   "en": "Why does the paramedic want to take Kostas to hospital?",
+   "tr": "Sağlık görevlisi Kostas'ı neden hastaneye götürmek istiyor?"
+  },
+  "options": [
+   "Για να κάνει ακτινογραφία στον καρπό.",
+   "Γιατί χτύπησε πολύ το κεφάλι του.",
+   "Γιατί τον περιμένει εκεί η τροχαία."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "She says «Πρέπει να σας πάμε στο νοσοκομείο για ακτινογραφία», because the wrist hurts. He was wearing a helmet, and Sifis is the one waiting for the traffic police, in the street.",
+   "tr": "«Πρέπει να σας πάμε στο νοσοκομείο για ακτινογραφία» diyor, çünkü bileği ağrıyor. Kostas kask takıyordu; trafik polisini de sokakta Sifis bekliyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Διαβάζω και διαλέγω ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read and choose TRUE or FALSE.",
+   "tr": "Oku ve DOĞRU ya da YANLIŞ seç."
+  },
+  "stimulus": {
+   "text": "Γιατρός: Μπορείτε να πάτε στο σπίτι σας. Αυτή την εβδομάδα να ξεκουράζεστε, και για έναν μήνα δεν πρέπει να οδηγείτε.\nΥπάλληλος της τράπεζας: Τον κωδικό σας μη μου τον πείτε!"
+  },
+  "statements": [
+   {
+    "el": "Ο Κώστας πρέπει να μείνει στο νοσοκομείο.",
+    "en": "Kostas has to stay in hospital.",
+    "tr": "Kostas'ın hastanede kalması gerekiyor.",
+    "answer": false
+   },
+   {
+    "el": "Ο Κώστας δεν πρέπει να οδηγεί για έναν μήνα.",
+    "en": "Kostas must not drive for a month.",
+    "tr": "Kostas bir ay araç kullanmamalı.",
+    "answer": true
+   },
+   {
+    "el": "Ο υπάλληλος θέλει να μάθει τον κωδικό της κάρτας.",
+    "en": "The clerk wants to know the card's PIN.",
+    "tr": "Memur kartın şifresini öğrenmek istiyor.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "«Μπορείτε να πάτε στο σπίτι σας»: he need not stay. «Για έναν μήνα δεν πρέπει να οδηγείτε» makes the second true. «Μη μου τον πείτε» means «don't tell it to me».",
+   "tr": "«Μπορείτε να πάτε στο σπίτι σας»: kalması gerekmiyor. «Για έναν μήνα δεν πρέπει να οδηγείτε» ikinciyi doğru yapıyor. «Μη μου τον πείτε» «onu bana söylemeyin» demek."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-try-modal",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.modal"
+  ],
+  "text": "Χθες {1} να περιμένουμε δύο ώρες στα επείγοντα. Ο Σήφης δεν απαντάει τώρα: {2} να οδηγεί.",
+  "answer": {
+   "1": [
+    "έπρεπε"
+   ],
+   "2": [
+    "μπορεί"
+   ]
+  },
+  "options": {
+   "1": [
+    "έπρεπε",
+    "πρέπει",
+    "έπρεπα"
+   ],
+   "2": [
+    "μπορεί",
+    "μπορώ",
+    "μπορούν"
+   ]
+  },
+  "translation": {
+   "en": "Yesterday we had to wait two hours at A&E. Sifis isn't answering now: he may be driving.",
+   "tr": "Dün acilde iki saat beklememiz gerekti. Sifis şimdi açmıyor: araç kullanıyor olabilir."
+  },
+  "explain": {
+   "en": "1: χθες needs the past, έπρεπε (there is no «έπρεπα»). 2: a guess, «he may»: μπορεί stays in the third person singular.",
+   "tr": "1: χθες geçmiş ister: έπρεπε («έπρεπα» diye bir biçim yok). 2: tahmin, «olabilir»: μπορεί üçüncü tekil kişide kalır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-try-negation",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "syntax.negation"
+  ],
+  "text": "Το πόδι μου {1} πονάει πια. Σας παρακαλώ να {2} κουνηθείτε. Έφυγε χωρίς να {3} τίποτα.",
+  "answer": {
+   "1": [
+    "δεν"
+   ],
+   "2": [
+    "μην"
+   ],
+   "3": [
+    "πει"
+   ]
+  },
+  "options": {
+   "1": [
+    "δεν",
+    "μην",
+    "όχι"
+   ],
+   "2": [
+    "μην",
+    "δεν",
+    "όχι"
+   ],
+   "3": [
+    "πει",
+    "μην πει",
+    "δεν πει"
+   ]
+  },
+  "translation": {
+   "en": "My leg doesn't hurt any more. Please don't move. He left without saying anything.",
+   "tr": "Bacağım artık ağrımıyor. Lütfen kıpırdamayın. Hiçbir şey söylemeden gitti."
+  },
+  "explain": {
+   "en": "1: a fact in the present: δεν. 2: after να: μην. 3: χωρίς να is already negative, so no μην or δεν.",
+   "tr": "1: şimdiki zamanda bir gerçek: δεν. 2: να'dan sonra: μην. 3: χωρίς να zaten olumsuzdur; μην ya da δεν gelmez."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-try-pronoun",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.imperative",
+   "syntax.pronoun"
+  ],
+  "text": "— Κώστα, ήρθε μήνυμα από την τράπεζα. {1} καλά!\n— Γιατρέ, {2} τι πρέπει να κάνω.",
+  "answer": {
+   "1": [
+    "Διάβασέ το"
+   ],
+   "2": [
+    "πείτε μου"
+   ]
+  },
+  "options": {
+   "1": [
+    "Διάβασέ το",
+    "Διάβασε το",
+    "Διαβάσε το"
+   ],
+   "2": [
+    "πείτε μου",
+    "πείτε με",
+    "μου πείτε"
+   ]
+  },
+  "translation": {
+   "en": "— Kostas, a message has come from the bank. Read it carefully! — Doctor, tell me what I have to do.",
+   "tr": "— Kostas, bankadan mesaj geldi. Onu dikkatle oku! — Doktor, ne yapmam gerektiğini söyleyin bana."
+  },
+  "explain": {
+   "en": "1: διάβασε is stressed third from the end, so with a pronoun it takes a second accent: διάβασέ το. 2: the pronoun follows a positive command, and «to me» is μου.",
+   "tr": "1: διάβασε'de vurgu sondan üçüncü hecede; zamirle ikinci vurgu gelir: διάβασέ το. 2: olumlu emirde zamir sonra gelir; «bana» μου'dur."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-try-continuous",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.imperative",
+   "verb.aspect"
+  ],
+  "text": "Η μαμά λέει στον Κώστα: «Κάθε μέρα {1} πολύ νερό. Και τώρα {2} αυτό το χάπι.»",
+  "answer": {
+   "1": [
+    "πίνε"
+   ],
+   "2": [
+    "πάρε"
+   ]
+  },
+  "options": {
+   "1": [
+    "πίνε",
+    "πιες",
+    "ήπιες"
+   ],
+   "2": [
+    "πάρε",
+    "παίρνε",
+    "πήρες"
+   ]
+  },
+  "translation": {
+   "en": "Mum says to Kostas: «Drink plenty of water every day. And now take this pill.»",
+   "tr": "Annesi Kostas'a diyor ki: «Her gün bol su iç. Şimdi de bu hapı al.»"
+  },
+  "explain": {
+   "en": "1: κάθε μέρα means again and again: the continuous πίνε. 2: one pill, now: the simple πάρε. ήπιες and πήρες are past tense, not commands.",
+   "tr": "1: κάθε μέρα tekrar demek: sürekli biçim πίνε. 2: bir hap, şimdi: yalın biçim πάρε. ήπιες ve πήρες geçmiş zamandır, emir değil."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-try-negative",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.imperative",
+   "syntax.negation"
+  ],
+  "text": "Κυρία μου, μη {1} τον γύψο. Κώστα, είναι πολύ αργά: μην της {2} τώρα.",
+  "answer": {
+   "1": [
+    "βρέξετε"
+   ],
+   "2": [
+    "τηλεφωνήσεις"
+   ]
+  },
+  "options": {
+   "1": [
+    "βρέξετε",
+    "βρέξτε",
+    "βρέξατε"
+   ],
+   "2": [
+    "τηλεφωνήσεις",
+    "τηλεφώνησε",
+    "τηλεφωνήστε"
+   ]
+  },
+  "translation": {
+   "en": "Madam, don't get the cast wet. Kostas, it's very late: don't phone her now.",
+   "tr": "Hanımefendi, alçıyı ıslatmayın. Kostas, saat çok geç: onu şimdi arama."
+  },
+  "explain": {
+   "en": "After μη(ν) there is never an imperative form: μη βρέξετε (polite), μην της τηλεφωνήσεις (informal).",
+   "tr": "Μη(ν)'den sonra asla emir biçimi gelmez: μη βρέξετε (kibar), μην της τηλεφωνήσεις (samimi)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-form-neg-pronoun",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "syntax.pronoun",
+   "syntax.negation"
+  ],
+  "text": "— Να πω στη μαμά σου για το ατύχημα; — Όχι, μην {1}!\n— Να σβήσω τα μηνύματα της τράπεζας; — Όχι, κυρία μου, μην {2}.",
+  "answer": {
+   "1": [
+    "της το πεις"
+   ],
+   "2": [
+    "τα σβήσετε"
+   ]
+  },
+  "options": {
+   "1": [
+    "της το πεις",
+    "το της πεις",
+    "πεις της το"
+   ],
+   "2": [
+    "τα σβήσετε",
+    "σβήστε τα",
+    "τα σβήστε"
+   ]
+  },
+  "translation": {
+   "en": "— Shall I tell your mum about the accident? — No, don't tell her! — Shall I delete the bank's messages? — No, madam, don't delete them.",
+   "tr": "— Annene kazayı söyleyeyim mi? — Hayır, söyleme! — Bankanın mesajlarını sileyim mi? — Hayır hanımefendi, silmeyin."
+  },
+  "explain": {
+   "en": "In a negative command the pronouns go before the verb, «to whom» (της) before «what» (το), and the form is σβήσετε, not σβήστε. It is μην, not μη, because the next word begins with τ.",
+   "tr": "Olumsuz emirde zamirler fiilden önce gelir: önce kime (της), sonra neyi (το). Biçim de σβήστε değil σβήσετε'dir. Sonraki kelime τ ile başladığı için μη değil μην yazılır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-form-past-modal",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.modal"
+  ],
+  "text": "Ο δρόμος είναι γεμάτος νερά: πρέπει να {1} πολύ χθες τη νύχτα. Με τον γύψο δεν {2} να οδηγείτε.",
+  "answer": {
+   "1": [
+    "έβρεξε"
+   ],
+   "2": [
+    "πρέπει"
+   ]
+  },
+  "options": {
+   "1": [
+    "έβρεξε",
+    "βρέξει",
+    "βρέχω"
+   ],
+   "2": [
+    "πρέπει",
+    "πρέπετε",
+    "πρέπουν"
+   ]
+  },
+  "translation": {
+   "en": "The road is full of water: it must have rained a lot last night. You mustn't drive with the cast.",
+   "tr": "Yol su içinde: dün gece çok yağmur yağmış olmalı. Alçıyla araç kullanmamalısınız."
+  },
+  "explain": {
+   "en": "1: a guess about last night: πρέπει να + past, έβρεξε. 2: πρέπει never changes; the person shows in οδηγείτε.",
+   "tr": "1: dün geceyle ilgili tahmin: πρέπει να + geçmiş, έβρεξε. 2: πρέπει hiç değişmez; kişi οδηγείτε'de görünür."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-match-advice",
+  "type": "match",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω.",
+   "en": "Match.",
+   "tr": "Eşleştir."
+  },
+  "ask": {
+   "tr": "Her durumu ona uyan talimatla eşleştir.",
+   "en": "Match each situation with the instruction that fits it."
+  },
+  "left": [
+   "Ο δρόμος γλιστράει.",
+   "Ο καρπός σας πρήστηκε.",
+   "Χάσατε την κάρτα σας.",
+   "Έχετε γύψο στο χέρι.",
+   "Κάποιος ζητάει τον κωδικό σας."
+  ],
+  "right": [
+   "Μην τον βρέξετε.",
+   "Μην τον πείτε.",
+   "Πηγαίνετε αργά.",
+   "Τηλεφωνήστε στην τράπεζα.",
+   "Βάλτε πάγο."
+  ],
+  "answer": [
+   2,
+   4,
+   3,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "A slippery road: go slowly. A swollen wrist: ice. A lost card: ring the bank. A cast (ο γύψος): don't get it wet. Someone asks for your PIN (ο κωδικός): don't tell it.",
+   "tr": "Kaygan yol: yavaş gidin. Şiş bilek: buz. Kayıp kart: bankayı arayın. Alçı (ο γύψος): ıslatmayın. Biri şifrenizi (ο κωδικός) isterse: söylemeyin."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-cat-rules",
+  "type": "categorise",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Βάζω κάθε πρόταση στη σωστή ομάδα.",
+   "en": "Put each sentence in the right group.",
+   "tr": "Her cümleyi doğru gruba koy."
+  },
+  "categories": [
+   "απαγορεύεται",
+   "επιτρέπεται",
+   "είναι υποχρεωτικό"
+  ],
+  "items": [
+   "Μην καπνίζετε μέσα στο νοσοκομείο.",
+   "Αν θέλετε, μπορείτε να πληρώσετε με κάρτα.",
+   "Στο μηχανάκι πρέπει να φοράτε κράνος.",
+   "Μη μιλάτε στο κινητό όταν οδηγείτε.",
+   "Αν θέλετε, μπορείτε να περιμένετε εδώ.",
+   "Πρέπει οπωσδήποτε να έχετε ασφάλεια για το μηχανάκι."
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   0,
+   1,
+   2
+  ],
+  "explain": {
+   "en": "μην / μη + verb forbids; «αν θέλετε, μπορείτε να» allows; πρέπει να makes it compulsory (υποχρεωτικό).",
+   "tr": "μην / μη + fiil yasaklar; «αν θέλετε, μπορείτε να» izin verir; πρέπει να zorunlu (υποχρεωτικό) kılar."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-gap-complaint",
+  "type": "gap_bank",
+  "skill": "writing",
+  "level": "B1",
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τα κενά με λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldur. İki kelime fazla."
+  },
+  "text": "Αξιότιμοι {1}, σας γράφω για να {2}, επειδή η τράπεζα πήρε χρήματα από τον λογαριασμό μου χωρίς να με {3}. Σας παρακαλώ να μου {4} όσο γίνεται πιο γρήγορα. Με {5}, Ντενίζ Αϊντίν",
+  "bank": [
+   "κύριοι",
+   "διαμαρτυρηθώ",
+   "ρωτήσει",
+   "απαντήσετε",
+   "εκτίμηση",
+   "φιλιά",
+   "αγκαλιές"
+  ],
+  "answer": {
+   "1": "κύριοι",
+   "2": "διαμαρτυρηθώ",
+   "3": "ρωτήσει",
+   "4": "απαντήσετε",
+   "5": "εκτίμηση"
+  },
+  "translation": {
+   "en": "Dear Sirs, I am writing to complain because the bank took money from my account without asking me. Please reply to me as soon as possible. Yours faithfully, Deniz Aydın",
+   "tr": "Sayın yetkililer, banka bana sormadan hesabımdan para çektiği için şikâyetimi bildirmek üzere yazıyorum. En kısa sürede yanıt vermenizi rica ederim. Saygılarımla, Deniz Aydın"
+  },
+  "explain": {
+   "en": "These are the fixed steps of a formal letter. «Φιλιά» and «αγκαλιές» (kisses, hugs) belong to messages to friends.",
+   "tr": "Bunlar resmî mektubun kalıp adımları. «Φιλιά» ve «αγκαλιές» (öpücükler, kucaklar) arkadaş mesajlarına aittir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-read-bank-notice",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Διαβάζω το κείμενο και διαλέγω ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the text and choose TRUE or FALSE.",
+   "tr": "Metni oku ve DOĞRU ya da YANLIŞ seç."
+  },
+  "stimulus": {
+   "text": "ΟΔΗΓΙΕΣ ΓΙΑ ΤΗΝ ΑΣΦΑΛΕΙΑ ΣΑΣ\nΜη λέτε τον κωδικό της κάρτας σας σε κανέναν, ούτε σε υπάλληλο της τράπεζας.\nΑν χάσετε την κάρτα σας, τηλεφωνήστε μας. Η γραμμή λειτουργεί όλο το εικοσιτετράωρο.\nΚρατάτε τις αποδείξεις των συναλλαγών σας για έναν μήνα.\nΗ τράπεζα δεν στέλνει ποτέ email για να ζητήσει τα στοιχεία σας."
+  },
+  "statements": [
+   {
+    "el": "Επιτρέπεται να πείτε τον κωδικό σας σε υπάλληλο της τράπεζας.",
+    "en": "You are allowed to tell a bank employee your PIN.",
+    "tr": "Şifrenizi bir banka çalışanına söyleyebilirsiniz.",
+    "answer": false
+   },
+   {
+    "el": "Μπορείτε να τηλεφωνήσετε στην τράπεζα και τη νύχτα.",
+    "en": "You can phone the bank at night too.",
+    "tr": "Bankayı gece de arayabilirsiniz.",
+    "answer": true
+   },
+   {
+    "el": "Πρέπει να κρατάτε τις αποδείξεις για έναν μήνα.",
+    "en": "You should keep the receipts for a month.",
+    "tr": "Fişleri bir ay saklamalısınız.",
+    "answer": true
+   },
+   {
+    "el": "Η τράπεζα ζητάει τα στοιχεία σας με email.",
+    "en": "The bank asks for your details by email.",
+    "tr": "Banka bilgilerinizi e-postayla ister.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "«Ούτε σε υπάλληλο»: not even to an employee. «Όλο το εικοσιτετράωρο»: round the clock. «Κρατάτε … για έναν μήνα» is the third. «Δεν στέλνει ποτέ email» makes the last false.",
+   "tr": "«Ούτε σε υπάλληλο»: çalışana bile. «Όλο το εικοσιτετράωρο»: 24 saat. Üçüncüsü «Κρατάτε … για έναν μήνα». «Δεν στέλνει ποτέ email» sonuncuyu yanlış yapar."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-mcq-register",
+  "type": "mcq",
+  "skill": "writing",
+  "level": "B1",
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ποια πρόταση ταιριάζει σε ένα επίσημο γράμμα;",
+   "en": "Which sentence suits a formal letter?",
+   "tr": "Hangi cümle resmî bir mektuba uyar?"
+  },
+  "options": [
+   "Σας παρακαλώ να εξετάσετε το θέμα.",
+   "Κοίτα το θέμα και πάρε με.",
+   "Άντε, φτιάξτε το επιτέλους!"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "«Σας παρακαλώ να + verb» is the polite request. The second says εσύ; the third is an impatient order («come on, fix it at last!»).",
+   "tr": "«Σας παρακαλώ να + fiil» kibar ricadır. İkincisi εσύ diyor; üçüncüsü sabırsız bir emir («hadi artık düzeltin şunu!»)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-write-bank",
+  "type": "write",
+  "skill": "writing",
+  "level": "B1",
+  "exam_task": "b1keg.writing.formal",
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα επίσημο γράμμα (περίπου 150 λέξεις).",
+   "en": "Write a formal letter (about 150 words).",
+   "tr": "Resmî bir mektup yazın (yaklaşık 150 kelime)."
+  },
+  "prompt": {
+   "el": "Η τράπεζα χρέωσε δύο φορές τον λογαριασμό σας για την ίδια συναλλαγή. Τηλεφωνήσατε, αλλά δεν έγινε τίποτα. Γράψτε ένα γράμμα στον διευθυντή του υποκαταστήματος για να διαμαρτυρηθείτε. Πείτε ποιος ή ποια είστε, τι έγινε και πότε, γιατί αυτό είναι πρόβλημα για εσάς και τι ζητάτε.",
+   "en": "The bank charged your account twice for the same transaction. You phoned, but nothing happened. Write a letter of complaint to the branch manager. Say who you are, what happened and when, why this is a problem for you and what you want.",
+   "tr": "Banka aynı işlem için hesabınızdan iki kez para çekti. Telefon ettiniz ama bir şey yapılmadı. Şube müdürüne bir şikâyet mektubu yazın. Kim olduğunuzu, ne olduğunu ve ne zaman olduğunu, bunun sizin için neden sorun olduğunu ve ne istediğinizi yazın."
+  },
+  "words": [
+   135,
+   165
+  ],
+  "must_include": [
+   {
+    "en": "who you are and why you are writing",
+    "tr": "kim olduğunuz ve neden yazdığınız"
+   },
+   {
+    "en": "what happened and when",
+    "tr": "ne olduğu ve ne zaman olduğu"
+   },
+   {
+    "en": "why it is a problem for you",
+    "tr": "bunun sizin için neden sorun olduğu"
+   },
+   {
+    "en": "what you ask for, with a formal opening and closing",
+    "tr": "ne istediğiniz; resmî bir giriş ve kapanış"
+   }
+  ],
+  "explain": {
+   "en": "Use σας throughout, give the date with στις, give reasons with επειδή / γιατί, ask with «Σας παρακαλώ να…» and close with «Με εκτίμηση».",
+   "tr": "Baştan sona σας kullanın, tarihi στις ile verin, nedenleri επειδή / γιατί ile açıklayın, «Σας παρακαλώ να…» ile isteyin ve «Με εκτίμηση» ile bitirin."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft",
+   "model_answer": "Θέμα: Διπλή χρέωση στον λογαριασμό μου\n\nΑξιότιμε κύριε διευθυντά,\n\nΟνομάζομαι Ελίφ Καγιά και είμαι πελάτισσα του υποκαταστήματός σας εδώ και τρία χρόνια. Σας γράφω για να διαμαρτυρηθώ, επειδή η τράπεζα χρέωσε δύο φορές τον λογαριασμό μου για την ίδια συναλλαγή.\n\nΣτις τρεις Νοεμβρίου πλήρωσα με την κάρτα μου ογδόντα ευρώ σε ένα κατάστημα. Το ίδιο βράδυ είδα στην εφαρμογή ότι η τράπεζα πήρε τα χρήματα δύο φορές. Την άλλη μέρα τηλεφώνησα στην εξυπηρέτηση πελατών. Η υπάλληλος μου είπε να περιμένω, αλλά πέρασε μία εβδομάδα και δεν έγινε τίποτα.\n\nΑυτό είναι σοβαρό πρόβλημα για μένα, γιατί πρέπει να πληρώσω το ενοίκιο και τους λογαριασμούς του σπιτιού. Αν και καταλαβαίνω ότι γίνονται λάθη, δεν μπορώ να περιμένω άλλο.\n\nΣας παρακαλώ να εξετάσετε το θέμα και να μου επιστρέψετε τα χρήματα μέχρι την Παρασκευή. Σας στέλνω και την απόδειξη της αγοράς.\n\nΕλπίζω να μου απαντήσετε σύντομα.\n\nΜε εκτίμηση,\nΕλίφ Καγιά"
+  }
+ },
+ {
+  "id": "ch11-write-road",
+  "type": "write",
+  "skill": "writing",
+  "level": "B1",
+  "exam_task": "b1keg.writing.formal",
+  "topics": [
+   "unit:b1-11",
+   "stage:b1-11"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα επίσημο γράμμα (περίπου 150 λέξεις).",
+   "en": "Write a formal letter (about 150 words).",
+   "tr": "Resmî bir mektup yazın (yaklaşık 150 kelime)."
+  },
+  "prompt": {
+   "el": "Στον δρόμο σας υπάρχει μια μεγάλη τρύπα και χθες έπεσε εκεί ένας ποδηλάτης. Γράψτε ένα γράμμα στον δήμαρχο. Εξηγήστε το πρόβλημα και γιατί είναι επικίνδυνο, και ζητήστε από τον δήμο να φτιάξει τον δρόμο.",
+   "en": "There is a big hole in your street, and yesterday a cyclist fell there. Write a letter to the mayor. Explain the problem and why it is dangerous, and ask the town hall to repair the road.",
+   "tr": "Sokağınızda büyük bir çukur var ve dün bir bisikletli oraya düştü. Belediye başkanına bir mektup yazın. Sorunu ve neden tehlikeli olduğunu anlatın, belediyeden yolu onarmasını isteyin."
+  },
+  "words": [
+   135,
+   165
+  ],
+  "must_include": [
+   {
+    "en": "who you are and where you live",
+    "tr": "kim olduğunuz ve nerede oturduğunuz"
+   },
+   {
+    "en": "the problem and yesterday's accident",
+    "tr": "sorun ve dünkü kaza"
+   },
+   {
+    "en": "why it is dangerous",
+    "tr": "neden tehlikeli olduğu"
+   },
+   {
+    "en": "a polite request, with a formal opening and closing",
+    "tr": "kibar bir rica; resmî bir giriş ve kapanış"
+   }
+  ],
+  "explain": {
+   "en": "Tell the accident in the past, express your worry with «Φοβάμαι μήπως…», ask with «Σας παρακαλώ να…» and close with «Με εκτίμηση».",
+   "tr": "Kazayı geçmiş zamanla anlatın, kaygınızı «Φοβάμαι μήπως…» ile söyleyin, «Σας παρακαλώ να…» ile isteyin ve «Με εκτίμηση» ile bitirin."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-11",
+   "by": "opus-draft",
+   "model_answer": "Θέμα: Επικίνδυνη τρύπα στην οδό Μίνωος\n\nΑξιότιμε κύριε Δήμαρχε,\n\nΟνομάζομαι Μεχμέτ Αρσλάν και μένω στην οδό Μίνωος 12. Σας γράφω για ένα σοβαρό πρόβλημα στη γειτονιά μας.\n\nΜπροστά από το σχολείο υπάρχει μια μεγάλη τρύπα στον δρόμο. Όταν βρέχει, γεμίζει νερό και οι οδηγοί δεν μπορούν να τη δουν. Χθες το απόγευμα έπεσε εκεί ένας ποδηλάτης και χτύπησε στο πόδι. Έπρεπε να καλέσουμε ασθενοφόρο.\n\nΗ κατάσταση είναι πολύ επικίνδυνη, επειδή κάθε μέρα περνούν από εκεί πολλά παιδιά και ηλικιωμένοι. Φοβάμαι μήπως γίνει κάποιο πιο σοβαρό ατύχημα. Οι γείτονες τηλεφώνησαν δύο φορές στον δήμο, αλλά δεν ήρθε κανείς.\n\nΣας παρακαλώ να στείλετε ένα συνεργείο για να φτιάξει τον δρόμο όσο γίνεται πιο γρήγορα. Μέχρι τότε, καλό θα ήταν να βάλετε μια πινακίδα, για να προσέχουν οι οδηγοί.\n\nΣας ευχαριστώ εκ των προτέρων.\n\nΜε εκτίμηση,\nΜεχμέτ Αρσλάν"
+  }
+ }
+]

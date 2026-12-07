@@ -23,7 +23,7 @@ SECTION_ORDER = ("intro", "warmup", "text", "comprehension", "grammar", "words",
 REQUIRED_SECTIONS = ("intro", "text", "grammar", "words", "try")
 WORDS_PER_MINUTE = 110      # explanation text in the learner's language
 GREEK_WORDS_PER_MINUTE = 45  # slow reading of Greek at A1-A2, with the translation
-MINUTES = {"A1": (6, 16), "A2": (8, 18), "B1": (10, 22)}  # the range validate accepts; LESSONS §4 gives the target
+MINUTES = {"A1": (6, 16), "A2": (8, 18), "B1": (10, 22), "B2": (12, 26)}  # the range validate accepts; LESSONS §4 gives the target
 INLINE_GREEK = re.compile(r"\[\[([^\]]+)\]\]")
 
 
@@ -129,7 +129,7 @@ class Chapter(Strict):
     id: str = Field(min_length=1)
     curriculum: str = Field(min_length=1)
     stage: str = Field(min_length=1)
-    level: Literal["A1", "A2", "B1"]
+    level: Literal["A1", "A2", "B1", "B2"]
     title: Bi
     minutes: int = Field(ge=3, le=30)
     version: int = 1

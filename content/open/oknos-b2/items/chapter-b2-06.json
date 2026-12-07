@@ -1,0 +1,1391 @@
+[
+ {
+  "id": "ch06-akti",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ακτή",
+  "pos": "noun",
+  "en": "coast; shore",
+  "tr": "kıyı; sahil",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "ακτή",
+  "gender": "f",
+  "example": {
+   "el": "Περπατήσαμε δύο ώρες κατά μήκος της ακτής.",
+   "en": "We walked for two hours along the shore.",
+   "tr": "Kıyı boyunca iki saat yürüdük."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-paralia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "τα παράλια",
+  "pos": "noun",
+  "en": "coastal areas; the coast (plural only)",
+  "tr": "kıyı bölgeleri; sahil şeridi (hep çoğul)",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "παράλια",
+  "gender": "n",
+  "example": {
+   "el": "Στα παράλια ο χειμώνας είναι πιο ήπιος.",
+   "en": "On the coast the winter is milder.",
+   "tr": "Kıyı kesimlerinde kış daha yumuşak geçer."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-ammoudia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η αμμουδιά",
+  "pos": "noun",
+  "en": "sandy beach; stretch of sand",
+  "tr": "kumsal",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "αμμουδιά",
+  "gender": "f",
+  "example": {
+   "el": "Τα παιδιά έπαιζαν στην αμμουδιά.",
+   "en": "The children were playing on the sand.",
+   "tr": "Çocuklar kumsalda oynuyordu."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-yfalos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο ύφαλος",
+  "pos": "noun",
+  "en": "reef",
+  "tr": "resif; sualtı kayalığı",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "ύφαλος",
+  "gender": "m",
+  "example": {
+   "el": "Οι βάρκες δεν πλησιάζουν τον ύφαλο.",
+   "en": "The boats do not go near the reef.",
+   "tr": "Tekneler resife yaklaşmıyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-koralli",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το κοράλλι",
+  "pos": "noun",
+  "en": "coral",
+  "tr": "mercan",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "κοράλλι",
+  "gender": "n",
+  "example": {
+   "el": "Τα κοράλλια μεγαλώνουν πολύ αργά.",
+   "en": "Corals grow very slowly.",
+   "tr": "Mercanlar çok yavaş büyür."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-ypsometro",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το υψόμετρο",
+  "pos": "noun",
+  "en": "altitude; height above sea level",
+  "tr": "rakım; yükseklik",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "υψόμετρο",
+  "gender": "n",
+  "example": {
+   "el": "Το χωριό βρίσκεται σε υψόμετρο πεντακοσίων μέτρων.",
+   "en": "The village is at an altitude of five hundred metres.",
+   "tr": "Köy beş yüz metre rakımda."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-vlastisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η βλάστηση",
+  "pos": "noun",
+  "en": "vegetation",
+  "tr": "bitki örtüsü",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "βλάστηση",
+  "gender": "f",
+  "example": {
+   "el": "Στο βόρειο μέρος του νησιού η βλάστηση είναι πλούσια.",
+   "en": "In the north of the island the vegetation is rich.",
+   "tr": "Adanın kuzeyinde bitki örtüsü zengin."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-efkratos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "εύκρατος",
+  "pos": "adjective",
+  "en": "temperate; mild (of a climate)",
+  "tr": "ılıman",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "εύκρατος",
+  "example": {
+   "el": "Μου αρέσουν οι χώρες με εύκρατο κλίμα.",
+   "en": "I like countries with a temperate climate.",
+   "tr": "Ilıman iklimli ülkeleri severim."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-chelona",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η χελώνα",
+  "pos": "noun",
+  "en": "turtle; tortoise",
+  "tr": "kaplumbağa",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "χελώνα",
+  "gender": "f",
+  "example": {
+   "el": "Η χελώνα γύρισε αργά στη θάλασσα.",
+   "en": "The turtle went slowly back into the sea.",
+   "tr": "Kaplumbağa ağır ağır denize döndü."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-kareta",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η καρέτα-καρέτα",
+  "pos": "noun",
+  "en": "loggerhead sea turtle (does not change in form)",
+  "tr": "caretta caretta (çekimlenmez)",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "καρέτα-καρέτα",
+  "gender": "f",
+  "example": {
+   "el": "Το καλοκαίρι η καρέτα-καρέτα γεννάει στις αμμουδιές της Ζακύνθου.",
+   "en": "In summer the loggerhead lays its eggs on the beaches of Zakynthos.",
+   "tr": "Yazın caretta caretta Zakintos kumsallarına yumurtlar."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-eidos-exafanisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το είδος προς εξαφάνιση",
+  "pos": "phrase",
+  "en": "endangered species",
+  "tr": "nesli tükenmekte olan tür",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "είδος προς εξαφάνιση",
+  "example": {
+   "el": "Η μεσογειακή φώκια είναι είδος προς εξαφάνιση.",
+   "en": "The Mediterranean monk seal is an endangered species.",
+   "tr": "Akdeniz foku nesli tükenmekte olan bir türdür."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-apeiloumenos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "απειλούμενος",
+  "pos": "adjective",
+  "en": "threatened; endangered",
+  "tr": "tehdit altındaki; nesli tehlikede",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "απειλούμενος",
+  "example": {
+   "el": "Στο δάσος αυτό ζουν απειλούμενα πουλιά.",
+   "en": "Threatened birds live in this forest.",
+   "tr": "Bu ormanda nesli tehlikede kuşlar yaşıyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-prostatevomenos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "προστατευόμενος",
+  "pos": "adjective",
+  "en": "protected",
+  "tr": "korunan; koruma altındaki",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "προστατευόμενος",
+  "example": {
+   "el": "Εδώ είναι προστατευόμενη περιοχή.",
+   "en": "This is a protected area.",
+   "tr": "Burası koruma altındaki bir bölge."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-diatirisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η διατήρηση",
+  "pos": "noun",
+  "en": "conservation; preservation",
+  "tr": "koruma; muhafaza",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "διατήρηση",
+  "gender": "f",
+  "example": {
+   "el": "Η διατήρηση του δάσους χρειάζεται χρήματα.",
+   "en": "Conserving the forest takes money.",
+   "tr": "Ormanın korunması para ister."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-rypos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο ρύπος",
+  "pos": "noun",
+  "en": "pollutant",
+  "tr": "kirletici madde",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "ρύπος",
+  "gender": "m",
+  "example": {
+   "el": "Τα αυτοκίνητα βγάζουν πολλούς ρύπους.",
+   "en": "Cars give off a lot of pollutants.",
+   "tr": "Arabalar çok miktarda kirletici madde çıkarır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-aporrimma",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το απόρριμμα",
+  "pos": "noun",
+  "en": "piece of waste; (plural) refuse, rubbish",
+  "tr": "atık; (çoğul) çöp",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "απόρριμμα",
+  "gender": "n",
+  "example": {
+   "el": "Μην αφήνετε απορρίμματα στο δάσος.",
+   "en": "Do not leave rubbish in the forest.",
+   "tr": "Ormanda çöp bırakmayın."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-triplos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "τριπλός",
+  "pos": "adjective",
+  "en": "triple; in three parts or layers",
+  "tr": "üçlü; üç parçalı, üç sıralı",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "τριπλός",
+  "example": {
+   "el": "Το παράθυρο έχει τριπλό τζάμι.",
+   "en": "The window has triple glazing.",
+   "tr": "Pencerede üç kat cam var."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-diplasios",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "διπλάσιος",
+  "pos": "adjective",
+  "en": "twice as much, twice as many, twice as big",
+  "tr": "iki katı",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "διπλάσιος",
+  "example": {
+   "el": "Το νέο μας σπίτι είναι διπλάσιο από το παλιό.",
+   "en": "Our new house is twice the size of the old one.",
+   "tr": "Yeni evimiz eskisinin iki katı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-dekada",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η δεκάδα",
+  "pos": "noun",
+  "en": "group of ten; (plural) dozens",
+  "tr": "onluk; (çoğul) onlarca",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "δεκάδα",
+  "gender": "f",
+  "example": {
+   "el": "Δεκάδες πουλιά κάθονταν στα βράχια.",
+   "en": "Dozens of birds were sitting on the rocks.",
+   "tr": "Kayalarda onlarca kuş duruyordu."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-ekatontada",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η εκατοντάδα",
+  "pos": "noun",
+  "en": "group of a hundred; (plural) hundreds",
+  "tr": "yüzlük; (çoğul) yüzlerce",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "εκατοντάδα",
+  "gender": "f",
+  "example": {
+   "el": "Το καράβι μεταφέρει εκατοντάδες ταξιδιώτες.",
+   "en": "The ship carries hundreds of travellers.",
+   "tr": "Gemi yüzlerce yolcu taşıyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-mesos-oros",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο μέσος όρος",
+  "pos": "phrase",
+  "en": "average (κατά μέσο όρο: on average)",
+  "tr": "ortalama (κατά μέσο όρο: ortalama olarak)",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "μέσος όρος",
+  "example": {
+   "el": "Ο μέσος όρος ηλικίας των εθελοντών είναι είκοσι πέντε χρόνια.",
+   "en": "The volunteers' average age is twenty-five.",
+   "tr": "Gönüllülerin yaş ortalaması yirmi beş."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-ostoso",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ωστόσο",
+  "pos": "adverb",
+  "en": "however; yet",
+  "tr": "yine de; ancak",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "lemma": "ωστόσο",
+  "example": {
+   "el": "Το νησί είναι μικρό. Ωστόσο, έχει πολλά να δεις.",
+   "en": "The island is small. However, there is a lot to see.",
+   "tr": "Ada küçük. Yine de görülecek çok şey var."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-q-night",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Τι εξηγεί ο Νίκος στη Σοφία για την παραλία τη νύχτα;",
+   "en": "What does Nikos explain to Sofia about the beach at night?",
+   "tr": "Nikos, Sofia'ya geceleyin kumsal hakkında ne açıklıyor?"
+  },
+  "options": [
+   "Μπορεί να πάει, αλλά χωρίς φακό.",
+   "Μπορεί να πάει, αν καθίσει ήσυχα σε μια γωνιά.",
+   "Δεν μπορεί να πάει, ούτε με φακό ούτε χωρίς."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "Nikos says «απαγορεύεται η είσοδος στην παραλία. Ούτε με φακό ούτε χωρίς», and sitting quietly makes no difference.",
+   "tr": "Nikos «απαγορεύεται η είσοδος στην παραλία. Ούτε με φακό ούτε χωρίς» diyor; sessizce oturmak da bir şeyi değiştirmiyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-q-title",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Σε δέκα χρόνια οι φωλιές στην παραλία έγιναν διπλάσιες.",
+    "en": "In ten years the number of nests on the beach doubled.",
+    "tr": "On yılda kumsaldaki yuva sayısı iki katına çıktı.",
+    "answer": true
+   },
+   {
+    "el": "Η Ντενίζ πιστεύει ότι η χελώνα δεν κινδυνεύει πια.",
+    "en": "Deniz believes the turtle is no longer in danger.",
+    "tr": "Deniz, kaplumbağanın artık tehlikede olmadığını düşünüyor.",
+    "answer": false
+   },
+   {
+    "el": "Στο τέλος η ομάδα κρατάει τον πρώτο τίτλο του Νίκου.",
+    "en": "In the end the group keeps Nikos's first title.",
+    "tr": "Sonunda grup Nikos'un ilk başlığını seçiyor.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "Forty nests became eighty. Deniz says «το είδος κινδυνεύει ακόμα». The title chosen is «Η ακτή μας, σπίτι της καρέτα-καρέτα» with «ευθύνη όλων μας».",
+   "tr": "Kırk yuva seksen oldu. Deniz «το είδος κινδυνεύει ακόμα» diyor. Seçilen başlık «Η ακτή μας, σπίτι της καρέτα-καρέτα» ve ona eklenen «ευθύνη όλων μας»."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-try-numerals",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.numerals"
+  ],
+  "text": "Πέρσι η ομάδα είχε δέκα εθελοντές. Φέτος έχει είκοσι, δηλαδή {1}. Στο δωμάτιό μας υπάρχει ένα {2} κρεβάτι. Στον αγώνα του νησιού ο Νίκος βγήκε εικοστός {3}.",
+  "answer": {
+   "1": [
+    "διπλάσιους"
+   ],
+   "2": [
+    "διπλό"
+   ],
+   "3": [
+    "πρώτος"
+   ]
+  },
+  "options": {
+   "1": [
+    "διπλάσιους",
+    "διπλούς",
+    "δεύτερους"
+   ],
+   "2": [
+    "διπλό",
+    "διπλάσιο",
+    "διπλή"
+   ],
+   "3": [
+    "πρώτος",
+    "ένας",
+    "πρώτο"
+   ]
+  },
+  "translation": {
+   "en": "Last year the group had ten volunteers. This year it has twenty, that is, twice as many. In our room there is a double bed. In the island race Nikos came twenty-first.",
+   "tr": "Geçen yıl grubun on gönüllüsü vardı. Bu yıl yirmi, yani iki katı. Odamızda çift kişilik bir yatak var. Adanın yarışında Nikos yirmi birinci oldu."
+  },
+  "explain": {
+   "en": "1: ten to twenty is a comparison of amounts: διπλάσιους, agreeing with εθελοντές. 2: a bed for two is διπλό, neuter like κρεβάτι. 3: in a compound ordinal both parts are ordinals and agree with Nikos (masculine): εικοστός πρώτος.",
+   "tr": "1: ondan yirmiye çıkmak miktar karşılaştırmasıdır: εθελοντές sözcüğüne uyan διπλάσιους. 2: çift kişilik yatak διπλό; κρεβάτι gibi nötr. 3: bileşik sıra sayısında iki parça da sıra sayısıdır ve Nikos'a (eril) uyar: εικοστός πρώτος."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-try-kata",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.preposition",
+   "case.genitive"
+  ],
+  "text": "{1} τη γνώμη μου, η παραλία πρέπει να κλείνει τη νύχτα. Κατά μήκος {2} υπάρχουν πολλές φωλιές. Οι κάτοικοι διαμαρτύρονται κατά {3}.",
+  "answer": {
+   "1": [
+    "Κατά"
+   ],
+   "2": [
+    "της ακτής"
+   ],
+   "3": [
+    "του νέου δρόμου"
+   ]
+  },
+  "options": {
+   "1": [
+    "Κατά",
+    "Υπέρ",
+    "Από"
+   ],
+   "2": [
+    "της ακτής",
+    "την ακτή",
+    "η ακτή"
+   ],
+   "3": [
+    "του νέου δρόμου",
+    "τον νέο δρόμο",
+    "ο νέος δρόμος"
+   ]
+  },
+  "translation": {
+   "en": "In my opinion, the beach should be closed at night. There are many nests along the shore. The residents are protesting against the new road.",
+   "tr": "Bence kumsal geceleri kapalı olmalı. Kıyı boyunca birçok yuva var. Sakinler yeni yolu protesto ediyor."
+  },
+  "explain": {
+   "en": "1: «κατά τη γνώμη μου» is \"in my opinion\". 2: after κατά μήκος comes the genitive. 3: κατά meaning \"against\" takes the genitive.",
+   "tr": "1: «κατά τη γνώμη μου» = bence. 2: κατά μήκος kalıbından sonra tamlayan hâli gelir. 3: «karşı» anlamındaki κατά tamlayan hâli ister."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-try-learned",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω.",
+   "en": "Match.",
+   "tr": "Eşleştir."
+  },
+  "ask": {
+   "en": "Match each formal phrase with its everyday meaning.",
+   "tr": "Her resmî kalıbı günlük karşılığıyla eşleştir."
+  },
+  "left": [
+   "προ ημερών",
+   "εν τω μεταξύ",
+   "εκ των προτέρων",
+   "υπό κατασκευή",
+   "υπέρ της πρότασης"
+  ],
+  "right": [
+   "από πριν",
+   "συμφωνώ με την πρόταση",
+   "πριν από μερικές μέρες",
+   "χτίζεται ακόμα",
+   "στο μεταξύ"
+  ],
+  "answer": [
+   2,
+   4,
+   0,
+   3,
+   1
+  ],
+  "explain": {
+   "en": "προ ημερών = some days ago; εν τω μεταξύ = meanwhile; εκ των προτέρων = in advance; υπό κατασκευή = still being built; υπέρ = in favour of.",
+   "tr": "προ ημερών = günler önce; εν τω μεταξύ = bu arada; εκ των προτέρων = önceden; υπό κατασκευή = yapımı sürüyor; υπέρ = -den yana."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-try-concession",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "clause.concessive"
+  ],
+  "text": "{1} έκανε πολλή ζέστη, καθαρίσαμε όλη την παραλία. {2} τη ζέστη, κανείς δεν έφυγε. Στο τέλος ήμασταν πολύ κουρασμένοι. {3}, το βράδυ βγήκαμε για βόλτα.",
+  "answer": {
+   "1": [
+    "Αν και"
+   ],
+   "2": [
+    "Παρά"
+   ],
+   "3": [
+    "Παρ' όλα αυτά"
+   ]
+  },
+  "options": {
+   "1": [
+    "Αν και",
+    "Παρά",
+    "Ωστόσο"
+   ],
+   "2": [
+    "Παρά",
+    "Παρόλο που",
+    "Αν και"
+   ],
+   "3": [
+    "Παρ' όλα αυτά",
+    "Παρόλο που",
+    "Έστω κι αν"
+   ]
+  },
+  "translation": {
+   "en": "Although it was very hot, we cleaned the whole beach. Despite the heat, nobody left. By the end we were very tired. Nevertheless, in the evening we went out for a walk.",
+   "tr": "Hava çok sıcak olmasına rağmen bütün kumsalı temizledik. Sıcağa rağmen kimse ayrılmadı. Sonunda çok yorulmuştuk. Buna rağmen akşam yürüyüşe çıktık."
+  },
+  "explain": {
+   "en": "1: a clause with a verb follows: αν και. 2: only a noun follows (τη ζέστη): παρά. 3: a new sentence set against the one before: παρ' όλα αυτά.",
+   "tr": "1: ardından fiilli cümle geliyor: αν και. 2: yalnızca ad geliyor (τη ζέστη): παρά. 3: öncekine karşıtlık kuran yeni bir cümle: παρ' όλα αυτά."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-try-oute",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή πρόταση.",
+   "en": "Choose the correct sentence.",
+   "tr": "Doğru cümleyi seç."
+  },
+  "prompt": {
+   "el": "Ποια πρόταση είναι σωστή;",
+   "en": "Which sentence is correct?",
+   "tr": "Hangi cümle doğru?"
+  },
+  "options": [
+   "Είδαμε ούτε χελώνα ούτε δελφίνι.",
+   "Δεν είδαμε ούτε χελώνα ούτε δελφίνι.",
+   "Όχι είδαμε ούτε χελώνα ούτε δελφίνι."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "The verb comes before ούτε … ούτε, so it needs δεν. όχι cannot negate a verb.",
+   "tr": "Fiil ούτε … ούτε yapısından önce geliyor, bu yüzden δεν gerekir. όχι fiili olumsuz yapamaz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-practice-times",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.numerals"
+  ],
+  "text": "Εσύ έδωσες δέκα ευρώ κι εγώ τριάντα: πλήρωσα τα {1}. Γύρω από τη φωλιά βάλαμε μια {2} κορδέλα, σε τρεις σειρές. Από το λιμάνι περνούν κάθε μέρα {3} τουρίστες, ίσως και πεντακόσιοι.",
+  "answer": {
+   "1": [
+    "τριπλάσια"
+   ],
+   "2": [
+    "τριπλή"
+   ],
+   "3": [
+    "εκατοντάδες"
+   ]
+  },
+  "options": {
+   "1": [
+    "τριπλάσια",
+    "διπλάσια",
+    "τρίτα"
+   ],
+   "2": [
+    "τριπλή",
+    "τρεις",
+    "τριπλάσια"
+   ],
+   "3": [
+    "εκατοντάδες",
+    "εκατοστοί",
+    "εκατοντάδα"
+   ]
+  },
+  "translation": {
+   "en": "You gave ten euros and I gave thirty: I paid three times as much. We put a triple line of tape round the nest, in three rows. Hundreds of tourists pass through the port every day, perhaps as many as five hundred.",
+   "tr": "Sen on avro verdin, ben otuz: üç katını ödedim. Yuvanın çevresine üç sıra şerit çektik. Limandan her gün yüzlerce turist geçiyor, belki beş yüz kişi."
+  },
+  "explain": {
+   "en": "1: thirty is three times ten: τα τριπλάσια. 2: three rows make up the tape line, so it is about make-up, not comparison: τριπλή. 3: a rough number in the hundreds: εκατοντάδες.",
+   "tr": "1: otuz, onun üç katı: τα τριπλάσια. 2: şerit üç sıradan oluşuyor; bu karşılaştırma değil yapı: τριπλή. 3: yüzlerle ifade edilen yaklaşık sayı: εκατοντάδες."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-practice-sums",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω.",
+   "en": "Match.",
+   "tr": "Eşleştir."
+  },
+  "ask": {
+   "en": "Match each sum with its result.",
+   "tr": "Her işlemi sonucuyla eşleştir."
+  },
+  "left": [
+   "πέντε συν τρία",
+   "δέκα μείον τέσσερα",
+   "τρία επί τέσσερα",
+   "είκοσι διά δύο"
+  ],
+  "right": [
+   "δώδεκα",
+   "οκτώ",
+   "δέκα",
+   "έξι"
+  ],
+  "answer": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "explain": {
+   "en": "συν is plus, μείον minus, επί times, διά divided by.",
+   "tr": "συν artı, μείον eksi, επί çarpı, διά bölü demek."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-practice-connectors",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "rubric": {
+   "el": "Βάζω κάθε έκφραση στη σωστή ομάδα.",
+   "en": "Put each expression in the right group.",
+   "tr": "Her ifadeyi doğru gruba koy."
+  },
+  "ask": {
+   "en": "Where does each one normally go: before a clause with a verb, before a noun, or at the start of a new sentence?",
+   "tr": "Her biri genellikle nereye gelir: fiilli bir yan cümlenin önüne mi, bir adın önüne mi, yeni bir cümlenin başına mı?"
+  },
+  "categories": [
+   "πριν από πρόταση με ρήμα",
+   "πριν από ουσιαστικό",
+   "στην αρχή νέας πρότασης"
+  ],
+  "items": [
+   "αν και",
+   "παρά",
+   "ωστόσο",
+   "παρόλο που",
+   "παρ' όλα αυτά"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   0,
+   2
+  ],
+  "explain": {
+   "en": "αν και and παρόλο που join a clause; παρά takes a noun in the accusative; ωστόσο and παρ' όλα αυτά open a new sentence.",
+   "tr": "αν και ile παρόλο που yan cümle bağlar; παρά belirtme hâlinde bir ad alır; ωστόσο ile παρ' όλα αυτά yeni cümle başlatır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-practice-oute-eite",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.correlatives",
+   "syntax.negation"
+  ],
+  "text": "Στην παραλία δεν ανάβουμε φωτιές {1} αφήνουμε σκουπίδια. {2} βρέχει {3} όχι, οι εθελοντές μετράνε τις φωλιές. Βάλτε την ομπρέλα σας {4} εδώ, αλλά πιο πέρα.",
+  "answer": {
+   "1": [
+    "ούτε"
+   ],
+   "2": [
+    "Είτε"
+   ],
+   "3": [
+    "είτε"
+   ],
+   "4": [
+    "όχι"
+   ]
+  },
+  "options": {
+   "1": [
+    "ούτε",
+    "είτε",
+    "όχι"
+   ],
+   "2": [
+    "Είτε",
+    "Ούτε",
+    "Όχι"
+   ],
+   "3": [
+    "είτε",
+    "ούτε",
+    "αλλά"
+   ],
+   "4": [
+    "όχι",
+    "δεν",
+    "μην"
+   ]
+  },
+  "translation": {
+   "en": "On the beach we do not light fires, nor do we leave litter. Whether it rains or not, the volunteers count the nests. Put your umbrella not here but further along.",
+   "tr": "Kumsalda ne ateş yakarız ne çöp bırakırız. Yağmur yağsa da yağmasa da gönüllüler yuvaları sayar. Şemsiyenizi buraya değil, biraz öteye koyun."
+  },
+  "explain": {
+   "en": "1: δεν before the first verb, ούτε before the second. 2–3: είτε … είτε όχι = whether or not. 4: όχι negates just one word (εδώ).",
+   "tr": "1: ilk fiilden önce δεν, ikinciden önce ούτε. 2–3: είτε … είτε όχι = olsa da olmasa da. 4: όχι yalnızca tek bir sözcüğü (εδώ) olumsuzlar."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-practice-coast",
+  "type": "gap_bank",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τα κενά με λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki sözcüklerle doldur. İki sözcük fazla."
+  },
+  "text": "Κατά μήκος της {1} υπάρχουν μικρές αμμουδιές. Πίσω τους, ο λόφος έχει πυκνή {2}: πεύκα, ελιές και θάμνους. Το κλίμα είναι {3}, χωρίς πολύ κρύο τον χειμώνα. Στα ανοιχτά, ένας {4} με κοράλλια είναι το σπίτι πολλών ψαριών. Η καρέτα-καρέτα είναι είδος προς {5}, γι' αυτό μη ρίχνετε {6} στη θάλασσα.",
+  "bank": [
+   "ακτής",
+   "βλάστηση",
+   "εύκρατο",
+   "ύφαλος",
+   "εξαφάνιση",
+   "απορρίμματα",
+   "υψόμετρο",
+   "δεκάδα"
+  ],
+  "answer": {
+   "1": "ακτής",
+   "2": "βλάστηση",
+   "3": "εύκρατο",
+   "4": "ύφαλος",
+   "5": "εξαφάνιση",
+   "6": "απορρίμματα"
+  },
+  "translation": {
+   "en": "Along the coast there are small sandy beaches. Behind them, the hill has thick vegetation: pines, olive trees and bushes. The climate is temperate, without much cold in winter. Offshore, a reef with corals is home to many fish. The loggerhead is an endangered species, so do not throw rubbish into the sea.",
+   "tr": "Kıyı boyunca küçük kumsallar var. Arkalarındaki tepenin bitki örtüsü sık: çamlar, zeytinler ve çalılar. İklim ılıman, kışın pek soğuk olmuyor. Açıkta mercanlı bir resif birçok balığın yuvası. Caretta caretta nesli tükenmekte olan bir tür, bu yüzden denize çöp atmayın."
+  },
+  "explain": {
+   "en": "κατά μήκος της ακτής; πυκνή βλάστηση; κλίμα εύκρατο; ένας ύφαλος (masculine); είδος προς εξαφάνιση; ρίχνω απορρίμματα.",
+   "tr": "κατά μήκος της ακτής; πυκνή βλάστηση; κλίμα εύκρατο; ένας ύφαλος (eril); είδος προς εξαφάνιση; ρίχνω απορρίμματα."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-exam-extra-notice",
+  "type": "odd_word",
+  "skill": "grammar",
+  "exam_task": "b2keg.use.extra_word",
+  "level": "B2",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "rubric": {
+   "el": "Σε κάθε γραμμή υπάρχει μία λέξη που περισσεύει. Τη βρίσκω.",
+   "en": "Each line has one extra word. Find it.",
+   "tr": "Her satırda fazladan bir sözcük var. Onu bul."
+  },
+  "lines": [
+   {
+    "el": "Η ομάδα μας ενημερώνει ότι η παραλία αποτελεί της προστατευόμενη περιοχή.",
+    "answer": "της"
+   },
+   {
+    "el": "Παρόλο που το καλοκαίρι έρχονται πολλοί τουρίστες, αλλά οι κανόνες ισχύουν για όλους.",
+    "answer": "αλλά"
+   },
+   {
+    "el": "Μετά τη δύση του ήλιου απαγορεύεται να η είσοδος στην παραλία.",
+    "answer": "να"
+   },
+   {
+    "el": "Κάθε φωλιά έχει κατά μέσο τον όρο εκατό αυγά.",
+    "answer": "τον"
+   },
+   {
+    "el": "Γι' αυτό σας παρακαλούμε να μην δεν ανάβετε φακούς.",
+    "answer": "δεν"
+   },
+   {
+    "el": "Αν βρείτε ένα χελωνάκι, καλό είναι να μην το πάρετε στα με χέρια σας.",
+    "answer": "με"
+   },
+   {
+    "el": "Η διατήρηση του είδους είναι ευθύνη όλων των μας.",
+    "answer": "των"
+   }
+  ],
+  "translation": {
+   "en": "Our group informs you that the beach is a protected area. Even though many tourists come in summer, the rules apply to everyone. After sunset, entry to the beach is forbidden. Each nest has on average a hundred eggs. So please do not switch on torches. If you find a baby turtle, you had better not pick it up. Conserving the species is the responsibility of us all.",
+   "tr": "Grubumuz kumsalın koruma altında bir bölge olduğunu bildirir. Yazın çok turist gelse de kurallar herkes için geçerlidir. Gün batımından sonra kumsala giriş yasaktır. Her yuvada ortalama yüz yumurta vardır. Bu yüzden lütfen fener yakmayın. Yavru bir kaplumbağa bulursanız onu elinize almasanız iyi olur. Türün korunması hepimizin sorumluluğudur."
+  },
+  "explain": {
+   "en": "1: αποτελώ takes its noun directly. 2: παρόλο που already gives the contrast. 3: no να before a noun. 4: the fixed phrase is κατά μέσο όρο. 5: after να only μην negates. 6: στα χέρια σας. 7: όλων μας.",
+   "tr": "1: αποτελώ adını doğrudan alır. 2: karşıtlığı zaten παρόλο που kuruyor. 3: addan önce να gelmez. 4: kalıp κατά μέσο όρο. 5: να ile olumsuzluk yalnızca μην ile olur. 6: στα χέρια σας. 7: όλων μας."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-exam-extra-coast",
+  "type": "odd_word",
+  "skill": "grammar",
+  "exam_task": "b2keg.use.extra_word",
+  "level": "B2",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "rubric": {
+   "el": "Σε κάθε γραμμή υπάρχει μία λέξη που περισσεύει. Τη βρίσκω.",
+   "en": "Each line has one extra word. Find it.",
+   "tr": "Her satırda fazladan bir sözcük var. Onu bul."
+  },
+  "lines": [
+   {
+    "el": "Κατά μήκος της ακτής απλώνονται από μικρές αμμουδιές και απότομοι βράχοι.",
+    "answer": "από"
+   },
+   {
+    "el": "Το κλίμα της περιοχής που είναι εύκρατο, με ήπιους χειμώνες.",
+    "answer": "που"
+   },
+   {
+    "el": "Στον ύφαλο, στα ανοιχτά, ζουν σε δεκάδες είδη ψαριών.",
+    "answer": "σε"
+   },
+   {
+    "el": "Αν και η θάλασσα φαίνεται καθαρή, οι ρύποι απειλούν τους τα κοράλλια.",
+    "answer": "τους"
+   },
+   {
+    "el": "Πολλοί ψαράδες είναι υπέρ για της προστασίας του υφάλου.",
+    "answer": "για"
+   },
+   {
+    "el": "Εν τω μεταξύ, ένα νέο κέντρο ενημέρωσης βρίσκεται υπό την κατασκευή.",
+    "answer": "την"
+   },
+   {
+    "el": "Παρακαλούμε να μην αφήνετε απορρίμματα ούτε στην άμμο ούτε όχι στη θάλασσα.",
+    "answer": "όχι"
+   }
+  ],
+  "translation": {
+   "en": "Along the coast stretch small sandy beaches and steep rocks. The climate of the area is temperate, with mild winters. On the reef, offshore, dozens of kinds of fish live. Although the sea looks clean, pollutants threaten the corals. Many fishermen are in favour of protecting the reef. Meanwhile, a new information centre is under construction. Please leave no rubbish either on the sand or in the sea.",
+   "tr": "Kıyı boyunca küçük kumsallar ve dik kayalıklar uzanır. Bölgenin iklimi ılımandır, kışlar yumuşaktır. Açıktaki resifte onlarca balık türü yaşar. Deniz temiz görünse de kirletici maddeler mercanları tehdit ediyor. Birçok balıkçı resifin korunmasından yana. Bu arada yeni bir bilgilendirme merkezi yapım aşamasında. Lütfen ne kuma ne denize çöp bırakın."
+  },
+  "explain": {
+   "en": "1: the beaches and rocks are the subject, so no από. 2: που leaves the sentence without a main verb. 3: δεκάδες είδη is the subject of ζουν, so no σε. 4: τα κοράλλια is the object; no second article. 5: υπέρ takes the genitive directly. 6: the fixed phrase υπό κατασκευή has no article. 7: ούτε already negates; όχι is extra.",
+   "tr": "1: kumsallar ve kayalar özne, από gerekmez. 2: που cümleyi ana fiilsiz bırakıyor. 3: δεκάδες είδη, ζουν fiilinin öznesi; σε gerekmez. 4: nesne τα κοράλλια; ikinci artikel olmaz. 5: υπέρ doğrudan tamlayan hâli alır. 6: υπό κατασκευή kalıbında artikel yok. 7: olumsuzluğu ούτε zaten veriyor; όχι fazla."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch06-write-page",
+  "type": "write",
+  "skill": "writing",
+  "level": "B2",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "rubric": {
+   "el": "Γράφω ένα κείμενο (100–130 λέξεις).",
+   "en": "Write a text (100–130 words).",
+   "tr": "Bir metin yaz (100–130 sözcük)."
+  },
+  "prompt": {
+   "el": "Γράφετε μια σύντομη σελίδα στο διαδίκτυο για ένα νησί ή μια ακτή που ξέρετε. Περιγράψτε το τοπίο και το κλίμα, δώστε έναν αριθμό ή μια αναλογία, πείτε τη γνώμη σας για τον τουρισμό και καλέστε τους επισκέπτες να προστατέψουν τη φύση. Βάλτε και τίτλο.",
+   "en": "You are writing a short web page about an island or a coast you know. Describe the landscape and climate, give a number or a proportion, say what you think about tourism and urge visitors to protect nature. Add a title.",
+   "tr": "Bildiğin bir ada ya da kıyı hakkında kısa bir internet sayfası yazıyorsun. Manzarayı ve iklimi betimle, bir sayı ya da oran ver, turizm hakkındaki görüşünü söyle ve ziyaretçileri doğayı korumaya çağır. Bir de başlık koy."
+  },
+  "words": [
+   100,
+   130
+  ],
+  "must_include": [
+   {
+    "en": "the landscape and the climate",
+    "tr": "manzara ve iklim"
+   },
+   {
+    "en": "a number or a proportion",
+    "tr": "bir sayı ya da oran"
+   },
+   {
+    "en": "your view, admitting the other side (αν και, ωστόσο…)",
+    "tr": "karşı görüşü de kabul eden fikrin (αν και, ωστόσο…)"
+   },
+   {
+    "en": "a warning or an appeal to visitors",
+    "tr": "ziyaretçilere bir uyarı ya da çağrı"
+   }
+  ],
+  "explain": {
+   "en": "A good page has a title that covers the whole text, then description, one figure, an opinion with a concession, and a clear appeal.",
+   "tr": "İyi bir sayfada metnin tamamını kapsayan bir başlık, betimleme, bir rakam, karşıtlık içeren bir görüş ve açık bir çağrı olur."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft",
+   "model_answer": "Το νησί μας, ευθύνη όλων μας\n\nΤο νησί μας είναι μικρό, με ήσυχες αμμουδιές, απότομους βράχους και πολλά πεύκα. Το κλίμα είναι εύκρατο: ο χειμώνας είναι ήπιος και το καλοκαίρι ζεστό και ξερό. Τον Αύγουστο ο πληθυσμός γίνεται τριπλάσιος, επειδή έρχονται χιλιάδες τουρίστες. Αν και ο τουρισμός φέρνει δουλειές, κατά τη γνώμη μου χρειάζεται όρια. Στις ακτές μας ζουν απειλούμενα είδη, που δεν αντέχουν ούτε τον θόρυβο ούτε τους ρύπους. Γι' αυτό, αγαπητοί επισκέπτες, μην αφήνετε απορρίμματα στην άμμο και μην ανάβετε φωτιές. Είτε μείνετε μία μέρα είτε έναν μήνα, βοηθήστε μας να κρατήσουμε το νησί καθαρό. Η φύση του είναι ο μεγαλύτερος θησαυρός μας."
+  }
+ },
+ {
+  "id": "ch06-speak-warn",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "topics": [
+   "unit:b2-06",
+   "stage:b2-06"
+  ],
+  "rubric": {
+   "el": "Μιλάω για ένα λεπτό.",
+   "en": "Speak for one minute.",
+   "tr": "Bir dakika konuş."
+  },
+  "prompt": {
+   "el": "Είστε εθελοντής σε μια παραλία με φωλιές. Ένας τουρίστας θέλει να κάνει πάρτι εκεί το βράδυ. Εξηγήστε γιατί δεν γίνεται και προτείνετε κάτι άλλο.",
+   "en": "You are a volunteer on a beach with nests. A tourist wants to have a party there in the evening. Explain why it is not possible and suggest something else.",
+   "tr": "Yuvaların bulunduğu bir kumsalda gönüllüsün. Bir turist akşam orada parti yapmak istiyor. Neden olmayacağını açıkla ve başka bir şey öner."
+  },
+  "seconds": 60,
+  "model": {
+   "el": "Καταλαβαίνω ότι θέλετε να διασκεδάσετε, ωστόσο εδώ δεν γίνεται. Κάτω από την άμμο υπάρχουν φωλιές της καρέτα-καρέτα. Τη νύχτα δεν επιτρέπονται ούτε μουσική ούτε φώτα. Ακόμα κι αν προσέχετε πολύ, μπορεί να τρομάξετε τις χελώνες. Μπορείτε να κάνετε το πάρτι όχι εδώ, αλλά στην πλατεία του χωριού.",
+   "en": "I understand you want to have fun, but it is not possible here. Under the sand there are loggerhead nests. At night neither music nor lights are allowed. Even if you are very careful, you may frighten the turtles. You can have the party not here but in the village square.",
+   "tr": "Eğlenmek istediğinizi anlıyorum ama burada olmaz. Kumun altında caretta caretta yuvaları var. Geceleri ne müziğe ne ışığa izin var. Çok dikkat etseniz bile kaplumbağaları ürkütebilirsiniz. Partiyi burada değil, köy meydanında yapabilirsiniz."
+  },
+  "useful": [
+   "Καταλαβαίνω, ωστόσο…",
+   "Απαγορεύεται…",
+   "Ακόμα κι αν…",
+   "Όχι εδώ, αλλά…",
+   "Σας παρακαλώ να μην…"
+  ],
+  "explain": {
+   "en": "Grant the tourist's wish first, give the reason, then offer an alternative.",
+   "tr": "Önce turistin isteğini anladığını söyle, gerekçeyi ver, sonra bir seçenek sun."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-06",
+   "by": "opus-draft"
+  }
+ }
+]

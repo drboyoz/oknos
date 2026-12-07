@@ -1,0 +1,895 @@
+{
+  "id": "oknos-b1.b1-09",
+  "curriculum": "oknos-b1",
+  "stage": "b1-09",
+  "level": "B1",
+  "title": {
+    "tr": "Daha yeşil yaşamak: Rodos radyosunda yangından sonra",
+    "en": "Living greener: on Rhodes radio after the fire"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde bundan sonra sürdüreceğin alışkanlıkları anlatmayı, birinin sorduğu soruyu aktarmayı, «olsaydı» diye hayal kurmayı, dilek ve korku bildirmeyi öğreneceksin. Konumuz çevre, geri dönüşüm ve iklim.\n\nAnahtar nokta: Yunancada **fiilin biçimi** işin bir kez mi yoksa hep mi yapılacağını, durumun gerçek mi hayal mi olduğunu gösterir: *θα ανακυκλώσω* ile *θα ανακυκλώνω* aynı şey değildir.",
+          "en": "In this chapter you learn to talk about habits you will keep up, to report a question someone asked, to imagine «what if», and to express wishes and fears. The topic is the environment, recycling and the climate.\n\nThe key point: in Greek the **form of the verb** shows whether something will happen once or again and again, and whether a situation is real or imagined: *θα ανακυκλώσω* and *θα ανακυκλώνω* are not the same."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Sen çevre için ne yapıyorsun? Bundan sonra her gün yapmak istediğin bir şey var mı? En çok hangisi seni endişelendiriyor: yangınlar mı, çöpler mi, susuzluk mu?",
+          "en": "What do you do for the environment? Is there something you want to do every day from now on? What worries you most: fires, rubbish or running out of water?"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Radyoda: yangından bir hafta sonra",
+        "en": "On the radio: a week after the fire"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Rodos'ta bir kasabanın yakınında büyük bir orman yangını çıktı. Yerel radyo üç konuk çağırıyor, dinleyiciler de telefonla soru soruyor. Yeni sözler: [[συνταξιούχος]] «emekli», [[στη γραμμή]] «hatta», [[φωτιά]] «ateş, yangın», [[κάηκε]] «yandı», [[καεί]] «yanar», [[φυσάει]] «rüzgâr esiyor», [[ξερά χόρτα]] «kuru otlar», [[από εδώ και πέρα]] «bundan sonra», [[αξίζει]] «değer», [[ρίχνω]] «atmak», [[χαρτί]] «kâğıt», [[γυαλί]] «cam», [[μέταλλο]] «metal», [[εξηγώ]] «açıklamak», [[πετσέτα]] «havlu», [[ποτίζω]] «sulamak», [[είσοδος]] «giriş», [[αύριο κιόλας]] «hemen yarın». İki cümleyi kalıp olarak öğren: [[θα πρέπει να προσέχουμε]] «dikkat etmemiz gerekecek» (11. aşama) ve [[Ας κάνει ο καθένας κάτι]] «herkes bir şey yapsın» (10. aşama).",
+          "en": "A large forest fire broke out near a town on Rhodes. The local radio station invites three guests, and listeners phone in with questions. New words: [[συνταξιούχος]] «retired», [[στη γραμμή]] «on the line», [[φωτιά]] «fire», [[κάηκε]] «burned», [[καεί]] «(might) burn», [[φυσάει]] «it is windy», [[ξερά χόρτα]] «dry grass», [[από εδώ και πέρα]] «from now on», [[αξίζει]] «it is worth it», [[ρίχνω]] «to drop, throw in», [[χαρτί]] «paper», [[γυαλί]] «glass», [[μέταλλο]] «metal», [[εξηγώ]] «to explain», [[πετσέτα]] «towel», [[ποτίζω]] «to water», [[είσοδος]] «entrance», [[αύριο κιόλας]] «as early as tomorrow». Learn two sentences as set phrases: [[θα πρέπει να προσέχουμε]] «we will have to be careful» (stage 11) and [[Ας κάνει ο καθένας κάτι]] «let everyone do something» (stage 10)."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Rodos'ta bir radyo stüdyosu. Sunucu Despina, konuklar Elpida, Stelios ve Manolis.",
+            "en": "A radio studio on Rhodes. Despina is the host; the guests are Elpida, Stelios and Manolis."
+          },
+          "lines": [
+            {
+              "who": "Δέσποινα",
+              "el": "Καλημέρα σε όλους! Την περασμένη εβδομάδα η πυρκαγιά έφτασε πολύ κοντά στην πόλη μας. Σήμερα έχουμε μαζί μας την Ελπίδα, εθελόντρια στην ανακύκλωση, τον κύριο Στέλιο, ιδιοκτήτη ξενοδοχείου, και τον κύριο Μανόλη, συνταξιούχο πυροσβέστη.",
+              "tr": "Herkese günaydın! Geçen hafta yangın şehrimizin çok yakınına geldi. Bugün yanımızda geri dönüşüm gönüllüsü Elpida, otel sahibi Stelios Bey ve emekli itfaiyeci Manolis Bey var.",
+              "en": "Good morning, everyone! Last week the fire came very close to our town. With us today are Elpida, a recycling volunteer, Mr Stelios, a hotel owner, and Mr Manolis, a retired firefighter."
+            },
+            {
+              "who": "Δέσποινα",
+              "el": "Πρώτη στη γραμμή, η Φωτεινή.",
+              "tr": "Hattaki ilk dinleyicimiz Fotini.",
+              "en": "First on the line is Fotini."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Καλημέρα σας. Η μικρή μου κόρη με ρώτησε γιατί κάηκε το δάσος και δεν ήξερα τι να της πω.",
+              "tr": "Günaydın. Küçük kızım bana ormanın neden yandığını sordu, ona ne diyeceğimi bilemedim.",
+              "en": "Good morning. My little daughter asked me why the forest burned, and I didn't know what to tell her."
+            },
+            {
+              "who": "Μανόλης",
+              "el": "Δεν ξέρουμε ακόμα πώς άρχισε η φωτιά. Ξέρουμε όμως ότι είχε καύσωνα και δυνατό άνεμο. Το κλίμα αλλάζει και φοβάμαι ότι θα δούμε κι άλλες πυρκαγιές.",
+              "tr": "Yangının nasıl başladığını henüz bilmiyoruz. Ama sıcak hava dalgası ve kuvvetli rüzgâr olduğunu biliyoruz. İklim değişiyor ve korkarım başka yangınlar da göreceğiz.",
+              "en": "We don't know yet how the fire started. But we know there was a heatwave and a strong wind. The climate is changing, and I'm afraid we will see more fires."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Εγώ φοβάμαι μήπως καεί και το χωριό μας. Όταν φυσάει, φοβάμαι να κοιμηθώ.",
+              "tr": "Ben köyümüz de yanar diye korkuyorum. Rüzgâr esince uyumaya korkuyorum.",
+              "en": "I'm afraid our village might burn too. When it's windy, I'm afraid to go to sleep."
+            },
+            {
+              "who": "Μανόλης",
+              "el": "Σας καταλαβαίνω. Από εδώ και πέρα θα καθαρίζω κάθε άνοιξη τα ξερά χόρτα γύρω από το σπίτι μου και θα βοηθάω και τους γείτονες. Όλοι θα πρέπει να προσέχουμε.",
+              "tr": "Sizi anlıyorum. Bundan sonra her ilkbahar evimin etrafındaki kuru otları temizleyeceğim, komşulara da yardım edeceğim. Hepimizin dikkat etmesi gerekecek.",
+              "en": "I understand you. From now on I will clear the dry grass around my house every spring, and I will help the neighbours too. We will all have to be careful."
+            },
+            {
+              "who": "Δέσποινα",
+              "el": "Δεύτερο τηλεφώνημα: ο Ερκάν.",
+              "tr": "İkinci telefon: Erkan.",
+              "en": "Second call: Erkan."
+            },
+            {
+              "who": "Ερκάν",
+              "el": "Γεια σας. Είμαι από τη Μαρμαρίδα και μένω στη Ρόδο εδώ και δύο χρόνια. Θα ήθελα να ρωτήσω την Ελπίδα αν αξίζει η ανακύκλωση. Βλέπω συχνά σκουπίδια μέσα στους μπλε κάδους.",
+              "tr": "Merhaba. Marmarisliyim, iki yıldır Rodos'ta yaşıyorum. Elpida'ya geri dönüşümün değip değmediğini sormak istiyorum. Mavi konteynerlerin içinde sık sık çöp görüyorum.",
+              "en": "Hello. I'm from Marmaris and I've been living on Rhodes for two years. I'd like to ask Elpida whether recycling is worth it. I often see rubbish inside the blue bins."
+            },
+            {
+              "who": "Ελπίδα",
+              "el": "Αξίζει, αν την κάνουμε σωστά. Στον μπλε κάδο ρίχνουμε χαρτί, γυαλί, πλαστικό και μέταλλο, όχι φαγητό. Από τον άλλο μήνα θα είμαι κάθε Σάββατο στην πλατεία και θα εξηγώ στον κόσμο πού πάει το κάθε πράγμα.",
+              "tr": "Doğru yaparsak değer. Mavi konteynere kâğıt, cam, plastik ve metal atılır, yemek değil. Gelecek aydan itibaren her cumartesi meydanda olacağım ve insanlara neyin nereye gittiğini anlatacağım.",
+              "en": "It is, if we do it properly. The blue bin takes paper, glass, plastic and metal, not food. From next month I'll be in the square every Saturday, explaining to people where each thing goes."
+            },
+            {
+              "who": "Δέσποινα",
+              "el": "Κύριε Στέλιο, μια ακροάτρια ρωτάει με μήνυμα πόσο νερό καταναλώνει το ξενοδοχείο σας.",
+              "tr": "Stelios Bey, bir dinleyicimiz mesajla otelinizin ne kadar su tükettiğini soruyor.",
+              "en": "Mr Stelios, a listener has sent a message asking how much water your hotel uses."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Πολύ, δυστυχώς. Από του χρόνου όμως δεν θα αλλάζουμε τις πετσέτες κάθε μέρα και θα ποτίζουμε τον κήπο μόνο το βράδυ. Και αύριο κιόλας θα βάλω κάδους ανακύκλωσης στην είσοδο.",
+              "tr": "Maalesef çok. Ama seneye havluları her gün değiştirmeyeceğiz ve bahçeyi yalnızca akşamları sulayacağız. Hemen yarın da girişe geri dönüşüm kutuları koyacağım.",
+              "en": "A lot, unfortunately. But from next year we won't be changing the towels every day, and we'll water the garden only in the evening. And tomorrow I'll put recycling bins at the entrance."
+            },
+            {
+              "who": "Δέσποινα",
+              "el": "Ωραία. Ας κάνει ο καθένας κάτι!",
+              "tr": "Güzel. Herkes bir şey yapsın!",
+              "en": "Good. Let everyone do something!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Programın sonunda Despina «Adayı siz yönetseydiniz?» diye soruyor. Yeni sözler: [[κυβερνάω]] «yönetmek», [[δήμαρχος]] «belediye başkanı», [[συμφωνώ]] «katılmak, aynı fikirde olmak», [[ηλιακή ενέργεια]] «güneş enerjisi», [[φωτοβολταϊκά]] «güneş panelleri», [[ρεύμα]] «elektrik», [[προχωράω]] «ilerlemek, yayılmak», [[ευχή]] «dilek».",
+          "en": "At the end of the show Despina asks, «What if you ran the island?» New words: [[κυβερνάω]] «to govern», [[δήμαρχος]] «mayor», [[συμφωνώ]] «to agree», [[ηλιακή ενέργεια]] «solar energy», [[φωτοβολταϊκά]] «solar panels», [[ρεύμα]] «electricity», [[προχωράω]] «to move on, spread», [[ευχή]] «wish»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Son soru: «Adayı siz yönetseydiniz?»",
+            "en": "The last question: «What if you ran the island?»"
+          },
+          "lines": [
+            {
+              "who": "Δέσποινα",
+              "el": "Τελευταία ερώτηση και για τους τρεις: αν κυβερνούσατε εσείς το νησί, τι θα αλλάζατε;",
+              "tr": "Üçünüze de son soru: Adayı siz yönetseydiniz neyi değiştirirdiniz?",
+              "en": "A last question for all three of you: if you ran the island, what would you change?"
+            },
+            {
+              "who": "Ελπίδα",
+              "el": "Αν ήμουν δήμαρχος, θα έβαζα κάδους ανακύκλωσης σε κάθε γειτονιά και θα έκλεινα το κέντρο στα αυτοκίνητα. Έτσι θα είχαμε λιγότερη ρύπανση.",
+              "tr": "Belediye başkanı olsaydım her mahalleye geri dönüşüm konteyneri koyar, merkezi arabalara kapatırdım. Böylece daha az kirlilik olurdu.",
+              "en": "If I were mayor, I would put recycling bins in every neighbourhood and close the centre to cars. That way we would have less pollution."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Για το κέντρο δεν συμφωνώ. Αν δεν περνούσαν αυτοκίνητα, τα μαγαζιά θα είχαν πρόβλημα. Θα έδινα όμως χρήματα για την ηλιακή ενέργεια. Αν το ξενοδοχείο μου είχε φωτοβολταϊκά, θα πλήρωνα λιγότερο ρεύμα.",
+              "tr": "Merkez konusunda katılmıyorum. Arabalar geçmeseydi dükkânlar zorlanırdı. Ama güneş enerjisine para ayırırdım. Otelimde güneş paneli olsaydı daha az elektrik parası öderdim.",
+              "en": "I don't agree about the centre. If cars didn't pass through, the shops would have a problem. But I would give money for solar energy. If my hotel had solar panels, I would pay less for electricity."
+            },
+            {
+              "who": "Μανόλης",
+              "el": "Εγώ θα ήθελα πυροσβέστες όλο τον χρόνο, όχι μόνο το καλοκαίρι. Αν καθαρίζαμε το δάσος τον χειμώνα, η φωτιά δεν θα προχωρούσε τόσο γρήγορα.",
+              "tr": "Ben yalnızca yazın değil, bütün yıl itfaiyeci olmasını isterdim. Ormanı kışın temizleseydik yangın bu kadar hızlı ilerlemezdi.",
+              "en": "I would like to have firefighters all year, not just in summer. If we cleared the forest in winter, the fire wouldn't spread so fast."
+            },
+            {
+              "who": "Δέσποινα",
+              "el": "Και μια ευχή για το τέλος;",
+              "tr": "Kapanış için bir de dilek?",
+              "en": "And one wish to finish?"
+            },
+            {
+              "who": "Ελπίδα",
+              "el": "Μακάρι να μην πετούσε κανείς σκουπίδια στις παραλίες!",
+              "tr": "Keşke kimse sahillere çöp atmasa!",
+              "en": "If only nobody threw rubbish on the beaches!"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Μακάρι να βρέξει πολύ αυτόν τον χειμώνα. Το νησί χρειάζεται νερό.",
+              "tr": "Umarım bu kış bol yağmur yağar. Adanın suya ihtiyacı var.",
+              "en": "I hope it rains a lot this winter. The island needs water."
+            },
+            {
+              "who": "Μανόλης",
+              "el": "Εγώ ανησυχώ μήπως ξεχάσουμε γρήγορα τι έγινε. Μακάρι να μην το ξεχάσουμε!",
+              "tr": "Ben olanları çabuk unuturuz diye endişeleniyorum. İnşallah unutmayız!",
+              "en": "I'm worried we might quickly forget what happened. I hope we don't!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Diyaloglara göre:",
+          "en": "According to the dialogues:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch09-q-stelios-tomorrow",
+            "oknos-b1/ch09-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Sürekli gelecek: θα ανακυκλώνω mı, θα ανακυκλώσω mu?",
+        "en": "The continuous future: θα ανακυκλώνω or θα ανακυκλώσω?"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Manolis *θα καθαρίζω κάθε άνοιξη* diyor, Stelios ise *αύριο θα βάλω κάδους*. İkisi de gelecek zaman, ama anlatılan şey farklı.\n**θα + şimdiki zaman** (*θα καθαρίζω*): iş tekrar tekrar yapılacak, alışkanlık olacak ya da uzun sürecek. **θα + basit biçim** (*θα καθαρίσω*): iş bir kez yapılıp bitecek (8. aşama).\nTürkçedeki «temizleyeceğim» ikisini de karşılar. Bu yüzden kendine sor: **bir kez mi, hep mi?** *Κάθε μέρα, από εδώ και πέρα, από του χρόνου* (seneye, gelecek yıldan itibaren), *όλο το πρωί* gibi sözler çoğu zaman sürekli biçimi ister.\n*Δεν* her zaman *θα* kelimesinden önce gelir, kısa zamir ise *θα* ile fiilin arasına girer: *δεν θα το πετάω*.",
+          "en": "Manolis says *θα καθαρίζω κάθε άνοιξη*, while Stelios says *αύριο θα βάλω κάδους*. Both are future, but they describe different things.\n**θα + present** (*θα καθαρίζω*): the action will be repeated, will become a habit or will go on for a while. **θα + simple form** (*θα καθαρίσω*): the action happens once and is finished (stage 8).\nPlain English «will» covers both, so ask yourself: **once, or again and again?** Phrases such as *κάθε μέρα, από εδώ και πέρα, από του χρόνου* (from next year) and *όλο το πρωί* usually call for the continuous form. Greek needs it even where English would not say «will be doing».\n*Δεν* always comes before *θα*, and a weak pronoun goes between *θα* and the verb: *δεν θα το πετάω*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "fiil",
+              "en": "verb"
+            },
+            {
+              "tr": "tekrar / süreç",
+              "en": "repeated / ongoing"
+            },
+            {
+              "tr": "bir kez",
+              "en": "once"
+            }
+          ],
+          "rows": [
+            [
+              "ανακυκλώνω",
+              "θα ανακυκλώνω",
+              "θα ανακυκλώσω"
+            ],
+            [
+              "καθαρίζω",
+              "θα καθαρίζω",
+              "θα καθαρίσω"
+            ],
+            [
+              "πετάω",
+              "θα πετάω",
+              "θα πετάξω"
+            ],
+            [
+              "παίρνω",
+              "θα παίρνω",
+              "θα πάρω"
+            ],
+            [
+              "βάζω",
+              "θα βάζω",
+              "θα βάλω"
+            ],
+            [
+              "πηγαίνω",
+              "θα πηγαίνω",
+              "θα πάω"
+            ],
+            [
+              "είμαι",
+              "θα είμαι",
+              "θα είμαι"
+            ],
+            [
+              "έχω",
+              "θα έχω",
+              "θα έχω"
+            ]
+          ],
+          "note": {
+            "tr": "Sürekli gelecekte ekler şimdiki zamanın ekleridir: *θα καθαρίζω, θα καθαρίζεις, θα καθαρίζει…* *Είμαι* ve *έχω* fiillerinin tek bir gelecek biçimi var.",
+            "en": "The continuous future takes the ordinary present endings: *θα καθαρίζω, θα καθαρίζεις, θα καθαρίζει…* *Είμαι* and *έχω* have only one future form."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Αύριο θα καθαρίσω την αυλή. Από τον άλλο μήνα θα την καθαρίζω κάθε Κυριακή.",
+              "tr": "Yarın avluyu temizleyeceğim. Gelecek aydan itibaren onu her pazar temizleyeceğim.",
+              "en": "Tomorrow I'll clean the yard. From next month I'll clean it every Sunday."
+            },
+            {
+              "el": "Δεν θα παίρνω πια πλαστικές σακούλες.",
+              "tr": "Artık plastik poşet almayacağım.",
+              "en": "I won't take plastic bags any more.",
+              "note": {
+                "tr": "Yeni bir alışkanlık: *θα παίρνω*.",
+                "en": "A new habit: *θα παίρνω*."
+              }
+            },
+            {
+              "el": "Αύριο όλο το πρωί θα καθαρίζουμε την παραλία.",
+              "tr": "Yarın bütün sabah sahili temizliyor olacağız.",
+              "en": "Tomorrow we'll be cleaning the beach all morning.",
+              "note": {
+                "tr": "Uzun süren iş.",
+                "en": "An action that goes on for a while."
+              }
+            },
+            {
+              "el": "Αυτό το κουτί θα το ανακυκλώσω.",
+              "tr": "Bu kutuyu geri dönüşüme vereceğim.",
+              "en": "I'll recycle this box.",
+              "note": {
+                "tr": "Tek kutu, tek sefer.",
+                "en": "One box, one time."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Dolaylı sorular: με ρώτησε αν…, δεν ξέρω πού…",
+        "en": "Indirect questions: με ρώτησε αν…, δεν ξέρω πού…"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Fotini *με ρώτησε γιατί κάηκε το δάσος* diyor, Erkan da *αν αξίζει η ανακύκλωση* diye soruyor. Soru, başka bir cümlenin içine giriyor.\nEvet-hayır sorusu **αν** ile bağlanır. Soru kelimesi olan sorularda aynı kelime kalır: *τι, ποιος, πόσο, πού, πότε, πώς, γιατί*. *Πού* ve *πώς* vurgu işaretini korur.\nKişi, konuşana göre değişir: *«Κάνεις ανακύκλωση;»* → *Με ρώτησε αν κάνω ανακύκλωση.* Zaman ise genellikle sorudaki gibi kalır.\nDolaylı soruda *αν* kelimesinden sonra *θα* gelebilir: *Δεν ξέρω αν θα βρέξει.* Koşul cümlesinde ise gelmez: *αν βρέξει, θα μείνουμε*.",
+          "en": "Fotini says *με ρώτησε γιατί κάηκε το δάσος*, and Erkan asks *αν αξίζει η ανακύκλωση*. The question now sits inside another sentence.\nA yes/no question is joined with **αν** («whether, if»). A question with a question word keeps that word: *τι, ποιος, πόσο, πού, πότε, πώς, γιατί*. *Πού* and *πώς* keep their accent.\nThe person changes to fit the speaker: *«Κάνεις ανακύκλωση;»* → *Με ρώτησε αν κάνω ανακύκλωση.* The tense usually stays as it was in the question; Greek does not push it back as English does.\nIn an indirect question *θα* can follow *αν*: *Δεν ξέρω αν θα βρέξει.* In a condition it cannot: *αν βρέξει, θα μείνουμε*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "doğrudan soru",
+              "en": "direct question"
+            },
+            {
+              "tr": "dolaylı soru",
+              "en": "indirect question"
+            }
+          ],
+          "rows": [
+            [
+              "«Κάνεις ανακύκλωση;»",
+              "Με ρώτησε αν κάνω ανακύκλωση."
+            ],
+            [
+              "«Πού είναι ο κάδος;»",
+              "Με ρώτησε πού είναι ο κάδος."
+            ],
+            [
+              "«Πότε θα φύγετε;»",
+              "Μας ρώτησε πότε θα φύγουμε."
+            ],
+            [
+              "«Τι να κάνω;»",
+              "Δεν ξέρει τι να κάνει."
+            ]
+          ],
+          "note": {
+            "tr": "Kime sorulduğu -i hâlindedir; Türkçedeki gibi «-e sormak» değil: *Ρώτησα την Ελπίδα* (Elpida'ya sordum). Cümle nokta ile biter; asıl cümle soruysa soru işareti (;) konur: *Ξέρετε πού είναι;*",
+            "en": "The person asked is the direct object: *Ρώτησα την Ελπίδα.* The sentence ends with a full stop, unless the main clause is itself a question, which takes the Greek question mark (;): *Ξέρετε πού είναι;*"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ο Ερκάν ρώτησε την Ελπίδα αν αξίζει η ανακύκλωση.",
+              "tr": "Erkan, Elpida'ya geri dönüşümün değip değmediğini sordu.",
+              "en": "Erkan asked Elpida whether recycling is worth it."
+            },
+            {
+              "el": "Δεν ξέρω αν θα βρέξει αύριο.",
+              "tr": "Yarın yağmur yağıp yağmayacağını bilmiyorum.",
+              "en": "I don't know whether it will rain tomorrow."
+            },
+            {
+              "el": "Ξέρετε πού είναι ο κάδος για το γυαλί;",
+              "tr": "Cam kumbarasının nerede olduğunu biliyor musunuz?",
+              "en": "Do you know where the glass bin is?"
+            },
+            {
+              "el": "Δεν ξέρω τι να κάνω με τις παλιές μπαταρίες.",
+              "tr": "Eski pilleri ne yapacağımı bilmiyorum.",
+              "en": "I don't know what to do with the old batteries.",
+              "note": {
+                "tr": "Soru kelimesi + *να*: ne yapacağını bilememek.",
+                "en": "Question word + *να*: «what to do»."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Hayal: αν είχα…, θα…",
+        "en": "Imagining: αν είχα…, θα…"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Elpida belediye başkanı değil, ama hayal ediyor: *Αν ήμουν δήμαρχος, θα έβαζα κάδους.* Kural: **αν + süren geçmiş zaman** (7. aşama), sonra **θα + yine süren geçmiş**. Türkçedeki «olsaydım … koyardım» kalıbını düşün. Geçmiş biçim burada geçmişi değil, durumun **gerçek olmadığını** gösterir. *Αν* bölümüne asla *θα* koyma.\nAynı *θα* biçimi isteği kibarlaştırır: *θα ήθελα* (isterdim), *θα μπορούσατε να…;* (… -abilir misiniz?).",
+          "en": "Elpida is not the mayor, but she imagines it: *Αν ήμουν δήμαρχος, θα έβαζα κάδους.* The pattern is **αν + imperfect** (stage 7), then **θα + imperfect**. The past form does not mean past time here: it shows that the situation is **not real**. Never put *θα* in the *αν* part.\nThe same *θα* form makes a request polite: *θα ήθελα* (I would like), *θα μπορούσατε να…;* (could you…?)."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Hayal cümlelerinde kullanılan biçimler",
+            "en": "The forms used for imagined situations"
+          },
+          "head": [
+            "",
+            "είμαι",
+            "έχω",
+            "βάζω",
+            "μπορώ"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "ήμουν",
+              "είχα",
+              "έβαζα",
+              "μπορούσα"
+            ],
+            [
+              "εσύ",
+              "ήσουν",
+              "είχες",
+              "έβαζες",
+              "μπορούσες"
+            ],
+            [
+              "αυτός, αυτή",
+              "ήταν",
+              "είχε",
+              "έβαζε",
+              "μπορούσε"
+            ],
+            [
+              "εμείς",
+              "ήμασταν",
+              "είχαμε",
+              "βάζαμε",
+              "μπορούσαμε"
+            ],
+            [
+              "εσείς",
+              "ήσασταν",
+              "είχατε",
+              "βάζατε",
+              "μπορούσατε"
+            ],
+            [
+              "αυτοί, αυτές",
+              "ήταν",
+              "είχαν",
+              "έβαζαν",
+              "μπορούσαν"
+            ]
+          ],
+          "note": {
+            "tr": "*Αν βρέξει, θα μείνουμε* gerçek bir olasılıktır (8. aşama). *Αν έβρεχε, θα μέναμε* ise hayaldir: şu an yağmıyor. Geçmişe ait pişmanlıklar 12. aşamada.",
+            "en": "*Αν βρέξει, θα μείνουμε* is a real possibility (stage 8). *Αν έβρεχε, θα μέναμε* is imagined: it is not raining. Regrets about the past come in stage 12."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Αν είχα ποδήλατο, θα πήγαινα στη δουλειά με το ποδήλατο.",
+              "tr": "Bisikletim olsaydı işe bisikletle giderdim.",
+              "en": "If I had a bike, I would cycle to work."
+            },
+            {
+              "el": "Αν δεν είχε καύσωνα, δεν θα ανάβαμε το κλιματιστικό.",
+              "tr": "Sıcak hava dalgası olmasaydı klimayı açmazdık.",
+              "en": "If there weren't a heatwave, we wouldn't turn on the air conditioning."
+            },
+            {
+              "el": "Αν ήμουν στη θέση σου, θα έπαιρνα το λεωφορείο.",
+              "tr": "Senin yerinde olsam otobüse binerdim.",
+              "en": "If I were you, I would take the bus."
+            },
+            {
+              "el": "Θα μπορούσατε να κλείσετε τη βρύση, παρακαλώ;",
+              "tr": "Musluğu kapatabilir misiniz, lütfen?",
+              "en": "Could you turn off the tap, please?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Dilekler: μακάρι να…",
+        "en": "Wishes: μακάρι να…"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Programın sonunda konuklar birer dilek söyledi. **Μακάρι να** hem «inşallah, umarım» hem «keşke» demektir; hangisi olduğunu fiil gösterir.\nGerçekleşebilecek bir dilekte *να* ardından 5. aşamadaki basit biçim gelir: *Μακάρι να βρέξει* (umarım yağar). Şu an gerçek olmayan bir dilekte, *αν* cümlelerindeki gibi süren geçmiş gelir: *Μακάρι να μην πετούσε κανείς σκουπίδια* (keşke kimse çöp atmasa).\nOlumsuzu her zaman *να μην* ile kurulur; *μακάρι* ardından *θα* gelmez.",
+          "en": "At the end of the show the guests each made a wish. **Μακάρι να** means both «I hope» and «if only»; the verb shows which.\nFor a wish that can still come true, *να* takes the simple form of stage 5: *Μακάρι να βρέξει* (I hope it rains). For a wish against the facts now, it takes the imperfect, as in the *αν* sentences: *Μακάρι να μην πετούσε κανείς σκουπίδια* (if only nobody threw rubbish).\nThe negative is always *να μην*, and *θα* never follows *μακάρι*."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Μακάρι ile dilekler",
+            "en": "Wishes with μακάρι"
+          },
+          "head": [
+            {
+              "tr": "dilek",
+              "en": "wish"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "olabilir, bir kez",
+                "en": "possible, one event"
+              },
+              "Μακάρι να βρέξει!"
+            ],
+            [
+              {
+                "tr": "olabilir, bir durum",
+                "en": "possible, a state"
+              },
+              "Μακάρι να είναι καλά!"
+            ],
+            [
+              {
+                "tr": "şimdi gerçek değil",
+                "en": "not true now"
+              },
+              "Μακάρι να είχαμε περισσότερο νερό!"
+            ],
+            [
+              {
+                "tr": "olumsuz",
+                "en": "negative"
+              },
+              "Μακάρι να μην αργήσει!"
+            ]
+          ],
+          "note": {
+            "tr": "Tek başına *Μακάρι!* «İnşallah!» ya da «Keşke!» demektir.",
+            "en": "On its own, *Μακάρι!* means «I hope so!» or «If only!»."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Μακάρι να φτάσουν γρήγορα οι πυροσβέστες!",
+              "tr": "İnşallah itfaiyeciler çabuk yetişir!",
+              "en": "I hope the firefighters get here quickly!",
+              "note": {
+                "tr": "Olabilecek tek bir olay: *να φτάσουν*.",
+                "en": "One event that can still happen: *να φτάσουν*."
+              }
+            },
+            {
+              "el": "Μακάρι να ήταν πιο καθαρή η θάλασσα!",
+              "tr": "Keşke deniz daha temiz olsa!",
+              "en": "If only the sea were cleaner!",
+              "note": {
+                "tr": "Şu an gerçek değil: *να ήταν*.",
+                "en": "Not true now: *να ήταν*."
+              }
+            },
+            {
+              "el": "Λένε ότι θα βρέξει την Κυριακή. Μακάρι!",
+              "tr": "Pazar günü yağmur yağacakmış. İnşallah!",
+              "en": "They say it will rain on Sunday. I hope so!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Korku ve kaygı: φοβάμαι μήπως, ότι, να",
+        "en": "Fear and worry: φοβάμαι μήπως, ότι, να"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Radyoda *φοβάμαι* üç türlü geçti:\n**ότι**: Manolis, *φοβάμαι ότι θα δούμε κι άλλες πυρκαγιές* (neredeyse emin).\n**μήπως**: Fotini, *φοβάμαι μήπως καεί το χωριό* (olabilir, olmasın istiyor).\n**να**: Fotini, *φοβάμαι να κοιμηθώ* (yapmaya korkuyor).\n**Μήπως** ya da **μη(ν)**, «olur diye» korktuğun şeyi anlatır. Olumsuz **değildir**: *φοβάμαι μήπως βρέξει* «yağmur yağacak diye korkuyorum» demektir. Yağmamasından korkuyorsan *δεν* eklersin: *μήπως δεν βρέξει*. *Μήπως* kelimesinden sonra *να* da *θα* da gelmez.\n*Ανησυχώ* (endişeleniyorum) de *μήπως* alır.",
+          "en": "On the radio *φοβάμαι* appeared in three ways:\n**ότι**: Manolis, *φοβάμαι ότι θα δούμε κι άλλες πυρκαγιές* (almost sure).\n**μήπως**: Fotini, *φοβάμαι μήπως καεί το χωριό* (it might, and she doesn't want it to).\n**να**: Fotini, *φοβάμαι να κοιμηθώ* (afraid to do it).\n**Μήπως** or **μη(ν)** introduces something you fear **may happen**. It is **not** a negative: *φοβάμαι μήπως βρέξει* means «I'm afraid it might rain». If you fear it may not rain, add *δεν*: *μήπως δεν βρέξει*. Neither *να* nor *θα* follows *μήπως*.\n*Ανησυχώ* (I worry) also takes *μήπως*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "kalıp",
+              "en": "pattern"
+            },
+            {
+              "tr": "anlam",
+              "en": "meaning"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              "μήπως / μη(ν)",
+              {
+                "tr": "olur diye",
+                "en": "it might"
+              },
+              "Φοβάμαι μήπως βρέξει."
+            ],
+            [
+              "μήπως δεν",
+              {
+                "tr": "olmaz diye",
+                "en": "it might not"
+              },
+              "Φοβάμαι μήπως δεν βρέξει."
+            ],
+            [
+              "ότι / πως",
+              {
+                "tr": "neredeyse emin",
+                "en": "almost sure"
+              },
+              "Φοβάμαι ότι θα βρέξει."
+            ],
+            [
+              "να",
+              {
+                "tr": "yapmaya korkmak",
+                "en": "afraid to do"
+              },
+              "Φοβάμαι να οδηγήσω."
+            ],
+            [
+              {
+                "tr": "+ isim",
+                "en": "+ noun"
+              },
+              {
+                "tr": "bir şeyden korkmak",
+                "en": "afraid of something"
+              },
+              "Φοβάμαι τη φωτιά."
+            ],
+            [
+              "ο φόβος για",
+              {
+                "tr": "… korkusu",
+                "en": "fear of"
+              },
+              "ο φόβος για τη φωτιά"
+            ]
+          ],
+          "note": {
+            "tr": "*Φοβάμαι να οδηγήσω*: bu sefer. *Φοβάμαι να οδηγώ*: genel olarak, her zaman (*να* sonrasındaki fark 10. aşamada). Çekim: *φοβάμαι, φοβάσαι, φοβάται, φοβόμαστε, φοβάστε, φοβούνται*.",
+            "en": "*Φοβάμαι να οδηγήσω*: this time. *Φοβάμαι να οδηγώ*: in general (the difference after *να* comes in stage 10). Forms: *φοβάμαι, φοβάσαι, φοβάται, φοβόμαστε, φοβάστε, φοβούνται*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Φοβάμαι μήπως πιάσει φωτιά το δάσος.",
+              "tr": "Orman tutuşacak diye korkuyorum.",
+              "en": "I'm afraid the forest might catch fire."
+            },
+            {
+              "el": "Ανησυχούμε μήπως δεν βρέξει ούτε φέτος.",
+              "tr": "Bu yıl da yağmur yağmayacak diye endişeleniyoruz.",
+              "en": "We're worried it might not rain this year either."
+            },
+            {
+              "el": "Φοβάμαι ότι χάσαμε πολλά δέντρα.",
+              "tr": "Korkarım çok ağaç kaybettik.",
+              "en": "I'm afraid we have lost a lot of trees.",
+              "note": {
+                "tr": "Olmuş bir şey: *ότι* + geçmiş zaman.",
+                "en": "Something that has happened: *ότι* + past."
+              }
+            },
+            {
+              "el": "Η γιαγιά μου φοβάται να οδηγεί τη νύχτα.",
+              "tr": "Ninem gece araba kullanmaya korkar.",
+              "en": "My grandma is afraid of driving at night."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Sözcük aileleri: ανακυκλώνω → ανακύκλωση",
+        "en": "Word families: ανακυκλώνω → ανακύκλωση"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bir kökten birkaç kelime çıkar. Türkçede «tüket-, tüketim, tüketici» gibi: *καταναλώνω, κατανάλωση, καταναλωτής*.\nİş adlarının çoğu **-ση** ile biter ve **dişildir**: *η ανακύκλωση, η κατανάλωση, η εξαφάνιση*. Çoğulu *-σεις* olur.\nBu isimler fiilin basit geçmiş zamanından türer, vurgu da genellikle oradaki gibidir: *ανακύκλωσα → ανακύκλωση, κατανάλωσα → κατανάλωση, εξαφάνισα → εξαφάνιση*. Bu yüzden şimdiki zamana göre vurgu kayar: *ανακυκλώνω → ανακύκλωση*.\nHer fiil aynı eki almaz: *η ανησυχία, η προστασία, η καταστροφή* (yıkım, tahribat), *ο φόβος*. Yeni kelimeyi artikeli ve vurgusuyla öğren.",
+          "en": "One stem gives several words, as in English «consume, consumption, consumer»: *καταναλώνω, κατανάλωση, καταναλωτής*.\nMany action nouns end in **-ση** and are **feminine**: *η ανακύκλωση, η κατανάλωση, η εξαφάνιση*. Their plural ends in *-σεις*.\nThese nouns come from the simple past, and the stress usually stays where it is there: *ανακύκλωσα → ανακύκλωση, κατανάλωσα → κατανάλωση, εξαφάνισα → εξαφάνιση*. So, compared with the present, the stress moves: *ανακυκλώνω → ανακύκλωση*.\nNot every verb takes the same ending: *η ανησυχία, η προστασία, η καταστροφή* (destruction), *ο φόβος*. Learn each new word with its article and stress."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "fiil",
+              "en": "verb"
+            },
+            {
+              "tr": "isim",
+              "en": "noun"
+            },
+            {
+              "tr": "kişi",
+              "en": "person"
+            },
+            {
+              "tr": "sıfat",
+              "en": "adjective"
+            }
+          ],
+          "rows": [
+            [
+              "ανακυκλώνω",
+              "η ανακύκλωση",
+              "—",
+              "ανακυκλώσιμος"
+            ],
+            [
+              "καταναλώνω",
+              "η κατανάλωση",
+              "ο καταναλωτής",
+              "καταναλωτικός"
+            ],
+            [
+              "ρυπαίνω",
+              "η ρύπανση",
+              "—",
+              "—"
+            ],
+            [
+              "προστατεύω",
+              "η προστασία",
+              "ο προστάτης",
+              "προστατευτικός"
+            ],
+            [
+              "εξαφανίζω",
+              "η εξαφάνιση",
+              "—",
+              "—"
+            ],
+            [
+              "ανησυχώ",
+              "η ανησυχία",
+              "—",
+              "ανήσυχος"
+            ]
+          ],
+          "note": {
+            "tr": "*Ανακυκλώσιμος* «geri dönüştürülebilir», *καταναλωτικός* «tüketimle ilgili», *ο προστάτης* «koruyucu, hami», *προστατευτικός* «koruyucu», *ανήσυχος* «endişeli». *Εξαφανίζω* «yok etmek», *εξαφανίζομαι* «yok olmak».",
+            "en": "*Ανακυκλώσιμος* «recyclable», *καταναλωτικός* «consumer (adj.)», *ο προστάτης* «protector», *προστατευτικός* «protective», *ανήσυχος* «worried». *Εξαφανίζω* «to wipe out», *εξαφανίζομαι* «to disappear»."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Καταναλώνουμε πολύ νερό. Η κατανάλωση είναι μεγάλη το καλοκαίρι.",
+              "tr": "Çok su tüketiyoruz. Tüketim yazın yüksek.",
+              "en": "We use a lot of water. Consumption is high in summer."
+            },
+            {
+              "el": "Τα αυτοκίνητα ρυπαίνουν τον αέρα. Η ρύπανση είναι μεγάλο πρόβλημα.",
+              "tr": "Arabalar havayı kirletiyor. Kirlilik büyük bir sorun.",
+              "en": "Cars pollute the air. Pollution is a big problem."
+            },
+            {
+              "el": "Οι καταναλωτές θέλουν λιγότερο πλαστικό.",
+              "tr": "Tüketiciler daha az plastik istiyor.",
+              "en": "Consumers want less plastic."
+            },
+            {
+              "el": "Η προστασία του περιβάλλοντος αρχίζει από το σπίτι.",
+              "tr": "Çevrenin korunması evde başlar.",
+              "en": "Protecting the environment starts at home.",
+              "note": {
+                "tr": "*το περιβάλλον → του περιβάλλοντος*.",
+                "en": "*το περιβάλλον → του περιβάλλοντος*."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b1/ch09-perivallon",
+            "oknos-b1/ch09-klima",
+            "oknos-b1/ch09-dasos",
+            "oknos-b1/ch09-pyrkagia",
+            "oknos-b1/ch09-pyrosvestis",
+            "oknos-b1/ch09-anakyklosi",
+            "oknos-b1/ch09-anakyklono",
+            "oknos-b1/ch09-kados",
+            "oknos-b1/ch09-skoupidi",
+            "oknos-b1/ch09-plastiko",
+            "oknos-b1/ch09-rypansi",
+            "oknos-b1/ch09-rypaino",
+            "oknos-b1/ch09-energeia",
+            "oknos-b1/ch09-katanalosi",
+            "oknos-b1/ch09-katanalono",
+            "oknos-b1/ch09-prostatevo",
+            "oknos-b1/ch09-exafanisi",
+            "oknos-b1/ch09-fovamai",
+            "oknos-b1/ch09-fovos",
+            "oknos-b1/ch09-anisycho",
+            "oknos-b1/ch09-anisychia",
+            "oknos-b1/ch09-makari",
+            "oknos-b1/ch09-ethelontis",
+            "oknos-b1/ch09-akroatis"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**«-ip -mediğini» = αν.** «Gelip gelmeyeceğini bilmiyorum» → *Δεν ξέρω αν θα έρθει.* **«İnşallah» ve «keşke» tek kelime:** ikisi de *μακάρι*; farkı fiil gösterir: *μακάρι να έρθει* (inşallah gelir), *μακάρι να ήταν εδώ* (keşke burada olsa). **«-den korkmak»** için edat yok: *φοβάμαι τα σκυλιά* (köpeklerden korkarım).",
+          "en": "**«Whether» is αν:** *Δεν ξέρω αν θα έρθει.* **«I hope» and «if only» are one word:** both are *μακάρι*, and the verb shows which: *μακάρι να έρθει* (I hope they come), *μακάρι να ήταν εδώ* (if only they were here). **«Afraid of»** needs no preposition: *φοβάμαι τα σκυλιά* (I'm afraid of dogs)."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "Yanlış: «αν θα είχα χρόνο». Doğrusu: *αν είχα χρόνο*. Yanlış: «φοβάμαι μήπως θα βρέξει». Doğrusu: *φοβάμαι μήπως βρέξει*. Yanlış: «θα ανακυκλώσω κάθε μέρα». Doğrusu: *θα ανακυκλώνω κάθε μέρα*. Bir de: *πού* (nerede) vurguludur, *που* başka bir kelimedir.",
+          "en": "Wrong: «αν θα είχα χρόνο». Right: *αν είχα χρόνο*. Wrong: «φοβάμαι μήπως θα βρέξει». Right: *φοβάμαι μήπως βρέξει*. Wrong: «θα ανακυκλώσω κάθε μέρα». Right: *θα ανακυκλώνω κάθε μέρα*. Also: *πού* (where) has an accent; *που* is a different word."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda: dinleyip tabloyu doldurmak.** Birkaç kişinin konuştuğu bir tartışmayı iki kez dinler, her kişinin görüşünü tabloya yazarsın. Dinlemeden önce sütunlardaki adları ve satır başlıklarını oku. İlk dinleyişte kimin konuştuğuna dikkat et, kısa notlar al. *Συμφωνώ / δεν συμφωνώ με…* sözlerini kaçırma: cevap bazen başka bir konuşanın söylediğinin içindedir.",
+          "en": "**In the exam: listening and completing a table.** You hear a discussion between several people twice and write each person's view in a table. Before listening, read the names in the columns and the row headings. The first time, follow who is speaking and take short notes. Listen for *συμφωνώ / δεν συμφωνώ με…*: sometimes the answer lies in what another speaker said.",
+          "exam_task": "b1keg.listening.compare"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch09-try-future",
+            "oknos-b1/ch09-try-indirect",
+            "oknos-b1/ch09-try-unreal",
+            "oknos-b1/ch09-try-fear",
+            "oknos-b1/ch09-try-family"
+          ]
+        }
+      ]
+    }
+  ]
+}

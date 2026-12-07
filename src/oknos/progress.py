@@ -224,7 +224,7 @@ def view(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, profile: dict
     try:
         firsts = readiness.first_attempts(conn)
         ends = [min(today, _monday(today) - timedelta(weeks=w) + timedelta(days=6)) for w in range(TREND_WEEKS - 1, -1, -1)]
-        for bp in exams.load_blueprints().values():
+        for bp in exams.tracked().values():
             now = readiness.for_blueprint(conn, catalog, bp, firsts)
             past = [readiness.for_blueprint(conn, catalog, bp, firsts, as_of=e) for e in ends[:-1]] + [now]
             ready[bp.id] = {

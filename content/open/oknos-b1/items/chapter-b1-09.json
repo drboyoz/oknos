@@ -1,0 +1,1483 @@
+[
+ {
+  "id": "ch09-perivallon",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το περιβάλλον",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "περιβάλλον",
+  "en": "environment; surroundings",
+  "tr": "çevre; ortam",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Όλοι μιλάμε για το περιβάλλον.",
+   "en": "We all talk about the environment.",
+   "tr": "Hepimiz çevre hakkında konuşuyoruz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-klima",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το κλίμα",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "κλίμα",
+  "en": "climate; atmosphere",
+  "tr": "iklim; atmosfer, hava",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Το κλίμα στο νησί είναι ζεστό και ξερό.",
+   "en": "The climate on the island is hot and dry.",
+   "tr": "Adanın iklimi sıcak ve kurak."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-dasos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το δάσος",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "δάσος",
+  "en": "forest",
+  "tr": "orman",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Την Κυριακή θα περπατήσουμε στο δάσος.",
+   "en": "On Sunday we'll walk in the forest.",
+   "tr": "Pazar günü ormanda yürüyeceğiz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-pyrkagia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η πυρκαγιά",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "πυρκαγιά",
+  "en": "fire; wildfire",
+  "tr": "yangın",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Η πυρκαγιά άρχισε το μεσημέρι.",
+   "en": "The fire started at midday.",
+   "tr": "Yangın öğlen başladı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-pyrosvestis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο πυροσβέστης",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "πυροσβέστης",
+  "en": "firefighter",
+  "tr": "itfaiyeci",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Οι πυροσβέστες δούλεψαν όλη τη νύχτα.",
+   "en": "The firefighters worked all night.",
+   "tr": "İtfaiyeciler bütün gece çalıştı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-anakyklosi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η ανακύκλωση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ανακύκλωση",
+  "en": "recycling",
+  "tr": "geri dönüşüm",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Στο γραφείο μας κάνουμε ανακύκλωση.",
+   "en": "We recycle at our office.",
+   "tr": "Ofisimizde geri dönüşüm yapıyoruz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-anakyklono",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ανακυκλώνω",
+  "pos": "verb",
+  "lemma": "ανακυκλώνω",
+  "en": "to recycle",
+  "tr": "geri dönüştürmek",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Ανακυκλώνουμε το χαρτί και το γυαλί.",
+   "en": "We recycle paper and glass.",
+   "tr": "Kâğıdı ve camı geri dönüştürüyoruz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-kados",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο κάδος",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "κάδος",
+  "en": "bin; container",
+  "tr": "çöp kutusu; konteyner",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Ο μπλε κάδος είναι στη γωνία.",
+   "en": "The blue bin is on the corner.",
+   "tr": "Mavi konteyner köşede."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-skoupidi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το σκουπίδι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "σκουπίδι",
+  "en": "piece of rubbish; (plural) rubbish, litter",
+  "tr": "çöp",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Μετά τη γιορτή η πλατεία ήταν γεμάτη σκουπίδια.",
+   "en": "After the festival the square was full of rubbish.",
+   "tr": "Şenlikten sonra meydan çöp doluydu."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-plastiko",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το πλαστικό",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "πλαστικό",
+  "en": "plastic",
+  "tr": "plastik",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Αυτό το κουτί είναι από πλαστικό.",
+   "en": "This box is made of plastic.",
+   "tr": "Bu kutu plastikten."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-rypansi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η ρύπανση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ρύπανση",
+  "en": "pollution",
+  "tr": "kirlilik",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Στο κέντρο έχει μεγάλη ρύπανση.",
+   "en": "There is a lot of pollution in the centre.",
+   "tr": "Merkezde çok kirlilik var."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-rypaino",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ρυπαίνω",
+  "pos": "verb",
+  "lemma": "ρυπαίνω",
+  "en": "to pollute",
+  "tr": "kirletmek",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Τα παλιά αυτοκίνητα ρυπαίνουν πολύ.",
+   "en": "Old cars pollute a lot.",
+   "tr": "Eski arabalar çok kirletiyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-energeia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η ενέργεια",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ενέργεια",
+  "en": "energy; action",
+  "tr": "enerji; eylem",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Ο ήλιος μάς δίνει ενέργεια.",
+   "en": "The sun gives us energy.",
+   "tr": "Güneş bize enerji verir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-katanalosi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η κατανάλωση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "κατανάλωση",
+  "en": "consumption; use",
+  "tr": "tüketim",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Η κατανάλωση ρεύματος ήταν μεγάλη τον Αύγουστο.",
+   "en": "Electricity use was high in August.",
+   "tr": "Ağustosta elektrik tüketimi yüksekti."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-katanalono",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "καταναλώνω",
+  "pos": "verb",
+  "lemma": "καταναλώνω",
+  "en": "to consume; to use up",
+  "tr": "tüketmek",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Αυτό το ψυγείο καταναλώνει λίγο ρεύμα.",
+   "en": "This fridge uses little electricity.",
+   "tr": "Bu buzdolabı az elektrik tüketiyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-prostatevo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "προστατεύω",
+  "pos": "verb",
+  "lemma": "προστατεύω",
+  "en": "to protect",
+  "tr": "korumak",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Θέλουμε να προστατέψουμε τις παραλίες μας.",
+   "en": "We want to protect our beaches.",
+   "tr": "Sahillerimizi korumak istiyoruz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-exafanisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η εξαφάνιση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "εξαφάνιση",
+  "en": "disappearance; extinction",
+  "tr": "kaybolma; yok olma, nesil tükenmesi",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Πολλά ζώα κινδυνεύουν με εξαφάνιση.",
+   "en": "Many animals are in danger of extinction.",
+   "tr": "Birçok hayvanın nesli tükenme tehlikesinde."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-fovamai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "φοβάμαι",
+  "pos": "verb",
+  "lemma": "φοβάμαι",
+  "en": "to be afraid; to fear",
+  "tr": "korkmak",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Το παιδί φοβάται το σκοτάδι.",
+   "en": "The child is afraid of the dark.",
+   "tr": "Çocuk karanlıktan korkuyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-fovos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο φόβος",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "φόβος",
+  "en": "fear",
+  "tr": "korku",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Ο φόβος για τη φωτιά είναι μεγάλος.",
+   "en": "The fear of fire is great.",
+   "tr": "Yangın korkusu büyük."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-anisycho",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ανησυχώ",
+  "pos": "verb",
+  "lemma": "ανησυχώ",
+  "en": "to worry",
+  "tr": "endişelenmek",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Η μητέρα μου ανησυχεί όταν αργώ.",
+   "en": "My mother worries when I am late.",
+   "tr": "Geç kaldığımda annem endişelenir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-anisychia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η ανησυχία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ανησυχία",
+  "en": "worry; concern",
+  "tr": "endişe; kaygı",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Η μεγαλύτερη ανησυχία μας είναι το νερό.",
+   "en": "Our biggest worry is water.",
+   "tr": "En büyük endişemiz su."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-makari",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "μακάρι",
+  "pos": "adverb",
+  "lemma": "μακάρι",
+  "en": "I hope; if only",
+  "tr": "inşallah; keşke",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Μακάρι να έχουμε καλό καιρό αύριο!",
+   "en": "I hope we have good weather tomorrow!",
+   "tr": "İnşallah yarın hava güzel olur!"
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-ethelontis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο εθελοντής",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "εθελοντής",
+  "en": "volunteer (a woman: η εθελόντρια)",
+  "tr": "gönüllü (kadın için: η εθελόντρια)",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Οι εθελοντές μάζεψαν τα σκουπίδια από την παραλία.",
+   "en": "The volunteers picked up the rubbish from the beach.",
+   "tr": "Gönüllüler sahildeki çöpleri topladı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-akroatis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο ακροατής",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "ακροατής",
+  "en": "listener (a woman: η ακροάτρια)",
+  "tr": "dinleyici (kadın için: η ακροάτρια)",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "example": {
+   "el": "Ένας ακροατής τηλεφώνησε στο ραδιόφωνο.",
+   "en": "A listener phoned the radio station.",
+   "tr": "Bir dinleyici radyoyu aradı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-q-stelios-tomorrow",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Τι θα κάνει ο κύριος Στέλιος αύριο;",
+   "en": "What will Mr Stelios do tomorrow?",
+   "tr": "Stelios Bey yarın ne yapacak?"
+  },
+  "options": [
+   "Θα βάλει κάδους ανακύκλωσης στην είσοδο.",
+   "Θα ποτίσει τον κήπο το μεσημέρι.",
+   "Θα εξηγήσει την ανακύκλωση στην πλατεία."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "He says «αύριο κιόλας θα βάλω κάδους ανακύκλωσης στην είσοδο». The garden will be watered in the evenings from next year, and it is Elpida who will be in the square.",
+   "tr": "«Αύριο κιόλας θα βάλω κάδους ανακύκλωσης στην είσοδο» diyor. Bahçe seneye akşamları sulanacak; meydanda olacak kişi ise Elpida."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Ο κύριος Μανόλης ξέρει πώς άρχισε η φωτιά.",
+    "en": "Mr Manolis knows how the fire started.",
+    "tr": "Manolis Bey yangının nasıl başladığını biliyor.",
+    "answer": false
+   },
+   {
+    "el": "Η Φωτεινή φοβάται μήπως καεί το χωριό της.",
+    "en": "Fotini is afraid her village might burn.",
+    "tr": "Fotini köyü yanacak diye korkuyor.",
+    "answer": true
+   },
+   {
+    "el": "Ο κύριος Στέλιος θέλει να κλείσει το κέντρο στα αυτοκίνητα.",
+    "en": "Mr Stelios wants to close the centre to cars.",
+    "tr": "Stelios Bey merkezin arabalara kapatılmasını istiyor.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "Manolis says «Δεν ξέρουμε ακόμα πώς άρχισε η φωτιά»; Fotini says «φοβάμαι μήπως καεί και το χωριό μας»; Stelios says «Για το κέντρο δεν συμφωνώ».",
+   "tr": "Manolis «Δεν ξέρουμε ακόμα πώς άρχισε η φωτιά» diyor; Fotini «φοβάμαι μήπως καεί και το χωριό μας» diyor; Stelios «Για το κέντρο δεν συμφωνώ» diyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-try-future",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.future"
+  ],
+  "text": "Από αύριο θα {1} κάθε μέρα. Σήμερα το βράδυ θα {2} αυτό το κουτί.",
+  "answer": {
+   "1": [
+    "ανακυκλώνω"
+   ],
+   "2": [
+    "ανακυκλώσω"
+   ]
+  },
+  "options": {
+   "1": [
+    "ανακυκλώνω",
+    "ανακυκλώσω",
+    "ανακύκλωσα"
+   ],
+   "2": [
+    "ανακυκλώσω",
+    "ανακυκλώνω",
+    "ανακύκλωσα"
+   ]
+  },
+  "translation": {
+   "en": "From tomorrow I will recycle every day. This evening I will recycle this box.",
+   "tr": "Yarından itibaren her gün geri dönüşüm yapacağım. Bu akşam bu kutuyu geri dönüşüme vereceğim."
+  },
+  "explain": {
+   "en": "1: every day from tomorrow, a habit: θα ανακυκλώνω. 2: one box, once: θα ανακυκλώσω.",
+   "tr": "1: yarından itibaren her gün, alışkanlık: θα ανακυκλώνω. 2: tek kutu, tek sefer: θα ανακυκλώσω."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-try-indirect",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω την πλάγια ερώτηση.",
+   "en": "Complete the indirect question.",
+   "tr": "Dolaylı soruyu tamamla."
+  },
+  "grammar": [
+   "clause.indirect_question"
+  ],
+  "text": "«Πού είναι ο κάδος;» → Ο Ερκάν με ρώτησε {1} είναι ο κάδος.\n«Κάνεις ανακύκλωση;» → Ο Ερκάν με ρώτησε {2} {3} ανακύκλωση.",
+  "answer": {
+   "1": [
+    "πού"
+   ],
+   "2": [
+    "αν"
+   ],
+   "3": [
+    "κάνω"
+   ]
+  },
+  "options": {
+   "1": [
+    "πού",
+    "που",
+    "πότε"
+   ],
+   "2": [
+    "αν",
+    "ότι",
+    "γιατί"
+   ],
+   "3": [
+    "κάνω",
+    "κάνεις",
+    "κάνετε"
+   ]
+  },
+  "translation": {
+   "en": "«Where is the bin?» → Erkan asked me where the bin is. «Do you recycle?» → Erkan asked me whether I recycle.",
+   "tr": "«Konteyner nerede?» → Erkan bana konteynerin nerede olduğunu sordu. «Geri dönüşüm yapıyor musun?» → Erkan bana geri dönüşüm yapıp yapmadığımı sordu."
+  },
+  "explain": {
+   "en": "1: the question word stays, with its accent: πού. 2: a yes/no question takes αν. 3: the question was put to me, so the verb becomes κάνω.",
+   "tr": "1: soru kelimesi vurgusuyla kalır: πού. 2: evet-hayır sorusu αν ile bağlanır. 3: soru bana soruldu, fiil κάνω olur."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-try-unreal",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "clause.conditional"
+  ],
+  "text": "Δεν είμαι δήμαρχος. Αν {1} δήμαρχος, θα {2} περισσότερους κάδους.",
+  "answer": {
+   "1": [
+    "ήμουν"
+   ],
+   "2": [
+    "έβαζα"
+   ]
+  },
+  "options": {
+   "1": [
+    "ήμουν",
+    "θα ήμουν",
+    "είμαι"
+   ],
+   "2": [
+    "έβαζα",
+    "βάλω",
+    "έβαλα"
+   ]
+  },
+  "translation": {
+   "en": "I am not the mayor. If I were mayor, I would put in more bins.",
+   "tr": "Belediye başkanı değilim. Başkan olsaydım daha çok konteyner koyardım."
+  },
+  "explain": {
+   "en": "The situation is imagined: αν + imperfect (ήμουν), then θα + imperfect (θα έβαζα). No θα after αν.",
+   "tr": "Durum hayalî: αν + süren geçmiş (ήμουν), sonra θα + süren geçmiş (θα έβαζα). αν sonrasında θα gelmez."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-try-fear",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Φυσάει πολύ. Φοβάμαι … φωτιά το δάσος.",
+   "en": "It is very windy. I'm afraid the forest … fire.",
+   "tr": "Rüzgâr çok esiyor. Orman … diye korkuyorum."
+  },
+  "options": [
+   "μήπως πιάσει",
+   "μήπως να πιάσει",
+   "ότι πιάσει"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "μήπως takes the verb directly, with no να: μήπως πιάσει. After ότι you would need θα πιάσει.",
+   "tr": "μήπως sonrasında fiil doğrudan gelir, να olmaz: μήπως πιάσει. ότι sonrasında θα πιάσει gerekirdi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-try-family",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω με τη σωστή λέξη.",
+   "en": "Fill in with the right word.",
+   "tr": "Doğru kelimeyle doldur."
+  },
+  "grammar": [
+   "word.formation"
+  ],
+  "text": "Το καλοκαίρι η {1} νερού είναι μεγάλη. Η {2} της θάλασσας είναι σοβαρό πρόβλημα. Ο {3} θέλει φτηνό ρεύμα.",
+  "answer": {
+   "1": [
+    "κατανάλωση"
+   ],
+   "2": [
+    "ρύπανση"
+   ],
+   "3": [
+    "καταναλωτής"
+   ]
+  },
+  "options": {
+   "1": [
+    "κατανάλωση",
+    "καταναλωτής",
+    "καταναλώνω"
+   ],
+   "2": [
+    "ρύπανση",
+    "ρυπαίνω",
+    "ρυπαίνει"
+   ],
+   "3": [
+    "καταναλωτής",
+    "κατανάλωση",
+    "καταναλώνει"
+   ]
+  },
+  "translation": {
+   "en": "In summer water consumption is high. The pollution of the sea is a serious problem. The consumer wants cheap electricity.",
+   "tr": "Yazın su tüketimi yüksek. Deniz kirliliği ciddi bir sorun. Tüketici ucuz elektrik istiyor."
+  },
+  "explain": {
+   "en": "After η comes a feminine noun (κατανάλωση, ρύπανση); after ο comes the person (καταναλωτής).",
+   "tr": "η sonrasında dişil isim gelir (κατανάλωση, ρύπανση); ο sonrasında kişi adı (καταναλωτής)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-listen-compare-neighbours",
+  "type": "table_fill",
+  "skill": "listening",
+  "exam_task": "b1keg.listening.compare",
+  "level": "B1",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "rubric": {
+   "el": "Ακούστε τη συζήτηση δύο φορές και συμπληρώστε τον πίνακα.",
+   "en": "Listen to the discussion twice and complete the table.",
+   "tr": "Tartışmayı iki kez dinleyin ve tabloyu doldurun."
+  },
+  "stimulus": {
+   "tts": "— Σήμερα μιλάμε με τρεις γείτονες: τη Νίκη, τον Παύλο και τη Σοφία. Νίκη, τι θα αλλάξει στη ζωή σου; — Η δουλειά μου είναι κοντά, γι' αυτό από αύριο δεν θα παίρνω το αυτοκίνητο. Θα πηγαίνω με τα πόδια. Φοβάμαι πολύ τις πυρκαγιές, γιατί το σπίτι μου είναι δίπλα στο δάσος. Και θα πηγαίνω τα μπουκάλια στον κάδο κάθε Σάββατο. — Παύλο, εσύ; — Εμένα η δουλειά μου είναι μακριά. Μέχρι τώρα πήγαινα με το αυτοκίνητο, αλλά από τη Δευτέρα θα πηγαίνω με το λεωφορείο. Με ανησυχούν πολύ τα σκουπίδια στην παραλία. Ανακύκλωση θα κάνω κάθε Παρασκευή. — Σοφία; — Από τη γειτονιά μου δεν περνάει λεωφορείο, γι' αυτό θα πηγαίνω με το ποδήλατο. Φοβάμαι μήπως μείνουμε χωρίς νερό, γιατί φέτος δεν έβρεξε σχεδόν καθόλου. Την Κυριακή δεν έχω χρόνο. Θα πηγαίνω στους κάδους ανακύκλωσης κάθε Τρίτη.",
+   "plays": 2
+  },
+  "columns": [
+   "Η Νίκη",
+   "Ο Παύλος",
+   "Η Σοφία"
+  ],
+  "rows": [
+   "Πώς θα πηγαίνει στη δουλειά",
+   "Ανησυχία για…",
+   "Μέρα ανακύκλωσης"
+  ],
+  "answer": [
+   [
+    [
+     "με τα πόδια",
+     "τα πόδια",
+     "πόδια"
+    ],
+    [
+     "με το λεωφορείο",
+     "με λεωφορείο",
+     "το λεωφορείο",
+     "λεωφορείο"
+    ],
+    [
+     "με το ποδήλατο",
+     "με ποδήλατο",
+     "το ποδήλατο",
+     "ποδήλατο"
+    ]
+   ],
+   [
+    [
+     "πυρκαγιές",
+     "τις πυρκαγιές",
+     "οι πυρκαγιές",
+     "πυρκαγιά",
+     "την πυρκαγιά",
+     "φωτιές",
+     "τις φωτιές",
+     "φωτιά",
+     "τη φωτιά"
+    ],
+    [
+     "σκουπίδια",
+     "τα σκουπίδια",
+     "σκουπίδια στην παραλία",
+     "τα σκουπίδια στην παραλία"
+    ],
+    [
+     "νερό",
+     "το νερό",
+     "χωρίς νερό",
+     "μείνουμε χωρίς νερό",
+     "έλλειψη νερού",
+     "λειψυδρία",
+     "τη λειψυδρία"
+    ]
+   ],
+   [
+    [
+     "Σάββατο",
+     "το Σάββατο",
+     "κάθε Σάββατο"
+    ],
+    [
+     "Παρασκευή",
+     "την Παρασκευή",
+     "κάθε Παρασκευή"
+    ],
+    [
+     "Τρίτη",
+     "την Τρίτη",
+     "κάθε Τρίτη"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "Niki: «με τα πόδια», fire («τις πυρκαγιές»), «κάθε Σάββατο». Pavlos used to drive, but will take the bus; rubbish on the beach; «κάθε Παρασκευή». Sofia: the bike, because no bus passes; running out of water; «κάθε Τρίτη» (not Sunday, when she has no time).",
+   "tr": "Niki: «με τα πόδια», yangınlar («τις πυρκαγιές»), «κάθε Σάββατο». Pavlos eskiden arabayla giderdi, artık otobüsle gidecek; sahildeki çöpler; «κάθε Παρασκευή». Sofia: otobüs geçmediği için bisiklet; susuz kalma; «κάθε Τρίτη» (pazar değil, o gün vakti yok)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-listen-compare-mayor",
+  "type": "table_fill",
+  "skill": "listening",
+  "exam_task": "b1keg.listening.compare",
+  "level": "B1",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "rubric": {
+   "el": "Ακούστε τη συζήτηση δύο φορές και συμπληρώστε τον πίνακα.",
+   "en": "Listen to the discussion twice and complete the table.",
+   "tr": "Tartışmayı iki kez dinleyin ve tabloyu doldurun."
+  },
+  "stimulus": {
+   "tts": "— Καλησπέρα σας. Απόψε ρωτάμε τον Άρη, τη Δήμητρα και τον Λευτέρη. Άρη, αν ήσουν δήμαρχος, τι θα έκανες; — Πρώτα θα έδινα χρήματα για καινούριους κάδους, γιατί οι παλιοί είναι πάντα γεμάτοι. Κάποιοι θέλουν να κλείσει το κέντρο στα αυτοκίνητα. Εγώ δεν συμφωνώ. Είμαι ταξιτζής και θα είχα μεγάλο πρόβλημα. — Δήμητρα; — Εγώ είμαι δασκάλα. Αν είχαμε ηλιακή ενέργεια στα σχολεία, θα πληρώναμε λιγότερο ρεύμα. Εκεί θα έδινα τα πρώτα χρήματα. Και θα έκλεινα το κέντρο στα αυτοκίνητα, γιατί η ρύπανση είναι μεγάλη. — Λευτέρη; — Είμαι αγρότης και φοβάμαι τη φωτιά. Τα πρώτα χρήματα θα τα έδινα για περισσότερους πυροσβέστες. Για το κέντρο συμφωνώ με τη Δήμητρα.",
+   "plays": 2
+  },
+  "columns": [
+   "Ο Άρης",
+   "Η Δήμητρα",
+   "Ο Λευτέρης"
+  ],
+  "rows": [
+   "Δουλειά",
+   "Πρώτα χρήματα για…",
+   "Κλειστό κέντρο; (ναι / όχι)"
+  ],
+  "answer": [
+   [
+    [
+     "ταξιτζής",
+     "ο ταξιτζής",
+     "οδηγός ταξί"
+    ],
+    [
+     "δασκάλα",
+     "η δασκάλα"
+    ],
+    [
+     "αγρότης",
+     "ο αγρότης"
+    ]
+   ],
+   [
+    [
+     "κάδους",
+     "κάδοι",
+     "καινούριους κάδους",
+     "νέους κάδους",
+     "για κάδους",
+     "για καινούριους κάδους"
+    ],
+    [
+     "ηλιακή ενέργεια",
+     "την ηλιακή ενέργεια",
+     "για ηλιακή ενέργεια",
+     "ηλιακή ενέργεια στα σχολεία",
+     "φωτοβολταϊκά",
+     "φωτοβολταϊκά στα σχολεία"
+    ],
+    [
+     "πυροσβέστες",
+     "περισσότερους πυροσβέστες",
+     "για πυροσβέστες",
+     "για περισσότερους πυροσβέστες"
+    ]
+   ],
+   [
+    [
+     "όχι"
+    ],
+    [
+     "ναι"
+    ],
+    [
+     "ναι"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "Aris is a taxi driver, wants new bins first and does not agree to closing the centre. Dimitra is a teacher: solar energy in schools, and she would close the centre. Lefteris is a farmer: more firefighters; «συμφωνώ με τη Δήμητρα» means yes to closing the centre.",
+   "tr": "Aris taksici; önce yeni konteyner istiyor, merkezin kapatılmasına katılmıyor. Dimitra öğretmen: okullara güneş enerjisi, merkezi kapatırdı. Lefteris çiftçi: daha çok itfaiyeci; «συμφωνώ με τη Δήμητρα» merkez için «evet» demek."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-form-habits",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.future"
+  ],
+  "text": "Από την άλλη εβδομάδα θα {1} το λεωφορείο κάθε πρωί. Αύριο θα {2} μια κάρτα για έναν μήνα. Από εδώ και πέρα δεν θα {3} μπουκάλια στα σκουπίδια.",
+  "answer": {
+   "1": [
+    "παίρνω"
+   ],
+   "2": [
+    "αγοράσω"
+   ],
+   "3": [
+    "πετάω"
+   ]
+  },
+  "options": {
+   "1": [
+    "παίρνω",
+    "πάρω",
+    "πήρα"
+   ],
+   "2": [
+    "αγοράσω",
+    "αγοράζω",
+    "αγόρασα"
+   ],
+   "3": [
+    "πετάω",
+    "πετάξω",
+    "πέταξα"
+   ]
+  },
+  "translation": {
+   "en": "From next week I will take the bus every morning. Tomorrow I will buy a monthly pass. From now on I won't throw bottles in the rubbish.",
+   "tr": "Gelecek haftadan itibaren her sabah otobüse bineceğim. Yarın bir aylık kart alacağım. Bundan sonra şişeleri çöpe atmayacağım."
+  },
+  "explain": {
+   "en": "1 and 3 are new habits: θα παίρνω, δεν θα πετάω. 2 is one purchase tomorrow: θα αγοράσω.",
+   "tr": "1 ve 3 yeni alışkanlık: θα παίρνω, δεν θα πετάω. 2 yarınki tek bir alışveriş: θα αγοράσω."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-sort-once-often",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "rubric": {
+   "el": "Μία φορά ή πολλές φορές;",
+   "en": "Once or many times?",
+   "tr": "Bir kez mi, birçok kez mi?"
+  },
+  "categories": [
+   "μία φορά",
+   "πολλές φορές"
+  ],
+  "items": [
+   "Θα πετάξω αυτό το μπουκάλι.",
+   "Θα κλείνω τη βρύση.",
+   "Θα τηλεφωνήσω στον δήμο.",
+   "Θα παίρνω πάνινη τσάντα στη λαϊκή.",
+   "Θα καθαρίσουμε την αυλή.",
+   "Θα μαζεύουμε το νερό της βροχής."
+  ],
+  "answer": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "The simple forms (θα πετάξω, θα τηλεφωνήσω, θα καθαρίσουμε) are one event; θα + present (θα κλείνω, θα παίρνω, θα μαζεύουμε) is repeated.",
+   "tr": "Basit biçimler (θα πετάξω, θα τηλεφωνήσω, θα καθαρίσουμε) tek olaydır; θα + şimdiki zaman (θα κλείνω, θα παίρνω, θα μαζεύουμε) tekrar eder."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-form-solar",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "clause.conditional"
+  ],
+  "text": "Δεν έχουμε φωτοβολταϊκά. Αν {1} φωτοβολταϊκά, θα {2} λιγότερα για το ρεύμα. Κάνει πολλή ζέστη. Αν ο καιρός {3} πιο δροσερός, δεν θα ανάβαμε το κλιματιστικό.",
+  "answer": {
+   "1": [
+    "είχαμε"
+   ],
+   "2": [
+    "πληρώναμε"
+   ],
+   "3": [
+    "ήταν"
+   ]
+  },
+  "options": {
+   "1": [
+    "είχαμε",
+    "έχουμε",
+    "θα είχαμε"
+   ],
+   "2": [
+    "πληρώναμε",
+    "πληρώσουμε",
+    "πληρώσαμε"
+   ],
+   "3": [
+    "ήταν",
+    "είναι",
+    "θα ήταν"
+   ]
+  },
+  "translation": {
+   "en": "We don't have solar panels. If we had solar panels, we would pay less for electricity. It is very hot. If the weather were cooler, we wouldn't turn on the air conditioning.",
+   "tr": "Güneş panelimiz yok. Olsaydı elektriğe daha az para öderdik. Hava çok sıcak. Daha serin olsaydı klimayı açmazdık."
+  },
+  "explain": {
+   "en": "Both situations are against the facts: αν + imperfect (είχαμε, ήταν), θα + imperfect (θα πληρώναμε, δεν θα ανάβαμε).",
+   "tr": "İki durum da gerçeğin tersi: αν + süren geçmiş (είχαμε, ήταν), θα + süren geçmiş (θα πληρώναμε, δεν θα ανάβαμε)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-match-wishes",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω την κατάσταση με την ευχή.",
+   "en": "Match the situation with the wish.",
+   "tr": "Durumu dilekle eşleştir."
+  },
+  "left": [
+   "Δεν έβρεξε όλο τον χειμώνα.",
+   "Δεν έχω ποδήλατο.",
+   "Η φίλη μου δίνει αύριο εξετάσεις.",
+   "Ο αέρας στην πόλη μου δεν είναι καθαρός.",
+   "Ο γιος μου οδηγεί μέσα στην καταιγίδα."
+  ],
+  "right": [
+   "Μακάρι να ήταν πιο καθαρός!",
+   "Μακάρι να φτάσει καλά!",
+   "Μακάρι να βρέξει σύντομα!",
+   "Μακάρι να γράψει καλά!",
+   "Μακάρι να είχα ένα!"
+  ],
+  "answer": [
+   2,
+   4,
+   3,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "Wishes that can come true take the subjunctive (να βρέξει, να γράψει, να φτάσει); wishes against the facts take the imperfect (να είχα, να ήταν).",
+   "tr": "Gerçekleşebilecek dilekler να βρέξει, να γράψει, να φτάσει biçimini alır; gerçeğe aykırı dilekler süren geçmişi: να είχα, να ήταν."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-mcq-mipos",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Η Μαρία λέει: «Φοβάμαι μήπως βρέξει το Σάββατο.» Τι θέλει η Μαρία;",
+   "en": "Maria says: «Φοβάμαι μήπως βρέξει το Σάββατο.» What does Maria want?",
+   "tr": "Maria «Φοβάμαι μήπως βρέξει το Σάββατο» diyor. Maria ne istiyor?"
+  },
+  "options": [
+   "Θέλει να μη βρέξει.",
+   "Θέλει να βρέξει.",
+   "Ξέρει ότι δεν θα βρέξει."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "μήπως βρέξει means «that it might rain»: she fears rain, so she wants it not to rain. μήπως is not a negative.",
+   "tr": "μήπως βρέξει «yağar diye» demek: yağmurdan korkuyor, yani yağmasın istiyor. μήπως olumsuzluk bildirmez."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-gap-neighbourhood",
+  "type": "gap_bank",
+  "skill": "vocab",
+  "level": "B1",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldur. İki kelime fazla."
+  },
+  "text": "Στη γειτονιά μας μιλάμε πολύ για την προστασία του {1}. Βάζουμε το χαρτί και το γυαλί στον μπλε {2}. Δεν πετάμε {3} στον δρόμο. Σβήνουμε τα φώτα όταν δεν τα χρειαζόμαστε, και έτσι καταναλώνουμε λιγότερη {4}. Το καλοκαίρι προσέχουμε πολύ, γιατί μια μικρή φωτιά μπορεί να κάψει πολλά δέντρα στο {5}.",
+  "bank": [
+   "περιβάλλοντος",
+   "κάδο",
+   "σκουπίδια",
+   "ενέργεια",
+   "δάσος",
+   "πυροσβέστης",
+   "ανησυχία"
+  ],
+  "answer": {
+   "1": "περιβάλλοντος",
+   "2": "κάδο",
+   "3": "σκουπίδια",
+   "4": "ενέργεια",
+   "5": "δάσος"
+  },
+  "translation": {
+   "en": "In our neighbourhood we talk a lot about protecting the environment. We put paper and glass in the blue bin. We don't throw rubbish in the street. We switch off the lights when we don't need them, so we use less energy. In summer we are very careful, because a small fire can burn many trees in the forest.",
+   "tr": "Mahallemizde çevrenin korunmasını çok konuşuyoruz. Kâğıdı ve camı mavi konteynere atıyoruz. Sokağa çöp atmıyoruz. Gerekmediğinde ışıkları söndürüyoruz, böylece daha az enerji tüketiyoruz. Yazın çok dikkat ediyoruz, çünkü küçük bir ateş ormanda birçok ağacı yakabilir."
+  },
+  "explain": {
+   "en": "«του περιβάλλοντος» is the genitive; you put paper in a «κάδο»; you throw «σκουπίδια»; you use less «ενέργεια»; trees are in the «δάσος».",
+   "tr": "«του περιβάλλοντος» -in hâli; kâğıt «κάδο» içine atılır; yere atılan «σκουπίδια»; daha az «ενέργεια» tüketilir; ağaçlar «δάσος» içindedir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-speak-mayor",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B1",
+  "topics": [
+   "unit:b1-09",
+   "stage:b1-09"
+  ],
+  "rubric": {
+   "el": "Μιλήστε για ένα λεπτό.",
+   "en": "Speak for a minute.",
+   "tr": "Bir dakika konuşun."
+  },
+  "prompt": {
+   "el": "Αν ήσασταν δήμαρχος, τι θα αλλάζατε στην πόλη σας για το περιβάλλον; Τι φοβάστε; Πείτε και μια ευχή.",
+   "en": "If you were mayor, what would you change in your town for the environment? What are you afraid of? Say a wish too.",
+   "tr": "Belediye başkanı olsaydınız şehrinizde çevre için neyi değiştirirdiniz? Neden korkuyorsunuz? Bir de dilek söyleyin."
+  },
+  "seconds": 60,
+  "model": {
+   "el": "Αν ήμουν δήμαρχος, θα έβαζα περισσότερους κάδους και θα έκανα πιο φτηνά τα λεωφορεία. Έτσι θα είχαμε λιγότερη ρύπανση. Φοβάμαι μήπως μείνουμε χωρίς νερό. Μακάρι να βρέξει πολύ φέτος!",
+   "en": "If I were mayor, I would put in more bins and make the buses cheaper. That way we would have less pollution. I'm afraid we might run out of water. I hope it rains a lot this year!",
+   "tr": "Belediye başkanı olsaydım daha çok konteyner koyar, otobüsleri ucuzlatırdım. Böylece daha az kirlilik olurdu. Susuz kalırız diye korkuyorum. İnşallah bu yıl çok yağmur yağar!"
+  },
+  "useful": [
+   "Αν ήμουν δήμαρχος, θα…",
+   "Φοβάμαι μήπως…",
+   "Με ανησυχεί…",
+   "Μακάρι να…"
+  ],
+  "explain": {
+   "en": "Use θα + imperfect for what you would change, μήπως for a fear and μακάρι να for the wish.",
+   "tr": "Neyi değiştireceğini θα + süren geçmişle, korkunu μήπως ile, dileğini μακάρι να ile söyle."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-09",
+   "by": "opus-draft"
+  }
+ }
+]

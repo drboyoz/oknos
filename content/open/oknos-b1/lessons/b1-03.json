@@ -1,0 +1,1120 @@
+{
+  "id": "oknos-b1.b1-03",
+  "curriculum": "oknos-b1",
+  "stage": "b1-03",
+  "level": "B1",
+  "title": {
+    "tr": "Atina'da ocak indirimleri: bir palto, iki mağaza ve bir değişim",
+    "en": "January sales in Athens: a coat, two shops and an exchange"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde giysi denemeyi, beden, renk ve fiyat sormayı ve aldığın bir şeyi değiştirmeyi öğreneceksin. Ürünleri karşılaştıracak, neden aldığını ya da neye rağmen aldığını söyleyeceksin.\n\nAnahtar nokta: Yunancada «bu hoşuma gidiyor» derken **beğenilen şey öznedir**: *Μου αρέσει το παλτό*, *Μου αρέσουν τα παπούτσια*.",
+          "en": "In this chapter you learn to try clothes on, ask about sizes, colours and prices, and exchange something you bought. You will compare products and say why you buy something, or why you buy it all the same.\n\nThe key point: when Greek says «I like it», **the thing liked is the subject**: *Μου αρέσει το παλτό*, *Μου αρέσουν τα παπούτσια*."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Alışverişte nasılsın? Fiyatları tek tek karşılaştırır mısın, yoksa beğendiğin şeyi hemen alır mısın? Aldığın bir giysiyi değiştirmek için mağazaya geri döndüğün oldu mu?",
+          "en": "What kind of shopper are you? Do you compare every price, or do you buy what you like on the spot? Have you ever gone back to a shop to exchange a piece of clothing?"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "İki ev arkadaşı, bir palto",
+        "en": "Two flatmates, one coat"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Selin ve Fotis Atina'da aynı evi paylaşıyor. Fotis her fiyata bakar, Selin ise beğendiğini hemen alır. Bugün ocak indirimlerinde kışlık bir [[παλτό]] arıyorlar. Şunları şimdilik kalıp olarak öğren; kuralları sonraki aşamalarda gelecek: [[κοίτα]] (bak), [[Μπορώ να σας βοηθήσω;]] (Yardımcı olabilir miyim?), [[Μπορώ να δοκιμάσω…;]] (… deneyebilir miyim?), [[Τι νούμερο φοράτε;]] (Kaç beden giyiyorsunuz?), [[αυτό εδώ]] (buradaki), [[εκείνο εκεί]] (oradaki). Ayrıca [[τοις εκατό]] «yüzde», [[ποιότητα]] «kalite», [[ύφασμα]] «kumaş» demek.",
+          "en": "Selin and Fotis share a flat in Athens. Fotis checks every price, while Selin buys things the moment she likes them. Today they are looking for a winter [[παλτό]] (coat) in the January sales. Learn these as set phrases for now; their rules come in later stages: [[κοίτα]] (look), [[Μπορώ να σας βοηθήσω;]] (Can I help you?), [[Μπορώ να δοκιμάσω…;]] (May I try on…?), [[Τι νούμερο φοράτε;]] (What size do you take?), [[αυτό εδώ]] (this one here), [[εκείνο εκεί]] (that one there). Also, [[τοις εκατό]] is «per cent», [[ποιότητα]] «quality» and [[ύφασμα]] «fabric»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Cuma öğleden sonra, Ermu Caddesi'ndeki ilk mağaza.",
+            "en": "Friday afternoon, the first shop on Ermou Street."
+          },
+          "lines": [
+            {
+              "who": "Σελίν",
+              "el": "Φώτη, κοίτα! Εκπτώσεις παντού! Μ' αρέσουν πολύ τα ψώνια τον Ιανουάριο!",
+              "tr": "Fotis, bak! Her yerde indirim! Ocakta alışverişe bayılıyorum!",
+              "en": "Fotis, look! Sales everywhere! I love shopping in January!"
+            },
+            {
+              "who": "Φώτης",
+              "el": "Εμένα μ' αρέσουν οι χαμηλές τιμές, όχι τα ψώνια. Σήμερα ψάχνουμε μόνο παλτό.",
+              "tr": "Ben alışverişi değil, düşük fiyatları severim. Bugün sadece palto arıyoruz.",
+              "en": "What I like is low prices, not shopping. Today we're only looking for a coat."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Κοίτα εκείνο εκεί το φόρεμα! Κι αυτά εδώ τα παπούτσια!",
+              "tr": "Şu oradaki elbiseye bak! Bir de bu ayakkabılara!",
+              "en": "Look at that dress over there! And these shoes here!"
+            },
+            {
+              "who": "Φώτης",
+              "el": "Σελίν, παλτό. Όχι φόρεμα, όχι παπούτσια. Δεν μ' αρέσει η σπατάλη.",
+              "tr": "Selin, palto. Elbise yok, ayakkabı yok. İsraftan hoşlanmam.",
+              "en": "Selin: a coat. Not a dress, not shoes. I don't like waste."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Είσαι μεγάλος τσιγκούνης!",
+              "tr": "Çok cimrisin!",
+              "en": "You're such a miser!"
+            },
+            {
+              "who": "Πωλήτρια",
+              "el": "Καλημέρα σας! Μπορώ να σας βοηθήσω;",
+              "tr": "Merhaba! Yardımcı olabilir miyim?",
+              "en": "Hello! Can I help you?"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Καλημέρα. Μπορώ να δοκιμάσω το βυσσινί παλτό;",
+              "tr": "Merhaba. Vişne rengi paltoyu deneyebilir miyim?",
+              "en": "Hello. May I try on the burgundy coat?"
+            },
+            {
+              "who": "Πωλήτρια",
+              "el": "Βέβαια. Τι νούμερο φοράτε;",
+              "tr": "Tabii. Kaç beden giyiyorsunuz?",
+              "en": "Of course. What size do you take?"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Συνήθως τριάντα οκτώ.",
+              "tr": "Genellikle otuz sekiz.",
+              "en": "Usually a thirty-eight."
+            },
+            {
+              "who": "Πωλήτρια",
+              "el": "Σε βυσσινί έχω μόνο τριάντα έξι. Στο τριάντα οκτώ έχω μπλε, μωβ και καφέ.",
+              "tr": "Vişne renginde yalnızca otuz altı var. Otuz sekizde mavi, mor ve kahverengi var.",
+              "en": "In burgundy I only have a thirty-six. In a thirty-eight I have blue, purple and brown."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Το μπλε δεν μου πάει καθόλου. Δοκιμάζω το βυσσινί… Λοιπόν; Πώς μου πάει;",
+              "tr": "Mavi bana hiç yakışmıyor. Vişne rengini deniyorum… Eee? Nasıl, yakıştı mı?",
+              "en": "Blue doesn't suit me at all. I'm trying the burgundy one… Well? How does it look on me?"
+            },
+            {
+              "who": "Φώτης",
+              "el": "Το χρώμα σου πάει πολύ, αλλά το παλτό δεν σου κάνει: είναι στενό.",
+              "tr": "Rengi sana çok yakışıyor ama palto sana olmuyor: dar.",
+              "en": "The colour really suits you, but the coat doesn't fit you: it's tight."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Λίγο στενό είναι. Πόσο κάνει;",
+              "tr": "Azıcık dar. Ne kadar?",
+              "en": "It's a bit tight. How much is it?"
+            },
+            {
+              "who": "Πωλήτρια",
+              "el": "Από εκατόν πενήντα, τώρα ενενήντα ευρώ. Έχει έκπτωση σαράντα τοις εκατό.",
+              "tr": "Yüz elli avroydu, şimdi doksan. Yüzde kırk indirimde.",
+              "en": "It was a hundred and fifty, now it's ninety euros. It has forty per cent off."
+            },
+            {
+              "who": "Φώτης",
+              "el": "Ενενήντα ευρώ! Παρά την έκπτωση, είναι ακριβό.",
+              "tr": "Doksan avro! İndirime rağmen pahalı.",
+              "en": "Ninety euros! Despite the discount, it's expensive."
+            },
+            {
+              "who": "Πωλήτρια",
+              "el": "Η ποιότητα όμως είναι καλύτερη. Το ύφασμα είναι πιο ζεστό και πιο ελαφρύ.",
+              "tr": "Ama kalitesi daha iyi. Kumaşı daha sıcak tutuyor ve daha hafif.",
+              "en": "But the quality is better. The fabric is warmer and lighter."
+            },
+            {
+              "who": "Φώτης",
+              "el": "Ευχαριστούμε. Πάμε πρώτα και απέναντι.",
+              "tr": "Teşekkürler. Önce bir de karşıya gidiyoruz.",
+              "en": "Thank you. We're going across the street first."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "İkinci mağazada Fotis de palto deniyor, sonra telefondan bir internet kampanyasına bakıyor. [[πουλόβερ]] «kazak», [[καλοριφέρ]] «kalorifer», [[έξοδα αποστολής]] «kargo ücreti», [[αλλαγή]] «değişim», [[δωρεάν]] «ücretsiz», [[γκρίνια]] «söylenme, mızmızlanma» demek.",
+          "en": "In the second shop Fotis tries on a coat too, then checks an online offer on his phone. [[πουλόβερ]] is «jumper», [[καλοριφέρ]] «heating, radiator», [[έξοδα αποστολής]] «delivery charges», [[αλλαγή]] «exchange», [[δωρεάν]] «free» and [[γκρίνια]] «moaning»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Karşıdaki ikinci mağaza.",
+            "en": "The second shop, across the street."
+          },
+          "lines": [
+            {
+              "who": "Φώτης",
+              "el": "Εδώ οι τιμές είναι πιο λογικές. Αυτό εδώ το παλτό κάνει μόνο πενήντα πέντε ευρώ.",
+              "tr": "Burada fiyatlar daha makul. Bu palto sadece elli beş avro.",
+              "en": "The prices are more reasonable here. This coat is only fifty-five euros."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Επειδή είναι το πιο άσχημο παλτό του μαγαζιού!",
+              "tr": "Çünkü mağazanın en çirkin paltosu!",
+              "en": "Because it's the ugliest coat in the shop!"
+            },
+            {
+              "who": "Φώτης",
+              "el": "Εμένα μ' αρέσει. Ο σωστός καταναλωτής δεν πληρώνει για τη μόδα. Το δοκιμάζω… Ορίστε!",
+              "tr": "Benim hoşuma gidiyor. Bilinçli tüketici modaya para ödemez. Deniyorum… İşte!",
+              "en": "I like it. A sensible consumer doesn't pay for fashion. I'm trying it on… There!"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Σου είναι πολύ φαρδύ και πολύ μακρύ. Μοιάζεις με παππού!",
+              "tr": "Sana çok bol ve çok uzun. Dedeye benzemişsin!",
+              "en": "It's much too loose and too long on you. You look like a grandpa!"
+            },
+            {
+              "who": "Φώτης",
+              "el": "Όσο πιο φαρδύ, τόσο καλύτερα: φοράω από κάτω δύο πουλόβερ και δεν ανάβω καλοριφέρ.",
+              "tr": "Ne kadar bol olursa o kadar iyi: altına iki kazak giyerim, kaloriferi de açmam.",
+              "en": "The looser the better: I wear two jumpers underneath and I don't turn the heating on."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Τι τσιγκούνικο σχέδιο!",
+              "tr": "Ne cimrice bir plan!",
+              "en": "What a stingy plan!"
+            },
+            {
+              "who": "Φώτης",
+              "el": "Μια στιγμή, κοιτάζω στο κινητό… Να μια προσφορά: το βυσσινί παλτό, νούμερο τριάντα οκτώ, εβδομήντα ευρώ.",
+              "tr": "Bir saniye, telefona bakıyorum… İşte bir kampanya: vişne rengi palto, otuz sekiz beden, yetmiş avro.",
+              "en": "One moment, I'm looking on my phone… Here's an offer: the burgundy coat, size thirty-eight, seventy euros."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Και πότε το στέλνουν;",
+              "tr": "Peki ne zaman gönderiyorlar?",
+              "en": "And when do they send it?"
+            },
+            {
+              "who": "Φώτης",
+              "el": "Σε δέκα μέρες. Τα έξοδα αποστολής είναι οκτώ ευρώ και η αλλαγή δεν είναι δωρεάν.",
+              "tr": "On gün içinde. Kargo sekiz avro, değişim de ücretsiz değil.",
+              "en": "In ten days. Delivery is eight euros and exchanges aren't free."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Δέκα μέρες; Αφού κάνει κρύο τώρα! Πάω πίσω και παίρνω το τριάντα έξι.",
+              "tr": "On gün mü? Hava şimdi soğuk ya! Geri dönüp otuz altıyı alıyorum.",
+              "en": "Ten days? But it's cold now! I'm going back to get the thirty-six."
+            },
+            {
+              "who": "Φώτης",
+              "el": "Παρόλο που είναι στενό;",
+              "tr": "Dar olmasına rağmen mi?",
+              "en": "Even though it's tight?"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Ναι! Παρά την τιμή και παρά την γκρίνια σου.",
+              "tr": "Evet! Fiyatına da senin söylenmene de rağmen.",
+              "en": "Yes! Despite the price and despite your moaning."
+            },
+            {
+              "who": "Φώτης",
+              "el": "Εντάξει. Την απόδειξη όμως την κρατάς, ναι;",
+              "tr": "Peki. Ama fişi saklıyorsun, değil mi?",
+              "en": "All right. But you're keeping the receipt, yes?"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Είσαι και παραπονιάρης! Ναι, την κρατάω.",
+              "tr": "Bir de sürekli sızlanıyorsun! Evet, saklıyorum.",
+              "en": "And you're a moaner too! Yes, I'm keeping it."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Ertesi sabah Selin paltoyu kazağın üstüne giyemiyor ve mağazaya geri dönüyor. [[Χθες πήρα]] «dün aldım» ve [[Θα ήθελα να το αλλάξω]] «onu değiştirmek istiyordum» sözlerini kalıp olarak öğren. [[διαφορά]] «fark», [[συγκάτοικος]] «ev arkadaşı» demek.",
+          "en": "The next morning the coat won't go over a jumper, so Selin goes back. Learn [[Χθες πήρα]] «yesterday I bought» and [[Θα ήθελα να το αλλάξω]] «I'd like to exchange it» as set phrases. [[διαφορά]] is «difference» and [[συγκάτοικος]] «flatmate»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Cumartesi sabahı, yine ilk mağaza.",
+            "en": "Saturday morning, the first shop again."
+          },
+          "lines": [
+            {
+              "who": "Σελίν",
+              "el": "Καλημέρα σας. Χθες πήρα αυτό το παλτό. Θα ήθελα να το αλλάξω.",
+              "tr": "Günaydın. Dün bu paltoyu aldım. Değiştirmek istiyordum.",
+              "en": "Good morning. I bought this coat yesterday. I'd like to exchange it."
+            },
+            {
+              "who": "Πωλήτρια",
+              "el": "Βέβαια. Έχετε την απόδειξη;",
+              "tr": "Tabii. Fişiniz var mı?",
+              "en": "Of course. Do you have the receipt?"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Ορίστε. Μου είναι στενό: με πουλόβερ δεν μου κάνει.",
+              "tr": "Buyurun. Bana dar geliyor: kazakla olmuyor.",
+              "en": "Here you are. It's tight on me: it doesn't fit over a jumper."
+            },
+            {
+              "who": "Πωλήτρια",
+              "el": "Σήμερα στο τριάντα οκτώ έχω και θαλασσί.",
+              "tr": "Bugün otuz sekiz bedende deniz mavisi de var.",
+              "en": "Today I also have a sea-blue one in a thirty-eight."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Τι ωραίο χρώμα! Πού είναι το δοκιμαστήριο;",
+              "tr": "Ne güzel renk! Deneme kabini nerede?",
+              "en": "What a lovely colour! Where is the fitting room?"
+            },
+            {
+              "who": "Πωλήτρια",
+              "el": "Εκεί, δίπλα στο ταμείο.",
+              "tr": "Orada, kasanın yanında.",
+              "en": "Over there, next to the till."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Αυτό μου κάνει! Μου πάει;",
+              "tr": "Bu oldu! Yakışmış mı?",
+              "en": "This one fits! Does it suit me?"
+            },
+            {
+              "who": "Πωλήτρια",
+              "el": "Σας πάει πάρα πολύ. Είναι και λίγο πιο μακρύ από το βυσσινί. Και πιο φτηνό: ογδόντα ευρώ.",
+              "tr": "Size çok yakıştı. Vişne rengi olandan biraz daha uzun. Üstelik daha ucuz: seksen avro.",
+              "en": "It suits you very well. It's also a bit longer than the burgundy one. And cheaper: eighty euros."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Αλήθεια; Και η διαφορά;",
+              "tr": "Sahi mi? Peki aradaki fark?",
+              "en": "Really? And the difference?"
+            },
+            {
+              "who": "Πωλήτρια",
+              "el": "Σας δίνω πίσω δέκα ευρώ στο ταμείο.",
+              "tr": "Kasada size on avro geri veriyorum.",
+              "en": "I'll give you ten euros back at the till."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Τέλεια! Αυτό θα αρέσει πολύ στον συγκάτοικό μου: είναι μεγάλος τσιγκούνης.",
+              "tr": "Harika! Bu, ev arkadaşımın çok hoşuna gidecek: kendisi pek cimridir.",
+              "en": "Great! My flatmate is going to love this: he's a real miser."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Diyaloglara göre:",
+          "en": "According to the dialogues:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch03-q-why-back",
+            "oknos-b1/ch03-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Karakter sıfatları: τσιγκούνης, τσιγκούνα, τσιγκούνικο",
+        "en": "Character adjectives: τσιγκούνης, τσιγκούνα, τσιγκούνικο"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Karakter ve alışkanlık anlatan bazı sıfatlar üç cinsiyette **-ης, -α, -ικο** ile biter: *τσιγκούνης, τσιγκούνα, τσιγκούνικο*. *Παραπονιάρης*, [[γκρινιάρης]] (mızmız) ve [[τεμπέλης]] (tembel) de böyledir. Vurgu hep aynı hecede kalır.\nEril çoğulda araya **-δ-** girer: *οι τσιγκούνηδες*. Bu sıfatlar tek başına isim gibi de kullanılır: *ο τσιγκούνης* «cimri adam».",
+          "en": "Some adjectives for character and habits end in **-ης, -α, -ικο** in the three genders: *τσιγκούνης, τσιγκούνα, τσιγκούνικο*. *Παραπονιάρης*, [[γκρινιάρης]] (grumpy) and [[τεμπέλης]] (lazy) work the same way. The stress stays on the same syllable.\nThe masculine plural adds **-δ-**: *οι τσιγκούνηδες*. These adjectives also work as nouns: *ο τσιγκούνης* «the miser»."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "-ης, -α, -ικο",
+            "en": "-ης, -α, -ικο"
+          },
+          "head": [
+            "",
+            {
+              "tr": "eril",
+              "en": "masculine"
+            },
+            {
+              "tr": "dişil",
+              "en": "feminine"
+            },
+            {
+              "tr": "nötr",
+              "en": "neuter"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın",
+                "en": "nominative"
+              },
+              "τσιγκούνης",
+              "τσιγκούνα",
+              "τσιγκούνικο"
+            ],
+            [
+              {
+                "tr": "-i hâli",
+                "en": "accusative"
+              },
+              "τσιγκούνη",
+              "τσιγκούνα",
+              "τσιγκούνικο"
+            ],
+            [
+              {
+                "tr": "-in hâli",
+                "en": "genitive"
+              },
+              "τσιγκούνη",
+              "τσιγκούνας",
+              "τσιγκούνικου"
+            ],
+            [
+              {
+                "tr": "çoğul: yalın, -i",
+                "en": "plural: nom., acc."
+              },
+              "τσιγκούνηδες",
+              "τσιγκούνες",
+              "τσιγκούνικα"
+            ],
+            [
+              {
+                "tr": "çoğul: -in",
+                "en": "plural: genitive"
+              },
+              "τσιγκούνηδων",
+              "—",
+              "τσιγκούνικων"
+            ]
+          ],
+          "note": {
+            "tr": "Dişil çoğulun -in hâli kullanılmaz. Bu sıfatlarda tek kelimelik karşılaştırma yoktur: yalnızca *πιο τσιγκούνης*.",
+            "en": "The feminine genitive plural is not used. These adjectives have no one-word comparative: only *πιο τσιγκούνης*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ο Φώτης είναι τσιγκούνης, αλλά η Σελίν δεν είναι καθόλου τσιγκούνα.",
+              "tr": "Fotis cimri ama Selin hiç cimri değil.",
+              "en": "Fotis is stingy, but Selin isn't stingy at all."
+            },
+            {
+              "el": "Οι παραπονιάρηδες λένε πάντα ότι οι τιμές είναι ψηλές.",
+              "tr": "Sızlananlar hep fiyatların yüksek olduğunu söyler.",
+              "en": "Moaners always say that prices are high."
+            },
+            {
+              "el": "Δεν μου αρέσουν τα τσιγκούνικα δώρα.",
+              "tr": "Cimrice hediyelerden hoşlanmam.",
+              "en": "I don't like stingy presents."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Boyut sıfatları: φαρδύς, φαρδιά, φαρδύ",
+        "en": "Size adjectives: φαρδύς, φαρδιά, φαρδύ"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Boyut ve ağırlık anlatan bazı sıfatlar **-ύς, -ιά, -ύ** ile biter: *φαρδύς, φαρδιά, φαρδύ*. *Μακρύς* (uzun), [[ελαφρύς]] (hafif) ve [[βαρύς]] (ağır) de böyledir. Vurgu hep sondadır.\nEril ve nötrde *-ύ-* yalnızca tekil yalın ve -i hâlinde kalır; öbür bütün biçimlerde *-ι-* gelir: *φαρδιού, φαρδιοί, φαρδιά*.",
+          "en": "Some adjectives for size and weight end in **-ύς, -ιά, -ύ**: *φαρδύς, φαρδιά, φαρδύ*. So do *μακρύς* (long), [[ελαφρύς]] (light) and [[βαρύς]] (heavy). The stress always stays on the ending.\nThe masculine and neuter keep *-ύ-* only in the nominative and accusative singular; every other form has *-ι-*: *φαρδιού, φαρδιοί, φαρδιά*."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "-ύς, -ιά, -ύ",
+            "en": "-ύς, -ιά, -ύ"
+          },
+          "head": [
+            "",
+            {
+              "tr": "eril",
+              "en": "masculine"
+            },
+            {
+              "tr": "dişil",
+              "en": "feminine"
+            },
+            {
+              "tr": "nötr",
+              "en": "neuter"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın",
+                "en": "nominative"
+              },
+              "φαρδύς",
+              "φαρδιά",
+              "φαρδύ"
+            ],
+            [
+              {
+                "tr": "-i hâli",
+                "en": "accusative"
+              },
+              "φαρδύ",
+              "φαρδιά",
+              "φαρδύ"
+            ],
+            [
+              {
+                "tr": "-in hâli",
+                "en": "genitive"
+              },
+              "φαρδιού",
+              "φαρδιάς",
+              "φαρδιού"
+            ],
+            [
+              {
+                "tr": "çoğul: yalın",
+                "en": "plural: nominative"
+              },
+              "φαρδιοί",
+              "φαρδιές",
+              "φαρδιά"
+            ],
+            [
+              {
+                "tr": "çoğul: -i",
+                "en": "plural: accusative"
+              },
+              "φαρδιούς",
+              "φαρδιές",
+              "φαρδιά"
+            ],
+            [
+              {
+                "tr": "çoğul: -in",
+                "en": "plural: genitive"
+              },
+              "φαρδιών",
+              "φαρδιών",
+              "φαρδιών"
+            ]
+          ],
+          "note": {
+            "tr": "*-ιά, -ιοί, -ιού* tek hece okunur: *μα-κριά*.",
+            "en": "*-ιά, -ιοί, -ιού* are said as one syllable: *μα-κριά*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Το παλτό του Φώτη είναι φαρδύ και μακρύ.",
+              "tr": "Fotis'in paltosu bol ve uzun.",
+              "en": "Fotis's coat is loose and long."
+            },
+            {
+              "el": "Αυτά τα μανίκια είναι πολύ μακριά.",
+              "tr": "Bu kollar çok uzun.",
+              "en": "These sleeves are very long.",
+              "note": {
+                "tr": "[[μανίκι]] «giysi kolu». Nötr çoğul: *μακριά*.",
+                "en": "[[μανίκι]] is «sleeve». Neuter plural: *μακριά*."
+              }
+            },
+            {
+              "el": "Μ' αρέσουν οι φαρδιές μπλούζες και τα φαρδιά παντελόνια.",
+              "tr": "Bol bluzları ve bol pantolonları severim.",
+              "en": "I like loose tops and loose trousers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Renkler: θαλασσής, βυσσινής ve değişmeyen renkler",
+        "en": "Colours: θαλασσής, βυσσινής and the ones that never change"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bazı renk adları bir şeyin adından gelir: *θάλασσα* (deniz) → **θαλασσής** (deniz mavisi), *βύσσινο* (vişne) → **βυσσινής**. Bunlar **-ής, -ιά, -ί** ile biter ve ismine uyar: *η θαλασσιά μπλούζα*. Konuşmada nötr **-ί** biçimi çoğu zaman her isimle değişmeden kullanılır: *η θαλασσί μπλούζα*. İkisi de doğrudur.\nYabancı kökenli **μπλε, μωβ, καφέ** ise hiç değişmez: *το μπλε παλτό, τα μπλε παπούτσια*. *Άσπρος, μαύρος, κόκκινος* normal sıfattır.",
+          "en": "Some colour words come from the name of a thing: *θάλασσα* (sea) → **θαλασσής** (sea blue), *βύσσινο* (sour cherry) → **βυσσινής** (burgundy). They end in **-ής, -ιά, -ί** and agree with the noun: *η θαλασσιά μπλούζα*. In speech the neuter **-ί** form is very often used unchanged with any noun: *η θαλασσί μπλούζα*. Both are correct.\nThe borrowed words **μπλε, μωβ, καφέ** never change: *το μπλε παλτό, τα μπλε παπούτσια*. *Άσπρος, μαύρος, κόκκινος* are ordinary adjectives."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "-ής, -ιά, -ί",
+            "en": "-ής, -ιά, -ί"
+          },
+          "head": [
+            "",
+            {
+              "tr": "eril",
+              "en": "masculine"
+            },
+            {
+              "tr": "dişil",
+              "en": "feminine"
+            },
+            {
+              "tr": "nötr",
+              "en": "neuter"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın",
+                "en": "nominative"
+              },
+              "θαλασσής",
+              "θαλασσιά",
+              "θαλασσί"
+            ],
+            [
+              {
+                "tr": "-i hâli",
+                "en": "accusative"
+              },
+              "θαλασσή",
+              "θαλασσιά",
+              "θαλασσί"
+            ],
+            [
+              {
+                "tr": "-in hâli",
+                "en": "genitive"
+              },
+              "θαλασσή",
+              "θαλασσιάς",
+              "θαλασσιού"
+            ],
+            [
+              {
+                "tr": "çoğul: yalın",
+                "en": "plural: nominative"
+              },
+              "θαλασσιοί",
+              "θαλασσιές",
+              "θαλασσιά"
+            ],
+            [
+              {
+                "tr": "çoğul: -i",
+                "en": "plural: accusative"
+              },
+              "θαλασσιούς",
+              "θαλασσιές",
+              "θαλασσιά"
+            ]
+          ],
+          "note": {
+            "tr": "*Βυσσινής* de aynı şekilde çekilir. Eril -in hâlinde *θαλασσιού* da denir. Çoğulun -in hâli üç cinsiyette *θαλασσιών* olur.",
+            "en": "*Βυσσινής* declines the same way. The masculine genitive can also be *θαλασσιού*. The genitive plural is *θαλασσιών* in all three genders."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Φοράει μια βυσσινιά φούστα.",
+              "tr": "Vişne rengi bir etek giyiyor.",
+              "en": "She is wearing a burgundy skirt.",
+              "note": {
+                "tr": "*Μια βυσσινί φούστα* da olur.",
+                "en": "*Μια βυσσινί φούστα* is also fine."
+              }
+            },
+            {
+              "el": "Έχει θαλασσιά μάτια, σαν τη μαμά της.",
+              "tr": "Annesi gibi deniz mavisi gözleri var.",
+              "en": "She has sea-blue eyes, like her mum."
+            },
+            {
+              "el": "Έχω δύο μπλε πουλόβερ και μια μωβ τσάντα.",
+              "tr": "İki mavi kazağım ve mor bir çantam var.",
+              "en": "I have two blue jumpers and a purple bag."
+            },
+            {
+              "el": "Τα καφέ παπούτσια πάνε με όλα.",
+              "tr": "Kahverengi ayakkabılar her şeye uyar.",
+              "en": "Brown shoes go with everything."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Karşılaştırma: πιο φτηνό, φτηνότερο, ο φτηνότερος",
+        "en": "Comparing: πιο φτηνό, φτηνότερο, ο φτηνότερος"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "«Daha» demek için sıfatın önüne **πιο** koy: *πιο φτηνός*. Birçok sıfatın tek kelimelik biçimi de var: **φτηνότερος**. İkisini birlikte kullanma. Neyle karşılaştırdığını **από** ile söyle, Türkçedeki «-den» gibi: *πιο φτηνό από το βυσσινί*.\n«En» için artikel ekle: *ο πιο ακριβός* ya da *ο ακριβότερος*. «Çok, son derece» için *πολύ ακριβός* ya da tek kelimeyle **ακριβότατος** de.",
+          "en": "For «more», put **πιο** before the adjective: *πιο φτηνός*. Many adjectives also have a one-word form: **φτηνότερος**. Never use both together. «Than» is **από**: *πιο φτηνό από το βυσσινί*.\nFor «the most», add the article: *ο πιο ακριβός* or *ο ακριβότερος*. For «very, extremely», say *πολύ ακριβός* or, in one word, **ακριβότατος**."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "daha",
+              "en": "more"
+            },
+            {
+              "tr": "tek kelime",
+              "en": "one word"
+            },
+            {
+              "tr": "en",
+              "en": "the most"
+            }
+          ],
+          "rows": [
+            [
+              "φτηνός",
+              "πιο φτηνός",
+              "φτηνότερος",
+              "ο φτηνότερος"
+            ],
+            [
+              "ακριβός",
+              "πιο ακριβός",
+              "ακριβότερος",
+              "ο ακριβότερος"
+            ],
+            [
+              "καλός",
+              "πιο καλός",
+              "καλύτερος",
+              "ο καλύτερος"
+            ],
+            [
+              "κακός",
+              "πιο κακός",
+              "χειρότερος",
+              "ο χειρότερος"
+            ],
+            [
+              "μεγάλος",
+              "πιο μεγάλος",
+              "μεγαλύτερος",
+              "ο μεγαλύτερος"
+            ],
+            [
+              "πολύς",
+              "πιο πολύς",
+              "περισσότερος",
+              "οι περισσότεροι"
+            ],
+            [
+              "φαρδύς",
+              "πιο φαρδύς",
+              "φαρδύτερος",
+              "ο φαρδύτερος"
+            ],
+            [
+              "τσιγκούνης",
+              "πιο τσιγκούνης",
+              "—",
+              "ο πιο τσιγκούνης"
+            ]
+          ],
+          "note": {
+            "tr": "Tek kelimelik biçimler normal sıfat gibi çekilir: *η καλύτερη τιμή, τα φτηνότερα παπούτσια*. *Οι περισσότεροι* «çoğu» demektir. «En» için *ο πιο καλός* da olur.",
+            "en": "One-word forms decline like ordinary adjectives: *η καλύτερη τιμή, τα φτηνότερα παπούτσια*. *Οι περισσότεροι* means «most». *Ο πιο καλός* also works for «the best»."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Το θαλασσί παλτό είναι φτηνότερο από το βυσσινί.",
+              "tr": "Deniz mavisi palto, vişne rengi olandan daha ucuz.",
+              "en": "The sea-blue coat is cheaper than the burgundy one."
+            },
+            {
+              "el": "Αυτό το μαγαζί έχει τις καλύτερες τιμές της γειτονιάς.",
+              "tr": "Bu dükkânda mahallenin en iyi fiyatları var.",
+              "en": "This shop has the best prices in the neighbourhood."
+            },
+            {
+              "el": "Τα παπούτσια είναι ωραία, αλλά ακριβότατα.",
+              "tr": "Ayakkabılar güzel ama son derece pahalı.",
+              "en": "The shoes are nice, but extremely expensive."
+            },
+            {
+              "el": "Οι περισσότεροι καταναλωτές περιμένουν τις εκπτώσεις.",
+              "tr": "Tüketicilerin çoğu indirimleri bekler.",
+              "en": "Most consumers wait for the sales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Ne kadar… o kadar: όσο… τόσο",
+        "en": "The more…, the more…: όσο… τόσο"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**Όσο… τόσο** iki karşılaştırmayı bağlar: «ne kadar… o kadar». İki yarıda da bir karşılaştırma gelir: *πιο* + sıfat ya da *καλύτερα, περισσότερα* gibi tek kelime. *Όσο* ile *τόσο* hiç değişmez. Fotis'in sözünü hatırla: *Όσο πιο φαρδύ, τόσο καλύτερα.*",
+          "en": "**Όσο… τόσο** links two comparisons: «the more…, the more…». Each half has a comparative: *πιο* + adjective, or a one-word form such as *καλύτερα, περισσότερα*. *Όσο* and *τόσο* never change. Remember Fotis: *Όσο πιο φαρδύ, τόσο καλύτερα.*"
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "ne kadar… o kadar",
+            "en": "the more…, the more…"
+          },
+          "head": [
+            "όσο + …",
+            "τόσο + …"
+          ],
+          "rows": [
+            [
+              "Όσο πιο φτηνό,",
+              "τόσο χειρότερο."
+            ],
+            [
+              "Όσο πιο πολύ ψάχνεις,",
+              "τόσο καλύτερα ψωνίζεις."
+            ],
+            [
+              "Όσο περισσότερα αγοράζεις,",
+              "τόσο λιγότερα λεφτά έχεις."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Hoşa gitmek, yakışmak, olmak: αρέσει, πάει, κάνει",
+        "en": "Liking, suiting, fitting: αρέσει, πάει, κάνει"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "*Μου αρέσει το παλτό* tam olarak «palto hoşuma gidiyor» demek. **Palto öznedir**, beğenen kişi ise fiilin önündeki kısa zamirdir: *μου, σου, του, της, μας, σας, τους*. Beğenilen şey çoğulsa fiil de çoğul olur: *μου αρέσουν τα παπούτσια*.\nAynı kalıp: **μου πάει** «bana yakışıyor» (renk, model), **μου κάνει** «bana oluyor» (beden). Bir isim söylersen *σε* kullan; zamir de çoğu zaman kalır: *Στη Σελίν της αρέσει το βυσσινί.*",
+          "en": "*Μου αρέσει το παλτό* is literally «the coat pleases me». **The coat is the subject**, and the person who likes it is the short pronoun before the verb: *μου, σου, του, της, μας, σας, τους*. If the thing liked is plural, so is the verb: *μου αρέσουν τα παπούτσια*.\nThe same pattern gives **μου πάει** «it suits me» (colour, style) and **μου κάνει** «it fits me» (size). With a name, use *σε*; the pronoun usually stays too: *Στη Σελίν της αρέσει το βυσσινί.*"
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "tek şey",
+              "en": "one thing"
+            },
+            {
+              "tr": "birkaç şey",
+              "en": "several things"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "hoşa gitmek",
+                "en": "to please (like)"
+              },
+              "μου αρέσει",
+              "μου αρέσουν"
+            ],
+            [
+              {
+                "tr": "yakışmak",
+                "en": "to suit"
+              },
+              "μου πάει",
+              "μου πάνε"
+            ],
+            [
+              {
+                "tr": "(beden) olmak",
+                "en": "to fit"
+              },
+              "μου κάνει",
+              "μου κάνουν"
+            ]
+          ],
+          "note": {
+            "tr": "*Μου* yerine *σου, του, της, μας, σας, τους* gelebilir. Olumsuzda: *δεν μου αρέσει*. Bir eylem için hep tekil: *μου αρέσει να ψωνίζω*. *Πόσο κάνει;* ise «Ne kadar?» demektir.",
+            "en": "*Μου* can be replaced by *σου, του, της, μας, σας, τους*. Negative: *δεν μου αρέσει*. For an activity the verb stays singular: *μου αρέσει να ψωνίζω*. *Πόσο κάνει;* means «How much is it?»."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Σας αρέσουν αυτά τα παπούτσια;",
+              "tr": "Bu ayakkabıları beğendiniz mi?",
+              "en": "Do you like these shoes?"
+            },
+            {
+              "el": "Στον Φώτη δεν του αρέσει η σπατάλη.",
+              "tr": "Fotis israftan hoşlanmaz.",
+              "en": "Fotis doesn't like waste."
+            },
+            {
+              "el": "Αυτό το χρώμα σου πάει, αλλά το νούμερο δεν σου κάνει.",
+              "tr": "Bu renk sana yakışıyor ama beden olmuyor.",
+              "en": "This colour suits you, but the size doesn't fit."
+            },
+            {
+              "el": "Της πάνε πολύ τα φορέματα.",
+              "tr": "Elbiseler ona çok yakışıyor.",
+              "en": "Dresses really suit her."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Sebep ve «-e rağmen»",
+        "en": "Giving reasons and conceding"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Sebep için **επειδή** ya da **γιατί** kullan; *γιατί* ana cümleden sonra gelir. **Αφού** ve **καθώς** «madem, -diği için» demektir. **Γι' αυτό** ise sonucu getirir: «bu yüzden».\n«-e rağmen» için fiilli cümleden önce **αν και** ya da **παρόλο που**, isimden önce **παρά** + -i hâli gelir. **Ενώ** iki durumu karşı karşıya koyar: «oysa, -ken».\nFiyatı sebep olarak söylerken *λόγω της τιμής* kalıbını kullan; kuralını 12. aşamada öğreneceksin.",
+          "en": "For a reason use **επειδή** or **γιατί**; *γιατί* comes after the main clause. **Αφού** and **καθώς** mean «since, as». **Γι' αυτό** introduces the result: «that's why».\nFor «although», put **αν και** or **παρόλο που** before a clause with a verb, and **παρά** + accusative before a noun. **Ενώ** sets two facts against each other: «whereas, while».\nTo give the price as a reason, use the set phrase *λόγω της τιμής*; the rule comes in stage 12."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              "επειδή, γιατί",
+              {
+                "tr": "çünkü",
+                "en": "because"
+              },
+              "…γιατί είναι ζεστό."
+            ],
+            [
+              "αφού, καθώς",
+              {
+                "tr": "madem, -diği için",
+                "en": "since, as"
+              },
+              "Αφού σ' αρέσει,…"
+            ],
+            [
+              "γι' αυτό",
+              {
+                "tr": "bu yüzden",
+                "en": "that's why"
+              },
+              "…γι' αυτό το παίρνω."
+            ],
+            [
+              "αν και, παρόλο που",
+              {
+                "tr": "-diği hâlde",
+                "en": "although"
+              },
+              "Αν και είναι ακριβό,…"
+            ],
+            [
+              "παρά + …",
+              {
+                "tr": "-e rağmen",
+                "en": "despite"
+              },
+              "Παρά την τιμή,…"
+            ],
+            [
+              "ενώ",
+              {
+                "tr": "oysa, -ken",
+                "en": "whereas"
+              },
+              "…, ενώ εγώ όχι."
+            ]
+          ],
+          "note": {
+            "tr": "*Αν και* ile başlayan cümleden sonra ayrıca *αλλά* koyma.",
+            "en": "After a clause with *αν και*, do not add *αλλά*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Το παλτό είναι στενό, γι' αυτό το αλλάζω.",
+              "tr": "Palto dar, bu yüzden değiştiriyorum.",
+              "en": "The coat is tight, so I'm exchanging it."
+            },
+            {
+              "el": "Αφού έχει εκπτώσεις, παίρνουμε και παπούτσια.",
+              "tr": "Madem indirim var, ayakkabı da alıyoruz.",
+              "en": "Since there are sales, we're getting shoes too."
+            },
+            {
+              "el": "Παρόλο που έχει έκπτωση, δεν το αγοράζω.",
+              "tr": "İndirimde olmasına rağmen almıyorum.",
+              "en": "Even though it's reduced, I'm not buying it."
+            },
+            {
+              "el": "Εγώ κοιτάζω την τιμή, ενώ η Σελίν κοιτάζει το χρώμα.",
+              "tr": "Ben fiyata bakarım, Selin ise renge.",
+              "en": "I look at the price, whereas Selin looks at the colour."
+            },
+            {
+              "el": "Δεν το παίρνω λόγω της τιμής.",
+              "tr": "Fiyatı yüzünden almıyorum.",
+              "en": "I'm not buying it because of the price."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b1/ch03-psonia",
+            "oknos-b1/ch03-ekptosi",
+            "oknos-b1/ch03-prosfora",
+            "oknos-b1/ch03-timi",
+            "oknos-b1/ch03-akrivos",
+            "oknos-b1/ch03-ftinos",
+            "oknos-b1/ch03-apodeixi",
+            "oknos-b1/ch03-tameio",
+            "oknos-b1/ch03-katanalotis",
+            "oknos-b1/ch03-spatali",
+            "oknos-b1/ch03-palto",
+            "oknos-b1/ch03-forema",
+            "oknos-b1/ch03-papoutsia",
+            "oknos-b1/ch03-noumero",
+            "oknos-b1/ch03-dokimazo",
+            "oknos-b1/ch03-dokimastirio",
+            "oknos-b1/ch03-allazo",
+            "oknos-b1/ch03-fardys",
+            "oknos-b1/ch03-stenos",
+            "oknos-b1/ch03-makrys",
+            "oknos-b1/ch03-vyssinis",
+            "oknos-b1/ch03-thalassis",
+            "oknos-b1/ch03-tsigkounis",
+            "oknos-b1/ch03-paraponiaris"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Türkçe burada işine yarar.** *Μου αρέσει* tıpkı «hoşuma gidiyor» gibi kurulur; «seviyorum, beğeniyorum» diye düşünme. *Πιο* «daha», *από* ise «-den» gibidir: *πιο φτηνό από αυτό* «bundan daha ucuz». *Όσο… τόσο* de «ne kadar… o kadar» ya da «-dıkça» demektir.",
+          "en": "**Think «pleases», not «like».** *Μου αρέσουν τα παπούτσια* is built like «the shoes please me», so the verb follows the shoes. *Πιο… από* works like «more… than», and *όσο… τόσο* is English «the more…, the more…»."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Sık yapılan hatalar.** «Με αρέσει» değil, *μου αρέσει*. «Μου αρέσει τα παπούτσια» değil, *μου αρέσουν τα παπούτσια*. «Πιο καλύτερο» değil, *καλύτερο*. «Αν και είναι ακριβό, αλλά το παίρνω» değil, *Αν και είναι ακριβό, το παίρνω*. «Παρά της τιμής» değil, *παρά την τιμή*.",
+          "en": "**Typical mistakes.** Not «με αρέσει» but *μου αρέσει*. Not «μου αρέσει τα παπούτσια» but *μου αρέσουν τα παπούτσια*. Not «πιο καλύτερο» but *καλύτερο*. Not «Αν και είναι ακριβό, αλλά το παίρνω» but *Αν και είναι ακριβό, το παίρνω*. Not «παρά της τιμής» but *παρά την τιμή*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda: metinleri karşılaştırıp tablo doldurmak.** İki ya da üç kısa metin okur, tabloya her biri için bilgi yazarsın. Önce satır başlıklarını oku, sonra her metinde yalnızca o bilgiyi ara. Metinde birden çok sayı olur: eski fiyat, yeni fiyat, kargo, gün sayısı. Soru hangisini istiyorsa onu yaz. Cevabı kısa tut: bir sayı ya da bir iki kelime yeter.",
+          "en": "**In the exam: comparing texts and completing a table.** You read two or three short texts and fill in the table for each. Read the row headings first, then look in each text for just that information. There will be several numbers: old price, new price, delivery, number of days. Write the one the row asks for. Keep answers short: a number or a word or two is enough.",
+          "exam_task": "b1keg.reading.compare"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch03-try-adj",
+            "oknos-b1/ch03-try-colour",
+            "oknos-b1/ch03-try-compare",
+            "oknos-b1/ch03-try-aresei",
+            "oknos-b1/ch03-try-reason"
+          ]
+        }
+      ]
+    }
+  ]
+}

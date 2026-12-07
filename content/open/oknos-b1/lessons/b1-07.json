@@ -1,0 +1,872 @@
+{
+  "id": "oknos-b1.b1-07",
+  "curriculum": "oknos-b1",
+  "stage": "b1-07",
+  "level": "B1",
+  "title": {
+    "tr": "Biz küçükken: eski fotoğraflar, uzun yollar ve köye gelen asfalt",
+    "en": "When we were young: old photos, long walks and the day the asphalt came"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde çocukluğunu anlatmayı öğreneceksin: eskiden hayat nasıldı, neler yapardın, bir gün ne oldu. Eski bir fotoğrafı betimleyecek ve geçmişi bugünle karşılaştıracaksın.\n\nAnahtar nokta: Yunancada geçmişi anlatırken iki zaman yan yana çalışır. **Παρατατικός** (imperfekt) alışkanlığı ve arka planı verir: *πηγαίναμε* «giderdik, gidiyorduk». **Αόριστος** (aorist) tek bir olayı verir: *πήγαμε* «gittik».",
+          "en": "In this chapter you learn to talk about your childhood: what life was like, what you used to do, and what happened one day. You will also describe an old photograph and compare the past with today.\n\nThe key point: Greek tells the past with two tenses side by side. The **παρατατικός** (imperfect) gives habits and background: *πηγαίναμε* «we used to go, we were going». The **αόριστος** (aorist) gives a single event: *πήγαμε* «we went»."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Çocukken yazları nerede geçirirdin? En sevdiğin oyun neydi? Evdeki büyüklerin kendi çocukluklarından en çok neyi anlatır?",
+          "en": "Where did you spend your summers as a child? What was your favourite game? What do the older people in your family tell most often about their own childhood?"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Büyükannenin fotoğrafları",
+        "en": "Grandma's photographs"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Ioanna okul ödevi ([[εργασία]]) için Yanya ([[Γιάννενα]]) yakınındaki bir dağ köyünde büyükannesiyle konuşuyor ve konuşmayı kaydediyor. Şunları şimdilik kalıp olarak öğren: [[Γεννήθηκα το…]] (… yılında doğdum; kuralı 8. aşamada) ve [[Κοίτα]] (bak; emir kipi 11. aşamada).\n\nYeni kelimeler: [[κοτσίδες]] saç örgüleri, [[διπλανό]] yandaki, [[ξύλο]] odun, [[σόμπα]] soba, [[ποτάμι]] dere, nehir, [[γλίστρησε]] kaydı, [[ζακέτα]] hırka, [[χωράφια]] tarlalar, [[νυχτώνει]] hava kararıyor, [[μπάλα]] top, [[πέτρες]] taşlar.",
+          "en": "For a school project ([[εργασία]]), Ioanna records a conversation with her grandmother in a mountain village near Ioannina ([[Γιάννενα]]). Learn these whole for now: [[Γεννήθηκα το…]] (I was born in…; the rule comes in stage 8) and [[Κοίτα]] (look; the imperative comes in stage 11).\n\nNew words: [[κοτσίδες]] plaits, [[διπλανό]] next, neighbouring, [[ξύλο]] a piece of wood, [[σόμπα]] stove, [[ποτάμι]] river, [[γλίστρησε]] slipped, [[ζακέτα]] cardigan, [[χωράφια]] fields, [[νυχτώνει]] it is getting dark, [[μπάλα]] ball, [[πέτρες]] stones."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Büyükannenin avlusunda bir öğleden sonra. Masada eski bir fotoğraf kutusu var.",
+            "en": "An afternoon in Grandma's yard. There is a box of old photographs on the table."
+          },
+          "lines": [
+            {
+              "who": "Ιωάννα",
+              "el": "Γιαγιά, ηχογραφώ. Πότε γεννήθηκες;",
+              "tr": "Nine, kaydediyorum. Ne zaman doğdun?",
+              "en": "Grandma, I'm recording. When were you born?"
+            },
+            {
+              "who": "Γιαγιά",
+              "el": "Γεννήθηκα το χίλια εννιακόσια εξήντα τρία, σε αυτό το χωριό. Κοίτα αυτή τη φωτογραφία.",
+              "tr": "1963 yılında, bu köyde doğdum. Şu fotoğrafa bak.",
+              "en": "I was born in 1963, in this village. Look at this photograph."
+            },
+            {
+              "who": "Ιωάννα",
+              "el": "Ποιο είναι το κοριτσάκι με τις κοτσίδες;",
+              "tr": "Örgülü küçük kız kim?",
+              "en": "Who is the little girl with plaits?"
+            },
+            {
+              "who": "Γιαγιά",
+              "el": "Εγώ είμαι! Δίπλα μου είναι ο αδελφός μου ο Λευτέρης και πίσω μας το σχολείο μας.",
+              "tr": "Benim! Yanımda kardeşim Lefteris, arkamızda da okulumuz.",
+              "en": "That's me! Next to me is my brother Lefteris, and behind us is our school."
+            },
+            {
+              "who": "Ιωάννα",
+              "el": "Ήταν κοντά στο σπίτι σας;",
+              "tr": "Evinize yakın mıydı?",
+              "en": "Was it near your house?"
+            },
+            {
+              "who": "Γιαγιά",
+              "el": "Καθόλου! Ήταν στο διπλανό χωριό. Κάθε πρωί περπατούσαμε μία ώρα για να φτάσουμε.",
+              "tr": "Hiç de değil! Yandaki köydeydi. Her sabah oraya varmak için bir saat yürürdük.",
+              "en": "Not at all! It was in the next village. Every morning we walked for an hour to get there."
+            },
+            {
+              "who": "Ιωάννα",
+              "el": "Και τον χειμώνα;",
+              "tr": "Kışın da mı?",
+              "en": "In winter too?"
+            },
+            {
+              "who": "Γιαγιά",
+              "el": "Και τον χειμώνα. Χιόνιζε, φυσούσε, εμείς πηγαίναμε. Και ο καθένας κουβαλούσε ένα ξύλο για τη σόμπα της τάξης.",
+              "tr": "Kışın da. Kar yağardı, rüzgâr eserdi, biz yine giderdik. Herkes sınıfın sobası için bir odun da taşırdı.",
+              "en": "In winter too. It would be snowing, the wind would be blowing, and still we went. And each of us carried a piece of wood for the classroom stove."
+            },
+            {
+              "who": "Γιαγιά",
+              "el": "Μια μέρα, την ώρα που περνούσαμε το ποτάμι, ο Λευτέρης γλίστρησε κι έπεσε στο νερό!",
+              "tr": "Bir gün, tam dereden geçerken, Lefteris kaydı ve suya düştü!",
+              "en": "One day, just as we were crossing the river, Lefteris slipped and fell into the water!"
+            },
+            {
+              "who": "Ιωάννα",
+              "el": "Και τι κάνατε;",
+              "tr": "Ne yaptınız peki?",
+              "en": "So what did you do?"
+            },
+            {
+              "who": "Γιαγιά",
+              "el": "Πρώτα τον βγάλαμε έξω. Ύστερα του έδωσα τη ζακέτα μου και τρέξαμε στο σπίτι. Η μάνα μας φώναζε όλο το βράδυ.",
+              "tr": "Önce onu sudan çıkardık. Sonra ona hırkamı verdim ve eve koştuk. Annemiz bütün akşam söylendi durdu.",
+              "en": "First we pulled him out. Then I gave him my cardigan and we ran home. Our mother went on shouting all evening."
+            },
+            {
+              "who": "Ιωάννα",
+              "el": "Πότε παίζατε;",
+              "tr": "Ne zaman oyun oynardınız?",
+              "en": "When did you play?"
+            },
+            {
+              "who": "Γιαγιά",
+              "el": "Το καλοκαίρι. Όσο καιρό ήταν κλειστό το σχολείο, ζούσαμε έξω. Το πρωί βοηθούσαμε στα χωράφια και το απόγευμα παίζαμε κρυφτό, ώσπου να νυχτώσει.",
+              "tr": "Yazın. Okul kapalı olduğu süre boyunca dışarıda yaşardık. Sabahları tarlalarda yardım eder, öğleden sonraları hava kararana kadar saklambaç oynardık.",
+              "en": "In summer. For as long as school was closed, we lived outdoors. In the morning we helped in the fields and in the afternoon we played hide-and-seek until it got dark."
+            },
+            {
+              "who": "Ιωάννα",
+              "el": "Παιχνίδια είχατε;",
+              "tr": "Oyuncağınız var mıydı?",
+              "en": "Did you have any toys?"
+            },
+            {
+              "who": "Γιαγιά",
+              "el": "Λίγα. Είτε φτιάχναμε μια μπάλα από παλιά ρούχα είτε παίζαμε με πέτρες.",
+              "tr": "Azdı. Ya eski kıyafetlerden top yapardık ya da taşlarla oynardık.",
+              "en": "Not many. We either made a ball out of old clothes or played with stones."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Şimdi sıra köyün tek televizyonunda ve asfaltın geldiği günde. [[καθόμασταν]] «otururduk» demek; bu tür fiillerin geçmişini şimdilik kalıp olarak al.\n\nYeni kelimeler: [[έργο]] film, [[ηρωίδα]] kadın kahraman, [[έσβησαν]] söndü, [[μηχάνημα]] iş makinesi, [[χωματόδρομος]] toprak yol, [[βροντή]] gök gürültüsü, [[εργάτες]] işçiler, [[λουκουμάδες]] lokma tatlısı, [[άδειασε]] boşaldı, [[ευκαιρίες]] fırsatlar, [[μου λείπει]] özlüyorum.",
+          "en": "Now for the village's only television and the day the asphalt arrived. [[καθόμασταν]] means «we used to sit»; take the past of verbs like this as a set form for now.\n\nNew words: [[έργο]] film, [[ηρωίδα]] heroine, [[έσβησαν]] went out, [[μηχάνημα]] a big machine, [[χωματόδρομος]] dirt road, [[βροντή]] thunder, [[εργάτες]] workmen, [[λουκουμάδες]] honey doughnuts, [[άδειασε]] emptied, [[ευκαιρίες]] opportunities, [[μου λείπει]] I miss it."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Ioanna kutudan iki fotoğraf daha çıkarıyor.",
+            "en": "Ioanna takes two more photographs out of the box."
+          },
+          "lines": [
+            {
+              "who": "Ιωάννα",
+              "el": "Τηλεόραση βλέπατε;",
+              "tr": "Televizyon izler miydiniz?",
+              "en": "Did you watch television?"
+            },
+            {
+              "who": "Γιαγιά",
+              "el": "Στο χωριό υπήρχε μόνο μία, στο καφενείο του Θανάση. Το Σάββατο το βράδυ πήγαινε εκεί όλο το χωριό.",
+              "tr": "Köyde yalnızca bir tane vardı, Thanasis'in kahvehanesinde. Cumartesi akşamları bütün köy oraya giderdi.",
+              "en": "There was only one in the village, in Thanasis's café. On Saturday evenings the whole village went there."
+            },
+            {
+              "who": "Γιαγιά",
+              "el": "Οι άντρες έπιναν καφέ, οι γυναίκες κουβαλούσαν καρέκλες από το σπίτι κι εμείς τα παιδιά καθόμασταν κάτω.",
+              "tr": "Erkekler kahve içer, kadınlar evden sandalye taşır, biz çocuklar da yere otururduk.",
+              "en": "The men drank coffee, the women carried chairs from home, and we children sat on the floor."
+            },
+            {
+              "who": "Γιαγιά",
+              "el": "Μια φορά, την ώρα που η ηρωίδα του έργου άνοιγε ένα γράμμα, ξαφνικά έσβησαν όλα τα φώτα. Ακόμα θέλω να μάθω τι έγραφε!",
+              "tr": "Bir keresinde, tam filmin kadın kahramanı bir mektubu açarken, birdenbire bütün ışıklar söndü. Mektupta ne yazdığını hâlâ merak ederim!",
+              "en": "Once, just as the heroine of the film was opening a letter, all the lights suddenly went out. I still want to know what it said!"
+            },
+            {
+              "who": "Ιωάννα",
+              "el": "Σ' αυτή τη φωτογραφία βλέπω πολύ κόσμο κι ένα μεγάλο μηχάνημα. Τι γίνεται εδώ;",
+              "tr": "Bu fotoğrafta çok kalabalık ve büyük bir makine görüyorum. Burada ne oluyor?",
+              "en": "In this photo I can see a lot of people and a big machine. What's going on here?"
+            },
+            {
+              "who": "Γιαγιά",
+              "el": "Είναι η μέρα που έφτασε η άσφαλτος, τον Αύγουστο του εβδομήντα πέντε. Μέχρι τότε είχαμε μόνο έναν χωματόδρομο και το λεωφορείο περνούσε δύο φορές την εβδομάδα.",
+              "tr": "Asfaltın geldiği gün, 1975 Ağustos'unda. O zamana kadar yalnızca bir toprak yolumuz vardı ve otobüs haftada iki kez geçerdi.",
+              "en": "That's the day the asphalt arrived, in August 1975. Until then we only had a dirt road, and the bus came through twice a week."
+            },
+            {
+              "who": "Ιωάννα",
+              "el": "Τι θυμάσαι από εκείνη τη μέρα;",
+              "tr": "O günden ne hatırlıyorsun?",
+              "en": "What do you remember about that day?"
+            },
+            {
+              "who": "Γιαγιά",
+              "el": "Θυμάμαι ότι έκανε πολλή ζέστη. Έτρωγα καρπούζι στην αυλή, όταν άκουσα έναν δυνατό θόρυβο. Στην αρχή νόμιζα ότι ήταν βροντή.",
+              "tr": "Çok sıcak olduğunu hatırlıyorum. Avluda karpuz yiyordum ki güçlü bir gürültü duydum. Önce gök gürültüsü sandım.",
+              "en": "I remember it was very hot. I was eating watermelon in the yard when I heard a loud noise. At first I thought it was thunder."
+            },
+            {
+              "who": "Γιαγιά",
+              "el": "Τρέξαμε όλοι στον δρόμο. Εμείς τα παιδιά ακολουθούσαμε το μηχάνημα, ώσπου να σταματήσει. Στο μεταξύ η μάνα μου έφτιαχνε λουκουμάδες για τους εργάτες.",
+              "tr": "Hepimiz yola koştuk. Biz çocuklar makine durana kadar peşinden yürüdük. Bu arada annem işçiler için lokma yapıyordu.",
+              "en": "We all ran out to the road. We children followed the machine until it stopped. Meanwhile my mother was making honey doughnuts for the workmen."
+            },
+            {
+              "who": "Ιωάννα",
+              "el": "Και μετά άλλαξαν όλα;",
+              "tr": "Sonra her şey değişti mi?",
+              "en": "And did everything change after that?"
+            },
+            {
+              "who": "Γιαγιά",
+              "el": "Σιγά σιγά. Ήρθαν αυτοκίνητα, ψυγεία, μια τηλεόραση σε κάθε σπίτι. Ωστόσο, από τον ίδιο δρόμο έφυγαν πολλοί νέοι για τα Γιάννενα και την Αθήνα. Τελικά το χωριό σχεδόν άδειασε.",
+              "tr": "Yavaş yavaş. Arabalar, buzdolapları, her eve bir televizyon geldi. Ne var ki aynı yoldan pek çok genç Yanya'ya ve Atina'ya gitti. Sonunda köy neredeyse boşaldı.",
+              "en": "Little by little. Cars came, fridges, a television in every house. However, by the same road many young people left for Ioannina and Athens. In the end the village almost emptied."
+            },
+            {
+              "who": "Ιωάννα",
+              "el": "Η ζωή τότε ήταν καλύτερη από σήμερα;",
+              "tr": "O zamanki hayat bugünkünden daha mı iyiydi?",
+              "en": "Was life better then than it is today?"
+            },
+            {
+              "who": "Γιαγιά",
+              "el": "Ήταν πολύ πιο δύσκολη. Εσείς σήμερα έχετε περισσότερες ευκαιρίες. Τότε όμως ξέραμε όλους τους γείτονες και κανείς δεν έτρωγε μόνος του. Αυτό μου λείπει.",
+              "tr": "Çok daha zordu. Sizin bugün daha çok fırsatınız var. Ama o zaman bütün komşuları tanırdık ve kimse yemeğini yalnız yemezdi. Bunu özlüyorum.",
+              "en": "It was much harder. You have more opportunities today. But back then we knew all our neighbours, and nobody ate alone. That's what I miss."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Diyaloglara göre:",
+          "en": "According to the dialogues:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch07-q-school",
+            "oknos-b1/ch07-q-road"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Παρατατικός: έπαιζα, μιλούσα, έτρωγα",
+        "en": "The imperfect: έπαιζα, μιλούσα, έτρωγα"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Παρατατικός, süren ya da tekrarlanan geçmişi anlatır. **Şimdiki zaman gövdesinden** kurulur: *παίζ-ω → έ-παιζ-α*.\n**-ω fiilleri:** ekler *-α, -ες, -ε, -αμε, -ατε, -αν*. Vurgu sondan üçüncü hecededir. Fiil kısaysa bu heceyi sağlamak için başa vurgulu **έ-** gelir: *έπαιζα*. Ek uzayınca vurgu gövdeye düşer ve *έ-* kalkar: *παίζαμε*.\n*Λέω, τρώω, ακούω* araya **-γ-** alır: *έλεγα, έτρωγα, άκουγα*.\n**-άω ve -ώ fiilleri:** **-ούσα** eki gelir ve vurgu hep *ού* üzerindedir: *μιλούσα, μπορούσα*.",
+          "en": "The imperfect tells about a past that went on or was repeated. It is built on the **present stem**: *παίζ-ω → έ-παιζ-α*.\n**Verbs in -ω:** the endings are *-α, -ες, -ε, -αμε, -ατε, -αν*. The stress is on the third syllable from the end. A short verb adds a stressed **έ-** to make that syllable: *έπαιζα*. When the ending is longer, the stress falls on the stem and *έ-* goes: *παίζαμε*.\n*Λέω, τρώω, ακούω* add **-γ-**: *έλεγα, έτρωγα, άκουγα*.\n**Verbs in -άω and -ώ:** they take **-ούσα**, and the stress always stays on *ού*: *μιλούσα, μπορούσα*."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "-ω fiilleri",
+            "en": "Verbs in -ω"
+          },
+          "head": [
+            "",
+            "παίζω",
+            "διαβάζω",
+            "τρώω",
+            "λέω"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "έπαιζα",
+              "διάβαζα",
+              "έτρωγα",
+              "έλεγα"
+            ],
+            [
+              "εσύ",
+              "έπαιζες",
+              "διάβαζες",
+              "έτρωγες",
+              "έλεγες"
+            ],
+            [
+              "αυτός, αυτή",
+              "έπαιζε",
+              "διάβαζε",
+              "έτρωγε",
+              "έλεγε"
+            ],
+            [
+              "εμείς",
+              "παίζαμε",
+              "διαβάζαμε",
+              "τρώγαμε",
+              "λέγαμε"
+            ],
+            [
+              "εσείς",
+              "παίζατε",
+              "διαβάζατε",
+              "τρώγατε",
+              "λέγατε"
+            ],
+            [
+              "αυτοί, αυτές",
+              "έπαιζαν",
+              "διάβαζαν",
+              "έτρωγαν",
+              "έλεγαν"
+            ]
+          ],
+          "note": {
+            "tr": "Konuşmada «onlar» için *-ανε* de duyarsın: *παίζανε, διαβάζανε, τρώγανε, λέγανε*.",
+            "en": "In speech you also hear *-ανε* for «they»: *παίζανε, διαβάζανε, τρώγανε, λέγανε*."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "-άω ve -ώ fiilleri",
+            "en": "Verbs in -άω and -ώ"
+          },
+          "head": [
+            "",
+            "μιλάω",
+            "περπατάω",
+            "μπορώ"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "μιλούσα",
+              "περπατούσα",
+              "μπορούσα"
+            ],
+            [
+              "εσύ",
+              "μιλούσες",
+              "περπατούσες",
+              "μπορούσες"
+            ],
+            [
+              "αυτός, αυτή",
+              "μιλούσε",
+              "περπατούσε",
+              "μπορούσε"
+            ],
+            [
+              "εμείς",
+              "μιλούσαμε",
+              "περπατούσαμε",
+              "μπορούσαμε"
+            ],
+            [
+              "εσείς",
+              "μιλούσατε",
+              "περπατούσατε",
+              "μπορούσατε"
+            ],
+            [
+              "αυτοί, αυτές",
+              "μιλούσαν",
+              "περπατούσαν",
+              "μπορούσαν"
+            ]
+          ],
+          "note": {
+            "tr": "*-άω* fiillerinin konuşma dilinde ikinci bir biçimi de var: *μίλαγα, περπάταγα, μιλάγαμε*. *Μπορώ* gibi fiillerde bu biçim yoktur.",
+            "en": "Verbs in *-άω* also have a colloquial form: *μίλαγα, περπάταγα, μιλάγαμε*. Verbs like *μπορώ* do not."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Ezberlenecek biçimler",
+            "en": "Forms to learn by heart"
+          },
+          "head": [
+            {
+              "tr": "şimdiki zaman",
+              "en": "present"
+            },
+            "παρατατικός"
+          ],
+          "rows": [
+            [
+              "είμαι",
+              "ήμουν"
+            ],
+            [
+              "έχω",
+              "είχα"
+            ],
+            [
+              "θέλω",
+              "ήθελα"
+            ],
+            [
+              "ξέρω",
+              "ήξερα"
+            ],
+            [
+              "πάω, πηγαίνω",
+              "πήγαινα"
+            ],
+            [
+              "περιμένω",
+              "περίμενα"
+            ],
+            [
+              "υπάρχω",
+              "υπήρχα"
+            ]
+          ],
+          "note": {
+            "tr": "Baştaki *ή-* vurgu kayınca düşer: *ήθελα* ama *θέλαμε*; *ήξερα* ama *ξέραμε*. *Είχα* ise hep *ει-* ile kalır: *είχαμε*.",
+            "en": "The *ή-* drops when the stress moves: *ήθελα* but *θέλαμε*; *ήξερα* but *ξέραμε*. *Είχα* keeps its *ει-*: *είχαμε*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Όταν ήμουν μικρή, έπαιζα στην αυλή κάθε απόγευμα.",
+              "tr": "Küçükken her öğleden sonra avluda oynardım.",
+              "en": "When I was little, I used to play in the yard every afternoon."
+            },
+            {
+              "el": "Όταν ζούσαμε στη Σμύρνη, τρώγαμε κάθε Κυριακή με τη γιαγιά μου.",
+              "tr": "İzmir'de yaşarken her pazar ninemle yemek yerdik.",
+              "en": "When we lived in Izmir, we used to eat with my grandmother every Sunday."
+            },
+            {
+              "el": "Ο παππούς μάς έλεγε ιστορίες και εμείς ακούγαμε.",
+              "tr": "Dedem bize hikâyeler anlatırdı, biz de dinlerdik.",
+              "en": "Grandpa would tell us stories and we would listen."
+            },
+            {
+              "el": "Στο χωριό ξέραμε όλους τους γείτονες.",
+              "tr": "Köyde bütün komşuları tanırdık.",
+              "en": "In the village we knew all the neighbours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Παρατατικός mı, αόριστος mu?",
+        "en": "Imperfect or aorist?"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "İki zaman da geçmiştir. Fark **ne zaman** olduğunda değil, olaya **nasıl baktığında**.\n**Παρατατικός:** alışkanlık, arka plan, süren iş. *Κάθε καλοκαίρι πηγαίναμε. Έκανε ζέστη. Έτρωγα καρπούζι.*\n**Αόριστος:** bir kez olup biten olay; hikâyeyi ileri götürür. *Μια μέρα ήρθε η άσφαλτος. Άκουσα έναν θόρυβο.*\nHikâyede sahneyi παρατατικός kurar, olayları αόριστος anlatır.",
+          "en": "Both tenses are past. The difference is not **when** something happened but **how you look at it**.\n**Imperfect:** a habit, the background, something in progress. *Κάθε καλοκαίρι πηγαίναμε. Έκανε ζέστη. Έτρωγα καρπούζι.*\n**Aorist:** something that happened once and was complete; it moves the story forward. *Μια μέρα ήρθε η άσφαλτος. Άκουσα έναν θόρυβο.*\nIn a story the imperfect sets the scene and the aorist tells what happened."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "παρατατικός",
+            "αόριστος"
+          ],
+          "rows": [
+            [
+              "πηγαίνω",
+              "πήγαινα",
+              "πήγα"
+            ],
+            [
+              "παίζω",
+              "έπαιζα",
+              "έπαιξα"
+            ],
+            [
+              "περπατάω",
+              "περπατούσα",
+              "περπάτησα"
+            ],
+            [
+              "τρώω",
+              "έτρωγα",
+              "έφαγα"
+            ],
+            [
+              "βλέπω",
+              "έβλεπα",
+              "είδα"
+            ],
+            [
+              "λέω",
+              "έλεγα",
+              "είπα"
+            ]
+          ],
+          "note": {
+            "tr": "*Είμαι* ve *έχω* fiillerinin tek geçmişi var: *ήμουν, είχα*. *Κάνω* fiilinde iki biçim aynıdır: *έκανα*.",
+            "en": "*Είμαι* and *έχω* have only one past: *ήμουν, είχα*. For *κάνω* the two forms are the same: *έκανα*."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "İpucu veren sözler",
+            "en": "Words that give a clue"
+          },
+          "head": [
+            "παρατατικός",
+            "αόριστος"
+          ],
+          "rows": [
+            [
+              "κάθε καλοκαίρι",
+              "μια μέρα"
+            ],
+            [
+              "συνήθως",
+              "μια φορά"
+            ],
+            [
+              "συχνά, πάντα",
+              "ξαφνικά"
+            ],
+            [
+              "όλο το βράδυ",
+              "τελικά"
+            ]
+          ],
+          "note": {
+            "tr": "Bunlar ipucudur, kural değil. *Δύο φορές την εβδομάδα* bir alışkanlıktır (*περνούσε*). Süresi belli, bitmiş bir dönemi tek parça anlatırsan aorist gelir: *Έμεινα δύο χρόνια στην Αθήνα.*",
+            "en": "These are clues, not rules. *Δύο φορές την εβδομάδα* is a habit (*περνούσε*). A finished period of a stated length, seen as one whole, takes the aorist: *Έμεινα δύο χρόνια στην Αθήνα.*"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Κάθε καλοκαίρι πηγαίναμε στο χωριό. Μια χρονιά πήγαμε στη θάλασσα.",
+              "tr": "Her yaz köye giderdik. Bir yıl denize gittik.",
+              "en": "Every summer we used to go to the village. One year we went to the sea."
+            },
+            {
+              "el": "Ο παππούς έπινε τον καφέ του. Ξαφνικά ακούσαμε έναν θόρυβο.",
+              "tr": "Dedem kahvesini içiyordu. Birden bir gürültü duyduk.",
+              "en": "Grandpa was drinking his coffee. Suddenly we heard a noise."
+            },
+            {
+              "el": "Χθες βρήκα μια παλιά φωτογραφία και την έδειξα στη μαμά μου.",
+              "tr": "Dün eski bir fotoğraf buldum ve annime gösterdim.",
+              "en": "Yesterday I found an old photo and showed it to my mum."
+            },
+            {
+              "el": "Το λεωφορείο περνούσε στις οχτώ, αλλά εκείνη τη μέρα δεν πέρασε.",
+              "tr": "Otobüs sekizde geçerdi ama o gün geçmedi.",
+              "en": "The bus used to come at eight, but that day it didn't."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Zaman yan cümleleri: όταν, ενώ, μέχρι να",
+        "en": "Time clauses: όταν, ενώ, μέχρι να"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Türkçede zaman anlamı fiilin sonuna eklenir (*-ken, -ince, -ene kadar*). Yunancada bağlaç **yan cümlenin başında** durur.\nGeçmişte zamanları şöyle seç: iki iş aynı anda sürüyorsa iki παρατατικός; süren bir işi bir olay bölüyorsa παρατατικός + αόριστος; olaylar art arda geliyorsa iki αόριστος.\n**Μέχρι να** ve **ώσπου να** (-ene kadar) her zaman *να* ve basit biçimle kurulur, geçmişte bile: *ώσπου να σταματήσει*.",
+          "en": "The conjunction stands **at the start of its clause**.\nIn the past, choose the tenses like this: two actions running side by side take two imperfects; an event that breaks into an action takes imperfect + aorist; events one after another take two aorists.\n**Μέχρι να** and **ώσπου να** (until) always take *να* and the simple (perfective) form, even in the past: *ώσπου να σταματήσει*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "bağlaç",
+              "en": "conjunction"
+            },
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              "όταν",
+              {
+                "tr": "-ince, -dığında",
+                "en": "when, whenever"
+              },
+              "όταν ήμουν μικρή"
+            ],
+            [
+              "ενώ",
+              {
+                "tr": "-ken",
+                "en": "while"
+              },
+              "ενώ έτρωγα"
+            ],
+            [
+              "όσο καιρό",
+              {
+                "tr": "-dığı süre boyunca",
+                "en": "for as long as, all the time that"
+              },
+              "όσο καιρό έμενα εκεί"
+            ],
+            [
+              "την ώρα που",
+              {
+                "tr": "tam -ken",
+                "en": "just as"
+              },
+              "την ώρα που έφευγα"
+            ],
+            [
+              "μέχρι να",
+              {
+                "tr": "-ene kadar",
+                "en": "until"
+              },
+              "μέχρι να έρθει"
+            ],
+            [
+              "ώσπου να",
+              {
+                "tr": "-ene kadar",
+                "en": "until"
+              },
+              "ώσπου να νυχτώσει"
+            ]
+          ],
+          "note": {
+            "tr": "İki tarafta da παρατατικός olunca *όταν* «-dığı her seferde» anlamına gelir: *όταν έβρεχε, παίζαμε μέσα*. Kısa süreler için *όση ώρα* da denir. İsimden önce *να* gelmez: *μέχρι το βράδυ*. Gelecekten söz eden *όταν* (*όταν μεγαλώσω*) 8. aşamada *θα* ile birlikte gelecek.",
+            "en": "With the imperfect on both sides, *όταν* means «whenever»: *όταν έβρεχε, παίζαμε μέσα*. For a short span you can also say *όση ώρα*. Before a noun there is no *να*: *μέχρι το βράδυ*. *Όταν* about the future (*όταν μεγαλώσω*) comes in stage 8, together with *θα*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ενώ η μητέρα μου μαγείρευε, εγώ διάβαζα.",
+              "tr": "Annem yemek yaparken ben ders çalışıyordum.",
+              "en": "While my mother was cooking, I was reading."
+            },
+            {
+              "el": "Την ώρα που έβγαινα από το σπίτι, χτύπησε το τηλέφωνο.",
+              "tr": "Tam evden çıkarken telefon çaldı.",
+              "en": "Just as I was leaving the house, the phone rang."
+            },
+            {
+              "el": "Όσο καιρό μέναμε στο χωριό, δεν βλέπαμε καθόλου τηλεόραση.",
+              "tr": "Köyde kaldığımız süre boyunca hiç televizyon izlemezdik.",
+              "en": "All the time we were living in the village, we never watched television."
+            },
+            {
+              "el": "Περιμέναμε στην πλατεία μέχρι να έρθει το λεωφορείο.",
+              "tr": "Otobüs gelene kadar meydanda bekledik.",
+              "en": "We waited in the square until the bus came."
+            },
+            {
+              "el": "Όταν έβρεχε, παίζαμε μέσα στο σπίτι.",
+              "tr": "Yağmur yağdığında evin içinde oynardık.",
+              "en": "Whenever it rained, we played indoors."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Hikâyeyi bağlamak: πρώτα, μετά, ωστόσο",
+        "en": "Linking a story: πρώτα, μετά, ωστόσο"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Kısa cümleleri art arda dizmek yerine bağlayıcılarla bir hikâye kur. Sırayı *πρώτα, μετά, ύστερα, τελικά* gösterir. Aynı sırada olan başka bir işi *στο μεταξύ* verir. Karşıtlık için *ωστόσο* kullanılır; *όμως* sözcüğünden biraz daha resmîdir. İki seçenek için *είτε… είτε* kullan; Türkçedeki karşılığı «ya… ya» veya «ister… ister»dir.",
+          "en": "Instead of a row of short sentences, build a story with linking words. *Πρώτα, μετά, ύστερα, τελικά* show the order. *Στο μεταξύ* brings in what was happening in the meantime. *Ωστόσο* marks a contrast and is a little more formal than *όμως*. For two alternatives use *είτε… είτε*: «either… or» or «whether… or»."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "bağlayıcı",
+              "en": "linker"
+            },
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "πρώτα",
+              {
+                "tr": "önce, ilk olarak",
+                "en": "first"
+              }
+            ],
+            [
+              "μετά, ύστερα",
+              {
+                "tr": "sonra",
+                "en": "then, afterwards"
+              }
+            ],
+            [
+              "στο μεταξύ",
+              {
+                "tr": "bu arada",
+                "en": "meanwhile"
+              }
+            ],
+            [
+              "τελικά",
+              {
+                "tr": "sonunda",
+                "en": "in the end"
+              }
+            ],
+            [
+              "ωστόσο",
+              {
+                "tr": "yine de, ne var ki",
+                "en": "however"
+              }
+            ],
+            [
+              "είτε… είτε",
+              {
+                "tr": "ya… ya, ister… ister",
+                "en": "either… or, whether… or"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "*Μετά* bir isimle de kullanılır: *μετά το σχολείο* (okuldan sonra). *Ωστόσο* genellikle cümlenin başında gelir ve ardından virgül konur.",
+            "en": "*Μετά* can also take a noun: *μετά το σχολείο* (after school). *Ωστόσο* usually opens the sentence and is followed by a comma."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Πρώτα βοηθούσαμε στον κήπο και μετά παίζαμε.",
+              "tr": "Önce bahçede yardım eder, sonra oynardık.",
+              "en": "First we helped in the garden and then we played."
+            },
+            {
+              "el": "Είτε έβρεχε είτε χιόνιζε, πηγαίναμε στο σχολείο.",
+              "tr": "İster yağmur yağsın ister kar, okula giderdik.",
+              "en": "Whether it rained or snowed, we went to school."
+            },
+            {
+              "el": "Η ζωή ήταν δύσκολη. Ωστόσο, γελούσαμε πολύ.",
+              "tr": "Hayat zordu. Yine de çok gülerdik.",
+              "en": "Life was hard. However, we laughed a lot."
+            },
+            {
+              "el": "Ψάξαμε παντού και τελικά βρήκαμε τις φωτογραφίες.",
+              "tr": "Her yeri aradık ve sonunda fotoğrafları bulduk.",
+              "en": "We looked everywhere and in the end we found the photos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b1/ch07-anamnisi",
+            "oknos-b1/ch07-thymamai",
+            "oknos-b1/ch07-thymizo",
+            "oknos-b1/ch07-paidikos",
+            "oknos-b1/ch07-parelthon",
+            "oknos-b1/ch07-kapote",
+            "oknos-b1/ch07-synithizo",
+            "oknos-b1/ch07-chorio",
+            "oknos-b1/ch07-giagia",
+            "oknos-b1/ch07-paichnidi",
+            "oknos-b1/ch07-dekaetia",
+            "oknos-b1/ch07-fotografia",
+            "oknos-b1/ch07-allagi",
+            "oknos-b1/ch07-xafnika",
+            "oknos-b1/ch07-palios",
+            "oknos-b1/ch07-kafeneio",
+            "oknos-b1/ch07-avli",
+            "oknos-b1/ch07-megalono",
+            "oknos-b1/ch07-kouvalao",
+            "oknos-b1/ch07-asfaltos",
+            "oknos-b1/ch07-kryfto",
+            "oknos-b1/ch07-ostoso",
+            "oknos-b1/ch07-ichografo"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**Eski bir fotoğrafı anlatmak.** Yeri söyle: [[στη μέση]] ortada, [[αριστερά]] solda, [[δεξιά]] sağda, [[μπροστά]] önde, [[πίσω]] arkada. Fotoğrafta gördüğünü şimdiki zamanla anlat (*Δεξιά είναι ο παππούς*), o günlerin hayatını παρατατικός ile (*Τότε δούλευε στα χωράφια*). Karşılaştırmak için: *Τότε… ενώ σήμερα…*, *πιο… από*.",
+          "en": "**Describing an old photograph.** Say where things are: [[στη μέση]] in the middle, [[αριστερά]] on the left, [[δεξιά]] on the right, [[μπροστά]] in front, [[πίσω]] behind. Describe what you see in the present (*Δεξιά είναι ο παππούς*) and life in those days in the imperfect (*Τότε δούλευε στα χωράφια*). To compare: *Τότε… ενώ σήμερα…*, *πιο… από*."
+        },
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**-ırdı, -iyordu → παρατατικός; -di → αόριστος.** *Oynardım* ve *oynuyordum* için *έπαιζα*, *oynadım* için çoğu zaman *έπαιξα*. Cümleyi Türkçe düşünürken «giderdik» diyebiliyorsan *πηγαίναμε* de. Dikkat: Türkçede «Her yaz köye gittik» de denebilir; Yunancada tekrar eden iş yine παρατατικός ister.",
+          "en": "**«Used to» and «was doing» → imperfect.** *I used to play* and *I was playing* are both *έπαιζα*. Be careful with the English simple past: in «we went there every summer» it is a habit, so Greek needs *πηγαίναμε*, not *πήγαμε*."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Vurguya ve έ- harfine dikkat.** «μίλουσα» değil *μιλούσα*; «έπαιζαμε» değil *παίζαμε*; «ήθελαμε» değil *θέλαμε*. Alışkanlıkta aorist kullanma: «Κάθε μέρα διάβασα» değil *Κάθε μέρα διάβαζα*. Fiilden önce *μέχρι* her zaman *να* ister: «μέχρι έρθει» değil *μέχρι να έρθει*.",
+          "en": "**Watch the stress and the έ-.** Not «μίλουσα» but *μιλούσα*; not «έπαιζαμε» but *παίζαμε*; not «ήθελαμε» but *θέλαμε*. Do not use the aorist for a habit: not «Κάθε μέρα διάβασα» but *Κάθε μέρα διάβαζα*. Before a verb, *μέχρι* always needs *να*: not «μέχρι έρθει» but *μέχρι να έρθει*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda: bir röportajı dinleyip not almak.** Yaşlı biri hayatını anlatır, sen tabloya kısa notlar yazarsın. Dinlemeden önce satırları oku: yıl mı, sayı mı, yer mi aranıyor? *Τότε / σήμερα* ve *στην αρχή / αργότερα* gibi sözler hangi sütuna yazacağını gösterir. Konuşan kendini düzeltirse (*όχι, λάθος…*) son söylediği geçerlidir. Tam cümle yazma, bir iki kelime yeter.",
+          "en": "**In the exam: taking notes from an interview.** An older person talks about their life and you write short notes in a table. Read the rows before you listen: is it a year, a number or a place you need? Words such as *τότε / σήμερα* and *στην αρχή / αργότερα* tell you which column. If the speaker corrects themselves (*όχι, λάθος…*), the last version counts. A word or two is enough; no full sentences.",
+          "exam_task": "b1keg.listening.notes"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch07-try-forms",
+            "oknos-b1/ch07-try-aspect",
+            "oknos-b1/ch07-try-until",
+            "oknos-b1/ch07-try-linkers"
+          ]
+        }
+      ]
+    }
+  ]
+}

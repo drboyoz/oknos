@@ -1,0 +1,445 @@
+{
+ "curriculum": "oknos-b2",
+ "status": "approved by the maintainer on 2026-12-07",
+ "written": "2026-12-07",
+ "sources": [
+  "knowledge/syllabus/B2.json and knowledge/grammar-index-B2.json (what the B2 coursebooks teach)",
+  "knowledge/grammar-additions-B2.json and knowledge/functions-gaps-B2.json (what the official programme adds)",
+  "exams/b2-keg.json"
+ ],
+ "grammar_order_check": "I went through the stages in order. For each one I checked that its grammar lines and set phrases use only forms from earlier stages or from 'a2:' (Oknos A1–B1). Any form taught later, such as -μένος participles, ας, θα + imperfect, -ής adjectives or the perfect tense, appears only as a fixed phrase in set_phrases with a pointer to the stage that teaches it. One known departure from the book order: word order (clitics with θα) comes in b2-04, a little before its 'middle' position in the book.",
+ "stages": [
+  {
+   "stage": "b2-01",
+   "objectives": [
+    "Tell the story of a family's move to a new place with completed and ongoing past actions",
+    "Introduce yourself and others, including origin and background",
+    "Describe a photo of people and predict what a text about them will say",
+    "Name people by origin and trade, and shops by what they sell"
+   ],
+   "grammar": [
+    "Active and passive aorist review, irregular stems: ήρθα, βρέθηκα, γεννήθηκε",
+    "Aorist of compound verbs with the augment inside the verb: υπέγραψε, παρέμεινε, συνέβη, κατέγραψε",
+    "Active and passive imperfect for habits and background: ζούσαμε, λεγόταν, κάθε καλοκαίρι",
+    "Choosing aspect in a story: έμενε εκεί όταν γνωρίστηκαν",
+    "Nouns of place, trade and origin with feminines: ψαράδικο, καφετζής, βαρκάρης, Αθηναίος / Αθηναία, Αμερικανός / Αμερικανίδα"
+   ],
+   "assumes": [
+    "a2: regular active and passive aorist and imperfect",
+    "a2: όταν, ενώ, πριν in past narration",
+    "a2: country names and the main nationality adjectives"
+   ],
+   "set_phrases": [
+    "Έχω ζήσει … χρόνια σε … : present perfect, taught in b2-07; use only as a fixed phrase in introductions",
+    "κατά τη διάρκεια + genitive: κατά is taught in b2-06; use it as a fixed time phrase",
+    "Καλώς ήρθατε / Χάρηκα για τη γνωριμία: stock welcome and introduction phrases"
+   ],
+   "words": "origins and migration, peoples, languages and dialects, settling in a new city, trades and shops, welcoming",
+   "scenario": {
+    "en": "An oral-history evening at a neighbourhood cultural centre in Thessaloniki. The host welcomes three residents: a Roma musician born in the city, a nurse who came from Georgia twenty years ago, and a student from Limassol. Old family photos are shown on a screen, and each guest tells how their family arrived, what work their grandparents did and what the first years were like.",
+    "tr": "Selanik'te bir mahalle kültür merkezinde sözlü tarih akşamı. Sunucu üç mahalleliyi karşılar: şehirde doğmuş Roman bir müzisyen, yirmi yıl önce Gürcistan'dan gelmiş bir hemşire ve Limasollu bir öğrenci. Ekranda eski aile fotoğrafları gösterilir; her konuk, ailesinin buraya nasıl geldiğini, büyükanne ve büyükbabasının ne iş yaptığını ve ilk yılların nasıl geçtiğini anlatır."
+   },
+   "exam_task": "b2keg.speaking.interview",
+   "notes": "Mostly a review of A2–B1 past tenses, lifted to B2 with compound and passive verbs. Turkish speakers map -di and -iyordu fairly well onto the aorist and imperfect. However, Greek also uses the imperfect for past habits, where Turkish uses -erdi, so contrast the two. The internal augment of compound verbs (υπ-έ-γραψε) needs a separate drill. Link for Turkish learners: -τζής comes from Turkish -cı (kahveci, so καφετζής). The practice ends with warm-up interview questions about origin and family."
+  },
+  {
+   "stage": "b2-02",
+   "objectives": [
+    "Describe a person's appearance and character from a portrait",
+    "Explain a word by naming the verb, noun or adjective it belongs to",
+    "Give causes, purposes and consequences in linked sentences",
+    "Express worry that something might go wrong"
+   ],
+   "grammar": [
+    "Word families: φωτογραφίζω → φωτογραφία → φωτογραφικός; γράφω → γραφή → γραπτός",
+    "Learned passive stems in written Greek (χτ/χθ, στ/σθ): διδάχτηκε / διδάχθηκε, εκφράστηκε / εκφράσθηκε",
+    "Cause, purpose, addition, contrast: επειδή, αφού, για να, προκειμένου να, επιπλέον, εξάλλου, αντίθετα",
+    "Result with τόσο / τέτοιος … που: ήταν τόσο ντροπαλός που δεν μιλούσε",
+    "Worry with μήπως and μην + subjunctive: ανησυχώ μήπως δεν της αρέσει, φοβάμαι μην αργήσω"
+   ],
+   "assumes": [
+    "b2-01: active and passive aorist stems",
+    "a2: να + perfective subjunctive",
+    "a2: basic character and appearance adjectives",
+    "a2: επειδή, γιατί, για να"
+   ],
+   "set_phrases": [
+    "ντυμένη στα μαύρα: passive participle, taught in b2-09; use as a fixed descriptive phrase",
+    "όπως φαίνεται στη φωτογραφία: fixed phrase for describing pictures"
+   ],
+   "words": "appearance and character adjectives, photography and portraits, traditions and heritage",
+   "scenario": {
+    "en": "A photographer from Patras is preparing a small exhibition of portraits she took in mountain villages of Epirus and at a Cretan festival. With a friend she chooses the photos and writes short captions about each person's character and way of life. She worries that an elderly weaver may not like how she looks in her picture.",
+    "tr": "Patraslı bir fotoğrafçı, Epir'in dağ köylerinde ve Girit'teki bir festivalde çektiği portrelerden küçük bir sergi hazırlamaktadır. Bir arkadaşıyla fotoğrafları seçer ve her kişinin karakterini ve yaşam biçimini anlatan kısa açıklamalar yazar. Yaşlı bir dokumacı kadının fotoğraftaki hâlini beğenmeyeceğinden endişelenir."
+   },
+   "exam_task": "b2keg.use.derivation",
+   "notes": "Derivation comes back in almost every later stage, so start a running word-family table here. Turkish learners know suffix-based derivation well; stress the Greek stem changes instead. The learned stems are for recognition in written Greek, while learners produce the everyday forms. μην after φοβάμαι does not negate the verb, and learners often misread it that way."
+  },
+  {
+   "stage": "b2-03",
+   "objectives": [
+    "Describe a building or flat: its rooms, materials and condition",
+    "Ask for and give detailed information when viewing a flat",
+    "Compare places to live and explain your preference",
+    "Apologise to a neighbour and accept an apology"
+   ],
+   "grammar": [
+    "Masculines in -έας and feminines in -ω: ο γραμματέας / οι γραμματείς, η πειθώ",
+    "Neuters in -ος, -μα, -ιμο, -ς, -ν: το έδαφος / του εδάφους, το κτίσμα / των κτισμάτων, το πλύσιμο / του πλυσίματος, το φως / του φωτός",
+    "Diminutives and augmentatives: σπίτι → σπιτάκι, σπιταρόνα; πόρτα → πορτούλα; γραφείο → γραφειάκι",
+    "Irregular number and gender: τα μεσάνυχτα, ο λόγος / οι λόγοι / τα λόγια, -άκι nouns without a genitive, ένα κουτί σπίρτα",
+    "Spelling and sound: splitting syllables, keeping or dropping final -ν (την πόρτα / τη ζωή), μπ / ντ / γκ, δουλειά / δουλεία"
+   ],
+   "assumes": [
+    "a2: regular noun declensions in all cases",
+    "a2: rooms, furniture and basic housing words",
+    "b2-01: aorist for what was done to a building",
+    "b2-02: word derivation"
+   ],
+   "set_phrases": [
+    "επιπλωμένο / ανακαινισμένο διαμέρισμα: passive participles, taught in b2-09; learn here as adjectives",
+    "είναι εξοπλισμένο με …: fixed phrase; the participle is taught in b2-09",
+    "διώροφος: a compound word; compounds are taught in b2-05, so learn it here as a single word",
+    "πιο φωτεινό από …: a2 comparison; the full system is taught in b2-11",
+    "Συγγνώμη για την ενόχληση / Δεν πειράζει: stock apology and reply"
+   ],
+   "words": "building types and parts, materials, heating and insulation, furniture and household items, neighbours",
+   "scenario": {
+    "en": "Three students in Thessaloniki (Eleni, Kostas and Yusuf, an exchange student from Izmir) spend a Saturday viewing flats. They see a tiny studio near the sea front, a flat in a renovated 1930s mansion and a two-storey house in the eastern suburbs. Over coffee they compare what they saw. Later, Yusuf has to apologise to the neighbour downstairs for the noise of his move.",
+    "tr": "Selanik'te üç öğrenci (Eleni, Kostas ve İzmir'den gelen değişim öğrencisi Yusuf) bir cumartesi günü ev bakar. Sahile yakın minicik bir stüdyo, 1930'lardan kalma restore edilmiş bir konakta bir daire ve doğu banliyölerinde iki katlı bir ev görürler. Kahve içerken gördüklerini karşılaştırırlar. Daha sonra Yusuf, taşınmanın gürültüsü yüzünden alt kattaki komşudan özür dilemek zorunda kalır."
+   },
+   "exam_task": "b2keg.listening.compare",
+   "notes": "Turkish learners know the diminutive -cik/-cak. Greek -άκι, -ούλα and -ίτσα also carry affection or irony, and -άκι nouns have no genitive. The spelling rules are short and practical: final -ν and syllable splitting matter in the writing tasks, and pairs like δουλειά / δουλεία feed the 'meanings in context' work. Keep the -έας and -ω paradigms to a few frequent nouns."
+  },
+  {
+   "stage": "b2-04",
+   "objectives": [
+    "Talk about plans and predictions with the right future aspect",
+    "Speculate about what will happen to people and places",
+    "Give advice and say what is necessary about housing problems",
+    "Phone an office and write a formal complaint"
+   ],
+   "grammar": [
+    "Continuous vs simple future, active and passive: θα ψάχνω / θα ψάξω, θα στεγάζονται / θα στεγαστούν",
+    "Irregular and deponent futures: θα έρθω, θα βρεθεί, θα χρειαστεί",
+    "The present for planned future and the historic present in a story: Αύριο υπογράφουμε. Και ξαφνικά μπαίνει ο ιδιοκτήτης…",
+    "Word order and clitics: θα σας το στείλουμε αύριο; a fronted object doubled by a clitic: το συμβόλαιο το υπογράψαμε χθες"
+   ],
+   "assumes": [
+    "a2: θα + present and θα + perfective forms of regular verbs",
+    "a2: weak object pronouns",
+    "a2: imperative of common active verbs",
+    "b2-01: passive aorist stems (needed for the passive future)",
+    "b2-03: housing vocabulary and noun forms"
+   ],
+   "set_phrases": [
+    "καλό θα ήταν να … / θα μπορούσατε να … : conditional mood, taught in b2-08; use as fixed advice and request phrases",
+    "οι άστεγοι: an adjective used as a noun; nominalisation is taught in b2-10",
+    "Θα ήθελα να μιλήσω με … / Περιμένετε στη γραμμή, παρακαλώ: stock telephone phrases"
+   ],
+   "words": "renting and student residences, social housing and homelessness, money and paperwork, telephone language",
+   "scenario": {
+    "en": "Maria, a first-year student in Patras, has not got a place in the student residence, and rents are high. She phones the university housing office and hears about a new municipal programme that will turn empty buildings into low-cost flats. She also talks to a volunteer at a day centre for homeless people. In the end she writes a formal complaint to the university about the delays.",
+    "tr": "Patras'ta birinci sınıf öğrencisi olan Maria öğrenci yurdunda yer bulamamıştır ve kiralar yüksektir. Üniversitenin barınma ofisini arar ve boş binaları uygun fiyatlı dairelere dönüştürecek yeni bir belediye programını öğrenir. Evsizler için açılmış bir gündüz merkezinde bir gönüllüyle de konuşur. Sonunda gecikmeler yüzünden üniversiteye resmî bir şikâyet yazısı yazar."
+   },
+   "exam_task": "b2keg.writing.formal",
+   "notes": "Turkish uses -ecek for both future aspects, so the continuous future (θα ψάχνω) needs many paired examples with time expressions (κάθε μέρα / αύριο το πρωί). Turkish also uses the present for scheduled future events (yarın gidiyorum), so that use transfers well. Greek word order is freer than Turkish SOV, but clitics have a fixed place before the finite verb; drill fronted objects with a doubling clitic. Word order comes slightly earlier here than in the book because clitic placement with θα belongs with the future."
+  },
+  {
+   "stage": "b2-05",
+   "objectives": [
+    "Describe animals, their habitats and their journeys",
+    "Explain unknown words to a partner and ask for definitions",
+    "Build compounds and opposites to work out new words",
+    "Express surprise at facts about the natural world"
+   ],
+   "grammar": [
+    "Compounds with the linking -ο-: νυχτοπούλι, ασπρόμαυρος, ανοιγοκλείνω, σιγοτραγουδώ",
+    "Opposites with α(ν)-: ακίνδυνος, αβέβαιος, ανίκανος, ασυνήθιστος",
+    "ξε- for undoing an action: ξεκλειδώνω, ξεδένω, ξεφορτώνω, ξεμαθαίνω",
+    "Collective and coordinated subjects: το σμήνος πετάει, ο κόσμος μαζεύτηκε, ο πελαργός και ο ερωδιός μεταναστεύουν"
+   ],
+   "assumes": [
+    "b2-02: word derivation",
+    "b2-01: aorist and imperfect for describing a journey",
+    "b2-04: future forms for predicting a route",
+    "a2: animal names and basic nature words"
+   ],
+   "set_phrases": [
+    "είδος προς εξαφάνιση: fixed phrase; the learned use of prepositions is taught in b2-06",
+    "όλο και περισσότερα: fixed phrase; comparison is taught in b2-11",
+    "Τι σημαίνει …; / Πώς το λέμε όταν …; / Αλήθεια; Δεν το ήξερα!: stock phrases for asking a partner and for surprise"
+   ],
+   "words": "birds and wild animals, flocks and herds, wetlands and habitats, migration",
+   "scenario": {
+    "en": "A school group from Serres spends a morning at Lake Kerkini with a ranger. Through binoculars they watch pelicans and storks. The ranger explains how flocks arrive from Africa every spring and why some birds no longer leave in winter, while two pupils keep asking each other what the new words mean.",
+    "tr": "Serez'den bir okul grubu sabahı bir korucuyla Kerkini Gölü'nde geçirir. Dürbünle pelikanları ve leylekleri izlerler. Korucu, sürülerin her bahar Afrika'dan nasıl geldiğini ve bazı kuşların neden artık kışın gitmediğini anlatır; bu sırada iki öğrenci yeni kelimelerin anlamını birbirlerine sorup durur."
+   },
+   "exam_task": "b2keg.listening.notes",
+   "notes": "Turkish forms opposites with the suffix -sız; Greek α(ν)- is a prefix and often moves the stress (γνωστός → άγνωστος). ξε- has no single Turkish equivalent; compare it with Turkish verb pairs such as bağlamak / çözmek. A singular verb after a collective noun feels natural to Turkish speakers; the difficulty is subjects joined by και, which take a plural verb in Greek. The ranger's talk is the model for the note-taking listening task."
+  },
+  {
+   "stage": "b2-06",
+   "objectives": [
+    "Describe an island's landscape, coast and climate in a short text",
+    "Give figures, proportions and rankings accurately",
+    "Present an argument while admitting the other side",
+    "Warn people and urge them to protect nature"
+   ],
+   "grammar": [
+    "Numeral adjectives: πρώτος, διπλός / διπλάσιος, τριπλός / τριπλάσιος, η δεκάδα, η εκατοντάδα",
+    "κατά with the accusative and genitive: κατά μήκος της ακτής, κατά μέσο όρο, κατά τη γνώμη μου, κατά του κυνηγιού",
+    "Learned prepositions and phrases: υπέρ της προστασίας, προ ημερών, εν τω μεταξύ, υπό κατασκευή, εκ των προτέρων; συν, επί, διά, μείον",
+    "Concession: αν και, παρόλο που, ωστόσο, παρ' όλα αυτά, έστω κι αν",
+    "Correlatives: ούτε … ούτε, δεν … ούτε, ή … ή, είτε … είτε; όχι negating one part: όχι στην παραλία, αλλά πιο πέρα"
+   ],
+   "assumes": [
+    "a2: cardinal numbers and basic ordinals",
+    "a2: imperative and μην + subjunctive for warnings",
+    "b2-02: connectors of cause, purpose and contrast",
+    "b2-05: compound and privative words",
+    "b2-04: future forms for predictions"
+   ],
+   "set_phrases": [
+    "απειλούμενα / προστατευόμενα είδη: passive participles, taught in b2-09; use as fixed terms",
+    "Απαγορεύεται η είσοδος: stock sign wording"
+   ],
+   "words": "coasts and sea life, climate and vegetation, environmental protection, figures and proportions",
+   "scenario": {
+    "en": "On Zakynthos in July, Nikos volunteers with a sea-turtle protection group. He marks nests on the beach and explains to tourists why they must keep away at night. He also helps write a short web page about the island's coast and reef, comparing the number of nests with ten years ago, and the group argues over which title to give it.",
+    "tr": "Temmuz ayında Zakintos'ta Nikos bir deniz kaplumbağası koruma grubunda gönüllü çalışır. Kumsaldaki yuvaları işaretler ve turistlere geceleri neden uzak durmaları gerektiğini anlatır. Ayrıca adanın kıyısını ve resifini anlatan, yuva sayısını on yıl öncesiyle karşılaştıran kısa bir internet sayfası yazmaya yardım eder; grup da sayfaya hangi başlığın konacağını tartışır."
+   },
+   "exam_task": "b2keg.use.extra_word",
+   "notes": "This stage has five ids, but κατά and the learned prepositions are mostly fixed phrases taught for recognition; numerals and concession carry the production work. Turkish iki katı maps onto διπλάσιος. The key contrast is διπλός (double) vs διπλάσιος (twice as much). Greek ούτε … ούτε often comes with δεν (δεν ήρθε ούτε ο ένας ούτε ο άλλος), unlike Turkish ne … ne with a positive verb. The 'find the extra word' exam task suits concessive and causal connectors."
+  },
+  {
+   "stage": "b2-07",
+   "objectives": [
+    "Talk about experiences and recent changes with the present perfect",
+    "Put past events in order with the pluperfect",
+    "Compare how different generations use technology",
+    "Check whether a piece of news is true and express doubt or disappointment"
+   ],
+   "grammar": [
+    "Present perfect, active and passive: έχω κατεβάσει, έχει συνδεθεί, δεν το έχω δει ακόμα",
+    "Irregular and mediopassive perfects: έχω πει, έχει γίνει, έχω κουραστεί",
+    "Pluperfect for the earlier of two past events: είχα ήδη κλείσει τον υπολογιστή όταν …",
+    "Aorist, perfect or pluperfect in one text, with χθες / ποτέ / ήδη / ακόμα / μέχρι τότε"
+   ],
+   "assumes": [
+    "b2-01: active and passive aorist stems (the perfect uses the same stem)",
+    "a2: όταν, αφού, πριν for ordering past events",
+    "b2-02: connectors of cause and result",
+    "b2-04: future forms"
+   ],
+   "set_phrases": [
+    "συνδεδεμένος: passive participle, taught in b2-09; learn it as an adjective",
+    "δημοφιλής εφαρμογή: -ής adjectives are taught in b2-10; use the form as given",
+    "Είναι αλήθεια ότι …; / Απ' ό,τι ξέρω …: stock phrases for checking information"
+   ],
+   "words": "devices and apps, the internet and gaming, family and generations, news and fake news",
+   "scenario": {
+    "en": "In a flat in Limassol, a grandmother, her daughter and her 13-year-old grandson argue over a new rule on screen time. The boy insists he had already finished his homework before he started playing. His mother has read a news story about a game that 'steals data' and wants to check whether it is true, and the grandmother remembers the first television in her village.",
+    "tr": "Limasol'da bir dairede bir büyükanne, kızı ve 13 yaşındaki torunu ekran süresiyle ilgili yeni bir kural yüzünden tartışır. Çocuk, oyuna başlamadan önce ödevlerini çoktan bitirmiş olduğunda ısrar eder. Annesi 'veri çalan' bir oyunla ilgili bir haber okumuştur ve doğru olup olmadığını anlamak ister; büyükanne de köyündeki ilk televizyonu hatırlar."
+   },
+   "exam_task": "b2keg.reading.mcq",
+   "notes": "The main trap for Turkish speakers is that Greek έχω + form is not the -miş evidential. It never reports hearsay, and it is not used with a definite past time (χθες). The pluperfect matches -mişti fairly well. Use the generation comparison to practise aorist vs perfect: Έχεις παίξει ποτέ …; / Πρώτη φορά έπαιξα το 1990."
+  },
+  {
+   "stage": "b2-08",
+   "objectives": [
+    "Say what will have happened by a point in the future",
+    "Build real, unreal and past unreal hypotheses",
+    "Ask for someone's opinion and develop your own on a big question",
+    "Make promises about future results"
+   ],
+   "grammar": [
+    "Future perfect, active and passive: ως το 2050 θα έχουμε στείλει …, θα έχει κατασκευαστεί",
+    "Conditional mood: θα πήγαινα (would go), θα είχα πάει (would have gone), kept apart from θα πάω",
+    "Real conditions: αν βρούμε νερό, θα …; αν βρέχει, δεν βλέπουμε τίποτα",
+    "Unreal and past unreal conditions: αν είχαμε χρήματα, θα ταξιδεύαμε; αν είχαν βρει ζωή, θα το είχαμε μάθει"
+   ],
+   "assumes": [
+    "b2-07: present perfect and pluperfect forms",
+    "b2-04: perfective and imperfective future",
+    "a2: αν + present or perfective subjunctive for real conditions"
+   ],
+   "set_phrases": [
+    "πιθανότατα: absolute superlative of an adverb, taught in b2-11; use as a fixed word",
+    "Σου υπόσχομαι ότι …: fixed phrase; ότι vs να is taught in b2-12",
+    "Εσύ τι λες; / Ποια είναι η γνώμη σου;: stock phrases for asking an opinion"
+   ],
+   "words": "space and astronomy, scientific research, hypotheses and probability",
+   "scenario": {
+    "en": "A secondary-school class from Heraklion visits the Skinakas observatory on Mount Ida. A young astrophysicist answers their questions: what would change if life were found on one of Jupiter's moons, what scientists will have learnt by 2050, and what would have happened if a large asteroid had hit the Earth again. Afterwards each pupil has to give a short opinion on whether space research is worth its cost.",
+    "tr": "Kandiye'den bir lise sınıfı İda Dağı'ndaki Skinakas gözlemevini ziyaret eder. Genç bir astrofizikçi sorularını yanıtlar: Jüpiter'in uydularından birinde yaşam bulunsaydı ne değişirdi, bilim insanları 2050'ye kadar neler öğrenmiş olacak, büyük bir göktaşı Dünya'ya yeniden çarpmış olsaydı ne olurdu. Ardından her öğrenci, uzay araştırmalarının maliyetine değip değmediği hakkında kısa bir görüş bildirir."
+   },
+   "exam_task": "b2keg.speaking.monologue",
+   "notes": "Turkish -se / -seydi / -miş olsaydı lines up well with the three conditional types. The hard part is that Greek θα + imperfect means both 'would' and 'used to' in narrative ('θα πήγαινε κάθε μέρα'), while θα + pluperfect means 'would have'. The monologue question should stay open so that learners need conditionals to argue."
+  },
+  {
+   "stage": "b2-09",
+   "objectives": [
+    "Describe a mural and what it shows",
+    "Express and support an opinion about art in public space",
+    "Criticise a work or a decision politely",
+    "Say what is allowed and what is forbidden in public space"
+   ],
+   "grammar": [
+    "Active participle for manner, time and cause: κοιτάζοντας, ζωγραφίζοντάς το, μη θέλοντας",
+    "Passive participles in -μένος and -όμενος: ζωγραφισμένος, γραμμένος, απαγορευμένος; προστατευόμενος, απειλούμενος",
+    "Participle vs -τικός adjective, and participle ↔ clause: ο προστατευόμενος τοίχος = ο τοίχος που προστατεύεται",
+    "Relative clauses: που, ο οποίος / η οποία / το οποίο, όπου, όποιος"
+   ],
+   "assumes": [
+    "b2-01: passive aorist stems (the source of -μένος forms)",
+    "a2: relative που",
+    "b2-07: perfect tenses for what has been painted",
+    "b2-02: connectors for building an argument",
+    "b2-06: κατά τη γνώμη μου and concessive connectors"
+   ],
+   "set_phrases": [
+    "από τη μία … από την άλλη: discourse markers are taught in b2-10; use the pair as a fixed phrase",
+    "Μου κάνει εντύπωση ότι …: fixed phrase for reacting to a work"
+   ],
+   "words": "street art and its materials, the city and public space, art criticism, what is legal and illegal",
+   "scenario": {
+    "en": "A large mural appears overnight on an old factory wall in Larnaca, and the municipality must decide whether to keep it. In a short radio debate a shop owner, an art student and a council member give their views. The artist, who wants to stay anonymous, sends a written statement explaining the work.",
+    "tr": "Larnaka'da eski bir fabrika duvarında bir gecede büyük bir duvar resmi belirir ve belediyenin resmin kalıp kalmayacağına karar vermesi gerekir. Kısa bir radyo tartışmasında bir dükkân sahibi, bir sanat öğrencisi ve bir belediye meclisi üyesi görüşlerini dile getirir. Adının gizli kalmasını isteyen sanatçı da eseri açıklayan yazılı bir açıklama gönderir."
+   },
+   "exam_task": "b2keg.reading.gap_phrases",
+   "notes": "Turkish learners rely on -arak, -ken and -ince. Greek -οντας covers several of these, but it has one invariable form and normally shares the subject of the main verb. Object clitics follow the participle: βλέποντάς τον. Greek relative clauses follow the noun, unlike Turkish -dığı / -an forms placed before it, so practise turning Turkish-style noun phrases into που clauses."
+  },
+  {
+   "stage": "b2-10",
+   "objectives": [
+    "Read an artist's profile for specific information and explain their motivations",
+    "Describe people with vivid character words",
+    "Organise a longer text with clear markers and draw conclusions",
+    "Invite someone to a cultural event and accept or refuse an invitation"
+   ],
+   "grammar": [
+    "Adjectives in -ύς, -ιά, -ύ: βαθύς, βαθιά, βαθύ; βαθιού, βαθιές",
+    "Adjectives in -ής, -ές: δημοφιλής, δημοφιλές, των δημοφιλών; ακριβής, συνεχής",
+    "Descriptive words in -άς / -ού / -άδικο: φωνακλάς, φωνακλού, φωνακλάδικο; πολυλογάς, υπναράς",
+    "The article making nouns: το ωραίο, οι νέοι, το αύριο, το πάνω μέρος, προς τα πάνω",
+    "Discourse markers: καταρχάς, στη συνέχεια, επιπλέον, αντίθετα, συνεπώς, τέλος"
+   ],
+   "assumes": [
+    "b2-09: participles and relative clauses in descriptions",
+    "b2-02: connectors of cause, purpose and addition",
+    "b2-06: concessive connectors",
+    "b2-08: conditional mood for polite invitations (θα ήθελες να …;)",
+    "b2-01: nouns in -άδικο and -τζής"
+   ],
+   "set_phrases": [
+    "Μακάρι να μπορούσα, αλλά …: fixed polite refusal; μακάρι is taught in b2-12",
+    "ο πιο γνωστός / ο καλύτερος: a2 comparison; the full system is taught in b2-11"
+   ],
+   "words": "artists and their work, character and habits, admiration and interest, cultural events",
+   "scenario": {
+    "en": "A cultural website publishes a profile of an invented painter from Lesvos who worked as a fisherman until he was fifty and now paints the island's people. The text follows his day, his habits and why he started painting. Two friends read it, and one of them hesitantly invites the other to his exhibition opening in Mytilene.",
+    "tr": "Bir kültür sitesi, elli yaşına kadar balıkçılık yapmış ve şimdi adanın insanlarını resmeden, Midillili hayali bir ressamın portresini yayımlar. Metin ressamın gününü, alışkanlıklarını ve resim yapmaya neden başladığını anlatır. İki arkadaş yazıyı okur; biri çekinerek diğerini ressamın Midilli'deki sergi açılışına davet eder."
+   },
+   "exam_task": "b2keg.reading.summary",
+   "notes": "The -άς / -ού / -άδικο words link back to the -άδικο and -τζής nouns of b2-01. Their feminine forms in -ού are new for most learners. -ής adjectives have learned endings (-ές, -ών), and Turkish speakers often put the stress in the wrong place. Discourse management sits here because the summary and profile work is about text structure; oral turn-taking is practised again in b2-11's discussion."
+  },
+  {
+   "stage": "b2-11",
+   "objectives": [
+    "Compare people, friendships and ways of communicating",
+    "Discuss relationships, agreeing and disagreeing with arguments",
+    "Address people warmly and ask how they feel",
+    "Offer help, suggest doing something together and thank people"
+   ],
+   "grammar": [
+    "Comparative and superlative, including irregular and defective forms: καλύτερος, χειρότερος, ο πιο κοντινός, ελάχιστος, μέγιστος",
+    "Comparative constructions: από, από ό,τι, παρά, τόσο … όσο, όσο … τόσο, πολύ / λίγο πιο",
+    "Degrees of adverbs: πιο συχνά, συχνότερα, συχνότατα; καλύτερα, χειρότερα",
+    "Intensifying prefixes: πολυαγαπημένος, πανέμορφος, κατακόκκινος, ολοκαίνουργιος",
+    "Address and person: φίλε μου, καλή μου; generic εσύ; κανείς δεν ξέρει; λένε ότι …; Πώς είμαστε σήμερα;"
+   ],
+   "assumes": [
+    "a2: πιο + adjective and the basic superlative",
+    "b2-10: -ύς and -ής adjectives (now with their degrees: βαθύτερος, ακριβέστερος)",
+    "b2-09: relative clauses",
+    "b2-08: conditional sentences for arguments"
+   ],
+   "set_phrases": [
+    "Ας κανονίσουμε …: ας is taught in b2-12; use as a fixed suggestion",
+    "Τι λες να …;: stock suggestion phrase",
+    "Σ' ευχαριστώ πολύ / Να 'σαι καλά: stock thanks and reply"
+   ],
+   "words": "friendship and relationships, social media, volunteering, feelings",
+   "scenario": {
+    "en": "In Athens, a group of friends organises a Saturday beach clean-up through a group chat. A short message is misread, and two old friends, Danai and Petros, stop talking. At the clean-up they meet face to face, compare how they talk online and in person, and make up while thanking the volunteers who came.",
+    "tr": "Atina'da bir grup arkadaş, bir mesajlaşma grubu üzerinden cumartesi günü için plaj temizliği düzenler. Kısa bir mesaj yanlış anlaşılır ve eski arkadaşlar Danai ile Petros küserler. Temizlik günü yüz yüze gelirler, internette ve yüz yüzeyken nasıl konuştuklarını karşılaştırırlar ve gelen gönüllülere teşekkür ederken barışırlar."
+   },
+   "exam_task": "b2keg.speaking.discussion",
+   "notes": "Turkish daha and en map well onto πιο and ο πιο, but από ό,τι (before a clause) and παρά need explicit work. The prefixes κατα- and ολο- recall Turkish emphatic reduplication (kıpkırmızı, yepyeni): κατακόκκινος, ολοκαίνουργιος. The polite 3rd person and the 1st plural used for 'you' (Πώς είμαστε;) can sound odd to Turkish speakers; show them in short exchanges."
+  },
+  {
+   "stage": "b2-12",
+   "objectives": [
+    "Describe your own work, duties and skills in detail",
+    "Express necessity, obligation, ability and inability",
+    "Give advice and express wishes about someone's career",
+    "Choose between ότι and να after verbs of saying, thinking and wanting"
+   ],
+   "grammar": [
+    "Subjunctive in both aspects and voices: να γράφω / να γράψω, να γράφεται / να γραφτεί; irregular να πω, να δω, να βρεθώ",
+    "Uses and aspect after να: πρέπει να, μπορώ να, θέλω να, μήπως να …;, negation with μην",
+    "ότι / πως vs να: ξέρω ότι οδηγεί / ξέρω να οδηγώ; θυμάμαι ότι … / θυμάμαι να …",
+    "Wishes and exhortation: Μακάρι να πάρεις τη θέση! Ας περιμένουμε λίγο. Να είσαι καλά."
+   ],
+   "assumes": [
+    "a2: να + perfective subjunctive of regular active verbs",
+    "b2-02: μην / μήπως clauses of worry",
+    "b2-04: passive future stems (shared with the passive subjunctive)",
+    "b2-08: conditional mood for polite advice"
+   ],
+   "set_phrases": [
+    "Στη θέση σου θα …: fixed advice phrase built on b2-08",
+    "Καλή σταδιοδρομία! / Καλή αρχή!: stock wishes"
+   ],
+   "words": "jobs and professions, skills and qualifications, working conditions, duties and responsibility",
+   "scenario": {
+    "en": "Christina, a young civil engineer in Heraklion, has two job offers: a secure post with the regional authority and a job at a small energy start-up in Nicosia. She describes both jobs, the duties they involve and her own skills to her aunt, who has worked for thirty years. The aunt gives advice and wishes her luck, and Christina then writes to a friend about her decision.",
+    "tr": "Kandiye'de genç bir inşaat mühendisi olan Hristina'nın iki iş teklifi vardır: bölge yönetiminde güvenceli bir kadro ve Lefkoşa'da küçük bir enerji girişiminde bir iş. Otuz yıldır çalışan teyzesine iki işi, bu işlerin gerektirdiği görevleri ve kendi becerilerini anlatır. Teyzesi öğüt verir ve ona iyi şanslar diler; Hristina da ardından bir arkadaşına kararını anlatan bir mektup yazar."
+   },
+   "exam_task": "b2keg.writing.friendly",
+   "notes": "Turkish has no single subjunctive: -sın, -meli, -mek istemek and -abilmek all correspond to να clauses, so make that mapping explicit. μακάρι corresponds to keşke or inşallah depending on context, and ας to -sın / -alım. The ότι / να contrast changes the meaning (ξέρω ότι / ξέρω να) and comes up often in exams."
+  },
+  {
+   "stage": "b2-13",
+   "objectives": [
+    "Give clear instructions and urge or dissuade someone",
+    "Report what people said, asked and advised",
+    "Link events in time when telling how a business started",
+    "Ask for specific information and make polite or insistent requests"
+   ],
+   "grammar": [
+    "Perfective imperative, active: γράψε / γράψτε, στείλε, πες / πείτε, φέρε",
+    "Passive and non-active imperative: ετοιμάσου / ετοιμαστείτε, θυμήσου, κάθισε; with clitics: στείλ' το, πείτε μου",
+    "Temporal conjunctions: μόλις, αφού, πριν (να), προτού, ώσπου / μέχρι να, αφότου, καθώς",
+    "Reported speech: είπε ότι θα …, με ρώτησε αν / πότε …, μου είπε να …; tense shift after a past verb (θα έρθει → θα ερχόταν)"
+   ],
+   "assumes": [
+    "b2-12: subjunctive forms (the passive imperative shares the perfective passive stem) and ότι vs να",
+    "b2-07: perfect and pluperfect for the tense shift",
+    "b2-04: word order with clitic pronouns",
+    "b2-08: conditional sentences for business scenarios"
+   ],
+   "set_phrases": [
+    "Σας επισυνάπτω το βιογραφικό μου / Με εκτίμηση: fixed phrases for a cover letter"
+   ],
+   "words": "starting a business, money and investment, marketing and sales, careers fairs and applications",
+   "scenario": {
+    "en": "At a careers and education fair in Nicosia, Andreas, a final-year student, stops at the stand of two young founders who make natural soap from Cypriot olive oil. They tell him how the business began and what went wrong at first, give him tips for his own idea and invite him to apply for a summer internship. That evening he writes to a friend and reports what they said.",
+    "tr": "Lefkoşa'daki bir kariyer ve eğitim fuarında son sınıf öğrencisi Andreas, Kıbrıs zeytinyağından doğal sabun üreten iki genç girişimcinin standında durur. İşe nasıl başladıklarını ve başta nelerin ters gittiğini anlatırlar, onun kendi fikri için öneriler verirler ve onu yaz stajına başvurmaya davet ederler. O akşam Andreas bir arkadaşına yazar ve onların söylediklerini aktarır."
+   },
+   "exam_task": "b2keg.use.gap_fill",
+   "notes": "Turkish reports speech with diye and -miş. Greek reported speech always keeps an explicit ότι, να or αν, and the tense shifts after a past reporting verb; both need drilling. Passive imperatives (ετοιμάσου) are irregular; teach the frequent ones as items. Andreas's message to his friend is the model text for the gap-fill exam task. The cover letter extends the formal writing practised in b2-04."
+  }
+ ]
+}

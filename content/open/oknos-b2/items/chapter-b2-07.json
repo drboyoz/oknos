@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "ch07-othoni",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η οθόνη",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "οθόνη",
+  "en": "screen",
+  "tr": "ekran",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Η οθόνη του κινητού μου έσπασε.",
+   "en": "My phone screen broke.",
+   "tr": "Telefonumun ekranı kırıldı."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-konsola",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η κονσόλα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "κονσόλα",
+  "en": "games console",
+  "tr": "oyun konsolu",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Πήραμε την κονσόλα από έναν ξάδελφο.",
+   "en": "We got the console from a cousin.",
+   "tr": "Konsolu bir kuzenden aldık."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-foritos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "φορητός",
+  "pos": "adjective",
+  "lemma": "φορητός",
+  "en": "portable",
+  "tr": "taşınabilir",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Στη δουλειά μού έδωσαν έναν φορητό υπολογιστή.",
+   "en": "They gave me a laptop at work.",
+   "tr": "İşte bana bir dizüstü bilgisayar verdiler."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-efarmogi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η εφαρμογή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "εφαρμογή",
+  "en": "app, application; implementation",
+  "tr": "uygulama",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Με αυτή την εφαρμογή βλέπω πότε έρχεται το λεωφορείο.",
+   "en": "With this app I can see when the bus is coming.",
+   "tr": "Bu uygulamayla otobüsün ne zaman geleceğini görüyorum."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-logismiko",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το λογισμικό",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "λογισμικό",
+  "en": "software",
+  "tr": "yazılım",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Το λογισμικό του υπολογιστή χρειάζεται ενημέρωση.",
+   "en": "The computer's software needs an update.",
+   "tr": "Bilgisayarın yazılımının güncellenmesi gerekiyor."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-christis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο χρήστης",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "χρήστης",
+  "en": "user (feminine: η χρήστρια)",
+  "tr": "kullanıcı (dişili: η χρήστρια)",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Κάθε χρήστης πρέπει να έχει δικό του κωδικό.",
+   "en": "Every user must have their own password.",
+   "tr": "Her kullanıcının kendi şifresi olmalı."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-dedomena",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "τα δεδομένα",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "δεδομένα",
+  "en": "data",
+  "tr": "veriler",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Η τράπεζα προστατεύει τα προσωπικά μας δεδομένα.",
+   "en": "The bank protects our personal data.",
+   "tr": "Banka kişisel verilerimizi koruyor."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-syndedemenos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "συνδεδεμένος",
+  "pos": "adjective",
+  "lemma": "συνδεδεμένος",
+  "en": "connected; online",
+  "tr": "bağlı; çevrim içi",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Το ρολόι μου είναι συνδεδεμένο με το κινητό.",
+   "en": "My watch is connected to my phone.",
+   "tr": "Saatim telefonuma bağlı."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-syndeomai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "συνδέομαι",
+  "pos": "verb",
+  "lemma": "συνδέομαι",
+  "en": "to connect, to log in (aorist: συνδέθηκα)",
+  "tr": "bağlanmak (αόριστος: συνδέθηκα)",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Δεν μπορώ να συνδεθώ στο διαδίκτυο από την κρεβατοκάμαρα.",
+   "en": "I can't connect to the internet from the bedroom.",
+   "tr": "Yatak odasından internete bağlanamıyorum."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-katevazo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "κατεβάζω",
+  "pos": "verb",
+  "lemma": "κατεβάζω",
+  "en": "to download; to take down (aorist: κατέβασα)",
+  "tr": "indirmek (αόριστος: κατέβασα)",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Κατέβασα τα εισιτήρια στο κινητό μου.",
+   "en": "I downloaded the tickets to my phone.",
+   "tr": "Biletleri telefonuma indirdim."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-apothikevo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "αποθηκεύω",
+  "pos": "verb",
+  "lemma": "αποθηκεύω",
+  "en": "to save, to store (aorist: αποθήκευσα)",
+  "tr": "kaydetmek, depolamak (αόριστος: αποθήκευσα)",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Μην ξεχάσεις να αποθηκεύσεις το αρχείο.",
+   "en": "Don't forget to save the file.",
+   "tr": "Dosyayı kaydetmeyi unutma."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-energopoio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ενεργοποιώ",
+  "pos": "verb",
+  "lemma": "ενεργοποιώ",
+  "en": "to activate, to turn on (aorist: ενεργοποίησα)",
+  "tr": "etkinleştirmek (αόριστος: ενεργοποίησα)",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Η τράπεζα ενεργοποίησε την κάρτα μου σήμερα.",
+   "en": "The bank activated my card today.",
+   "tr": "Banka kartımı bugün etkinleştirdi."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-chalao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "χαλάω",
+  "pos": "verb",
+  "lemma": "χαλάω",
+  "en": "to break (down), to spoil (aorist: χάλασα)",
+  "tr": "bozmak, bozulmak (αόριστος: χάλασα)",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Χάλασε το πλυντήριο και φωνάξαμε τεχνικό.",
+   "en": "The washing machine broke down and we called a technician.",
+   "tr": "Çamaşır makinesi bozuldu, tamirci çağırdık."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-robot",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το ρομπότ",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "ρομπότ",
+  "en": "robot",
+  "tr": "robot",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Στο εργοστάσιο ένα ρομπότ μεταφέρει τα κουτιά.",
+   "en": "In the factory a robot carries the boxes.",
+   "tr": "Fabrikada kutuları bir robot taşıyor."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-aftomatopoiisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η αυτοματοποίηση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "αυτοματοποίηση",
+  "en": "automation",
+  "tr": "otomasyon",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Η αυτοματοποίηση έχει φέρει μεγάλες αλλαγές στις τράπεζες.",
+   "en": "Automation has brought big changes to banks.",
+   "tr": "Otomasyon bankalarda büyük değişiklikler getirdi."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-exartomai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "εξαρτώμαι",
+  "pos": "verb",
+  "lemma": "εξαρτώμαι",
+  "en": "to depend (on), to be dependent: εξαρτώμαι από",
+  "tr": "bağlı olmak, bağımlı olmak: εξαρτώμαι από",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Η εκδρομή εξαρτάται από τον καιρό.",
+   "en": "The trip depends on the weather.",
+   "tr": "Gezi hava durumuna bağlı."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-paramelo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "παραμελώ",
+  "pos": "verb",
+  "lemma": "παραμελώ",
+  "en": "to neglect (aorist: παραμέλησα)",
+  "tr": "ihmal etmek (αόριστος: παραμέλησα)",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Με τόση δουλειά παραμέλησα τους φίλους μου.",
+   "en": "With so much work I neglected my friends.",
+   "tr": "İş yoğunluğundan arkadaşlarımı ihmal ettim."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-ekfovismos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο εκφοβισμός",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "εκφοβισμός",
+  "en": "bullying, intimidation",
+  "tr": "zorbalık, yıldırma",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Το σχολείο οργάνωσε μια συζήτηση για τον εκφοβισμό.",
+   "en": "The school held a discussion about bullying.",
+   "tr": "Okul zorbalık üzerine bir söyleşi düzenledi."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-eidisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η είδηση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "είδηση",
+  "en": "piece of news, news story",
+  "tr": "haber",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Η είδηση για την απεργία βγήκε το πρωί.",
+   "en": "The news about the strike came out in the morning.",
+   "tr": "Grev haberi sabah yayımlandı."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-pigi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η πηγή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "πηγή",
+  "en": "source; spring",
+  "tr": "kaynak",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Ο δημοσιογράφος δεν είπε ποια είναι η πηγή του.",
+   "en": "The journalist didn't say who the source was.",
+   "tr": "Gazeteci kaynağının kim olduğunu söylemedi."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-pseftikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ψεύτικος",
+  "pos": "adjective",
+  "lemma": "ψεύτικος",
+  "en": "fake, false",
+  "tr": "sahte, asılsız",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Αυτός ο λογαριασμός έχει ψεύτικο όνομα.",
+   "en": "This account uses a fake name.",
+   "tr": "Bu hesapta sahte bir ad var."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-epivevaiono",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "επιβεβαιώνω",
+  "pos": "verb",
+  "lemma": "επιβεβαιώνω",
+  "en": "to confirm (aorist: επιβεβαίωσα)",
+  "tr": "doğrulamak, teyit etmek (αόριστος: επιβεβαίωσα)",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Το ξενοδοχείο επιβεβαίωσε την κράτησή μας.",
+   "en": "The hotel confirmed our booking.",
+   "tr": "Otel rezervasyonumuzu teyit etti."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-diapsevdo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "διαψεύδω",
+  "pos": "verb",
+  "lemma": "διαψεύδω",
+  "en": "to deny, to refute (aorist: διέψευσα)",
+  "tr": "yalanlamak (αόριστος: διέψευσα)",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Ο δήμαρχος διέψευσε τις φήμες.",
+   "en": "The mayor denied the rumours.",
+   "tr": "Belediye başkanı söylentileri yalanladı."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-amfivallo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "αμφιβάλλω",
+  "pos": "verb",
+  "lemma": "αμφιβάλλω",
+  "en": "to doubt",
+  "tr": "şüphe etmek",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Αμφιβάλλω αν θα έρθει στην ώρα του.",
+   "en": "I doubt whether he will come on time.",
+   "tr": "Vaktinde geleceğinden şüpheliyim."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-apogoitevomai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "απογοητεύομαι",
+  "pos": "verb",
+  "lemma": "απογοητεύομαι",
+  "en": "to be disappointed (aorist: απογοητεύτηκα)",
+  "tr": "hayal kırıklığına uğramak (αόριστος: απογοητεύτηκα)",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Απογοητεύτηκα όταν άκουσα την απάντηση.",
+   "en": "I was disappointed when I heard the answer.",
+   "tr": "Cevabı duyunca hayal kırıklığına uğradım."
+  },
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-q-loukas",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Τι λέει ο Λουκάς για το χθεσινό βράδυ;",
+   "en": "What does Loukas say about yesterday evening?",
+   "tr": "Lukas dün akşamla ilgili ne söylüyor?"
+  },
+  "options": [
+   "Άρχισε να παίζει και μετά έκανε τα μαθήματά του.",
+   "Είχε τελειώσει τα μαθήματά του όταν άρχισε να παίζει.",
+   "Δεν έπαιξε καθόλου, γιατί είχε πολλές ασκήσεις.",
+   "Έβγαλε τον σκύλο βόλτα και μετά έπαιξε."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "Loukas says «είχα ήδη τελειώσει τα μαθήματά μου όταν άρχισα να παίζω»: the pluperfect puts the homework before the playing.",
+   "tr": "Lukas «είχα ήδη τελειώσει τα μαθήματά μου όταν άρχισα να παίζω» diyor: υπερσυντέλικος, ödevlerin oyundan önce bittiğini gösterir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Πριν από το 1965 η Ελπίδα είχε δει πολλές φορές τηλεόραση.",
+    "en": "Before 1965 Elpida had often seen television.",
+    "tr": "Elpida 1965'ten önce birçok kez televizyon görmüştü.",
+    "answer": false
+   },
+   {
+    "el": "Η φωτογραφία της είδησης είχε χρησιμοποιηθεί και σε άλλη είδηση.",
+    "en": "The photo in the story had also been used in another story.",
+    "tr": "Haberdeki fotoğraf başka bir haberde de kullanılmıştı.",
+    "answer": true
+   },
+   {
+    "el": "Ο Λουκάς έχει δει ότι το παιχνίδι ζητάει πρόσβαση στις επαφές.",
+    "en": "Loukas has seen that the game asks for access to contacts.",
+    "tr": "Lukas oyunun rehbere erişim istediğini gördü.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "«Μέχρι τότε δεν είχα δει ποτέ τηλεόραση» makes the first false. The photo «έχει ήδη χρησιμοποιηθεί σε μια είδηση για άλλη εφαρμογή». About the contacts Loukas says «Αυτό το έχω δει κι εγώ».",
+   "tr": "«Μέχρι τότε δεν είχα δει ποτέ τηλεόραση» birinciyi yanlış yapar. Fotoğraf için «έχει ήδη χρησιμοποιηθεί σε μια είδηση για άλλη εφαρμογή» deniyor. Rehber için Lukas «Αυτό το έχω δει κι εγώ» diyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-try-perfect",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω με τον παρακείμενο.",
+   "en": "Fill in with the present perfect.",
+   "tr": "Boşlukları παρακείμενος ile doldur."
+  },
+  "grammar": [
+   "verb.perfect"
+  ],
+  "text": "Ο Στέλιος {1} το παιχνίδι, αλλά δεν το {2} ακόμα. Η κονσόλα του δεν {3} στο διαδίκτυο.",
+  "answer": {
+   "1": [
+    "έχει κατεβάσει"
+   ],
+   "2": [
+    "έχει ανοίξει"
+   ],
+   "3": [
+    "έχει συνδεθεί"
+   ]
+  },
+  "options": {
+   "1": [
+    "έχει κατεβάσει",
+    "έχει κατεβάζει",
+    "έχει κατεβαστεί"
+   ],
+   "2": [
+    "έχει ανοίξει",
+    "έχει ανοίγει",
+    "έχει ανοιχτεί"
+   ],
+   "3": [
+    "έχει συνδεθεί",
+    "έχει συνδέσει",
+    "έχει συνδέθηκε"
+   ]
+  },
+  "translation": {
+   "en": "Stelios has downloaded the game, but he hasn't opened it yet. His console hasn't connected to the internet.",
+   "tr": "Stelios oyunu indirdi ama henüz açmadı. Konsolu internete bağlanmadı."
+  },
+  "explain": {
+   "en": "1 and 2: Stelios does the action and there is an object (το παιχνίδι, το), so the active form in -ει, built on the aorist stem. 3: the console gets connected: the passive form συνδεθεί.",
+   "tr": "1 ve 2: eylemi Stelios yapıyor ve nesne var (το παιχνίδι, το); αόριστος gövdesinden etken -ει biçimi gerekir. 3: konsol bağlanıyor: edilgen συνδεθεί."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-try-irregular",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω το κενό.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.perfect"
+  ],
+  "text": "Ποιος σου {1} ότι η εφαρμογή κλέβει δεδομένα; Εγώ δεν το {2} πουθενά, αλλά στο σχολείο το θέμα {3} πολύ γνωστό.",
+  "answer": {
+   "1": [
+    "έχει πει"
+   ],
+   "2": [
+    "έχω δει"
+   ],
+   "3": [
+    "έχει γίνει"
+   ]
+  },
+  "options": {
+   "1": [
+    "έχει πει",
+    "έχει λέξει",
+    "έχει είπε"
+   ],
+   "2": [
+    "έχω δει",
+    "έχω βλέψει",
+    "έχω είδα"
+   ],
+   "3": [
+    "έχει γίνει",
+    "έχει γίνεται",
+    "έχει έγινε"
+   ]
+  },
+  "translation": {
+   "en": "Who has told you that the app steals data? I haven't seen it anywhere, but at school the story has become very well known.",
+   "tr": "Uygulamanın veri çaldığını sana kim söyledi? Ben hiçbir yerde görmedim ama okulda bu konu çok bilinir oldu."
+  },
+  "explain": {
+   "en": "Irregular perfects follow the irregular aorists: είπα → έχω πει, είδα → έχω δει, έγινα → έχω γίνει.",
+   "tr": "Düzensiz παρακείμενος biçimleri düzensiz αόριστος biçimlerini izler: είπα → έχω πει, είδα → έχω δει, έγινα → έχω γίνει."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-try-pluperfect",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "rubric": {
+   "el": "Τι είχε γίνει πριν; Συμπληρώνω.",
+   "en": "What had happened before? Fill in.",
+   "tr": "Daha önce ne olmuştu? Doldur."
+  },
+  "grammar": [
+   "verb.pluperfect"
+  ],
+  "text": "Όταν γύρισε η μαμά, ο Στέλιος δεν έπαιζε πια: {1} την κονσόλα μισή ώρα νωρίτερα. Η γιαγιά δεν άκουσε την πόρτα, γιατί {2}.",
+  "answer": {
+   "1": [
+    "είχε κλείσει"
+   ],
+   "2": [
+    "είχε κοιμηθεί"
+   ]
+  },
+  "options": {
+   "1": [
+    "είχε κλείσει",
+    "θα κλείσει",
+    "είχε κλείνει"
+   ],
+   "2": [
+    "είχε κοιμηθεί",
+    "είχε κοιμήσει",
+    "θα κοιμηθεί"
+   ]
+  },
+  "translation": {
+   "en": "When Mum got back, Stelios wasn't playing any more: he had switched off the console half an hour earlier. Grandma didn't hear the door, because she had fallen asleep.",
+   "tr": "Anne döndüğünde Stelios artık oynamıyordu: konsolu yarım saat önce kapatmıştı. Anneanne kapıyı duymadı, çünkü uyumuştu."
+  },
+  "explain": {
+   "en": "Both happened before a past moment: είχα + the unchanging form, built on the aorist stem (κλείσει, not the present stem κλείνει). Κοιμάμαι takes the passive-type form κοιμηθεί; είχε κοιμήσει would mean she had put someone else to sleep.",
+   "tr": "İkisi de geçmiş bir andan önce oldu: είχα + αόριστος gövdesinden gelen değişmeyen biçim (κλείσει; şimdiki zaman gövdesi κλείνει olmaz). Κοιμάμαι edilgen tipli κοιμηθεί alır; είχε κοιμήσει «birini uyutmuştu» demek olurdu."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-try-choice",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τον σωστό χρόνο.",
+   "en": "Choose the right tense.",
+   "tr": "Doğru zamanı seç."
+  },
+  "grammar": [
+   "verb.perfect",
+   "verb.aorist",
+   "verb.pluperfect"
+  ],
+  "text": "— {1} ποτέ με ρομπότ; — Ναι, χθες {2} με ένα στην τράπεζα. Μέχρι τότε δεν {3} ποτέ με μηχάνημα.",
+  "answer": {
+   "1": [
+    "Έχεις μιλήσει"
+   ],
+   "2": [
+    "μίλησα"
+   ],
+   "3": [
+    "είχα μιλήσει"
+   ]
+  },
+  "options": {
+   "1": [
+    "Έχεις μιλήσει",
+    "Έχεις μιλάει",
+    "Θα μιλήσεις"
+   ],
+   "2": [
+    "μίλησα",
+    "έχω μιλήσει",
+    "θα μιλήσω"
+   ],
+   "3": [
+    "είχα μιλήσει",
+    "έχω μιλήσει",
+    "θα μιλήσω"
+   ]
+  },
+  "translation": {
+   "en": "Have you ever talked to a robot? Yes, yesterday I talked to one at the bank. Until then I had never talked to a machine.",
+   "tr": "Hiç bir robotla konuştun mu? Evet, dün bankada bir tanesiyle konuştum. O zamana kadar hiç bir makineyle konuşmamıştım."
+  },
+  "explain": {
+   "en": "1: an experience at no stated time: perfect (the answer «χθες» rules out the future). 2: χθες: aorist. 3: μέχρι τότε points to the time before yesterday: pluperfect.",
+   "tr": "1: zamanı belirtilmeyen deneyim: παρακείμενος (cevaptaki «χθες» gelecek zamanı dışarıda bırakır). 2: χθες: αόριστος. 3: μέχρι τότε dünden öncesini gösterir: υπερσυντέλικος."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-try-news",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή φράση.",
+   "en": "Choose the right phrase.",
+   "tr": "Doğru ifadeyi seç."
+  },
+  "ask": {
+   "tr": "Bir haber duydun ama emin değilsin. Arkadaşına doğru olup olmadığını sormak istiyorsun. Ne dersin?",
+   "en": "You have heard a piece of news but you are not sure. You want to ask your friend whether it is true. What do you say?"
+  },
+  "prompt": {
+   "el": "Τι λέω;",
+   "en": "What do I say?",
+   "tr": "Ne derim?"
+  },
+  "options": [
+   "Απ' ό,τι ξέρω, η βιβλιοθήκη έκλεισε.",
+   "Είναι αλήθεια ότι η βιβλιοθήκη έκλεισε;",
+   "Σου έχω πει ότι η βιβλιοθήκη έκλεισε."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "«Είναι αλήθεια ότι …;» asks for confirmation. «Απ' ό,τι ξέρω» gives your own information, and «Σου έχω πει» reminds the other person of what you told them.",
+   "tr": "«Είναι αλήθεια ότι …;» teyit ister. «Απ' ό,τι ξέρω» kendi bildiğini aktarır, «Σου έχω πει» ise daha önce söylediğini hatırlatır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-read-pappous-1",
+  "type": "mcq",
+  "skill": "reading",
+  "exam_task": "b2keg.reading.mcq",
+  "level": "B2",
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "rubric": {
+   "el": "Διαβάστε το κείμενο και διαλέξτε τη σωστή απάντηση.",
+   "en": "Read the text and choose the right answer.",
+   "tr": "Metni okuyun ve doğru cevabı seçin."
+  },
+  "stimulus": {
+   "text": "Ο πατέρας μου είναι εβδομήντα δύο χρονών και μέχρι πέρσι έλεγε ότι τα ηλεκτρονικά παιχνίδια χαλάνε το μυαλό. Είχε δουλέψει σαράντα χρόνια ως ηλεκτρολόγος, αλλά δεν είχε αγοράσει ποτέ υπολογιστή για τον εαυτό του. Όλα άλλαξαν τον περασμένο χειμώνα, όταν έσπασε το πόδι του. Ο γιος μου, ο Στέλιος, του πήγε την κονσόλα του, για να μη βαριέται. Στην αρχή ο παππούς δεν ήθελε ούτε να την πιάσει. Μια εβδομάδα αργότερα, όταν πέρασα να τον δω, είχε ήδη μάθει όλα τα κουμπιά και με παρακάλεσε να μην του μιλάω, γιατί είχε αγώνα.\nΑπό τότε έχουν περάσει δέκα μήνες. Το πόδι του έχει γίνει καλά, αλλά το παιχνίδι δεν το έχει αφήσει. Κάθε Παρασκευή βράδυ παίζει με τον Στέλιο, που σπουδάζει τώρα στην Πάτρα. Για το παιχνίδι δεν λένε πολλά. Μιλάνε για τις εξετάσεις, για τα λεφτά που δεν φτάνουν, για μια κοπέλα. Εγώ τα νέα του γιου μου τα μαθαίνω πια από τον παππού!\nΔεν λέω ότι οι οθόνες δεν έχουν προβλήματα. Ο πατέρας μου έχει ξεχάσει δύο φορές το φαγητό στη φωτιά. Έχουμε λοιπόν κι εμείς έναν κανόνα: πρώτα σβήνεις την κουζίνα και μετά ανοίγεις την κονσόλα."
+  },
+  "prompt": {
+   "el": "Μέχρι τον χειμώνα που έσπασε το πόδι του, ο παππούς…",
+   "en": "Until the winter when he broke his leg, the grandfather…",
+   "tr": "Bacağını kırdığı kışa kadar dede…"
+  },
+  "options": [
+   "έπαιζε συχνά με τον εγγονό του.",
+   "είχε ήδη δική του κονσόλα.",
+   "δεν είχε αγοράσει ποτέ δικό του υπολογιστή.",
+   "δούλευε σε κατάστημα με υπολογιστές."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "The text says «δεν είχε αγοράσει ποτέ υπολογιστή για τον εαυτό του». The console was Stelios's, and the grandfather had worked as an electrician.",
+   "tr": "Metinde «δεν είχε αγοράσει ποτέ υπολογιστή για τον εαυτό του» deniyor. Konsol Stelios'undu; dede elektrikçi olarak çalışmıştı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-read-pappous-2",
+  "type": "mcq",
+  "skill": "reading",
+  "exam_task": "b2keg.reading.mcq",
+  "level": "B2",
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "rubric": {
+   "el": "Διαβάστε το κείμενο και διαλέξτε τη σωστή απάντηση.",
+   "en": "Read the text and choose the right answer.",
+   "tr": "Metni okuyun ve doğru cevabı seçin."
+  },
+  "stimulus": {
+   "text": "Ο πατέρας μου είναι εβδομήντα δύο χρονών και μέχρι πέρσι έλεγε ότι τα ηλεκτρονικά παιχνίδια χαλάνε το μυαλό. Είχε δουλέψει σαράντα χρόνια ως ηλεκτρολόγος, αλλά δεν είχε αγοράσει ποτέ υπολογιστή για τον εαυτό του. Όλα άλλαξαν τον περασμένο χειμώνα, όταν έσπασε το πόδι του. Ο γιος μου, ο Στέλιος, του πήγε την κονσόλα του, για να μη βαριέται. Στην αρχή ο παππούς δεν ήθελε ούτε να την πιάσει. Μια εβδομάδα αργότερα, όταν πέρασα να τον δω, είχε ήδη μάθει όλα τα κουμπιά και με παρακάλεσε να μην του μιλάω, γιατί είχε αγώνα.\nΑπό τότε έχουν περάσει δέκα μήνες. Το πόδι του έχει γίνει καλά, αλλά το παιχνίδι δεν το έχει αφήσει. Κάθε Παρασκευή βράδυ παίζει με τον Στέλιο, που σπουδάζει τώρα στην Πάτρα. Για το παιχνίδι δεν λένε πολλά. Μιλάνε για τις εξετάσεις, για τα λεφτά που δεν φτάνουν, για μια κοπέλα. Εγώ τα νέα του γιου μου τα μαθαίνω πια από τον παππού!\nΔεν λέω ότι οι οθόνες δεν έχουν προβλήματα. Ο πατέρας μου έχει ξεχάσει δύο φορές το φαγητό στη φωτιά. Έχουμε λοιπόν κι εμείς έναν κανόνα: πρώτα σβήνεις την κουζίνα και μετά ανοίγεις την κονσόλα."
+  },
+  "prompt": {
+   "el": "Μια εβδομάδα αργότερα, ο παππούς…",
+   "en": "A week later, the grandfather…",
+   "tr": "Bir hafta sonra dede…"
+  },
+  "options": [
+   "δεν είχε ακόμα ανοίξει την κονσόλα.",
+   "είχε ήδη μάθει να τη χρησιμοποιεί.",
+   "είχε γίνει καλά και περπατούσε.",
+   "είχε δώσει την κονσόλα πίσω στον Στέλιο."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "«Είχε ήδη μάθει όλα τα κουμπιά»: he had already learned to use it. His leg got better later.",
+   "tr": "«Είχε ήδη μάθει όλα τα κουμπιά»: kullanmayı çoktan öğrenmişti. Bacağı daha sonra iyileşti."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-read-pappous-3",
+  "type": "mcq",
+  "skill": "reading",
+  "exam_task": "b2keg.reading.mcq",
+  "level": "B2",
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "rubric": {
+   "el": "Διαβάστε το κείμενο και διαλέξτε τη σωστή απάντηση.",
+   "en": "Read the text and choose the right answer.",
+   "tr": "Metni okuyun ve doğru cevabı seçin."
+  },
+  "stimulus": {
+   "text": "Ο πατέρας μου είναι εβδομήντα δύο χρονών και μέχρι πέρσι έλεγε ότι τα ηλεκτρονικά παιχνίδια χαλάνε το μυαλό. Είχε δουλέψει σαράντα χρόνια ως ηλεκτρολόγος, αλλά δεν είχε αγοράσει ποτέ υπολογιστή για τον εαυτό του. Όλα άλλαξαν τον περασμένο χειμώνα, όταν έσπασε το πόδι του. Ο γιος μου, ο Στέλιος, του πήγε την κονσόλα του, για να μη βαριέται. Στην αρχή ο παππούς δεν ήθελε ούτε να την πιάσει. Μια εβδομάδα αργότερα, όταν πέρασα να τον δω, είχε ήδη μάθει όλα τα κουμπιά και με παρακάλεσε να μην του μιλάω, γιατί είχε αγώνα.\nΑπό τότε έχουν περάσει δέκα μήνες. Το πόδι του έχει γίνει καλά, αλλά το παιχνίδι δεν το έχει αφήσει. Κάθε Παρασκευή βράδυ παίζει με τον Στέλιο, που σπουδάζει τώρα στην Πάτρα. Για το παιχνίδι δεν λένε πολλά. Μιλάνε για τις εξετάσεις, για τα λεφτά που δεν φτάνουν, για μια κοπέλα. Εγώ τα νέα του γιου μου τα μαθαίνω πια από τον παππού!\nΔεν λέω ότι οι οθόνες δεν έχουν προβλήματα. Ο πατέρας μου έχει ξεχάσει δύο φορές το φαγητό στη φωτιά. Έχουμε λοιπόν κι εμείς έναν κανόνα: πρώτα σβήνεις την κουζίνα και μετά ανοίγεις την κονσόλα."
+  },
+  "prompt": {
+   "el": "Τι γίνεται σήμερα τις Παρασκευές;",
+   "en": "What happens on Fridays these days?",
+   "tr": "Bugünlerde cuma akşamları ne oluyor?"
+  },
+  "options": [
+   "Ο Στέλιος γυρίζει από την Πάτρα για να δει τον παππού.",
+   "Ο παππούς και ο εγγονός μιλάνε σχεδόν μόνο για το παιχνίδι.",
+   "Παίζει μαζί τους και ο γονιός που γράφει, για να μαθαίνει τα νέα.",
+   "Ο παππούς και ο εγγονός παίζουν και μιλάνε για τη ζωή του Στέλιου."
+  ],
+  "answer": 3,
+  "explain": {
+   "en": "They play while Stelios is in Patras, they say little about the game («Για το παιχνίδι δεν λένε πολλά») and talk about exams, money and a girl. The writer does not play: they hear the news from the grandfather.",
+   "tr": "Stelios Patra'dayken oynuyorlar, oyundan pek söz etmiyorlar («Για το παιχνίδι δεν λένε πολλά»); sınavlardan, paradan ve bir kızdan konuşuyorlar. Yazan kişi oynamıyor, haberleri dededen alıyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-read-pappous-4",
+  "type": "mcq",
+  "skill": "reading",
+  "exam_task": "b2keg.reading.mcq",
+  "level": "B2",
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "rubric": {
+   "el": "Διαβάστε το κείμενο και διαλέξτε τη σωστή απάντηση.",
+   "en": "Read the text and choose the right answer.",
+   "tr": "Metni okuyun ve doğru cevabı seçin."
+  },
+  "stimulus": {
+   "text": "Ο πατέρας μου είναι εβδομήντα δύο χρονών και μέχρι πέρσι έλεγε ότι τα ηλεκτρονικά παιχνίδια χαλάνε το μυαλό. Είχε δουλέψει σαράντα χρόνια ως ηλεκτρολόγος, αλλά δεν είχε αγοράσει ποτέ υπολογιστή για τον εαυτό του. Όλα άλλαξαν τον περασμένο χειμώνα, όταν έσπασε το πόδι του. Ο γιος μου, ο Στέλιος, του πήγε την κονσόλα του, για να μη βαριέται. Στην αρχή ο παππούς δεν ήθελε ούτε να την πιάσει. Μια εβδομάδα αργότερα, όταν πέρασα να τον δω, είχε ήδη μάθει όλα τα κουμπιά και με παρακάλεσε να μην του μιλάω, γιατί είχε αγώνα.\nΑπό τότε έχουν περάσει δέκα μήνες. Το πόδι του έχει γίνει καλά, αλλά το παιχνίδι δεν το έχει αφήσει. Κάθε Παρασκευή βράδυ παίζει με τον Στέλιο, που σπουδάζει τώρα στην Πάτρα. Για το παιχνίδι δεν λένε πολλά. Μιλάνε για τις εξετάσεις, για τα λεφτά που δεν φτάνουν, για μια κοπέλα. Εγώ τα νέα του γιου μου τα μαθαίνω πια από τον παππού!\nΔεν λέω ότι οι οθόνες δεν έχουν προβλήματα. Ο πατέρας μου έχει ξεχάσει δύο φορές το φαγητό στη φωτιά. Έχουμε λοιπόν κι εμείς έναν κανόνα: πρώτα σβήνεις την κουζίνα και μετά ανοίγεις την κονσόλα."
+  },
+  "prompt": {
+   "el": "Τι πιστεύει για τις οθόνες ο γονιός που γράφει;",
+   "en": "What does the parent who is writing think about screens?",
+   "tr": "Yazıyı yazan ebeveyn ekranlar hakkında ne düşünüyor?"
+  },
+  "options": [
+   "Οι οθόνες έχουν προβλήματα, αλλά μπορούν και να φέρουν τους ανθρώπους κοντά.",
+   "Τα ηλεκτρονικά παιχνίδια χαλάνε το μυαλό των ηλικιωμένων.",
+   "Ο παππούς πρέπει να σταματήσει να παίζει.",
+   "Οι οθόνες δεν δημιουργούν κανένα πρόβλημα στο σπίτι."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "The writer admits problems («Δεν λέω ότι οι οθόνες δεν έχουν προβλήματα») and shows how the game keeps grandfather and grandson close. The family has a rule; nobody asks him to stop.",
+   "tr": "Yazan kişi sorunları kabul ediyor («Δεν λέω ότι οι οθόνες δεν έχουν προβλήματα») ve oyunun dede ile torunu nasıl yakın tuttuğunu anlatıyor. Ailenin bir kuralı var; kimse dedenin bırakmasını istemiyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-match-reasons",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω τα μέρη των προτάσεων.",
+   "en": "Match the sentence halves.",
+   "tr": "Cümle yarılarını eşleştir."
+  },
+  "left": [
+   "Δεν μπόρεσα να συνδεθώ,",
+   "Η μπαταρία είχε τελειώσει,",
+   "Ο Στέλιος θύμωσε,",
+   "Η γιαγιά δεν πίστεψε την είδηση,"
+  ],
+  "right": [
+   "επειδή δεν είχε δει καμία σοβαρή πηγή.",
+   "γιατί είχα ξεχάσει τον κωδικό.",
+   "γιατί έσβησε ο υπολογιστής και δεν είχε αποθηκεύσει τίποτα.",
+   "γι' αυτό το κινητό δεν άναβε."
+  ],
+  "answer": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "explain": {
+   "en": "Each pluperfect gives what had happened earlier: the forgotten password (first person, like μπόρεσα), the flat battery and the phone that would not switch on, the unsaved work, the missing source.",
+   "tr": "Her υπερσυντέλικος daha önce olanı verir: unutulan şifre (μπόρεσα gibi birinci kişi), biten pil ve açılmayan telefon, kaydedilmeyen çalışma, olmayan kaynak."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-gap-tv",
+  "type": "gap_bank",
+  "skill": "vocab",
+  "level": "B2",
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τα κενά με λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldur. İki kelime fazla."
+  },
+  "text": "Η νέα μας τηλεόραση είναι {1} στο διαδίκτυο. Σε αυτήν κατεβάζεις εύκολα μια {2} για ταινίες. Δεν είναι όμως {3}: ζυγίζει είκοσι κιλά! Χθες διάβασα ότι μαζεύει {4} για το τι βλέπουμε. Δεν ξέρω αν είναι αλήθεια, γιατί δεν βρήκα σοβαρή {5}. Η εταιρεία δεν το έχει ούτε επιβεβαιώσει ούτε {6}.",
+  "bank": [
+   "συνδεδεμένη",
+   "εφαρμογή",
+   "φορητή",
+   "δεδομένα",
+   "πηγή",
+   "διαψεύσει",
+   "κονσόλα",
+   "ενεργοποιήσει"
+  ],
+  "answer": {
+   "1": "συνδεδεμένη",
+   "2": "εφαρμογή",
+   "3": "φορητή",
+   "4": "δεδομένα",
+   "5": "πηγή",
+   "6": "διαψεύσει"
+  },
+  "translation": {
+   "en": "Our new television is connected to the internet. You can easily download a film app on it. It isn't portable, though: it weighs twenty kilos! Yesterday I read that it collects data about what we watch. I don't know if it's true, because I didn't find a serious source. The company has neither confirmed nor denied it.",
+   "tr": "Yeni televizyonumuz internete bağlı. Ona kolayca bir film uygulaması indirebiliyorsun. Ama taşınabilir değil: yirmi kilo çekiyor! Dün, ne izlediğimize dair veri topladığını okudum. Doğru mu bilmiyorum, çünkü ciddi bir kaynak bulamadım. Şirket bunu ne doğruladı ne yalanladı."
+  },
+  "explain": {
+   "en": "Twenty kilos explains why it is not φορητή. «Ούτε επιβεβαιώσει ούτε …» needs the opposite of confirming: διαψεύσει.",
+   "tr": "Yirmi kilo, neden φορητή olmadığını açıklar. «Ούτε επιβεβαιώσει ούτε …» doğrulamanın karşıtını ister: διαψεύσει."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-cat-tenses",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "rubric": {
+   "el": "Σε ποιον χρόνο είναι το ρήμα;",
+   "en": "What tense is the verb in?",
+   "tr": "Fiil hangi zamanda?"
+  },
+  "categories": [
+   "αόριστος",
+   "παρακείμενος",
+   "υπερσυντέλικος"
+  ],
+  "items": [
+   "Δεν έχω δει ακόμα το μήνυμα.",
+   "Το κινητό μου χάλασε την Τρίτη.",
+   "Είχαμε ήδη φάει στις οκτώ.",
+   "Χθες κατέβασα ένα παιχνίδι.",
+   "Μέχρι τότε δεν είχε δουλέψει με υπολογιστή.",
+   "Έχεις παίξει ποτέ σκάκι;"
+  ],
+  "answer": [
+   1,
+   0,
+   2,
+   0,
+   2,
+   1
+  ],
+  "explain": {
+   "en": "έχω / έχεις + form is the perfect; είχα / είχε + form is the pluperfect; a one-word past such as χάλασε or κατέβασα is the aorist.",
+   "tr": "έχω / έχεις + biçim παρακείμενος; είχα / είχε + biçim υπερσυντέλικος; χάλασε, κατέβασα gibi tek sözcüklü geçmiş αόριστος."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-write-generations",
+  "type": "write",
+  "skill": "writing",
+  "level": "B2",
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα κείμενο (120–150 λέξεις).",
+   "en": "Write a text (120–150 words).",
+   "tr": "Bir metin yazın (120–150 kelime)."
+  },
+  "prompt": {
+   "el": "Πώς χρησιμοποιούν την τεχνολογία οι διαφορετικές γενιές στην οικογένειά σας; Γράψτε τι έκαναν παλιά οι μεγαλύτεροι, τι έχει αλλάξει και ποια είναι η γνώμη σας.",
+   "en": "How do the different generations in your family use technology? Write what the older ones used to do, what has changed and what you think.",
+   "tr": "Ailenizdeki farklı kuşaklar teknolojiyi nasıl kullanıyor? Büyüklerin eskiden ne yaptığını, neyin değiştiğini ve kendi görüşünüzü yazın."
+  },
+  "words": [
+   120,
+   150
+  ],
+  "must_include": [
+   {
+    "en": "what the older generation used to do (imperfect)",
+    "tr": "büyük kuşağın eskiden ne yaptığı (παρατατικός)"
+   },
+   {
+    "en": "what has changed (at least two present perfects)",
+    "tr": "neyin değiştiği (en az iki παρακείμενος)"
+   },
+   {
+    "en": "one thing someone had never done before a certain moment (pluperfect)",
+    "tr": "birinin belli bir andan önce hiç yapmamış olduğu bir şey (υπερσυντέλικος)"
+   },
+   {
+    "en": "your opinion",
+    "tr": "kendi görüşünüz"
+   }
+  ],
+  "explain": {
+   "en": "A good text compares with «ενώ» or «αντίθετα», uses the imperfect for old habits («παλιά περίμεναν γράμματα»), the perfect for change («έχουν συνηθίσει») and the pluperfect for the time before («μέχρι τότε δεν είχε δει»).",
+   "tr": "İyi bir metin «ενώ» ya da «αντίθετα» ile karşılaştırır, eski alışkanlıklar için παρατατικός («παλιά περίμεναν γράμματα»), değişim için παρακείμενος («έχουν συνηθίσει»), daha öncesi için υπερσυντέλικος («μέχρι τότε δεν είχε δει») kullanır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-speak-experience",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "topics": [
+   "unit:b2-07",
+   "stage:b2-07"
+  ],
+  "rubric": {
+   "el": "Απαντήστε στις ερωτήσεις.",
+   "en": "Answer the questions.",
+   "tr": "Soruları cevaplayın."
+  },
+  "prompt": {
+   "el": "Έχετε μείνει ποτέ μια ολόκληρη μέρα χωρίς κινητό; Τι έγινε; Τι διαφορετικό έκαναν οι γονείς σας στην ηλικία σας;",
+   "en": "Have you ever spent a whole day without your phone? What happened? What did your parents do differently at your age?",
+   "tr": "Hiç koca bir günü telefonsuz geçirdiniz mi? Ne oldu? Anne babanız sizin yaşınızda neyi farklı yapardı?"
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Ναι, μου έχει συμβεί μία φορά. Πέρσι πήγα στη δουλειά και κατάλαβα ότι είχα ξεχάσει το κινητό στο σπίτι. Στην αρχή ένιωθα άβολα, αλλά μετά μίλησα πολύ με τους συναδέλφους. Οι γονείς μου στην ηλικία μου τηλεφωνούσαν μόνο από το σπίτι και συναντούσαν τους φίλους τους στην πλατεία.",
+   "en": "Yes, it has happened to me once. Last year I went to work and realised I had left my phone at home. At first I felt uneasy, but then I talked a lot with my colleagues. At my age my parents only phoned from home and met their friends in the square.",
+   "tr": "Evet, bir kez başıma geldi. Geçen yıl işe gittim ve telefonumu evde unuttuğumu fark ettim. Başta tuhaf hissettim ama sonra iş arkadaşlarımla bol bol sohbet ettim. Anne babam benim yaşımdayken yalnızca evden telefon eder, arkadaşlarıyla meydanda buluşurdu."
+  },
+  "useful": [
+   "Μου έχει συμβεί…",
+   "Δεν έχω μείνει ποτέ…",
+   "Είχα ξεχάσει…",
+   "Ενώ οι γονείς μου…"
+  ],
+  "explain": {
+   "en": "Open with the perfect (experience), tell the one occasion in the aorist, use the pluperfect for what had happened earlier and the imperfect for your parents' habits.",
+   "tr": "παρακείμενος ile başla (deneyim), o günü αόριστος ile anlat, daha önce olanı υπερσυντέλικος, anne babanın alışkanlıklarını παρατατικός ile ver."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-07",
+   "by": "opus-draft"
+  }
+ }
+]

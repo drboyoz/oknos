@@ -1,0 +1,1078 @@
+{
+  "id": "oknos-b1.b1-13",
+  "curriculum": "oknos-b1",
+  "stage": "b1-13",
+  "level": "B1",
+  "title": {
+    "tr": "Adada Paskalya: gezi planı, Korfu gelenekleri ve iyi dilekler",
+    "en": "Easter on the island: planning a trip, Corfu customs and good wishes"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde İstanbullu bir aileyle birlikte Paskalya için Korfu'ya gidiyorsun. İki gezi teklifini karşılaştıracak, ayrıntılı sorular soracak, bir şeyin belli bir zamana kadar bitmiş olacağını söyleyecek ve bayramda doğru dileği seçeceksin.\n\nAnahtar nokta: Yunanca iki cümleyi çok kısa yoldan bağlayabilir. **που** bir ismi açıklar (*μια κυρία που αγαπάει τους ξένους*), **-οντας / -ώντας** ile biten ulaç ise «yaparak, yaparken» der (*μιλώντας με τους ντόπιους*).",
+          "en": "In this chapter you travel to Corfu for Easter with a family from Istanbul. You will compare two travel offers, ask detailed questions, say what will be finished by a certain time and choose the right wish for the occasion.\n\nThe key point: Greek can join two ideas very briefly. **που** describes a noun (*μια κυρία που αγαπάει τους ξένους*), and the participle in **-οντας / -ώντας** means «by doing, while doing» (*μιλώντας με τους ντόπιους*)."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bayramda yola çıkar mısın? Arabayla uzun bir yol mu, yoksa uçak mı? Sence hangisinin avantajı daha çok? Bir de düşün: bayram sabahı ilk hangi dileği söylersin?",
+          "en": "Do you travel over the holidays? A long drive or a flight: which has more advantages for you? And think: what is the first wish you say on a holiday morning?"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "İstanbul'dan Korfu'ya",
+        "en": "From Istanbul to Corfu"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Selin, eşi Emre ve kızları Deniz, Ortodoks Paskalyası'nı Korfu'da ([[Κέρκυρα]]) geçirmek istiyor. Selin ile Emre adadaki bir seyahat acentesini görüntülü arıyor. [[Μεγάλη Πέμπτη]] Paskalya'dan önceki perşembe, [[Δευτέρα του Πάσχα]] Paskalya pazartesisi demek. [[βενζίνη]] «benzin», [[μιάμιση ώρα]] «bir buçuk saat».",
+          "en": "Selin, her husband Emre and their daughter Deniz want to spend Orthodox Easter on Corfu ([[Κέρκυρα]]). Selin and Emre make a video call to a travel agency on the island. [[Μεγάλη Πέμπτη]] is the Thursday before Easter and [[Δευτέρα του Πάσχα]] is Easter Monday. [[βενζίνη]] is «petrol», [[μιάμιση ώρα]] «an hour and a half»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Selin ile Emre acentede çalışan Stella ile konuşuyor.",
+            "en": "Selin and Emre talk to Stella at the travel agency."
+          },
+          "lines": [
+            {
+              "who": "Στέλλα",
+              "el": "Πρακτορείο «Καντούνι», καλημέρα σας. Πώς μπορώ να σας βοηθήσω;",
+              "tr": "«Kantouni» Seyahat Acentesi, günaydın. Size nasıl yardımcı olabilirim?",
+              "en": "Kantouni Travel, good morning. How can I help you?"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Καλημέρα σας. Θέλουμε να γιορτάσουμε το Πάσχα στην Κέρκυρα. Είμαστε τρία άτομα και θα έρθουμε από την Κωνσταντινούπολη.",
+              "tr": "Günaydın. Paskalya'yı Korfu'da kutlamak istiyoruz. Üç kişiyiz ve İstanbul'dan geleceğiz.",
+              "en": "Good morning. We'd like to celebrate Easter on Corfu. There are three of us and we'll be coming from Istanbul."
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Ωραίος προορισμός! Πόσες μέρες θα μείνετε;",
+              "tr": "Güzel bir yer seçmişsiniz! Kaç gün kalacaksınız?",
+              "en": "A lovely destination! How many days will you stay?"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Πέντε, από τη Μεγάλη Πέμπτη μέχρι τη Δευτέρα του Πάσχα. Ποιες προσφορές έχετε;",
+              "tr": "Beş gün, Paskalya'dan önceki perşembeden Paskalya pazartesisine kadar. Hangi teklifleriniz var?",
+              "en": "Five, from the Thursday before Easter to Easter Monday. What offers do you have?"
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Έχω δύο. Η πρώτη έχει πτήση, με αλλαγή στην Αθήνα, και ξενοδοχείο στην παλιά πόλη. Η δεύτερη είναι για όσους έρχονται με το αυτοκίνητό τους: πλοίο από την Ηγουμενίτσα και διαμονή σε ένα σπίτι κοντά στη θάλασσα.",
+              "tr": "İki teklifim var. Birincisinde Atina aktarmalı uçuş ve eski şehirde otel var. İkincisi kendi arabasıyla gelenler için: İgumenitsa'dan vapur ve denize yakın bir evde konaklama.",
+              "en": "I have two. The first has a flight, changing in Athens, and a hotel in the old town. The second is for people who come with their own car: a ferry from Igoumenitsa and a stay in a house near the sea."
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Και πόσο κοστίζουν;",
+              "tr": "Peki fiyatları ne?",
+              "en": "And how much do they cost?"
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Για τους τρεις σας, η πρώτη κάνει χίλια διακόσια ευρώ και η δεύτερη εφτακόσια πενήντα, αλλά χωρίς τη βενζίνη. Πρωινό υπάρχει μόνο στο ξενοδοχείο. Στο σπίτι έχετε κουζίνα και μαγειρεύετε ό,τι θέλετε.",
+              "tr": "Üçünüz için birincisi 1200 avro, ikincisi 750 avro, ama benzin hariç. Kahvaltı yalnızca otelde var. Evde mutfağınız var, ne isterseniz pişirirsiniz.",
+              "en": "For the three of you, the first is one thousand two hundred euros and the second seven hundred and fifty, but without petrol. Only the hotel includes breakfast. In the house you have a kitchen and can cook whatever you like."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Πόσες ώρες είναι το ταξίδι με το αυτοκίνητο;",
+              "tr": "Arabayla yolculuk kaç saat sürüyor?",
+              "en": "How many hours is the journey by car?"
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Οδηγώντας από την Κωνσταντινούπολη, θα χρειαστείτε περίπου δώδεκα ώρες μέχρι την Ηγουμενίτσα και μετά άλλη μιάμιση ώρα με το πλοίο.",
+              "tr": "İstanbul'dan arabayla gelince İgumenitsa'ya yaklaşık on iki saat, ardından vapurla bir buçuk saat daha gerekiyor.",
+              "en": "Driving from Istanbul, you'll need about twelve hours to Igoumenitsa and then another hour and a half on the ferry."
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Τι ώρα είναι η τελευταία αναχώρηση του πλοίου;",
+              "tr": "Son vapur saat kaçta kalkıyor?",
+              "en": "What time does the last ferry leave?"
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Στις δέκα το βράδυ ακριβώς. Αν ξεκινήσετε στις έξι το πρωί, μέχρι τότε θα έχετε φτάσει σίγουρα.",
+              "tr": "Akşam tam onda. Sabah altıda yola çıkarsanız o saate kadar kesinlikle varmış olursunuz.",
+              "en": "At ten in the evening exactly. If you set off at six in the morning, you will certainly have arrived by then."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Και το σπίτι ποιανού είναι;",
+              "tr": "Peki ev kimin?",
+              "en": "And whose is the house?"
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Της κυρίας Φωτεινής. Είναι μια κυρία που αγαπάει τους ξένους. Όποιος μένει στο σπίτι της το Πάσχα, τρώει με την οικογένειά της.",
+              "tr": "Fotini Hanım'ın. Misafirleri çok seven bir hanım. Paskalya'da evinde kim kalırsa onun ailesiyle yemek yer.",
+              "en": "Mrs Foteini's. She is a lady who loves visitors. Whoever stays in her house at Easter eats with her family."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Αυτό ακριβώς ψάχνουμε! Μέχρι πότε πρέπει να απαντήσουμε;",
+              "tr": "Tam da aradığımız şey! Ne zamana kadar cevap vermemiz gerekiyor?",
+              "en": "That's exactly what we're looking for! By when do we have to answer?"
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Δυστυχώς, δεν έχετε πολύ χρόνο. Μέχρι την Παρασκευή άλλοι πελάτες θα έχουν κλείσει όλα τα σπίτια.",
+              "tr": "Maalesef fazla vaktiniz yok. Cumaya kadar başka müşteriler bütün evleri tutmuş olur.",
+              "en": "Unfortunately you don't have much time. By Friday other customers will have booked all the houses."
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Μέχρι αύριο το βράδυ θα έχουμε αποφασίσει.",
+              "tr": "Yarın akşama kadar karar vermiş oluruz.",
+              "en": "We will have decided by tomorrow evening."
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Ωραία. Σας στέλνω αμέσως και τις δύο προσφορές με email. Ό,τι άλλο χρειαστείτε, είμαι εδώ.",
+              "tr": "Güzel. İki teklifi de hemen e-postayla gönderiyorum. Başka neye ihtiyacınız olursa buradayım.",
+              "en": "Good. I'm emailing you both offers right away. Whatever else you need, I'm here."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Aile arabayla gelmeye karar veriyor. Şimdi [[Μεγάλο Σάββατο]], yani Paskalya'dan önceki cumartesi. Korfu'da o sabah balkonlardan su dolu testiler atılır: bu testiye [[μπότης]] denir. [[στάμνα]] «testi», [[ρίχνω]] «atmak», [[κορδέλα]] «kurdele». Gece kiliseye [[λαμπάδα]] (büyük mum) ile gidilir. Sonra [[μαγειρίτσα]] (Paskalya çorbası) içilir ve kırmızı yumurtalar tokuşturulur ([[τσουγκρίζω]]). [[Λαμπρή]] Paskalya'nın halk arasındaki adı, [[νηστικός]] «aç, yemek yememiş».",
+          "en": "The family decides to drive. It is now [[Μεγάλο Σάββατο]], Holy Saturday. On Corfu that morning, jugs full of water are thrown from the balconies: such a jug is called a [[μπότης]]. [[στάμνα]] is «jug», [[ρίχνω]] «to throw», [[κορδέλα]] «ribbon». At night people go to church with a [[λαμπάδα]] (a large candle). Afterwards they eat [[μαγειρίτσα]] (Easter soup) and knock red eggs together ([[τσουγκρίζω]]). [[Λαμπρή]] is the popular name for Easter, and [[νηστικός]] means «not having eaten»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Fotini Hanım'ın evinde, cumartesi sabahı.",
+            "en": "At Mrs Foteini's house, Saturday morning."
+          },
+          "lines": [
+            {
+              "who": "Φωτεινή",
+              "el": "Ευτυχώς σηκωθήκατε νωρίς! Σήμερα είναι Μεγάλο Σάββατο και στις έντεκα ακριβώς θα πέσουν οι μπότηδες.",
+              "tr": "İyi ki erken kalktınız! Bugün Paskalya'dan önceki cumartesi ve tam on birde testiler atılacak.",
+              "en": "Good thing you got up early! Today is Holy Saturday, and at eleven exactly the jugs will come down."
+            },
+            {
+              "who": "Ντενίζ",
+              "el": "Τι είναι οι μπότηδες;",
+              "tr": "«Botides» ne demek?",
+              "en": "What are «botides»?"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Μπότης λέγεται μια μεγάλη στάμνα με νερό. Όποιος έχει μπαλκόνι ρίχνει έναν μπότη στον δρόμο!",
+              "tr": "Su dolu büyük testiye «botis» denir. Balkonu olan herkes sokağa bir tane atar!",
+              "en": "A big jug of water is called a «botis». Anyone with a balcony throws one into the street!"
+            },
+            {
+              "who": "Ντενίζ",
+              "el": "Και ποιανού είναι αυτός ο μικρός με την κόκκινη κορδέλα;",
+              "tr": "Peki şu kırmızı kurdeleli küçük olan kimin?",
+              "en": "And whose is that little one with the red ribbon?"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Δικός σου! Θα τον ρίξουμε μαζί από το μπαλκόνι.",
+              "tr": "Senin! Balkondan birlikte atacağız.",
+              "en": "Yours! We'll throw it from the balcony together."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Χθες, μιλώντας με τους ντόπιους, άκουσα ότι εδώ η Ανάσταση γίνεται στη Σπιανάδα. Θα πάμε απόψε;",
+              "tr": "Dün buralılarla konuşurken, burada Diriliş ayininin Spianada Meydanı'nda yapıldığını duydum. Bu gece gidecek miyiz?",
+              "en": "Yesterday, talking to the locals, I heard that here the Resurrection service is held on the Spianada. Are we going tonight?"
+            },
+            {
+              "who": "Λάμπρος",
+              "el": "Βεβαίως! Θα φύγουμε στις έντεκα, γιατί μέχρι τις δώδεκα θα έχει γεμίσει όλη η πλατεία. Πάρτε και από μία λαμπάδα.",
+              "tr": "Elbette! On birde çıkacağız, çünkü on ikiye kadar bütün meydan dolmuş olur. Birer de mum alın.",
+              "en": "Of course! We'll leave at eleven, because by twelve the whole square will have filled up. And take a candle each."
+            },
+            {
+              "who": "Ντενίζ",
+              "el": "Και τι λέμε εκεί;",
+              "tr": "Orada ne diyoruz?",
+              "en": "And what do we say there?"
+            },
+            {
+              "who": "Λάμπρος",
+              "el": "Πριν από τα μεσάνυχτα ευχόμαστε «Καλή Ανάσταση». Μετά λέμε «Χριστός Ανέστη» και όποιος το ακούει απαντάει «Αληθώς Ανέστη».",
+              "tr": "Gece yarısından önce «Kalí Anástasi» diye dilekte bulunuruz. Sonra «Hristós Anésti» (İsa dirildi) deriz; bunu duyan da «Alithós Anésti» (gerçekten dirildi) diye cevap verir.",
+              "en": "Before midnight we wish each other «Kali Anastasi» (a good Resurrection). Afterwards we say «Christ is risen», and whoever hears it answers «Truly He is risen»."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Ύστερα γυρίζουμε σπίτι, τρώμε μαγειρίτσα και τσουγκρίζουμε κόκκινα αυγά. Πάρε όσα θέλεις, Ντενίζ!",
+              "tr": "Sonra eve döner, Paskalya çorbası içer ve kırmızı yumurta tokuştururuz. İstediğin kadar al, Deniz!",
+              "en": "Then we come home, eat magiritsa and knock red eggs together. Take as many as you like, Deniz!"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Και την Κυριακή τι γίνεται;",
+              "tr": "Peki pazar günü ne oluyor?",
+              "en": "And what happens on Sunday?"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Την Κυριακή του Πάσχα γιορτάζει ο άντρας μου. Το Πάσχα το λέμε και Λαμπρή, γι' αυτό όσοι λέγονται Λάμπρος γιορτάζουν τότε.",
+              "tr": "Paskalya pazarı kocamın isim günü. Paskalya'ya «Lambrí» de deriz; o yüzden adı Lambros olan herkesin isim günü o gün.",
+              "en": "On Easter Sunday it's my husband's name day. We also call Easter «Lambri», so everyone called Lambros celebrates then."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Τι ωραία! Τι θα του ευχηθούμε;",
+              "tr": "Ne güzel! Ona ne dileyeceğiz?",
+              "en": "How lovely! What shall we wish him?"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "«Χρόνια πολλά». Και σε μένα μπορείτε να πείτε «Να τον χαίρεστε».",
+              "tr": "«Nice yıllara». Bana da «Na ton héreste» diyebilirsiniz: «onu hep sağlıkla görün» demek.",
+              "en": "«Many happy returns». And to me you can say «Na ton chaireste» (may you enjoy having him)."
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Για να μην ξεχάσω τίποτα, τα γράφω όλα στο κινητό.",
+              "tr": "Hiçbir şeyi unutmamak için hepsini telefona yazıyorum.",
+              "en": "So as not to forget anything, I'm writing it all down on my phone."
+            },
+            {
+              "who": "Λάμπρος",
+              "el": "Γράψε και το πιο σημαντικό: όποιος έρχεται σε αυτό το σπίτι δεν φεύγει νηστικός!",
+              "tr": "En önemlisini de yaz: Bu eve gelen aç gitmez!",
+              "en": "Write down the most important thing too: nobody who comes to this house leaves hungry!"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Hangi dilek ne zaman? (Şimdilik kalıp olarak öğren.)",
+            "en": "Which wish, and when? (Learn them whole.)"
+          },
+          "head": [
+            {
+              "tr": "dilek",
+              "en": "wish"
+            },
+            {
+              "tr": "ne zaman?",
+              "en": "when?"
+            }
+          ],
+          "rows": [
+            [
+              "Καλό ταξίδι!",
+              {
+                "tr": "yola çıkan birine",
+                "en": "to someone setting off"
+              }
+            ],
+            [
+              "Καλή διαμονή!",
+              {
+                "tr": "bir yerde kalacak olan misafire",
+                "en": "to a guest who is going to stay"
+              }
+            ],
+            [
+              "Καλό Πάσχα!",
+              {
+                "tr": "Paskalya'dan önceki günlerde",
+                "en": "in the days before Easter"
+              }
+            ],
+            [
+              "Καλή Ανάσταση!",
+              {
+                "tr": "Paskalya haftasında, özellikle cumartesi gece yarısından önce",
+                "en": "in Holy Week, especially on Saturday before midnight"
+              }
+            ],
+            [
+              "Χριστός Ανέστη! — Αληθώς Ανέστη!",
+              {
+                "tr": "gece yarısından sonra ve kırk gün boyunca: selam ve cevabı",
+                "en": "after midnight and for forty days: greeting and reply"
+              }
+            ],
+            [
+              "Χρόνια πολλά!",
+              {
+                "tr": "bayramda, isim gününde, doğum gününde",
+                "en": "on holidays, name days and birthdays"
+              }
+            ],
+            [
+              "Να τον / τη χαίρεστε!",
+              {
+                "tr": "isim günü olan kişinin yakınlarına",
+                "en": "to the family of the person celebrating"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Diyaloglara göre:",
+          "en": "According to the dialogues:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch13-q-answer-fast",
+            "oknos-b1/ch13-q-customs-tf"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Gelecekte bitmiş zaman: θα έχουμε αποφασίσει",
+        "en": "The future perfect: θα έχουμε αποφασίσει"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Emre *Μέχρι αύριο το βράδυ θα έχουμε αποφασίσει* diyor: «yarın akşama kadar karar **vermiş olacağız**». Bu zaman, bir işin gelecekteki bir andan **önce bitmiş olacağını** söyler.\nKurması kolay: **θα + έχω** (kişiye göre çekilir) + 12. aşamadaki **değişmeyen biçim** (*αποφασίσει, κλείσει, φτάσει*). Yalnızca *έχω* değişir.\nYanında çoğunlukla bir süre sınırı olur: *μέχρι αύριο, μέχρι τότε, μέχρι να…* *Μέχρι να* ile gelen fiilde *θα* kullanılmaz: *μέχρι να ξυπνήσεις*. Olumsuzda *δεν* en başa gelir: *δεν θα έχω τελειώσει*. Aşağıdaki örneklerde [[βάφω]] «boyamak» demek.",
+          "en": "Emre says *Μέχρι αύριο το βράδυ θα έχουμε αποφασίσει*: «by tomorrow evening we **will have decided**». This tense says that something will **already be finished** before a point in the future.\nIt is easy to build: **θα + έχω** (which changes for person) + the **invariable form** from stage 12 (*αποφασίσει, κλείσει, φτάσει*). Only *έχω* changes.\nThere is usually a time limit: *μέχρι αύριο, μέχρι τότε, μέχρι να…* The verb after *μέχρι να* takes no *θα*: *μέχρι να ξυπνήσεις*. In the negative, *δεν* comes first: *δεν θα έχω τελειώσει*. In the examples below, [[βάφω]] means «to dye, to paint»."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "κλείνω",
+            "φτάνω",
+            "βλέπω"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "θα έχω κλείσει",
+              "θα έχω φτάσει",
+              "θα έχω δει"
+            ],
+            [
+              "εσύ",
+              "θα έχεις κλείσει",
+              "θα έχεις φτάσει",
+              "θα έχεις δει"
+            ],
+            [
+              "αυτός, αυτή, αυτό",
+              "θα έχει κλείσει",
+              "θα έχει φτάσει",
+              "θα έχει δει"
+            ],
+            [
+              "εμείς",
+              "θα έχουμε κλείσει",
+              "θα έχουμε φτάσει",
+              "θα έχουμε δει"
+            ],
+            [
+              "εσείς",
+              "θα έχετε κλείσει",
+              "θα έχετε φτάσει",
+              "θα έχετε δει"
+            ],
+            [
+              "αυτοί, αυτές, αυτά",
+              "θα έχουν κλείσει",
+              "θα έχουν φτάσει",
+              "θα έχουν δει"
+            ]
+          ],
+          "note": {
+            "tr": "Karşılaştır: *Αύριο θα κλείσω δωμάτιο* (yarın oda ayırtacağım). *Μέχρι αύριο θα έχω κλείσει δωμάτιο* (yarına kadar ayırtmış olacağım). Tahmin de bildirebilir: *Θα έχει φύγει ήδη* «çoktan gitmiştir».",
+            "en": "Compare: *Αύριο θα κλείσω δωμάτιο* (I'll book a room tomorrow). *Μέχρι αύριο θα έχω κλείσει δωμάτιο* (I'll have booked it by tomorrow). It can also express a guess: *Θα έχει φύγει ήδη* «he must have left already»."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Μέχρι την Παρασκευή θα έχουμε κλείσει δωμάτιο.",
+              "tr": "Cumaya kadar odayı ayırtmış olacağız.",
+              "en": "We will have booked a room by Friday."
+            },
+            {
+              "el": "Στις οχτώ το βράδυ θα έχουμε φτάσει στην Ηγουμενίτσα.",
+              "tr": "Akşam sekizde İgumenitsa'ya varmış olacağız.",
+              "en": "At eight in the evening we will have reached Igoumenitsa."
+            },
+            {
+              "el": "Μέχρι να ξυπνήσεις, η κυρία Φωτεινή θα έχει βάψει τα αυγά.",
+              "tr": "Sen uyanana kadar Fotini Hanım yumurtaları boyamış olacak.",
+              "en": "By the time you wake up, Mrs Foteini will have dyed the eggs.",
+              "note": {
+                "tr": "*μέχρι να* + fiil, *θα* yok.",
+                "en": "*μέχρι να* + verb, with no *θα*."
+              }
+            },
+            {
+              "el": "Ως τη Δευτέρα δεν θα έχουμε δει όλα τα αξιοθέατα.",
+              "tr": "Pazartesiye kadar görülecek yerlerin hepsini görmüş olmayacağız.",
+              "en": "We won't have seen all the sights by Monday."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "-ως ile biten zarflar: αμέσως, ευτυχώς",
+        "en": "Adverbs in -ως: αμέσως, ευτυχώς"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "4. aşamada zarfların çoğunun *-α* ile bittiğini gördün (*γρήγορα, ήσυχα*). Çok kullanılan bir grup ise **-ως** ile biter: *αμέσως* (hemen), *ακριβώς* (tam), *δυστυχώς* (maalesef). Hiç değişmezler ve hep **ω** ile yazılır.\n*Ευτυχώς, δυστυχώς* gibi zarflar bütün cümle hakkında yorum yapar ve çoğu zaman başta durur. *Βεβαίως*, *βέβαια* ile aynı anlamdadır ama biraz daha resmî ve vurgulu duyulur.",
+          "en": "In stage 4 you saw that many adverbs end in *-α* (*γρήγορα, ήσυχα*). A very common group ends in **-ως** instead: *αμέσως* (immediately), *ακριβώς* (exactly), *δυστυχώς* (unfortunately). They never change and are always spelled with **ω**.\nAdverbs such as *ευτυχώς* and *δυστυχώς* comment on the whole sentence and often come first. *Βεβαίως* means the same as *βέβαια* but sounds a little more formal or emphatic."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "sıfat",
+              "en": "adjective"
+            },
+            {
+              "tr": "zarf",
+              "en": "adverb"
+            },
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "άμεσος",
+              "αμέσως",
+              {
+                "tr": "hemen",
+                "en": "immediately"
+              }
+            ],
+            [
+              "ακριβής",
+              "ακριβώς",
+              {
+                "tr": "tam, tam olarak",
+                "en": "exactly"
+              }
+            ],
+            [
+              "ευτυχής",
+              "ευτυχώς",
+              {
+                "tr": "neyse ki",
+                "en": "fortunately"
+              }
+            ],
+            [
+              "δυστυχής",
+              "δυστυχώς",
+              {
+                "tr": "maalesef",
+                "en": "unfortunately"
+              }
+            ],
+            [
+              "βέβαιος",
+              "βεβαίως",
+              {
+                "tr": "elbette",
+                "en": "certainly"
+              }
+            ],
+            [
+              "συνεχής",
+              "συνεχώς",
+              {
+                "tr": "sürekli",
+                "en": "constantly"
+              }
+            ],
+            [
+              "τέλειος",
+              "τελείως",
+              {
+                "tr": "tamamen",
+                "en": "completely"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "Vurguya dikkat: *άμεσος → αμέσως*, *τέλειος → τελείως*. *Ακριβώς* «tam» demek; *ακριβά* ise «pahalıya».",
+            "en": "Watch the stress: *άμεσος → αμέσως*, *τέλειος → τελείως*. *Ακριβώς* means «exactly», while *ακριβά* means «expensively»."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Το πλοίο φεύγει στις δέκα ακριβώς.",
+              "tr": "Vapur tam onda kalkıyor.",
+              "en": "The ferry leaves at ten exactly."
+            },
+            {
+              "el": "Δυστυχώς, τα ξενοδοχεία στην παλιά πόλη είναι γεμάτα.",
+              "tr": "Maalesef eski şehirdeki oteller dolu.",
+              "en": "Unfortunately, the hotels in the old town are full."
+            },
+            {
+              "el": "Ευτυχώς, η Στέλλα μας απάντησε αμέσως.",
+              "tr": "Neyse ki Stella bize hemen cevap verdi.",
+              "en": "Fortunately, Stella answered us immediately."
+            },
+            {
+              "el": "— Θα έρθετε μαζί μας στην Ανάσταση; — Βεβαίως!",
+              "tr": "— Diriliş ayinine bizimle gelecek misiniz? — Elbette!",
+              "en": "— Will you come to the Resurrection service with us? — Certainly!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Ulaç: φτάνοντας, μιλώντας",
+        "en": "The participle: φτάνοντας, μιλώντας"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Stella *Οδηγώντας από την Κωνσταντινούπολη…*, Selin *μιλώντας με τους ντόπιους* diyor. Bu biçim bir işin **nasıl** ya da **ne zaman** olduğunu anlatır, Türkçedeki *-erek* ve *-ken* gibi. Bazen sebep de bildirir.\nŞimdiki zaman gövdesinden kurulur: vurgusu sonda olmayan *-ω* fiillerinde **-οντας** (*φτάνοντας*), *-άω / -ώ* fiillerinde **-ώντας** (*μιλώντας, οδηγώντας*). Kişiye, cinsiyete ve zamana göre **hiç değişmez**. Genellikle ulacı yapan, asıl fiilin öznesiyle aynı kişidir.\nOlumsuzu **μη(ν)** ile yapılır, *δεν* ile değil: *μη θέλοντας*. Kısa zamir ulaçtan **sonra** gelir: *βλέποντάς μας*.",
+          "en": "Stella says *Οδηγώντας από την Κωνσταντινούπολη…* and Selin *μιλώντας με τους ντόπιους*. This form tells **how** or **when** something happens, like English «by doing» or «while doing». It can also give a reason.\nIt is built on the present stem: **-οντας** for *-ω* verbs not stressed on the ending (*φτάνοντας*), **-ώντας** for *-άω / -ώ* verbs (*μιλώντας, οδηγώντας*). It **never changes** for person, gender or tense. The person doing it is normally the subject of the main verb.\nIts negative uses **μη(ν)**, never *δεν*: *μη θέλοντας*. A short pronoun comes **after** it: *βλέποντάς μας*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "fiil",
+              "en": "verb"
+            },
+            {
+              "tr": "ulaç",
+              "en": "participle"
+            },
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "φτάνω",
+              "φτάνοντας",
+              {
+                "tr": "varınca, varırken",
+                "en": "on arriving"
+              }
+            ],
+            [
+              "μιλάω",
+              "μιλώντας",
+              {
+                "tr": "konuşurken, konuşarak",
+                "en": "talking"
+              }
+            ],
+            [
+              "οδηγώ",
+              "οδηγώντας",
+              {
+                "tr": "araba sürerek",
+                "en": "driving"
+              }
+            ],
+            [
+              "ακούω",
+              "ακούγοντας",
+              {
+                "tr": "duyunca, dinlerken",
+                "en": "hearing, listening"
+              }
+            ],
+            [
+              "λέω",
+              "λέγοντας",
+              {
+                "tr": "söyleyerek",
+                "en": "saying"
+              }
+            ],
+            [
+              "τρώω",
+              "τρώγοντας",
+              {
+                "tr": "yerken",
+                "en": "eating"
+              }
+            ],
+            [
+              "πηγαίνω",
+              "πηγαίνοντας",
+              {
+                "tr": "giderken",
+                "en": "going"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "*Ακούω, λέω, τρώω* araya **γ** alır. Zamir eklenince *-οντας* ikinci bir vurgu alır: *βλέποντάς τον*. *Έρχομαι* gibi *-ομαι* fiillerinden bu ulaç yapılmaz: onun yerine *όταν έρχομαι* de.",
+            "en": "*Ακούω, λέω, τρώω* add a **γ**. Before a pronoun, *-οντας* takes a second accent: *βλέποντάς τον*. Verbs in *-ομαι*, such as *έρχομαι*, do not form it: say *όταν έρχομαι* instead."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Φτάνοντας στο λιμάνι, είδαμε το πλοίο.",
+              "tr": "Limana varınca vapuru gördük.",
+              "en": "On arriving at the port, we saw the ferry."
+            },
+            {
+              "el": "Μιλώντας με τους ντόπιους, μαθαίνεις πολλά έθιμα.",
+              "tr": "Buralılarla konuşarak birçok gelenek öğrenirsin.",
+              "en": "By talking to the locals, you learn many customs."
+            },
+            {
+              "el": "Βλέποντάς μας, η κυρία Φωτεινή βγήκε αμέσως στην πόρτα.",
+              "tr": "Bizi görünce Fotini Hanım hemen kapıya çıktı.",
+              "en": "Seeing us, Mrs Foteini came to the door at once.",
+              "note": {
+                "tr": "Burada gören Fotini Hanım: ulacın ve fiilin öznesi aynı.",
+                "en": "It is Mrs Foteini who sees: the participle and the verb share a subject."
+              }
+            },
+            {
+              "el": "Μην ξέροντας τον δρόμο, ρωτήσαμε έναν ντόπιο.",
+              "tr": "Yolu bilmediğimiz için bir buralıya sorduk.",
+              "en": "Not knowing the way, we asked a local."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Soru sözcükleri: ποιος; ποιανού; πόσος;",
+        "en": "Question words: ποιος; ποιανού; πόσος;"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**ποιος** «kim, hangi», **πόσος** «ne kadar, kaç» demek. Türkçedeki «hangi» ve «kaç» isimle uyum yapmaz; Yunancada bu sözcükler sıfat gibi çekilir ve isme uyar: *ποια προσφορά, ποιες προσφορές, πόσες μέρες*.\nHâli fiil ya da edat belirler: özne *ποιος ήρθε;*, nesne *ποιον είδες;*, edattan sonra *με ποιον, σε ποια στάση, από ποιο λιμάνι*.\n«Kimin?» için **ποιανού** kullanılır; sahibinin kadın olduğunu biliyorsan **ποιανής**. Cevap *-in hâli* ya da *δικός μου* olur: *— Ποιανού είναι ο μπότης; — Της Ντενίζ. Δικός της.*\n*Πόσος* tekilde sayılamayan şeyle (*πόση ώρα, πόσο νερό*), çoğulda sayılan şeyle gelir (*πόσες στάσεις*). Fiyat sorarken değişmeyen *πόσο* yeter: *Πόσο κάνει;*",
+          "en": "**ποιος** means «who, which» and **πόσος** «how much, how many». Unlike their English counterparts they change like adjectives: *ποια προσφορά, ποιες προσφορές, πόσες μέρες*.\nThe verb or preposition decides the case: subject *ποιος ήρθε;*, object *ποιον είδες;*, after a preposition *με ποιον, σε ποια στάση, από ποιο λιμάνι*.\nFor «whose?» use **ποιανού**, or **ποιανής** when you know the owner is a woman. The answer is a genitive or *δικός μου*: *— Ποιανού είναι ο μπότης; — Της Ντενίζ. Δικός της.*\n*Πόσος* goes in the singular with things you cannot count (*πόση ώρα, πόσο νερό*) and in the plural with things you can (*πόσες στάσεις*). For prices the unchanging *πόσο* is enough: *Πόσο κάνει;*"
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "ποιος: kim, hangi",
+            "en": "ποιος: who, which"
+          },
+          "head": [
+            "",
+            {
+              "tr": "eril",
+              "en": "masc."
+            },
+            {
+              "tr": "dişil",
+              "en": "fem."
+            },
+            {
+              "tr": "nötr",
+              "en": "neut."
+            },
+            {
+              "tr": "eril çoğul",
+              "en": "masc. pl."
+            },
+            {
+              "tr": "dişil çoğul",
+              "en": "fem. pl."
+            },
+            {
+              "tr": "nötr çoğul",
+              "en": "neut. pl."
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "özne",
+                "en": "subject"
+              },
+              "ποιος",
+              "ποια",
+              "ποιο",
+              "ποιοι",
+              "ποιες",
+              "ποια"
+            ],
+            [
+              {
+                "tr": "nesne",
+                "en": "object"
+              },
+              "ποιον",
+              "ποια",
+              "ποιο",
+              "ποιους",
+              "ποιες",
+              "ποια"
+            ],
+            [
+              {
+                "tr": "-in hâli",
+                "en": "genitive"
+              },
+              "ποιανού",
+              "ποιανής",
+              "ποιανού",
+              "ποιανών",
+              "ποιανών",
+              "ποιανών"
+            ]
+          ],
+          "note": {
+            "tr": "Yazıda *-in hâli* için *ποιου, ποιας, ποιων* biçimlerini de görürsün. *ποιος* tek hecedir, vurgu işareti almaz.",
+            "en": "In writing you also meet the genitives *ποιου, ποιας, ποιων*. *ποιος* is one syllable and takes no accent mark."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "πόσος: ne kadar, kaç",
+            "en": "πόσος: how much, how many"
+          },
+          "head": [
+            "",
+            {
+              "tr": "eril",
+              "en": "masc."
+            },
+            {
+              "tr": "dişil",
+              "en": "fem."
+            },
+            {
+              "tr": "nötr",
+              "en": "neut."
+            },
+            {
+              "tr": "eril çoğul",
+              "en": "masc. pl."
+            },
+            {
+              "tr": "dişil çoğul",
+              "en": "fem. pl."
+            },
+            {
+              "tr": "nötr çoğul",
+              "en": "neut. pl."
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "özne",
+                "en": "subject"
+              },
+              "πόσος",
+              "πόση",
+              "πόσο",
+              "πόσοι",
+              "πόσες",
+              "πόσα"
+            ],
+            [
+              {
+                "tr": "nesne",
+                "en": "object"
+              },
+              "πόσο(ν)",
+              "πόση",
+              "πόσο",
+              "πόσους",
+              "πόσες",
+              "πόσα"
+            ],
+            [
+              {
+                "tr": "-in hâli",
+                "en": "genitive"
+              },
+              "πόσου",
+              "πόσης",
+              "πόσου",
+              "πόσων",
+              "πόσων",
+              "πόσων"
+            ]
+          ],
+          "note": {
+            "tr": "Yaş sorusu *-in hâli* ile sorulur: *Πόσων χρονών είσαι;*",
+            "en": "Age is asked with the genitive: *Πόσων χρονών είσαι;*"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Με ποιο λεωφορείο πάμε στο λιμάνι;",
+              "tr": "Limana hangi otobüsle gidiyoruz?",
+              "en": "Which bus do we take to the port?"
+            },
+            {
+              "el": "Σε ποια στάση κατεβαίνουμε και πόσες στάσεις είναι μέχρι εκεί;",
+              "tr": "Hangi durakta iniyoruz, oraya kaç durak var?",
+              "en": "At which stop do we get off, and how many stops is it?"
+            },
+            {
+              "el": "Πόσο κάνει η κάρτα για μία εβδομάδα;",
+              "tr": "Haftalık kart ne kadar?",
+              "en": "How much is a pass for one week?"
+            },
+            {
+              "el": "— Ποιανής είναι η λαμπάδα, της Σελίν ή της Ντενίζ; — Της Σελίν. Είναι δική της.",
+              "tr": "— Mum kimin, Selin'in mi Deniz'in mi? — Selin'in. Onun.",
+              "en": "— Whose is the candle, Selin's or Deniz's? — Selin's. It's hers.",
+              "note": {
+                "tr": "*Ποιανής* sahibine (kadın), *δική* ise eşyaya (*η λαμπάδα*) uyar.",
+                "en": "*Ποιανής* matches the owner (a woman); *δική* matches the thing (*η λαμπάδα*)."
+              }
+            },
+            {
+              "el": "Με ποιους θα καθίσετε στο τραπέζι;",
+              "tr": "Sofrada kimlerle oturacaksınız?",
+              "en": "Who will you sit with at the table?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "İlgi cümleleri: που, όποιος, όσος, ό,τι",
+        "en": "Relative clauses: που, όποιος, όσος, ό,τι"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**που** bir ismi açıklar ve hiç değişmez: *μια κυρία που αγαπάει τους ξένους*. Türkçede açıklama isimden önce gelir («misafiri seven hanım»); Yunancada **isimden sonra** gelir. Soru olan *πού;* (nerede) vurgu alır, bu *που* almaz. İsim cümlecikte «ona» anlamındaysa kısa zamir eklenir (*του, της, τους*): *η κυρία που της τηλεφωνήσαμε* «telefon ettiğimiz hanım».\nÖnünde isim yoksa üç sözcük kullanılır: **όποιος** «kim … -se», **όσος** «ne kadar / kaç … -se», **ό,τι** «ne … -se». Gelecek için bunlardan sonra *θα* gelmez: *όποιος έρθει*.\nVirgüllü **ό,τι** ile virgülsüz **ότι** aynı okunur. *Ότι* «-diğini» anlamında bir bağlaçtır (*άκουσα ότι…*); yerine *πως* koyabiliyorsan virgül yok.",
+          "en": "**που** describes a noun and never changes: *μια κυρία που αγαπάει τους ξένους*. The clause comes **after** the noun. The question word *πού;* (where?) has an accent; relative *που* has none. When the noun is the «to him / to her» of the clause, add a short pronoun (*του, της, τους*): *η κυρία που της τηλεφωνήσαμε* «the lady we phoned».\nWith no noun in front, use **όποιος** «whoever», **όσος** «as much / as many as» and **ό,τι** «whatever». For the future they take no *θα*: *όποιος έρθει*.\n**ό,τι** with a comma and **ότι** without one sound the same. *Ότι* is the conjunction «that» (*άκουσα ότι…*): if *πως* fits, write no comma."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "sözcük",
+              "en": "word"
+            },
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              "που",
+              {
+                "tr": "-en, -diği",
+                "en": "who, which, that"
+              },
+              "το σπίτι που μείναμε"
+            ],
+            [
+              "όποιος, -α, -ο",
+              {
+                "tr": "kim … -se",
+                "en": "whoever"
+              },
+              "όποιος θέλει"
+            ],
+            [
+              "όσος, -η, -ο",
+              {
+                "tr": "ne kadar / kaç … -se",
+                "en": "as much / many as"
+              },
+              "όσα θέλεις"
+            ],
+            [
+              "ό,τι",
+              {
+                "tr": "ne … -se",
+                "en": "whatever"
+              },
+              "ό,τι σου αρέσει"
+            ],
+            [
+              "ότι",
+              {
+                "tr": "-diğini (= πως)",
+                "en": "that (= πως)"
+              },
+              "ξέρω ότι θα έρθεις"
+            ]
+          ],
+          "note": {
+            "tr": "*Όποιος* ve *όσος* sıfat gibi çekilir: *για όποιον θέλει, όσες μέρες θέλετε, όσοι έρχονται*.",
+            "en": "*Όποιος* and *όσος* change like adjectives: *για όποιον θέλει, όσες μέρες θέλετε, όσοι έρχονται*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Το σπίτι που μείναμε ήταν κοντά στη θάλασσα.",
+              "tr": "Kaldığımız ev denize yakındı.",
+              "en": "The house we stayed in was near the sea."
+            },
+            {
+              "el": "Η κυρία που της τηλεφωνήσαμε λέγεται Φωτεινή.",
+              "tr": "Telefon ettiğimiz hanımın adı Fotini.",
+              "en": "The lady we phoned is called Foteini."
+            },
+            {
+              "el": "Όποιος θέλει, μπορεί να έρθει μαζί μας.",
+              "tr": "Kim isterse bizimle gelebilir.",
+              "en": "Whoever wants to can come with us."
+            },
+            {
+              "el": "Μείνετε όσες μέρες θέλετε.",
+              "tr": "Kaç gün isterseniz kalın.",
+              "en": "Stay as many days as you like."
+            },
+            {
+              "el": "Ξέρεις ότι εδώ μπορείς να φας ό,τι σου αρέσει;",
+              "tr": "Burada canın ne isterse yiyebileceğini biliyor musun?",
+              "en": "Do you know that here you can eat whatever you like?",
+              "note": {
+                "tr": "*ότι*: bağlaç; *ό,τι*: «ne … -se».",
+                "en": "*ότι*: «that»; *ό,τι*: «whatever»."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b1/ch13-taxidi",
+            "oknos-b1/ch13-proorismos",
+            "oknos-b1/ch13-diamoni",
+            "oknos-b1/ch13-xenodocheio",
+            "oknos-b1/ch13-ptisi",
+            "oknos-b1/ch13-ploio",
+            "oknos-b1/ch13-anachorisi",
+            "oknos-b1/ch13-afixi",
+            "oknos-b1/ch13-limani",
+            "oknos-b1/ch13-praktoreio",
+            "oknos-b1/ch03-prosfora",
+            "oknos-b1/ch13-axiotheata",
+            "oknos-b1/ch13-pascha",
+            "oknos-b1/ch13-giorti",
+            "oknos-b1/ch13-giortazo",
+            "oknos-b1/ch13-paradosi",
+            "oknos-b1/ch13-ethimo",
+            "oknos-b1/ch13-efchomai",
+            "oknos-b1/ch13-efchi",
+            "oknos-b1/ch13-ntopios",
+            "oknos-b1/ch13-anastasi",
+            "oknos-b1/ch13-eftychos",
+            "oknos-b1/ch13-dystychos",
+            "oknos-b1/ch13-amesos",
+            "oknos-b1/ch13-akrivos"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Ulaç sana tanıdık.** *-οντας / -ώντας*, Türkçedeki *-erek* ve *-ken* gibi çalışır ve onlar gibi kişiye göre değişmez: *μιλώντας* «konuşarak, konuşurken». *Ό,τι θέλεις* de «ne istersen» demektir. Fark sırada: Türkçede «kaldığımız ev», Yunancada önce ev gelir: *το σπίτι που μείναμε*.",
+          "en": "**Close to English.** The participle in *-οντας / -ώντας* often matches «by …-ing» or «while …-ing»: *μιλώντας* «while talking». But it is never a noun or an adjective: «I like travelling» is *μου αρέσει να ταξιδεύω*. And English may drop «that» in «the house we stayed in», but Greek always keeps *που*: *το σπίτι που μείναμε*."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Dört sık hata.** Yanlış: «θα έχουμε κλείσουμε» → doğru: *θα έχουμε κλείσει*. Yanlış: «δεν θέλοντας» → *μη θέλοντας*. Yanlış: «Με ποιος θα πας;» → *Με ποιον θα πας;* Yanlış: «Κάνε ότι θέλεις» → *Κάνε ό,τι θέλεις*.",
+          "en": "**Four common mistakes.** Wrong: «θα έχουμε κλείσουμε» → right: *θα έχουμε κλείσει*. Wrong: «δεν θέλοντας» → *μη θέλοντας*. Wrong: «Με ποιος θα πας;» → *Με ποιον θα πας;* Wrong: «Κάνε ότι θέλεις» → *Κάνε ό,τι θέλεις*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda: iki metni karşılaştırıp tablo doldurmak.** Önce tablonun satırlarını oku: ne arayacağını bil (gün, fiyat, süre…). Sonra iki metinde aynı bilgiyi tek tek bul. Metinde başka sayılar da olur (ek ücret, yol süresi, kilometre); rakamı yazmadan önce neyin sayısı olduğuna bak. Cevabı kısa yaz.",
+          "en": "**In the exam: comparing two texts in a table.** Read the table's rows first, so you know what to look for (day, price, length…). Then find the same detail in each text, one at a time. The texts contain other numbers too (extra charges, journey time, kilometres): check what a number counts before you write it. Keep your answers short.",
+          "exam_task": "b1keg.reading.compare"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch13-try-future-perfect",
+            "oknos-b1/ch13-try-participle",
+            "oknos-b1/ch13-try-poios-posos",
+            "oknos-b1/ch13-try-relatives",
+            "oknos-b1/ch13-try-wishes"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "oknos-b2",
+ "title": {
+  "en": "Oknos B2",
+  "tr": "Oknos B2",
+  "el": "Όκνος Β2"
+ },
+ "version": 1,
+ "levels": [
+  "B2"
+ ],
+ "visibility": "open",
+ "licence": "CC-BY-SA-4.0",
+ "source": "Original, written for Oknos: 13 B2 chapters with their practice items, by Claude (an Opus golden chapter, Sonnet drafts, Opus review) in 2026-12. The syllabus follows what B2 coursebooks and the Centre for the Greek Language's programme teach; no text is taken from any textbook, word list or exam paper (overlap check: six-word runs under 0.44%, eight-word runs only in lists and stock phrases).",
+ "exam_blueprints": [
+  "b2-keg"
+ ]
+}

@@ -1,0 +1,1011 @@
+{
+  "id": "oknos-b1.b1-06",
+  "curriculum": "oknos-b1",
+  "stage": "b1-06",
+  "level": "B1",
+  "title": {
+    "tr": "Veda yemeği: tavernada yer ayırtmak, sipariş ve şikâyet",
+    "en": "A farewell dinner: booking, ordering and complaining at a taverna"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde masa ayırtmayı, sipariş vermeyi, kibarca şikâyet etmeyi ve basit bir tarif anlatmayı öğreneceksin. Ertesi gün olanları anlatacak ve resmî bir şikâyet e-postası okuyacaksın.\n\nAnahtar nokta: Yunancada bitmiş bir olayı **aorist** ile anlatırsın. Vurguya ve baştaki **ε-** ekine dikkat et: *έφαγα* ama *φάγαμε*.",
+          "en": "In this chapter you will book a table, order, complain politely and explain a simple recipe. You will also tell what happened the next day and read a formal email of complaint.\n\nThe key point: Greek tells a finished event with the **aorist**. Watch the stress and the **ε-** at the front: *έφαγα* but *φάγαμε*."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "En son ne zaman dışarıda yemek yedin? Her şey yolunda gitti mi? Yemek soğuk gelse ya da hesapta bir yanlış olsa Yunanca ne derdin?",
+          "en": "When did you last eat out? Did everything go well? If the food came cold or the bill was wrong, what would you say in Greek?"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Pire'de bir balık tavernası",
+        "en": "A fish taverna in Piraeus"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Selin, Pire'de bir denizcilik şirketinde çalışıyor. İş arkadaşı Despina Rotterdam'a gidiyor. Selin bir [[αποχαιρετιστήριο]] (veda) [[δείπνο]] (akşam yemeği) için tavernayı arıyor. [[Θα ήθελα να κλείσω ένα τραπέζι]] «bir masa ayırtmak istiyorum» demek. Bunu şimdilik kalıp olarak öğren: *θα ήθελα* 9. aşamada anlatılacak. [[άτομα]] «kişi».",
+          "en": "Selin works at a shipping company in Piraeus. A colleague, Despina, is leaving for Rotterdam. Selin phones a taverna to arrange an [[αποχαιρετιστήριο]] (farewell) [[δείπνο]] (dinner). [[Θα ήθελα να κλείσω ένα τραπέζι]] means «I'd like to book a table». Learn it whole for now: *θα ήθελα* is explained in stage 9. [[άτομα]] means «people»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Pazartesi öğleden sonra. Selin tavernayı arıyor.",
+            "en": "Monday afternoon. Selin phones the taverna."
+          },
+          "lines": [
+            {
+              "who": "Κύριος Ρήγας",
+              "el": "Ταβέρνα «Το Δίχτυ», παρακαλώ.",
+              "tr": "«To Dihti» Tavernası, buyurun.",
+              "en": "Taverna To Dihti, hello."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Καλησπέρα σας. Θα ήθελα να κλείσω ένα τραπέζι για την Παρασκευή το βράδυ.",
+              "tr": "İyi akşamlar. Cuma akşamı için bir masa ayırtmak istiyorum.",
+              "en": "Good evening. I'd like to book a table for Friday evening."
+            },
+            {
+              "who": "Κύριος Ρήγας",
+              "el": "Πολύ ωραία. Για πόσα άτομα και τι ώρα;",
+              "tr": "Çok güzel. Kaç kişilik ve saat kaçta?",
+              "en": "Very good. For how many people, and what time?"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Για δώδεκα άτομα, στις εννιά. Η συνάδελφός μας η Δέσποινα φεύγει για το Ρότερνταμ.",
+              "tr": "On iki kişilik, saat dokuzda. İş arkadaşımız Despina Rotterdam'a gidiyor.",
+              "en": "For twelve, at nine. Our colleague Despina is leaving for Rotterdam."
+            },
+            {
+              "who": "Κύριος Ρήγας",
+              "el": "Κανένα πρόβλημα. Σε ποιο όνομα να γράψω την κράτηση;",
+              "tr": "Hiç sorun değil. Rezervasyonu hangi isme yazayım?",
+              "en": "No problem. What name shall I put the booking under?"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Στο όνομα Αϊντίν. Μπορούμε να καθίσουμε έξω, κοντά στη θάλασσα;",
+              "tr": "Aydın adına. Dışarıda, denize yakın oturabilir miyiz?",
+              "en": "Under Aydın. Can we sit outside, near the sea?"
+            },
+            {
+              "who": "Κύριος Ρήγας",
+              "el": "Μάλιστα. Σας κρατάω το μεγάλο τραπέζι δίπλα στο νερό.",
+              "tr": "Tabii. Size suyun yanındaki büyük masayı ayırıyorum.",
+              "en": "Certainly. I'll keep you the big table by the water."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Cuma akşamı. [[Τι μας προτείνετε;]] «bize ne önerirsiniz?» ve [[Φέρτε μας τον λογαριασμό]] «bize hesabı getirin» demek. İkisini de kalıp olarak öğren (emir kipi 11. aşamada). [[θαλασσινούς]] «deniz ürünlü», [[στα κάρβουνα]] «közde, mangalda», [[αρνί]] «kuzu», [[καλαμαράκια]] «kalamar», [[μπουκάλια]] «şişeler», [[αστακό]] «ıstakoz», [[Με συγχωρείτε]] «kusura bakmayın», [[Έχετε δίκιο]] «haklısınız».",
+          "en": "Friday evening. [[Τι μας προτείνετε;]] means «what do you recommend?» and [[Φέρτε μας τον λογαριασμό]] «bring us the bill». Learn both whole (the imperative comes in stage 11). [[θαλασσινούς]] is «seafood» as an adjective, [[στα κάρβουνα]] «over charcoal», [[αρνί]] «lamb», [[καλαμαράκια]] «fried squid», [[μπουκάλια]] «bottles», [[αστακό]] «lobster», [[Με συγχωρείτε]] «I'm so sorry», [[Έχετε δίκιο]] «you're right»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Cuma, saat dokuz. Selin, Fotis ve Despina tavernaya geliyor.",
+            "en": "Friday, nine o'clock. Selin, Fotis and Despina arrive at the taverna."
+          },
+          "lines": [
+            {
+              "who": "Σελίν",
+              "el": "Καλησπέρα. Κλείσαμε ένα τραπέζι για δώδεκα άτομα, στο όνομα Αϊντίν.",
+              "tr": "İyi akşamlar. Aydın adına on iki kişilik bir masa ayırtmıştık.",
+              "en": "Good evening. We booked a table for twelve, under Aydın."
+            },
+            {
+              "who": "Σερβιτόρος",
+              "el": "Συγγνώμη, το τραπέζι σας δεν είναι έτοιμο ακόμα. Ήρθαν πολλοί πελάτες απόψε.",
+              "tr": "Kusura bakmayın, masanız henüz hazır değil. Bu akşam çok müşteri geldi.",
+              "en": "I'm sorry, your table isn't ready yet. A lot of customers came tonight."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Μα κλείσαμε από τη Δευτέρα! Πόση ώρα χρειάζεται να περιμένουμε;",
+              "tr": "Ama pazartesiden ayırttık! Ne kadar beklememiz gerekiyor?",
+              "en": "But we booked on Monday! How long do we need to wait?"
+            },
+            {
+              "who": "Σερβιτόρος",
+              "el": "Περίπου μισή ώρα. Με συγχωρείτε. Μέχρι τότε, σας κερνάμε ένα ούζο.",
+              "tr": "Yarım saat kadar. Kusura bakmayın. O zamana kadar size birer uzo ikram edelim.",
+              "en": "About half an hour. I'm so sorry. Until then, the ouzo is on us."
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Yarım saat sonra.",
+            "en": "Half an hour later."
+          },
+          "lines": [
+            {
+              "who": "Σερβιτόρος",
+              "el": "Ορίστε, το τραπέζι σας είναι έτοιμο. Να πάρω την παραγγελία σας;",
+              "tr": "Buyurun, masanız hazır. Siparişinizi alayım mı?",
+              "en": "Here you are, your table is ready. May I take your order?"
+            },
+            {
+              "who": "Φώτης",
+              "el": "Επιτέλους! Πεινάω πολύ. Τι μας προτείνετε;",
+              "tr": "Nihayet! Çok acıktım. Bize ne önerirsiniz?",
+              "en": "At last! I'm very hungry. What do you recommend?"
+            },
+            {
+              "who": "Σερβιτόρος",
+              "el": "Μια ποικιλία με θαλασσινούς μεζέδες και φρέσκο ψάρι. Ψήνουμε και κρέας στα κάρβουνα.",
+              "tr": "Karışık deniz ürünü mezeleri ve taze balık. Közde et de pişiriyoruz.",
+              "en": "A platter of seafood meze and fresh fish. We also grill meat over charcoal."
+            },
+            {
+              "who": "Δέσποινα",
+              "el": "Εγώ δεν τρώω ψάρι. Για μένα μια μερίδα αρνί, παρακαλώ.",
+              "tr": "Ben balık yemiyorum. Bana bir porsiyon kuzu, lütfen.",
+              "en": "I don't eat fish. A portion of lamb for me, please."
+            },
+            {
+              "who": "Φώτης",
+              "el": "Και για τους άλλους δύο ποικιλίες, καλαμαράκια και τρεις μεγάλες σαλάτες.",
+              "tr": "Diğerlerine de iki karışık tabak, kalamar ve üç büyük salata.",
+              "en": "And for the others two platters, fried squid and three big salads."
+            },
+            {
+              "who": "Σερβιτόρος",
+              "el": "Τίποτα άλλο;",
+              "tr": "Başka bir şey?",
+              "en": "Anything else?"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Και δύο μπουκάλια λευκό κρασί, παρακαλώ.",
+              "tr": "Bir de iki şişe beyaz şarap, lütfen.",
+              "en": "And two bottles of white wine, please."
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Yemekler geliyor.",
+            "en": "The food arrives."
+          },
+          "lines": [
+            {
+              "who": "Δέσποινα",
+              "el": "Συγγνώμη, αυτό το αρνί είναι κρύο. Μπορείτε να το αλλάξετε;",
+              "tr": "Affedersiniz, bu kuzu soğuk. Değiştirebilir misiniz?",
+              "en": "Excuse me, this lamb is cold. Could you change it?"
+            },
+            {
+              "who": "Σερβιτόρος",
+              "el": "Με συγχωρείτε. Θέλετε ένα άλλο πιάτο; Έχουμε και κοτόπουλο.",
+              "tr": "Kusura bakmayın. Başka bir yemek ister misiniz? Tavuğumuz da var.",
+              "en": "I'm so sorry. Would you like a different dish? We also have chicken."
+            },
+            {
+              "who": "Δέσποινα",
+              "el": "Όχι, ευχαριστώ. Θέλω το ίδιο, αλλά ζεστό!",
+              "tr": "Hayır, teşekkürler. Aynısını istiyorum, ama sıcak!",
+              "en": "No, thank you. I want the same one, but hot!"
+            },
+            {
+              "who": "Σερβιτόρος",
+              "el": "Μάλιστα. Αμέσως!",
+              "tr": "Tabii. Hemen!",
+              "en": "Of course. Right away!"
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Gecenin sonunda.",
+            "en": "At the end of the evening."
+          },
+          "lines": [
+            {
+              "who": "Σελίν",
+              "el": "Φέρτε μας τον λογαριασμό, παρακαλώ.",
+              "tr": "Hesabı getirir misiniz, lütfen?",
+              "en": "Could we have the bill, please?"
+            },
+            {
+              "who": "Σερβιτόρος",
+              "el": "Ορίστε.",
+              "tr": "Buyurun.",
+              "en": "Here you are."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Μια στιγμή. Εδώ γράφει τρία μπουκάλια κρασί, αλλά ήπιαμε μόνο δύο. Και δεν παραγγείλαμε αστακό!",
+              "tr": "Bir dakika. Burada üç şişe şarap yazıyor, ama biz yalnızca iki şişe içtik. Üstelik ıstakoz sipariş etmedik!",
+              "en": "Just a moment. It says three bottles of wine here, but we only drank two. And we didn't order lobster!"
+            },
+            {
+              "who": "Φώτης",
+              "el": "Και γράφει δώδεκα ούζα. Αυτά μάς τα κεράσατε εσείς!",
+              "tr": "Bir de on iki uzo yazıyor. Onları siz ikram ettiniz!",
+              "en": "And it says twelve ouzos. Those were on you!"
+            },
+            {
+              "who": "Σερβιτόρος",
+              "el": "Έχετε δίκιο, με συγχωρείτε. Ο αστακός και το τρίτο μπουκάλι είναι από το άλλο τραπέζι. Διορθώνω αμέσως τον λογαριασμό.",
+              "tr": "Haklısınız, kusura bakmayın. Istakozla üçüncü şişe öbür masanın. Hesabı hemen düzeltiyorum.",
+              "en": "You're right, I'm sorry. The lobster and the third bottle belong to the other table. I'll correct the bill right away."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Ertesi sabah Selin, arkadaşı Vangelis'e geceyi anlatıyor. [[Έτσι κι έτσι]] «şöyle böyle», [[ψαροταβέρνα]] «balık tavernası», [[υπέροχη]] «harika», [[ρυζόγαλο]] «sütlaç», [[κανέλα]] «tarçın», [[χαλάει]] «bozuyor».",
+          "en": "The next morning Selin tells a friend, Vangelis, about the evening. [[Έτσι κι έτσι]] is «so-so», [[ψαροταβέρνα]] «fish taverna», [[υπέροχη]] «wonderful», [[ρυζόγαλο]] «rice pudding», [[κανέλα]] «cinnamon», [[χαλάει]] «spoils»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Cumartesi sabahı, kahve içerken.",
+            "en": "Saturday morning, over coffee."
+          },
+          "lines": [
+            {
+              "who": "Βαγγέλης",
+              "el": "Λοιπόν, πώς πήγε χθες το βράδυ; Πού πήγατε;",
+              "tr": "Ee, dün akşam nasıl geçti? Nereye gittiniz?",
+              "en": "So, how did last night go? Where did you go?"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Έτσι κι έτσι. Πήγαμε σε μια ψαροταβέρνα στο Μικρολίμανο. Φτάσαμε στις εννιά, αλλά περιμέναμε μισή ώρα για το τραπέζι.",
+              "tr": "Şöyle böyle. Mikrolimano'da bir balık tavernasına gittik. Dokuzda vardık ama masa için yarım saat bekledik.",
+              "en": "So-so. We went to a fish taverna at Mikrolimano. We got there at nine, but we waited half an hour for the table."
+            },
+            {
+              "who": "Βαγγέλης",
+              "el": "Και το φαγητό; Φάγατε καλά;",
+              "tr": "Peki yemek? İyi yediniz mi?",
+              "en": "And the food? Did you eat well?"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Οι μεζέδες ήταν πολύ νόστιμοι. Όμως το αρνί της Δέσποινας ήρθε κρύο και τα καλαμαράκια ήταν πολύ αλμυρά.",
+              "tr": "Mezeler çok lezzetliydi. Ama Despina'nın kuzusu soğuk geldi, kalamar da çok tuzluydu.",
+              "en": "The meze were very tasty. But Despina's lamb came cold and the squid was very salty."
+            },
+            {
+              "who": "Βαγγέλης",
+              "el": "Πληρώσατε πολλά;",
+              "tr": "Çok para ödediniz mi?",
+              "en": "Did you pay a lot?"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Όχι πολλά, γιατί πρώτα διάβασα καλά τον λογαριασμό και βρήκα τρία λάθη!",
+              "tr": "Çok değil, çünkü önce hesabı dikkatle okudum ve üç yanlış buldum!",
+              "en": "Not much, because first I read the bill carefully and found three mistakes!"
+            },
+            {
+              "who": "Βαγγέλης",
+              "el": "Αλήθεια;",
+              "tr": "Gerçekten mi?",
+              "en": "Really?"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Ναι. Στο τέλος βγήκε από την κουζίνα ο ίδιος ο μάγειρας, ζήτησε συγγνώμη και μας κέρασε ρυζόγαλο. Είχε υπέροχη γεύση. Έφαγα δύο!",
+              "tr": "Evet. Sonunda aşçının kendisi mutfaktan çıktı, özür diledi ve bize sütlaç ikram etti. Tadı harikaydı. İki tane yedim!",
+              "en": "Yes. In the end the cook himself came out of the kitchen, apologised and treated us to rice pudding. It tasted wonderful. I ate two!"
+            },
+            {
+              "who": "Βαγγέλης",
+              "el": "Ήταν ίδιο με το ρυζόγαλο της γιαγιάς μου;",
+              "tr": "Ninemin sütlacıyla aynı mıydı?",
+              "en": "Was it the same as my grandma's rice pudding?"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Ακόμα καλύτερο! Μου έδωσε και τη συνταγή. Θέλει λίγα υλικά. Για τέσσερις μερίδες: ένα λίτρο γάλα, ένα ποτήρι νερό, μισό ποτήρι ρύζι και πέντε κουταλιές ζάχαρη.",
+              "tr": "Daha da güzel! Tarifini de verdi. Az malzeme istiyor. Dört porsiyon için: bir litre süt, bir bardak su, yarım bardak pirinç ve beş kaşık şeker.",
+              "en": "Even better! He gave me the recipe too. It needs only a few ingredients. For four portions: a litre of milk, a glass of water, half a glass of rice and five spoonfuls of sugar."
+            },
+            {
+              "who": "Βαγγέλης",
+              "el": "Μόνο πέντε; Οι γιαγιάδες μας βάζουν πολλή ζάχαρη.",
+              "tr": "Yalnızca beş mi? Bizim nineler çok şeker koyar.",
+              "en": "Only five? Our grandmas put in a lot of sugar."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Ο μάγειρας λέει ότι η πολλή ζάχαρη χαλάει τη γεύση. Πρώτα βράζουμε το ρύζι στο νερό. Μετά βάζουμε το γάλα και ανακατεύουμε συχνά. Στο τέλος βάζουμε τη ζάχαρη και λίγη κανέλα.",
+              "tr": "Aşçı fazla şekerin tadı bozduğunu söylüyor. Önce pirinci suda kaynatıyoruz. Sonra sütü ekleyip sık sık karıştırıyoruz. En son şekeri ve biraz tarçın koyuyoruz.",
+              "en": "The cook says too much sugar spoils the taste. First we boil the rice in the water. Then we add the milk and stir often. At the end we add the sugar and a little cinnamon."
+            },
+            {
+              "who": "Βαγγέλης",
+              "el": "Ωραία. Αλλά από την ταβέρνα έχεις παράπονα, έτσι;",
+              "tr": "Güzel. Ama tavernadan şikâyetin var, değil mi?",
+              "en": "Nice. But you have complaints about the taverna, right?"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Ναι. Θέλω να γράψω ένα email στον ιδιοκτήτη.",
+              "tr": "Evet. Taverna sahibine bir e-posta yazmak istiyorum.",
+              "en": "Yes. I want to write an email to the owner."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Selin'in e-postası resmî bir şikâyet örneği. [[Αξιότιμε κύριε]] «sayın bay», [[σχετικά με]] «… ile ilgili», [[Επιπλέον]] «ayrıca», [[το προσωπικό]] «personel», [[Παρ' όλα αυτά]] «buna rağmen», [[Με εκτίμηση]] «saygılarımla».",
+          "en": "Selin's email is a model formal complaint. [[Αξιότιμε κύριε]] is «Dear Sir», [[σχετικά με]] «regarding», [[Επιπλέον]] «in addition», [[το προσωπικό]] «the staff», [[Παρ' όλα αυτά]] «nevertheless», [[Με εκτίμηση]] «Yours sincerely»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Selin'in taverna sahibine e-postası.",
+            "en": "Selin's email to the owner of the taverna."
+          },
+          "lines": [
+            {
+              "who": "Σελίν",
+              "el": "Αξιότιμε κύριε Ρήγα,",
+              "tr": "Sayın Bay Rigas,",
+              "en": "Dear Mr Rigas,"
+            },
+            {
+              "who": "Σελίν",
+              "el": "Σας γράφω σχετικά με το δείπνο της Παρασκευής στην ταβέρνα σας.",
+              "tr": "Size tavernanızdaki cuma akşamı yemeği ile ilgili yazıyorum.",
+              "en": "I am writing about Friday's dinner at your taverna."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Έκλεισα τραπέζι για τις εννιά, όμως καθίσαμε στις εννιά και μισή. Αυτή η καθυστέρηση μας χάλασε το βράδυ.",
+              "tr": "Saat dokuz için masa ayırtmıştım, ama dokuz buçukta oturabildik. Bu gecikme gecemizin tadını kaçırdı.",
+              "en": "I booked a table for nine, but we sat down at half past nine. This delay spoiled our evening."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Επιπλέον, ένα πιάτο ήρθε κρύο και μας χρεώσατε έναν αστακό και ένα μπουκάλι κρασί, χωρίς να τα παραγγείλουμε.",
+              "tr": "Ayrıca bir yemek soğuk geldi ve sipariş etmediğimiz hâlde hesaba bir ıstakoz ile bir şişe şarap yazdınız.",
+              "en": "In addition, one dish arrived cold and you charged us for a lobster and a bottle of wine that we had not ordered."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Το προσωπικό σας ζήτησε συγγνώμη και διόρθωσε τον λογαριασμό, και ο μάγειρας μάς κέρασε ένα υπέροχο γλυκό.",
+              "tr": "Personeliniz özür diledi ve hesabı düzeltti, aşçınız da bize harika bir tatlı ikram etti.",
+              "en": "Your staff apologised and corrected the bill, and your cook treated us to a wonderful dessert."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Παρ' όλα αυτά, θα ήθελα να προσέχετε περισσότερο τις κρατήσεις. Περιμένω την απάντησή σας.",
+              "tr": "Buna rağmen rezervasyonlara daha çok dikkat etmenizi rica ediyorum. Cevabınızı bekliyorum.",
+              "en": "Nevertheless, I would like you to take more care with bookings. I look forward to your reply."
+            },
+            {
+              "who": "Σελίν",
+              "el": "Με εκτίμηση, Σελίν Αϊντίν",
+              "tr": "Saygılarımla, Selin Aydın",
+              "en": "Yours sincerely, Selin Aydın"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Diyaloglara göre:",
+          "en": "According to the dialogues:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch06-q-wait",
+            "oknos-b1/ch06-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Aorist: bitmiş olayları anlatmak",
+        "en": "The aorist: telling finished events"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "*Φτάσαμε, διάβασα, βρήκα, ήπιαμε*: bunlar **aorist**, yani bir kez olup bitmiş olayın zamanı. Soru da aynı zamanla sorulur: *Τι παραγγείλατε; Ποιος πλήρωσε;*\nGövde, 5. aşamada öğrendiğin gövdedir (*να πληρώσω → πλήρωσα*). Ekler: **-α, -ες, -ε, -αμε, -ατε, -αν**.\nVurgu, üç ya da daha çok heceli biçimlerde **sondan üçüncü** hecededir: *πλή-ρω-σα, πλη-ρώ-σα-με*. Fiil kısa kalıyorsa başa vurgulu bir **έ-** gelir: *έ-φα-γα*. Hece yetince bu *έ-* düşer: *φάγαμε, φάγατε*.",
+          "en": "*Φτάσαμε, διάβασα, βρήκα, ήπιαμε*: these are **aorists**, the tense for something that happened once and is over. Questions use the same tense: *Τι παραγγείλατε; Ποιος πλήρωσε;*\nThe stem is the one you learned in stage 5 (*να πληρώσω → πλήρωσα*). The endings are **-α, -ες, -ε, -αμε, -ατε, -αν**.\nIn forms of three syllables or more, the stress is on the **third syllable from the end**: *πλή-ρω-σα, πλη-ρώ-σα-με*. A verb that would be too short takes a stressed **έ-** in front: *έ-φα-γα*. When the word is long enough, the *έ-* drops: *φάγαμε, φάγατε*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "πληρώνω",
+            "κερνάω",
+            "τρώω",
+            "φέρνω",
+            "παραγγέλνω"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "πλήρωσα",
+              "κέρασα",
+              "έφαγα",
+              "έφερα",
+              "παράγγειλα"
+            ],
+            [
+              "εσύ",
+              "πλήρωσες",
+              "κέρασες",
+              "έφαγες",
+              "έφερες",
+              "παράγγειλες"
+            ],
+            [
+              "αυτός, αυτή, αυτό",
+              "πλήρωσε",
+              "κέρασε",
+              "έφαγε",
+              "έφερε",
+              "παράγγειλε"
+            ],
+            [
+              "εμείς",
+              "πληρώσαμε",
+              "κεράσαμε",
+              "φάγαμε",
+              "φέραμε",
+              "παραγγείλαμε"
+            ],
+            [
+              "εσείς",
+              "πληρώσατε",
+              "κεράσατε",
+              "φάγατε",
+              "φέρατε",
+              "παραγγείλατε"
+            ],
+            [
+              "αυτοί, αυτές, αυτά",
+              "πλήρωσαν",
+              "κέρασαν",
+              "έφαγαν",
+              "έφεραν",
+              "παράγγειλαν"
+            ]
+          ],
+          "note": {
+            "tr": "Konuşmada *πληρώσανε, φάγανε* de denir. Ezberlenecekler: *βλέπω → είδα, λέω → είπα, πίνω → ήπια, παίρνω → πήρα, πάω → πήγα, βρίσκω → βρήκα, βγαίνω → βγήκα, δίνω → έδωσα, έρχομαι → ήρθα*. *Είδα, είπα, ήπια, πήγα* baştaki sesi her kişide korur: *είδαμε, ήπιαμε, πήγαμε*. *Παρήγγειλα* biçimini de görürsün.",
+            "en": "In speech you also hear *πληρώσανε, φάγανε*. Learn by heart: *βλέπω → είδα, λέω → είπα, πίνω → ήπια, παίρνω → πήρα, πάω → πήγα, βρίσκω → βρήκα, βγαίνω → βγήκα, δίνω → έδωσα, έρχομαι → ήρθα*. *Είδα, είπα, ήπια, πήγα* keep their first sound in every person: *είδαμε, ήπιαμε, πήγαμε*. You will also see the form *παρήγγειλα*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Χθες φάγαμε σε μια ταβέρνα. Εγώ έφαγα ψάρι.",
+              "tr": "Dün bir tavernada yemek yedik. Ben balık yedim.",
+              "en": "Yesterday we ate at a taverna. I had fish.",
+              "note": {
+                "tr": "*φάγαμε* eksiz, *έφαγα* ekli.",
+                "en": "*φάγαμε* without the έ-, *έφαγα* with it."
+              }
+            },
+            {
+              "el": "— Τι παραγγείλατε; — Παραγγείλαμε μια ποικιλία και δύο σαλάτες.",
+              "tr": "— Ne sipariş ettiniz? — Karışık bir tabak ve iki salata söyledik.",
+              "en": "— What did you order? — We ordered a platter and two salads."
+            },
+            {
+              "el": "Ο ιδιοκτήτης μάς κέρασε ένα γλυκό.",
+              "tr": "Mekân sahibi bize bir tatlı ikram etti.",
+              "en": "The owner treated us to a dessert."
+            },
+            {
+              "el": "Ήπια δύο ποτήρια κρασί και μετά πήρα ταξί.",
+              "tr": "İki bardak şarap içtim, sonra taksiye bindim.",
+              "en": "I drank two glasses of wine and then took a taxi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "η γιαγιά, η αλεπού, το κρέας, το γάλα",
+        "en": "η γιαγιά, η αλεπού, το κρέας, το γάλα"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "*Οι γιαγιάδες μας βάζουν πολλή ζάχαρη.* Sonu vurgulu **-ά** ya da **-ού** olan dişil isimler çoğulda bir hece kazanır: **-άδες, -ούδες**. 2. aşamadaki *ο ψαράς → οι ψαράδες* gibi. Tekil -in hâlinde yalnızca **-ς** eklenir: *της γιαγιάς*.\n*Το κρέας* ve *το γάλα* nötrdür ve diğer biçimlerde araya **-τ-** girer: *του κρέατος, τα κρέατα*.",
+          "en": "*Οι γιαγιάδες μας βάζουν πολλή ζάχαρη.* Feminine nouns ending in a stressed **-ά** or **-ού** gain a syllable in the plural: **-άδες, -ούδες**, like *ο ψαράς → οι ψαράδες* in stage 2. In the genitive singular they just add **-ς**: *της γιαγιάς*.\n*Το κρέας* and *το γάλα* are neuter, and their other forms bring in a **-τ-**: *του κρέατος, τα κρέατα*."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Dişil: -ά ve -ού",
+            "en": "Feminine in -ά and -ού"
+          },
+          "head": [
+            "",
+            "η γιαγιά",
+            "η αλεπού"
+          ],
+          "rows": [
+            [
+              {
+                "tr": "tekil: yalın",
+                "en": "singular nominative"
+              },
+              "η γιαγιά",
+              "η αλεπού"
+            ],
+            [
+              {
+                "tr": "tekil: -in hâli",
+                "en": "singular genitive"
+              },
+              "της γιαγιάς",
+              "της αλεπούς"
+            ],
+            [
+              {
+                "tr": "tekil: -i hâli",
+                "en": "singular accusative"
+              },
+              "τη γιαγιά",
+              "την αλεπού"
+            ],
+            [
+              {
+                "tr": "çoğul: yalın",
+                "en": "plural nominative"
+              },
+              "οι γιαγιάδες",
+              "οι αλεπούδες"
+            ],
+            [
+              {
+                "tr": "çoğul: -in hâli",
+                "en": "plural genitive"
+              },
+              "των γιαγιάδων",
+              "των αλεπούδων"
+            ],
+            [
+              {
+                "tr": "çoğul: -i hâli",
+                "en": "plural accusative"
+              },
+              "τις γιαγιάδες",
+              "τις αλεπούδες"
+            ]
+          ],
+          "note": {
+            "tr": "Vurgu hiç kaymaz: *γιαγιάδων, αλεπούδων*. *Η μαμά* de *η γιαγιά* gibi çekilir. *Αλεπού* «tilki» demek.",
+            "en": "The stress never moves: *γιαγιάδων, αλεπούδων*. *Η μαμά* goes like *η γιαγιά*. *Αλεπού* means «fox»."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Nötr: κρέας ve γάλα",
+            "en": "Neuter: κρέας and γάλα"
+          },
+          "head": [
+            "",
+            "το κρέας",
+            "το γάλα"
+          ],
+          "rows": [
+            [
+              {
+                "tr": "tekil: yalın ve -i hâli",
+                "en": "singular nominative and accusative"
+              },
+              "το κρέας",
+              "το γάλα"
+            ],
+            [
+              {
+                "tr": "tekil: -in hâli",
+                "en": "singular genitive"
+              },
+              "του κρέατος",
+              "του γάλατος / γάλακτος"
+            ],
+            [
+              {
+                "tr": "çoğul: yalın ve -i hâli",
+                "en": "plural nominative and accusative"
+              },
+              "τα κρέατα",
+              "τα γάλατα"
+            ],
+            [
+              {
+                "tr": "çoğul: -in hâli",
+                "en": "plural genitive"
+              },
+              "των κρεάτων",
+              "—"
+            ]
+          ],
+          "note": {
+            "tr": "*Των κρεάτων* biçiminde vurgu bir hece sağa kayar. *Γάλα* sözcüğünün çoğulu seyrektir. *Γάλακτος* daha resmîdir; yazıda ve kalıplarda görürsün: *κρέμα γάλακτος* (krema), *σοκολάτα γάλακτος* (sütlü çikolata).",
+            "en": "In *των κρεάτων* the stress moves one syllable to the right. The plural of *γάλα* is rare. *Γάλακτος* is more formal; you will see it in writing and in set phrases: *κρέμα γάλακτος* (cream), *σοκολάτα γάλακτος* (milk chocolate)."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Η συνταγή της γιαγιάς θέλει πολύ γάλα.",
+              "tr": "Ninenin tarifi çok süt istiyor.",
+              "en": "Grandma's recipe needs a lot of milk."
+            },
+            {
+              "el": "Και οι δύο γιαγιάδες μου μαγειρεύουν ωραία.",
+              "tr": "İki ninem de güzel yemek yapar.",
+              "en": "Both my grandmothers cook well."
+            },
+            {
+              "el": "Η τιμή του κρέατος ανέβηκε.",
+              "tr": "Et fiyatı yükseldi.",
+              "en": "The price of meat has gone up."
+            },
+            {
+              "el": "Πίσω από την ταβέρνα είδαμε δύο αλεπούδες!",
+              "tr": "Tavernanın arkasında iki tilki gördük!",
+              "en": "We saw two foxes behind the taverna!"
+            },
+            {
+              "el": "Το γλυκό έχει κρέμα γάλακτος.",
+              "tr": "Tatlıda süt kreması var.",
+              "en": "The dessert has cream in it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "πολύς, πολλή, πολύ mü, yoksa zarf olan πολύ mü?",
+        "en": "πολύς, πολλή, πολύ, or the adverb πολύ?"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Türkçedeki «çok» hiç değişmez. Yunancada önce şunu sor: bu kelime **neyin yanında?**\n**İsmin** yanındaysa sıfattır ve isme uyar: *πολύς κόσμος, πολλή ζάχαρη, πολύ αλάτι, πολλοί πελάτες*.\n**Fiilin, sıfatın ya da zarfın** yanındaysa zarftır ve hep **πολύ** kalır: *πεινάω πολύ, πολύ αλμυρή, πολύ αργά*.",
+          "en": "English uses *much*, *many*, *a lot* and *very*. In Greek first ask: **what does the word go with?**\nWith a **noun** it is an adjective and agrees with it: *πολύς κόσμος, πολλή ζάχαρη, πολύ αλάτι, πολλοί πελάτες*.\nWith a **verb, an adjective or an adverb** it is the adverb and always stays **πολύ**: *πεινάω πολύ, πολύ αλμυρή, πολύ αργά*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "eril",
+              "en": "masculine"
+            },
+            {
+              "tr": "dişil",
+              "en": "feminine"
+            },
+            {
+              "tr": "nötr",
+              "en": "neuter"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "tekil: yalın",
+                "en": "singular nominative"
+              },
+              "πολύς κόσμος",
+              "πολλή ζάχαρη",
+              "πολύ αλάτι"
+            ],
+            [
+              {
+                "tr": "tekil: -i hâli",
+                "en": "singular accusative"
+              },
+              "πολύ κόσμο",
+              "πολλή ζάχαρη",
+              "πολύ αλάτι"
+            ],
+            [
+              {
+                "tr": "çoğul: yalın",
+                "en": "plural nominative"
+              },
+              "πολλοί πελάτες",
+              "πολλές μερίδες",
+              "πολλά πιάτα"
+            ],
+            [
+              {
+                "tr": "çoğul: -i hâli",
+                "en": "plural accusative"
+              },
+              "πολλούς πελάτες",
+              "πολλές μερίδες",
+              "πολλά πιάτα"
+            ]
+          ],
+          "note": {
+            "tr": "Yazım: yalnızca *πολύς* ve *πολύ* tek λ ile yazılır; öteki bütün biçimler çift λλ alır. *Πολλή* ile *πολύ* aynı okunur, farkı yazıda görürsün. Artikelle «fazla» anlamı çıkar: *η πολλή ζάχαρη* «fazla şeker». *Πάρα πολύ* «çok çok, son derece» demek.",
+            "en": "Spelling: only *πολύς* and *πολύ* have one λ; every other form has λλ. *Πολλή* and *πολύ* sound the same, so the difference shows only in writing. With the article it means «too much»: *η πολλή ζάχαρη* «too much sugar». *Πάρα πολύ* means «very much, extremely»."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Απόψε η ταβέρνα έχει πολύ κόσμο.",
+              "tr": "Bu akşam taverna çok kalabalık.",
+              "en": "The taverna is very busy tonight."
+            },
+            {
+              "el": "Η σαλάτα έχει πολύ αλάτι και πολλή ρίγανη.",
+              "tr": "Salatada çok tuz ve çok kekik var.",
+              "en": "The salad has a lot of salt and a lot of oregano.",
+              "note": {
+                "tr": "*το αλάτι* nötr, *η ρίγανη* dişil.",
+                "en": "*το αλάτι* is neuter, *η ρίγανη* feminine."
+              }
+            },
+            {
+              "el": "Τα καλαμαράκια είναι πολύ αλμυρά.",
+              "tr": "Kalamar çok tuzlu.",
+              "en": "The squid is very salty.",
+              "note": {
+                "tr": "Sıfatın yanında: *πολύ* değişmez.",
+                "en": "With an adjective: *πολύ* does not change."
+              }
+            },
+            {
+              "el": "Φάγαμε πολύ και πληρώσαμε πολλά.",
+              "tr": "Çok yedik, çok da para ödedik.",
+              "en": "We ate a lot and paid a lot.",
+              "note": {
+                "tr": "*πολλά* burada «çok para» demek.",
+                "en": "*πολλά* here means «a lot of money»."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "ίδιος ve άλλος: aynı, kendisi, başka, bir tane daha",
+        "en": "ίδιος and άλλος: same, oneself, other, one more"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Garson Despina'ya *ένα άλλο πιάτο* öneriyor, Despina ise *το ίδιο* istiyor. **ίδιος** artikelle «aynı» demek: *το ίδιο πιάτο*. İki artikelle «bizzat, kendisi» olur: *ο ίδιος ο μάγειρας*.\n**άλλος** «başka» demek. Sırası anlamı değiştirir: *ένα άλλο ποτήρι* başka bir bardak, *άλλο ένα ποτήρι* bir bardak daha.\nİkisi de sıfat gibi isme uyar.",
+          "en": "The waiter offers Despina *ένα άλλο πιάτο*, but she wants *το ίδιο*. With the article, **ίδιος** means «the same»: *το ίδιο πιάτο*. With two articles it means «himself, in person»: *ο ίδιος ο μάγειρας*.\n**άλλος** means «other». Word order changes the meaning: *ένα άλλο ποτήρι* is a different glass, *άλλο ένα ποτήρι* is one more glass.\nBoth agree with the noun like adjectives."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "yapı",
+              "en": "pattern"
+            },
+            {
+              "tr": "anlam",
+              "en": "meaning"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              "ο ίδιος + …",
+              {
+                "tr": "aynı",
+                "en": "the same"
+              },
+              "το ίδιο πιάτο"
+            ],
+            [
+              "ο ίδιος ο + …",
+              {
+                "tr": "bizzat, kendisi",
+                "en": "himself, itself"
+              },
+              "ο ίδιος ο μάγειρας"
+            ],
+            [
+              "ίδιος με",
+              {
+                "tr": "… ile aynı",
+                "en": "the same as"
+              },
+              "ίδιο με το δικό μου"
+            ],
+            [
+              "ένας άλλος",
+              {
+                "tr": "başka bir",
+                "en": "a different one"
+              },
+              "ένα άλλο τραπέζι"
+            ],
+            [
+              "άλλος ένας",
+              {
+                "tr": "bir tane daha",
+                "en": "one more"
+              },
+              "άλλο ένα ποτήρι"
+            ],
+            [
+              "ο άλλος",
+              {
+                "tr": "öbür, diğer",
+                "en": "the other"
+              },
+              "το άλλο τραπέζι"
+            ],
+            [
+              "την άλλη …",
+              {
+                "tr": "gelecek …",
+                "en": "next …"
+              },
+              "την άλλη εβδομάδα"
+            ]
+          ],
+          "note": {
+            "tr": "Dişilde *ίδια* ama *άλλη*: *η ίδια ταβέρνα, μια άλλη ταβέρνα*. Eril -i hâli: *άλλον έναν καφέ*. *Ο ίδιος / η ίδια* tek başına «ben kendim» de olur; kadınsan *η ίδια* dersin. *Τίποτα άλλο;* «başka bir şey?» kalıbını garsonlardan çok duyarsın.",
+            "en": "The feminine is *ίδια* but *άλλη*: *η ίδια ταβέρνα, μια άλλη ταβέρνα*. Masculine accusative: *άλλον έναν καφέ*. *Ο ίδιος / η ίδια* on its own can also mean «I myself»; a woman says *η ίδια*. You often hear waiters ask *Τίποτα άλλο;* «anything else?»."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ο Φώτης κι εγώ παραγγείλαμε το ίδιο πιάτο.",
+              "tr": "Fotis'le aynı yemeği söyledik.",
+              "en": "Fotis and I ordered the same dish."
+            },
+            {
+              "el": "Άλλο ένα ποτήρι νερό, παρακαλώ.",
+              "tr": "Bir bardak su daha, lütfen.",
+              "en": "One more glass of water, please."
+            },
+            {
+              "el": "Μπορούμε να καθίσουμε σε ένα άλλο τραπέζι;",
+              "tr": "Başka bir masaya oturabilir miyiz?",
+              "en": "Can we sit at a different table?"
+            },
+            {
+              "el": "Μίλησα η ίδια με τον ιδιοκτήτη.",
+              "tr": "Mekân sahibiyle bizzat konuştum.",
+              "en": "I spoke to the owner myself.",
+              "note": {
+                "tr": "Konuşan bir kadın: *η ίδια*.",
+                "en": "The speaker is a woman: *η ίδια*."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b1/ch06-estiatorio",
+            "oknos-b1/ch06-taverna",
+            "oknos-b1/ch06-kratisi",
+            "oknos-b1/ch06-parangelno",
+            "oknos-b1/ch06-parangelia",
+            "oknos-b1/ch06-servitoros",
+            "oknos-b1/ch05-logariasmos",
+            "oknos-b1/ch06-chreono",
+            "oknos-b1/ch06-kernao",
+            "oknos-b1/ch06-parapono",
+            "oknos-b1/ch06-kathysterisi",
+            "oknos-b1/ch06-mageiras",
+            "oknos-b1/ch06-merida",
+            "oknos-b1/ch06-poikilia",
+            "oknos-b1/ch06-mezes",
+            "oknos-b1/ch06-kreas",
+            "oknos-b1/ch06-gala",
+            "oknos-b1/ch06-gefsi",
+            "oknos-b1/ch06-almyros",
+            "oknos-b1/ch06-syntagi",
+            "oknos-b1/ch06-yliko",
+            "oknos-b1/ch06-koutalia",
+            "oknos-b1/ch06-vrazo",
+            "oknos-b1/ch06-psino",
+            "oknos-b1/ch06-anakatevo"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Tanıdık sofra.** *Μεζές* bildiğin meze, *ρυζόγαλο* da sütlaç (kelimesi kelimesine «pirinç-süt»). *Κερνάω* Türkçedeki «ısmarlamak, ikram etmek» gibidir: *Σήμερα κερνάω εγώ* «Bugün hesap benden». Aorist de çoğu zaman **-di'li geçmiş** gibi düşünülebilir: *έφαγα* «yedim».",
+          "en": "**Familiar ground.** *Κερνάω* is the verb for «it's on me»: *Σήμερα κερνάω εγώ*. *Μεζές* is the small dish you know as *meze*. The aorist usually matches the English simple past: *έφαγα* «I ate», *πληρώσαμε* «we paid»."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Her «çok» πολύ değildir.** Yanlış: «πολύ ζάχαρη», «πολύ πελάτες». Doğrusu: *πολλή ζάχαρη*, *πολλοί πελάτες*. Aoristte vurguya ve *έ-* ekine dikkat: «πληρώσα» değil *πλήρωσα*; «έφαγαμε» değil *φάγαμε*. «Aynı» derken artikeli unutma: *στην ίδια ταβέρνα*.",
+          "en": "**Not every «a lot» is πολύ.** Wrong: «πολύ ζάχαρη», «πολύ πελάτες». Right: *πολλή ζάχαρη*, *πολλοί πελάτες*. In the aorist watch the stress and the *έ-*: not «πληρώσα» but *πλήρωσα*; not «έφαγαμε» but *φάγαμε*. «The same» needs its article: *στην ίδια ταβέρνα*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda: resmî yazı.** Yaklaşık 150 kelimelik bir istek, başvuru ya da şikâyet yazarsın. Sıra şöyle olsun: hitap (*Αξιότιμε κύριε… / Αξιότιμη κυρία…*), neden yazdığın (*Σας γράφω σχετικά με…*), ne olduğu (aorist) ve nedenleri (*επειδή, γι' αυτό, επιπλέον*), ne istediğin (*Θα ήθελα να…*), kapanış (*Περιμένω την απάντησή σας. Με εκτίμηση,*). Hep *εσείς* kullan, kısa biçim (*μου 'πε*) yazma ve istenen her noktaya değin.",
+          "en": "**In the exam: formal writing.** You write a request, an application or a complaint of about 150 words. Keep this order: greeting (*Αξιότιμε κύριε… / Αξιότιμη κυρία…*), why you are writing (*Σας γράφω σχετικά με…*), what happened (aorist) and your reasons (*επειδή, γι' αυτό, επιπλέον*), what you want (*Θα ήθελα να…*), closing (*Περιμένω την απάντησή σας. Με εκτίμηση,*). Use *εσείς* throughout, avoid short forms (*μου 'πε*) and cover every point in the task.",
+          "exam_task": "b1keg.writing.formal"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch06-try-aorist",
+            "oknos-b1/ch06-try-nouns",
+            "oknos-b1/ch06-try-poly",
+            "oknos-b1/ch06-try-one-more",
+            "oknos-b1/ch06-try-ask"
+          ]
+        }
+      ]
+    }
+  ]
+}

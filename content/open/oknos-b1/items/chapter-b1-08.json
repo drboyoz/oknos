@@ -1,0 +1,1466 @@
+[
+ {
+  "id": "ch08-kairos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο καιρός",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "καιρός",
+  "en": "weather; also time, a while",
+  "tr": "hava (durumu); ayrıca zaman, süre",
+  "example": {
+   "el": "Τι καιρό θα κάνει αύριο;",
+   "en": "What will the weather be like tomorrow?",
+   "tr": "Yarın hava nasıl olacak?"
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-prognosi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η πρόγνωση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "πρόγνωση",
+  "en": "forecast",
+  "tr": "tahmin (hava tahmini)",
+  "example": {
+   "el": "Πριν φύγω, βλέπω πάντα την πρόγνωση.",
+   "en": "Before I leave, I always check the forecast.",
+   "tr": "Yola çıkmadan önce hep hava tahminine bakarım."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-thermokrasia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η θερμοκρασία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "θερμοκρασία",
+  "en": "temperature",
+  "tr": "sıcaklık",
+  "example": {
+   "el": "Το βράδυ η θερμοκρασία θα πέσει.",
+   "en": "The temperature will drop in the evening.",
+   "tr": "Akşam sıcaklık düşecek."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-vathmos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο βαθμός",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "βαθμός",
+  "en": "degree; also a mark at school",
+  "tr": "derece; ayrıca okul notu",
+  "example": {
+   "el": "Σήμερα έχουμε τριάντα πέντε βαθμούς.",
+   "en": "It's thirty-five degrees today.",
+   "tr": "Bugün hava otuz beş derece."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-kafsonas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο καύσωνας",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "καύσωνας",
+  "en": "heatwave",
+  "tr": "sıcak hava dalgası",
+  "example": {
+   "el": "Με τον καύσωνα δεν κοιμήθηκα καθόλου.",
+   "en": "With the heatwave I didn't sleep at all.",
+   "tr": "Sıcak dalgası yüzünden hiç uyuyamadım."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-ygrasia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η υγρασία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "υγρασία",
+  "en": "humidity; damp",
+  "tr": "nem; rutubet",
+  "example": {
+   "el": "Στη Θεσσαλονίκη έχει συχνά πολλή υγρασία.",
+   "en": "It is often very humid in Thessaloniki.",
+   "tr": "Selanik'te hava sık sık çok nemli olur."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-drosia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η δροσιά",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "δροσιά",
+  "en": "coolness, cool air",
+  "tr": "serinlik",
+  "example": {
+   "el": "Το βράδυ βγήκαμε στο μπαλκόνι για λίγη δροσιά.",
+   "en": "In the evening we went out on the balcony for some cool air.",
+   "tr": "Akşam biraz serinlemek için balkona çıktık."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-iliolostos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ηλιόλουστος",
+  "pos": "adjective",
+  "lemma": "ηλιόλουστος",
+  "en": "sunny",
+  "tr": "güneşli",
+  "example": {
+   "el": "Ήταν μια ηλιόλουστη μέρα του Μαρτίου.",
+   "en": "It was a sunny day in March.",
+   "tr": "Güneşli bir mart günüydü."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-synnefia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η συννεφιά",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "συννεφιά",
+  "en": "cloudy weather",
+  "tr": "bulutlu hava",
+  "example": {
+   "el": "Σήμερα έχει συννεφιά, αλλά δεν θα βρέξει.",
+   "en": "It's cloudy today, but it won't rain.",
+   "tr": "Bugün hava bulutlu ama yağmur yağmayacak."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-nefoseis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "οι νεφώσεις",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "νεφώσεις",
+  "en": "cloud cover, clouds (in forecasts)",
+  "tr": "bulutlanma (hava tahmininde)",
+  "example": {
+   "el": "Το απόγευμα θα έχουμε νεφώσεις στον βορρά.",
+   "en": "In the afternoon there will be clouds in the north.",
+   "tr": "Öğleden sonra kuzeyde bulutlanma olacak."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-vrochi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η βροχή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "βροχή",
+  "en": "rain",
+  "tr": "yağmur",
+  "example": {
+   "el": "Η βροχή σταμάτησε και βγήκαμε έξω.",
+   "en": "The rain stopped and we went out.",
+   "tr": "Yağmur dindi, biz de dışarı çıktık."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-vrechei",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "βρέχει",
+  "pos": "verb",
+  "lemma": "βρέχει",
+  "en": "it is raining (future: θα βρέξει)",
+  "tr": "yağmur yağıyor (gelecek: θα βρέξει)",
+  "example": {
+   "el": "Πάρε ομπρέλα, γιατί βρέχει.",
+   "en": "Take an umbrella, because it's raining.",
+   "tr": "Şemsiye al, çünkü yağmur yağıyor."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-chionizei",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "χιονίζει",
+  "pos": "verb",
+  "lemma": "χιονίζει",
+  "en": "it is snowing (future: θα χιονίσει)",
+  "tr": "kar yağıyor (gelecek: θα χιονίσει)",
+  "example": {
+   "el": "Χιονίζει από το πρωί και τα παιδιά χάρηκαν.",
+   "en": "It has been snowing since morning and the children were delighted.",
+   "tr": "Sabahtan beri kar yağıyor, çocuklar çok sevindi."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-kataigida",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η καταιγίδα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "καταιγίδα",
+  "en": "storm, thunderstorm",
+  "tr": "fırtına, gök gürültülü sağanak",
+  "example": {
+   "el": "Η καταιγίδα κράτησε μόνο μισή ώρα.",
+   "en": "The storm lasted only half an hour.",
+   "tr": "Fırtına sadece yarım saat sürdü."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-anemos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο άνεμος",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "άνεμος",
+  "en": "wind",
+  "tr": "rüzgâr",
+  "example": {
+   "el": "Στο νησί φυσούσε δυνατός άνεμος.",
+   "en": "A strong wind was blowing on the island.",
+   "tr": "Adada kuvvetli bir rüzgâr esiyordu."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-savvatokyriako",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το Σαββατοκύριακο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "Σαββατοκύριακο",
+  "en": "weekend",
+  "tr": "hafta sonu",
+  "example": {
+   "el": "Τι θα κάνεις το Σαββατοκύριακο;",
+   "en": "What will you do at the weekend?",
+   "tr": "Hafta sonu ne yapacaksın?"
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-ekdromi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η εκδρομή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "εκδρομή",
+  "en": "excursion, day trip",
+  "tr": "gezi",
+  "example": {
+   "el": "Την Κυριακή θα πάμε εκδρομή στην Έδεσσα.",
+   "en": "On Sunday we'll go on a trip to Edessa.",
+   "tr": "Pazar günü Edessa'ya gezmeye gideceğiz."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-pezoporia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η πεζοπορία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "πεζοπορία",
+  "en": "hiking, a hike",
+  "tr": "doğa yürüyüşü",
+  "example": {
+   "el": "Μετά την πεζοπορία κοιμήθηκα αμέσως.",
+   "en": "After the hike I fell asleep at once.",
+   "tr": "Yürüyüşten sonra hemen uyudum."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-koryfi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η κορυφή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "κορυφή",
+  "en": "summit, top",
+  "tr": "zirve, tepe",
+  "example": {
+   "el": "Φτάσαμε στην κορυφή το μεσημέρι.",
+   "en": "We reached the summit at midday.",
+   "tr": "Öğlen zirveye vardık."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-katafygio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το καταφύγιο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "καταφύγιο",
+  "en": "mountain refuge; shelter",
+  "tr": "dağ evi; sığınak",
+  "example": {
+   "el": "Θα περάσουμε τη νύχτα σε ένα καταφύγιο.",
+   "en": "We'll spend the night at a mountain refuge.",
+   "tr": "Geceyi bir dağ evinde geçireceğiz."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-anavallo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "αναβάλλω",
+  "pos": "verb",
+  "lemma": "αναβάλλω",
+  "en": "to postpone, to put off (future: θα αναβάλω)",
+  "tr": "ertelemek (gelecek: θα αναβάλω)",
+  "example": {
+   "el": "Δεν θέλω να αναβάλω πάλι το ταξίδι.",
+   "en": "I don't want to put off the trip again.",
+   "tr": "Yolculuğu yine ertelemek istemiyorum."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-kapou",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "κάπου",
+  "pos": "adverb",
+  "lemma": "κάπου",
+  "en": "somewhere",
+  "tr": "bir yerde; bir yere",
+  "example": {
+   "el": "Το Σάββατο θέλω να πάμε κάπου έξω από την πόλη.",
+   "en": "On Saturday I want us to go somewhere outside the city.",
+   "tr": "Cumartesi şehir dışında bir yere gidelim istiyorum."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-pouthena",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "πουθενά",
+  "pos": "adverb",
+  "lemma": "πουθενά",
+  "en": "nowhere (with δεν); anywhere (in questions)",
+  "tr": "hiçbir yerde (δεν ile); herhangi bir yerde (soruda)",
+  "example": {
+   "el": "Δεν βρίσκω το μπουφάν μου πουθενά.",
+   "en": "I can't find my jacket anywhere.",
+   "tr": "Montumu hiçbir yerde bulamıyorum."
+  },
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-q-why",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Γιατί οι τέσσερις φίλοι δεν θα πάνε τελικά στον Όλυμπο;",
+   "en": "Why won't the four friends go to Olympus after all?",
+   "tr": "Dört arkadaş sonunda neden Olimpos'a gitmeyecek?"
+  },
+  "options": [
+   "Γιατί η νέα πρόγνωση λέει ότι θα έχει καταιγίδες.",
+   "Γιατί δεν βρήκαν κανέναν με αυτοκίνητο.",
+   "Γιατί στον Όλυμπο χιονίζει."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "The Friday forecast brings thunderstorms to Olympus, and the refuge says nobody goes up in such weather. They do find a driver (Haris), and Stelios says it does not snow there in July.",
+   "tr": "Cuma günkü tahmine göre Olimpos'ta fırtına olacak; dağ evi de bu havada kimsenin çıkmadığını söylüyor. Sürücü buluyorlar (Haris); Stelios da temmuzda orada kar yağmadığını söylüyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-q-tf",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Σύμφωνα με τους διαλόγους, σωστό ή λάθος;",
+   "en": "According to the dialogues, true or false?",
+   "tr": "Diyaloglara göre doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Ο Χάρης θα πάει τους φίλους στη Χαλκιδική, αν φύγουν νωρίς.",
+    "en": "Haris will take the friends to Halkidiki if they leave early.",
+    "tr": "Erken çıkarlarsa Haris arkadaşları Halkidiki'ye götürecek.",
+    "answer": true
+   },
+   {
+    "el": "Ο Εμρέ στενοχωρήθηκε, γιατί δεν θα ανέβουν στο βουνό.",
+    "en": "Emre was upset because they won't go up the mountain.",
+    "tr": "Emre dağa çıkmayacakları için üzüldü.",
+    "answer": false
+   },
+   {
+    "el": "Σύμφωνα με το ραδιόφωνο, στη Χαλκιδική θα βρέξει.",
+    "en": "According to the radio, it will rain in Halkidiki.",
+    "tr": "Radyoya göre Halkidiki'de yağmur yağacak.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "Stelios says «Θα μας πάει αυτός, αν φύγουμε νωρίς». Emre says «χάρηκα»: he is glad. The radio says «Στη Χαλκιδική δεν θα βρέξει καθόλου».",
+   "tr": "Stelios «Θα μας πάει αυτός, αν φύγουμε νωρίς» diyor. Emre «χάρηκα» diyor, yani sevindi. Radyo «Στη Χαλκιδική δεν θα βρέξει καθόλου» diyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-try-future",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.future"
+  ],
+  "text": "Απόψε εγώ θα {1} την πρόγνωση και μετά θα σας {2} τα νέα.",
+  "answer": {
+   "1": [
+    "δω"
+   ],
+   "2": [
+    "πω"
+   ]
+  },
+  "options": {
+   "1": [
+    "δω",
+    "βλέψω",
+    "είδα"
+   ],
+   "2": [
+    "πω",
+    "λέξω",
+    "είπα"
+   ]
+  },
+  "translation": {
+   "en": "Tonight I'll look at the forecast and then I'll tell you the news.",
+   "tr": "Bu akşam hava tahminine bakacağım, sonra size haberleri söyleyeceğim."
+  },
+  "explain": {
+   "en": "Both verbs are irregular: βλέπω → θα δω, λέω → θα πω. The past forms είδα and είπα cannot follow θα here, and βλέψω and λέξω do not exist.",
+   "tr": "İki fiil de düzensiz: βλέπω → θα δω, λέω → θα πω. Geçmiş biçimler είδα ve είπα burada θα'dan sonra gelemez; βλέψω ve λέξω diye biçimler yok."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-try-medio",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.mediopassive",
+   "verb.aorist",
+   "verb.future"
+  ],
+  "text": "Χθες περπατήσαμε οκτώ ώρες και {1} πολύ. Απόψε λοιπόν εμείς θα {2} νωρίς.",
+  "answer": {
+   "1": [
+    "κουραστήκαμε"
+   ],
+   "2": [
+    "κοιμηθούμε"
+   ]
+  },
+  "options": {
+   "1": [
+    "κουραστήκαμε",
+    "κουραζόμαστε",
+    "κουραστούμε"
+   ],
+   "2": [
+    "κοιμηθούμε",
+    "κοιμηθήκαμε",
+    "κοιμηθούν"
+   ]
+  },
+  "translation": {
+   "en": "Yesterday we walked for eight hours and got very tired. So tonight we'll go to sleep early.",
+   "tr": "Dün sekiz saat yürüdük ve çok yorulduk. O yüzden bu akşam erken yatacağız."
+  },
+  "explain": {
+   "en": "1: χθες, one finished event: κουραστήκαμε. 2: after θα, with εμείς: κοιμηθούμε.",
+   "tr": "1: χθες, bitmiş tek olay: κουραστήκαμε. 2: θα'dan sonra, εμείς ile: κοιμηθούμε."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-try-cond",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "clause.conditional"
+  ],
+  "text": "Αν αύριο {1}, θα μείνουμε στο σπίτι. Αν δεν {2} αυτοκίνητο, θα πάρουμε το λεωφορείο.",
+  "answer": {
+   "1": [
+    "βρέξει"
+   ],
+   "2": [
+    "βρούμε"
+   ]
+  },
+  "options": {
+   "1": [
+    "βρέξει",
+    "θα βρέξει",
+    "έβρεξε"
+   ],
+   "2": [
+    "βρούμε",
+    "θα βρούμε",
+    "να βρούμε"
+   ]
+  },
+  "translation": {
+   "en": "If it rains tomorrow, we'll stay at home. If we don't find a car, we'll take the bus.",
+   "tr": "Yarın yağmur yağarsa evde kalacağız. Araba bulamazsak otobüse bineceğiz."
+  },
+  "explain": {
+   "en": "After αν, for one future event, the future stem stands alone: no θα, no να. The past έβρεξε does not go with αύριο.",
+   "tr": "αν'dan sonra, gelecekteki tek bir olay için gelecek gövdesi yalnız gelir: θα da να da yok. Geçmiş zaman έβρεξε, αύριο ile kullanılmaz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-try-negative",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.negation"
+  ],
+  "text": "Το Σάββατο έβρεχε όλη τη μέρα και δεν πήγαμε {1}. Δεν είδαμε {2} από τους φίλους μας.",
+  "answer": {
+   "1": [
+    "πουθενά"
+   ],
+   "2": [
+    "κανέναν"
+   ]
+  },
+  "options": {
+   "1": [
+    "πουθενά",
+    "κάπου",
+    "τίποτα"
+   ],
+   "2": [
+    "κανέναν",
+    "κανείς",
+    "καμία"
+   ]
+  },
+  "translation": {
+   "en": "It rained all day on Saturday and we didn't go anywhere. We didn't see any of our friends.",
+   "tr": "Cumartesi bütün gün yağmur yağdı ve hiçbir yere gitmedik. Arkadaşlarımızdan hiçbirini görmedik."
+  },
+  "explain": {
+   "en": "1: a place in a negative sentence: πουθενά. 2: the object of είδαμε is in the accusative, masculine for a mixed group of φίλοι: κανέναν.",
+   "tr": "1: olumsuz cümlede yer: πουθενά. 2: είδαμε fiilinin nesnesi -i hâlinde, φίλοι için eril: κανέναν."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-try-never",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "ask": {
+   "tr": "Olimpos'a hiç gitmedin. Soruya nasıl cevap verirsin?",
+   "en": "You have never been to Olympus. How do you answer?"
+  },
+  "prompt": {
+   "el": "Πήγες ποτέ στον Όλυμπο;",
+   "en": "Have you ever been to Olympus?",
+   "tr": "Hiç Olimpos'a gittin mi?"
+  },
+  "options": [
+   "Όχι, δεν πήγα ποτέ.",
+   "Όχι, πήγα ποτέ.",
+   "Όχι, δεν πήγα κάποτε."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "«Never» is δεν … ποτέ. Without δεν the sentence is wrong, and κάποτε means «at some time», not «never».",
+   "tr": "«Hiç gitmedim» δεν … ποτέ ile söylenir. δεν olmadan cümle yanlış olur; κάποτε ise «bir zamanlar» demektir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-read-forecast",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "exam_task": "b1keg.reading.tf",
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Διαβάστε το κείμενο και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the text and mark TRUE or FALSE.",
+   "tr": "Metni okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "stimulus": {
+   "text": "Ο καιρός στην Κρήτη αυτό το Σαββατοκύριακο\nΤο Σάββατο το πρωί ο καιρός θα είναι ηλιόλουστος σε όλο το νησί. Μετά το μεσημέρι θα εμφανιστούν νεφώσεις στα βουνά και στα δυτικά μπορεί να βρέξει για λίγο. Η θερμοκρασία θα φτάσει τους 31 βαθμούς και δεν θα έχει πολύ αέρα.\nΤην Κυριακή ο καιρός θα αλλάξει. Από το πρωί θα έχουμε δυνατούς ανέμους από τον βορρά και η θερμοκρασία θα πέσει στους 26 βαθμούς. Βροχή δεν θα έχουμε πουθενά. Τα πλοία για τα μικρά νησιά όμως μπορεί να μείνουν στο λιμάνι. Αν θέλετε να ταξιδέψετε, ρωτήστε πρώτα στο λιμάνι."
+  },
+  "statements": [
+   {
+    "el": "Το Σάββατο το πρωί θα έχει ήλιο.",
+    "en": "On Saturday morning it will be sunny.",
+    "tr": "Cumartesi sabahı güneş olacak.",
+    "answer": true
+   },
+   {
+    "el": "Το Σάββατο θα βρέξει σίγουρα σε όλο το νησί.",
+    "en": "On Saturday it will certainly rain all over the island.",
+    "tr": "Cumartesi adanın her yerine kesin yağmur yağacak.",
+    "answer": false
+   },
+   {
+    "el": "Την Κυριακή θα κάνει πιο πολλή ζέστη από το Σάββατο.",
+    "en": "Sunday will be hotter than Saturday.",
+    "tr": "Pazar günü cumartesiden daha sıcak olacak.",
+    "answer": false
+   },
+   {
+    "el": "Την Κυριακή δεν θα βρέξει καθόλου.",
+    "en": "It will not rain at all on Sunday.",
+    "tr": "Pazar günü hiç yağmur yağmayacak.",
+    "answer": true
+   },
+   {
+    "el": "Την Κυριακή μπορεί να έχουμε προβλήματα με τα πλοία.",
+    "en": "There may be problems with the boats on Sunday.",
+    "tr": "Pazar günü gemi seferlerinde sorun çıkabilir.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "1: «ηλιόλουστος σε όλο το νησί». 2: only «στα δυτικά μπορεί να βρέξει». 3: the temperature falls from 31 to 26. 4: «Βροχή δεν θα έχουμε πουθενά». 5: «τα πλοία … μπορεί να μείνουν στο λιμάνι».",
+   "tr": "1: «ηλιόλουστος σε όλο το νησί». 2: yalnızca «στα δυτικά μπορεί να βρέξει». 3: sıcaklık 31'den 26'ya düşüyor. 4: «Βροχή δεν θα έχουμε πουθενά». 5: «τα πλοία … μπορεί να μείνουν στο λιμάνι»."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-read-events",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "exam_task": "b1keg.reading.tf",
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Διαβάστε το κείμενο και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the text and mark TRUE or FALSE.",
+   "tr": "Metni okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "stimulus": {
+   "text": "Τι θα κάνουμε αυτό το Σαββατοκύριακο στον δήμο μας;\nΠεζοπορία στο δάσος: Σάββατο στις 8:00. Θα συναντηθούμε μπροστά στο δημαρχείο και θα γυρίσουμε το μεσημέρι. Δεν θα πληρώσετε τίποτα. Αν βρέξει, η πεζοπορία θα γίνει την άλλη εβδομάδα.\nΣινεμά στην πλατεία: Σάββατο στις 21:00, με μια παλιά ελληνική κωμωδία. Φέρτε μαζί σας ένα μαξιλάρι και, αν κάνει κρύο, μια ζακέτα.\nΓιορτή στο λιμάνι: Κυριακή από τις 11:00, με ψάρι και μουσική. Το πιάτο κοστίζει 6 ευρώ, αλλά τα παιδιά μέχρι δέκα χρονών τρώνε δωρεάν. Αν φυσήξει πολύ, η γιορτή θα γίνει στην αυλή του σχολείου."
+  },
+  "statements": [
+   {
+    "el": "Για την πεζοπορία δεν θα πληρώσει κανείς.",
+    "en": "Nobody will pay for the hike.",
+    "tr": "Yürüyüş için kimse para ödemeyecek.",
+    "answer": true
+   },
+   {
+    "el": "Αν βρέξει το Σάββατο, η πεζοπορία θα γίνει την Κυριακή.",
+    "en": "If it rains on Saturday, the hike will be held on Sunday.",
+    "tr": "Cumartesi yağmur yağarsa yürüyüş pazar günü yapılacak.",
+    "answer": false
+   },
+   {
+    "el": "Στην πλατεία θα δείτε μια καινούρια ταινία.",
+    "en": "In the square you will see a new film.",
+    "tr": "Meydanda yeni bir film izleyeceksiniz.",
+    "answer": false
+   },
+   {
+    "el": "Ένα παιδί οκτώ χρονών δεν θα πληρώσει για το φαγητό στη γιορτή.",
+    "en": "An eight-year-old child will not pay for the food at the festival.",
+    "tr": "Sekiz yaşındaki bir çocuk şenlikte yemek için para ödemeyecek.",
+    "answer": true
+   },
+   {
+    "el": "Αν φυσήξει πολύ, δεν θα γίνει γιορτή.",
+    "en": "If it gets very windy, there will be no festival.",
+    "tr": "Çok rüzgâr çıkarsa şenlik yapılmayacak.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "1: «Δεν θα πληρώσετε τίποτα». 2: it moves to «την άλλη εβδομάδα», next week. 3: it is «μια παλιά ελληνική κωμωδία». 4: children up to ten eat free. 5: the festival still takes place, in the school yard.",
+   "tr": "1: «Δεν θα πληρώσετε τίποτα». 2: «την άλλη εβδομάδα», yani gelecek haftaya kalıyor. 3: «μια παλιά ελληνική κωμωδία». 4: on yaşa kadar çocuklar ücretsiz yiyor. 5: şenlik yine yapılıyor, okul bahçesinde."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-gap-weather",
+  "type": "gap_bank",
+  "skill": "vocab",
+  "level": "B1",
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τα κενά με λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldur. İki kelime fazla."
+  },
+  "text": "Γεια σας, παιδιά! Είδα την {1} για το Σαββατοκύριακο. Το Σάββατο θα κάνει πολλή ζέστη: η {2} θα φτάσει τους 38 βαθμούς. Την Κυριακή θα έχουμε {3} από το πρωί και το απόγευμα θα {4}, γι' αυτό πάρτε ομπρέλα. Τι λέτε να κάνουμε μια {5} στη λίμνη το Σάββατο; Εκεί θα βρούμε {6} κάτω από τα δέντρα.",
+  "bank": [
+   "πρόγνωση",
+   "θερμοκρασία",
+   "νεφώσεις",
+   "βρέξει",
+   "εκδρομή",
+   "δροσιά",
+   "κορυφή",
+   "χιονίσει"
+  ],
+  "answer": {
+   "1": "πρόγνωση",
+   "2": "θερμοκρασία",
+   "3": "νεφώσεις",
+   "4": "βρέξει",
+   "5": "εκδρομή",
+   "6": "δροσιά"
+  },
+  "translation": {
+   "en": "Hi all! I've seen the forecast for the weekend. Saturday will be very hot: the temperature will reach 38 degrees. On Sunday there will be clouds from the morning and in the afternoon it will rain, so take an umbrella. How about a trip to the lake on Saturday? We'll find some cool air there under the trees.",
+   "tr": "Merhaba arkadaşlar! Hafta sonu hava tahminine baktım. Cumartesi çok sıcak olacak: sıcaklık 38 dereceye çıkacak. Pazar sabahtan itibaren bulutlu olacak, öğleden sonra da yağmur yağacak, o yüzden şemsiye alın. Cumartesi göle bir gezi yapmaya ne dersiniz? Orada ağaçların altında serinlik buluruz."
+  },
+  "explain": {
+   "en": "An umbrella means rain, not snow (βρέξει, not χιονίσει), and a trip to a lake is an εκδρομή; κορυφή (summit) fits nowhere.",
+   "tr": "Şemsiye yağmur içindir, kar için değil (χιονίσει değil βρέξει); göle gezi εκδρομή'dir; κορυφή (zirve) hiçbir yere uymaz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-match-cond",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω τις δύο μισές προτάσεις.",
+   "en": "Match the sentence halves.",
+   "tr": "Cümle yarılarını eşleştir."
+  },
+  "left": [
+   "Αν βρέξει στον δρόμο,",
+   "Αν κάνει πολλή ζέστη,",
+   "Αν δεν βρούμε αυτοκίνητο,",
+   "Αν πεινάσουμε στο βουνό,",
+   "Αν χιονίσει αύριο,"
+  ],
+  "right": [
+   "θα πάμε με το λεωφορείο.",
+   "θα φάμε τα σάντουιτς από την τσάντα.",
+   "τα παιδιά θα παίξουν χιονοπόλεμο.",
+   "θα πάμε για μπάνιο στη θάλασσα.",
+   "θα ανοίξουμε την ομπρέλα."
+  ],
+  "answer": [
+   4,
+   3,
+   0,
+   1,
+   2
+  ],
+  "explain": {
+   "en": "Rain: the umbrella; heat: a swim; no car: the bus; hunger: the sandwiches; snow: a snowball fight (χιονοπόλεμος). Every condition uses the future stem without θα.",
+   "tr": "Yağmur: şemsiye; sıcak: denize girmek; araba yok: otobüs; açlık: sandviç; kar: kartopu savaşı (χιονοπόλεμος). Bütün koşullar θα olmadan gelecek gövdesiyle kurulmuş."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-form-future",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Γράφω το ρήμα στον απλό μέλλοντα.",
+   "en": "Write the verb in the simple future.",
+   "tr": "Fiili yalın gelecek zamanda yaz."
+  },
+  "grammar": [
+   "verb.future"
+  ],
+  "text": "Αν ο καιρός είναι καλός, αύριο εμείς θα {1} (φεύγω) νωρίς, θα {2} (κολυμπάω) και θα {3} (τρώω) δίπλα στη θάλασσα.",
+  "answer": {
+   "1": [
+    "φύγουμε"
+   ],
+   "2": [
+    "κολυμπήσουμε"
+   ],
+   "3": [
+    "φάμε"
+   ]
+  },
+  "translation": {
+   "en": "If the weather is good, tomorrow we'll leave early, have a swim and eat by the sea.",
+   "tr": "Hava güzel olursa yarın erken çıkacağız, yüzeceğiz ve deniz kenarında yemek yiyeceğiz."
+  },
+  "explain": {
+   "en": "φεύγω → θα φύγω, κολυμπάω → θα κολυμπήσω, τρώω → θα φάω (we: φάμε).",
+   "tr": "φεύγω → θα φύγω, κολυμπάω → θα κολυμπήσω, τρώω → θα φάω (biz: φάμε)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-form-medio",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Γράφω το ρήμα στον σωστό τύπο.",
+   "en": "Write the verb in the right form.",
+   "tr": "Fiili doğru biçimde yaz."
+  },
+  "grammar": [
+   "verb.mediopassive",
+   "verb.aorist",
+   "verb.future"
+  ],
+  "text": "Αν δεν πάρεις ομπρέλα, θα {1} (βρέχομαι). Χθες η Μυρτώ {2} (σηκώνομαι) στις έξι. Αύριο εμείς θα {3} (συναντιέμαι) στον σταθμό.",
+  "answer": {
+   "1": [
+    "βραχείς"
+   ],
+   "2": [
+    "σηκώθηκε"
+   ],
+   "3": [
+    "συναντηθούμε"
+   ]
+  },
+  "translation": {
+   "en": "If you don't take an umbrella, you'll get wet. Yesterday Myrto got up at six. Tomorrow we'll meet at the station.",
+   "tr": "Şemsiye almazsan ıslanacaksın. Dün Mirto altıda kalktı. Yarın istasyonda buluşacağız."
+  },
+  "explain": {
+   "en": "1: βρέχομαι is irregular: θα βραχείς. 2: χθες, she: σηκώθηκε. 3: after θα, we: συναντηθούμε.",
+   "tr": "1: βρέχομαι düzensiz: θα βραχείς. 2: χθες, o: σηκώθηκε. 3: θα'dan sonra, biz: συναντηθούμε."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-mcq-order",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή πρόταση.",
+   "en": "Choose the correct sentence.",
+   "tr": "Doğru cümleyi seç."
+  },
+  "ask": {
+   "tr": "«Onu sana göndermeyeceğim» demek istiyorsun. Hangisi doğru?",
+   "en": "You want to say «I won't send it to you». Which is right?"
+  },
+  "prompt": {
+   "el": "Το μήνυμα;",
+   "en": "The message?",
+   "tr": "Mesaj mı?"
+  },
+  "options": [
+   "Δεν θα σου το στείλω.",
+   "Θα δεν σου το στείλω.",
+   "Δεν θα το σου στείλω.",
+   "Δεν θα στείλω σου το."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "The order is δεν + θα + to whom (σου) + what (το) + verb.",
+   "tr": "Sıra: δεν + θα + kime (σου) + neyi (το) + fiil."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-write-plan",
+  "type": "write",
+  "skill": "writing",
+  "level": "B1",
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα μήνυμα (60–80 λέξεις).",
+   "en": "Write a message (60–80 words).",
+   "tr": "Bir mesaj yazın (60–80 kelime)."
+  },
+  "prompt": {
+   "el": "Θέλετε να πάτε μια εκδρομή το Σαββατοκύριακο. Γράψτε ένα μήνυμα σε κάποιον φίλο ή σε κάποια φίλη. Πείτε τι καιρό θα κάνει, τι θα κάνετε και τι θα γίνει αν βρέξει.",
+   "en": "You want to go on a trip at the weekend. Write a message to a friend. Say what the weather will be like, what you will do and what will happen if it rains.",
+   "tr": "Hafta sonu bir geziye gitmek istiyorsunuz. Bir arkadaşınıza mesaj yazın. Havanın nasıl olacağını, ne yapacağınızı ve yağmur yağarsa ne olacağını anlatın."
+  },
+  "words": [
+   60,
+   80
+  ],
+  "must_include": [
+   {
+    "en": "what the weather will be like",
+    "tr": "havanın nasıl olacağı"
+   },
+   {
+    "en": "what you will do",
+    "tr": "ne yapacağınız"
+   },
+   {
+    "en": "what happens if it rains",
+    "tr": "yağmur yağarsa ne olacağı"
+   }
+  ],
+  "explain": {
+   "en": "Use θα with the future stem for the plan, and αν + the future stem without θα for the condition.",
+   "tr": "Plan için θα + gelecek gövdesi, koşul için αν + θα'sız gelecek gövdesi kullanın."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft",
+   "model_answer": "Γεια σου, Ελένη! Τι λες να πάμε εκδρομή το Σάββατο; Η πρόγνωση λέει ότι θα είναι μια ηλιόλουστη μέρα, με είκοσι οχτώ βαθμούς. Θα φύγουμε στις εννιά, θα κάνουμε πεζοπορία στο δάσος και μετά θα φάμε σε μια ταβέρνα. Αν βρέξει, θα πάμε σε κάποιο μουσείο στην πόλη. Θα συναντηθούμε στη στάση του λεωφορείου. Αν δεν μπορείς, στείλε μου μήνυμα. Φιλιά, Εμρέ"
+  }
+ },
+ {
+  "id": "ch08-speak-weekend",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B1",
+  "topics": [
+   "unit:b1-08",
+   "stage:b1-08"
+  ],
+  "rubric": {
+   "el": "Απαντήστε στις ερωτήσεις.",
+   "en": "Answer the questions.",
+   "tr": "Soruları cevaplayın."
+  },
+  "prompt": {
+   "el": "Τι καιρό κάνει σήμερα; Τι θα κάνετε το Σαββατοκύριακο; Τι θα κάνετε αν βρέξει;",
+   "en": "What is the weather like today? What will you do at the weekend? What will you do if it rains?",
+   "tr": "Bugün hava nasıl? Hafta sonu ne yapacaksınız? Yağmur yağarsa ne yapacaksınız?"
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Σήμερα έχει συννεφιά και λίγη υγρασία. Το Σαββατοκύριακο θα πάω κάπου κοντά στη θάλασσα με την οικογένειά μου. Θα κολυμπήσουμε και θα ξεκουραστούμε. Αν βρέξει, δεν θα πάμε πουθενά: θα μείνουμε στο σπίτι και θα δούμε μια ταινία.",
+   "en": "Today it is cloudy and a little humid. At the weekend I'll go somewhere near the sea with my family. We'll swim and rest. If it rains, we won't go anywhere: we'll stay at home and watch a film.",
+   "tr": "Bugün hava bulutlu ve biraz nemli. Hafta sonu ailemle deniz kenarında bir yere gideceğim. Yüzeceğiz ve dinleneceğiz. Yağmur yağarsa hiçbir yere gitmeyeceğiz: evde kalıp film izleyeceğiz."
+  },
+  "useful": [
+   "Σήμερα έχει…",
+   "Το Σαββατοκύριακο θα…",
+   "Αν βρέξει, θα…",
+   "Τι λες να…;"
+  ],
+  "explain": {
+   "en": "Answer all three questions. Use at least one condition with αν.",
+   "tr": "Üç soruyu da cevaplayın. En az bir αν'lı koşul cümlesi kullanın."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-08",
+   "by": "opus-draft"
+  }
+ }
+]

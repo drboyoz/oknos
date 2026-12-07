@@ -1,0 +1,1453 @@
+[
+ {
+  "id": "ch03-ktirio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το κτίριο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "κτίριο",
+  "en": "building",
+  "tr": "bina",
+  "example": {
+   "el": "Το κτίριο απέναντι έχει έξι ορόφους.",
+   "en": "The building opposite has six floors.",
+   "tr": "Karşıdaki bina altı katlı."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-megaro",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το μέγαρο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "μέγαρο",
+  "en": "mansion; large building; hall",
+  "tr": "konak; büyük bina",
+  "example": {
+   "el": "Το παλιό μέγαρο στη γωνία έγινε μουσείο.",
+   "en": "The old mansion on the corner became a museum.",
+   "tr": "Köşedeki eski konak müze oldu."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-diorofos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "διώροφος",
+  "pos": "adjective",
+  "lemma": "διώροφος",
+  "en": "two-storey",
+  "tr": "iki katlı",
+  "example": {
+   "el": "Οι θείοι μου μένουν σε ένα διώροφο σπίτι με κήπο.",
+   "en": "My uncle and aunt live in a two-storey house with a garden.",
+   "tr": "Amcamla yengem bahçeli, iki katlı bir evde oturuyor."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-gkarsoniera",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η γκαρσονιέρα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "γκαρσονιέρα",
+  "en": "studio flat",
+  "tr": "stüdyo daire",
+  "example": {
+   "el": "Η γκαρσονιέρα μου είναι μικρή, αλλά βολική.",
+   "en": "My studio is small but handy.",
+   "tr": "Stüdyo dairem küçük ama kullanışlı."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-tetragonikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "τετραγωνικός",
+  "pos": "adjective",
+  "lemma": "τετραγωνικός",
+  "en": "square (of a measure); τα τετραγωνικά: square metres",
+  "tr": "kare (ölçü); τα τετραγωνικά: metrekare",
+  "example": {
+   "el": "Το δωμάτιο είναι δώδεκα τετραγωνικά μέτρα.",
+   "en": "The room is twelve square metres.",
+   "tr": "Oda on iki metrekare."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-dapedo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το δάπεδο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "δάπεδο",
+  "en": "floor; flooring",
+  "tr": "zemin; döşeme",
+  "example": {
+   "el": "Προσοχή, το δάπεδο στο μπάνιο γλιστράει.",
+   "en": "Careful, the bathroom floor is slippery.",
+   "tr": "Dikkat, banyonun zemini kaygan."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-parke",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το παρκέ",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "παρκέ",
+  "en": "parquet floor",
+  "tr": "parke",
+  "example": {
+   "el": "Το παρκέ στο σαλόνι θέλει γυάλισμα.",
+   "en": "The parquet in the living room needs polishing.",
+   "tr": "Salondaki parkenin cilalanması gerek."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-marmaro",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το μάρμαρο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "μάρμαρο",
+  "en": "marble",
+  "tr": "mermer",
+  "example": {
+   "el": "Οι σκάλες της πολυκατοικίας είναι από μάρμαρο.",
+   "en": "The stairs of the block are made of marble.",
+   "tr": "Apartmanın merdivenleri mermerden."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-tavani",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το ταβάνι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "ταβάνι",
+  "en": "ceiling",
+  "tr": "tavan",
+  "example": {
+   "el": "Από το ταβάνι στάζει νερό.",
+   "en": "Water is dripping from the ceiling.",
+   "tr": "Tavandan su damlıyor."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-tzami",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το τζάμι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "τζάμι",
+  "en": "windowpane; glass",
+  "tr": "cam, pencere camı",
+  "example": {
+   "el": "Η μπάλα έσπασε το τζάμι της κουζίνας.",
+   "en": "The ball broke the kitchen window.",
+   "tr": "Top mutfağın camını kırdı."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-monosi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η μόνωση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "μόνωση",
+  "en": "insulation",
+  "tr": "yalıtım",
+  "example": {
+   "el": "Χωρίς καλή μόνωση, το σπίτι κρυώνει γρήγορα.",
+   "en": "Without good insulation the house gets cold quickly.",
+   "tr": "İyi yalıtım olmayınca ev çabuk soğur."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-kentriki-thermansi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η κεντρική θέρμανση",
+  "pos": "phrase",
+  "lemma": "κεντρική θέρμανση",
+  "en": "central heating",
+  "tr": "merkezi ısıtma",
+  "example": {
+   "el": "Η πολυκατοικία μας έχει κεντρική θέρμανση.",
+   "en": "Our block has central heating.",
+   "tr": "Apartmanımızda merkezi ısıtma var."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-ygrasia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η υγρασία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "υγρασία",
+  "en": "damp; humidity",
+  "tr": "rutubet, nem",
+  "example": {
+   "el": "Το υπόγειο έχει τόση υγρασία που μυρίζουν τα ρούχα.",
+   "en": "The basement is so damp that the clothes smell.",
+   "tr": "Bodrum o kadar rutubetli ki çamaşırlar kokuyor."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-epiplomenos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "επιπλωμένος",
+  "pos": "adjective",
+  "lemma": "επιπλωμένος",
+  "en": "furnished",
+  "tr": "mobilyalı",
+  "example": {
+   "el": "Ψάχνω ένα επιπλωμένο διαμέρισμα κοντά στη σχολή.",
+   "en": "I'm looking for a furnished flat near the faculty.",
+   "tr": "Fakülteye yakın mobilyalı bir daire arıyorum."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-anakainismenos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ανακαινισμένος",
+  "pos": "adjective",
+  "lemma": "ανακαινισμένος",
+  "en": "renovated",
+  "tr": "yenilenmiş, restore edilmiş",
+  "example": {
+   "el": "Νοίκιασαν μια ανακαινισμένη γκαρσονιέρα.",
+   "en": "They rented a renovated studio.",
+   "tr": "Yenilenmiş bir stüdyo daire kiraladılar."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-koinochristos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "κοινόχρηστος",
+  "pos": "adjective",
+  "lemma": "κοινόχρηστος",
+  "en": "shared, communal; τα κοινόχρηστα: service charges",
+  "tr": "ortak kullanımlı; τα κοινόχρηστα: aidat",
+  "example": {
+   "el": "Η ταράτσα είναι κοινόχρηστος χώρος.",
+   "en": "The roof terrace is a shared space.",
+   "tr": "Teras ortak kullanım alanı."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-mesitis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο μεσίτης",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "μεσίτης",
+  "en": "estate agent (a woman: η μεσίτρια)",
+  "tr": "emlakçı (kadın: η μεσίτρια)",
+  "example": {
+   "el": "Ο μεσίτης μάς έδειξε τρία σπίτια.",
+   "en": "The estate agent showed us three houses.",
+   "tr": "Emlakçı bize üç ev gösterdi."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-diacheiristis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο διαχειριστής",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "διαχειριστής",
+  "en": "building manager; administrator (a woman: η διαχειρίστρια)",
+  "tr": "apartman yöneticisi (kadın: η διαχειρίστρια)",
+  "example": {
+   "el": "Ο διαχειριστής μαζεύει τα κοινόχρηστα κάθε μήνα.",
+   "en": "The building manager collects the service charges every month.",
+   "tr": "Yönetici her ay aidatları topluyor."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-grammateas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο/η γραμματέας",
+  "pos": "noun",
+  "lemma": "γραμματέας",
+  "en": "secretary (plural: οι γραμματείς)",
+  "tr": "sekreter (çoğulu: οι γραμματείς)",
+  "example": {
+   "el": "Η γραμματέας της σχολής μού έδωσε τη βεβαίωση.",
+   "en": "The faculty secretary gave me the certificate.",
+   "tr": "Fakülte sekreteri bana belgeyi verdi."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-geitonissa",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η γειτόνισσα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "γειτόνισσα",
+  "en": "neighbour (a woman)",
+  "tr": "komşu (kadın)",
+  "example": {
+   "el": "Η γειτόνισσα ποτίζει τα φυτά μας όταν λείπουμε.",
+   "en": "Our neighbour waters our plants when we're away.",
+   "tr": "Biz yokken komşu kadın çiçeklerimizi suluyor."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-enochlisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ενόχληση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ενόχληση",
+  "en": "disturbance; trouble, nuisance",
+  "tr": "rahatsızlık",
+  "example": {
+   "el": "Οι εργάτες ζήτησαν συγγνώμη για την ενόχληση.",
+   "en": "The workmen apologised for the disturbance.",
+   "tr": "İşçiler verdikleri rahatsızlık için özür diledi."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-grafeiaki",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το γραφειάκι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "γραφειάκι",
+  "en": "small desk; small office",
+  "tr": "küçük çalışma masası; küçük ofis",
+  "example": {
+   "el": "Κάτω από το παράθυρο χωράει ένα γραφειάκι.",
+   "en": "A small desk fits under the window.",
+   "tr": "Pencerenin altına küçük bir masa sığar."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-korniza",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η κορνίζα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "κορνίζα",
+  "en": "picture frame",
+  "tr": "çerçeve",
+  "example": {
+   "el": "Έβαλα τη φωτογραφία των γονιών μου σε μια ξύλινη κορνίζα.",
+   "en": "I put my parents' photo in a wooden frame.",
+   "tr": "Anne babamın fotoğrafını ahşap bir çerçeveye koydum."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-paploma",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το πάπλωμα",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "πάπλωμα",
+  "en": "duvet; quilt",
+  "tr": "yorgan",
+  "example": {
+   "el": "Τον Ιανουάριο κοιμάμαι με χοντρό πάπλωμα.",
+   "en": "In January I sleep under a thick duvet.",
+   "tr": "Ocakta kalın yorganla uyurum."
+  },
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-q-preference",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Γιατί ο Γιουσούφ προτιμάει το διαμέρισμα στο μέγαρο;",
+   "en": "Why does Yusuf prefer the flat in the mansion?",
+   "tr": "Yusuf neden konaktaki daireyi tercih ediyor?"
+  },
+  "options": [
+   "Γιατί είναι το πιο φτηνό από τα τρία σπίτια.",
+   "Γιατί έχει μόνωση, κεντρική θέρμανση και δύο υπνοδωμάτια.",
+   "Γιατί έχει αυλή και πολλή ησυχία."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "Yusuf says «έχει μόνωση, κεντρική θέρμανση και δύο υπνοδωμάτια». It is not the cheapest, and the yard and the quiet are Eleni's reasons for the two-storey house.",
+   "tr": "Yusuf «έχει μόνωση, κεντρική θέρμανση και δύο υπνοδωμάτια» diyor. En ucuzu o değil; avlu ve sessizlik ise Eleni'nin iki katlı ev için saydığı nedenler."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Το διαμέρισμα στο μέγαρο έχει το παλιό ξύλινο παρκέ.",
+    "en": "The flat in the mansion has the old wooden parquet.",
+    "tr": "Konaktaki dairede eski ahşap parke var.",
+    "answer": true
+   },
+   {
+    "el": "Τα εκατό ευρώ των κοινοχρήστων δεν περιλαμβάνουν τη θέρμανση.",
+    "en": "The hundred euros of service charges do not include heating.",
+    "tr": "Yüz avroluk aidata ısıtma dahil değil.",
+    "answer": false
+   },
+   {
+    "el": "Η κυρία Αργυρώ δεν δέχεται τη συγγνώμη του Γιουσούφ.",
+    "en": "Mrs Argyro does not accept Yusuf's apology.",
+    "tr": "Argiro Hanım Yusuf'un özrünü kabul etmiyor.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "Lazaros says «είναι το παλιό ξύλινο παρκέ» and «μαζί με τη θέρμανση». Mrs Argyro answers «Δεν πειράζει» and invites Yusuf in.",
+   "tr": "Lazaros «είναι το παλιό ξύλινο παρκέ» ve «μαζί με τη θέρμανση» diyor. Argiro Hanım ise «Δεν πειράζει» diye cevap verip Yusuf'u içeri davet ediyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-try-eas",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "case.genitive"
+  ],
+  "text": "Στο γραφείο του μεσίτη δουλεύουν δύο {1}. Το κουδούνι της κυρίας {2} δεν χτυπάει.",
+  "answer": {
+   "1": [
+    "γραμματείς"
+   ],
+   "2": [
+    "Αργυρώς"
+   ]
+  },
+  "options": {
+   "1": [
+    "γραμματέες",
+    "γραμματείς",
+    "γραμματέων"
+   ],
+   "2": [
+    "Αργυρώ",
+    "Αργυρούς",
+    "Αργυρώς"
+   ]
+  },
+  "translation": {
+   "en": "Two secretaries work in the estate agent's office. Mrs Argyro's bell doesn't ring.",
+   "tr": "Emlakçının ofisinde iki sekreter çalışıyor. Argiro Hanım'ın zili çalmıyor."
+  },
+  "explain": {
+   "en": "1: the plural of -έας is -είς: γραμματείς. 2: a woman's name in -ω adds -ς in the genitive: της Αργυρώς.",
+   "tr": "1: -έας isimlerinin çoğulu -είς olur: γραμματείς. 2: -ω ile biten kadın adı genitifte -ς alır: της Αργυρώς."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-try-neuter",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "case.genitive"
+  ],
+  "text": "Το πρόβλημα είναι η υγρασία του {1}. Το κόστος του {2} είναι μεγάλο. Τα ταβάνια των παλιών {3} είναι ψηλά.",
+  "answer": {
+   "1": [
+    "εδάφους"
+   ],
+   "2": [
+    "βαψίματος"
+   ],
+   "3": [
+    "κτισμάτων"
+   ]
+  },
+  "options": {
+   "1": [
+    "έδαφος",
+    "εδάφους",
+    "εδάφη"
+   ],
+   "2": [
+    "βαψίματος",
+    "βάψιμου",
+    "βάψιμο"
+   ],
+   "3": [
+    "κτίσματα",
+    "κτίσματος",
+    "κτισμάτων"
+   ]
+  },
+  "translation": {
+   "en": "The problem is the dampness of the ground. The cost of painting is high. The ceilings of old buildings are high.",
+   "tr": "Sorun zeminin rutubeti. Boyama işinin maliyeti yüksek. Eski yapıların tavanları yüksek."
+  },
+  "explain": {
+   "en": "All three are genitives. Neuter -ος: του εδάφους (the stress moves). -ιμο: του βαψίματος. -μα, plural: των κτισμάτων.",
+   "tr": "Üçü de genitif. -ος nötr: του εδάφους (vurgu kayar). -ιμο: του βαψίματος. -μα, çoğul: των κτισμάτων."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-try-diminutive",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "noun.diminutive"
+  ],
+  "text": "Θέλετε ένα {1}; Δεν είναι απλό σπίτι, είναι ολόκληρη {2}! Η αποθήκη έχει {3} μικρό πορτάκι.",
+  "answer": {
+   "1": [
+    "καφεδάκι"
+   ],
+   "2": [
+    "σπιταρόνα"
+   ],
+   "3": [
+    "ένα"
+   ]
+  },
+  "options": {
+   "1": [
+    "καφεάκι",
+    "καφεδάκι",
+    "καφέδες"
+   ],
+   "2": [
+    "σπίτι",
+    "σπιτάκι",
+    "σπιταρόνα"
+   ],
+   "3": [
+    "μια",
+    "ένα",
+    "έναν"
+   ]
+  },
+  "translation": {
+   "en": "Would you like a little coffee? It's not just a house, it's a whole great big house! The storeroom has a little door.",
+   "tr": "Bir kahve alır mısınız? Sıradan bir ev değil, koskoca bir ev! Depoda küçük bir kapı var."
+  },
+  "explain": {
+   "en": "1: καφές takes -εδ-: καφεδάκι. 2: ολόκληρη is feminine, so only σπιταρόνα agrees. 3: -άκι nouns are neuter: ένα πορτάκι.",
+   "tr": "1: καφές sözcüğünde -εδ- görülür: καφεδάκι. 2: ολόκληρη dişil, yalnızca σπιταρόνα uyar. 3: -άκι isimleri nötr: ένα πορτάκι."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-try-number",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "noun.plural"
+  ],
+  "text": "Ο διαχειριστής λέει πολλά {1}, αλλά δεν κάνει τίποτα. Μένω σε αυτό το κτίριο εδώ και τρία {2}. Αγόρασα ένα κουτί {3}.",
+  "answer": {
+   "1": [
+    "λόγια"
+   ],
+   "2": [
+    "χρόνια"
+   ],
+   "3": [
+    "σπίρτα"
+   ]
+  },
+  "options": {
+   "1": [
+    "λόγοι",
+    "λόγια",
+    "λόγους"
+   ],
+   "2": [
+    "χρόνους",
+    "χρόνοι",
+    "χρόνια"
+   ],
+   "3": [
+    "σπίρτα",
+    "σπίρτων",
+    "σπίρτου"
+   ]
+  },
+  "translation": {
+   "en": "The building manager says a lot but does nothing. I have been living in this building for three years. I bought a box of matches.",
+   "tr": "Yönetici çok laf ediyor ama hiçbir şey yapmıyor. Üç yıldır bu binada oturuyorum. Bir kutu kibrit aldım."
+  },
+  "explain": {
+   "en": "1: words someone says are τα λόγια (πολλά is neuter). 2: years are τα χρόνια. 3: no genitive in a measure phrase: ένα κουτί σπίρτα.",
+   "tr": "1: söylenen sözler τα λόγια (πολλά nötr). 2: yıllar τα χρόνια. 3: miktar sözünde genitif yok: ένα κουτί σπίρτα."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-try-final-n",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "spelling.final_n"
+  ],
+  "text": "Άνοιξε {1} πόρτα. Καθαρίζω {2} βεράντα. Είδα {3} διαχειριστή.",
+  "answer": {
+   "1": [
+    "την"
+   ],
+   "2": [
+    "τη"
+   ],
+   "3": [
+    "τον"
+   ]
+  },
+  "options": {
+   "1": [
+    "την",
+    "τη"
+   ],
+   "2": [
+    "την",
+    "τη"
+   ],
+   "3": [
+    "το",
+    "τον"
+   ]
+  },
+  "translation": {
+   "en": "Open the door. I'm cleaning the veranda. I saw the building manager.",
+   "tr": "Kapıyı aç. Verandayı temizliyorum. Yöneticiyi gördüm."
+  },
+  "explain": {
+   "en": "1: before π, την keeps -ν. 2: before β it drops it. 3: the masculine τον always keeps it.",
+   "tr": "1: π harfinden önce την -ν harfini korur. 2: β harfinden önce düşer. 3: eril τον her zaman korur."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-listen-homes",
+  "type": "table_fill",
+  "skill": "listening",
+  "level": "B2",
+  "exam_task": "b2keg.listening.compare",
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "rubric": {
+   "el": "Ακούστε τη συζήτηση δύο φορές και συμπληρώστε τον πίνακα με μία έως τρεις λέξεις.",
+   "en": "Listen to the discussion twice and complete the table with one to three words.",
+   "tr": "Tartışmayı iki kez dinleyin ve tabloyu bir ile üç sözcükle doldurun."
+  },
+  "stimulus": {
+   "tts": "— Σήμερα μιλάμε για τα σπίτια μας. Δήμητρα, εσύ πού μένεις; — Σε μια γκαρσονιέρα στο κέντρο. Αυτό που μου αρέσει πιο πολύ είναι το φως, γιατί μένω στον έκτο όροφο. Το πρόβλημα όμως είναι ο θόρυβος: τα αυτοκίνητα περνάνε όλη τη νύχτα. — Εσύ, Σταύρο; — Εγώ μένω σε μια μονοκατοικία έξω από την πόλη. Χαίρομαι πολύ την αυλή, εκεί πίνω τον καφέ μου κάθε πρωί. Το κακό είναι η απόσταση: θέλω μία ώρα ως τη δουλειά. — Και εσύ, Λίνα; — Μένω σε ένα διαμέρισμα σε παλιό κτίριο. Λατρεύω τα ψηλά ταβάνια. Μόνο που τον χειμώνα κάνει πολύ κρύο, γιατί δεν υπάρχει μόνωση.",
+   "plays": 2
+  },
+  "columns": [
+   "Η Δήμητρα",
+   "Ο Σταύρος",
+   "Η Λίνα"
+  ],
+  "rows": [
+   "Είδος σπιτιού",
+   "Τι τους αρέσει",
+   "Ποιο είναι το πρόβλημα"
+  ],
+  "answer": [
+   [
+    [
+     "γκαρσονιέρα",
+     "μια γκαρσονιέρα",
+     "σε γκαρσονιέρα"
+    ],
+    [
+     "μονοκατοικία",
+     "μια μονοκατοικία",
+     "σε μονοκατοικία"
+    ],
+    [
+     "διαμέρισμα",
+     "ένα διαμέρισμα",
+     "σε διαμέρισμα"
+    ]
+   ],
+   [
+    [
+     "φως",
+     "το φως"
+    ],
+    [
+     "αυλή",
+     "η αυλή",
+     "την αυλή"
+    ],
+    [
+     "ψηλά ταβάνια",
+     "τα ψηλά ταβάνια",
+     "ταβάνια",
+     "τα ταβάνια"
+    ]
+   ],
+   [
+    [
+     "θόρυβος",
+     "ο θόρυβος",
+     "τα αυτοκίνητα",
+     "αυτοκίνητα",
+     "φασαρία",
+     "η φασαρία"
+    ],
+    [
+     "απόσταση",
+     "η απόσταση",
+     "μακριά",
+     "είναι μακριά"
+    ],
+    [
+     "κρύο",
+     "το κρύο",
+     "κάνει κρύο",
+     "δεν υπάρχει μόνωση",
+     "χωρίς μόνωση",
+     "η μόνωση",
+     "μόνωση"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "Dimitra: a studio, the light, the noise. Stavros: a detached house, the yard, the distance. Lina: a flat in an old building, the high ceilings, the cold because there is no insulation.",
+   "tr": "Dimitra: stüdyo, ışık, gürültü. Stavros: müstakil ev, avlu, uzaklık. Lina: eski binada daire, yüksek tavanlar, yalıtım olmadığı için soğuk."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-listen-meeting",
+  "type": "table_fill",
+  "skill": "listening",
+  "level": "B2",
+  "exam_task": "b2keg.listening.compare",
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "rubric": {
+   "el": "Ακούστε τη συζήτηση δύο φορές και συμπληρώστε τον πίνακα με μία έως τρεις λέξεις.",
+   "en": "Listen to the discussion twice and complete the table with one to three words.",
+   "tr": "Tartışmayı iki kez dinleyin ve tabloyu bir ile üç sözcükle doldurun."
+  },
+  "stimulus": {
+   "tts": "— Καλησπέρα σας. Ως διαχειριστής θέλω να ακούσω τη γνώμη σας για τις εργασίες. Κύριε Μάνο, αρχίζουμε με εσάς. — Για μένα πρώτα πρέπει να γίνει μόνωση στην ταράτσα. Μένω στον τελευταίο όροφο και το ταβάνι μου έχει υγρασία. Μπορώ να δώσω τριακόσια ευρώ. — Κυρία Ρένα, εσείς; — Εγώ θέλω να αλλάξουμε την πόρτα της εισόδου. Δεν κλείνει καλά και φοβάμαι τους κλέφτες. Για την πόρτα δίνω διακόσια ευρώ, όχι παραπάνω. — Κύριε Θανάση; — Το πιο σημαντικό είναι το βάψιμο στις σκάλες. Οι τοίχοι είναι βρόμικοι και ντρέπομαι όταν έρχονται φίλοι. Εγώ μπορώ να πληρώσω εκατόν πενήντα ευρώ.",
+   "plays": 2
+  },
+  "columns": [
+   "Ο κύριος Μάνος",
+   "Η κυρία Ρένα",
+   "Ο κύριος Θανάσης"
+  ],
+  "rows": [
+   "Τι θέλει να γίνει",
+   "Για ποιο πρόβλημα",
+   "Πόσα δίνει (€)"
+  ],
+  "answer": [
+   [
+    [
+     "μόνωση",
+     "η μόνωση",
+     "μόνωση στην ταράτσα",
+     "μόνωση ταράτσας"
+    ],
+    [
+     "νέα πόρτα",
+     "καινούρια πόρτα",
+     "πόρτα",
+     "αλλαγή πόρτας",
+     "πόρτα εισόδου",
+     "να αλλάξει πόρτα"
+    ],
+    [
+     "βάψιμο",
+     "το βάψιμο",
+     "βάψιμο στις σκάλες",
+     "βάψιμο σκάλας"
+    ]
+   ],
+   [
+    [
+     "υγρασία",
+     "η υγρασία",
+     "υγρασία στο ταβάνι"
+    ],
+    [
+     "κλέφτες",
+     "οι κλέφτες",
+     "δεν κλείνει",
+     "δεν κλείνει καλά"
+    ],
+    [
+     "βρόμικοι τοίχοι",
+     "βρώμικοι τοίχοι",
+     "οι βρόμικοι τοίχοι",
+     "βρόμικοι",
+     "βρώμικοι",
+     "τοίχοι",
+     "οι τοίχοι"
+    ]
+   ],
+   [
+    [
+     "300",
+     "300 ευρώ",
+     "300€",
+     "τριακόσια",
+     "τριακόσια ευρώ"
+    ],
+    [
+     "200",
+     "200 ευρώ",
+     "200€",
+     "διακόσια",
+     "διακόσια ευρώ"
+    ],
+    [
+     "150",
+     "150 ευρώ",
+     "150€",
+     "εκατόν πενήντα",
+     "εκατόν πενήντα ευρώ"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "Manos: insulation on the roof, because of damp, 300 euros. Rena: a new front door, because it does not shut properly and she fears burglars, 200. Thanasis: painting the stairwell, because the walls are dirty, 150.",
+   "tr": "Manos: rutubet yüzünden terasa yalıtım, 300 avro. Rena: iyi kapanmadığı ve hırsızdan korktuğu için yeni giriş kapısı, 200. Thanasis: duvarlar kirli olduğu için merdiven boşluğunun boyanması, 150."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-gap-notice",
+  "type": "gap_bank",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki sözcüklerle doldurun. İki sözcük fazladır."
+  },
+  "text": "Αγαπητοί γείτονες, από τη Δευτέρα ανάβει η {1}. Ο {2} της πολυκατοικίας περιμένει τα {3} ως τις πέντε του μήνα. Αν έσπασε κάποιο {4} στο παράθυρό σας, αλλάξτε το, γιατί χάνεται η ζέστη. Τον άλλο μήνα θα γίνει και {5} στην ταράτσα, για να μην έχουμε υγρασία.",
+  "bank": [
+   "κεντρική θέρμανση",
+   "διαχειριστής",
+   "κοινόχρηστα",
+   "τζάμι",
+   "μόνωση",
+   "κορνίζα",
+   "πάπλωμα"
+  ],
+  "answer": {
+   "1": "κεντρική θέρμανση",
+   "2": "διαχειριστής",
+   "3": "κοινόχρηστα",
+   "4": "τζάμι",
+   "5": "μόνωση"
+  },
+  "translation": {
+   "en": "Dear neighbours, the central heating comes on from Monday. The building manager expects the service charges by the fifth of the month. If a pane in your window is broken, replace it, because the heat escapes. Next month the roof will also be insulated, so that we have no damp.",
+   "tr": "Sevgili komşular, pazartesiden itibaren merkezi ısıtma yanıyor. Apartman yöneticisi aidatları ayın beşine kadar bekliyor. Pencerenizdeki bir cam kırıldıysa değiştirin, yoksa ısı kaçıyor. Gelecek ay rutubet olmasın diye terasa yalıtım da yapılacak."
+  },
+  "explain": {
+   "en": "What comes on in autumn is η κεντρική θέρμανση; the person who collects τα κοινόχρηστα is ο διαχειριστής; what breaks in a window is a τζάμι; μόνωση keeps damp out. A frame and a duvet fit none of the gaps.",
+   "tr": "Sonbaharda yanan η κεντρική θέρμανση; τα κοινόχρηστα parasını toplayan ο διαχειριστής; pencerede kırılan τζάμι; rutubeti önleyen μόνωση. Çerçeve ve yorgan hiçbir boşluğa uymaz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-form-lookalike",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "spelling.lookalikes"
+  ],
+  "text": "Ο Κώστας βρήκε {1} σε ένα καφέ. Στο μάθημα της ιστορίας μιλήσαμε για τη {2} στην αρχαιότητα.",
+  "answer": {
+   "1": [
+    "δουλειά"
+   ],
+   "2": [
+    "δουλεία"
+   ]
+  },
+  "options": {
+   "1": [
+    "δουλειά",
+    "δουλεία"
+   ],
+   "2": [
+    "δουλειά",
+    "δουλεία"
+   ]
+  },
+  "translation": {
+   "en": "Kostas found a job at a café. In the history lesson we talked about slavery in ancient times.",
+   "tr": "Kostas bir kafede iş buldu. Tarih dersinde eski çağda köleliği konuştuk."
+  },
+  "explain": {
+   "en": "Δουλειά (δου-λειά) is work; δουλεία (δου-λεί-α) is slavery.",
+   "tr": "Δουλειά (δου-λειά) iş, δουλεία (δου-λεί-α) kölelik demek."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-mcq-syllables",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Πώς χωρίζεται σε συλλαβές η λέξη «μάρμαρο»;",
+   "en": "How is the word «μάρμαρο» split into syllables?",
+   "tr": "«μάρμαρο» sözcüğü hecelerine nasıl ayrılır?"
+  },
+  "options": [
+   "μά-ρμα-ρο",
+   "μάρ-μα-ρο",
+   "μάρμ-α-ρο"
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "No Greek word begins with ρμ, so the two consonants split: μάρ-μα-ρο. A single consonant (ρ before ο) goes with the next vowel.",
+   "tr": "Yunancada hiçbir sözcük ρμ ile başlamaz, bu yüzden iki ünsüz ayrılır: μάρ-μα-ρο. Tek ünsüz (ο'dan önceki ρ) sonraki ünlüyle gider."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-mcq-apology",
+  "type": "mcq",
+  "skill": "vocab",
+  "level": "B2",
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "rubric": {
+   "el": "Διαλέγω την απάντηση.",
+   "en": "Choose the reply.",
+   "tr": "Cevabı seç."
+  },
+  "ask": {
+   "en": "Your neighbour apologises to you and you want to say it is no problem. What do you answer?",
+   "tr": "Komşun senden özür diliyor, sen de sorun olmadığını söylemek istiyorsun. Ne cevap verirsin?"
+  },
+  "prompt": {
+   "el": "«Συγγνώμη για την ενόχληση!»",
+   "en": "\"Sorry for the disturbance!\"",
+   "tr": "\"Rahatsızlık için özür dilerim!\""
+  },
+  "options": [
+   "Δεν πειράζει, μη στενοχωριέστε.",
+   "Συγχαρητήρια, και εις ανώτερα!",
+   "Περαστικά σας!"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "«Δεν πειράζει» accepts an apology. «Συγχαρητήρια» congratulates, and «Περαστικά» is said to someone who is ill.",
+   "tr": "«Δεν πειράζει» özrü kabul eder. «Συγχαρητήρια» tebriktir, «Περαστικά» ise hastaya söylenir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-write-apology",
+  "type": "write",
+  "skill": "writing",
+  "level": "B2",
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα σημείωμα (80–100 λέξεις).",
+   "en": "Write a note (80–100 words).",
+   "tr": "Bir not yazın (80–100 kelime)."
+  },
+  "prompt": {
+   "el": "Το Σάββατο κάνατε πάρτι στο καινούριο σας διαμέρισμα και η μουσική ακουγόταν μέχρι αργά. Γράψτε ένα σημείωμα στη γειτόνισσα του κάτω ορόφου: ζητήστε συγγνώμη, εξηγήστε τι έγινε και προτείνετε κάτι για να επανορθώσετε.",
+   "en": "On Saturday you had a party in your new flat and the music could be heard until late. Write a note to the neighbour on the floor below: apologise, explain what happened and suggest something to make up for it.",
+   "tr": "Cumartesi yeni dairenizde parti verdiniz ve müzik geç saate kadar duyuldu. Alt kattaki komşu kadına bir not yazın: özür dileyin, ne olduğunu açıklayın ve gönlünü almak için bir şey önerin."
+  },
+  "words": [
+   80,
+   100
+  ],
+  "must_include": [
+   {
+    "en": "an apology",
+    "tr": "özür"
+   },
+   {
+    "en": "what happened and when",
+    "tr": "ne olduğu ve ne zaman olduğu"
+   },
+   {
+    "en": "an offer to make up for it",
+    "tr": "telafi önerisi"
+   }
+  ],
+  "explain": {
+   "en": "A good note greets the neighbour politely (εσείς), apologises, gives the reason in the past tense and ends with a concrete offer and a promise.",
+   "tr": "İyi bir not komşuyu kibarca (εσείς) selamlar, özür diler, nedeni geçmiş zamanla anlatır ve somut bir öneriyle ve sözle biter."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft",
+   "model_answer": "Αγαπητή κυρία Ευανθία, σας γράφω για να σας ζητήσω συγγνώμη για την ενόχληση το Σάββατο το βράδυ. Είχα γενέθλια και κάλεσα μερικούς φίλους στο καινούριο μου διαμέρισμα. Δεν κατάλαβα ότι η μουσική ακουγόταν τόσο δυνατά, και μάλιστα μετά τα μεσάνυχτα. Ξέρω ότι ξυπνάτε νωρίς και στενοχωρήθηκα πολύ. Σας υπόσχομαι ότι δεν θα ξαναγίνει, και την επόμενη φορά θα σας ενημερώσω από πριν. Αν θέλετε, ελάτε την Κυριακή για ένα καφεδάκι. Θα έχω και ένα κουτί γλυκά! Με εκτίμηση, ο γείτονάς σας από τον τρίτο"
+  }
+ },
+ {
+  "id": "ch03-speak-compare",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "topics": [
+   "unit:b2-03",
+   "stage:b2-03"
+  ],
+  "rubric": {
+   "el": "Συγκρίνετε και εξηγήστε τι προτιμάτε.",
+   "en": "Compare and explain what you prefer.",
+   "tr": "Karşılaştırın ve neyi tercih ettiğinizi açıklayın."
+  },
+  "prompt": {
+   "el": "Μια μικρή γκαρσονιέρα στο κέντρο ή ένα μεγάλο σπίτι έξω από την πόλη; Τι προτιμάτε και γιατί;",
+   "en": "A small studio in the centre or a big house outside the city? Which do you prefer, and why?",
+   "tr": "Merkezde küçük bir stüdyo daire mi, şehir dışında büyük bir ev mi? Hangisini tercih edersiniz, neden?"
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Εγώ προτιμώ την γκαρσονιέρα στο κέντρο, για δύο λόγους. Πρώτον, είναι πιο φτηνή από ένα μεγάλο σπίτι και τα κοινόχρηστα είναι χαμηλά. Επίσης, πηγαίνω στη δουλειά με τα πόδια. Βέβαια, μια γκαρσονιέρα έχει λίγα τετραγωνικά και συχνά έχει θόρυβο. Ένα σπίτι έξω από την πόλη έχει αυλή και ησυχία, αλλά εκεί πρέπει να έχω αυτοκίνητο.",
+   "en": "I prefer the studio in the centre, for two reasons. First, it is cheaper than a big house and the service charges are low. Also, I walk to work. Of course, a studio has few square metres and is often noisy. A house outside the city has a yard and quiet, but out there I have to have a car.",
+   "tr": "Ben iki nedenle merkezdeki stüdyoyu tercih ediyorum. Birincisi, büyük bir evden daha ucuz ve aidatı düşük. Ayrıca işe yürüyerek gidiyorum. Tabii stüdyonun metrekaresi az ve çoğu zaman gürültülü olur. Şehir dışındaki evin avlusu ve sessizliği var ama orada araba şart."
+  },
+  "useful": [
+   "Εγώ προτιμώ… για δύο λόγους.",
+   "Είναι πιο… από…",
+   "Από τη μια… από την άλλη…",
+   "Γι' αυτό προτιμώ…"
+  ],
+  "explain": {
+   "en": "Name your choice, give two reasons, admit one disadvantage and say what the other option offers.",
+   "tr": "Seçimini söyle, iki neden ver, bir olumsuz yanını kabul et ve öteki seçeneğin ne sunduğunu anlat."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-03",
+   "by": "opus-draft"
+  }
+ }
+]

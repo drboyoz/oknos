@@ -1,0 +1,1591 @@
+[
+ {
+  "id": "ch05-ptino",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το πτηνό",
+  "lemma": "πτηνό",
+  "pos": "noun",
+  "gender": "n",
+  "en": "bird; fowl (formal)",
+  "tr": "kuş; kanatlı (resmî)",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Στη λίμνη ζουν πολλά σπάνια πτηνά.",
+   "en": "Many rare birds live at the lake.",
+   "tr": "Gölde pek çok nadir kuş yaşıyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-apodimitikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "αποδημητικός",
+  "lemma": "αποδημητικός",
+  "pos": "adjective",
+  "en": "migratory",
+  "tr": "göçmen (kuş)",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Το χελιδόνι είναι αποδημητικό πουλί.",
+   "en": "The swallow is a migratory bird.",
+   "tr": "Kırlangıç göçmen bir kuştur."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-pelargos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο πελαργός",
+  "lemma": "πελαργός",
+  "pos": "noun",
+  "gender": "m",
+  "en": "stork",
+  "tr": "leylek",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Ένας πελαργός έκανε φωλιά στο καμπαναριό.",
+   "en": "A stork built a nest on the bell tower.",
+   "tr": "Bir leylek çan kulesine yuva yaptı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-pelekanos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο πελεκάνος",
+  "lemma": "πελεκάνος",
+  "pos": "noun",
+  "gender": "m",
+  "en": "pelican",
+  "tr": "pelikan",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Ο πελεκάνος έπιασε ένα μεγάλο ψάρι.",
+   "en": "The pelican caught a big fish.",
+   "tr": "Pelikan büyük bir balık yakaladı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-erodios",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο ερωδιός",
+  "lemma": "ερωδιός",
+  "pos": "noun",
+  "gender": "m",
+  "en": "heron",
+  "tr": "balıkçıl (kuş)",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Ο ερωδιός στέκεται ακίνητος στα ρηχά νερά.",
+   "en": "The heron stands motionless in the shallows.",
+   "tr": "Balıkçıl sığ suda kıpırdamadan duruyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-spourgiti",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το σπουργίτι",
+  "lemma": "σπουργίτι",
+  "pos": "noun",
+  "gender": "n",
+  "en": "sparrow",
+  "tr": "serçe",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Ένα σπουργίτι τρώει ψίχουλα στο μπαλκόνι.",
+   "en": "A sparrow is eating crumbs on the balcony.",
+   "tr": "Bir serçe balkonda kırıntı yiyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-nychtopouli",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το νυχτοπούλι",
+  "lemma": "νυχτοπούλι",
+  "pos": "noun",
+  "gender": "n",
+  "en": "night bird; (of a person) night owl",
+  "tr": "gece kuşu (gece yaşayan kuş ya da geç yatan kişi)",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Η κουκουβάγια είναι νυχτοπούλι.",
+   "en": "The owl is a night bird.",
+   "tr": "Baykuş bir gece kuşudur."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-sminos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το σμήνος",
+  "lemma": "σμήνος",
+  "pos": "noun",
+  "gender": "n",
+  "en": "flock (of birds); swarm",
+  "tr": "sürü (kuş, böcek)",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Ένα μεγάλο σμήνος πέρασε πάνω από τα σπίτια.",
+   "en": "A big flock passed over the houses.",
+   "tr": "Büyük bir sürü evlerin üstünden geçti."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-kopadi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το κοπάδι",
+  "lemma": "κοπάδι",
+  "pos": "noun",
+  "gender": "n",
+  "en": "flock, herd; shoal",
+  "tr": "sürü (koyun, sığır, balık)",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Ο βοσκός πήγε το κοπάδι στο βουνό.",
+   "en": "The shepherd took the flock up the mountain.",
+   "tr": "Çoban sürüyü dağa götürdü."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-ageli",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η αγέλη",
+  "lemma": "αγέλη",
+  "pos": "noun",
+  "gender": "f",
+  "en": "pack; herd (of wild animals)",
+  "tr": "sürü (kurt gibi yabani hayvanlar)",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Οι λύκοι ζουν σε αγέλη.",
+   "en": "Wolves live in a pack.",
+   "tr": "Kurtlar sürü hâlinde yaşar."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-folia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η φωλιά",
+  "lemma": "φωλιά",
+  "pos": "noun",
+  "gender": "f",
+  "en": "nest; den",
+  "tr": "yuva; in",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Τα μικρά περιμένουν στη φωλιά.",
+   "en": "The young are waiting in the nest.",
+   "tr": "Yavrular yuvada bekliyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-ftero",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το φτερό",
+  "lemma": "φτερό",
+  "pos": "noun",
+  "gender": "n",
+  "en": "wing; feather",
+  "tr": "kanat; tüy",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Βρήκα ένα γκρίζο φτερό στην αυλή.",
+   "en": "I found a grey feather in the yard.",
+   "tr": "Avluda gri bir tüy buldum."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-ramfos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το ράμφος",
+  "lemma": "ράμφος",
+  "pos": "noun",
+  "gender": "n",
+  "en": "beak",
+  "tr": "gaga",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Το σπουργίτι έχει μικρό και δυνατό ράμφος.",
+   "en": "The sparrow has a small, strong beak.",
+   "tr": "Serçenin küçük ve güçlü bir gagası vardır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-trichoma",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το τρίχωμα",
+  "lemma": "τρίχωμα",
+  "pos": "noun",
+  "gender": "n",
+  "en": "coat, fur (of an animal)",
+  "tr": "tüy, kürk (hayvanda)",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Η γάτα μας έχει μαλακό τρίχωμα.",
+   "en": "Our cat has a soft coat.",
+   "tr": "Kedimizin yumuşacık tüyleri var."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-liontari",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το λιοντάρι",
+  "lemma": "λιοντάρι",
+  "pos": "noun",
+  "gender": "n",
+  "en": "lion",
+  "tr": "aslan",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Το λιοντάρι κοιμάται πολλές ώρες την ημέρα.",
+   "en": "The lion sleeps many hours a day.",
+   "tr": "Aslan günde saatlerce uyur."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-sarkofagos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "σαρκοφάγος",
+  "lemma": "σαρκοφάγος",
+  "pos": "adjective",
+  "en": "carnivorous",
+  "tr": "etçil",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Ο λύκος είναι σαρκοφάγο ζώο.",
+   "en": "The wolf is a carnivorous animal.",
+   "tr": "Kurt etçil bir hayvandır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-kynigos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο/η κυνηγός",
+  "lemma": "κυνηγός",
+  "pos": "noun",
+  "en": "hunter",
+  "tr": "avcı",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Ο κυνηγός γύρισε με άδεια χέρια.",
+   "en": "The hunter came back empty-handed.",
+   "tr": "Avcı eli boş döndü."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-zoologikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ζωολογικός",
+  "lemma": "ζωολογικός",
+  "pos": "adjective",
+  "en": "zoological (ζωολογικός κήπος: zoo)",
+  "tr": "zoolojik (ζωολογικός κήπος: hayvanat bahçesi)",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Την Κυριακή πήγαμε τα παιδιά στον ζωολογικό κήπο.",
+   "en": "On Sunday we took the children to the zoo.",
+   "tr": "Pazar günü çocukları hayvanat bahçesine götürdük."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-ygrotopos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο υγρότοπος",
+  "lemma": "υγρότοπος",
+  "pos": "noun",
+  "gender": "m",
+  "en": "wetland",
+  "tr": "sulak alan",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Ο υγρότοπος φιλοξενεί πολλά είδη πουλιών.",
+   "en": "The wetland is home to many species of birds.",
+   "tr": "Sulak alan pek çok kuş türüne ev sahipliği yapıyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-epiviosi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η επιβίωση",
+  "lemma": "επιβίωση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "survival",
+  "tr": "hayatta kalma",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Το καθαρό νερό είναι απαραίτητο για την επιβίωση των ζώων.",
+   "en": "Clean water is essential for the animals' survival.",
+   "tr": "Temiz su, hayvanların hayatta kalması için şarttır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-kialia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "τα κιάλια",
+  "lemma": "κιάλια",
+  "pos": "noun",
+  "gender": "n",
+  "en": "binoculars",
+  "tr": "dürbün",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Με τα κιάλια βλέπεις τα πουλιά χωρίς να τα τρομάζεις.",
+   "en": "With binoculars you can see the birds without frightening them.",
+   "tr": "Dürbünle kuşları ürkütmeden görürsün."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-akindynos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ακίνδυνος",
+  "lemma": "ακίνδυνος",
+  "pos": "adjective",
+  "en": "harmless, not dangerous",
+  "tr": "tehlikesiz, zararsız",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Μη φοβάσαι, αυτό το έντομο είναι ακίνδυνο.",
+   "en": "Don't be afraid, this insect is harmless.",
+   "tr": "Korkma, bu böcek zararsız."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-asynithistos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ασυνήθιστος",
+  "lemma": "ασυνήθιστος",
+  "pos": "adjective",
+  "en": "unusual",
+  "tr": "alışılmadık",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Το χιόνι τον Απρίλιο είναι κάτι ασυνήθιστο.",
+   "en": "Snow in April is something unusual.",
+   "tr": "Nisanda kar yağması alışılmadık bir şeydir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-xefortono",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ξεφορτώνω",
+  "lemma": "ξεφορτώνω",
+  "pos": "verb",
+  "en": "to unload",
+  "tr": "yükü indirmek, boşaltmak",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Ξεφορτώσαμε τις βαλίτσες από το αυτοκίνητο.",
+   "en": "We unloaded the suitcases from the car.",
+   "tr": "Bavulları arabadan indirdik."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-xemathaino",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ξεμαθαίνω",
+  "lemma": "ξεμαθαίνω",
+  "pos": "verb",
+  "en": "to forget how to do something; to unlearn",
+  "tr": "öğrendiğini unutmak",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "example": {
+   "el": "Μετά από τόσα χρόνια ξέμαθα τα γαλλικά μου.",
+   "en": "After so many years I've lost my French.",
+   "tr": "Bunca yıldan sonra Fransızcamı unuttum."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-q-vosporos",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "rubric": {
+   "el": "Διαλέξτε τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seçin."
+  },
+  "prompt": {
+   "el": "Σύμφωνα με τον Στέλιο, γιατί οι πελαργοί περνούν από τον Βόσπορο;",
+   "en": "According to Stelios, why do the storks cross at the Bosphorus?",
+   "tr": "Stelios'a göre leylekler neden İstanbul Boğazı'ndan geçiyor?"
+  },
+  "options": [
+   "Επειδή πάνω από τη θάλασσα σχεδόν δεν υπάρχουν ζεστά ρεύματα αέρα.",
+   "Επειδή εκεί βρίσκουν τις παλιές τους φωλιές.",
+   "Επειδή εκεί περνούν τον χειμώνα."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "Stelios says storks fly with the help of warm air currents, which hardly exist over the sea: «γι' αυτό περνούν από τον Βόσπορο». They spend the winter in Africa, not at the Bosphorus.",
+   "tr": "Stelios leyleklerin sıcak hava akımlarının yardımıyla uçtuğunu, denizin üstünde bunların neredeyse olmadığını söylüyor: «γι' αυτό περνούν από τον Βόσπορο». Kışı Boğaz'da değil, Afrika'da geçiriyorlar."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "rubric": {
+   "el": "Σύμφωνα με τον διάλογο, σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "According to the dialogue, mark TRUE or FALSE.",
+   "tr": "Diyaloğa göre DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "statements": [
+   {
+    "el": "Τώρα πια μερικοί πελαργοί περνούν τον χειμώνα εδώ.",
+    "en": "Nowadays some storks spend the winter here.",
+    "tr": "Artık bazı leylekler kışı burada geçiriyor.",
+    "answer": true
+   },
+   {
+    "el": "Για τον Στέλιο, το μεγάλο ταξίδι των πουλιών είναι ακίνδυνο.",
+    "en": "For Stelios, the birds' long journey is harmless.",
+    "tr": "Stelios'a göre kuşların uzun yolculuğu tehlikesiz.",
+    "answer": false
+   },
+   {
+    "el": "Το κυνήγι των πελεκάνων απαγορεύεται.",
+    "en": "Hunting pelicans is forbidden.",
+    "tr": "Pelikan avlamak yasak.",
+    "answer": true
+   },
+   {
+    "el": "Στα τέλη του Αυγούστου οι πελαργοί μόλις φτάνουν από την Αφρική.",
+    "en": "At the end of August the storks are just arriving from Africa.",
+    "tr": "Ağustos sonunda leylekler Afrika'dan yeni geliyor.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "«Μερικοί… δεν φεύγουν πια» is confirmed; the journey «δεν είναι ακίνδυνο»; hunting «απαγορεύεται»; at the end of August they gather before leaving, «πριν από το μεγάλο ταξίδι».",
+   "tr": "Bazılarının artık gitmediği doğrulanıyor; yolculuk için «δεν είναι ακίνδυνο» deniyor; av «απαγορεύεται»; ağustos sonunda ise yola çıkmadan önce toplanıyorlar: «πριν από το μεγάλο ταξίδι»."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-try-compound",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω με τη σωστή σύνθετη λέξη.",
+   "en": "Fill in the correct compound.",
+   "tr": "Doğru bileşik kelimeyle doldur."
+  },
+  "grammar": [
+   "word.compound"
+  ],
+  "text": "Ο πελαργός έχει άσπρα και μαύρα φτερά: είναι {1}. Η Μελίνα τραγουδάει σιγά: {2}. Ο πελαργός ανοίγει και κλείνει γρήγορα το ράμφος του: το {3}.",
+  "answer": {
+   "1": [
+    "ασπρόμαυρος"
+   ],
+   "2": [
+    "σιγοτραγουδάει"
+   ],
+   "3": [
+    "ανοιγοκλείνει"
+   ]
+  },
+  "options": {
+   "1": [
+    "ασπρόμαυρος",
+    "ασπρόμαυρη",
+    "άσπρομαύρος"
+   ],
+   "2": [
+    "σιγοτραγουδάει",
+    "σιγατραγουδάει",
+    "σιγοτραγουδάνε"
+   ],
+   "3": [
+    "ανοιγοκλείνει",
+    "ανοίγεικλείνει",
+    "ανοιγοκλείνουν"
+   ]
+  },
+  "translation": {
+   "en": "The stork has white and black feathers: it is black-and-white. Melina is singing softly: she is humming. The stork opens and closes its beak quickly: it snaps it open and shut.",
+   "tr": "Leyleğin beyaz ve siyah tüyleri var: siyah beyazdır. Melina alçak sesle şarkı söylüyor: mırıldanıyor. Leylek gagasını hızla açıp kapıyor: gagasını açıp kapatıp duruyor."
+  },
+  "explain": {
+   "en": "The linking vowel is -ο-, there is one accent, and only the last part changes. Ο πελαργός takes the masculine ασπρόμαυρος; Μελίνα and ο πελαργός are singular, so the verbs are singular.",
+   "tr": "Bağlayıcı ünlü -ο-, tek vurgu var ve yalnızca son parça çekilir. Ο πελαργός eril ασπρόμαυρος ister; Μελίνα ve ο πελαργός tekil olduğu için fiiller de tekil."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-try-privative",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω με τη σωστή λέξη.",
+   "en": "Fill in the correct word.",
+   "tr": "Doğru kelimeyle doldur."
+  },
+  "grammar": [
+   "word.privative"
+  ],
+  "text": "Αυτό το φίδι δεν κάνει κακό: είναι {1}. Κανείς δεν ξέρει αυτό το πουλί: είναι {2}. Το πουλί με το σπασμένο φτερό είναι {3} να πετάξει.",
+  "answer": {
+   "1": [
+    "ακίνδυνο"
+   ],
+   "2": [
+    "άγνωστο"
+   ],
+   "3": [
+    "ανίκανο"
+   ]
+  },
+  "options": {
+   "1": [
+    "ακίνδυνο",
+    "επικίνδυνο",
+    "ανκίνδυνο"
+   ],
+   "2": [
+    "άγνωστο",
+    "γνωστό",
+    "αγνωστό"
+   ],
+   "3": [
+    "ανίκανο",
+    "ικανό",
+    "αίκανο"
+   ]
+  },
+  "translation": {
+   "en": "This snake does no harm: it is harmless. Nobody knows this bird: it is unknown. The bird with the broken wing is unable to fly.",
+   "tr": "Bu yılan zarar vermez: zararsızdır. Bu kuşu kimse bilmiyor: bilinmeyen bir kuş. Kanadı kırık kuş uçamıyor."
+  },
+  "explain": {
+   "en": "α- before a consonant (ακίνδυνο, άγνωστο, with the stress moved back), αν- before a vowel (ανίκανο).",
+   "tr": "Ünsüzden önce α- (ακίνδυνο, άγνωστο; vurgu geriye gider), ünlüden önce αν- (ανίκανο)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-try-xe",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω με το σωστό ρήμα.",
+   "en": "Fill in the correct verb.",
+   "tr": "Doğru fiille doldur."
+  },
+  "grammar": [
+   "verb.prefix-xe"
+  ],
+  "text": "Η αποθήκη ήταν κλειδωμένη, γι' αυτό ο Στέλιος την {1}. Η βάρκα ήταν δεμένη. Την {2} και βγήκαμε στη λίμνη. Το φορτηγό έφτασε γεμάτο ξύλα, κι εμείς τα {3}.",
+  "answer": {
+   "1": [
+    "ξεκλείδωσε"
+   ],
+   "2": [
+    "ξεδέσαμε"
+   ],
+   "3": [
+    "ξεφορτώσαμε"
+   ]
+  },
+  "options": {
+   "1": [
+    "ξεκλείδωσε",
+    "κλείδωσε",
+    "εξεκλείδωσε"
+   ],
+   "2": [
+    "ξεδέσαμε",
+    "ξαναδέσαμε",
+    "εξεδέσαμε"
+   ],
+   "3": [
+    "ξεφορτώσαμε",
+    "φορτώσαμε",
+    "ξεφόρτωσαμε"
+   ]
+  },
+  "translation": {
+   "en": "The storeroom was locked, so Stelios unlocked it. The boat was tied up. We untied it and went out onto the lake. The lorry arrived full of wood, and we unloaded it.",
+   "tr": "Depo kilitliydi, bu yüzden Stelios kilidini açtı. Kayık bağlıydı. Onu çözüp göle açıldık. Kamyon odun dolu geldi, biz de odunları indirdik."
+  },
+  "explain": {
+   "en": "Each sentence needs the reverse action. There is no extra ε- with ξε-, and in the 1st plural the stress is ξεφορτώσαμε. ξαναδέσαμε would mean we tied it again; the lorry was already full, so φορτώσαμε does not fit.",
+   "tr": "Her cümlede işin tersi gerekiyor. ξε- ile ayrıca ε- gelmez; 1. çoğulda vurgu ξεφορτώσαμε biçimindedir. ξαναδέσαμε «yeniden bağladık» demektir; kamyon zaten dolu geldiği için φορτώσαμε de uymaz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-try-agreement",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω με τον σωστό τύπο του ρήματος.",
+   "en": "Fill in the correct form of the verb.",
+   "tr": "Fiilin doğru biçimiyle doldur."
+  },
+  "grammar": [
+   "syntax.agreement"
+  ],
+  "text": "Το σμήνος {1} πάνω από τη λίμνη. Η Μελίνα και ο Σταύρος {2} με τα κιάλια. Εγώ και ο Στέλιος {3} τις φωλιές.",
+  "answer": {
+   "1": [
+    "πετάει"
+   ],
+   "2": [
+    "κοιτάζουν"
+   ],
+   "3": [
+    "μετρήσαμε"
+   ]
+  },
+  "options": {
+   "1": [
+    "πετάει",
+    "πετάνε",
+    "πετάτε"
+   ],
+   "2": [
+    "κοιτάζουν",
+    "κοιτάζει",
+    "κοιτάζετε"
+   ],
+   "3": [
+    "μετρήσαμε",
+    "μέτρησαν",
+    "μετρήσατε"
+   ]
+  },
+  "translation": {
+   "en": "The flock is flying over the lake. Melina and Stavros are looking through binoculars. Stelios and I counted the nests.",
+   "tr": "Sürü gölün üstünde uçuyor. Melina ile Stavros dürbünle bakıyor. Stelios'la ben yuvaları saydık."
+  },
+  "explain": {
+   "en": "Το σμήνος is singular; two people joined by και take the 3rd plural; with εγώ in the subject the verb is 1st plural.",
+   "tr": "Το σμήνος tekildir; και ile bağlanan iki kişi 3. çoğul ister; öznede εγώ varsa fiil 1. çoğul olur."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-try-define",
+  "type": "mcq",
+  "skill": "vocab",
+  "level": "B2",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "rubric": {
+   "el": "Διαλέξτε τη σωστή λέξη.",
+   "en": "Choose the right word.",
+   "tr": "Doğru kelimeyi seçin."
+  },
+  "prompt": {
+   "el": "Πώς λέμε ένα ζώο που τρώει κρέας;",
+   "en": "What do we call an animal that eats meat?",
+   "tr": "Et yiyen hayvana ne deriz?"
+  },
+  "options": [
+   "σαρκοφάγο",
+   "αποδημητικό",
+   "ζωολογικό"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "σαρκοφάγο = meat-eating; αποδημητικό = migratory; ζωολογικό = zoological.",
+   "tr": "σαρκοφάγο = etçil; αποδημητικό = göçmen; ζωολογικό = zoolojik."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-listen-two-birds",
+  "type": "table_fill",
+  "skill": "listening",
+  "exam_task": "b2keg.listening.notes",
+  "level": "B2",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "rubric": {
+   "el": "Ακούστε την ομιλία του φύλακα δύο φορές και συμπληρώστε τον πίνακα με μία έως τρεις λέξεις.",
+   "en": "Listen to the ranger's talk twice and complete the table with one to three words.",
+   "tr": "Korucunun konuşmasını iki kez dinleyin ve tabloyu bir ile üç kelimeyle doldurun."
+  },
+  "stimulus": {
+   "tts": "Καλημέρα σε όλους. Με λένε Στέλιο και είμαι φύλακας σε αυτόν τον υγρότοπο εδώ και δώδεκα χρόνια. Πριν ανεβούμε στον πύργο, θα σας μιλήσω για δύο πουλιά που οι επισκέπτες συχνά μπερδεύουν από μακριά, επειδή και τα δύο είναι μεγάλα και ανοιχτόχρωμα: τον πελαργό και τον αργυροπελεκάνο.\n\nΑρχίζω με τον πελαργό. Είναι το ασπρόμαυρο πουλί με το κόκκινο ράμφος. Όταν ανοίγει τα φτερά του, από τη μια άκρη ως την άλλη φτάνουν περίπου τα δύο μέτρα. Τη φωλιά του την κάνει ψηλά, συνήθως πάνω σε κολόνες. Δεν φοβάται τους ανθρώπους, και γι' αυτό τον βλέπετε μέσα στα χωριά. Κάθε χρόνο διορθώνει την παλιά του φωλιά, κι έτσι μερικές φωλιές γίνονται τεράστιες. Για φαγητό ψάχνει στα χωράφια και στα ρηχά νερά. Του αρέσουν πολύ οι βάτραχοι, αλλά τρώει και ακρίδες ή ποντίκια. Γεννάει συνήθως τρία με πέντε αβγά, και τα μικρά τα φροντίζουν και οι δύο γονείς. Στο τέλος του καλοκαιριού όλη η οικογένεια φεύγει και περνάει τον χειμώνα στην Αφρική.\n\nΠάμε τώρα στον αργυροπελεκάνο. Το όνομά του είναι σύνθετη λέξη, από τον άργυρο, δηλαδή το ασήμι, και τον πελεκάνο, γιατί τα φτερά του έχουν ένα ασημένιο χρώμα. Είναι πραγματικά τεράστιος: με ανοιχτά τα φτερά φτάνει περίπου τα τρία μέτρα. Αυτόν δεν θα τον δείτε σε κολόνες. Η φωλιά του βρίσκεται μέσα στη λίμνη, πάνω σε ξύλινες πλατφόρμες που φτιάξαμε εμείς. Τις φτιάξαμε επειδή την άνοιξη το νερό ανεβαίνει και σκεπάζει τα χαμηλά νησάκια. Ο πελεκάνος τρώει ψάρια, γύρω στο ένα κιλό την ημέρα. Μερικές φορές ψαρεύουν πολλοί μαζί: κάνουν έναν κύκλο στο νερό και σπρώχνουν τα ψάρια στα ρηχά. Γεννάει συνήθως δύο αβγά. Και τον χειμώνα; Σε αντίθεση με τον πελαργό, δεν ταξιδεύει στην Αφρική. Μένει εδώ, στη λίμνη.\n\nΚάτι τελευταίο, πριν ξεκινήσουμε. Αυτά τα δύο πουλιά είναι ακίνδυνα για τους ανθρώπους, αλλά εμείς δεν είμαστε πάντα ακίνδυνοι για εκείνα. Την εποχή που έχουν αβγά και μικρά, μην πλησιάζετε τις φωλιές με βάρκα. Ο θόρυβος τρομάζει τους γονείς, πετάνε μακριά και τα αβγά μένουν μόνα τους. Κοιτάξτε τα πουλιά με τα κιάλια όση ώρα θέλετε, αλλά από μακριά. Λοιπόν, πάμε;",
+   "plays": 2
+  },
+  "columns": [
+   "Ο πελαργός",
+   "Ο αργυροπελεκάνος"
+  ],
+  "rows": [
+   "Άνοιγμα φτερών (μέτρα)",
+   "Πού κάνει τη φωλιά",
+   "Τι τρώει",
+   "Πόσα αβγά γεννάει",
+   "Πού περνάει τον χειμώνα"
+  ],
+  "answer": [
+   [
+    [
+     "2",
+     "δύο",
+     "δύο μέτρα",
+     "2 μέτρα",
+     "περίπου δύο"
+    ],
+    [
+     "3",
+     "τρία",
+     "τρία μέτρα",
+     "3 μέτρα",
+     "περίπου τρία"
+    ]
+   ],
+   [
+    [
+     "κολόνες",
+     "σε κολόνες",
+     "πάνω σε κολόνες",
+     "στις κολόνες",
+     "ψηλά",
+     "σε κολόνα"
+    ],
+    [
+     "πλατφόρμες",
+     "ξύλινες πλατφόρμες",
+     "σε πλατφόρμες",
+     "σε ξύλινες πλατφόρμες",
+     "μέσα στη λίμνη",
+     "στη λίμνη"
+    ]
+   ],
+   [
+    [
+     "βατράχους",
+     "βάτραχους",
+     "βάτραχοι",
+     "ακρίδες",
+     "ποντίκια",
+     "βατράχους και ακρίδες",
+     "βατράχους, ακρίδες"
+    ],
+    [
+     "ψάρια",
+     "τρώει ψάρια",
+     "ένα κιλό ψάρια"
+    ]
+   ],
+   [
+    [
+     "3-5",
+     "3–5",
+     "τρία με πέντε",
+     "3 με 5",
+     "τρία ως πέντε",
+     "3 ως 5",
+     "τρία έως πέντε",
+     "3 έως 5"
+    ],
+    [
+     "2",
+     "δύο",
+     "δύο αβγά",
+     "2 αβγά"
+    ]
+   ],
+   [
+    [
+     "αφρική",
+     "στην αφρική",
+     "Αφρική",
+     "στην Αφρική"
+    ],
+    [
+     "στη λίμνη",
+     "λίμνη",
+     "εδώ",
+     "εδώ στη λίμνη",
+     "μένει εδώ"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "The talk deals with the stork first and then the pelican, in the same order as the rows. Μένει εδώ, στη λίμνη contrasts with the stork's winter in Africa.",
+   "tr": "Konuşma önce leyleği, sonra pelikanı satırlarla aynı sırada anlatıyor. «Μένει εδώ, στη λίμνη» sözü leyleğin kışı Afrika'da geçirmesiyle karşıtlık kuruyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-listen-fanis",
+  "type": "table_fill",
+  "skill": "listening",
+  "exam_task": "b2keg.listening.notes",
+  "level": "B2",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "rubric": {
+   "el": "Ακούστε την ιστορία δύο φορές και συμπληρώστε τις σημειώσεις με μία έως τρεις λέξεις.",
+   "en": "Listen to the story twice and complete the notes with one to three words.",
+   "tr": "Hikâyeyi iki kez dinleyin ve notları bir ile üç kelimeyle tamamlayın."
+  },
+  "stimulus": {
+   "tts": "Καλησπέρα σας. Λέγομαι Αγγελική και δουλεύω σε ένα μικρό κέντρο που φροντίζει άγρια ζώα. Σήμερα θα σας πω την ιστορία ενός πελαργού που τα παιδιά της γειτονιάς τον φώναζαν Φάνη.\n\nΌλα άρχισαν τον Ιανουάριο. Εκείνη την εποχή οι περισσότεροι πελαργοί βρίσκονται στην Αφρική, αλλά μερικοί πια δεν φεύγουν. Ένα πρωί με πήρε τηλέφωνο ένας αγρότης. Στο χωράφι του, μου είπε, στεκόταν ένας πελαργός που δεν μπορούσε να πετάξει.\n\nΌταν φτάσαμε, καταλάβαμε αμέσως το πρόβλημα. Γύρω από τα πόδια του ήταν δεμένη μια πετονιά, δηλαδή το λεπτό νήμα που χρησιμοποιούν στο ψάρεμα. Την ξεδέσαμε προσεκτικά, αλλά το πουλί ήταν τόσο αδύναμο που δεν προσπάθησε καν να φύγει. Έκανε πολύ κρύο εκείνη τη βδομάδα, και το πρώτο που χρειαζόταν ήταν ζέστη. Το βάλαμε λοιπόν σε ένα ζεστό δωμάτιο και του δώσαμε νερό. Την επόμενη μέρα άρχισε να τρώει. Του δίναμε μικρά ψάρια, δύο φορές την ημέρα.\n\nΟ Φάνης έμεινε μαζί μας οκτώ εβδομάδες. Τα παιδιά ήθελαν να τον χαϊδεύουν, αλλά δεν τα αφήναμε. Αυτό ακούγεται σκληρό, το ξέρω. Όμως ένα άγριο πουλί δεν πρέπει να ξεμάθει να φοβάται τους ανθρώπους. Ένας πελαργός που δεν φοβάται κανέναν δεν έχει πολλές πιθανότητες επιβίωσης.\n\nΤον Μάρτιο, όταν γύρισαν από τον νότο οι άλλοι πελαργοί, αποφασίσαμε ότι ήταν έτοιμος. Τον πήγαμε στην όχθη της λίμνης, κοντά σε πολλές φωλιές. Μαζεύτηκε αρκετός κόσμος: οι γείτονες, ο αγρότης και μια ολόκληρη τάξη του σχολείου. Ανοίξαμε το κλουβί και περιμέναμε. Για λίγα λεπτά ο Φάνης έμεινε ακίνητος. Μετά άνοιξε τα φτερά του και πέταξε.\n\nΠώς ξέρουμε τι έγινε μετά; Πριν τον αφήσουμε, του βάλαμε στο πόδι ένα δαχτυλίδι με έναν αριθμό. Με αυτόν τον αριθμό μπορούμε να τον αναγνωρίσουμε. Το καλοκαίρι μια δασκάλα τον είδε σε ένα χωριό κοντά στις Σέρρες και μας έστειλε τον αριθμό του. Είχε φωλιά και σύντροφο!\n\nΚρατήστε, λοιπόν, το τηλέφωνο του κέντρου. Όταν βλέπετε ένα χτυπημένο ζώο, μην προσπαθείτε να το φροντίσετε μόνοι σας. Πάρτε μας πρώτα τηλέφωνο.",
+   "plays": 2
+  },
+  "columns": [
+   "Σημειώσεις"
+  ],
+  "rows": [
+   "Μήνας που άρχισε η ιστορία",
+   "Ποιος τηλεφώνησε στο κέντρο",
+   "Τι ήταν δεμένο στα πόδια του",
+   "Τι χρειαζόταν πρώτα",
+   "Τι έτρωγε",
+   "Εβδομάδες στο κέντρο",
+   "Μήνας που έφυγε από το κέντρο",
+   "Πού τον άφησαν ελεύθερο",
+   "Τι του έβαλαν στο πόδι",
+   "Ποιος τον είδε το καλοκαίρι"
+  ],
+  "answer": [
+   [
+    [
+     "ιανουάριος",
+     "ιανουάριο",
+     "τον ιανουάριο",
+     "γενάρης",
+     "γενάρη",
+     "Ιανουάριος",
+     "Ιανουάριο",
+     "τον Ιανουάριο",
+     "Γενάρης",
+     "Γενάρη"
+    ]
+   ],
+   [
+    [
+     "αγρότης",
+     "ένας αγρότης",
+     "ο αγρότης"
+    ]
+   ],
+   [
+    [
+     "πετονιά",
+     "μια πετονιά",
+     "η πετονιά"
+    ]
+   ],
+   [
+    [
+     "ζέστη",
+     "ζεστασιά",
+     "ζεστό δωμάτιο"
+    ]
+   ],
+   [
+    [
+     "ψάρια",
+     "μικρά ψάρια",
+     "ψαράκια"
+    ]
+   ],
+   [
+    [
+     "8",
+     "οκτώ",
+     "οχτώ",
+     "οκτώ εβδομάδες",
+     "οχτώ εβδομάδες",
+     "8 εβδομάδες"
+    ]
+   ],
+   [
+    [
+     "μάρτιος",
+     "μάρτιο",
+     "τον μάρτιο",
+     "μάρτης",
+     "μάρτη",
+     "Μάρτιος",
+     "Μάρτιο",
+     "τον Μάρτιο",
+     "Μάρτης",
+     "Μάρτη"
+    ]
+   ],
+   [
+    [
+     "όχθη της λίμνης",
+     "στην όχθη",
+     "όχθη",
+     "στη λίμνη",
+     "λίμνη",
+     "στην όχθη της λίμνης"
+    ]
+   ],
+   [
+    [
+     "δαχτυλίδι",
+     "δακτυλίδι",
+     "ένα δαχτυλίδι",
+     "δαχτυλίδι με αριθμό"
+    ]
+   ],
+   [
+    [
+     "δασκάλα",
+     "μια δασκάλα",
+     "η δασκάλα"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "The notes follow the story in order. Careful with the two months: January is when the stork was found, March when it was released.",
+   "tr": "Notlar hikâyenin sırasını izliyor. İki aya dikkat: leylek ocakta bulundu, martta serbest bırakıldı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-match-groups",
+  "type": "match",
+  "skill": "vocab",
+  "level": "B2",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίστε την ομάδα με τα ζώα.",
+   "en": "Match each group word with the animals.",
+   "tr": "Her sürü kelimesini hayvanlarla eşleştirin."
+  },
+  "left": [
+   "ένα σμήνος",
+   "ένα κοπάδι",
+   "μια αγέλη"
+  ],
+  "right": [
+   "από λύκους",
+   "από μέλισσες",
+   "από πρόβατα"
+  ],
+  "answer": [
+   1,
+   2,
+   0
+  ],
+  "explain": {
+   "en": "σμήνος for birds and insects, κοπάδι for sheep and other grazing animals, αγέλη for wolves.",
+   "tr": "σμήνος kuş ve böcekler, κοπάδι koyun gibi otlayan hayvanlar, αγέλη kurtlar için kullanılır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-match-xe",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίστε την κατάσταση με την πράξη.",
+   "en": "Match each situation with the action.",
+   "tr": "Her durumu yapılacak işle eşleştirin."
+  },
+  "left": [
+   "Η πόρτα είναι κλειδωμένη.",
+   "Ο σκύλος είναι δεμένος.",
+   "Το φορτηγό είναι γεμάτο κιβώτια.",
+   "Το παλτό είναι κουμπωμένο."
+  ],
+  "right": [
+   "Τον ξεδένω.",
+   "Το ξεκουμπώνω.",
+   "Την ξεκλειδώνω.",
+   "Το ξεφορτώνω."
+  ],
+  "answer": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "explain": {
+   "en": "Each verb undoes the state, and the pronoun agrees with the noun: την (η πόρτα), τον (ο σκύλος), το (το φορτηγό, το παλτό).",
+   "tr": "Her fiil durumu geri alıyor ve zamir ada uyuyor: την (η πόρτα), τον (ο σκύλος), το (το φορτηγό, το παλτό)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-gap-lake",
+  "type": "gap_bank",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldurun. İki kelime fazladır."
+  },
+  "text": "Η λίμνη Κερκίνη είναι ένας σημαντικός {1}. Εκεί ζουν πολλά είδη πουλιών. Αρκετά από αυτά είναι {2}, δηλαδή φεύγουν το φθινόπωρο και γυρίζουν την άνοιξη. Οι πελαργοί φτιάχνουν τη {3} τους ψηλά, πάνω σε κολόνες. Όταν πετούν, ανοίγουν τα μεγάλα τους {4}. Για να τους δείτε καλά από μακριά, πάρτε μαζί σας {5}.",
+  "bank": [
+   "υγρότοπος",
+   "αποδημητικά",
+   "φωλιά",
+   "φτερά",
+   "κιάλια",
+   "τρίχωμα",
+   "αγέλη"
+  ],
+  "answer": {
+   "1": "υγρότοπος",
+   "2": "αποδημητικά",
+   "3": "φωλιά",
+   "4": "φτερά",
+   "5": "κιάλια"
+  },
+  "translation": {
+   "en": "Lake Kerkini is an important wetland. Many kinds of birds live there. Quite a few of them are migratory: they leave in autumn and come back in spring. Storks build their nest high up, on poles. When they fly, they open their big wings. To see them well from far away, take binoculars with you.",
+   "tr": "Kerkini Gölü önemli bir sulak alandır. Orada pek çok kuş türü yaşar. Bunların epeycesi göçmendir: sonbaharda gider, ilkbaharda döner. Leylekler yuvalarını yükseğe, direklerin üstüne yapar. Uçarken büyük kanatlarını açarlar. Onları uzaktan iyi görmek için yanınıza dürbün alın."
+  },
+  "explain": {
+   "en": "Leaving in autumn and returning in spring defines αποδημητικά; birds have φτερά, not τρίχωμα; αγέλη is a pack of animals and fits no gap.",
+   "tr": "Sonbaharda gidip ilkbaharda dönmek αποδημητικά demektir; kuşlarda τρίχωμα değil φτερά olur; αγέλη (sürü) hiçbir boşluğa uymaz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-form-adj-agreement",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω με τον σωστό τύπο του επιθέτου.",
+   "en": "Fill in the correct form of the adjective.",
+   "tr": "Sıfatın doğru biçimiyle doldur."
+  },
+  "grammar": [
+   "syntax.agreement"
+  ],
+  "text": "Ο Σταύρος και η Μελίνα ήταν {1}. Η πόρτα και το παράθυρο του πύργου ήταν {2}. Ο κόσμος στην όχθη ήταν {3}.",
+  "answer": {
+   "1": [
+    "κουρασμένοι"
+   ],
+   "2": [
+    "ανοιχτά"
+   ],
+   "3": [
+    "ενθουσιασμένος"
+   ]
+  },
+  "options": {
+   "1": [
+    "κουρασμένοι",
+    "κουρασμένες",
+    "κουρασμένος"
+   ],
+   "2": [
+    "ανοιχτά",
+    "ανοιχτοί",
+    "ανοιχτές"
+   ],
+   "3": [
+    "ενθουσιασμένος",
+    "ενθουσιασμένοι",
+    "ενθουσιασμένο"
+   ]
+  },
+  "translation": {
+   "en": "Stavros and Melina were tired. The tower's door and window were open. The people on the shore were thrilled.",
+   "tr": "Stavros ile Melina yorgundu. Kulenin kapısı ve penceresi açıktı. Kıyıdaki kalabalık çok heyecanlıydı."
+  },
+  "explain": {
+   "en": "A man and a woman: masculine plural. Two things of different genders: neuter plural. Ο κόσμος: masculine singular.",
+   "tr": "Bir erkek ve bir kadın: eril çoğul. Farklı cinsiyetten iki nesne: nötr çoğul. Ο κόσμος: eril tekil."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-cat-word-building",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "rubric": {
+   "el": "Πώς είναι φτιαγμένη κάθε λέξη; Βάλτε τη στη σωστή ομάδα.",
+   "en": "How is each word built? Put it in the right group.",
+   "tr": "Her kelime nasıl kurulmuş? Doğru gruba koyun."
+  },
+  "categories": [
+   "αντίθετο με α(ν)-",
+   "ρήμα με ξε-",
+   "σύνθετη λέξη με -ο-"
+  ],
+  "items": [
+   "ασυνήθιστος",
+   "ξεδένω",
+   "ασπρόμαυρος",
+   "άγνωστος",
+   "ξεφορτώνω",
+   "νυχτοπούλι",
+   "ανίκανος",
+   "υγρότοπος"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   0,
+   1,
+   2,
+   0,
+   2
+  ],
+  "explain": {
+   "en": "α(ν)- words are opposites, ξε- verbs undo an action, and compounds join two words with -ο-.",
+   "tr": "α(ν)- ile kurulanlar zıt anlamlıdır, ξε- fiilleri işi geri alır, bileşikler iki kelimeyi -ο- ile birleştirir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-write-lake",
+  "type": "write",
+  "skill": "writing",
+  "level": "B2",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα μήνυμα (90–120 λέξεις).",
+   "en": "Write a message (90–120 words).",
+   "tr": "Bir mesaj yazın (90–120 kelime)."
+  },
+  "prompt": {
+   "el": "Πήγατε μια εκδρομή σε μια λίμνη με πολλά πουλιά. Γράψτε σε έναν φίλο: περιγράψτε τι είδατε, πείτε κάτι που σας έκανε εντύπωση και προτείνετε να πάτε μαζί.",
+   "en": "You have been on a trip to a lake with lots of birds. Write to a friend: describe what you saw, mention something that surprised you and suggest going together.",
+   "tr": "Bol kuşlu bir göle gezi yaptınız. Bir arkadaşınıza yazın: gördüklerinizi anlatın, sizi şaşırtan bir şeyi belirtin ve birlikte gitmeyi önerin."
+  },
+  "words": [
+   90,
+   120
+  ],
+  "must_include": [
+   {
+    "en": "a description of at least two animals",
+    "tr": "en az iki hayvanın betimlenmesi"
+   },
+   {
+    "en": "something that surprised you",
+    "tr": "sizi şaşırtan bir şey"
+   },
+   {
+    "en": "a suggestion to go together",
+    "tr": "birlikte gitme önerisi"
+   }
+  ],
+  "explain": {
+   "en": "Use the imperfect for the scene and the aorist for events, watch the agreement with σμήνος and κοπάδι, and try one or two compounds or α(ν)- words.",
+   "tr": "Sahne için παρατατικός, olaylar için αόριστος kullanın; σμήνος ve κοπάδι ile uyuma dikkat edin; bir iki bileşik ya da α(ν)- kelimesi deneyin."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft",
+   "model_answer": "Γεια σου, Εμρέ! Την Τρίτη πήγα με το σχολείο στη λίμνη Κερκίνη. Ο φύλακας μας έδωσε κιάλια και είδαμε ένα τεράστιο σμήνος από πελεκάνους. Το σμήνος πετούσε πολύ χαμηλά, πάνω από το νερό. Είδαμε και πελαργούς, αυτά τα ασπρόμαυρα πουλιά με το κόκκινο ράμφος. Ξέρεις ότι μερικοί ταξιδεύουν ως και δέκα χιλιάδες χιλιόμετρα; Εγώ δεν το ήξερα! Κάτι άλλο που μου έκανε εντύπωση ήταν οι νεροβούβαλοι: ένα ολόκληρο κοπάδι μέσα στη λίμνη. Η Μελίνα κι εγώ τους κοιτούσαμε μισή ώρα. Θέλεις να πάμε μαζί τον Αύγουστο; Εσύ και η αδελφή σου θα ενθουσιαστείτε. Φιλιά, Σταύρος"
+  }
+ },
+ {
+  "id": "ch05-speak-animal",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "topics": [
+   "unit:b2-05",
+   "stage:b2-05"
+  ],
+  "rubric": {
+   "el": "Περιγράψτε ένα ζώο χωρίς να πείτε το όνομά του.",
+   "en": "Describe an animal without saying its name.",
+   "tr": "Bir hayvanı adını söylemeden anlatın."
+  },
+  "prompt": {
+   "el": "Διαλέξτε ένα ζώο ή ένα πουλί. Πώς είναι; Πού ζει; Τι τρώει; Ταξιδεύει; Στο τέλος ρωτήστε: «Ποιο είναι;»",
+   "en": "Choose an animal or a bird. What does it look like? Where does it live? What does it eat? Does it travel? At the end ask: “What is it?”",
+   "tr": "Bir hayvan ya da kuş seçin. Nasıl görünüyor? Nerede yaşıyor? Ne yiyor? Göç ediyor mu? Sonunda sorun: «Bu hangisi?»"
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Είναι ένα πολύ μεγάλο πουλί με ανοιχτόχρωμα φτερά και τεράστιο ράμφος. Ζει σε λίμνες και σε υγρότοπους. Τρώει ψάρια, και μερικές φορές ψαρεύει σε ομάδα. Είναι ακίνδυνο για τον άνθρωπο. Ποιο είναι;",
+   "en": "It is a very big bird with pale wings and a huge beak. It lives on lakes and wetlands. It eats fish and sometimes fishes in a group. It is harmless to people. What is it?",
+   "tr": "Açık renk kanatlı, kocaman gagalı, çok büyük bir kuş. Göllerde ve sulak alanlarda yaşar. Balık yer, bazen de grup hâlinde avlanır. İnsana zararsızdır. Bu hangisi?"
+  },
+  "useful": [
+   "Είναι ένα ζώο που…",
+   "Ζει σε…",
+   "Τρώει…",
+   "Είναι αποδημητικό.",
+   "Ποιο είναι;"
+  ],
+  "explain": {
+   "en": "Give appearance, habitat, food and behaviour in full sentences; if you lack a word, explain it with «κάτι που…».",
+   "tr": "Görünüş, yaşam yeri, besin ve davranışı tam cümlelerle anlatın; bir kelime eksikse «κάτι που…» ile açıklayın."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-05",
+   "by": "opus-draft"
+  }
+ }
+]

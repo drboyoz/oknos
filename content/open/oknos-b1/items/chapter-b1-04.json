@@ -1,0 +1,1621 @@
+[
+ {
+  "id": "ch04-sygkoinonia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η συγκοινωνία",
+  "lemma": "συγκοινωνία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "public transport; transport links",
+  "tr": "toplu taşıma; ulaşım",
+  "example": {
+   "el": "Η γειτονιά μου έχει καλή συγκοινωνία.",
+   "en": "My neighbourhood has good transport links.",
+   "tr": "Mahallemde ulaşım iyi."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-leoforeio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το λεωφορείο",
+  "lemma": "λεωφορείο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "bus",
+  "tr": "otobüs",
+  "example": {
+   "el": "Το λεωφορείο περνάει κάθε δέκα λεπτά.",
+   "en": "The bus comes every ten minutes.",
+   "tr": "Otobüs on dakikada bir geçiyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-metro",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το μετρό",
+  "lemma": "μετρό",
+  "pos": "noun",
+  "gender": "n",
+  "en": "metro, underground",
+  "tr": "metro",
+  "example": {
+   "el": "Πηγαίνω στη δουλειά με το μετρό.",
+   "en": "I go to work by metro.",
+   "tr": "İşe metroyla gidiyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-eisitirio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το εισιτήριο",
+  "lemma": "εισιτήριο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "ticket",
+  "tr": "bilet",
+  "example": {
+   "el": "Αγοράζω το εισιτήριο από το μηχάνημα.",
+   "en": "I buy the ticket from the machine.",
+   "tr": "Bileti makineden alıyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-diadromi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η διαδρομή",
+  "lemma": "διαδρομή",
+  "pos": "noun",
+  "gender": "f",
+  "en": "route; journey, ride",
+  "tr": "güzergâh; yol, yolculuk",
+  "example": {
+   "el": "Η διαδρομή μέχρι το πανεπιστήμιο είναι μισή ώρα.",
+   "en": "The ride to the university takes half an hour.",
+   "tr": "Üniversiteye kadar yol yarım saat."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-stasi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η στάση",
+  "lemma": "στάση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "stop (bus, tram)",
+  "tr": "durak",
+  "example": {
+   "el": "Σε περιμένω στη στάση.",
+   "en": "I'm waiting for you at the stop.",
+   "tr": "Seni durakta bekliyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-katevaino",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "κατεβαίνω",
+  "lemma": "κατεβαίνω",
+  "pos": "verb",
+  "en": "to get off; to go down",
+  "tr": "inmek",
+  "example": {
+   "el": "Κατεβαίνω στην τρίτη στάση.",
+   "en": "I get off at the third stop.",
+   "tr": "Üçüncü durakta iniyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-odos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η οδός",
+  "lemma": "οδός",
+  "pos": "noun",
+  "gender": "f",
+  "en": "street (in names and addresses)",
+  "tr": "sokak, cadde",
+  "example": {
+   "el": "Μένω στην οδό Ολύμπου.",
+   "en": "I live in Olympou Street.",
+   "tr": "Olympou Sokağı'nda oturuyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-leoforos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η λεωφόρος",
+  "lemma": "λεωφόρος",
+  "pos": "noun",
+  "gender": "f",
+  "en": "avenue",
+  "tr": "bulvar",
+  "example": {
+   "el": "Αυτή η λεωφόρος έχει πάντα κίνηση.",
+   "en": "This avenue always has heavy traffic.",
+   "tr": "Bu bulvarda trafik hep yoğundur."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-plateia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η πλατεία",
+  "lemma": "πλατεία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "square",
+  "tr": "meydan",
+  "example": {
+   "el": "Τα παιδιά παίζουν στην πλατεία.",
+   "en": "The children are playing in the square.",
+   "tr": "Çocuklar meydanda oynuyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-gonia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η γωνία",
+  "lemma": "γωνία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "corner",
+  "tr": "köşe",
+  "example": {
+   "el": "Ο φούρνος είναι στη γωνία.",
+   "en": "The bakery is on the corner.",
+   "tr": "Fırın köşede."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-fanari",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το φανάρι",
+  "lemma": "φανάρι",
+  "pos": "noun",
+  "gender": "n",
+  "en": "traffic light",
+  "tr": "trafik ışığı",
+  "example": {
+   "el": "Στο δεύτερο φανάρι στρίβουμε αριστερά.",
+   "en": "We turn left at the second traffic light.",
+   "tr": "İkinci ışıkta sola dönüyoruz."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-dimos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο δήμος",
+  "lemma": "δήμος",
+  "pos": "noun",
+  "gender": "m",
+  "en": "municipality",
+  "tr": "belediye",
+  "example": {
+   "el": "Ο δήμος μας έχει μια καινούργια βιβλιοθήκη.",
+   "en": "Our municipality has a new library.",
+   "tr": "Belediyemizin yeni bir kütüphanesi var."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-dimarcheio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το δημαρχείο",
+  "lemma": "δημαρχείο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "town hall",
+  "tr": "belediye binası",
+  "example": {
+   "el": "Το δημαρχείο κλείνει στις τρεις.",
+   "en": "The town hall closes at three.",
+   "tr": "Belediye binası saat üçte kapanıyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-ypiresia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η υπηρεσία",
+  "lemma": "υπηρεσία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "service; (public) department",
+  "tr": "hizmet; daire",
+  "example": {
+   "el": "Αυτή η υπηρεσία δουλεύει μόνο το πρωί.",
+   "en": "This department only works in the morning.",
+   "tr": "Bu daire sadece sabahları çalışıyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-ypallilos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο/η υπάλληλος",
+  "lemma": "υπάλληλος",
+  "pos": "noun",
+  "en": "employee, clerk",
+  "tr": "memur, görevli",
+  "example": {
+   "el": "Η υπάλληλος μου δίνει ένα χαρτί.",
+   "en": "The clerk gives me a sheet of paper.",
+   "tr": "Görevli bana bir kâğıt veriyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-aitisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η αίτηση",
+  "lemma": "αίτηση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "application, request form",
+  "tr": "başvuru, dilekçe",
+  "example": {
+   "el": "Συμπληρώνω την αίτηση με κεφαλαία γράμματα.",
+   "en": "I fill in the application in capital letters.",
+   "tr": "Başvuru formunu büyük harflerle dolduruyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-vevaiosi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η βεβαίωση",
+  "lemma": "βεβαίωση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "certificate, written confirmation",
+  "tr": "belge, yazılı onay",
+  "example": {
+   "el": "Χρειάζομαι μια βεβαίωση από τη δουλειά μου.",
+   "en": "I need a certificate from my workplace.",
+   "tr": "İş yerimden bir belgeye ihtiyacım var."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-pistopoiitiko",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το πιστοποιητικό",
+  "lemma": "πιστοποιητικό",
+  "pos": "noun",
+  "gender": "n",
+  "en": "certificate (official)",
+  "tr": "resmî belge, sertifika",
+  "example": {
+   "el": "Το πιστοποιητικό γέννησης είναι στον φάκελο.",
+   "en": "The birth certificate is in the folder.",
+   "tr": "Doğum belgesi dosyada."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-dikaiologitiko",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το δικαιολογητικό",
+  "lemma": "δικαιολογητικό",
+  "pos": "noun",
+  "gender": "n",
+  "en": "supporting document",
+  "tr": "gerekli belge, evrak",
+  "example": {
+   "el": "Για την εγγραφή χρειάζονται δύο δικαιολογητικά.",
+   "en": "Two supporting documents are needed to register.",
+   "tr": "Kayıt için iki belge gerekiyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-chreiazomai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "χρειάζομαι",
+  "lemma": "χρειάζομαι",
+  "pos": "verb",
+  "en": "to need",
+  "tr": "ihtiyaç duymak, gerekmek",
+  "example": {
+   "el": "Χρειάζεσαι βοήθεια με τις βαλίτσες;",
+   "en": "Do you need help with the suitcases?",
+   "tr": "Bavullar için yardıma ihtiyacın var mı?"
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-kourazomai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "κουράζομαι",
+  "lemma": "κουράζομαι",
+  "pos": "verb",
+  "en": "to get tired",
+  "tr": "yorulmak",
+  "example": {
+   "el": "Κουράζομαι πολύ στην ανηφόρα.",
+   "en": "I get very tired going uphill.",
+   "tr": "Yokuşta çok yoruluyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-variemai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "βαριέμαι",
+  "lemma": "βαριέμαι",
+  "pos": "verb",
+  "en": "to be bored; not to feel like",
+  "tr": "sıkılmak; üşenmek",
+  "example": {
+   "el": "Βαριέμαι τις μεγάλες διαδρομές.",
+   "en": "Long journeys bore me.",
+   "tr": "Uzun yolculuklardan sıkılıyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-talaiporoumai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ταλαιπωρούμαι",
+  "lemma": "ταλαιπωρούμαι",
+  "pos": "verb",
+  "en": "to go through hassle, to have a hard time",
+  "tr": "eziyet çekmek, sıkıntı yaşamak",
+  "example": {
+   "el": "Κάθε χειμώνα ταλαιπωρούμαστε με τη θέρμανση.",
+   "en": "Every winter we have a hard time with the heating.",
+   "tr": "Her kış ısınma yüzünden sıkıntı çekiyoruz."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-q-wrong-bus",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Γιατί η Σελίν κατεβαίνει από το λεωφορείο;",
+   "en": "Why does Selin get off the bus?",
+   "tr": "Selin neden otobüsten iniyor?"
+  },
+  "options": [
+   "Γιατί αυτό το λεωφορείο δεν πηγαίνει στο δημαρχείο.",
+   "Γιατί δεν έχει εισιτήριο.",
+   "Γιατί το δημαρχείο είναι δίπλα στη στάση."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "She is on the fifteen, which goes the other way: «πηγαίνει προς την άλλη κατεύθυνση». She bought two tickets at the kiosk, and the metro entrance, not the town hall, is next to the stop.",
+   "tr": "On beş numaraya binmiş ve otobüs öbür yöne gidiyor: «πηγαίνει προς την άλλη κατεύθυνση». Büfeden iki bilet almıştı; durağın yanında olan da belediye değil, metro girişi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-q-documents",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Η Σελίν έχει μαζί της το διαβατήριο και το μισθωτήριο.",
+    "en": "Selin has her passport and the rental contract with her.",
+    "tr": "Selin'in pasaportu ve kira sözleşmesi yanında.",
+    "answer": true
+   },
+   {
+    "el": "Η Σελίν έχει μαζί της έναν λογαριασμό ρεύματος.",
+    "en": "Selin has an electricity bill with her.",
+    "tr": "Selin'in yanında bir elektrik faturası var.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "She says she has the passport and the contract with her («τα έχω μαζί μου»), but no bill: «Λογαριασμό όμως δεν έχω».",
+   "tr": "Pasaport ve sözleşmenin yanında olduğunu söylüyor («τα έχω μαζί μου»), ama faturası yok: «Λογαριασμό όμως δεν έχω»."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-try-demonstrative",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "pronoun.demonstrative"
+  ],
+  "text": "Βλέπετε {1} το κτίριο απέναντι; Είναι το δημαρχείο. Και {2} η στάση εδώ είναι για το πέντε. Για το κέντρο παίρνετε {3} τον δρόμο.",
+  "answer": {
+   "1": [
+    "εκείνο"
+   ],
+   "2": [
+    "αυτή"
+   ],
+   "3": [
+    "αυτόν"
+   ]
+  },
+  "options": {
+   "1": [
+    "εκείνο",
+    "εκείνη",
+    "εκείνον"
+   ],
+   "2": [
+    "αυτή",
+    "αυτό",
+    "αυτός"
+   ],
+   "3": [
+    "αυτόν",
+    "αυτός",
+    "αυτό"
+   ]
+  },
+  "translation": {
+   "en": "Do you see that building across the road? It's the town hall. And this stop here is for the five. For the centre you take this road.",
+   "tr": "Karşıdaki şu binayı görüyor musunuz? Belediye. Buradaki bu durak da beş numara için. Merkeze gitmek için bu yolu tutuyorsunuz."
+  },
+  "explain": {
+   "en": "1: το κτίριο is neuter: εκείνο. 2: η στάση is feminine: αυτή. 3: masculine accusative keeps -ν: αυτόν τον δρόμο.",
+   "tr": "1: το κτίριο nötr: εκείνο. 2: η στάση dişil: αυτή. 3: eril -i hâlinde -ν kalır: αυτόν τον δρόμο."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-try-yparxei",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "syntax.existential"
+  ],
+  "text": "— Συγγνώμη, {1} φαρμακεία εδώ κοντά; — Ναι, δύο. Το πρώτο {2} στη γωνία.",
+  "answer": {
+   "1": [
+    "υπάρχουν"
+   ],
+   "2": [
+    "είναι"
+   ]
+  },
+  "options": {
+   "1": [
+    "υπάρχουν",
+    "υπάρχει",
+    "υπάρχουμε"
+   ],
+   "2": [
+    "είναι",
+    "υπάρχει",
+    "υπάρχουν"
+   ]
+  },
+  "translation": {
+   "en": "— Excuse me, are there any chemist's near here? — Yes, two. The first one is on the corner.",
+   "tr": "— Pardon, yakında eczane var mı? — Evet, iki tane. İlki köşede."
+  },
+  "explain": {
+   "en": "1: φαρμακεία is plural and new in the conversation: υπάρχουν. 2: το πρώτο is now a known, definite thing and we say where it is: είναι.",
+   "tr": "1: φαρμακεία çoğul ve konuşmaya yeni giriyor: υπάρχουν. 2: το πρώτο artık belirli bir şey ve yerini söylüyoruz: είναι."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-try-place",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "syntax.preposition",
+   "case.genitive"
+  ],
+  "text": "Η στάση είναι απέναντι {1} την τράπεζα, δίπλα {2} περίπτερο, στην αρχή της {3} Τσιμισκή.",
+  "answer": {
+   "1": [
+    "από"
+   ],
+   "2": [
+    "στο"
+   ],
+   "3": [
+    "οδού"
+   ]
+  },
+  "options": {
+   "1": [
+    "από",
+    "για",
+    "με"
+   ],
+   "2": [
+    "στο",
+    "στη",
+    "στον"
+   ],
+   "3": [
+    "οδού",
+    "οδό",
+    "οδής"
+   ]
+  },
+  "translation": {
+   "en": "The stop is opposite the bank, next to the kiosk, at the start of Tsimiski Street.",
+   "tr": "Durak bankanın karşısında, büfenin yanında, Tsimiski Caddesi'nin başında."
+  },
+  "explain": {
+   "en": "1: απέναντι από. 2: δίπλα σε + το περίπτερο (neuter): στο. 3: genitive of η οδός: της οδού.",
+   "tr": "1: απέναντι από. 2: δίπλα σε + το περίπτερο (nötr): στο. 3: η οδός kelimesinin -in hâli: της οδού."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-try-adverb",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "adverb.formation"
+  ],
+  "text": "Ο οδηγός οδηγεί πολύ {1}. Η υπάλληλος στο δημαρχείο μιλάει πάντα {2}.",
+  "answer": {
+   "1": [
+    "γρήγορα"
+   ],
+   "2": [
+    "ευγενικά"
+   ]
+  },
+  "options": {
+   "1": [
+    "γρήγορα",
+    "γρήγορος",
+    "γρήγορο"
+   ],
+   "2": [
+    "ευγενικά",
+    "ευγενική",
+    "ευγενικό"
+   ]
+  },
+  "translation": {
+   "en": "The driver drives very fast. The clerk at the town hall always speaks politely.",
+   "tr": "Şoför çok hızlı sürüyor. Belediyedeki memur hep kibar konuşuyor."
+  },
+  "explain": {
+   "en": "Both say how an action is done, so you need the adverb in -α, which does not agree with the subject.",
+   "tr": "İkisi de işin nasıl yapıldığını söylüyor: -α ile biten zarf gerekir ve özneye göre değişmez."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-try-mediopassive",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.mediopassive"
+  ],
+  "text": "Εμείς {1} μια βεβαίωση. Εσείς {2} πού είναι το γραφείο; Οι φοιτητές {3} με τις ουρές.",
+  "answer": {
+   "1": [
+    "χρειαζόμαστε"
+   ],
+   "2": [
+    "θυμάστε"
+   ],
+   "3": [
+    "ταλαιπωρούνται"
+   ]
+  },
+  "options": {
+   "1": [
+    "χρειαζόμαστε",
+    "χρειάζονται",
+    "χρειάζεται"
+   ],
+   "2": [
+    "θυμάστε",
+    "θυμούνται",
+    "θυμάσαι"
+   ],
+   "3": [
+    "ταλαιπωρούνται",
+    "ταλαιπωρείται",
+    "ταλαιπωρούμαι"
+   ]
+  },
+  "translation": {
+   "en": "We need a certificate. Do you remember where the office is? The students have a hard time with the queues.",
+   "tr": "Bizim bir belgeye ihtiyacımız var. Büronun nerede olduğunu hatırlıyor musunuz? Öğrenciler kuyruklarda eziyet çekiyor."
+  },
+  "explain": {
+   "en": "1: εμείς: χρειαζόμαστε (the stress moves to -ό-). 2: εσείς: θυμάστε. 3: οι φοιτητές (they): ταλαιπωρούνται.",
+   "tr": "1: εμείς: χρειαζόμαστε (vurgu -ό- hecesine kayar). 2: εσείς: θυμάστε. 3: οι φοιτητές (onlar): ταλαιπωρούνται."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-read-tf-residence",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "exam_task": "b1keg.reading.tf",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Διαβάστε το κείμενο και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the text and mark TRUE or FALSE.",
+   "tr": "Metni okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "stimulus": {
+   "text": "Δήμος Νέας Ακτής: βεβαίωση κατοικίας\n\nΓια τη βεβαίωση χρειάζεστε μια αίτηση και τρία δικαιολογητικά: ταυτότητα ή διαβατήριο, μισθωτήριο και έναν πρόσφατο λογαριασμό ρεύματος ή νερού.\n\nΗ αίτηση γίνεται στο γραφείο 4, στο ισόγειο του δημαρχείου, ή ηλεκτρονικά. Το γραφείο λειτουργεί από Δευτέρα έως Παρασκευή, από τις 8:00 έως τις 13:00. Η ηλεκτρονική αίτηση γίνεται από την ιστοσελίδα του δήμου όλο το εικοσιτετράωρο.\n\nΗ υπηρεσία είναι δωρεάν. Η βεβαίωση είναι συνήθως έτοιμη σε πέντε εργάσιμες ημέρες.\n\nΤο δημαρχείο βρίσκεται στην οδό Ελευθερίας 12, απέναντι από την κεντρική πλατεία. Κοντά στο δημαρχείο σταματούν τα λεωφορεία 3 και 7. Δεν υπάρχει πάρκινγκ για το κοινό."
+  },
+  "statements": [
+   {
+    "el": "Η αίτηση γίνεται και το βράδυ, μέσω διαδικτύου.",
+    "en": "The application can also be made in the evening, over the internet.",
+    "tr": "Başvuru akşam da internet üzerinden yapılabiliyor.",
+    "answer": true
+   },
+   {
+    "el": "Το γραφείο 4 είναι ανοιχτό και το Σάββατο.",
+    "en": "Office 4 is also open on Saturday.",
+    "tr": "4 numaralı büro cumartesi de açık.",
+    "answer": false
+   },
+   {
+    "el": "Η βεβαίωση κοστίζει πέντε ευρώ.",
+    "en": "The certificate costs five euros.",
+    "tr": "Belge beş avro.",
+    "answer": false
+   },
+   {
+    "el": "Το δημαρχείο είναι απέναντι από την κεντρική πλατεία.",
+    "en": "The town hall is opposite the central square.",
+    "tr": "Belediye binası merkez meydanın karşısında.",
+    "answer": true
+   },
+   {
+    "el": "Δίπλα στο δημαρχείο υπάρχει πάρκινγκ για το κοινό.",
+    "en": "There is a public car park next to the town hall.",
+    "tr": "Belediyenin yanında halka açık otopark var.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "Online applications are open «όλο το εικοσιτετράωρο» (round the clock). The office works Monday to Friday only. The service is «δωρεάν» (free); five is the number of working days. The address says «απέναντι από την κεντρική πλατεία», and the last sentence says there is no public parking.",
+   "tr": "İnternetten başvuru «όλο το εικοσιτετράωρο» (24 saat) yapılabiliyor. Büro yalnızca pazartesiden cumaya çalışıyor. Hizmet «δωρεάν» (ücretsiz); beş, iş günü sayısı. Adreste «απέναντι από την κεντρική πλατεία» yazıyor ve son cümle halka açık otopark olmadığını söylüyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-read-tf-student-card",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "exam_task": "b1keg.reading.tf",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Διαβάστε το κείμενο και σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Read the text and mark TRUE or FALSE.",
+   "tr": "Metni okuyun ve DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "stimulus": {
+   "text": "Φοιτητική κάρτα για τις συγκοινωνίες\n\nΜε τη μηνιαία κάρτα οι φοιτητές της πόλης μας ταξιδεύουν φτηνά. Η κάρτα κοστίζει 15 ευρώ τον μήνα και ισχύει για το μετρό και για όλα τα λεωφορεία, εκτός από το λεωφορείο του αεροδρομίου.\n\nΓια την πρώτη κάρτα χρειάζονται μια αίτηση, ένα πιστοποιητικό σπουδών από το πανεπιστήμιο και μια φωτογραφία. Η πρώτη αίτηση γίνεται μόνο στο γραφείο των συγκοινωνιών, στην πλατεία Δημοκρατίας, δίπλα στην είσοδο του μετρό. Η κάρτα είναι έτοιμη σε δέκα λεπτά.\n\nΑπό τον δεύτερο μήνα η κάρτα ανανεώνεται στα μηχανήματα του μετρό. Η κάρτα είναι προσωπική: δεν τη χρησιμοποιεί άλλο άτομο."
+  },
+  "statements": [
+   {
+    "el": "Με την κάρτα ο φοιτητής παίρνει το λεωφορείο του αεροδρομίου χωρίς άλλο εισιτήριο.",
+    "en": "With the card a student can take the airport bus without another ticket.",
+    "tr": "Kartı olan öğrenci havaalanı otobüsüne başka bilet almadan biniyor.",
+    "answer": false
+   },
+   {
+    "el": "Για την πρώτη κάρτα χρειάζεται μια φωτογραφία.",
+    "en": "A photo is needed for the first card.",
+    "tr": "İlk kart için bir fotoğraf gerekiyor.",
+    "answer": true
+   },
+   {
+    "el": "Η πρώτη αίτηση γίνεται και ηλεκτρονικά.",
+    "en": "The first application can also be made online.",
+    "tr": "İlk başvuru internetten de yapılabiliyor.",
+    "answer": false
+   },
+   {
+    "el": "Το γραφείο των συγκοινωνιών είναι δίπλα στην είσοδο του μετρό.",
+    "en": "The transport office is next to the metro entrance.",
+    "tr": "Ulaşım bürosu metro girişinin yanında.",
+    "answer": true
+   },
+   {
+    "el": "Η κάρτα είναι και για τους φίλους του φοιτητή.",
+    "en": "The card is also for the student's friends.",
+    "tr": "Kart öğrencinin arkadaşları için de geçerli.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "The airport bus is the exception («εκτός από»). A photo is on the list. The first application is made «μόνο στο γραφείο» (only at the office); what happens later at the machines is renewal. The office is next to the metro entrance. The card is personal («προσωπική»): nobody else uses it.",
+   "tr": "Havaalanı otobüsü istisna («εκτός από»). Fotoğraf listede var. İlk başvuru «μόνο στο γραφείο» (yalnızca büroda) yapılıyor; makinelerde sonradan yapılan, kart yenileme. Büro metro girişinin yanında. Kart kişiye özel («προσωπική»): başkası kullanamaz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-match-questions",
+  "type": "match",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω κάθε ερώτηση με την απάντηση.",
+   "en": "Match each question with its answer.",
+   "tr": "Her soruyu cevabıyla eşleştir."
+  },
+  "left": [
+   "Υπάρχει φαρμακείο εδώ κοντά;",
+   "Πού είναι η στάση;",
+   "Αυτό το λεωφορείο πηγαίνει στο κέντρο;",
+   "Πόσο κάνει το εισιτήριο;",
+   "Τι δικαιολογητικά χρειάζομαι;"
+  ],
+  "right": [
+   "Όχι, πηγαίνει στο αεροδρόμιο.",
+   "Απέναντι από την τράπεζα.",
+   "Την ταυτότητά σας και μια φωτογραφία.",
+   "Ναι, υπάρχει ένα στη γωνία.",
+   "Εξήντα λεπτά."
+  ],
+  "answer": [
+   3,
+   1,
+   0,
+   4,
+   2
+  ],
+  "explain": {
+   "en": "«Υπάρχει…;» is answered with «υπάρχει ένα»; «Πού;» with a place; the yes/no question about the bus with «Όχι, πηγαίνει…»; «Πόσο κάνει;» with a price (λεπτά here are cents); and «Τι δικαιολογητικά;» with documents.",
+   "tr": "«Υπάρχει…;» sorusuna «υπάρχει ένα», «Πού;» sorusuna bir yer, otobüs sorusuna «Όχι, πηγαίνει…», «Πόσο κάνει;» sorusuna bir fiyat (buradaki λεπτά sent demek), «Τι δικαιολογητικά;» sorusuna da belgeler cevap verir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-gap-directions",
+  "type": "gap_bank",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τα κενά με λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldur. İki kelime fazla."
+  },
+  "text": "Για το μουσείο παίρνετε το {1} από την πλατεία. Κατεβαίνετε στην τρίτη {2}. Εκεί περνάτε τη μεγάλη {3} και πηγαίνετε ευθεία {4} το φανάρι. Το μουσείο είναι {5} από το πάρκο.",
+  "bank": [
+   "λεωφορείο",
+   "στάση",
+   "λεωφόρο",
+   "μέχρι",
+   "απέναντι",
+   "αίτηση",
+   "χωρίς"
+  ],
+  "answer": {
+   "1": "λεωφορείο",
+   "2": "στάση",
+   "3": "λεωφόρο",
+   "4": "μέχρι",
+   "5": "απέναντι"
+  },
+  "translation": {
+   "en": "For the museum you take the bus from the square. You get off at the third stop. There you cross the big avenue and go straight on as far as the traffic light. The museum is opposite the park.",
+   "tr": "Müze için meydandan otobüse biniyorsunuz. Üçüncü durakta iniyorsunuz. Orada büyük bulvarı geçip trafik ışığına kadar dümdüz gidiyorsunuz. Müze parkın karşısında."
+  },
+  "explain": {
+   "en": "«το λεωφορείο» is the only neuter noun; you get off at a «στάση»; «τη μεγάλη λεωφόρο» is feminine accusative; «μέχρι το φανάρι» gives the limit; «απέναντι από» is «opposite».",
+   "tr": "«το λεωφορείο» tek nötr isim; «στάση» (durak) inilen yer; «τη μεγάλη λεωφόρο» dişil -i hâli; «μέχρι το φανάρι» sınırı gösterir; «απέναντι από» «karşısında» demek."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-cat-self-each-other",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Στον εαυτό μου ή ο ένας στον άλλο; Βάζω κάθε πρόταση στη σωστή ομάδα.",
+   "en": "To oneself or to each other? Put each sentence in the right group.",
+   "tr": "Kendine mi, birbirine mi? Her cümleyi doğru gruba koy."
+  },
+  "ask": {
+   "en": "Does each sentence describe something a person does to themselves (στον εαυτό μου) or something people do to each other (ο ένας στον άλλο)?",
+   "tr": "Her cümle neyi anlatıyor: kişinin kendine yaptığı bir işi mi (στον εαυτό μου), yoksa insanların birbirine yaptığı bir işi mi (ο ένας στον άλλο)?"
+  },
+  "categories": [
+   "στον εαυτό μου",
+   "ο ένας στον άλλο"
+  ],
+  "items": [
+   "Χτενίζομαι στο μπάνιο.",
+   "Βλεπόμαστε το Σάββατο.",
+   "Ντύνομαι γρήγορα.",
+   "Οι δύο φίλες φιλιούνται στην πλατεία.",
+   "Πλένομαι με κρύο νερό.",
+   "Τηλεφωνιόμαστε κάθε βράδυ."
+  ],
+  "answer": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "Combing, dressing and washing are done to oneself. Meeting, kissing and phoning here go both ways between two or more people.",
+   "tr": "Taranmak, giyinmek ve yıkanmak kendine yapılan işler. Görüşmek, öpüşmek ve telefonlaşmak ise iki ya da daha çok kişi arasında karşılıklı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-form-feminine-os",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "noun.feminine",
+   "case.accusative",
+   "case.genitive"
+  ],
+  "text": "Η είσοδος του μετρό είναι πολύ {1}. Για το δημαρχείο περνάτε δύο μεγάλες {2}. Το περίπτερο είναι στο τέλος της {3}.",
+  "answer": {
+   "1": [
+    "μεγάλη"
+   ],
+   "2": [
+    "λεωφόρους"
+   ],
+   "3": [
+    "λεωφόρου"
+   ]
+  },
+  "options": {
+   "1": [
+    "μεγάλη",
+    "μεγάλος",
+    "μεγάλο"
+   ],
+   "2": [
+    "λεωφόρους",
+    "λεωφόρες",
+    "λεωφόροι"
+   ],
+   "3": [
+    "λεωφόρου",
+    "λεωφόρο",
+    "λεωφόρος"
+   ]
+  },
+  "translation": {
+   "en": "The metro entrance is very big. For the town hall you cross two big avenues. The kiosk is at the end of the avenue.",
+   "tr": "Metro girişi çok büyük. Belediyeye giderken iki büyük bulvar geçiyorsunuz. Büfe bulvarın sonunda."
+  },
+  "explain": {
+   "en": "1: η είσοδος is feminine, so the adjective is μεγάλη. 2: feminine accusative plural: τις λεωφόρους. 3: genitive: της λεωφόρου.",
+   "tr": "1: η είσοδος dişil, sıfat μεγάλη. 2: dişil çoğul -i hâli: τις λεωφόρους. 3: -in hâli: της λεωφόρου."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-form-iemai",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.mediopassive"
+  ],
+  "text": "— Δεν {1} στη στάση; — Όχι, γιατί διαβάζω. Οι φίλοι μου όμως {2} πολύ. Γι' αυτό τώρα παίρνουμε όλοι το μετρό και δεν {3}.",
+  "answer": {
+   "1": [
+    "βαριέσαι"
+   ],
+   "2": [
+    "βαριούνται"
+   ],
+   "3": [
+    "βαριόμαστε"
+   ]
+  },
+  "options": {
+   "1": [
+    "βαριέσαι",
+    "βαριέται",
+    "βαριόμαστε"
+   ],
+   "2": [
+    "βαριούνται",
+    "βαριέται",
+    "βαριόμαστε"
+   ],
+   "3": [
+    "βαριόμαστε",
+    "βαριέμαστε",
+    "βαριούνται"
+   ]
+  },
+  "translation": {
+   "en": "— Don't you get bored at the stop? — No, because I read. My friends get very bored, though. So now we all take the metro and don't get bored.",
+   "tr": "— Durakta sıkılmıyor musun? — Hayır, çünkü kitap okuyorum. Ama arkadaşlarım çok sıkılıyor. O yüzden artık hepimiz metroya biniyoruz ve sıkılmıyoruz."
+  },
+  "explain": {
+   "en": "1: the answer «διαβάζω» is about «I», so the question was to «you»: βαριέσαι. 2: οι φίλοι (they): βαριούνται. 3: εμείς (παίρνουμε): βαριόμαστε, with ο; *βαριέμαστε does not exist.",
+   "tr": "1: cevaptaki «διαβάζω» «ben» biçiminde, yani soru «sen»e sorulmuş: βαριέσαι. 2: οι φίλοι (onlar): βαριούνται. 3: εμείς (παίρνουμε): βαριόμαστε, ο ile; *βαριέμαστε diye bir biçim yok."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-form-oumai",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.mediopassive"
+  ],
+  "text": "Ο Στέλιος {1} με τα ποδήλατα. Εσείς, κυρία Φωτεινή, με τι {2};",
+  "answer": {
+   "1": [
+    "ασχολείται"
+   ],
+   "2": [
+    "ασχολείστε"
+   ]
+  },
+  "options": {
+   "1": [
+    "ασχολείται",
+    "ασχολούνται",
+    "ασχολούμαι"
+   ],
+   "2": [
+    "ασχολείστε",
+    "ασχολείται",
+    "ασχολούμαστε"
+   ]
+  },
+  "translation": {
+   "en": "Stelios is into bicycles. And you, Mrs Fotini, what do you do?",
+   "tr": "Stelios bisikletlerle uğraşıyor. Peki siz Fotini Hanım, neyle uğraşıyorsunuz?"
+  },
+  "explain": {
+   "en": "1: one person, third person: ασχολείται. 2: polite εσείς: ασχολείστε.",
+   "tr": "1: tek kişi, üçüncü şahıs: ασχολείται. 2: resmî εσείς: ασχολείστε."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-mcq-ask-way",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "ask": {
+   "en": "You are looking for the metro station. What do you say, politely, to an older man you don't know?",
+   "tr": "Metro istasyonunu arıyorsun. Tanımadığın yaşlıca bir beye kibarca ne dersin?"
+  },
+  "prompt": {
+   "el": "Τι λέτε;",
+   "en": "What do you say?",
+   "tr": "Ne dersiniz?"
+  },
+  "options": [
+   "Συγγνώμη, μήπως ξέρετε πού είναι ο σταθμός του μετρό;",
+   "Συγγνώμη, μήπως υπάρχει ο σταθμός του μετρό;",
+   "Γεια σου, ξέρεις πού είναι ο σταθμός του μετρό;"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "A stranger gets εσείς («ξέρετε»). The station is a definite thing and you want its location, so «πού είναι», not «υπάρχει». «Γεια σου, ξέρεις» is too familiar.",
+   "tr": "Tanımadığın birine εσείς ile konuşursun («ξέρετε»). İstasyon belirli bir şey ve yerini soruyorsun: «υπάρχει» değil, «πού είναι». «Γεια σου, ξέρεις» fazla samimi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-write-city",
+  "type": "write",
+  "skill": "writing",
+  "level": "B1",
+  "topics": [
+   "unit:b1-04",
+   "stage:b1-04"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα μήνυμα (60–80 λέξεις).",
+   "en": "Write a message (60–80 words).",
+   "tr": "Bir mesaj yazın (60–80 kelime)."
+  },
+  "prompt": {
+   "el": "Μένετε σε μια καινούργια πόλη. Γράψτε σε μια φίλη σας: πού είναι το σπίτι σας, τι υπάρχει στη γειτονιά, πώς πηγαίνετε στη δουλειά ή στο πανεπιστήμιο και τι σας κουράζει.",
+   "en": "You live in a new city. Write to a friend: where your home is, what there is in the neighbourhood, how you get to work or university and what tires you.",
+   "tr": "Yeni bir şehirde yaşıyorsunuz. Bir arkadaşınıza yazın: eviniz nerede, mahallede neler var, işe ya da üniversiteye nasıl gidiyorsunuz ve sizi ne yoruyor."
+  },
+  "words": [
+   60,
+   80
+  ],
+  "must_include": [
+   {
+    "en": "where your home is (a place phrase)",
+    "tr": "evinizin nerede olduğu (bir yer ifadesi)"
+   },
+   {
+    "en": "what there is nearby (υπάρχει / υπάρχουν)",
+    "tr": "yakında neler olduğu (υπάρχει / υπάρχουν)"
+   },
+   {
+    "en": "how you get around",
+    "tr": "ulaşımı nasıl sağladığınız"
+   },
+   {
+    "en": "at least two verbs in -μαι",
+    "tr": "en az iki -μαι fiili"
+   }
+  ],
+  "explain": {
+   "en": "Place your home with «κοντά σε / απέναντι από», list what exists with «υπάρχει / υπάρχουν», and say how you feel with «κουράζομαι, βαριέμαι, ταλαιπωρούμαι».",
+   "tr": "Evinizin yerini «κοντά σε / απέναντι από» ile söyleyin, olanları «υπάρχει / υπάρχουν» ile sayın, duygunuzu «κουράζομαι, βαριέμαι, ταλαιπωρούμαι» ile anlatın."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-04",
+   "by": "opus-draft",
+   "model_answer": "Γεια σου, Μαρία! Τώρα μένω στη Θεσσαλονίκη. Το σπίτι μου βρίσκεται κοντά σε μια μεγάλη πλατεία. Υπάρχουν πολλά μαγαζιά και η στάση είναι απέναντι από το σπίτι. Τα λεωφορεία όμως έχουν συχνά καθυστέρηση και ταλαιπωρούμαι. Στη στάση βαριέμαι και κουράζομαι. Με το μετρό πάω στο πανεπιστήμιο γρήγορα και εύκολα. Τα βράδια η γειτονιά είναι ήσυχη και κοιμάμαι καλά. Εσύ πώς περνάς στη Σμύρνη; Φιλιά, Εμρέ"
+  }
+ }
+]

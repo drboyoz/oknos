@@ -1,0 +1,1539 @@
+[
+ {
+  "id": "ch02-portreto",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το πορτρέτο",
+  "lemma": "πορτρέτο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "portrait",
+  "tr": "portre",
+  "example": {
+   "el": "Στο σαλόνι υπάρχει ένα πορτρέτο του προπάππου μου.",
+   "en": "There is a portrait of my great-grandfather in the living room.",
+   "tr": "Salonda büyük büyük dedemin bir portresi var."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-fotografizo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "φωτογραφίζω",
+  "lemma": "φωτογραφίζω",
+  "pos": "verb",
+  "en": "to photograph",
+  "tr": "fotoğrafını çekmek",
+  "example": {
+   "el": "Φωτογράφισα τη γιαγιά μου στην αυλή της.",
+   "en": "I photographed my grandmother in her yard.",
+   "tr": "Büyükannemin avlusunda fotoğrafını çektim."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-pozaro",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ποζάρω",
+  "lemma": "ποζάρω",
+  "pos": "verb",
+  "en": "to pose",
+  "tr": "poz vermek",
+  "example": {
+   "el": "Τα παιδιά δεν θέλουν να ποζάρουν, προτιμούν να παίζουν.",
+   "en": "The children don't want to pose; they'd rather play.",
+   "tr": "Çocuklar poz vermek istemiyor, oynamayı tercih ediyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-almpoum",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το άλμπουμ",
+  "lemma": "άλμπουμ",
+  "pos": "noun",
+  "gender": "n",
+  "en": "album",
+  "tr": "albüm",
+  "example": {
+   "el": "Βρήκαμε τις φωτογραφίες του γάμου σε ένα παλιό άλμπουμ.",
+   "en": "We found the wedding photos in an old album.",
+   "tr": "Düğün fotoğraflarını eski bir albümde bulduk."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-lezanta",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η λεζάντα",
+  "lemma": "λεζάντα",
+  "pos": "noun",
+  "gender": "f",
+  "en": "caption",
+  "tr": "fotoğraf altı yazısı",
+  "example": {
+   "el": "Κάτω από τη φωτογραφία γράψαμε μια σύντομη λεζάντα.",
+   "en": "We wrote a short caption under the photo.",
+   "tr": "Fotoğrafın altına kısa bir açıklama yazdık."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-opsi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η όψη",
+  "lemma": "όψη",
+  "pos": "noun",
+  "gender": "f",
+  "en": "appearance, look; side, aspect",
+  "tr": "görünüş; yön",
+  "example": {
+   "el": "Το παλιό σπίτι άλλαξε όψη με λίγη μπογιά.",
+   "en": "The old house took on a new look with a little paint.",
+   "tr": "Eski ev biraz boyayla bambaşka bir görünüm kazandı."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-vlemma",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το βλέμμα",
+  "lemma": "βλέμμα",
+  "pos": "noun",
+  "gender": "n",
+  "en": "look, gaze",
+  "tr": "bakış",
+  "example": {
+   "el": "Με κοίταξε με ένα βλέμμα γεμάτο απορία.",
+   "en": "He gave me a puzzled look.",
+   "tr": "Bana şaşkınlık dolu bir bakışla baktı."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-rytida",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ρυτίδα",
+  "lemma": "ρυτίδα",
+  "pos": "noun",
+  "gender": "f",
+  "en": "wrinkle",
+  "tr": "kırışıklık",
+  "example": {
+   "el": "Όταν γελάει, εμφανίζονται ρυτίδες γύρω από τα μάτια του.",
+   "en": "When he laughs, wrinkles appear around his eyes.",
+   "tr": "Güldüğünde gözlerinin çevresinde kırışıklıklar beliriyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-charaktirizo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "χαρακτηρίζω",
+  "lemma": "χαρακτηρίζω",
+  "pos": "verb",
+  "en": "to describe as; to characterise",
+  "tr": "nitelendirmek; karakterize etmek",
+  "example": {
+   "el": "Οι φίλοι της τη χαρακτηρίζουν πολύ τολμηρή.",
+   "en": "Her friends describe her as very daring.",
+   "tr": "Arkadaşları onu çok cesur diye nitelendiriyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-ithos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το ήθος",
+  "lemma": "ήθος",
+  "pos": "noun",
+  "gender": "n",
+  "en": "moral character, integrity",
+  "tr": "ahlak, karakter",
+  "example": {
+   "el": "Όλοι τον θυμούνται ως δάσκαλο με ήθος.",
+   "en": "Everyone remembers him as a teacher of integrity.",
+   "tr": "Herkes onu karakterli bir öğretmen olarak hatırlıyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-entimos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "έντιμος",
+  "lemma": "έντιμος",
+  "pos": "adjective",
+  "en": "honest, honourable",
+  "tr": "dürüst, onurlu",
+  "example": {
+   "el": "Ο μπακάλης μας είναι έντιμος άνθρωπος και δεν κλέβει στο ζύγι.",
+   "en": "Our grocer is an honest man and doesn't cheat on the weight.",
+   "tr": "Bakkalımız dürüst bir adam, tartıda hile yapmaz."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-afthormitos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "αυθόρμητος",
+  "lemma": "αυθόρμητος",
+  "pos": "adjective",
+  "en": "spontaneous",
+  "tr": "içten gelen, doğal, spontane",
+  "example": {
+   "el": "Η αγκαλιά της μικρής ήταν εντελώς αυθόρμητη.",
+   "en": "The little girl's hug was completely spontaneous.",
+   "tr": "Küçük kızın sarılması tamamen içinden gelmişti."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-ntropalos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ντροπαλός",
+  "lemma": "ντροπαλός",
+  "pos": "adjective",
+  "en": "shy, bashful",
+  "tr": "utangaç, çekingen",
+  "example": {
+   "el": "Όταν ήμουν παιδί, ήμουν ντροπαλός και κρυβόμουν πίσω από τη μητέρα μου.",
+   "en": "As a child I was shy and used to hide behind my mother.",
+   "tr": "Çocukken utangaçtım, annemin arkasına saklanırdım."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-tolmiros",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "τολμηρός",
+  "lemma": "τολμηρός",
+  "pos": "adjective",
+  "en": "bold, daring",
+  "tr": "cesur, cüretkâr",
+  "example": {
+   "el": "Πήρε μια τολμηρή απόφαση και άνοιξε δικό του εργαστήριο.",
+   "en": "He made a bold decision and opened his own workshop.",
+   "tr": "Cesur bir karar alıp kendi atölyesini açtı."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-filoxenos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "φιλόξενος",
+  "lemma": "φιλόξενος",
+  "pos": "adjective",
+  "en": "hospitable, welcoming",
+  "tr": "misafirperver, konuksever",
+  "example": {
+   "el": "Οι άνθρωποι στο ορεινό χωριό ήταν πολύ φιλόξενοι.",
+   "en": "The people in the mountain village were very hospitable.",
+   "tr": "Dağ köyündeki insanlar çok misafirperverdi."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-gelastos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "γελαστός",
+  "lemma": "γελαστός",
+  "pos": "adjective",
+  "en": "cheerful, smiling",
+  "tr": "güler yüzlü",
+  "example": {
+   "el": "Η φουρνάρισσα είναι πάντα γελαστή, ακόμα και στις έξι το πρωί.",
+   "en": "The woman at the bakery is always cheerful, even at six in the morning.",
+   "tr": "Fırıncı kadın sabahın altısında bile hep güler yüzlü."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-paradosi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η παράδοση",
+  "lemma": "παράδοση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "tradition",
+  "tr": "gelenek",
+  "example": {
+   "el": "Στο χωριό μας κρατάμε ακόμα αυτή την παράδοση.",
+   "en": "In our village we still keep this tradition.",
+   "tr": "Köyümüzde bu geleneği hâlâ yaşatıyoruz."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-klironomia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η κληρονομιά",
+  "lemma": "κληρονομιά",
+  "pos": "noun",
+  "gender": "f",
+  "en": "heritage; inheritance",
+  "tr": "miras",
+  "example": {
+   "el": "Τα δημοτικά τραγούδια είναι μέρος της πολιτιστικής μας κληρονομιάς.",
+   "en": "Folk songs are part of our cultural heritage.",
+   "tr": "Halk türküleri kültürel mirasımızın bir parçası."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-politistikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "πολιτιστικός",
+  "lemma": "πολιτιστικός",
+  "pos": "adjective",
+  "en": "cultural",
+  "tr": "kültürel",
+  "example": {
+   "el": "Ο πολιτιστικός σύλλογος του χωριού διοργανώνει χορούς.",
+   "en": "The village cultural association organises dances.",
+   "tr": "Köyün kültür derneği dans geceleri düzenliyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-ithagenis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ιθαγενής",
+  "lemma": "ιθαγενής",
+  "pos": "adjective",
+  "en": "indigenous, native; (as a noun) a native inhabitant",
+  "tr": "yerli",
+  "example": {
+   "el": "Το μουσείο έχει φωτογραφίες από ιθαγενείς λαούς της Αμερικής.",
+   "en": "The museum has photos of indigenous peoples of America.",
+   "tr": "Müzede Amerika'nın yerli halklarından fotoğraflar var."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-yfantra",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η υφάντρα",
+  "lemma": "υφάντρα",
+  "pos": "noun",
+  "gender": "f",
+  "en": "weaver (woman)",
+  "tr": "dokumacı (kadın)",
+  "example": {
+   "el": "Η υφάντρα καθόταν στον αργαλειό ως αργά το βράδυ.",
+   "en": "The weaver sat at the loom until late in the evening.",
+   "tr": "Dokumacı kadın akşam geç saatlere kadar tezgâhın başında otururdu."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-yfaino",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "υφαίνω",
+  "lemma": "υφαίνω",
+  "pos": "verb",
+  "en": "to weave",
+  "tr": "dokumak",
+  "example": {
+   "el": "Η θεία μου υφαίνει χαλιά με πολλά χρώματα.",
+   "en": "My aunt weaves colourful rugs.",
+   "tr": "Teyzem rengârenk halılar dokuyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-argaleios",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο αργαλειός",
+  "lemma": "αργαλειός",
+  "pos": "noun",
+  "gender": "m",
+  "en": "loom",
+  "tr": "dokuma tezgâhı",
+  "example": {
+   "el": "Ο αργαλειός της γιαγιάς πιάνει σχεδόν όλο το δωμάτιο.",
+   "en": "Grandma's loom takes up almost the whole room.",
+   "tr": "Büyükannemin tezgâhı neredeyse bütün odayı kaplıyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-q-worry",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Γιατί φοβάται η Φωτεινή μήπως η φωτογραφία δεν αρέσει στην κυρία Ευανθία;",
+   "en": "Why is Fotini afraid that Mrs Evanthia may not like the photo?",
+   "tr": "Fotini neden Evanthia Hanım'ın fotoğrafı beğenmeyeceğinden korkuyor?"
+  },
+  "options": [
+   "Επειδή φαίνονται όλες οι ρυτίδες της.",
+   "Επειδή η φωτογραφία βγήκε πολύ σκοτεινή.",
+   "Επειδή η κυρία Ευανθία δεν φοράει μαντίλι.",
+   "Επειδή δεν φαίνεται ο αργαλειός."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "Fotini says «Φαίνονται όλες οι ρυτίδες της»: she worries the weaver will think the photo makes her look very old.",
+   "tr": "Fotini «Φαίνονται όλες οι ρυτίδες της» diyor: dokumacının fotoğrafta kendini çok yaşlı bulacağından endişeleniyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Σύμφωνα με τους διαλόγους: σωστό ή λάθος;",
+   "en": "According to the dialogues: true or false?",
+   "tr": "Diyaloglara göre: doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Ο κύριος Σήφης διδάχτηκε λύρα από τον θείο του.",
+    "en": "Mr Sifis learned the lyra from his uncle.",
+    "tr": "Sifis Bey lyra çalmayı amcasından öğrendi.",
+    "answer": true
+   },
+   {
+    "el": "Η Αργυρώ είναι αυθόρμητη σαν τον παππού της.",
+    "en": "Argyro is spontaneous like her grandfather.",
+    "tr": "Argiro da dedesi gibi içinden geldiği gibi davranıyor.",
+    "answer": false
+   },
+   {
+    "el": "Η κυρία Ευανθία φοβάται μήπως χαθεί η τέχνη του αργαλειού.",
+    "en": "Mrs Evanthia is afraid the art of the loom may be lost.",
+    "tr": "Evanthia Hanım dokuma sanatının yok olmasından korkuyor.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "1: «Λύρα διδάχτηκε από τον θείο του.» 2: «Αντίθετα με τον παππού της», Argyro is very shy. 3: «φοβάται μήπως χαθεί η παράδοση».",
+   "tr": "1: «Λύρα διδάχτηκε από τον θείο του.» 2: «Αντίθετα με τον παππού της», Argiro çok utangaç. 3: «φοβάται μήπως χαθεί η παράδοση»."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-try-family",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω με τη σωστή λέξη της οικογένειας.",
+   "en": "Fill in with the right word of the family.",
+   "tr": "Ailenin doğru kelimesiyle doldur."
+  },
+  "grammar": [
+   "word.derivation"
+  ],
+  "text": "Η Φωτεινή πήρε μαζί της τη {1} μηχανή της. Από κάθε άνθρωπο ζήτησε {2} άδεια. Στο χωριό θαύμασε τη {3} των κατοίκων.",
+  "answer": {
+   "1": [
+    "φωτογραφική"
+   ],
+   "2": [
+    "γραπτή"
+   ],
+   "3": [
+    "φιλοξενία"
+   ]
+  },
+  "options": {
+   "1": [
+    "φωτογραφική",
+    "φωτογραφία",
+    "φωτογράφηση"
+   ],
+   "2": [
+    "γραπτή",
+    "γραφή",
+    "γραμμή"
+   ],
+   "3": [
+    "φιλοξενία",
+    "φιλόξενη",
+    "φιλοξενεί"
+   ]
+  },
+  "translation": {
+   "en": "Fotini took her camera with her. She asked each person for written permission. In the village she admired the hospitality of the residents.",
+   "tr": "Fotini yanına fotoğraf makinesini aldı. Herkesten yazılı izin istedi. Köyde sakinlerin misafirperverliğine hayran kaldı."
+  },
+  "explain": {
+   "en": "1 and 2 stand next to a noun, so they need adjectives: φωτογραφική μηχανή, γραπτή άδεια. 3 follows the article, so it needs a noun: τη φιλοξενία.",
+   "tr": "1 ve 2 bir ismin yanında, yani sıfat gerekir: φωτογραφική μηχανή, γραπτή άδεια. 3 artikelden sonra geliyor, isim gerekir: τη φιλοξενία."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-try-learned",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Διαλέγω την επίσημη μορφή.",
+   "en": "Choose the formal form.",
+   "tr": "Resmî biçimi seç."
+  },
+  "grammar": [
+   "verb.passive"
+  ],
+  "text": "Λέμε «διδάχτηκε», αλλά σε επίσημο κείμενο γράφουμε {1}. Λέμε «εκφράστηκε», αλλά σε επίσημο κείμενο γράφουμε {2}.",
+  "answer": {
+   "1": [
+    "διδάχθηκε"
+   ],
+   "2": [
+    "εκφράσθηκε"
+   ]
+  },
+  "options": {
+   "1": [
+    "διδάχθηκε",
+    "διδάσθηκε",
+    "διδάσκεται"
+   ],
+   "2": [
+    "εκφράσθηκε",
+    "εκφράχθηκε",
+    "εκφράθηκε"
+   ]
+  },
+  "translation": {
+   "en": "We say «διδάχτηκε», but in a formal text we write … . We say «εκφράστηκε», but in a formal text we write … .",
+   "tr": "«διδάχτηκε» deriz ama resmî metinde … yazarız. «εκφράστηκε» deriz ama resmî metinde … yazarız."
+  },
+  "explain": {
+   "en": "Only τ turns into θ: χτ → χθ (διδάχθηκε), στ → σθ (εκφράσθηκε). The rest of the word stays the same.",
+   "tr": "Yalnızca τ, θ olur: χτ → χθ (διδάχθηκε), στ → σθ (εκφράσθηκε). Kelimenin geri kalanı değişmez."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-try-connectors",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τον σωστό σύνδεσμο.",
+   "en": "Fill in the right connector.",
+   "tr": "Doğru bağlacı yerleştir."
+  },
+  "grammar": [
+   "syntax.connectors"
+  ],
+  "text": "Η Φωτεινή θα πάει στο χωριό {1} δείξει τη φωτογραφία στην κυρία Ευανθία. Δεν της την έστειλε στο κινητό, {2} η υφάντρα δεν έχει κινητό. Ο Σήφης ποζάρει με χαρά. {3}, η εγγονή του κρύβεται.",
+  "answer": {
+   "1": [
+    "για να"
+   ],
+   "2": [
+    "επειδή"
+   ],
+   "3": [
+    "Αντίθετα"
+   ]
+  },
+  "options": {
+   "1": [
+    "για να",
+    "επειδή",
+    "γιατί"
+   ],
+   "2": [
+    "επειδή",
+    "για να",
+    "προκειμένου να"
+   ],
+   "3": [
+    "Αντίθετα",
+    "Επειδή",
+    "Γι' αυτό"
+   ]
+  },
+  "translation": {
+   "en": "Fotini will go to the village to show Mrs Evanthia the photo. She didn't send it to her phone, because the weaver has no mobile. Sifis is happy to pose. His granddaughter, by contrast, hides.",
+   "tr": "Fotini fotoğrafı Evanthia Hanım'a göstermek için köye gidecek. Telefonuna göndermedi, çünkü dokumacının cep telefonu yok. Sifis seve seve poz veriyor. Torunu ise tersine saklanıyor."
+  },
+  "explain": {
+   "en": "1: purpose, with a subjunctive (δείξει): για να. 2: cause: επειδή. 3: two opposite behaviours: Αντίθετα.",
+   "tr": "1: amaç, ardından να'lı biçim (δείξει): για να. 2: neden: επειδή. 3: iki zıt davranış: Αντίθετα."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-try-result",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω: τόσο, τόση ή τέτοιο;",
+   "en": "Fill in: τόσο, τόση or τέτοιο?",
+   "tr": "Boşlukları doldur: τόσο, τόση mi, τέτοιο mu?"
+  },
+  "grammar": [
+   "clause.result"
+  ],
+  "text": "Η μικρή είναι {1} ντροπαλή που δεν μιλάει. Στο πανηγύρι είχε {2} φασαρία που δεν ακούγαμε τη λύρα. Ο Σήφης έχει {3} κέφι που όλοι σηκώνονται να χορέψουν.",
+  "answer": {
+   "1": [
+    "τόσο"
+   ],
+   "2": [
+    "τόση"
+   ],
+   "3": [
+    "τέτοιο"
+   ]
+  },
+  "options": {
+   "1": [
+    "τόσο",
+    "τόση",
+    "τέτοια"
+   ],
+   "2": [
+    "τόση",
+    "τόσο",
+    "τόσος"
+   ],
+   "3": [
+    "τέτοιο",
+    "τέτοια",
+    "τέτοιος"
+   ]
+  },
+  "translation": {
+   "en": "The little girl is so shy that she doesn't speak. There was so much noise at the festival that we couldn't hear the lyra. Sifis is in such high spirits that everyone gets up to dance.",
+   "tr": "Küçük kız o kadar utangaç ki konuşmuyor. Şenlikte o kadar gürültü vardı ki lyrayı duyamıyorduk. Sifis öyle neşeli ki herkes oynamaya kalkıyor."
+  },
+  "explain": {
+   "en": "1: before an adjective τόσο never changes. 2: φασαρία is feminine: τόση. 3: κέφι is neuter: τέτοιο.",
+   "tr": "1: sıfattan önce τόσο değişmez. 2: φασαρία dişil: τόση. 3: κέφι nötr: τέτοιο."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-try-fear",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή πρόταση.",
+   "en": "Choose the right sentence.",
+   "tr": "Doğru cümleyi seç."
+  },
+  "ask": {
+   "tr": "Yaşlı kadının fotoğrafı beğenmeyeceğinden endişeleniyorsun. Ne dersin?",
+   "en": "You are worried that the old woman will not like the photo. What do you say?"
+  },
+  "prompt": {
+   "el": "Τι λες;",
+   "en": "What do you say?",
+   "tr": "Ne dersin?"
+  },
+  "options": [
+   "Φοβάμαι μήπως δεν της αρέσει η φωτογραφία.",
+   "Φοβάμαι μην της αρέσει η φωτογραφία.",
+   "Φοβάμαι μήπως θα της αρέσει η φωτογραφία.",
+   "Φοβάμαι να της αρέσει η φωτογραφία."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "A fear that something will not happen needs μήπως δεν. «Μην της αρέσει» means the opposite (afraid she may like it); θα and να do not belong here.",
+   "tr": "Bir şeyin olmamasından korkuyorsan μήπως δεν gerekir. «Μην της αρέσει» tam tersidir (beğenir diye korkuyorum); θα ve να burada kullanılmaz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-use-culture",
+  "type": "mcq",
+  "skill": "grammar",
+  "exam_task": "b2keg.use.derivation",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Διαλέξτε τη λέξη που ταιριάζει στο κενό.",
+   "en": "Choose the word that fits the gap.",
+   "tr": "Boşluğa uyan kelimeyi seçin."
+  },
+  "prompt": {
+   "el": "Η έκθεση παρουσιάζει την _____ κληρονομιά των ορεινών χωριών.",
+   "en": "The exhibition presents the _____ heritage of the mountain villages.",
+   "tr": "Sergi dağ köylerinin _____ mirasını tanıtıyor."
+  },
+  "options": [
+   "πολιτιστική",
+   "πολιτισμένη",
+   "πολιτισμός",
+   "πολίτισσα"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "The gap needs an adjective for κληρονομιά. Cultural heritage is πολιτιστική κληρονομιά; πολιτισμένη means civilised.",
+   "tr": "Boşluk κληρονομιά için bir sıfat istiyor. Kültürel miras: πολιτιστική κληρονομιά; πολιτισμένη «medeni» demektir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-use-hospitality",
+  "type": "mcq",
+  "skill": "grammar",
+  "exam_task": "b2keg.use.derivation",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Διαλέξτε τη λέξη που ταιριάζει στο κενό.",
+   "en": "Choose the word that fits the gap.",
+   "tr": "Boşluğa uyan kelimeyi seçin."
+  },
+  "prompt": {
+   "el": "Η κυρία μάς δέχτηκε με μεγάλη _____ και μας κέρασε γλυκό.",
+   "en": "The lady received us with great _____ and offered us a sweet.",
+   "tr": "Hanımefendi bizi büyük bir _____ ile karşıladı ve tatlı ikram etti."
+  },
+  "options": [
+   "φιλοξενία",
+   "φιλόξενη",
+   "φιλοξενούμενη",
+   "φιλοδοξία"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "After με μεγάλη we need a noun that fits the welcome: φιλοξενία (hospitality). Φιλοδοξία means ambition.",
+   "tr": "με μεγάλη'den sonra karşılamaya uyan bir isim gerekir: φιλοξενία (misafirperverlik). Φιλοδοξία «hırs» demektir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-use-expressive",
+  "type": "mcq",
+  "skill": "grammar",
+  "exam_task": "b2keg.use.derivation",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Διαλέξτε τη λέξη που ταιριάζει στο κενό.",
+   "en": "Choose the word that fits the gap.",
+   "tr": "Boşluğa uyan kelimeyi seçin."
+  },
+  "prompt": {
+   "el": "Ο μικρός έχει πολύ _____ πρόσωπο: καταλαβαίνεις αμέσως τι νιώθει.",
+   "en": "The little boy has a very _____ face: you can tell at once what he feels.",
+   "tr": "Küçük çocuğun çok _____ bir yüzü var: ne hissettiğini hemen anlıyorsun."
+  },
+  "options": [
+   "εκφραστικό",
+   "εκφρασμένο",
+   "έκφραση",
+   "εκφράζει"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "πολύ _____ πρόσωπο needs an adjective: εκφραστικό (expressive). Εκφρασμένο would mean «that has been expressed».",
+   "tr": "πολύ _____ πρόσωπο bir sıfat ister: εκφραστικό (anlamlı, ifadeli). Εκφρασμένο «dile getirilmiş» demek olurdu."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-use-honesty",
+  "type": "mcq",
+  "skill": "grammar",
+  "exam_task": "b2keg.use.derivation",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Διαλέξτε τη λέξη που ταιριάζει στο κενό.",
+   "en": "Choose the word that fits the gap.",
+   "tr": "Boşluğa uyan kelimeyi seçin."
+  },
+  "prompt": {
+   "el": "Όλοι θαυμάζουν την _____ αυτού του ανθρώπου: δεν κορόιδεψε ποτέ κανέναν.",
+   "en": "Everyone admires this man's _____: he has never cheated anyone.",
+   "tr": "Herkes bu adamın _____ takdir ediyor: hiç kimseyi kandırmadı."
+  },
+  "options": [
+   "εντιμότητα",
+   "έντιμη",
+   "προτίμηση",
+   "τιμωρία"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "After the article we need a noun: εντιμότητα (honesty), from έντιμος. Προτίμηση is preference and τιμωρία is punishment.",
+   "tr": "Artikelden sonra isim gerekir: έντιμος'tan εντιμότητα (dürüstlük). Προτίμηση «tercih», τιμωρία «ceza» demektir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-match-families",
+  "type": "match",
+  "skill": "vocab",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω.",
+   "en": "Match.",
+   "tr": "Eşleştir."
+  },
+  "ask": {
+   "tr": "Her fiili aynı aileden sıfatla eşleştir.",
+   "en": "Match each verb with the adjective from the same family."
+  },
+  "left": [
+   "γράφω",
+   "ντρέπομαι",
+   "γελάω",
+   "τολμάω",
+   "υφαίνω"
+  ],
+  "right": [
+   "τολμηρός",
+   "γραπτός",
+   "υφαντός",
+   "ντροπαλός",
+   "γελαστός"
+  ],
+  "answer": [
+   1,
+   3,
+   4,
+   0,
+   2
+  ],
+  "explain": {
+   "en": "Watch the stem changes: γράφω → γραπτός (φ becomes π before τ), ντρέπομαι → ντροπαλός (ε becomes ο).",
+   "tr": "Gövde değişimlerine dikkat: γράφω → γραπτός (τ önünde φ, π olur), ντρέπομαι → ντροπαλός (ε, ο olur)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-match-character",
+  "type": "match",
+  "skill": "vocab",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω την περιγραφή με τον χαρακτήρα.",
+   "en": "Match the description with the character trait.",
+   "tr": "Tanımı karakter özelliğiyle eşleştir."
+  },
+  "left": [
+   "Δεν λέει ποτέ ψέματα και κρατάει τον λόγο του.",
+   "Ανοίγει το σπίτι του και στους ξένους.",
+   "Κοκκινίζει όταν του μιλάει ένας άγνωστος.",
+   "Λέει και κάνει ό,τι νιώθει εκείνη τη στιγμή.",
+   "Δεν φοβάται να δοκιμάσει τα δύσκολα."
+  ],
+  "right": [
+   "τολμηρός",
+   "έντιμος",
+   "αυθόρμητος",
+   "φιλόξενος",
+   "ντροπαλός"
+  ],
+  "answer": [
+   1,
+   3,
+   4,
+   2,
+   0
+  ],
+  "explain": {
+   "en": "Keeping one's word: έντιμος; opening one's home: φιλόξενος; blushing: ντροπαλός; acting on the feeling of the moment: αυθόρμητος; trying hard things: τολμηρός.",
+   "tr": "Sözünü tutan: έντιμος; evini açan: φιλόξενος; yüzü kızaran: ντροπαλός; o an ne hissederse yapan: αυθόρμητος; zoru denemekten korkmayan: τολμηρός."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-cat-portrait",
+  "type": "categorise",
+  "skill": "vocab",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Εμφάνιση ή χαρακτήρας;",
+   "en": "Appearance or character?",
+   "tr": "Görünüş mü, karakter mi?"
+  },
+  "categories": [
+   "εμφάνιση",
+   "χαρακτήρας"
+  ],
+  "items": [
+   "έχει πολλές ρυτίδες",
+   "είναι φιλόξενη",
+   "φοράει μαντίλι",
+   "είναι έντιμος",
+   "είναι ντυμένη στα μαύρα",
+   "είναι αυθόρμητος"
+  ],
+  "answer": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "Wrinkles, a headscarf and black clothes are what you see; being hospitable, honest or spontaneous is what a person is like.",
+   "tr": "Kırışıklık, yazma ve siyah giysi gözle görülür; misafirperverlik, dürüstlük ve doğallık kişinin yapısıdır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-form-fear",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τη σωστή μορφή.",
+   "en": "Fill in the right form.",
+   "tr": "Doğru biçimi yerleştir."
+  },
+  "grammar": [
+   "clause.fear"
+  ],
+  "text": "Χιονίζει πολύ και φοβάμαι μήπως {1} ο δρόμος. Η Φωτεινή ανησυχεί μην {2} στα εγκαίνια. Ο Στέλιος δεν παίρνει το αυτοκίνητο τον χειμώνα, γιατί φοβάται {3} στο χιόνι.",
+  "answer": {
+   "1": [
+    "κλείσει"
+   ],
+   "2": [
+    "αργήσει"
+   ],
+   "3": [
+    "να οδηγήσει"
+   ]
+  },
+  "options": {
+   "1": [
+    "κλείσει",
+    "θα κλείσει",
+    "κλείσε"
+   ],
+   "2": [
+    "αργήσει",
+    "θα αργήσει",
+    "αργήστε"
+   ],
+   "3": [
+    "να οδηγήσει",
+    "θα οδηγήσει",
+    "ότι οδηγήσει"
+   ]
+  },
+  "translation": {
+   "en": "It is snowing hard and I'm afraid the road may close. Fotini is worried she may be late for the opening. Stelios doesn't take the car in winter, because he is afraid to drive in the snow.",
+   "tr": "Çok kar yağıyor, yol kapanır diye korkuyorum. Fotini açılışa geç kalmaktan endişeleniyor. Stelios kışın arabayı almıyor, çünkü karda sürmeye korkuyor."
+  },
+  "explain": {
+   "en": "After μήπως and μην comes the perfective form without θα: κλείσει, αργήσει. For being afraid to do something yourself: φοβάται να οδηγήσει.",
+   "tr": "μήπως ve μην'den sonra θα olmadan tamamlanmış (aorist) biçim gelir: κλείσει, αργήσει. Bir şeyi yapmaya korkmak: φοβάται να οδηγήσει."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-gap-leaflet",
+  "type": "gap_bank",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Βάζω στα κενά τις σωστές λέξεις από τη λίστα. Δύο λέξεις περισσεύουν.",
+   "en": "Put the right words from the list into the gaps. Two words are left over.",
+   "tr": "Listedeki doğru kelimeleri boşluklara yerleştir. İki kelime artar."
+  },
+  "text": "Η έκθεση «Πρόσωπα» οργανώθηκε {1} να γνωρίσει το κοινό τη ζωή στα ορεινά χωριά. Οι επισκέπτες βλέπουν πορτρέτα από την Ήπειρο. {2}, υπάρχουν φωτογραφίες από ένα πανηγύρι στην Κρήτη. Τα πρόσωπα είναι {3} ζωντανά που νομίζεις ότι σου μιλούν. Οι νέοι των χωριών φεύγουν για την πόλη. {4}, οι ηλικιωμένοι μένουν στα σπίτια τους. Αξίζει να πάτε, {5} η είσοδος είναι δωρεάν.",
+  "bank": [
+   "προκειμένου",
+   "Επιπλέον",
+   "τόσο",
+   "Αντίθετα",
+   "αφού",
+   "μήπως",
+   "τόση"
+  ],
+  "answer": {
+   "1": "προκειμένου",
+   "2": "Επιπλέον",
+   "3": "τόσο",
+   "4": "Αντίθετα",
+   "5": "αφού"
+  },
+  "translation": {
+   "en": "The exhibition «Faces» was organised in order to introduce the public to life in the mountain villages. Visitors see portraits from Epirus. In addition, there are photos from a festival in Crete. The faces are so alive that you think they are speaking to you. The young people of the villages leave for the city. The elderly, by contrast, stay in their homes. It is worth going, since admission is free.",
+   "tr": "«Yüzler» sergisi, izleyicilerin dağ köylerindeki yaşamı tanıması amacıyla düzenlendi. Ziyaretçiler Epir'den portreler görüyor. Ayrıca Girit'teki bir şenlikten fotoğraflar da var. Yüzler o kadar canlı ki seninle konuştuklarını sanıyorsun. Köylerin gençleri şehre gidiyor. Yaşlılar ise tersine evlerinde kalıyor. Giriş ücretsiz olduğuna göre gitmeye değer."
+  },
+  "explain": {
+   "en": "προκειμένου να (purpose); Επιπλέον adds information; τόσο … που before an adjective; Αντίθετα contrasts young and old; αφού gives the reason.",
+   "tr": "προκειμένου να (amaç); Επιπλέον bilgi ekler; sıfattan önce τόσο … που; Αντίθετα gençlerle yaşlıları karşılaştırır; αφού nedeni verir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-write-caption",
+  "type": "write",
+  "skill": "writing",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα κείμενο (80–100 λέξεις).",
+   "en": "Write a text (80–100 words).",
+   "tr": "Bir metin yazın (80–100 kelime)."
+  },
+  "prompt": {
+   "el": "Για μια έκθεση φωτογραφίας, γράψτε ένα κείμενο για το πορτρέτο ενός ανθρώπου που ξέρετε. Περιγράψτε την εμφάνιση και τον χαρακτήρα του και πείτε τι σας ανησυχεί.",
+   "en": "For a photo exhibition, write a text about the portrait of someone you know. Describe their appearance and character and say what worries you.",
+   "tr": "Bir fotoğraf sergisi için tanıdığınız birinin portresini anlatan bir metin yazın. Görünüşünü ve karakterini betimleyin ve sizi neyin endişelendirdiğini söyleyin."
+  },
+  "words": [
+   80,
+   100
+  ],
+  "must_include": [
+   {
+    "en": "two details of appearance",
+    "tr": "görünüşle ilgili iki ayrıntı"
+   },
+   {
+    "en": "two character traits with a reason",
+    "tr": "nedeniyle birlikte iki karakter özelliği"
+   },
+   {
+    "en": "a sentence with τόσο … που",
+    "tr": "τόσο … που ile bir cümle"
+   },
+   {
+    "en": "a worry with μήπως or μην",
+    "tr": "μήπως ya da μην ile bir endişe"
+   }
+  ],
+  "explain": {
+   "en": "Start with what we see, then say what the person is like and why, using επειδή or εξάλλου. End with the worry.",
+   "tr": "Önce gördüklerimizi yaz, sonra kişinin nasıl biri olduğunu ve nedenini επειδή ya da εξάλλου ile anlat. Endişeyle bitir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft",
+   "model_answer": "Στη φωτογραφία βλέπουμε τον θείο μου τον Παντελή στο μαγαζί του. Έχει άσπρα μαλλιά, πυκνό μουστάκι και ένα ήρεμο βλέμμα. Φοράει πάντα ένα γκρι πουλόβερ. Είναι τόσο γελαστός που οι πελάτες μένουν για κουβέντα ακόμα και χωρίς να ψωνίσουν. Τον χαρακτηρίζω έντιμο άνθρωπο, επειδή δεν κορόιδεψε ποτέ κανέναν. Εξάλλου, όλη η γειτονιά τον εμπιστεύεται. Επιπλέον, είναι πολύ φιλόξενος και κερνάει καφέ σε όλους. Δεν του αρέσει όμως καθόλου να ποζάρει. Γι' αυτό ανησυχώ μήπως θυμώσει όταν δει το πορτρέτο του στον τοίχο."
+  }
+ },
+ {
+  "id": "ch02-speak-portrait",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "topics": [
+   "unit:b2-02",
+   "stage:b2-02"
+  ],
+  "rubric": {
+   "el": "Μιλήστε για ένα πορτρέτο.",
+   "en": "Talk about a portrait.",
+   "tr": "Bir portre hakkında konuşun."
+  },
+  "prompt": {
+   "el": "Σκεφτείτε μια φωτογραφία ενός ηλικιωμένου ανθρώπου που ξέρετε. Πώς είναι; Τι χαρακτήρα έχει; Ποια οικογενειακή παράδοση σας θυμίζει;",
+   "en": "Think of a photo of an elderly person you know. What do they look like? What is their character? What family tradition do they remind you of?",
+   "tr": "Tanıdığınız yaşlı bir kişinin fotoğrafını düşünün. Görünüşü nasıl? Karakteri nasıl? Size hangi aile geleneğini hatırlatıyor?"
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Όπως φαίνεται στη φωτογραφία, η γιαγιά μου κάθεται στην κουζίνα. Έχει πολλές ρυτίδες και γελαστά μάτια. Ήταν τόσο φιλόξενη που στο τραπέζι της υπήρχε πάντα μια καρέκλα για τον ξένο. Μου θυμίζει τα γλυκά που έφτιαχνε στις γιορτές. Φοβάμαι μήπως χαθεί αυτή η παράδοση, γι' αυτό μαθαίνω τις συνταγές της.",
+   "en": "As you can see in the photo, my grandmother is sitting in the kitchen. She has many wrinkles and smiling eyes. She was so hospitable that there was always a chair at her table for a stranger. She reminds me of the sweets she used to make for the holidays. I'm afraid this tradition may be lost, so I'm learning her recipes.",
+   "tr": "Fotoğrafta görüldüğü gibi büyükannem mutfakta oturuyor. Yüzünde çok kırışıklık var, gözleri gülüyor. O kadar misafirperverdi ki sofrasında yabancı için hep bir sandalye bulunurdu. Bana bayramlarda yaptığı tatlıları hatırlatıyor. Bu gelenek yok olur diye korkuyorum, bu yüzden onun tariflerini öğreniyorum."
+  },
+  "useful": [
+   "Όπως φαίνεται στη φωτογραφία…",
+   "Τον/Τη χαρακτηρίζω…",
+   "Είναι τόσο … που…",
+   "Φοβάμαι μήπως…"
+  ],
+  "explain": {
+   "en": "Move from appearance to character to tradition, and link the sentences (επειδή, επιπλέον, γι' αυτό).",
+   "tr": "Görünüşten karaktere, oradan geleneğe geç ve cümleleri bağla (επειδή, επιπλέον, γι' αυτό)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-02",
+   "by": "opus-draft"
+  }
+ }
+]

@@ -34,6 +34,7 @@ from oknos.packs import (
     Item,
     MatchItem,
     McqItem,
+    OddWordItem,
     Pack,
     SpeakItem,
     TableFillItem,
@@ -45,6 +46,7 @@ from oknos.packs import (
     picture_url,
     WriteItem,
     servable,
+    word_pieces,
 )
 
 DEFAULT_SECONDS = {"vocab": 20, "form": 30, "task": 90, "write": 360, "speak": 120}
@@ -64,7 +66,7 @@ OPTIONS_PER_CARD = 4
 PICTURE_SHARE = 0.4  # of the seen words that have a picture, how often the card is "pick the picture"
 EVIDENCE_MIN = 10  # attempts before an area's accuracy is shown
 PACK_RANK = {"generated": 0, "open": 1, "private": 2}
-LEVEL_RANK = {"A1": 0, "A2": 1, "B1": 2}
+LEVEL_RANK = {"A1": 0, "A2": 1, "B1": 2, "B2": 3}
 PERSON_EL = {"1sg": "εγώ", "2sg": "εσύ", "3sg": "αυτός/αυτή", "1pl": "εμείς", "2pl": "εσείς", "3pl": "αυτοί"}
 
 
@@ -295,6 +297,10 @@ def task_card(item_key: str, item, rng: random.Random, in_chapter: bool = False)
         card["options"] = item.options
     elif isinstance(item, TrueFalseItem):
         card["statements"] = [{"el": s.el, "en": s.en, "tr": s.tr} for s in item.statements]
+    elif isinstance(item, OddWordItem):
+        # each line in pieces, its words tappable: the answer is a word's position among the words
+        card["lines"] = [[{"t": p, "w": w} for p, w in word_pieces(line.el)] for line in item.lines]
+        card["translation"] = _text(item.translation)
     elif isinstance(item, MatchItem):
         card["prompt"] = _text(item.prompt)
         card["left"] = item.left

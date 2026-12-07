@@ -1,0 +1,1456 @@
+[
+ {
+  "id": "ch01-tilefono",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το τηλέφωνο",
+  "pos": "noun",
+  "en": "telephone; phone number",
+  "tr": "telefon; telefon numarası",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "τηλέφωνο",
+  "gender": "n",
+  "example": {
+   "el": "Μου δίνετε το τηλέφωνό σας;",
+   "en": "Could you give me your phone number?",
+   "tr": "Telefon numaranızı verir misiniz?"
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-tilefono-v",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "τηλεφωνώ",
+  "pos": "verb",
+  "en": "to phone, to call",
+  "tr": "telefon etmek, aramak",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "τηλεφωνώ",
+  "example": {
+   "el": "Τηλεφωνώ στη μαμά μου κάθε Κυριακή.",
+   "en": "I phone my mum every Sunday.",
+   "tr": "Her pazar anneme telefon ediyorum."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-minima",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το μήνυμα",
+  "pos": "noun",
+  "en": "message",
+  "tr": "mesaj",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "μήνυμα",
+  "gender": "n",
+  "example": {
+   "el": "Ο Μάριος δεν απαντάει. Του γράφω ένα μήνυμα.",
+   "en": "Marios isn't answering. I'm writing him a message.",
+   "tr": "Marios cevap vermiyor. Ona bir mesaj yazıyorum."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-kinito",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το κινητό",
+  "pos": "noun",
+  "en": "mobile phone",
+  "tr": "cep telefonu",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "κινητό",
+  "gender": "n",
+  "example": {
+   "el": "Το κινητό μου είναι στην τσάντα.",
+   "en": "My mobile is in my bag.",
+   "tr": "Cep telefonum çantada."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-oikogeneia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η οικογένεια",
+  "pos": "noun",
+  "en": "family",
+  "tr": "aile",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "οικογένεια",
+  "gender": "f",
+  "example": {
+   "el": "Η οικογένειά μου μένει ακόμα στην Προύσα.",
+   "en": "My family still lives in Bursa.",
+   "tr": "Ailem hâlâ Bursa'da oturuyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-syggenis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο/η συγγενής",
+  "pos": "noun",
+  "en": "relative (a woman: η συγγενής)",
+  "tr": "akraba (kadın için: η συγγενής)",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "συγγενής",
+  "example": {
+   "el": "Στη Λεμεσό έχουμε μόνο έναν συγγενή.",
+   "en": "We have only one relative in Limassol.",
+   "tr": "Limasol'da tek bir akrabamız var."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-syzygos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο/η σύζυγος",
+  "pos": "noun",
+  "en": "husband; spouse (wife: η σύζυγος)",
+  "tr": "eş, koca (karısı için: η σύζυγος)",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "σύζυγος",
+  "example": {
+   "el": "Ο σύζυγός μου είναι δάσκαλος.",
+   "en": "My husband is a teacher.",
+   "tr": "Eşim öğretmen."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-gnorimia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η γνωριμία",
+  "pos": "noun",
+  "en": "getting to know someone; acquaintance",
+  "tr": "tanışma; tanıdık",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "γνωριμία",
+  "gender": "f",
+  "example": {
+   "el": "Χάρηκα πολύ για τη γνωριμία!",
+   "en": "It was very nice to meet you!",
+   "tr": "Tanıştığımıza çok memnun oldum!"
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-gnorizo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "γνωρίζω",
+  "pos": "verb",
+  "en": "to know; to meet, get to know",
+  "tr": "tanımak; tanışmak",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "γνωρίζω",
+  "example": {
+   "el": "— Γνωρίζετε τον κύριο Ιωάννου; — Όχι, θα τον γνωρίσω σήμερα.",
+   "en": "— Do you know Mr Ioannou? — No, I'll meet him today.",
+   "tr": "— Bay Ioannou'yu tanıyor musunuz? — Hayır, bugün tanışacağım."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-epaggelma",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το επάγγελμα",
+  "pos": "noun",
+  "en": "profession, occupation",
+  "tr": "meslek",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "επάγγελμα",
+  "gender": "n",
+  "example": {
+   "el": "— Ποιο είναι το επάγγελμά σας; — Είμαι φυσικοθεραπεύτρια.",
+   "en": "— What is your profession? — I'm a physiotherapist.",
+   "tr": "— Mesleğiniz ne? — Fizyoterapistim."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-onoma",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το όνομα",
+  "pos": "noun",
+  "en": "name; first name",
+  "tr": "ad, isim",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "όνομα",
+  "gender": "n",
+  "example": {
+   "el": "Πώς γράφεται το όνομά σας;",
+   "en": "How is your name spelled?",
+   "tr": "Adınız nasıl yazılıyor?"
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-epitheto",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το επίθετο",
+  "pos": "noun",
+  "en": "surname; (in grammar) adjective",
+  "tr": "soyadı; (dilbilgisinde) sıfat",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "επίθετο",
+  "gender": "n",
+  "example": {
+   "el": "— Ποιο είναι το επίθετό σας; — Γιλμάζ.",
+   "en": "— What is your surname? — Yılmaz.",
+   "tr": "— Soyadınız ne? — Yılmaz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-dieythynsi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η διεύθυνση",
+  "pos": "noun",
+  "en": "address; management",
+  "tr": "adres; müdürlük",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "διεύθυνση",
+  "gender": "f",
+  "example": {
+   "el": "Ποια είναι η διεύθυνσή σας στη Λεμεσό;",
+   "en": "What is your address in Limassol?",
+   "tr": "Limasol'daki adresiniz ne?"
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-arithmos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο αριθμός",
+  "pos": "noun",
+  "en": "number",
+  "tr": "sayı; numara",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "αριθμός",
+  "gender": "m",
+  "example": {
+   "el": "Ο αριθμός του δωματίου είναι διακόσια τρία.",
+   "en": "The room number is two hundred and three.",
+   "tr": "Oda numarası 203."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-synadelfos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο/η συνάδελφος",
+  "pos": "noun",
+  "en": "colleague (a woman: η συνάδελφος)",
+  "tr": "iş arkadaşı, meslektaş (kadın için: η συνάδελφος)",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "συνάδελφος",
+  "example": {
+   "el": "Ο Πέτρος είναι συνάδελφός μου.",
+   "en": "Petros is my colleague.",
+   "tr": "Petros iş arkadaşım."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-kliniki",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η κλινική",
+  "pos": "noun",
+  "en": "clinic; private hospital",
+  "tr": "klinik; özel hastane",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "κλινική",
+  "gender": "f",
+  "example": {
+   "el": "Η κλινική είναι κοντά στη θάλασσα.",
+   "en": "The clinic is near the sea.",
+   "tr": "Klinik denize yakın."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-fysikotherapeftria",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η φυσικοθεραπεύτρια",
+  "pos": "noun",
+  "en": "physiotherapist (a woman; a man: ο φυσικοθεραπευτής)",
+  "tr": "fizyoterapist (kadın; erkek: ο φυσικοθεραπευτής)",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "φυσικοθεραπεύτρια",
+  "gender": "f",
+  "example": {
+   "el": "Η φυσικοθεραπεύτρια έχει τρεις ασθενείς το πρωί.",
+   "en": "The physiotherapist has three patients in the morning.",
+   "tr": "Fizyoterapistin sabah üç hastası var."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-asthenis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο/η ασθενής",
+  "pos": "noun",
+  "en": "patient (a woman: η ασθενής)",
+  "tr": "hasta (kadın için: η ασθενής)",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "ασθενής",
+  "example": {
+   "el": "Ο ασθενής περιμένει στο δωμάτιο.",
+   "en": "The patient is waiting in the room.",
+   "tr": "Hasta odada bekliyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-symvasi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η σύμβαση",
+  "pos": "noun",
+  "en": "contract",
+  "tr": "sözleşme",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "σύμβαση",
+  "gender": "f",
+  "example": {
+   "el": "Διάβασα τη σύμβαση. Είναι εντάξει.",
+   "en": "I read the contract. It's fine.",
+   "tr": "Sözleşmeyi okudum. Bir sorun yok."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-tmima",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το τμήμα",
+  "pos": "noun",
+  "en": "department, section",
+  "tr": "bölüm, departman",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "τμήμα",
+  "gender": "n",
+  "example": {
+   "el": "Το Τμήμα Προσωπικού είναι στον πρώτο όροφο.",
+   "en": "The Personnel Department is on the first floor.",
+   "tr": "Personel Bölümü birinci katta."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-orofos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο όροφος",
+  "pos": "noun",
+  "en": "floor, storey",
+  "tr": "kat",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "όροφος",
+  "gender": "m",
+  "example": {
+   "el": "Το γραφείο μου είναι στον τρίτο όροφο.",
+   "en": "My office is on the third floor.",
+   "tr": "Ofisim üçüncü katta."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-adeia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η άδεια",
+  "pos": "noun",
+  "en": "leave, time off; permission; licence",
+  "tr": "izin; ruhsat",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "άδεια",
+  "gender": "f",
+  "example": {
+   "el": "Η γραμματέας είναι σε άδεια μέχρι τη Δευτέρα.",
+   "en": "The secretary is on leave until Monday.",
+   "tr": "Sekreter pazartesiye kadar izinde."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-epanalamvano",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "επαναλαμβάνω",
+  "pos": "verb",
+  "en": "to repeat",
+  "tr": "tekrarlamak",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "επαναλαμβάνω",
+  "example": {
+   "el": "Επαναλαμβάνω τον αριθμό: ενενήντα εννιά, τριάντα τέσσερα.",
+   "en": "I repeat the number: ninety-nine, thirty-four.",
+   "tr": "Numarayı tekrarlıyorum: doksan dokuz, otuz dört."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-systino",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "συστήνω",
+  "pos": "verb",
+  "en": "to introduce (someone); to recommend",
+  "tr": "tanıştırmak; tavsiye etmek",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "lemma": "συστήνω",
+  "example": {
+   "el": "Σας συστήνω τον Πέτρο, τον συνάδελφό μου.",
+   "en": "Let me introduce Petros, my colleague.",
+   "tr": "Size iş arkadaşım Petros'u tanıştırayım."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-q-call-why",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01",
+   "phone",
+   "work"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Γιατί τηλεφωνεί η Ντεφνέ στο Τμήμα Προσωπικού;",
+   "en": "Why does Defne phone the Personnel Department?",
+   "tr": "Defne Personel Bölümü'nü neden arıyor?"
+  },
+  "options": [
+   "Για τη σύμβασή της.",
+   "Για τον κύριο Αντωνίου.",
+   "Για τον καφέ με την ομάδα."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "Defne says «Τηλεφωνώ για τη σύμβασή μου». Mr Antoniou is the reason for her second call, to Marios, and the coffee is something Savvas mentions at the end.",
+   "tr": "Defne «Τηλεφωνώ για τη σύμβασή μου» diyor. Bay Antoniou, Marios'a yaptığı ikinci aramanın konusu; kahveden ise Savvas en sonda söz ediyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01",
+   "phone",
+   "work"
+  ],
+  "rubric": {
+   "el": "Σύμφωνα με τους διαλόγους: σωστό ή λάθος;",
+   "en": "According to the dialogues: true or false?",
+   "tr": "Diyaloglara göre: doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Ο κύριος Ιωάννου δεν έχει το email της Ντεφνέ.",
+    "en": "Mr Ioannou doesn't have Defne's email.",
+    "tr": "Bay Ioannou'da Defne'nin e-postası yok.",
+    "answer": false
+   },
+   {
+    "el": "Ο σύζυγος της Ντεφνέ είναι ήδη στη Λεμεσό.",
+    "en": "Defne's husband is already in Limassol.",
+    "tr": "Defne'nin eşi zaten Limasol'da.",
+    "answer": false
+   },
+   {
+    "el": "Στο τέλος η Ντεφνέ και ο Πέτρος μιλάνε στον ενικό.",
+    "en": "In the end Defne and Petros say εσύ to each other.",
+    "tr": "Sonunda Defne ile Petros senli benli konuşuyor.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "Savvas says «Έχω το email σας»: it is the mobile number that is wrong, so the first is false. Her husband «έρχεται στις είκοσι μία Μαρτίου»: he is not there yet. After «Να μιλάμε στον ενικό;» Petros asks «εσένα πώς σ' αρέσει;» and Defne answers «Εσένα;»: both use εσύ.",
+   "tr": "Savvas «Έχω το email σας» diyor: yanlış olan cep numarası, yani birincisi yanlış. Eşi «έρχεται στις είκοσι μία Μαρτίου»: henüz gelmedi. «Να μιλάμε στον ενικό;» sorusundan sonra Petros «εσένα πώς σ' αρέσει;» diye soruyor, Defne «Εσένα;» diyor: ikisi de εσύ kullanıyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-try-polite",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.address",
+   "syntax.agreement"
+  ],
+  "text": "Κύριε Ιωάννου, {1} σίγουρος για τον αριθμό; Κυρία Γιλμάζ, είστε {2}; Πέτρο, εσύ {3} το κινητό της Ντεφνέ;",
+  "answer": {
+   "1": [
+    "είστε"
+   ],
+   "2": [
+    "κουρασμένη"
+   ],
+   "3": [
+    "ξέρεις"
+   ]
+  },
+  "options": {
+   "1": [
+    "είστε",
+    "είσαι",
+    "είναι"
+   ],
+   "2": [
+    "κουρασμένη",
+    "κουρασμένες",
+    "κουρασμένος"
+   ],
+   "3": [
+    "ξέρεις",
+    "ξέρετε",
+    "ξέρει"
+   ]
+  },
+  "translation": {
+   "en": "Mr Ioannou, are you sure about the number? Mrs Yılmaz, are you tired? Petros, do you know Defne's mobile number?",
+   "tr": "Bay Ioannou, numaradan emin misiniz? Yılmaz Hanım, yorgun musunuz? Petros, sen Defne'nin cep numarasını biliyor musun?"
+  },
+  "explain": {
+   "en": "1: κύριε + surname calls for polite εσείς: είστε. 2: polite verb, but one woman, so the adjective is singular feminine: κουρασμένη (κουρασμένες would mean several women). 3: εσύ is there, so the verb is singular: ξέρεις.",
+   "tr": "1: κύριε + soyadı resmî εσείς ister: είστε. 2: fiil resmî ama karşıda tek bir kadın var, sıfat tekil ve dişil: κουρασμένη (κουρασμένες birkaç kadın demek). 3: εσύ var, fiil tekil: ξέρεις."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-try-pronoun",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "rubric": {
+   "el": "Ποια απάντηση είναι σωστή;",
+   "en": "Which answer is correct?",
+   "tr": "Hangi cevap doğru?"
+  },
+  "prompt": {
+   "el": "— Τη σύμβαση τη διαβάσατε;",
+   "en": "— Have you read the contract?",
+   "tr": "— Sözleşmeyi okudunuz mu?"
+  },
+  "options": [
+   "Όχι, δεν τη διάβασα ακόμα.",
+   "Όχι, δεν διάβασα τη ακόμα.",
+   "Όχι, τη δεν διάβασα ακόμα."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "The weak pronoun comes right before the verb and after δεν: δεν τη διάβασα. It never follows an ordinary verb form, and it never comes before δεν.",
+   "tr": "Zayıf zamir fiilin hemen önüne, δεν kelimesinin arkasına gelir: δεν τη διάβασα. Normal bir fiilden sonra ya da δεν kelimesinden önce gelmez."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-try-two-pronouns",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τις σωστές λέξεις για το κενό.",
+   "en": "Choose the right words for the gap.",
+   "tr": "Boşluk için doğru kelimeleri seç."
+  },
+  "prompt": {
+   "el": "— Μου στέλνετε το πρόγραμμα; — Ναι, ___ στέλνω σήμερα.",
+   "en": "— Will you send me the schedule? — Yes, I'm sending ___ today.",
+   "tr": "— Bana programı gönderir misiniz? — Evet, bugün ___ gönderiyorum."
+  },
+  "options": [
+   "σας το",
+   "το σας",
+   "σας τον"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "Two weak pronouns: to whom (σας) first, then what (το). το πρόγραμμα is neuter, so το, not τον.",
+   "tr": "İki zayıf zamir: önce kime (σας), sonra neyi (το). το πρόγραμμα nötr olduğu için το, τον değil."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-try-numbers",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "number.agreement",
+   "number.dates",
+   "number.ordinal"
+  ],
+  "text": "Στην κλινική δουλεύουν {1} φυσικοθεραπεύτριες. Η κλινική έχει {2} κρεβάτια. Ο σύζυγος της Ντεφνέ έρχεται στις {3} Μαρτίου. Ο κύριος Αντωνίου είναι στον {4} όροφο.",
+  "answer": {
+   "1": [
+    "τρεις"
+   ],
+   "2": [
+    "διακόσια"
+   ],
+   "3": [
+    "είκοσι μία"
+   ],
+   "4": [
+    "δεύτερο"
+   ]
+  },
+  "options": {
+   "1": [
+    "τρεις",
+    "τρία",
+    "τρίτη"
+   ],
+   "2": [
+    "διακόσια",
+    "διακόσιες",
+    "διακόσιοι"
+   ],
+   "3": [
+    "είκοσι μία",
+    "είκοσι ένας",
+    "εικοστή πρώτη"
+   ],
+   "4": [
+    "δεύτερο",
+    "δύο",
+    "δεύτερη"
+   ]
+  },
+  "translation": {
+   "en": "Three physiotherapists work at the clinic. The clinic has two hundred beds. Defne's husband is coming on 21 March. Mr Antoniou is on the second floor.",
+   "tr": "Klinikte üç fizyoterapist çalışıyor. Kliniğin iki yüz yatağı var. Defne'nin eşi 21 Mart'ta geliyor. Bay Antoniou ikinci katta."
+  },
+  "explain": {
+   "en": "1: φυσικοθεραπεύτριες is feminine: τρεις. 2: κρεβάτια is neuter: διακόσια. 3: a date: a plain number in the feminine (ημέρα is understood), so είκοσι μία, not the masculine είκοσι ένας; only the 1st takes an ordinal. 4: a floor takes an ordinal agreeing with τον όροφο: δεύτερο.",
+   "tr": "1: φυσικοθεραπεύτριες dişil: τρεις. 2: κρεβάτια nötr: διακόσια. 3: tarih: dişil normal sayı (akılda ημέρα var), yani είκοσι μία, eril είκοσι ένας değil; sıra sayısı yalnızca ayın biri için. 4: kat için sıra sayısı, τον όροφο ile uyumlu: δεύτερο."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-try-elision",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω με τη μορφή του προφορικού λόγου.",
+   "en": "Fill in the gaps with the spoken short form.",
+   "tr": "Boşlukları konuşmadaki kısa biçimle doldur."
+  },
+  "grammar": [
+   "phonology.elision"
+  ],
+  "text": "Εμένα {1} ο καφές σκέτος. Ο Πέτρος {2} ότι τον πίνει γλυκό. Αύριο {3} στο γραφείο μετά τις τρεις.",
+  "answer": {
+   "1": [
+    "μ' αρέσει"
+   ],
+   "2": [
+    "μου 'πε"
+   ],
+   "3": [
+    "θα 'μαι"
+   ]
+  },
+  "options": {
+   "1": [
+    "μ' αρέσει",
+    "με αρέσει",
+    "σ' αρέσει"
+   ],
+   "2": [
+    "μου 'πε",
+    "μ' είπε",
+    "με είπε"
+   ],
+   "3": [
+    "θα 'μαι",
+    "θ' είμαι",
+    "θα μαι"
+   ]
+  },
+  "translation": {
+   "en": "I like my coffee plain. Petros told me he drinks it sweet. Tomorrow I'll be at the office after three.",
+   "tr": "Ben kahveyi sade severim. Petros bana onu şekerli içtiğini söyledi. Yarın saat üçten sonra ofiste olacağım."
+  },
+  "explain": {
+   "en": "1: before α the short word drops its vowel: μου αρέσει → μ' αρέσει. με αρέσει is the wrong case, and σ' αρέσει is «you like», which does not fit Εμένα. 2: before ε the pronoun stays and the verb loses its vowel: μου είπε → μου 'πε. 3: the same with θα before ε: θα είμαι → θα 'μαι; the apostrophe is not optional.",
+   "tr": "1: α'dan önce kısa kelime ünlüsünü kaybeder: μου αρέσει → μ' αρέσει. με αρέσει yanlış hâl; σ' αρέσει «sen seversin» demek, Εμένα ile uymaz. 2: ε'den önce zamir kalır, fiil kısalır: μου είπε → μου 'πε. 3: θα ve ε için de aynı: θα είμαι → θα 'μαι; kesme işareti şart."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-eimai-past",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.eimai",
+   "verb.past"
+  ],
+  "text": "Χθες εγώ {1} στο γραφείο, αλλά εσείς {2} στη Λευκωσία. Τα παιδιά μου {3} στην Προύσα με τη γιαγιά τους.",
+  "answer": {
+   "1": [
+    "ήμουν",
+    "ήμουνα"
+   ],
+   "2": [
+    "ήσασταν",
+    "ήσαστε"
+   ],
+   "3": [
+    "ήταν",
+    "ήτανε"
+   ]
+  },
+  "options": {
+   "1": [
+    "ήμουν",
+    "ήταν",
+    "είμουν"
+   ],
+   "2": [
+    "ήσασταν",
+    "ήσουν",
+    "ήταν"
+   ],
+   "3": [
+    "ήταν",
+    "ήμασταν",
+    "είταν"
+   ]
+  },
+  "translation": {
+   "en": "Yesterday I was at the office, but you were in Nicosia. My children were in Bursa with their grandmother.",
+   "tr": "Dün ben ofisteydim ama siz Lefkoşa'daydınız. Çocuklarım babaanneleriyle Bursa'daydı."
+  },
+  "explain": {
+   "en": "1: εγώ → ήμουν; the past starts with ή-, so είμουν is a misspelling. 2: εσείς → ήσασταν (also ήσαστε), even when it is polite to one person. 3: τα παιδιά, third person plural → ήταν (the same form as the singular); είταν is a misspelling.",
+   "tr": "1: εγώ → ήμουν; geçmiş ή- ile başlar, είμουν yanlış yazım. 2: εσείς → ήσασταν (ya da ήσαστε), tek kişiye resmî hitapta bile. 3: τα παιδιά, üçüncü çoğul → ήταν (tekille aynı biçim); είταν yanlış yazım."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-endings",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή ορθογραφία.",
+   "en": "Choose the right spelling.",
+   "tr": "Doğru yazımı seç."
+  },
+  "grammar": [
+   "spelling.endings"
+  ],
+  "text": "Η Ντεφνέ {1} στον Μάριο. Οι {2} περιμένουν στον δεύτερο όροφο. Το επίθετό της {3} με ζήτα στο τέλος.",
+  "answer": {
+   "1": [
+    "τηλεφωνεί"
+   ],
+   "2": [
+    "συνάδελφοι"
+   ],
+   "3": [
+    "γράφεται"
+   ]
+  },
+  "options": {
+   "1": [
+    "τηλεφωνεί",
+    "τηλεφωνί",
+    "τηλεφωνοί"
+   ],
+   "2": [
+    "συνάδελφοι",
+    "συνάδελφει",
+    "συνάδελφη"
+   ],
+   "3": [
+    "γράφεται",
+    "γράφετε",
+    "γράφει"
+   ]
+  },
+  "translation": {
+   "en": "Defne phones Marios. The colleagues are waiting on the second floor. Her surname is written with a zeta at the end.",
+   "tr": "Defne Marios'u arıyor. Meslektaşlar ikinci katta bekliyor. Soyadı sonda zita ile yazılıyor."
+  },
+  "explain": {
+   "en": "1: a verb, he/she form: -εί (τηλεφωνεί). 2: οι + masculine plural noun: -οι (συνάδελφοι). 3: the surname does not write; it is written: -εται (γράφεται). γράφετε means «you write».",
+   "tr": "1: fiil, «o» biçimi: -εί (τηλεφωνεί). 2: οι + eril çoğul isim: -οι (συνάδελφοι). 3: soyadı yazmıyor, yazılıyor: -εται (γράφεται). γράφετε «yazıyorsunuz» demek."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-match-phone",
+  "type": "match",
+  "skill": "vocab",
+  "level": "B1",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01",
+   "phone"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω τα δύο μέρη κάθε φράσης του τηλεφώνου.",
+   "en": "Match the two halves of each phone phrase.",
+   "tr": "Her telefon kalıbının iki yarısını eşleştir."
+  },
+  "left": [
+   "Εκ μέρους",
+   "Μπορείτε να το",
+   "Θα σας πάρω",
+   "Να του πω να",
+   "Χάρηκα για"
+  ],
+  "right": [
+   "σας πάρει;",
+   "τη γνωριμία.",
+   "ποιου;",
+   "αργότερα.",
+   "επαναλάβετε;"
+  ],
+  "answer": [
+   2,
+   4,
+   3,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "Εκ μέρους ποιου; (Who's calling?) · Μπορείτε να το επαναλάβετε; (Could you repeat that?) · Θα σας πάρω αργότερα. (I'll call you later.) · Να του πω να σας πάρει; (Shall I ask him to call you?) · Χάρηκα για τη γνωριμία. (Nice to meet you.)",
+   "tr": "Εκ μέρους ποιου; (Kim arıyor?) · Μπορείτε να το επαναλάβετε; (Tekrar eder misiniz?) · Θα σας πάρω αργότερα. (Sizi sonra ararım.) · Να του πω να σας πάρει; (Sizi aramasını söyleyeyim mi?) · Χάρηκα για τη γνωριμία. (Tanıştığımıza memnun oldum.)"
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-gap-intro",
+  "type": "gap_bank",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01",
+   "work"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τα κενά με λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldur. İki kelime fazla."
+  },
+  "text": "Αγαπητοί {1}, είμαι η Ντεφνέ Γιλμάζ, η νέα φυσικοθεραπεύτρια. Από σήμερα δουλεύω στο {2} φυσικοθεραπείας, στον δεύτερο όροφο. Η οικογένειά μου έρχεται τον Μάρτιο. Τώρα μένω σε έναν {3}, τον θείο του άντρα μου. Μπορείτε να μου στείλετε ένα {4} στο κινητό. Ο {5} είναι 99 34 71 23. Χάρηκα πολύ για τη {6} σήμερα! Ντεφνέ",
+  "bank": [
+   "συνάδελφοι",
+   "τμήμα",
+   "συγγενή",
+   "μήνυμα",
+   "αριθμός",
+   "γνωριμία",
+   "διεύθυνση",
+   "επίθετο"
+  ],
+  "answer": {
+   "1": "συνάδελφοι",
+   "2": "τμήμα",
+   "3": "συγγενή",
+   "4": "μήνυμα",
+   "5": "αριθμός",
+   "6": "γνωριμία"
+  },
+  "translation": {
+   "en": "Dear colleagues, I'm Defne Yılmaz, the new physiotherapist. From today I work in the physiotherapy department, on the second floor. My family is coming in March. For now I'm staying with a relative, my husband's uncle. You can send me a message on my mobile. The number is 99 34 71 23. It was very nice to meet you today! Defne",
+   "tr": "Sevgili meslektaşlar, ben Defne Yılmaz, yeni fizyoterapist. Bugünden itibaren ikinci kattaki fizyoterapi bölümünde çalışıyorum. Ailem mart ayında geliyor. Şimdilik bir akrabamızda, eşimin amcasında kalıyorum. Cep telefonuma mesaj gönderebilirsiniz. Numara 99 34 71 23. Bugün tanıştığımıza çok memnun oldum! Defne"
+  },
+  "explain": {
+   "en": "1: Αγαπητοί needs a masculine plural: συνάδελφοι. 2: στο + neuter, a department of physiotherapy: τμήμα. 3: σε έναν + masculine accusative, and «the uncle» tells you who: συγγενή. 4: ένα + neuter, sent to a mobile: μήνυμα. 5: ο + masculine nominative before a number: αριθμός. 6: the set phrase Χάρηκα για τη γνωριμία. διεύθυνση and επίθετο fit no gap.",
+   "tr": "1: Αγαπητοί eril çoğul ister: συνάδελφοι. 2: στο + nötr, fizyoterapi bölümü: τμήμα. 3: σε έναν + eril -i hâli, «amca» kim olduğunu söylüyor: συγγενή. 4: ένα + nötr, cep telefonuna gönderilen: μήνυμα. 5: ο + eril yalın hâl, sayıdan önce: αριθμός. 6: kalıp söz Χάρηκα για τη γνωριμία. διεύθυνση ve επίθετο hiçbir boşluğa uymuyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-listen-notes-patient",
+  "type": "table_fill",
+  "skill": "listening",
+  "exam_task": "b1keg.listening.notes",
+  "level": "B1",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01",
+   "phone",
+   "work"
+  ],
+  "rubric": {
+   "el": "Ακούω το μήνυμα δύο φορές και κρατάω σημειώσεις.",
+   "en": "Listen to the message twice and take notes.",
+   "tr": "Mesajı iki kez dinle ve not al."
+  },
+  "stimulus": {
+   "tts": "Καλησπέρα, κυρία Γιλμάζ. Μάριος Κωνσταντίνου εδώ. Πήρα το μήνυμά σας, ευχαριστώ. Για τον κύριο Αντωνίου: η θεραπεία του δεν είναι στις δέκα, όπως γράφει το πρόγραμμα, αλλά στις εννιά και μισή, κάθε Τρίτη και Πέμπτη. Η κόρη του έρχεται κάθε απόγευμα και θέλει να σας γνωρίσει. Τη λένε Ελπίδα και το κινητό της είναι ενενήντα έξι, πενήντα δύο, δεκατρία, ογδόντα. Ξανά: ενενήντα έξι, πενήντα δύο, δεκατρία, ογδόντα. Εγώ γυρίζω στις δεκατέσσερις Δεκεμβρίου. Καλή συνέχεια!",
+   "plays": 2
+  },
+  "columns": [
+   "Σημειώσεις"
+  ],
+  "rows": [
+   "Μέρες θεραπείας",
+   "Ώρα",
+   "Όνομα της κόρης",
+   "Κινητό της κόρης",
+   "Ο Μάριος γυρίζει στις"
+  ],
+  "answer": [
+   [
+    [
+     "Τρίτη και Πέμπτη",
+     "Τρίτη, Πέμπτη",
+     "Τρίτη - Πέμπτη",
+     "Τρίτη & Πέμπτη",
+     "Τρ. και Πέμ.",
+     "Τρ. & Πέμ.",
+     "Τρ., Πέμ.",
+     "την Τρίτη και την Πέμπτη",
+     "κάθε Τρίτη και Πέμπτη"
+    ]
+   ],
+   [
+    [
+     "9:30",
+     "9.30",
+     "09:30",
+     "09.30",
+     "εννιά και μισή",
+     "εννέα και μισή",
+     "στις εννιά και μισή",
+     "στις 9:30",
+     "στις 9.30"
+    ]
+   ],
+   [
+    [
+     "Ελπίδα"
+    ]
+   ],
+   [
+    [
+     "96 52 13 80",
+     "96521380",
+     "96 521 380",
+     "965 213 80",
+     "96-52-13-80"
+    ]
+   ],
+   [
+    [
+     "14 Δεκεμβρίου",
+     "14/12",
+     "14.12",
+     "14 Δεκ.",
+     "14 Δεκ",
+     "δεκατέσσερις Δεκεμβρίου",
+     "στις 14 Δεκεμβρίου",
+     "στις δεκατέσσερις Δεκεμβρίου"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "«κάθε Τρίτη και Πέμπτη»; the time is corrected: «η θεραπεία του δεν είναι στις δέκα … αλλά στις εννιά και μισή», so 9:30, not 10. «Τη λένε Ελπίδα»; the number is said twice, in pairs: 96 52 13 80. «Εγώ γυρίζω στις δεκατέσσερις Δεκεμβρίου»: 14 December. Room 203 is not mentioned here.",
+   "tr": "«κάθε Τρίτη και Πέμπτη»; saat düzeltiliyor: «η θεραπεία του δεν είναι στις δέκα … αλλά στις εννιά και μισή», yani 10 değil 9:30. «Τη λένε Ελπίδα»; numara iki kez, ikişer ikişer okunuyor: 96 52 13 80. «Εγώ γυρίζω στις δεκατέσσερις Δεκεμβρίου»: 14 Aralık."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-listen-notes-hr",
+  "type": "table_fill",
+  "skill": "listening",
+  "exam_task": "b1keg.listening.notes",
+  "level": "B1",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01",
+   "phone",
+   "work"
+  ],
+  "rubric": {
+   "el": "Ακούω το μήνυμα δύο φορές και κρατάω σημειώσεις.",
+   "en": "Listen to the message twice and take notes.",
+   "tr": "Mesajı iki kez dinle ve not al."
+  },
+  "stimulus": {
+   "tts": "Καλημέρα σας, κυρία Γιλμάζ, Σάββας Ιωάννου από το Τμήμα Προσωπικού. Σας έστειλα τη σύμβαση: είναι δεκατρείς σελίδες. Χρειάζομαι ακόμα τη διεύθυνσή σας εδώ στη Λεμεσό. Μπορείτε να τη φέρετε στο γραφείο μου; Είναι το δωμάτιο εκατόν δεκατρία, στον πρώτο όροφο. Αύριο ξεκινάω στις οχτώ και είμαι εκεί μέχρι τις δύο και μισή. Για ερωτήσεις, το εσωτερικό μου είναι τριακόσια σαράντα τέσσερα. Ευχαριστώ!",
+   "plays": 2
+  },
+  "columns": [
+   "Σημειώσεις"
+  ],
+  "rows": [
+   "Δωμάτιο",
+   "Όροφος",
+   "Αύριο είναι στο γραφείο μέχρι τις",
+   "Εσωτερικό τηλέφωνο"
+  ],
+  "answer": [
+   [
+    [
+     "113",
+     "το 113",
+     "δωμάτιο 113",
+     "εκατόν δεκατρία"
+    ]
+   ],
+   [
+    [
+     "1",
+     "1ος",
+     "1ο",
+     "πρώτος",
+     "πρώτο",
+     "στον πρώτο",
+     "στον πρώτο όροφο",
+     "πρώτος όροφος"
+    ]
+   ],
+   [
+    [
+     "2:30",
+     "2.30",
+     "14:30",
+     "14.30",
+     "δύο και μισή",
+     "τις δύο και μισή",
+     "στις δύο και μισή",
+     "τις 2:30",
+     "τις 14:30",
+     "τις 2.30",
+     "τις 14.30"
+    ]
+   ],
+   [
+    [
+     "344",
+     "τριακόσια σαράντα τέσσερα"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "«το δωμάτιο εκατόν δεκατρία, στον πρώτο όροφο»: 113, first floor. Thirteen (δεκατρείς σελίδες) is the length of the contract, not the room. «Αύριο ξεκινάω στις οχτώ και είμαι εκεί μέχρι τις δύο και μισή»: until 2:30; eight is when he starts. «το εσωτερικό μου είναι τριακόσια σαράντα τέσσερα»: 344.",
+   "tr": "«το δωμάτιο εκατόν δεκατρία, στον πρώτο όροφο»: 113, birinci kat. On üç (δεκατρείς σελίδες) sözleşmenin sayfa sayısı, oda değil. «Αύριο ξεκινάω στις οχτώ και είμαι εκεί μέχρι τις δύο και μισή»: 2:30'a kadar; sekiz başladığı saat. «το εσωτερικό μου είναι τριακόσια σαράντα τέσσερα»: 344."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-write-voicemail",
+  "type": "write",
+  "skill": "writing",
+  "level": "B1",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01",
+   "phone",
+   "work"
+  ],
+  "rubric": {
+   "el": "Γράφω ένα μήνυμα (40–60 λέξεις).",
+   "en": "Write a message (40–60 words).",
+   "tr": "Bir mesaj yaz (40–60 kelime)."
+  },
+  "prompt": {
+   "el": "Τηλεφωνώ στη συνάδελφό μου, την κυρία Ελένη Παύλου, αλλά δεν απαντάει. Γράφω το μήνυμά μου για τον τηλεφωνητή της. Στο μήνυμα: όνομα και επάγγελμα, θέμα, ώρα για τηλέφωνο, αριθμός κινητού.",
+   "en": "I phone my colleague, Mrs Eleni Pavlou, but she doesn't answer. I write my message for her voicemail. In the message: name and job, topic, a time to call, mobile number.",
+   "tr": "İş arkadaşım Eleni Pavlou Hanım'ı arıyorum ama açmıyor. Telesekreterine bırakacağım mesajı yazıyorum. Mesajda: ad ve meslek, konu, arama saati, cep numarası."
+  },
+  "words": [
+   40,
+   60
+  ],
+  "must_include": [
+   {
+    "en": "who you are (name and job)",
+    "tr": "kim olduğun (ad ve meslek)"
+   },
+   {
+    "en": "why you are calling",
+    "tr": "neden aradığın"
+   },
+   {
+    "en": "when she can call you back",
+    "tr": "seni ne zaman arayabileceği"
+   },
+   {
+    "en": "your phone number",
+    "tr": "telefon numaran"
+   }
+  ],
+  "explain": {
+   "en": "Keep to εσείς all through (κυρία Παύλου, μπορείτε, σας). A model: «Καλημέρα σας, κυρία Παύλου. Είμαι η Ντεφνέ Γιλμάζ, η νέα φυσικοθεραπεύτρια της κλινικής. Τηλεφωνώ για την κυρία Ζαχαρίου, από το δωμάτιο εκατόν τέσσερα. Έχω μια ερώτηση για το πρόγραμμά της. Μπορείτε να με πάρετε αύριο το πρωί, μετά τις εννιά; Το κινητό μου είναι 99 34 71 23. Ευχαριστώ πολύ!»",
+   "tr": "Baştan sona εσείς kullan (κυρία Παύλου, μπορείτε, σας). Örnek: «Καλημέρα σας, κυρία Παύλου. Είμαι η Ντεφνέ Γιλμάζ, η νέα φυσικοθεραπεύτρια της κλινικής. Τηλεφωνώ για την κυρία Ζαχαρίου, από το δωμάτιο εκατόν τέσσερα. Έχω μια ερώτηση για το πρόγραμμά της. Μπορείτε να με πάρετε αύριο το πρωί, μετά τις εννιά; Το κινητό μου είναι 99 34 71 23. Ευχαριστώ πολύ!»"
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-speak-intro",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B1",
+  "topics": [
+   "unit:b1-01",
+   "stage:b1-01",
+   "work",
+   "personal"
+  ],
+  "rubric": {
+   "el": "Μιλάω για μένα.",
+   "en": "Talk about yourself.",
+   "tr": "Kendinden bahset."
+  },
+  "prompt": {
+   "el": "Είναι η πρώτη μου μέρα σε μια νέα δουλειά. Λέω στους νέους μου συναδέλφους το όνομά μου, το επάγγελμά μου, την πόλη μου, λίγα λόγια για την οικογένειά μου και τον αριθμό του κινητού μου.",
+   "en": "It's my first day at a new job. I tell my new colleagues my name, my profession, my home town, a little about my family and my mobile number.",
+   "tr": "Yeni bir işte ilk günüm. Yeni iş arkadaşlarıma adımı, mesleğimi, memleketimi ve cep numaramı söylüyorum; ailemden de biraz bahsediyorum."
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Καλημέρα σε όλους! Με λένε Ντεφνέ Γιλμάζ και είμαι φυσικοθεραπεύτρια. Είμαι από την Προύσα, στην Τουρκία. Είμαι παντρεμένη και έχω τρία παιδιά. Ο σύζυγός μου και τα παιδιά έρχονται τον Μάρτιο. Το κινητό μου είναι ενενήντα εννιά, τριάντα τέσσερα, εβδομήντα ένα, είκοσι τρία. Χαίρω πολύ!",
+   "en": "Good morning, everyone! My name is Defne Yılmaz and I'm a physiotherapist. I'm from Bursa, in Turkey. I'm married and I have three children. My husband and the children are coming in March. My mobile is ninety-nine, thirty-four, seventy-one, twenty-three. Pleased to meet you!",
+   "tr": "Herkese günaydın! Adım Defne Yılmaz, fizyoterapistim. Bursalıyım, Türkiye'den. Evliyim, üç çocuğum var. Eşim ve çocuklar mart ayında geliyor. Cep numaram doksan dokuz, otuz dört, yetmiş bir, yirmi üç. Memnun oldum!"
+  },
+  "useful": [
+   "Με λένε…",
+   "Είμαι … στο επάγγελμα.",
+   "Είμαι από…",
+   "Ο σύζυγός μου / Η σύζυγός μου…",
+   "Έχω … παιδιά.",
+   "Το κινητό μου είναι…"
+  ],
+  "explain": {
+   "en": "Cover all five points in full sentences. Read your number in pairs and in the neuter (τριάντα τέσσερα, είκοσι τρία), and make 3 and 4 agree with the noun (τρία παιδιά, τρεις κόρες).",
+   "tr": "Beş noktanın hepsini tam cümlelerle söyle. Numaranı ikişer ikişer ve nötr oku (τριάντα τέσσερα, είκοσι τρία); 3 ve 4'ü isme uydur (τρία παιδιά, τρεις κόρες)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-01",
+   "by": "opus-draft"
+  }
+ }
+]

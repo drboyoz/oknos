@@ -1,0 +1,1427 @@
+[
+ {
+  "id": "ch01-katagogi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η καταγωγή",
+  "lemma": "καταγωγή",
+  "pos": "noun",
+  "gender": "f",
+  "en": "origin; descent",
+  "tr": "köken; soy",
+  "example": {
+   "el": "Ο άντρας μου έχει καταγωγή από την Ήπειρο.",
+   "en": "My husband's family comes from Epirus.",
+   "tr": "Kocam aslen Epirlidir."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-katagomai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "κατάγομαι",
+  "lemma": "κατάγομαι",
+  "pos": "verb",
+  "en": "to come from, to be of (a place's) origin",
+  "tr": "aslen …li olmak, kökeni olmak",
+  "example": {
+   "el": "Ο γιατρός μας κατάγεται από την Κρήτη.",
+   "en": "Our doctor comes from Crete.",
+   "tr": "Doktorumuz aslen Giritli."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-metanastefsi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η μετανάστευση",
+  "lemma": "μετανάστευση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "migration; immigration; emigration",
+  "tr": "göç",
+  "example": {
+   "el": "Η μετανάστευση άλλαξε τη ζωή πολλών οικογενειών.",
+   "en": "Migration changed the lives of many families.",
+   "tr": "Göç birçok ailenin hayatını değiştirdi."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-metanastis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο μετανάστης",
+  "lemma": "μετανάστης",
+  "pos": "noun",
+  "gender": "m",
+  "en": "migrant; immigrant (fem. η μετανάστρια)",
+  "tr": "göçmen (dişili: η μετανάστρια)",
+  "example": {
+   "el": "Ο θείος μου έζησε ως μετανάστης στη Γερμανία.",
+   "en": "My uncle lived in Germany as an immigrant.",
+   "tr": "Amcam Almanya'da göçmen olarak yaşadı."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-metanastevo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "μεταναστεύω",
+  "lemma": "μεταναστεύω",
+  "pos": "verb",
+  "en": "to emigrate; to migrate",
+  "tr": "göç etmek",
+  "example": {
+   "el": "Πολλοί νέοι μεταναστεύουν για να βρουν καλύτερη δουλειά.",
+   "en": "Many young people emigrate to find better work.",
+   "tr": "Birçok genç daha iyi bir iş bulmak için göç ediyor."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-egkathistamai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "εγκαθίσταμαι",
+  "lemma": "εγκαθίσταμαι",
+  "pos": "verb",
+  "en": "to settle; to move in (aorist εγκαταστάθηκα)",
+  "tr": "yerleşmek (αόριστος: εγκαταστάθηκα)",
+  "example": {
+   "el": "Το 1995 η οικογένειά μας εγκαταστάθηκε στη Λάρισα.",
+   "en": "In 1995 our family settled in Larissa.",
+   "tr": "Ailemiz 1995'te Larisa'ya yerleşti."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-parameno",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "παραμένω",
+  "lemma": "παραμένω",
+  "pos": "verb",
+  "en": "to remain, to stay on (aorist παρέμεινα)",
+  "tr": "kalmak, kalmaya devam etmek (αόριστος: παρέμεινα)",
+  "example": {
+   "el": "Παρά τις δυσκολίες, θέλω να παραμείνω εδώ.",
+   "en": "Despite the difficulties, I want to stay here.",
+   "tr": "Zorluklara rağmen burada kalmak istiyorum."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-exoteriko",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το εξωτερικό",
+  "lemma": "εξωτερικό",
+  "pos": "noun",
+  "gender": "n",
+  "en": "abroad; the exterior",
+  "tr": "yurt dışı; dış kısım",
+  "example": {
+   "el": "Η ξαδέλφη μου σπουδάζει στο εξωτερικό.",
+   "en": "My cousin is studying abroad.",
+   "tr": "Kuzenim yurt dışında okuyor."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-ypodochi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η υποδοχή",
+  "lemma": "υποδοχή",
+  "pos": "noun",
+  "gender": "f",
+  "en": "welcome; reception",
+  "tr": "karşılama; resepsiyon",
+  "example": {
+   "el": "Στο νέο σχολείο μάς έκαναν πολύ ζεστή υποδοχή.",
+   "en": "At the new school they gave us a very warm welcome.",
+   "tr": "Yeni okulda bizi çok sıcak karşıladılar."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-kalosorizo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "καλωσορίζω",
+  "lemma": "καλωσορίζω",
+  "pos": "verb",
+  "en": "to welcome",
+  "tr": "karşılamak, hoş geldin demek",
+  "example": {
+   "el": "Ο διευθυντής καλωσόρισε τους καινούριους συναδέλφους.",
+   "en": "The director welcomed the new colleagues.",
+   "tr": "Müdür yeni iş arkadaşlarına hoş geldiniz dedi."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-gnorimia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η γνωριμία",
+  "lemma": "γνωριμία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "acquaintance; getting to know someone",
+  "tr": "tanışma; tanışıklık",
+  "example": {
+   "el": "Η γνωριμία μας έγινε σε ένα μάθημα χορού.",
+   "en": "We got to know each other at a dance class.",
+   "tr": "Bir dans dersinde tanıştık."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-genia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η γενιά",
+  "lemma": "γενιά",
+  "pos": "noun",
+  "gender": "f",
+  "en": "generation",
+  "tr": "kuşak, nesil",
+  "example": {
+   "el": "Η γενιά των γονιών μου μεγάλωσε χωρίς διαδίκτυο.",
+   "en": "My parents' generation grew up without the internet.",
+   "tr": "Anne babamın kuşağı internetsiz büyüdü."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-synoikia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η συνοικία",
+  "lemma": "συνοικία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "district, quarter of a town",
+  "tr": "semt, mahalle",
+  "example": {
+   "el": "Η συνοικία μας έχει πολλά μικρά μαγαζιά.",
+   "en": "Our district has many small shops.",
+   "tr": "Semtimizde çok sayıda küçük dükkân var."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-laos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο λαός",
+  "lemma": "λαός",
+  "pos": "noun",
+  "gender": "m",
+  "en": "a people; nation",
+  "tr": "halk",
+  "example": {
+   "el": "Κάθε λαός έχει τα δικά του τραγούδια.",
+   "en": "Every people has its own songs.",
+   "tr": "Her halkın kendi şarkıları vardır."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-fyli",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η φυλή",
+  "lemma": "φυλή",
+  "pos": "noun",
+  "gender": "f",
+  "en": "tribe; race",
+  "tr": "kabile; ırk",
+  "example": {
+   "el": "Το ντοκιμαντέρ δείχνει τη ζωή μιας φυλής στον Αμαζόνιο.",
+   "en": "The documentary shows the life of a tribe in the Amazon.",
+   "tr": "Belgesel Amazon'daki bir kabilenin yaşamını gösteriyor."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-nomadikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "νομαδικός",
+  "lemma": "νομαδικός",
+  "pos": "adjective",
+  "en": "nomadic",
+  "tr": "göçebe",
+  "example": {
+   "el": "Παλιά αυτοί οι βοσκοί ζούσαν νομαδική ζωή.",
+   "en": "In the old days these shepherds lived a nomadic life.",
+   "tr": "Eskiden bu çobanlar göçebe hayatı sürerdi."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-politismos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο πολιτισμός",
+  "lemma": "πολιτισμός",
+  "pos": "noun",
+  "gender": "m",
+  "en": "civilisation; culture",
+  "tr": "uygarlık; kültür",
+  "example": {
+   "el": "Στο μουσείο μαθαίνουμε για τον πολιτισμό της περιοχής.",
+   "en": "At the museum we learn about the culture of the region.",
+   "tr": "Müzede bölgenin kültürünü öğreniyoruz."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-dialektos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η διάλεκτος",
+  "lemma": "διάλεκτος",
+  "pos": "noun",
+  "gender": "f",
+  "en": "dialect",
+  "tr": "lehçe",
+  "example": {
+   "el": "Στο χωριό της μιλάνε ακόμα μια παλιά διάλεκτο.",
+   "en": "In her village they still speak an old dialect.",
+   "tr": "Köyünde hâlâ eski bir lehçe konuşuyorlar."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-profora",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η προφορά",
+  "lemma": "προφορά",
+  "pos": "noun",
+  "gender": "f",
+  "en": "accent; pronunciation",
+  "tr": "aksan; telaffuz",
+  "example": {
+   "el": "Από την προφορά του κατάλαβα ότι είναι Κρητικός.",
+   "en": "From his accent I realised he is Cretan.",
+   "tr": "Aksanından Giritli olduğunu anladım."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-evropaios",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο Ευρωπαίος",
+  "lemma": "Ευρωπαίος",
+  "pos": "noun",
+  "gender": "m",
+  "en": "European (fem. η Ευρωπαία)",
+  "tr": "Avrupalı (dişili: η Ευρωπαία)",
+  "example": {
+   "el": "Ως Ευρωπαίος, ο φίλος μου μπορεί να δουλέψει σε πολλές χώρες.",
+   "en": "As a European, my friend can work in many countries.",
+   "tr": "Arkadaşım Avrupalı olduğu için birçok ülkede çalışabilir."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-athinaios",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο Αθηναίος",
+  "lemma": "Αθηναίος",
+  "pos": "noun",
+  "gender": "m",
+  "en": "Athenian (fem. η Αθηναία)",
+  "tr": "Atinalı (dişili: η Αθηναία)",
+  "example": {
+   "el": "Τον Αύγουστο πολλοί Αθηναίοι φεύγουν για τα νησιά.",
+   "en": "In August many Athenians leave for the islands.",
+   "tr": "Ağustosta birçok Atinalı adalara gider."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-kafetzis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο καφετζής",
+  "lemma": "καφετζής",
+  "pos": "noun",
+  "gender": "m",
+  "en": "keeper of a traditional coffee house",
+  "tr": "kahveci",
+  "example": {
+   "el": "Ο καφετζής έφερε δύο ελληνικούς στο τραπέζι μας.",
+   "en": "The coffee-house keeper brought two Greek coffees to our table.",
+   "tr": "Kahveci masamıza iki Yunan kahvesi getirdi."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-varkaris",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο βαρκάρης",
+  "lemma": "βαρκάρης",
+  "pos": "noun",
+  "gender": "m",
+  "en": "boatman",
+  "tr": "kayıkçı",
+  "example": {
+   "el": "Ο βαρκάρης μάς πήγε σε μια μικρή παραλία.",
+   "en": "The boatman took us to a small beach.",
+   "tr": "Kayıkçı bizi küçük bir plaja götürdü."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-psaradiko",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το ψαράδικο",
+  "lemma": "ψαράδικο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "fish shop",
+  "tr": "balıkçı dükkânı",
+  "example": {
+   "el": "Το ψαράδικο της γειτονιάς κλείνει νωρίς το Σάββατο.",
+   "en": "The local fish shop closes early on Saturdays.",
+   "tr": "Mahalledeki balıkçı cumartesi erken kapanıyor."
+  },
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-q-nino",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Γιατί έφυγε η Νίνο από τη Γεωργία;",
+   "en": "Why did Nino leave Georgia?",
+   "tr": "Nino Gürcistan'dan neden ayrıldı?"
+  },
+  "options": [
+   "Γιατί ήθελε να σπουδάσει στη Θεσσαλονίκη.",
+   "Γιατί ο μισθός της δεν έφτανε.",
+   "Γιατί η κόρη της ζούσε ήδη στην Ελλάδα."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "Nino says: «ο μισθός δεν έφτανε». Her daughter stayed in Georgia.",
+   "tr": "Nino «ο μισθός δεν έφτανε» (maaş yetmiyordu) diyor. Kızı ise Gürcistan'da kaldı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Ο Μανώλης γεννήθηκε στη Θεσσαλονίκη.",
+    "en": "Manolis was born in Thessaloniki.",
+    "tr": "Manolis Selanik'te doğdu.",
+    "answer": true
+   },
+   {
+    "el": "Ο παππούς του Μανώλη έμενε στις Σέρρες όταν γνώρισε τη γιαγιά του.",
+    "en": "Manolis's grandfather was living in Serres when he met his grandmother.",
+    "tr": "Manolis'in dedesi, büyükannesiyle tanıştığında Serez'de oturuyordu.",
+    "answer": false
+   },
+   {
+    "el": "Η κόρη της Νίνο ήρθε στην Ελλάδα μαζί της.",
+    "en": "Nino's daughter came to Greece with her.",
+    "tr": "Nino'nun kızı Yunanistan'a onunla birlikte geldi.",
+    "answer": false
+   },
+   {
+    "el": "Ο παππούς του Ανδρέα δούλευε με τη βάρκα του.",
+    "en": "Andreas's grandfather worked with his boat.",
+    "tr": "Andreas'ın dedesi kayığıyla çalışırdı.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "It was the grandmother who lived in Serres; he only went there to play at a wedding. Nino's daughter «παρέμεινε στη Γεωργία».",
+   "tr": "Serez'de oturan büyükanneydi; dede oraya yalnızca düğünde çalmaya gitmişti. Nino'nun kızı «παρέμεινε στη Γεωργία» (Gürcistan'da kaldı)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-try-aorist",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.aorist",
+   "verb.passive"
+  ],
+  "text": "Η Σοφία {1} στην Ελλάδα πριν από πέντε χρόνια. Εμείς {2} στην Καβάλα, αλλά μεγαλώσαμε εδώ. Οι παππούδες μου {3} στη Θεσσαλονίκη το 1960.",
+  "answer": {
+   "1": [
+    "ήρθε"
+   ],
+   "2": [
+    "γεννηθήκαμε"
+   ],
+   "3": [
+    "εγκαταστάθηκαν"
+   ]
+  },
+  "options": {
+   "1": [
+    "ήρθε",
+    "ήρθα",
+    "έρθει"
+   ],
+   "2": [
+    "γεννηθήκαμε",
+    "γεννήθηκαμε",
+    "γεννηθήκατε"
+   ],
+   "3": [
+    "εγκαταστάθηκαν",
+    "εγκαταστάθηκε",
+    "εγκατασταθούν"
+   ]
+  },
+  "translation": {
+   "en": "Sofia came to Greece five years ago. We were born in Kavala, but we grew up here. My grandparents settled in Thessaloniki in 1960.",
+   "tr": "Sofia beş yıl önce Yunanistan'a geldi. Biz Kavala'da doğduk ama burada büyüdük. Büyükannemle dedem 1960'ta Selanik'e yerleşti."
+  },
+  "explain": {
+   "en": "1: one finished arrival, 3rd person singular: ήρθε. 2: εμείς, and the stress moves to stay third from the end: γεννηθήκαμε. 3: plural subject, finished event: εγκαταστάθηκαν.",
+   "tr": "1: bitmiş tek olay, tekil 3. kişi: ήρθε. 2: εμείς; vurgu sondan üçüncü heceye kayar: γεννηθήκαμε. 3: çoğul özne, bitmiş olay: εγκαταστάθηκαν."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-try-compound",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.aorist"
+  ],
+  "text": "Χθες ο Πέτρος {1} το συμβόλαιο. Πέρσι εμείς {2} τις ιστορίες των γειτόνων μας. Δεν ξέρω τι {3} εκείνο το βράδυ.",
+  "answer": {
+   "1": [
+    "υπέγραψε"
+   ],
+   "2": [
+    "καταγράψαμε"
+   ],
+   "3": [
+    "συνέβη"
+   ]
+  },
+  "options": {
+   "1": [
+    "υπέγραψε",
+    "υποέγραψε",
+    "υπογράψει"
+   ],
+   "2": [
+    "καταγράψαμε",
+    "κατεγράψαμε",
+    "καταγράψουμε"
+   ],
+   "3": [
+    "συνέβη",
+    "συμβεί",
+    "συνέβησαν"
+   ]
+  },
+  "translation": {
+   "en": "Yesterday Petros signed the contract. Last year we recorded our neighbours' stories. I don't know what happened that night.",
+   "tr": "Petros dün sözleşmeyi imzaladı. Geçen yıl komşularımızın hikâyelerini kaydettik. O akşam ne olduğunu bilmiyorum."
+  },
+  "explain": {
+   "en": "1: the ε- goes inside and the ο of υπο- drops: υπέγραψε. 2: with εμείς the stress moves forward, so the ε- disappears: καταγράψαμε, not κατεγράψαμε. 3: συνέβη is the past of συμβαίνει, singular with τι.",
+   "tr": "1: ε- fiilin içine girer, υπο- ön ekindeki ο düşer: υπέγραψε. 2: εμείς ile vurgu öne kayar, ε- kaybolur: καταγράψαμε, κατεγράψαμε değil. 3: συνέβη, συμβαίνει fiilinin geçmişidir; τι ile tekil."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-try-imperfect",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.imperfect"
+  ],
+  "text": "Όταν ήμουν παιδί, κάθε καλοκαίρι {1} στο χωριό. Εκεί {2} όλοι σε ένα μικρό σπίτι. Η σκυλίτσα μας {3} Μπίλια.",
+  "answer": {
+   "1": [
+    "πηγαίναμε"
+   ],
+   "2": [
+    "ζούσαμε"
+   ],
+   "3": [
+    "λεγόταν"
+   ]
+  },
+  "options": {
+   "1": [
+    "πηγαίναμε",
+    "πήγαμε",
+    "πηγαίνουμε"
+   ],
+   "2": [
+    "ζούσαμε",
+    "εζούσαμε",
+    "ζήσουμε"
+   ],
+   "3": [
+    "λεγόταν",
+    "ελεγόταν",
+    "λέγονταν"
+   ]
+  },
+  "translation": {
+   "en": "When I was a child, every summer we used to go to the village. There we all lived in a small house. Our little dog was called Bilia.",
+   "tr": "Ben çocukken her yaz köye giderdik. Orada hepimiz küçük bir evde yaşardık. Küçük köpeğimizin adı Bilia'ydı."
+  },
+  "explain": {
+   "en": "1: κάθε καλοκαίρι shows a habit: πηγαίναμε. 2: background; the stress is already third from the end, so no ε-: ζούσαμε. 3: passive imperfect, singular, never with ε-: λεγόταν.",
+   "tr": "1: κάθε καλοκαίρι alışkanlık gösterir: πηγαίναμε. 2: arka plan; vurgu zaten sondan üçüncü hecede, ε- gerekmez: ζούσαμε. 3: edilgen παρατατικός, tekil, ε- almaz: λεγόταν."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-try-aspect",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Όταν η Άννα γνώρισε τον άντρα της, το σπίτι της ήταν στην Πάτρα. Ποια πρόταση το λέει σωστά;",
+   "en": "When Anna met her husband, her home was in Patras. Which sentence says this correctly?",
+   "tr": "Anna kocasıyla tanıştığında evi Patras'taydı. Bunu hangi cümle doğru anlatır?"
+  },
+  "options": [
+   "Η Άννα έμεινε στην Πάτρα όταν γνωρίστηκαν.",
+   "Η Άννα έμενε στην Πάτρα όταν γνωρίστηκαν.",
+   "Η Άννα μένει στην Πάτρα όταν γνωρίστηκαν."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "The living is the background of the meeting, so imperfect: έμενε. «Έμεινε» would mean she stayed on in Patras at that point; the present cannot go with a past meeting.",
+   "tr": "Oturmak tanışmanın arka planıdır, bu yüzden παρατατικός: έμενε. «Έμεινε» o noktada Patras'ta kaldığı anlamına gelir; şimdiki zaman geçmişteki tanışmayla uymaz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-try-shops",
+  "type": "match",
+  "skill": "vocab",
+  "level": "B2",
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω τον άνθρωπο με το μαγαζί του.",
+   "en": "Match each person with their shop.",
+   "tr": "Her kişiyi dükkânıyla eşleştir."
+  },
+  "left": [
+   "ο ψαράς",
+   "ο καφετζής",
+   "ο παπουτσής",
+   "ο σουβλατζής"
+  ],
+  "right": [
+   "το καφενείο",
+   "το σουβλατζίδικο",
+   "το ψαράδικο",
+   "το παπουτσάδικο"
+  ],
+  "answer": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "explain": {
+   "en": "The shop is built on the person: ψαράς → ψαράδικο, παπουτσής → παπουτσάδικο, σουβλατζής → σουβλατζίδικο. Καφετζής goes with καφενείο, an exception.",
+   "tr": "Dükkân adı kişiden türer: ψαράς → ψαράδικο, παπουτσής → παπουτσάδικο, σουβλατζής → σουβλατζίδικο. Καφετζής ise καφενείο ile gider; bu bir istisna."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-prac-story",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω την ιστορία.",
+   "en": "Complete the story.",
+   "tr": "Hikâyeyi tamamla."
+  },
+  "grammar": [
+   "verb.aorist",
+   "verb.imperfect"
+  ],
+  "text": "Η μητέρα μου {1} ήδη στη Δράμα όταν γνώρισε τον πατέρα μου. Εκείνος {2} κάθε Σάββατο για να τη δει. Μια Τρίτη {3} ξαφνικά, με ένα δαχτυλίδι στην τσέπη. Τον επόμενο μήνα {4} και οι δύο στη Θεσσαλονίκη.",
+  "answer": {
+   "1": [
+    "έμενε"
+   ],
+   "2": [
+    "ερχόταν"
+   ],
+   "3": [
+    "ήρθε"
+   ],
+   "4": [
+    "εγκαταστάθηκαν"
+   ]
+  },
+  "options": {
+   "1": [
+    "έμενε",
+    "έμεινε",
+    "μένει"
+   ],
+   "2": [
+    "ερχόταν",
+    "ήρθε",
+    "έρχεται"
+   ],
+   "3": [
+    "ήρθε",
+    "ερχόταν",
+    "έρθει"
+   ],
+   "4": [
+    "εγκαταστάθηκαν",
+    "εγκαταστάθηκε",
+    "εγκατασταθούν"
+   ]
+  },
+  "translation": {
+   "en": "My mother was already living in Drama when she met my father. He used to come every Saturday to see her. One Tuesday he suddenly turned up, with a ring in his pocket. The next month they both settled in Thessaloniki.",
+   "tr": "Annem babamla tanıştığında zaten Drama'da oturuyordu. Babam onu görmek için her cumartesi gelirdi. Bir salı, cebinde bir yüzükle ansızın çıkageldi. Ertesi ay ikisi birlikte Selanik'e yerleşti."
+  },
+  "explain": {
+   "en": "1: ήδη and background: έμενε. 2: κάθε Σάββατο, habit: ερχόταν. 3: μια Τρίτη, ξαφνικά, one event: ήρθε. 4: finished event, plural: εγκαταστάθηκαν.",
+   "tr": "1: ήδη ve arka plan: έμενε. 2: κάθε Σάββατο, alışkanlık: ερχόταν. 3: μια Τρίτη, ξαφνικά, tek olay: ήρθε. 4: bitmiş olay, çoğul: εγκαταστάθηκαν."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-prac-origin",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "noun.gender",
+   "noun.derivation"
+  ],
+  "text": "Η Σάρα είναι από το Σικάγο: είναι {1}. Η Ειρήνη γεννήθηκε στην Αθήνα: είναι {2}. Οι δύο φίλες μου από το Μεξικό είναι {3}.",
+  "answer": {
+   "1": [
+    "Αμερικανίδα"
+   ],
+   "2": [
+    "Αθηναία"
+   ],
+   "3": [
+    "Μεξικανές"
+   ]
+  },
+  "options": {
+   "1": [
+    "Αμερικανίδα",
+    "Αμερικανή",
+    "Αμερικανός"
+   ],
+   "2": [
+    "Αθηναία",
+    "αθηναϊκή",
+    "Αθηναίος"
+   ],
+   "3": [
+    "Μεξικανές",
+    "Μεξικανοί",
+    "Μεξικανών"
+   ]
+  },
+  "translation": {
+   "en": "Sarah is from Chicago: she is American. Irini was born in Athens: she is an Athenian. My two friends from Mexico are Mexicans.",
+   "tr": "Sarah Chicago'lu: Amerikalı. Irini Atina'da doğdu: Atinalı. Meksika'dan iki kız arkadaşım Meksikalı."
+  },
+  "explain": {
+   "en": "The standard feminine of Αμερικανός is Αμερικανίδα. Αθηναίος → Αθηναία; αθηναϊκή is the adjective (an Athenian thing), not a person. Two women: the feminine plural Μεξικανές.",
+   "tr": "Αμερικανός sözcüğünün standart dişili Αμερικανίδα. Αθηναίος → Αθηναία; αθηναϊκή bir sıfattır (Atina'ya ait bir şey), kişi değil. İki kadın: dişil çoğul Μεξικανές."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-prac-words",
+  "type": "gap_bank",
+  "skill": "vocab",
+  "level": "B2",
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldur. İki kelime fazla."
+  },
+  "text": "Ο δήμος οργάνωσε μια βραδιά με θέμα τη {1}: πώς και γιατί φεύγουν οι άνθρωποι από τη χώρα τους. Πρώτη μίλησε μια κυρία που μιλούσε ελληνικά με ξένη {2}. Μετά ένας φοιτητής εξήγησε μερικές λέξεις από τη {3} του νησιού του. Στο τέλος ένας κύριος είπε ότι έχει {4} από τη Σμύρνη και ότι η νέα {5}, τα εγγόνια του, δεν ξέρει αυτές τις ιστορίες.",
+  "bank": [
+   "μετανάστευση",
+   "προφορά",
+   "διάλεκτο",
+   "καταγωγή",
+   "γενιά",
+   "υποδοχή",
+   "συνοικία"
+  ],
+  "answer": {
+   "1": "μετανάστευση",
+   "2": "προφορά",
+   "3": "διάλεκτο",
+   "4": "καταγωγή",
+   "5": "γενιά"
+  },
+  "translation": {
+   "en": "The municipality organised an evening about migration: how and why people leave their country. The first speaker was a lady who spoke Greek with a foreign accent. Then a student explained some words from the dialect of his island. At the end a gentleman said that his family comes from Smyrna and that the young generation, his grandchildren, does not know these stories.",
+   "tr": "Belediye göç konulu bir akşam düzenledi: insanlar ülkelerinden nasıl ve neden ayrılıyor. Önce Yunancayı yabancı bir aksanla konuşan bir hanım söz aldı. Sonra bir öğrenci adasının lehçesinden birkaç kelime açıkladı. Sonunda bir bey aslen İzmirli olduğunu ve genç kuşağın, yani torunlarının, bu hikâyeleri bilmediğini söyledi."
+  },
+  "explain": {
+   "en": "Leaving one's country is μετανάστευση; the way you sound is προφορά; the words of an island belong to a διάλεκτος; «έχω καταγωγή από» says where the family comes from; grandchildren are a γενιά.",
+   "tr": "Ülkeden ayrılmak μετανάστευση; konuşurken duyulan ses προφορά; adaya özgü kelimeler bir διάλεκτος; «έχω καταγωγή από» ailenin nereden geldiğini söyler; torunlar bir γενιά."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-prac-habit-event",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Συνήθεια ή ένα γεγονός; Βάζω κάθε πρόταση στη σωστή ομάδα.",
+   "en": "A habit or a single event? Put each sentence in the right group.",
+   "tr": "Alışkanlık mı, tek bir olay mı? Her cümleyi doğru gruba koy."
+  },
+  "categories": [
+   "συνήθεια",
+   "ένα γεγονός"
+  ],
+  "items": [
+   "Κάθε Κυριακή τρώγαμε όλοι μαζί.",
+   "Το 2004 ήρθαμε στην Ελλάδα.",
+   "Στο σπίτι μιλούσαμε δύο γλώσσες.",
+   "Ξαφνικά χτύπησε η πόρτα.",
+   "Ο παππούς άνοιγε το μαγαζί στις έξι.",
+   "Η αδελφή μου γεννήθηκε τον Μάιο."
+  ],
+  "answer": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "The imperfect (τρώγαμε, μιλούσαμε, άνοιγε) shows what happened again and again; the aorist (ήρθαμε, χτύπησε, γεννήθηκε) shows one finished event.",
+   "tr": "Παρατατικός (τρώγαμε, μιλούσαμε, άνοιγε) tekrar tekrar olanı gösterir; αόριστος (ήρθαμε, χτύπησε, γεννήθηκε) bitmiş tek olayı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-speak-origin",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "exam_task": "b2keg.speaking.interview",
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Απαντήστε στις ερωτήσεις.",
+   "en": "Answer the questions.",
+   "tr": "Soruları cevaplayın."
+  },
+  "prompt": {
+   "el": "Πού γεννηθήκατε; Από πού κατάγεται η οικογένειά σας; Πότε και γιατί αρχίσατε να μαθαίνετε ελληνικά;",
+   "en": "Where were you born? Where does your family come from? When and why did you start learning Greek?",
+   "tr": "Nerede doğdunuz? Aileniz aslen nereli? Yunanca öğrenmeye ne zaman ve neden başladınız?"
+  },
+  "seconds": 60,
+  "model": {
+   "el": "Γεννήθηκα στη Σμύρνη. Η οικογένεια του πατέρα μου κατάγεται από την Κρήτη: ο προπάππους μου ήρθε στη Σμύρνη πριν από εκατό χρόνια. Άρχισα να μαθαίνω ελληνικά πριν από δύο χρόνια, γιατί η γιαγιά μου έλεγε συχνά ελληνικές λέξεις και ήθελα να τις καταλαβαίνω.",
+   "en": "I was born in Izmir. My father's family comes from Crete: my great-grandfather came to Izmir a hundred years ago. I started learning Greek two years ago, because my grandmother often used Greek words and I wanted to understand them.",
+   "tr": "İzmir'de doğdum. Babamın ailesi aslen Giritli: büyük dedem yüz yıl önce İzmir'e gelmiş. Yunanca öğrenmeye iki yıl önce başladım, çünkü büyükannem sık sık Yunanca kelimeler söylerdi ve onları anlamak istiyordum."
+  },
+  "useful": [
+   "Γεννήθηκα στ…",
+   "Η οικογένειά μου κατάγεται από…",
+   "Εγκαταστάθηκαν στ…",
+   "Άρχισα πριν από… χρόνια, γιατί…"
+  ],
+  "explain": {
+   "en": "Answer all three questions with full sentences and add one detail. Use the aorist for events and the imperfect for what used to happen.",
+   "tr": "Üç soruyu da tam cümlelerle cevaplayın ve bir ayrıntı ekleyin. Olaylar için αόριστος, eskiden olagelenler için παρατατικός kullanın."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-speak-childhood",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "exam_task": "b2keg.speaking.interview",
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Απαντήστε στις ερωτήσεις.",
+   "en": "Answer the questions.",
+   "tr": "Soruları cevaplayın."
+  },
+  "prompt": {
+   "el": "Πού μένατε όταν ήσασταν παιδί; Τι κάνατε συνήθως το καλοκαίρι; Θυμάστε ένα καλοκαίρι που ήταν διαφορετικό;",
+   "en": "Where did you live as a child? What did you usually do in summer? Do you remember a summer that was different?",
+   "tr": "Çocukken nerede oturuyordunuz? Yazın genellikle ne yapardınız? Farklı geçen bir yaz hatırlıyor musunuz?"
+  },
+  "seconds": 60,
+  "model": {
+   "el": "Όταν ήμουν παιδί, μέναμε σε μια μικρή πολυκατοικία στην Άγκυρα. Κάθε καλοκαίρι πηγαίναμε στη γιαγιά μου, κοντά στη θάλασσα, και έπαιζα όλη μέρα με τα ξαδέλφια μου. Μια χρονιά όμως έσπασα το χέρι μου και δεν μπήκα καθόλου στο νερό.",
+   "en": "When I was a child, we lived in a small block of flats in Ankara. Every summer we used to go to my grandmother's, near the sea, and I played all day with my cousins. One year, though, I broke my arm and did not go into the water at all.",
+   "tr": "Çocukken Ankara'da küçük bir apartmanda otururduk. Her yaz deniz kenarındaki büyükanneme gider, bütün gün kuzenlerimle oynardım. Ama bir yıl kolumu kırdım ve suya hiç girmedim."
+  },
+  "useful": [
+   "Όταν ήμουν παιδί,…",
+   "Κάθε καλοκαίρι…",
+   "Συνήθως…",
+   "Μια χρονιά όμως…"
+  ],
+  "explain": {
+   "en": "The first two questions ask for habits (imperfect); the last asks for one event (aorist). Make the switch clear.",
+   "tr": "İlk iki soru alışkanlık ister (παρατατικός), sonuncusu tek bir olay (αόριστος). Geçişi belli edin."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch01-speak-photo",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "topics": [
+   "unit:b2-01",
+   "stage:b2-01"
+  ],
+  "rubric": {
+   "el": "Περιγράψτε τη φωτογραφία και μαντέψτε.",
+   "en": "Describe the photo and guess.",
+   "tr": "Fotoğrafı betimleyin ve tahmin yürütün."
+  },
+  "prompt": {
+   "el": "Φανταστείτε αυτή τη φωτογραφία: ένα λιμάνι, ένας άντρας, μια γυναίκα με ένα μωρό και τρεις βαλίτσες. Τι βλέπετε; Τι νομίζετε ότι έγινε; Για ποιο θέμα θα μιλάει ένα κείμενο με αυτή τη φωτογραφία;",
+   "en": "Imagine this photo: a port, a man, a woman with a baby and three suitcases. What do you see? What do you think happened? What will a text with this photo be about?",
+   "tr": "Şu fotoğrafı hayal edin: bir liman, bir adam, kucağında bebek olan bir kadın ve üç bavul. Ne görüyorsunuz? Sizce ne oldu? Bu fotoğrafın yer aldığı bir metin ne anlatacak?"
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Στη φωτογραφία βλέπουμε μια οικογένεια σε ένα λιμάνι. Η γυναίκα κρατάει το μωρό και δίπλα στον άντρα υπάρχουν τρεις βαλίτσες. Μάλλον μόλις έφτασαν με το πλοίο. Νομίζω ότι το κείμενο θα μιλάει για τη μετανάστευση και για τις δυσκολίες των πρώτων χρόνων.",
+   "en": "In the photo we see a family at a port. The woman is holding the baby and next to the man there are three suitcases. They have probably just arrived by ship. I think the text will be about migration and the difficulties of the first years.",
+   "tr": "Fotoğrafta limanda bir aile görüyoruz. Kadın bebeği tutuyor, adamın yanında üç bavul var. Büyük ihtimalle gemiyle yeni geldiler. Bence metin göçü ve ilk yılların zorluklarını anlatacak."
+  },
+  "useful": [
+   "Στη φωτογραφία βλέπουμε…",
+   "Μάλλον…",
+   "Μπορεί να…",
+   "Νομίζω ότι το κείμενο θα μιλάει για…"
+  ],
+  "explain": {
+   "en": "First say what is there, then guess what happened (aorist), then predict the topic of the text.",
+   "tr": "Önce ne olduğunu söyleyin, sonra ne olduğunu tahmin edin (αόριστος), en son metnin konusunu öngörün."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-01",
+   "by": "opus-draft"
+  }
+ }
+]

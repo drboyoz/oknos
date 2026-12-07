@@ -77,7 +77,7 @@ def _exam_of(entry: coachfiles.WatchEntry, bps: dict) -> str | None:
 def inputs(conn: sqlite3.Connection, profile: dict, readiness: dict | None = None) -> dict:
     """What the coach must base the plan on. Never invents a date: only watch.json's."""
     today = db.today()
-    bps = exams.load_blueprints()
+    bps = exams.tracked(profile)
     p = pace(conn, today)
     budget = budget_minutes_week(profile)
     watch = coachfiles.watch()

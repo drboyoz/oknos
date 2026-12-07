@@ -1,0 +1,1442 @@
+[
+ {
+  "id": "ch10-gymnazomai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "γυμνάζομαι",
+  "pos": "verb",
+  "en": "to exercise, to work out",
+  "tr": "spor yapmak, egzersiz yapmak",
+  "lemma": "γυμνάζομαι",
+  "example": {
+   "el": "Γυμνάζομαι τρεις φορές την εβδομάδα.",
+   "en": "I work out three times a week.",
+   "tr": "Haftada üç kez spor yapıyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-gymnastirio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το γυμναστήριο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "gym",
+  "tr": "spor salonu",
+  "lemma": "γυμναστήριο",
+  "example": {
+   "el": "Το γυμναστήριο κλείνει στις έντεκα.",
+   "en": "The gym closes at eleven.",
+   "tr": "Spor salonu on birde kapanıyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-athlima",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το άθλημα",
+  "pos": "noun",
+  "gender": "n",
+  "en": "sport",
+  "tr": "spor dalı",
+  "lemma": "άθλημα",
+  "example": {
+   "el": "Ποιο άθλημα σου αρέσει;",
+   "en": "Which sport do you like?",
+   "tr": "Hangi spor dalını seviyorsun?"
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-askisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η άσκηση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "exercise",
+  "tr": "egzersiz; alıştırma",
+  "lemma": "άσκηση",
+  "example": {
+   "el": "Η άσκηση κάνει καλό στην καρδιά.",
+   "en": "Exercise is good for the heart.",
+   "tr": "Egzersiz kalbe iyi gelir."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-proponisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η προπόνηση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "training session, workout",
+  "tr": "antrenman",
+  "lemma": "προπόνηση",
+  "example": {
+   "el": "Έχουμε προπόνηση κάθε Τετάρτη.",
+   "en": "We have training every Wednesday.",
+   "tr": "Her çarşamba antrenmanımız var."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-treximo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το τρέξιμο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "running",
+  "tr": "koşu",
+  "lemma": "τρέξιμο",
+  "example": {
+   "el": "Το πρωί βγαίνω για τρέξιμο.",
+   "en": "In the morning I go out running.",
+   "tr": "Sabahları koşuya çıkıyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-perpatima",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το περπάτημα",
+  "pos": "noun",
+  "gender": "n",
+  "en": "walking",
+  "tr": "yürüyüş, yürüme",
+  "lemma": "περπάτημα",
+  "example": {
+   "el": "Το περπάτημα είναι εύκολη άσκηση.",
+   "en": "Walking is easy exercise.",
+   "tr": "Yürüyüş kolay bir egzersizdir."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-kolympi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το κολύμπι",
+  "pos": "noun",
+  "gender": "n",
+  "en": "swimming",
+  "tr": "yüzme",
+  "lemma": "κολύμπι",
+  "example": {
+   "el": "Το καλοκαίρι πάμε για κολύμπι κάθε απόγευμα.",
+   "en": "In summer we go swimming every afternoon.",
+   "tr": "Yazın her öğleden sonra yüzmeye gideriz."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-podilasia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η ποδηλασία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "cycling",
+  "tr": "bisiklet sporu",
+  "lemma": "ποδηλασία",
+  "example": {
+   "el": "Η ποδηλασία δυναμώνει τα πόδια.",
+   "en": "Cycling strengthens the legs.",
+   "tr": "Bisiklet sporu bacakları güçlendirir."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-diatrofi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η διατροφή",
+  "pos": "noun",
+  "gender": "f",
+  "en": "diet, nutrition (the way one eats)",
+  "tr": "beslenme",
+  "lemma": "διατροφή",
+  "example": {
+   "el": "Προσέχω τη διατροφή μου.",
+   "en": "I'm careful about my diet.",
+   "tr": "Beslenmeme dikkat ediyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-diaita",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η δίαιτα",
+  "pos": "noun",
+  "gender": "f",
+  "en": "diet (to lose weight or for health)",
+  "tr": "diyet, rejim",
+  "lemma": "δίαιτα",
+  "example": {
+   "el": "Από τη Δευτέρα κάνω δίαιτα.",
+   "en": "I'm going on a diet from Monday.",
+   "tr": "Pazartesiden itibaren rejim yapıyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-diaitologos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο/η διαιτολόγος",
+  "pos": "noun",
+  "en": "dietitian",
+  "tr": "diyetisyen",
+  "lemma": "διαιτολόγος",
+  "example": {
+   "el": "Έχω ραντεβού με τη διαιτολόγο την Πέμπτη.",
+   "en": "I have an appointment with the dietitian on Thursday.",
+   "tr": "Perşembe günü diyetisyenle randevum var."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-thermida",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η θερμίδα",
+  "pos": "noun",
+  "gender": "f",
+  "en": "calorie",
+  "tr": "kalori",
+  "lemma": "θερμίδα",
+  "example": {
+   "el": "Αυτό το γλυκό έχει πολλές θερμίδες.",
+   "en": "This dessert has a lot of calories.",
+   "tr": "Bu tatlının kalorisi yüksek."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-lipos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το λίπος",
+  "pos": "noun",
+  "gender": "n",
+  "en": "fat",
+  "tr": "yağ (hayvansal yağ, vücut yağı)",
+  "lemma": "λίπος",
+  "example": {
+   "el": "Αυτό το κρέας έχει πολύ λίπος.",
+   "en": "This meat has a lot of fat.",
+   "tr": "Bu et çok yağlı."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-ospria",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "τα όσπρια",
+  "pos": "noun",
+  "gender": "n",
+  "en": "pulses (beans, lentils, chickpeas)",
+  "tr": "baklagiller",
+  "lemma": "όσπριο",
+  "example": {
+   "el": "Τρώμε όσπρια δύο φορές την εβδομάδα.",
+   "en": "We eat pulses twice a week.",
+   "tr": "Haftada iki kez baklagil yiyoruz."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-varos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το βάρος",
+  "pos": "noun",
+  "gender": "n",
+  "en": "weight",
+  "tr": "ağırlık, kilo",
+  "lemma": "βάρος",
+  "example": {
+   "el": "Θέλω να χάσω λίγο βάρος.",
+   "en": "I want to lose a little weight.",
+   "tr": "Biraz kilo vermek istiyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-adynatizo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "αδυνατίζω",
+  "pos": "verb",
+  "en": "to lose weight, to get thinner",
+  "tr": "zayıflamak",
+  "lemma": "αδυνατίζω",
+  "example": {
+   "el": "Ο Νίκος αδυνάτισε με το περπάτημα.",
+   "en": "Nikos lost weight by walking.",
+   "tr": "Nikos yürüyüş yaparak zayıfladı."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-ygieinos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "υγιεινός",
+  "pos": "adjective",
+  "en": "healthy, wholesome (food, habits)",
+  "tr": "sağlıklı, sağlığa yararlı",
+  "lemma": "υγιεινός",
+  "example": {
+   "el": "Η Μαρίνα μαγειρεύει πάντα υγιεινά φαγητά.",
+   "en": "Marina always cooks healthy food.",
+   "tr": "Marina hep sağlıklı yemekler pişirir."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-ygeia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η υγεία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "health",
+  "tr": "sağlık",
+  "lemma": "υγεία",
+  "example": {
+   "el": "Το κάπνισμα κάνει κακό στην υγεία.",
+   "en": "Smoking is bad for your health.",
+   "tr": "Sigara sağlığa zararlıdır."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-exetasi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η εξέταση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "medical test; examination",
+  "tr": "tahlil, muayene; sınav",
+  "lemma": "εξέταση",
+  "example": {
+   "el": "Αύριο το πρωί κάνω εξετάσεις αίματος.",
+   "en": "Tomorrow morning I'm having blood tests.",
+   "tr": "Yarın sabah kan tahlili yaptırıyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-kourasi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η κούραση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "tiredness",
+  "tr": "yorgunluk",
+  "lemma": "κούραση",
+  "example": {
+   "el": "Από την κούραση κοιμήθηκα νωρίς.",
+   "en": "I was so tired that I went to sleep early.",
+   "tr": "Yorgunluktan erken uyudum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-symvouli",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η συμβουλή",
+  "pos": "noun",
+  "gender": "f",
+  "en": "piece of advice, tip",
+  "tr": "tavsiye, öğüt",
+  "lemma": "συμβουλή",
+  "example": {
+   "el": "Ευχαριστώ για τη συμβουλή.",
+   "en": "Thanks for the advice.",
+   "tr": "Tavsiyen için teşekkürler."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-symvoulevo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "συμβουλεύω",
+  "pos": "verb",
+  "en": "to advise",
+  "tr": "tavsiye etmek, öğüt vermek",
+  "lemma": "συμβουλεύω",
+  "example": {
+   "el": "Σε συμβουλεύω να κοιμάσαι περισσότερο.",
+   "en": "I advise you to sleep more.",
+   "tr": "Sana daha çok uyumanı tavsiye ederim."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-merikoi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "μερικοί",
+  "pos": "pronoun",
+  "en": "some, a few",
+  "tr": "bazı, birkaç",
+  "lemma": "μερικοί",
+  "example": {
+   "el": "Μερικές φορές πηγαίνω στη δουλειά με τα πόδια.",
+   "en": "Sometimes I walk to work.",
+   "tr": "Bazen işe yürüyerek gidiyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-prosdokimo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το προσδόκιμο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "life expectancy (usually το προσδόκιμο ζωής)",
+  "tr": "beklenen yaşam süresi (genellikle «προσδόκιμο ζωής»)",
+  "lemma": "προσδόκιμο",
+  "example": {
+   "el": "Σήμερα το προσδόκιμο ζωής είναι μεγαλύτερο.",
+   "en": "Life expectancy is higher today.",
+   "tr": "Bugün beklenen yaşam süresi daha uzun."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-q-every-day",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Τι λέει η Στέλλα στον Ανδρέα να κάνει κάθε μέρα;",
+   "en": "What does Stella tell Andreas to do every day?",
+   "tr": "Stella, Andreas'a her gün ne yapmasını söylüyor?"
+  },
+  "options": [
+   "Να περπατάει μισή ώρα.",
+   "Να πηγαίνει στο γυμναστήριο.",
+   "Να κάνει είκοσι λεπτά ποδήλατο."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "She says «να περπατάς μισή ώρα κάθε μέρα». The gym is three times a week, and the twenty minutes on the bike are for today.",
+   "tr": "Stella «να περπατάς μισή ώρα κάθε μέρα» diyor. Spor salonu haftada üç kez, yirmi dakikalık bisiklet ise bugün için."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Η Μαρίνα λέει στον Ανδρέα να τρώει μόνο σαλάτες.",
+    "en": "Marina tells Andreas to eat nothing but salads.",
+    "tr": "Marina, Andreas'a sadece salata yemesini söylüyor.",
+    "answer": false
+   },
+   {
+    "el": "Οι φίλοι θέλουν να πάνε για κολύμπι το Σάββατο.",
+    "en": "The friends want to go swimming on Saturday.",
+    "tr": "Arkadaşlar cumartesi yüzmeye gitmek istiyor.",
+    "answer": true
+   },
+   {
+    "el": "Μετά από έναν μήνα ο Ανδρέας πηγαίνει στο γυμναστήριο τρεις φορές την εβδομάδα.",
+    "en": "After a month Andreas goes to the gym three times a week.",
+    "tr": "Bir ay sonra Andreas haftada üç kez spor salonuna gidiyor.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "Marina says «Όχι τέτοια δίαιτα!». The friends agree on swimming on Saturday morning. Andreas goes to the gym «δύο φορές την εβδομάδα», not three.",
+   "tr": "Marina «Όχι τέτοια δίαιτα!» diyor. Arkadaşlar cumartesi sabahı yüzmekte anlaşıyor. Andreas salona üç değil «δύο φορές την εβδομάδα» gidiyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-try-aspect",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.subjunctive",
+   "verb.aspect"
+  ],
+  "text": "Από αύριο θέλω να {1} κάθε πρωί. Απόψε όμως θέλω μόνο να {2} νωρίς.",
+  "answer": {
+   "1": [
+    "περπατάω",
+    "περπατώ"
+   ],
+   "2": [
+    "κοιμηθώ"
+   ]
+  },
+  "options": {
+   "1": [
+    "περπατάω",
+    "περπατήσω"
+   ],
+   "2": [
+    "κοιμηθώ",
+    "κοιμάμαι"
+   ]
+  },
+  "translation": {
+   "en": "From tomorrow I want to walk every morning. Tonight, though, I just want to get to sleep early.",
+   "tr": "Yarından itibaren her sabah yürümek istiyorum. Ama bu akşam sadece erken uyumak istiyorum."
+  },
+  "explain": {
+   "en": "1: «κάθε πρωί» is a habit, so the continuous: να περπατάω. 2: «απόψε», one occasion, so the simple: να κοιμηθώ.",
+   "tr": "1: «κάθε πρωί» alışkanlık, sürekli biçim: να περπατάω. 2: «απόψε» tek bir sefer, basit biçim: να κοιμηθώ."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-try-suggest",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "ask": {
+   "en": "You want to suggest to a friend, in a friendly way, that you go for a walk. What do you say?",
+   "tr": "Bir arkadaşına dostça, birlikte yürüyüşe çıkmayı önermek istiyorsun. Ne dersin?"
+  },
+  "prompt": {
+   "el": "Τι λέω;",
+   "en": "What do I say?",
+   "tr": "Ne derim?"
+  },
+  "options": [
+   "Γιατί να μην πάμε μια βόλτα;",
+   "Γιατί να πάμε μια βόλτα;",
+   "Να μην πάμε μια βόλτα."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "«Γιατί να μην…;» suggests. «Γιατί να…;» without μην objects (why should we?), and «Να μην πάμε» says not to go.",
+   "tr": "«Γιατί να μην…;» öneridir. *μην* olmadan «Γιατί να…;» itirazdır (niye gidelim?), «Να μην πάμε» ise gitmeyelim demektir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-try-tosos",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.agreement",
+   "clause.result"
+  ],
+  "text": "Χθες έκανε {1} ζέστη που δεν βγήκαμε. Η Ελίνα ήταν {2} κουρασμένη που κοιμήθηκε στις εννιά.",
+  "answer": {
+   "1": [
+    "τόση"
+   ],
+   "2": [
+    "τόσο"
+   ]
+  },
+  "options": {
+   "1": [
+    "τόση",
+    "τόσο",
+    "τόσος"
+   ],
+   "2": [
+    "τόσο",
+    "τόση",
+    "τόσοι"
+   ]
+  },
+  "translation": {
+   "en": "Yesterday it was so hot that we didn't go out. Elina was so tired that she went to sleep at nine.",
+   "tr": "Dün hava o kadar sıcaktı ki dışarı çıkmadık. Elina o kadar yorgundu ki dokuzda uyudu."
+  },
+  "explain": {
+   "en": "1: before the noun ζέστη it agrees: τόση. 2: before an adjective it never changes: τόσο κουρασμένη.",
+   "tr": "1: *ζέστη* isminden önce isme uyar: τόση. 2: sıfattan önce değişmez: τόσο κουρασμένη."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-try-quantity",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.agreement"
+  ],
+  "text": "Στο γυμναστήριό μας {1} γυναίκες κάνουν ποδηλασία. Θέλεις {2} νερό;",
+  "answer": {
+   "1": [
+    "μερικές"
+   ],
+   "2": [
+    "λίγο"
+   ]
+  },
+  "options": {
+   "1": [
+    "μερικές",
+    "μερικοί",
+    "μερικά"
+   ],
+   "2": [
+    "λίγο",
+    "λίγη",
+    "λίγα"
+   ]
+  },
+  "translation": {
+   "en": "At our gym some women do cycling. Would you like a little water?",
+   "tr": "Spor salonumuzda bazı kadınlar bisiklet sporu yapıyor. Biraz su ister misin?"
+  },
+  "explain": {
+   "en": "1: γυναίκες is feminine plural: μερικές. 2: νερό is neuter and uncountable: λίγο.",
+   "tr": "1: *γυναίκες* dişil çoğul: μερικές. 2: *νερό* nötr ve sayılamaz: λίγο."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-try-neuter",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "case.genitive"
+  ],
+  "text": "Ο γιατρός μίλησε για το πρόβλημα του {1} μου. Στο γυμναστήριο σηκώνω μικρά {2}.",
+  "answer": {
+   "1": [
+    "βάρους"
+   ],
+   "2": [
+    "βάρη"
+   ]
+  },
+  "options": {
+   "1": [
+    "βάρους",
+    "βάρου",
+    "βάρος"
+   ],
+   "2": [
+    "βάρη",
+    "βάρος",
+    "βάροι"
+   ]
+  },
+  "translation": {
+   "en": "The doctor talked about my weight problem. At the gym I lift small weights.",
+   "tr": "Doktor kilo sorunumdan bahsetti. Spor salonunda küçük ağırlıklar kaldırıyorum."
+  },
+  "explain": {
+   "en": "1: genitive singular of a neuter in -ος: του βάρους. 2: μικρά is neuter plural: τα βάρη.",
+   "tr": "1: -ος ile biten nötr ismin -in hâli: του βάρους. 2: *μικρά* nötr çoğul: βάρη."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-aspect-sort",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "rubric": {
+   "el": "Βάζω κάθε φράση στη σωστή ομάδα.",
+   "en": "Put each phrase in the right group.",
+   "tr": "Her ifadeyi doğru gruba koy."
+  },
+  "ask": {
+   "en": "Does the form show one single action, or something done again and again?",
+   "tr": "Biçim tek bir eylemi mi, tekrar tekrar yapılan bir şeyi mi gösteriyor?"
+  },
+  "categories": [
+   "Μία φορά",
+   "Πολλές φορές"
+  ],
+  "items": [
+   "να φάω",
+   "να τρώω",
+   "να πηγαίνω",
+   "να πάω",
+   "να γυμναστώ",
+   "να γυμνάζομαι"
+  ],
+  "answer": [
+   0,
+   1,
+   1,
+   0,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "The simple forms (να φάω, να πάω, να γυμναστώ) show one action. The continuous ones (να τρώω, να πηγαίνω, να γυμνάζομαι) look like the present and show repetition.",
+   "tr": "Basit biçimler (να φάω, να πάω, να γυμναστώ) tek eylemi gösterir. Şimdiki zamana benzeyen sürekli biçimler (να τρώω, να πηγαίνω, να γυμνάζομαι) tekrarı gösterir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-aspect-form",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.subjunctive",
+   "verb.aspect"
+  ],
+  "text": "Η γιατρός με συμβούλεψε να μην {1} πια. Αύριο στις εννιά θέλω να {2} στη διαιτολόγο. Τον Μάρτιο άρχισα να {3}.",
+  "answer": {
+   "1": [
+    "καπνίζω"
+   ],
+   "2": [
+    "τηλεφωνήσω"
+   ],
+   "3": [
+    "γυμνάζομαι"
+   ]
+  },
+  "options": {
+   "1": [
+    "καπνίζω",
+    "καπνίσω"
+   ],
+   "2": [
+    "τηλεφωνήσω",
+    "τηλεφωνώ"
+   ],
+   "3": [
+    "γυμνάζομαι",
+    "γυμναστώ"
+   ]
+  },
+  "translation": {
+   "en": "The doctor advised me not to smoke any more. Tomorrow at nine I want to phone the dietitian. In March I started exercising.",
+   "tr": "Doktor bana artık sigara içmememi tavsiye etti. Yarın saat dokuzda diyetisyeni aramak istiyorum. Mart'ta spor yapmaya başladım."
+  },
+  "explain": {
+   "en": "1: «πια» is a lasting change: να μην καπνίζω. 2: one call tomorrow at nine: να τηλεφωνήσω. 3: after αρχίζω always the continuous: να γυμνάζομαι.",
+   "tr": "1: «πια» kalıcı bir değişiklik: να μην καπνίζω. 2: yarın dokuzda tek bir telefon: να τηλεφωνήσω. 3: *αρχίζω*'dan sonra hep sürekli biçim: να γυμνάζομαι."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-suggest-match",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω.",
+   "en": "Match.",
+   "tr": "Eşleştir."
+  },
+  "ask": {
+   "en": "Match each question or suggestion with the reply that fits.",
+   "tr": "Her soruyu ya da öneriyi uygun cevapla eşleştir."
+  },
+  "left": [
+   "Τι να φάω απόψε;",
+   "Ας πάμε τώρα για τρέξιμο!",
+   "Να σου δώσω μια συμβουλή;",
+   "Γιατί να μην ξεκινήσουμε κολύμπι;"
+  ],
+  "right": [
+   "Ναι, σε ακούω.",
+   "Γιατί εγώ δεν ξέρω να κολυμπάω!",
+   "Μια σαλάτα με όσπρια.",
+   "Με τέτοια ζέστη; Όχι, ευχαριστώ."
+  ],
+  "answer": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "«Τι να φάω;» asks for a food; the running plan is turned down because of the heat; an offer of advice gets «σε ακούω»; the swimming suggestion gets a reason against it.",
+   "tr": "«Τι να φάω;» bir yemek ister; koşu önerisi sıcak yüzünden geri çevrilir; tavsiye teklifine «σε ακούω» denir; yüzme önerisine karşı bir sebep söylenir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-result-match",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω τα δύο μέρη κάθε πρότασης.",
+   "en": "Match the two halves of each sentence.",
+   "tr": "Cümlelerin iki yarısını eşleştir."
+  },
+  "left": [
+   "Έφαγα τόσο πολύ",
+   "Η Άννα έτρεξε τόσο γρήγορα",
+   "Είχαμε τόση δουλειά",
+   "Το νερό ήταν τόσο κρύο"
+  ],
+  "right": [
+   "που δεν μπήκε κανείς στη θάλασσα.",
+   "που με πονούσε το στομάχι.",
+   "που φύγαμε από το γραφείο στις δέκα το βράδυ.",
+   "που έφτασε πρώτη."
+  ],
+  "answer": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "explain": {
+   "en": "Each «που» clause is the result: eating too much → stomach ache; running fast → first place; much work → leaving late; cold water → nobody went in.",
+   "tr": "Her «που» cümlesi sonucu söyler: çok yemek → mide ağrısı; hızlı koşmak → birincilik; çok iş → geç çıkmak; soğuk su → kimsenin girmemesi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-neuter-form",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "case.genitive",
+   "syntax.agreement"
+  ],
+  "text": "Έκανα πολλά {1} στη διατροφή μου. Αυτό το τυρί έχει πολύ {2}. Περπατήσαμε στα μονοπάτια του {3}.",
+  "answer": {
+   "1": [
+    "λάθη"
+   ],
+   "2": [
+    "λίπος"
+   ],
+   "3": [
+    "δάσους"
+   ]
+  },
+  "options": {
+   "1": [
+    "λάθη",
+    "λάθος",
+    "λάθους"
+   ],
+   "2": [
+    "λίπος",
+    "λίπους",
+    "λίπη"
+   ],
+   "3": [
+    "δάσους",
+    "δάσου",
+    "δάσος"
+   ]
+  },
+  "translation": {
+   "en": "I made a lot of mistakes in my diet. This cheese has a lot of fat. We walked along the forest paths.",
+   "tr": "Beslenmemde çok hata yaptım. Bu peynirde çok yağ var. Orman patikalarında yürüdük."
+  },
+  "explain": {
+   "en": "1: after πολλά the neuter plural: λάθη. 2: πολύ + singular object: λίπος. 3: after του, the genitive: δάσους.",
+   "tr": "1: *πολλά*'dan sonra nötr çoğul: λάθη. 2: *πολύ* + tekil nesne: λίπος. 3: *του*'dan sonra -in hâli: δάσους."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-read-match-clubs",
+  "type": "match",
+  "skill": "reading",
+  "exam_task": "b1keg.reading.match",
+  "level": "B1",
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "rubric": {
+   "el": "Διαβάζω. Ποια αγγελία ταιριάζει σε κάθε άνθρωπο;",
+   "en": "I read. Which notice suits each person?",
+   "tr": "Okuyorum. Her kişiye hangi ilan uygun?"
+  },
+  "left": [
+   "Η Ράνια είναι τριάντα χρονών και θέλει να μάθει να κολυμπάει.",
+   "Ο Μιχάλης σχολάει αργά και θέλει να γυμνάζεται μετά τις δέκα το βράδυ.",
+   "Η κυρία Δέσποινα είναι εβδομήντα χρονών και θέλει ήρεμη άσκηση με παρέα.",
+   "Ο Στέφανος αγαπάει το βουνό και είναι ελεύθερος μόνο τις Κυριακές.",
+   "Η Άννα θέλει να κάνει άθλημα το Σάββατο μαζί με τα παιδιά της."
+  ],
+  "right": [
+   "«Κορυφή»: πεζοπορία κάθε Κυριακή στα μονοπάτια πάνω από την πόλη.",
+   "«Δύο ρόδες»: βόλτες με ποδήλατο για όλη την οικογένεια, κάθε Σάββατο.",
+   "«Κύμα»: μαθήματα στην πισίνα για μεγάλους, από την αρχή.",
+   "«Καλή παρέα»: περπάτημα και εύκολες ασκήσεις για ανθρώπους πάνω από εξήντα πέντε.",
+   "«Φως»: γυμναστήριο ανοιχτό κάθε μέρα μέχρι τα μεσάνυχτα."
+  ],
+  "answer": [
+   2,
+   4,
+   3,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "Learning to swim → lessons in the pool «από την αρχή»; after ten at night → open until midnight; seventy and gentle exercise → over sixty-five; mountain on Sundays → «Κορυφή»; Saturday with the children → family bike rides.",
+   "tr": "Yüzme öğrenmek → havuzda «από την αρχή» ders; gece ondan sonra → gece yarısına kadar açık salon; yetmiş yaş ve hafif egzersiz → altmış beş yaş üstü; pazar günü dağ → «Κορυφή»; cumartesi çocuklarla → ailece bisiklet turu."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-read-match-diets",
+  "type": "match",
+  "skill": "reading",
+  "exam_task": "b1keg.reading.match",
+  "level": "B1",
+  "topics": [
+   "unit:b1-10",
+   "stage:b1-10"
+  ],
+  "rubric": {
+   "el": "Διαβάζω. Ποιο πρόγραμμα διατροφής ταιριάζει σε κάθε άνθρωπο;",
+   "en": "I read. Which eating plan suits each person?",
+   "tr": "Okuyorum. Her kişiye hangi beslenme programı uygun?"
+  },
+  "left": [
+   "Ο Παύλος θέλει να χάσει βάρος, αλλά δεν αντέχει να πεινάει.",
+   "Η Λίνα δεν τρώει ούτε κρέας ούτε ψάρι.",
+   "Ο Γιώργος δεν μαγειρεύει ποτέ και τρώει πάντα έξω.",
+   "Η Σοφία κάνει δύσκολες προπονήσεις και θέλει περισσότερη δύναμη."
+  ],
+  "right": [
+   "Συμβουλές για το τι να παραγγέλνετε σε εστιατόρια και ταβέρνες.",
+   "Διατροφή για αθλητές, για δυνατό σώμα και πολλή ενέργεια.",
+   "Λίγες θερμίδες, αλλά φαγητό πέντε φορές την ημέρα.",
+   "Συνταγές μόνο με λαχανικά, όσπρια και φρούτα."
+  ],
+  "answer": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "Lose weight without hunger → few calories but food five times a day; no meat or fish → vegetables, pulses and fruit; always eats out → what to order; hard training → the plan for athletes.",
+   "tr": "Aç kalmadan kilo vermek → az kalori ama günde beş kez yemek; et ve balık yememek → sebze, baklagil, meyve; hep dışarıda yemek → ne sipariş edileceği; ağır antrenman → sporcu beslenmesi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-10",
+   "by": "opus-draft"
+  }
+ }
+]

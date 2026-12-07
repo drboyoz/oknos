@@ -210,7 +210,7 @@ class Profile(Loose):
     days_per_week: int | None = Field(default=None, ge=1, le=7)
     name: str | None = None
     goal: str | None = None
-    target_exam: Literal["a2ltr", "b1-keg", "undecided"] | None = None
+    target_exam: Literal["a2ltr", "b1-keg", "b2-keg", "undecided"] | None = None
     target_session: str | None = None
     interests: list[str] = []
     work: str | None = None

@@ -1,0 +1,735 @@
+{
+  "id": "oknos-b2.b2-09",
+  "curriculum": "oknos-b2",
+  "stage": "b2-09",
+  "level": "B2",
+  "title": {
+    "tr": "Konuşan duvarlar: sokak sanatı, ortaçlar ve ilgi cümleleri",
+    "en": "Walls that speak: street art, participles and relative clauses"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde bir duvar resmini betimleyeceksin, kamusal alandaki sanat hakkında görüşünü savunacaksın, kibarca eleştireceksin ve neyin serbest, neyin yasak olduğunu söyleyeceksin.\n\nAnahtar nokta: Yunanca uzun cümleleri **ortaçlarla** kurar. Ortaç, fiilden türeyen biçimdir; Türkçedeki *-arak* ya da *-mış* gibi (*βλέποντας, ζωγραφισμένος*). Bir de isimden **sonra** gelen ilgi cümleleri var (*ο τοίχος που…*).",
+          "en": "In this chapter you will describe a mural, defend your view on art in public space, criticise politely, and say what is allowed and what is forbidden.\n\nThe key point: Greek builds longer sentences with **participles** (*βλέποντας, ζωγραφισμένος*) and with relative clauses that come **after** the noun (*ο τοίχος που…*)."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Okumadan önce kendi mahalleni düşün ve yüksek sesle cevap ver:\n*Υπάρχουν τοιχογραφίες ή γκράφιτι στη γειτονιά σου;*\n*Σου αρέσουν; Γιατί;*\n*Πρέπει να επιτρέπονται;*",
+          "en": "Before you read, think about your own neighbourhood and answer aloud:\n*Υπάρχουν τοιχογραφίες ή γκράφιτι στη γειτονιά σου;*\n*Σου αρέσουν; Γιατί;*\n*Πρέπει να επιτρέπονται;*"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Bir gecede beliren resim",
+        "en": "The picture that appeared overnight"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Larnaka'da bir sabah radyo programı. Dinle, sonra oku. [[ποδιά]] önlük, [[ραπτομηχανή]] dikiş makinesi, [[ράβει]] dikiş dikiyor, [[φλαμίνγκο]] flamingo, [[βιτρίνα]] vitrin, [[συνθήματα]] sloganlar, [[στενόμυαλος]] dar kafalı, [[εκ των υστέρων]] sonradan demek.\n\nŞu ifadeler şimdilik kalıp: *Από τη μία … από την άλλη* (bir yandan … öte yandan), *Μου κάνει εντύπωση ότι…* (… dikkatimi çekiyor), *Με όλο τον σεβασμό* (kusura bakmayın ama), *άλλο … και άλλο* (… başka, … başka), *Αρκεί να…* (yeter ki…).",
+          "en": "A morning radio programme in Larnaca. Listen, then read. [[ποδιά]] is an apron, [[ραπτομηχανή]] a sewing machine, [[ράβει]] is sewing, [[φλαμίνγκο]] flamingos, [[βιτρίνα]] a shop window, [[συνθήματα]] slogans, [[στενόμυαλος]] narrow-minded, [[εκ των υστέρων]] after the fact.\n\nThese are set phrases for now: *Από τη μία … από την άλλη* (on the one hand … on the other), *Μου κάνει εντύπωση ότι…* (what strikes me is that…), *Με όλο τον σεβασμό* (with all due respect), *άλλο … και άλλο* (… is one thing, … is another), *Αρκεί να…* (as long as…)."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Sunucu Stella'nın konukları: fabrikanın karşısındaki dükkânın sahibi Pandelis, resim öğrencisi Mirto ve belediye meclisi üyesi Haralambus Hanım.",
+            "en": "Stella, the presenter, has three guests: Pandelis, who owns the shop opposite the factory, Myrto, an art student, and Ms Charalambous, a municipal councillor."
+          },
+          "lines": [
+            {
+              "who": "Στέλλα",
+              "el": "Καλημέρα σας! Χθες το πρωί, ανοίγοντας τα παράθυρά τους, οι κάτοικοι είδαν κάτι που δεν περίμεναν: μια τεράστια τοιχογραφία στον τοίχο του παλιού εργοστασίου. Κύριε Παντελή, τι απεικονίζει;",
+              "tr": "Günaydın! Dün sabah mahalle sakinleri pencerelerini açınca beklemedikleri bir şey gördüler: eski fabrikanın duvarında dev bir duvar resmi. Pandelis Bey, resim neyi gösteriyor?",
+              "en": "Good morning! Yesterday morning, on opening their windows, residents saw something they did not expect: a huge mural on the wall of the old factory. Mr Pandelis, what does it show?"
+            },
+            {
+              "who": "Παντελής",
+              "el": "Μια γυναίκα με μπλε ποδιά, η οποία ράβει σε μια παλιά ραπτομηχανή. Το ύφασμα που βγαίνει από τα χέρια της γίνεται θάλασσα, όπου στέκονται φλαμίνγκο. Βλέποντάς το, έμεινα με το στόμα ανοιχτό.",
+              "tr": "Eski bir dikiş makinesinde dikiş diken mavi önlüklü bir kadın. Ellerinden çıkan kumaş denize dönüşüyor, denizde de flamingolar duruyor. Görünce ağzım açık kaldı.",
+              "en": "A woman in a blue apron who is sewing at an old sewing machine. The cloth coming out of her hands turns into the sea, where flamingos are standing. When I saw it, my mouth fell open."
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Άρα σας αρέσει;",
+              "tr": "Yani beğendiniz?",
+              "en": "So you like it?"
+            },
+            {
+              "who": "Παντελής",
+              "el": "Από τη μία είναι όμορφο, από την άλλη είναι παράνομο. Κανείς δεν ζήτησε άδεια. Αν το δεχτούμε, αύριο όποιος έχει ένα σπρέι θα γράφει ό,τι θέλει στη βιτρίνα μου. Έχω ήδη σβήσει τρεις φορές γκράφιτι!",
+              "tr": "Bir yandan güzel, öte yandan yasa dışı. Kimse izin istemedi. Bunu kabul edersek yarın eline sprey alan herkes vitrinime istediğini yazar. Şimdiye kadar üç kez grafiti sildim!",
+              "en": "On the one hand it is beautiful, on the other it is illegal. Nobody asked for permission. If we accept it, tomorrow anyone with a spray can will write whatever they like on my shop window. I have already cleaned off graffiti three times!"
+            },
+            {
+              "who": "Μυρτώ",
+              "el": "Με όλο τον σεβασμό, άλλο η τοιχογραφία και άλλο η μουτζούρα. Αυτός ο τοίχος ήταν χρόνια γεμάτος συνθήματα γραμμένα βιαστικά. Τώρα οι περαστικοί σταματούν και ρωτούν ποια είναι η γυναίκα.",
+              "tr": "Kusura bakmayın ama duvar resmi başka, karalama başka. Bu duvar yıllarca aceleyle yazılmış sloganlarla doluydu. Şimdi yoldan geçenler durup kadının kim olduğunu soruyor.",
+              "en": "With all due respect, a mural is one thing and a scribble is another. For years this wall was covered in hastily written slogans. Now passers-by stop and ask who the woman is."
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Εσείς, που σπουδάζετε ζωγραφική, τι κριτική θα κάνατε;",
+              "tr": "Resim okuyan biri olarak siz nasıl bir eleştiri yaparsınız?",
+              "en": "You study painting. What would your critique be?"
+            },
+            {
+              "who": "Μυρτώ",
+              "el": "Η ιδέα έχει πρωτοτυπία και η τεχνική είναι εξαιρετική. Κάποιος δούλεψε όλη τη νύχτα, συνδυάζοντας μπογιά, πινέλο και σπρέι. Μου κάνει εντύπωση ότι το πρόσωπο, ζωγραφισμένο με τόση λεπτομέρεια, φαίνεται ζωντανό.",
+              "tr": "Fikir özgün, teknik de olağanüstü. Biri boyayı, fırçayı ve spreyi birlikte kullanarak bütün gece çalışmış. Bu kadar ayrıntıyla yapılmış yüzün canlı gibi görünmesi dikkatimi çekiyor.",
+              "en": "The idea is original and the technique is excellent. Someone worked all night, combining paint, brush and spray. What strikes me is that the face, painted in such detail, looks alive."
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Κυρία Χαραλάμπους, είστε μέλος του δημοτικού συμβουλίου. Τι λέει ο νόμος;",
+              "tr": "Haralambus Hanım, belediye meclisi üyesisiniz. Yasa ne diyor?",
+              "en": "Ms Charalambous, you are a member of the municipal council. What does the law say?"
+            },
+            {
+              "who": "Χαραλάμπους",
+              "el": "Η ζωγραφική σε τοίχους χωρίς άδεια απαγορεύεται. Το εργοστάσιο όμως, το οποίο είναι κλειστό εδώ και είκοσι χρόνια, ανήκει στον δήμο. Μπορούμε λοιπόν να δώσουμε την άδεια εκ των υστέρων.",
+              "tr": "Duvarlara izinsiz resim yapmak yasaktır. Ancak yirmi yıldır kapalı olan fabrika belediyeye ait. Dolayısıyla izni sonradan verebiliriz.",
+              "en": "Painting on walls without permission is forbidden. However, the factory, which has been closed for twenty years, belongs to the municipality. So we can grant permission after the fact."
+            },
+            {
+              "who": "Παντελής",
+              "el": "Και η αισθητική της γειτονιάς; Δίπλα υπάρχουν προστατευόμενα κτίρια. Δεν θέλω να παρεξηγηθώ, αλλά ένα τόσο έντονο μπλε είναι λίγο κουραστικό για το μάτι.",
+              "tr": "Peki mahallenin estetiği? Yanında koruma altındaki binalar var. Yanlış anlaşılmak istemem ama bu kadar keskin bir mavi gözü biraz yoruyor.",
+              "en": "And what about the look of the neighbourhood? There are listed buildings next door. I don't want to be misunderstood, but such a strong blue is a bit tiring on the eye."
+            },
+            {
+              "who": "Μυρτώ",
+              "el": "Σας καταλαβαίνω, αλλά κατά τη γνώμη μου η πόλη δεν είναι μουσείο. Η τέχνη του δρόμου είναι ένα κίνημα που θέλει να φτάνει στο μεγάλο κοινό. Σε μια γκαλερί το έργο το βλέπουν λίγοι· ο δρόμος το εκθέτει σε όλους.",
+              "tr": "Sizi anlıyorum ama bence şehir müze değil. Sokak sanatı geniş kitlelere ulaşmak isteyen bir akım. Galeride eseri az kişi görür; sokak onu herkese sergiler.",
+              "en": "I understand you, but in my opinion a city is not a museum. Street art is a movement that wants to reach the general public. In a gallery few people see a work; the street shows it to everyone."
+            },
+            {
+              "who": "Χαραλάμπους",
+              "el": "Προτείνω το εξής: η τοιχογραφία θα μείνει για έναν χρόνο και μετά, έχοντας ακούσει τους κατοίκους, θα αποφασίσουμε.",
+              "tr": "Şunu öneriyorum: resim bir yıl yerinde kalsın; ardından, mahalle sakinlerini dinledikten sonra karar verelim.",
+              "en": "Here is my proposal: the mural will stay for a year, and then, having heard the residents, we will decide."
+            },
+            {
+              "who": "Παντελής",
+              "el": "Μη θέλοντας να φανώ στενόμυαλος, δέχομαι. Αρκεί να μη γεμίσει μουτζούρες ο υπόλοιπος τοίχος.",
+              "tr": "Dar kafalı görünmek istemediğim için kabul ediyorum. Yeter ki duvarın geri kalanı karalamayla dolmasın.",
+              "en": "Not wanting to seem narrow-minded, I accept. As long as the rest of the wall does not fill up with scribbles."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Program bitmeden adının gizli kalmasını isteyen sanatçıdan yazılı bir açıklama geliyor. [[συρτάρι]] çekmece, [[ψηφοφορία]] oylama demek.",
+          "en": "Before the programme ends, a written statement arrives from the artist, who wants to stay anonymous. [[συρτάρι]] is a drawer, [[ψηφοφορία]] a vote."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Stella mesajı canlı yayında okuyor.",
+            "en": "Stella reads the message on air."
+          },
+          "lines": [
+            {
+              "who": "Στέλλα",
+              "el": "Λάβαμε ένα μήνυμα από τον άνθρωπο που ζωγράφισε τον τοίχο και θέλει να μείνει ανώνυμος. Σας το διαβάζω.",
+              "tr": "Duvarı boyayan ve adının gizli kalmasını isteyen kişiden bir mesaj aldık. Size okuyorum.",
+              "en": "We have received a message from the person who painted the wall and wishes to remain anonymous. I'll read it to you."
+            },
+            {
+              "who": "Καλλιτέχνης",
+              "el": "Το δημιούργημα αυτό είναι αφιερωμένο στις γυναίκες του εργοστασίου, ανάμεσα στις οποίες ήταν και η γιαγιά μου. Την έμπνευση μού την έδωσε μια φωτογραφία της, ξεχασμένη σε ένα συρτάρι.",
+              "tr": "Bu eser, aralarında büyükannemin de olduğu fabrika kadınlarına adanmıştır. Bana ilham veren, bir çekmecede unutulup kalmış bir fotoğrafıydı.",
+              "en": "This work is dedicated to the women of the factory, among whom was my grandmother. I was inspired by a photograph of her, forgotten in a drawer."
+            },
+            {
+              "who": "Καλλιτέχνης",
+              "el": "Το εργοστάσιο, όπου ράβονταν κάποτε χιλιάδες πουκάμισα, κινδυνεύει να ξεχαστεί. Ζωγραφίζοντάς το, ήθελα να θυμίσω στην πόλη την ιστορία της.",
+              "tr": "Bir zamanlar binlerce gömleğin dikildiği fabrika unutulma tehlikesi altında. Onu boyayarak şehre kendi tarihini hatırlatmak istedim.",
+              "en": "The factory, where thousands of shirts were once sewn, is in danger of being forgotten. By painting it, I wanted to remind the city of its own history."
+            },
+            {
+              "who": "Καλλιτέχνης",
+              "el": "Ξέρω ότι αυτό που έκανα είναι παράνομο. Δεν υπογράφω, μη θέλοντας να γίνει το όνομά μου πιο σημαντικό από το πρόσωπό της.",
+              "tr": "Yaptığım şeyin yasa dışı olduğunu biliyorum. Adım onun yüzünün önüne geçmesin diye imza atmıyorum.",
+              "en": "I know that what I did is illegal. I am not signing, as I don't want my name to become more important than her face."
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Η ψηφοφορία στο συμβούλιο θα γίνει την Παρασκευή. Όποιος θέλει να πει τη γνώμη του μπορεί να μας γράψει.",
+              "tr": "Meclisteki oylama cuma günü yapılacak. Görüşünü söylemek isteyen herkes bize yazabilir.",
+              "en": "The council will vote on Friday. Anyone who wants to give their opinion can write to us."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Resim betimlemek, görüş belirtmek, kibarca eleştirmek ve izin istemek için işine yarayacak cümleler:",
+          "en": "Useful sentences for describing a picture, giving an opinion, criticising politely and asking for permission:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Στο κέντρο της τοιχογραφίας βλέπουμε μια γυναίκα που ράβει.",
+              "tr": "Duvar resminin ortasında dikiş diken bir kadın görüyoruz.",
+              "en": "In the centre of the mural we see a woman sewing."
+            },
+            {
+              "el": "Προτιμώ τις τοιχογραφίες από τα συνθήματα, γιατί λένε μια ιστορία.",
+              "tr": "Duvar resimlerini sloganlara tercih ederim, çünkü bir hikâye anlatıyorlar.",
+              "en": "I prefer murals to slogans, because they tell a story."
+            },
+            {
+              "el": "Η ιδέα είναι ωραία, αλλά θα προτιμούσα πιο ήρεμα χρώματα.",
+              "tr": "Fikir güzel ama ben daha sakin renkleri tercih ederdim.",
+              "en": "The idea is nice, but I would prefer calmer colours."
+            },
+            {
+              "el": "Με όλο τον σεβασμό, νομίζω ότι ο δήμος βιάστηκε να αποφασίσει.",
+              "tr": "Kusura bakmayın ama bence belediye karar vermekte acele etti.",
+              "en": "With all due respect, I think the municipality rushed its decision."
+            },
+            {
+              "el": "Μπορώ να βγάλω μια φωτογραφία; — Βεβαίως, ελεύθερα.",
+              "tr": "Bir fotoğraf çekebilir miyim? — Tabii, rahatça çekebilirsiniz.",
+              "en": "May I take a photo? — Of course, go ahead."
+            },
+            {
+              "el": "Λυπάμαι, εδώ δεν επιτρέπεται. Απαγορεύεται αυστηρά.",
+              "tr": "Üzgünüm, burada izin verilmiyor. Kesinlikle yasak.",
+              "en": "I'm sorry, it isn't allowed here. It is strictly forbidden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metne göre:",
+          "en": "According to the text:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch09-q-proposal",
+            "oknos-b2/ch09-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "-οντας / -ώντας: nasıl, ne zaman, neden?",
+        "en": "-οντας / -ώντας: how, when, why?"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Etken [[μετοχή]] (ortaç) ana fiilin yanına ikinci bir eylem ekler: **nasıl**, **ne zaman** ya da **neden**. Hiç değişmez. Şimdiki zaman gövdesinden kurulur: **-οντας**; vurgusu sonda olan fiillerde (*-ώ, -άω*) **-ώντας**. Normalde öznesi ana fiilin öznesiyle aynıdır; özne farklıysa *όταν, ενώ, επειδή* ile cümle kur. *-ομαι / -άμαι* ile biten fiillerden (*έρχομαι, φοβάμαι*) bu ortaç yapılmaz.\n\nOlumsuzu *δεν* ile değil, **μη(ν)** ile: ünlüden ve κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ seslerinden önce *μην*, ötekilerden önce *μη*. Daha önce bitmiş bir eylem için **έχοντας** kullan, arkasına *έχω τελειώσει* yapısındaki biçimi koy: *έχοντας τελειώσει, έχοντας δει*.",
+          "en": "The active [[μετοχή]] (participle) adds a second action to the main verb: **how**, **when** or **why**. It never changes. It is built on the present stem: **-οντας**, or **-ώντας** for verbs stressed on the end (*-ώ, -άω*). It normally has the same subject as the main verb; if the subjects differ, use a clause with *όταν, ενώ, επειδή*. Verbs in *-ομαι / -άμαι* (*έρχομαι, φοβάμαι*) have no such form.\n\nIt is negated with **μη(ν)**, not *δεν*: *μην* before a vowel and before κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ, otherwise *μη*. For an action already finished, use **έχοντας** with the form that follows *έχω* in the perfect: *έχοντας τελειώσει, έχοντας δει*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "şimdiki zaman",
+              "en": "present"
+            },
+            {
+              "tr": "ortaç",
+              "en": "participle"
+            },
+            {
+              "tr": "zamirle",
+              "en": "with a pronoun"
+            }
+          ],
+          "rows": [
+            [
+              "βλέπω",
+              "βλέποντας",
+              "βλέποντάς το"
+            ],
+            [
+              "κοιτάζω",
+              "κοιτάζοντας",
+              "κοιτάζοντάς τη"
+            ],
+            [
+              "ρωτάω",
+              "ρωτώντας",
+              "ρωτώντας τον"
+            ],
+            [
+              "λέω",
+              "λέγοντας",
+              "λέγοντάς το"
+            ],
+            [
+              "ακούω",
+              "ακούγοντας",
+              "ακούγοντάς τους"
+            ]
+          ],
+          "note": {
+            "tr": "Zamir ortacın **arkasına** gelir. Vurgu sondan üçüncü hecedeyse ikinci bir vurgu eklenir (*βλέποντάς το*); sondan ikinci hecedeyse eklenmez (*ρωτώντας τον*).",
+            "en": "The pronoun goes **after** the participle. If the stress is on the third syllable from the end, a second accent is added (*βλέποντάς το*); if it is on the second from the end, it is not (*ρωτώντας τον*)."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Δούλευε όλη τη νύχτα, ακούγοντας μουσική.",
+              "tr": "Müzik dinleyerek bütün gece çalıştı.",
+              "en": "They worked all night, listening to music.",
+              "note": {
+                "tr": "nasıl",
+                "en": "how"
+              }
+            },
+            {
+              "el": "Γυρίζοντας από τη δουλειά, είδα την τοιχογραφία.",
+              "tr": "İşten dönerken duvar resmini gördüm.",
+              "en": "On my way back from work, I saw the mural.",
+              "note": {
+                "tr": "ne zaman",
+                "en": "when"
+              }
+            },
+            {
+              "el": "Μην ξέροντας ποιος τη ζωγράφισε, ο δήμος δεν έβαλε πρόστιμο σε κανέναν.",
+              "tr": "Kimin yaptığını bilmediği için belediye kimseye ceza kesmedi.",
+              "en": "Not knowing who had painted it, the municipality did not fine anyone.",
+              "note": {
+                "tr": "neden; [[πρόστιμο]] = para cezası",
+                "en": "why; [[πρόστιμο]] = a fine"
+              }
+            },
+            {
+              "el": "Έχοντας δει το έργο από κοντά, άλλαξα γνώμη.",
+              "tr": "Eseri yakından gördükten sonra fikrimi değiştirdim.",
+              "en": "Having seen the work up close, I changed my mind.",
+              "note": {
+                "tr": "önce biten eylem",
+                "en": "an earlier, finished action"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Edilgen ortaçlar: -μένος ve -όμενος",
+        "en": "Passive participles: -μένος and -όμενος"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu ortaçlar sıfat gibidir: **-ος, -η, -ο** alır ve isimle uyuşur.\n\n**-μένος** bitmiş bir eylemden kalan durumu anlatır: *ζωγραφισμένος* (boyanmış). Edilgen aoristin gövdesinden kurulur (*γράφτηκε → γραμμένος*).\n\n**-όμενος / -ούμενος** şu anda süren şeyi anlatır: *προστατευόμενος* (korunan), *απειλούμενος* (tehdit altındaki). Her fiilden yapılmaz ve çoğu resmî dile aittir; yalnızca karşılaştıklarını kullan.",
+          "en": "These participles behave like adjectives: they take **-ος, -η, -ο** and agree with the noun.\n\n**-μένος** names the state left by a finished action: *ζωγραφισμένος* (painted). It is built on the passive aorist stem (*γράφτηκε → γραμμένος*).\n\n**-όμενος / -ούμενος** names something going on now: *προστατευόμενος* (protected), *απειλούμενος* (threatened). Not every verb has one and many are formal, so use only the ones you have met."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "şimdiki zaman",
+              "en": "present"
+            },
+            {
+              "tr": "edilgen aorist",
+              "en": "passive aorist"
+            },
+            "-μένος"
+          ],
+          "rows": [
+            [
+              "γράφω",
+              "γράφτηκε",
+              "γραμμένος"
+            ],
+            [
+              "κλείνω",
+              "κλείστηκε",
+              "κλεισμένος"
+            ],
+            [
+              "ανοίγω",
+              "ανοίχτηκε",
+              "ανοιγμένος"
+            ],
+            [
+              "ζωγραφίζω",
+              "ζωγραφίστηκε",
+              "ζωγραφισμένος"
+            ],
+            [
+              "απαγορεύω",
+              "απαγορεύτηκε",
+              "απαγορευμένος"
+            ],
+            [
+              "αγαπάω",
+              "αγαπήθηκε",
+              "αγαπημένος"
+            ]
+          ],
+          "note": {
+            "tr": "Ses değişimi: **-φτ- → -μμ-**, **-στ- → -σμ-**, **-χτ- → -γμ-**, **-ευτ- → -ευμ-**, **-θ- → -μ-**. Bazıları ayrıca öğrenilir: *καίω → καμένος*, *κόβω → κομμένος*.",
+            "en": "The sound changes: **-φτ- → -μμ-**, **-στ- → -σμ-**, **-χτ- → -γμ-**, **-ευτ- → -ευμ-**, **-θ- → -μ-**. Some are learned separately: *καίω → καμένος*, *κόβω → κομμένος*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ο τοίχος ήταν γεμάτος λέξεις γραμμένες με μαύρη μπογιά.",
+              "tr": "Duvar siyah boyayla yazılmış sözcüklerle doluydu.",
+              "en": "The wall was full of words written in black paint."
+            },
+            {
+              "el": "Η είσοδος στο εργοστάσιο είναι απαγορευμένη.",
+              "tr": "Fabrikaya giriş yasaktır.",
+              "en": "Entry to the factory is forbidden."
+            },
+            {
+              "el": "Τα φλαμίνγκο της αλυκής είναι προστατευόμενο είδος.",
+              "tr": "Tuz gölündeki flamingolar koruma altındaki bir türdür.",
+              "en": "The flamingos of the salt lake are a protected species.",
+              "note": {
+                "tr": "[[αλυκή]] = tuz gölü",
+                "en": "[[αλυκή]] = salt lake"
+              }
+            },
+            {
+              "el": "Οι ενδιαφερόμενοι μπορούν να κάνουν αίτηση στον δήμο.",
+              "tr": "İlgilenenler belediyeye başvurabilir.",
+              "en": "Those interested can apply to the municipality."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "-μένος mu, -τικός mu? Ortaçtan cümleye",
+        "en": "-μένος or -τικός? From participle to clause"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**-μένος** bir şeyin etkisini **yaşayanı** anlatır: *κουρασμένος* (yorgun). **-τικός** ise o etkiyi **yaratanı** anlatır: *κουραστικός* (yorucu).\n\nOrtacı çoğu zaman *που* cümlesine çevirebilirsin. **-όμενος** için edilgen şimdiki zaman: *ο προστατευόμενος τοίχος = ο τοίχος που προστατεύεται*. **-μένος** için *έχει* + edilgen biçim: *ο ζωγραφισμένος τοίχος = ο τοίχος που έχει ζωγραφιστεί*. Konuşurken *που* cümlesi çoğu zaman daha doğaldır.",
+          "en": "**-μένος** describes the one who **undergoes** something: *κουρασμένος* (tired). **-τικός** describes what **causes** it: *κουραστικός* (tiring).\n\nYou can often turn a participle into a *που* clause. For **-όμενος** use the present passive: *ο προστατευόμενος τοίχος = ο τοίχος που προστατεύεται*. For **-μένος** use *έχει* + the passive form: *ο ζωγραφισμένος τοίχος = ο τοίχος που έχει ζωγραφιστεί*. In speech the *που* clause often sounds more natural."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Hisseden ve hissettiren",
+            "en": "Feeling it and causing it"
+          },
+          "head": [
+            "-μένος",
+            "-τικός"
+          ],
+          "rows": [
+            [
+              "κουρασμένος",
+              "κουραστικός"
+            ],
+            [
+              "ενοχλημένος",
+              "ενοχλητικός"
+            ],
+            [
+              "συγκινημένος",
+              "συγκινητικός"
+            ],
+            [
+              "απογοητευμένος",
+              "απογοητευτικός"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Ortaç ve cümle",
+            "en": "Participle and clause"
+          },
+          "head": [
+            {
+              "tr": "ortaçla",
+              "en": "with a participle"
+            },
+            {
+              "tr": "cümleyle",
+              "en": "with a clause"
+            }
+          ],
+          "rows": [
+            [
+              "ο προστατευόμενος τοίχος",
+              "ο τοίχος που προστατεύεται"
+            ],
+            [
+              "το απειλούμενο κτίριο",
+              "το κτίριο που απειλείται"
+            ],
+            [
+              "ο ζωγραφισμένος τοίχος",
+              "ο τοίχος που έχει ζωγραφιστεί"
+            ],
+            [
+              "η ξεχασμένη φωτογραφία",
+              "η φωτογραφία που έχει ξεχαστεί"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Η συζήτηση ήταν κουραστική και βγήκαμε όλοι κουρασμένοι.",
+              "tr": "Tartışma yorucuydu, hepimiz yorgun çıktık.",
+              "en": "The discussion was tiring and we all came out tired."
+            },
+            {
+              "el": "Είδαμε μια συγκινητική τοιχογραφία και φύγαμε συγκινημένοι.",
+              "tr": "Dokunaklı bir duvar resmi gördük ve duygulanmış halde ayrıldık.",
+              "en": "We saw a moving mural and left feeling moved."
+            },
+            {
+              "el": "Ο θόρυβος τη νύχτα είναι ενοχλητικός· οι κάτοικοι είναι πολύ ενοχλημένοι.",
+              "tr": "Gece gürültüsü rahatsız edici; mahalle sakinleri çok rahatsız.",
+              "en": "The noise at night is annoying; the residents are very annoyed."
+            },
+            {
+              "el": "Τα κτίρια που απειλούνται πρέπει να προστατευτούν.",
+              "tr": "Tehdit altındaki binalar korunmalı.",
+              "en": "The buildings that are under threat must be protected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "İlgi cümleleri: που, ο οποίος, όπου, όποιος",
+        "en": "Relative clauses: που, ο οποίος, όπου, όποιος"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "İlgi cümlesi bir ismi tanımlayan yan cümledir; Türkçedeki *-an, -dığı* yapılarının karşılığıdır. Ama Yunancada isimden **sonra** gelir. Günlük dilde en sık **που** kullanılır ve hiç değişmez.\n\n**ο οποίος** daha resmîdir ve çekilir: cinsiyeti ve sayıyı isimden, hâli ise ilgi cümlesindeki görevinden alır. Edattan sonra onu kullan: *στην οποία, με τον οποίο* (*με που* olmaz). Sahiplikte biçim **sahibe** uyar: *η γυναίκα, το όνομα της οποίας…*\n\nYer için **όπου**. Önünde isim yoksa **όποιος** (kim … ise) ve **ό,τι** (ne … ise). Ek bilgi veren cümle virgülle ayrılır. Henüz bulunmamış, aranan biri için *που να*: *Ψάχνω κάποιον που να ξέρει*.",
+          "en": "A relative clause comes **after** the noun. In everyday speech the usual word is **που**, which never changes.\n\n**ο οποίος** is more formal and declines: it takes gender and number from the noun, but case from its job inside the clause. Use it after a preposition: *στην οποία, με τον οποίο* (never *με που*). For possession the form agrees with the **owner**: *η γυναίκα, το όνομα της οποίας…*\n\nFor places use **όπου**. With no noun before it, use **όποιος** (whoever) and **ό,τι** (whatever). A clause that only adds information is set off by commas. For someone not yet found, use *που να*: *Ψάχνω κάποιον που να ξέρει*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "eril",
+              "en": "masculine"
+            },
+            {
+              "tr": "dişil",
+              "en": "feminine"
+            },
+            {
+              "tr": "nötr",
+              "en": "neuter"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın, tekil",
+                "en": "nom. sg."
+              },
+              "ο οποίος",
+              "η οποία",
+              "το οποίο"
+            ],
+            [
+              {
+                "tr": "tamlayan, tekil",
+                "en": "gen. sg."
+              },
+              "του οποίου",
+              "της οποίας",
+              "του οποίου"
+            ],
+            [
+              {
+                "tr": "belirtme, tekil",
+                "en": "acc. sg."
+              },
+              "τον οποίο",
+              "την οποία",
+              "το οποίο"
+            ],
+            [
+              {
+                "tr": "yalın, çoğul",
+                "en": "nom. pl."
+              },
+              "οι οποίοι",
+              "οι οποίες",
+              "τα οποία"
+            ],
+            [
+              {
+                "tr": "tamlayan, çoğul",
+                "en": "gen. pl."
+              },
+              "των οποίων",
+              "των οποίων",
+              "των οποίων"
+            ],
+            [
+              {
+                "tr": "belirtme, çoğul",
+                "en": "acc. pl."
+              },
+              "τους οποίους",
+              "τις οποίες",
+              "τα οποία"
+            ]
+          ],
+          "note": {
+            "tr": "*Όποιος* sözcüğü de çekilir: *όποιος, όποια, όποιο*. Virgüllü *ό,τι* «ne … ise» demektir; virgülsüz *ότι* «-dığını / -diğini» anlamındaki bağlaçtır.",
+            "en": "*Όποιος* declines too: *όποιος, όποια, όποιο*. *Ό,τι* with a comma means «whatever»; *ότι* without one means «that»."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ο τοίχος που ζωγράφισαν ανήκει στον δήμο.",
+              "tr": "Boyadıkları duvar belediyeye ait.",
+              "en": "The wall they painted belongs to the municipality."
+            },
+            {
+              "el": "Η γειτονιά στην οποία μεγάλωσα έχει αλλάξει πολύ.",
+              "tr": "Büyüdüğüm mahalle çok değişti.",
+              "en": "The neighbourhood in which I grew up has changed a lot."
+            },
+            {
+              "el": "Ο καλλιτέχνης, το όνομα του οποίου δεν ξέρουμε, έστειλε ένα μήνυμα.",
+              "tr": "Adını bilmediğimiz sanatçı bir mesaj gönderdi.",
+              "en": "The artist, whose name we do not know, sent a message."
+            },
+            {
+              "el": "Πάμε στην πλατεία, όπου μαζεύονται οι νέοι ζωγράφοι.",
+              "tr": "Genç ressamların toplandığı meydana gidelim.",
+              "en": "Let's go to the square, where the young painters gather."
+            },
+            {
+              "el": "Όποιος περνάει από εκεί μπορεί να πει ό,τι σκέφτεται.",
+              "tr": "Oradan geçen herkes aklından geçeni söyleyebilir.",
+              "en": "Whoever passes by can say whatever they think."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b2/ch09-toichografia",
+            "oknos-b2/ch09-gkrafiti",
+            "oknos-b2/ch09-moutzoura",
+            "oknos-b2/ch09-sprei",
+            "oknos-b2/ch09-bogia",
+            "oknos-b2/ch09-pinelo",
+            "oknos-b2/ch09-kallitechnis",
+            "oknos-b2/ch09-dimiourgima",
+            "oknos-b2/ch09-apeikonizo",
+            "oknos-b2/ch09-empnefsi",
+            "oknos-b2/ch09-prototypia",
+            "oknos-b2/ch09-aisthitiki",
+            "oknos-b2/ch09-kritiki",
+            "oknos-b2/ch09-koino",
+            "oknos-b2/ch09-ektheto",
+            "oknos-b2/ch09-gkaleri",
+            "oknos-b2/ch09-kinima",
+            "oknos-b2/ch09-perastikos",
+            "oknos-b2/ch09-anonymos",
+            "oknos-b2/ch09-paranomos",
+            "oknos-b2/ch09-adeia",
+            "oknos-b2/ch09-epitrepo",
+            "oknos-b2/ch09-apagorevo",
+            "oknos-b2/ch09-symvoulio"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Tek biçim, birkaç Türkçe ek.** *Gülümseyerek* = χαμογελώντας; *işten dönerken* = γυρίζοντας από τη δουλειά; *onu görünce* = βλέποντάς τον. Ama Türkçede «Ben gelince o çıktı» diyebilirsin; Yunancada özne değiştiği için cümle kur: *Όταν ήρθα, εκείνος έφυγε.*\n\n**-μένος, -mış gibidir:** *γραμμένο* = yazılmış.\n\n**Sıra ters.** «Dün gördüğüm duvar resmi» derken Yunancada önce ismi söyle: *η τοιχογραφία που είδα χθες*.",
+          "en": "**Like the English -ing, but narrower.** *Walking home, I saw it* = *Γυρίζοντας σπίτι, το είδα*. But Greek *-οντας* is not used as an adjective or a noun: *the man painting the wall* is *ο άντρας που βάφει τον τοίχο*, and *painting is fun* uses a noun, *η ζωγραφική*.\n\n**-μένος is close to the past participle:** *γραμμένο* = written.\n\n**No bare gaps.** English can drop the relative word (*the picture I saw*); Greek cannot: *η εικόνα που είδα*."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Dört tipik hata.**\n1. Zamir önde olmaz: *βλέποντάς τον*, *τον βλέποντας* değil.\n2. Edattan sonra *που* olmaz: *με την οποία*, *με που* değil.\n3. *Είμαι κουραστικός* «yorucu biriyim» demektir. Yorgunsan *είμαι κουρασμένος* (ya da *κουρασμένη*) de.\n4. Sahiplikte biçim sahibe uyar: *η ζωγράφος, το έργο της οποίας…*",
+          "en": "**Four typical mistakes.**\n1. The pronoun does not go in front: *βλέποντάς τον*, not *τον βλέποντας*.\n2. No *που* after a preposition: *με την οποία*, not *με που*.\n3. *Είμαι κουραστικός* means «I am tiresome». If you are tired, say *είμαι κουρασμένος* (or *κουρασμένη*).\n4. The possessive agrees with the owner: *η ζωγράφος, το έργο της οποίας…*"
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda.** Okuma bölümündeki bir görevde resmî bir metindeki 12 boşluğa ifade yerleştirirsin; 6 ifade fazladır. Önce paragrafın tamamını oku. Boşluktan önceki isme bak (*στην οποία* mı, *στους οποίους* mu?), sonra ne tür bir ifade gerektiğini düşün: neden mi, karşıtlık mı, sonuç mu? Kullandığın ifadenin üstünü çiz.",
+          "en": "**In the exam.** One reading task asks you to put phrases into 12 gaps in a formal text, with 6 phrases left over. Read the whole paragraph first. Check the noun before the gap (*στην οποία* or *στους οποίους*?), then decide what kind of phrase is needed: a reason, a contrast, a result? Cross out each phrase you use.",
+          "exam_task": "b2keg.reading.gap_phrases"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch09-try-active",
+            "oknos-b2/ch09-try-clitic",
+            "oknos-b2/ch09-try-passive",
+            "oknos-b2/ch09-try-tikos",
+            "oknos-b2/ch09-try-relative"
+          ]
+        }
+      ]
+    }
+  ]
+}

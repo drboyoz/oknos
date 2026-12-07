@@ -910,7 +910,7 @@ def create_app() -> FastAPI:
         finally:
             conn.close()
         mocks["official"] = official.overview(app.state.catalog, mocks["defined"], mocks["runs"])
-        bps = exams.load_blueprints()
+        bps = exams.tracked(profile)
         return {
             "next_step": step,
             "levels": road,

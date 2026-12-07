@@ -1,0 +1,96 @@
+"""The B1 and B2 courses (2026-12-08): B2 as a level, the odd_word task, the courses after the book."""
+
+import json
+
+import pytest
+
+from oknos import checking, curriculum, exams, lint, packs, session
+from oknos.packs import OddWordItem
+
+
+def _odd(**over):
+    data = {"id": "x", "type": "odd_word", "skill": "grammar", "level": "B2", "topics": [],
+            "lines": [{"el": "Γι' αυτό σας παρακαλούμε να μην δεν ανάβετε φακούς.", "answer": "δεν"},
+                      {"el": "Μετά τη δύση απαγορεύεται να η είσοδος να.", "answer": "να"}]}
+    return OddWordItem.model_validate({**data, **over})
+
+
+def test_an_odd_word_line_must_hold_its_answer():
+    with pytest.raises(ValueError, match="not a word of the line"):
+        _odd(lines=[{"el": "Η ομάδα μας ενημερώνει.", "answer": "της"}])
+    item = _odd()
+    assert packs.words_of(item.lines[0].el)[:2] == ["Γι'", "αυτό"]  # an elided word stays one word
+    assert item.right_index(0) == 6
+
+
+def test_an_odd_word_answer_is_a_word_position_per_line():
+    item = _odd()
+    right = checking.check(item, {}, {"answers": [6, 4]})
+    assert right.correct and right.answer == [6, 4]
+    # the same word twice in a line: either one is right; a wrong word is wrong
+    assert checking.check(item, {}, {"answers": [6, 7]}).parts == [True, True]
+    assert checking.check(item, {}, {"answers": [5, 0]}).parts == [False, False]
+    with pytest.raises(checking.CheckError):
+        checking.check(item, {}, {"answers": [6]})
+
+
+def test_an_odd_word_card_cuts_each_line_into_tappable_words():
+    import random
+
+    card = session.task_card("p/x", _odd(), random.Random(1))
+    first = card["lines"][0]
+    assert "".join(p["t"] for p in first) == "Γι' αυτό σας παρακαλούμε να μην δεν ανάβετε φακούς."
+    assert [p["t"] for p in first if p["w"]][6] == "δεν"
+
+
+def test_the_b2_blueprint_loads_with_what_b2_adds_over_b1():
+    bps = exams.load_blueprints()
+    b2 = bps["b2-keg"]
+    assert b2.level == "B2" and b2.total_points == sum(u.points for u in b2.units)
+    assert b2.beyond_a2 and not b2.beyond_b1  # beyond_b1 is read into the one list the app uses
+    assert b2.task("b2keg.use.extra_word")[1].types == ["odd_word"]
+    speaking = b2.unit("speaking")
+    assert [t.points for t in speaking.tasks] == [4, 8, 8] and not any(t.points_verified for t in speaking.tasks)
+
+
+def test_the_b1_and_b2_courses_follow_the_book_and_are_never_the_default(full_catalog):
+    found = curriculum.available(full_catalog)
+    assert found["oknos-b1"].after == "oknos-book" and found["oknos-b2"].after == "oknos-b1"
+    assert curriculum.active(full_catalog).id == "oknos-book"
+
+
+def test_the_book_screen_offers_the_next_course(full_catalog):
+    from oknos import db
+
+    conn = db.open_db()
+    try:
+        out = curriculum.summary(conn, full_catalog)
+    finally:
+        conn.close()
+    assert out["curriculum"] == "oknos-book"
+    assert out["next_course"]["id"] == "oknos-b1" and out["next_course"]["ready"] is False
+
+
+def test_a_learner_can_choose_the_b1_course(full_catalog, open_book):
+    from oknos import settings
+
+    settings.apply({"curriculum": "oknos-b1"}, full_catalog)
+    assert curriculum.active(full_catalog).id == "oknos-b1"
+
+
+def test_a_sigma_before_an_apostrophe_or_a_hyphen_is_not_a_words_end():
+    assert lint.check_text("Δώσ' μου το κινητό. θά-λασ-σα, το θέμα -ησ-") == ([], [])
+    assert lint.check_text("Ο φίλοσ μου")[0]
+
+
+def test_the_b1_and_b2_packs_are_open_and_valid():
+    for pid in ("oknos-b1", "oknos-b2"):
+        manifest = json.loads((packs.paths.CONTENT_DIR / "open" / pid / "pack.json").read_text(encoding="utf-8"))
+        assert manifest["visibility"] == "open" and manifest["licence"] == "CC-BY-SA-4.0"
+
+
+def test_b2_is_tracked_only_by_a_learner_who_aims_at_it():
+    assert "b2-keg" not in exams.tracked({})
+    assert "b2-keg" not in exams.tracked({"target_exam": "b1-keg", "curriculum": "oknos-b1"})
+    assert "b2-keg" in exams.tracked({"target_exam": "b2-keg"})
+    assert "b2-keg" in exams.tracked({"curriculum": "oknos-b2"})

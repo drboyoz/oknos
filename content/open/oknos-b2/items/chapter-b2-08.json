@@ -1,0 +1,1428 @@
+[
+ {
+  "id": "ch08-diastima",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το διάστημα",
+  "lemma": "διάστημα",
+  "pos": "noun",
+  "gender": "n",
+  "en": "space (outer space); interval",
+  "tr": "uzay; aralık",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Ο πρώτος άνθρωπος ταξίδεψε στο διάστημα το 1961.",
+   "en": "The first human travelled into space in 1961.",
+   "tr": "İlk insan 1961'de uzaya gitti."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-sympan",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το σύμπαν",
+  "lemma": "σύμπαν",
+  "pos": "noun",
+  "gender": "n",
+  "en": "universe",
+  "tr": "evren",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Κανείς δεν ξέρει πόσο μεγάλο είναι το σύμπαν.",
+   "en": "Nobody knows how big the universe is.",
+   "tr": "Evrenin ne kadar büyük olduğunu kimse bilmiyor."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-galaxias",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο γαλαξίας",
+  "lemma": "γαλαξίας",
+  "pos": "noun",
+  "gender": "m",
+  "en": "galaxy; the Milky Way",
+  "tr": "galaksi; Samanyolu",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Από το βουνό φαίνεται καθαρά ο γαλαξίας μας.",
+   "en": "From the mountain our galaxy can be seen clearly.",
+   "tr": "Dağdan galaksimiz net biçimde görünüyor."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-planitis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο πλανήτης",
+  "lemma": "πλανήτης",
+  "pos": "noun",
+  "gender": "m",
+  "en": "planet",
+  "tr": "gezegen",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Πρέπει να προστατεύουμε τον πλανήτη μας.",
+   "en": "We must protect our planet.",
+   "tr": "Gezegenimizi korumalıyız."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-selini",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η σελήνη",
+  "lemma": "σελήνη",
+  "pos": "noun",
+  "gender": "f",
+  "en": "moon (scientific or formal; everyday: το φεγγάρι)",
+  "tr": "ay (bilimsel ya da resmî; günlük dilde το φεγγάρι)",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Η σελήνη γυρίζει γύρω από τη Γη.",
+   "en": "The moon goes round the Earth.",
+   "tr": "Ay, Dünya'nın çevresinde döner."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-doryforos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο δορυφόρος",
+  "lemma": "δορυφόρος",
+  "pos": "noun",
+  "gender": "m",
+  "en": "satellite; moon of a planet",
+  "tr": "uydu",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Η Σελήνη είναι ο μοναδικός φυσικός δορυφόρος της Γης.",
+   "en": "The Moon is the Earth's only natural satellite.",
+   "tr": "Ay, Dünya'nın tek doğal uydusudur."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-asteroeidis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο αστεροειδής",
+  "lemma": "αστεροειδής",
+  "pos": "noun",
+  "gender": "m",
+  "en": "asteroid",
+  "tr": "asteroit",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Χθες ένας αστεροειδής πέρασε σχετικά κοντά από τη Γη.",
+   "en": "Yesterday an asteroid passed fairly close to the Earth.",
+   "tr": "Dün bir asteroit Dünya'nın epey yakınından geçti."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-trochia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η τροχιά",
+  "lemma": "τροχιά",
+  "pos": "noun",
+  "gender": "f",
+  "en": "orbit; path",
+  "tr": "yörünge",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Ο δορυφόρος μπήκε σε τροχιά γύρω από τη Γη.",
+   "en": "The satellite went into orbit around the Earth.",
+   "tr": "Uydu Dünya çevresinde yörüngeye oturdu."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-atmosfaira",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ατμόσφαιρα",
+  "lemma": "ατμόσφαιρα",
+  "pos": "noun",
+  "gender": "f",
+  "en": "atmosphere; mood of a place",
+  "tr": "atmosfer; ortam",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Η ατμόσφαιρα της Γης μάς προστατεύει από τον ήλιο.",
+   "en": "The Earth's atmosphere protects us from the sun.",
+   "tr": "Dünya'nın atmosferi bizi güneşten korur."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-asteroskopeio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το αστεροσκοπείο",
+  "lemma": "αστεροσκοπείο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "observatory",
+  "tr": "gözlemevi",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Το αστεροσκοπείο βρίσκεται μακριά από τα φώτα της πόλης.",
+   "en": "The observatory is far from the city lights.",
+   "tr": "Gözlemevi şehrin ışıklarından uzakta."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-tileskopio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το τηλεσκόπιο",
+  "lemma": "τηλεσκόπιο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "telescope",
+  "tr": "teleskop",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Με το τηλεσκόπιο είδαμε τα βουνά του φεγγαριού.",
+   "en": "Through the telescope we saw the mountains of the moon.",
+   "tr": "Teleskopla ayın dağlarını gördük."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-tileskopikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "τηλεσκοπικός",
+  "lemma": "τηλεσκοπικός",
+  "pos": "adjective",
+  "en": "telescopic; done with a telescope",
+  "tr": "teleskopik; teleskopla yapılan",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Οι τηλεσκοπικές παρατηρήσεις γίνονται τη νύχτα.",
+   "en": "Telescopic observations are made at night.",
+   "tr": "Teleskopik gözlemler geceleri yapılır."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-astrofysikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο/η αστροφυσικός",
+  "lemma": "αστροφυσικός",
+  "pos": "noun",
+  "en": "astrophysicist",
+  "tr": "astrofizikçi",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Η αστροφυσικός απάντησε σε όλες τις ερωτήσεις μας.",
+   "en": "The astrophysicist answered all our questions.",
+   "tr": "Astrofizikçi bütün sorularımızı yanıtladı."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-diastimikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "διαστημικός",
+  "lemma": "διαστημικός",
+  "pos": "adjective",
+  "en": "space (of outer space)",
+  "tr": "uzay (uzayla ilgili)",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Η αδελφή μου θέλει να δουλέψει σε διαστημικό πρόγραμμα.",
+   "en": "My sister wants to work on a space programme.",
+   "tr": "Kız kardeşim bir uzay programında çalışmak istiyor."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-diastimoploio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το διαστημόπλοιο",
+  "lemma": "διαστημόπλοιο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "spacecraft; spaceship",
+  "tr": "uzay aracı; uzay gemisi",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Το διαστημόπλοιο έστειλε φωτογραφίες από τον Άρη.",
+   "en": "The spacecraft sent photos from Mars.",
+   "tr": "Uzay aracı Mars'tan fotoğraflar gönderdi."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-exogiinos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "εξωγήινος",
+  "lemma": "εξωγήινος",
+  "pos": "adjective",
+  "en": "extraterrestrial; alien (also as a noun: ο εξωγήινος)",
+  "tr": "dünya dışı; uzaylı (isim olarak: ο εξωγήινος)",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Ο μικρός μου αδελφός ζωγραφίζει συνέχεια εξωγήινους.",
+   "en": "My little brother is always drawing aliens.",
+   "tr": "Küçük kardeşim sürekli uzaylı resmi çiziyor."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-yparxi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ύπαρξη",
+  "lemma": "ύπαρξη",
+  "pos": "noun",
+  "gender": "f",
+  "en": "existence",
+  "tr": "varlık; varoluş",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Οι επιστήμονες ψάχνουν ενδείξεις για την ύπαρξη νερού στον Άρη.",
+   "en": "Scientists are looking for signs of the existence of water on Mars.",
+   "tr": "Bilim insanları Mars'ta suyun varlığına dair belirtiler arıyor."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-anakalypsi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ανακάλυψη",
+  "lemma": "ανακάλυψη",
+  "pos": "noun",
+  "gender": "f",
+  "en": "discovery",
+  "tr": "keşif; buluş",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Αυτή η ανακάλυψη άλλαξε όσα ξέραμε για το σύμπαν.",
+   "en": "This discovery changed what we knew about the universe.",
+   "tr": "Bu keşif evren hakkında bildiklerimizi değiştirdi."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-peirama",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το πείραμα",
+  "lemma": "πείραμα",
+  "pos": "noun",
+  "gender": "n",
+  "en": "experiment",
+  "tr": "deney",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Στο μάθημα κάναμε ένα απλό πείραμα με το φως.",
+   "en": "In class we did a simple experiment with light.",
+   "tr": "Derste ışıkla basit bir deney yaptık."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-theoria",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η θεωρία",
+  "lemma": "θεωρία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "theory",
+  "tr": "teori; kuram",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Η θεωρία είναι ωραία, αλλά χρειαζόμαστε αποδείξεις.",
+   "en": "The theory is nice, but we need proof.",
+   "tr": "Teori güzel ama kanıta ihtiyacımız var."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-pithanotita",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η πιθανότητα",
+  "lemma": "πιθανότητα",
+  "pos": "noun",
+  "gender": "f",
+  "en": "probability; chance",
+  "tr": "olasılık; ihtimal",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Υπάρχει μεγάλη πιθανότητα να βρέξει το βράδυ.",
+   "en": "There is a good chance it will rain tonight.",
+   "tr": "Akşam yağmur yağma olasılığı yüksek."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-ypotheto",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "υποθέτω",
+  "lemma": "υποθέτω",
+  "pos": "verb",
+  "en": "to suppose; to assume",
+  "tr": "varsaymak; sanmak",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Υποθέτω ότι θα έχετε ακούσει τα νέα.",
+   "en": "I suppose you will have heard the news.",
+   "tr": "Sanırım haberi duymuşsunuzdur."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-sygkrouomai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "συγκρούομαι",
+  "lemma": "συγκρούομαι",
+  "pos": "verb",
+  "en": "to collide; to clash (aorist συγκρούστηκα)",
+  "tr": "çarpışmak; çatışmak (αόριστος: συγκρούστηκα)",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Δύο αυτοκίνητα συγκρούστηκαν στη διασταύρωση.",
+   "en": "Two cars collided at the junction.",
+   "tr": "Kavşakta iki araba çarpıştı."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-yposchomai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "υπόσχομαι",
+  "lemma": "υπόσχομαι",
+  "pos": "verb",
+  "en": "to promise (aorist υποσχέθηκα)",
+  "tr": "söz vermek (αόριστος: υποσχέθηκα)",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Υποσχέθηκα στα παιδιά μια εκδρομή στο βουνό.",
+   "en": "I promised the children a trip to the mountain.",
+   "tr": "Çocuklara dağ gezisi sözü verdim."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-yposchesi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η υπόσχεση",
+  "lemma": "υπόσχεση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "promise",
+  "tr": "söz; vaat",
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Έδωσα μια υπόσχεση και θα την κρατήσω.",
+   "en": "I made a promise and I will keep it.",
+   "tr": "Bir söz verdim ve tutacağım."
+  },
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-q-europa",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Σύμφωνα με την Ιφιγένεια, αν υπήρχε ζωή στην Ευρώπη, πώς θα ήταν πιθανότατα;",
+   "en": "According to Ifigenia, if there were life on Europa, what would it most probably be like?",
+   "tr": "İfigenia'ya göre Europa'da yaşam olsaydı büyük olasılıkla nasıl olurdu?"
+  },
+  "options": [
+   "Θα ήταν έξυπνη, με δική της γλώσσα.",
+   "Θα ήταν πολύ απλή, σαν τα βακτήρια.",
+   "Θα έμοιαζε με πράσινα ανθρωπάκια."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "She says «θα ήταν πιθανότατα πολύ απλή, σαν τα βακτήρια». The little green men are Myrto's joke, and she answers «μάλλον όχι».",
+   "tr": "«Θα ήταν πιθανότατα πολύ απλή, σαν τα βακτήρια» diyor. Yeşil adamcıklar Myrto'nun şakası; İfigenia «μάλλον όχι» diye cevaplıyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Η ύπαρξη ζωής έξω από τη Γη έχει ήδη αποδειχτεί.",
+    "en": "The existence of life beyond the Earth has already been proved.",
+    "tr": "Dünya dışında yaşamın varlığı çoktan kanıtlandı.",
+    "answer": false
+   },
+   {
+    "el": "Η Μυρτώ πιστεύει ότι η διαστημική έρευνα δεν αξίζει πάντα τα λεφτά της.",
+    "en": "Myrto believes space research is not always worth its money.",
+    "tr": "Myrto uzay araştırmalarının her zaman parasına değmediğini düşünüyor.",
+    "answer": true
+   },
+   {
+    "el": "Το 2022 ένα διαστημόπλοιο χτύπησε κατά λάθος έναν μικρό αστεροειδή.",
+    "en": "In 2022 a spacecraft hit a small asteroid by accident.",
+    "tr": "2022'de bir uzay aracı küçük bir asteroide yanlışlıkla çarptı.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "Ifigenia says it «δεν έχει αποδειχτεί». Myrto answers «όχι πάντα». The spacecraft hit the asteroid «επίτηδες» (on purpose), not by accident.",
+   "tr": "İfigenia «δεν έχει αποδειχτεί» diyor. Myrto «όχι πάντα» diye cevap veriyor. Uzay aracı asteroide «επίτηδες» (bilerek) çarptı, yanlışlıkla değil."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-try-futperf",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.future_perfect"
+  ],
+  "text": "Ως το 2050 οι επιστήμονες θα έχουν {1} πολλούς πλανήτες. Ως τότε το νέο τηλεσκόπιο θα έχει {2}.",
+  "answer": {
+   "1": [
+    "μελετήσει"
+   ],
+   "2": [
+    "κατασκευαστεί"
+   ]
+  },
+  "options": {
+   "1": [
+    "μελετήσουν",
+    "μελετήσει",
+    "μελετούν"
+   ],
+   "2": [
+    "κατασκευάσει",
+    "κατασκευάζεται",
+    "κατασκευαστεί"
+   ]
+  },
+  "translation": {
+   "en": "By 2050 scientists will have studied many planets. By then the new telescope will have been built.",
+   "tr": "2050'ye kadar bilim insanları birçok gezegeni incelemiş olacak. O zamana kadar yeni teleskop yapılmış olacak."
+  },
+  "explain": {
+   "en": "1: only έχω changes with the person; the second word is the same for all: θα έχουν μελετήσει. 2: the telescope does not build, it is built, so the passive: θα έχει κατασκευαστεί.",
+   "tr": "1: kişiye göre yalnızca έχω değişir, ikinci sözcük aynı kalır: θα έχουν μελετήσει. 2: teleskop yapmaz, yapılır; bu yüzden edilgen: θα έχει κατασκευαστεί."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-try-conditional",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.conditional"
+  ],
+  "text": "Χθες το βράδυ {1} μαζί σας, αλλά είχα δουλειά. Στη θέση σου, {2} την αστροφυσικό.",
+  "answer": {
+   "1": [
+    "θα είχα έρθει"
+   ],
+   "2": [
+    "θα ρωτούσα"
+   ]
+  },
+  "options": {
+   "1": [
+    "θα έχω έρθει",
+    "θα είχα έρθει",
+    "θα έρθω"
+   ],
+   "2": [
+    "θα ρωτούσα",
+    "θα έχω ρωτήσει",
+    "ρώτησα"
+   ]
+  },
+  "translation": {
+   "en": "Last night I would have come with you, but I had work. In your place, I would ask the astrophysicist.",
+   "tr": "Dün akşam sizinle gelecektim ama işim vardı. Senin yerinde olsam astrofizikçiye sorardım."
+  },
+  "explain": {
+   "en": "1: something that did not happen yesterday: θα + pluperfect, θα είχα έρθει. 2: an imagined situation now («στη θέση σου»): θα + imperfect, θα ρωτούσα.",
+   "tr": "1: dün gerçekleşmemiş bir şey: θα + υπερσυντέλικος, θα είχα έρθει. 2: şimdiki hayalî bir durum («στη θέση σου»): θα + παρατατικός, θα ρωτούσα."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-try-real",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Αν … νερό στον πλανήτη, θα το μάθουμε όλοι.",
+   "en": "If they find water on the planet, we will all hear about it.",
+   "tr": "Gezegende su bulurlarsa hepimiz öğreneceğiz."
+  },
+  "options": [
+   "θα βρουν",
+   "έβρισκαν",
+   "βρουν"
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "A possible future event: αν + the form on the aorist stem, without θα: αν βρουν. «Έβρισκαν» would need «θα το μαθαίναμε» in the result.",
+   "tr": "Gelecekte olabilecek bir olay: αν + αόριστος gövdesinden biçim, θα olmadan: αν βρουν. «Έβρισκαν» olsaydı sonuç «θα το μαθαίναμε» olurdu."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-try-unreal",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "clause.conditional",
+   "verb.conditional"
+  ],
+  "text": "Αν η Γη δεν {1} ατμόσφαιρα, δεν θα μπορούσαμε να ζήσουμε. Αν οι επιστήμονες είχαν βρει ζωή στον Άρη, θα το {2}.",
+  "answer": {
+   "1": [
+    "είχε"
+   ],
+   "2": [
+    "είχαμε μάθει"
+   ]
+  },
+  "options": {
+   "1": [
+    "έχει",
+    "θα είχε",
+    "είχε"
+   ],
+   "2": [
+    "είχαμε μάθει",
+    "έχουμε μάθει",
+    "μάθουμε"
+   ]
+  },
+  "translation": {
+   "en": "If the Earth had no atmosphere, we could not live. If scientists had found life on Mars, we would have heard about it.",
+   "tr": "Dünya'nın atmosferi olmasaydı yaşayamazdık. Bilim insanları Mars'ta yaşam bulmuş olsalardı bunu öğrenmiş olurduk."
+  },
+  "explain": {
+   "en": "1: unreal now: αν + imperfect (είχε), never θα after αν. 2: unreal past: «είχαν βρει» calls for θα + pluperfect, θα το είχαμε μάθει.",
+   "tr": "1: şu an gerçek dışı: αν + παρατατικός (είχε); αν sözcüğünden sonra θα gelmez. 2: geçmişte gerçek dışı: «είχαν βρει» sonuçta θα + υπερσυντέλικος ister: θα το είχαμε μάθει."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-try-match",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω.",
+   "en": "Match.",
+   "tr": "Eşleştir."
+  },
+  "left": [
+   "Αν αύριο ο καιρός είναι καλός,",
+   "Αν είχα δικό μου τηλεσκόπιο,",
+   "Αν χθες είχαμε φύγει νωρίς,",
+   "Αν δεν είχε πέσει εκείνος ο αστεροειδής,"
+  ],
+  "right": [
+   "θα κοίταζα τον ουρανό κάθε βράδυ.",
+   "θα είχαμε προλάβει το λεωφορείο.",
+   "θα ανεβούμε στο βουνό.",
+   "πιθανότατα δεν θα είχαν χαθεί οι δεινόσαυροι."
+  ],
+  "answer": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "explain": {
+   "en": "Verb form and meaning both help: a possible tomorrow takes θα ανεβούμε; having a telescope (not true now) goes with θα κοίταζα; yesterday's missed chance with θα είχαμε προλάβει; the asteroid with the dinosaurs.",
+   "tr": "Hem fiil biçimi hem anlam yol gösterir: olası yarın θα ανεβούμε ister; (şu an olmayan) teleskop θα κοίταζα ile; dünkü kaçan fırsat θα είχαμε προλάβει ile; asteroit de dinozorlarla gider."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-form-experiment",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.future_perfect"
+  ],
+  "text": "Μέχρι τον Ιούνιο θα έχουμε {1} το πείραμα. Ως το τέλος του χρόνου και τα αποτελέσματα θα έχουν {2}.",
+  "answer": {
+   "1": [
+    "τελειώσει"
+   ],
+   "2": [
+    "ανακοινωθεί"
+   ]
+  },
+  "options": {
+   "1": [
+    "τελειώσουμε",
+    "τελειώσει",
+    "τελειώνει"
+   ],
+   "2": [
+    "ανακοινωθεί",
+    "ανακοινώσει",
+    "ανακοινώνονται"
+   ]
+  },
+  "translation": {
+   "en": "By June we will have finished the experiment. By the end of the year the results will have been announced too.",
+   "tr": "Hazirana kadar deneyi bitirmiş olacağız. Yıl sonuna kadar sonuçlar da açıklanmış olacak."
+  },
+  "explain": {
+   "en": "1: the unchanging form in -ει on the aorist stem: θα έχουμε τελειώσει. 2: the results do not announce, they are announced, so the passive: θα έχουν ανακοινωθεί.",
+   "tr": "1: αόριστος gövdesinden -ει ile biten değişmez biçim: θα έχουμε τελειώσει. 2: sonuçlar açıklamaz, açıklanır; bu yüzden edilgen: θα έχουν ανακοινωθεί."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-mcq-habit",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "ask": {
+   "tr": "Bu cümlede «θα καθόταν» ne anlatıyor?",
+   "en": "What does «θα καθόταν» express in this sentence?"
+  },
+  "prompt": {
+   "el": "Όταν ήμουν παιδί, κάθε βράδυ η γιαγιά θα καθόταν στην αυλή.",
+   "en": "When I was a child, every evening Grandma would sit in the yard.",
+   "tr": "Ben çocukken büyükannem her akşam avluda otururdu."
+  },
+  "options": [
+   "Μια συνήθεια στο παρελθόν.",
+   "Ένα σχέδιο για το μέλλον.",
+   "Κάτι που δεν έγινε ποτέ."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "«Όταν ήμουν παιδί, κάθε βράδυ» shows a repeated action in the past: θα + imperfect can mean «used to».",
+   "tr": "«Όταν ήμουν παιδί, κάθε βράδυ» geçmişte tekrarlanan bir eylemi gösteriyor: θα + παρατατικός «-erdi» anlamı da verir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-mcq-guess",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "ask": {
+   "tr": "«Θα έχουν φύγει» burada ne demek?",
+   "en": "What does «θα έχουν φύγει» mean here?"
+  },
+  "prompt": {
+   "el": "Τα φώτα στο αστεροσκοπείο είναι σβηστά. Θα έχουν φύγει όλοι.",
+   "en": "The lights at the observatory are off. Everyone must have left.",
+   "tr": "Gözlemevinde ışıklar kapalı. Herkes gitmiştir."
+  },
+  "options": [
+   "Θα φύγουν αργότερα.",
+   "Μάλλον έφυγαν ήδη.",
+   "Ήθελαν να φύγουν, αλλά έμειναν."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "The lights being off are the clue: the future perfect here is a confident guess about something that has already happened.",
+   "tr": "İpucu sönük ışıklar: gelecekte tamamlanmış zaman burada olup bitmiş bir şey hakkında güçlü bir tahmin."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-mcq-promise",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "ask": {
+   "tr": "Öğretmenine, ödevin cumaya kadar bitmiş olacağına söz veriyorsun. Ne dersin?",
+   "en": "You promise your teacher that the assignment will be finished by Friday. What do you say?"
+  },
+  "prompt": {
+   "el": "Τι λέω;",
+   "en": "What do I say?",
+   "tr": "Ne derim?"
+  },
+  "options": [
+   "Ως την Παρασκευή θα είχα τελειώσει την εργασία.",
+   "Αν είχα τελειώσει την εργασία, θα σας την έδινα.",
+   "Σας υπόσχομαι ότι ως την Παρασκευή θα έχω τελειώσει την εργασία."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "A promise about a future result: υπόσχομαι + θα έχω τελειώσει. «Θα είχα τελειώσει» means «I would have finished», and the αν sentence says the work is not done.",
+   "tr": "Gelecekteki bir sonuç için söz: υπόσχομαι + θα έχω τελειώσει. «Θα είχα τελειώσει» «bitirmiş olurdum» demek; αν ile kurulan cümle ise ödevin bitmediğini söylüyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-gap-observatory",
+  "type": "gap_bank",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τα κενά. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps. Two words are not needed.",
+   "tr": "Boşlukları doldur. İki kelime fazla."
+  },
+  "text": "Χθες ανεβήκαμε στο {1} του Σκίνακα. Από εκεί κοιτάξαμε με το {2} τον Δία, τον μεγαλύτερο {3} του ηλιακού μας συστήματος. Γύρω του γυρίζουν πολλοί {4}. Μάθαμε επίσης ότι ένα {5} ταξιδεύει ήδη προς τα εκεί.",
+  "bank": [
+   "τηλεσκόπιο",
+   "υπόσχεση",
+   "δορυφόροι",
+   "αστεροσκοπείο",
+   "θεωρία",
+   "διαστημόπλοιο",
+   "πλανήτη"
+  ],
+  "answer": {
+   "1": "αστεροσκοπείο",
+   "2": "τηλεσκόπιο",
+   "3": "πλανήτη",
+   "4": "δορυφόροι",
+   "5": "διαστημόπλοιο"
+  },
+  "translation": {
+   "en": "Yesterday we went up to the Skinakas observatory. From there we looked through the telescope at Jupiter, the largest planet in our solar system. Many moons go round it. We also learnt that a spacecraft is already travelling there.",
+   "tr": "Dün Skinakas gözlemevine çıktık. Oradan teleskopla, güneş sistemimizin en büyük gezegeni olan Jüpiter'e baktık. Çevresinde birçok uydu dönüyor. Bir uzay aracının şimdiden oraya doğru yol aldığını da öğrendik."
+  },
+  "explain": {
+   "en": "You go up to an observatory, look with a telescope, Jupiter is a planet, moons (δορυφόροι) go round it, and a spacecraft travels. Θεωρία and υπόσχεση are feminine and fit no gap.",
+   "tr": "Gözlemevine çıkılır, teleskopla bakılır, Jüpiter bir gezegendir, çevresinde uydular (δορυφόροι) döner, uzay aracı yol alır. Θεωρία ve υπόσχεση dişildir, hiçbir boşluğa uymaz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-cat-conditions",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "rubric": {
+   "el": "Βάζω κάθε πρόταση στη σωστή ομάδα.",
+   "en": "Put each sentence in the right group.",
+   "tr": "Her cümleyi doğru gruba koy."
+  },
+  "categories": [
+   "Μπορεί να γίνει.",
+   "Δεν ισχύει τώρα.",
+   "Δεν έγινε στο παρελθόν."
+  ],
+  "items": [
+   "Αν βρούμε νερό, θα μείνουμε.",
+   "Αν είχα τώρα φτερά, θα πετούσα.",
+   "Αν είχατε έρθει χθες, θα είχατε δει τον Δία.",
+   "Αν έχεις χρόνο αύριο, θα σου δείξω τις φωτογραφίες.",
+   "Αν ήξερα φυσική, θα σου εξηγούσα τώρα τη θεωρία.",
+   "Αν δεν είχε χαλάσει ο υπολογιστής, θα είχαμε τελειώσει το πείραμα."
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   0,
+   1,
+   2
+  ],
+  "explain": {
+   "en": "αν + βρούμε / έχεις with θα + a future form: it may happen. αν + imperfect with θα + imperfect and «τώρα»: not true now. αν + pluperfect with θα + pluperfect: it did not happen.",
+   "tr": "αν + βρούμε / έχεις ve θα + gelecek biçimi: olabilir. αν + παρατατικός, θα + παρατατικός ve «τώρα»: şu an gerçek değil. αν + υπερσυντέλικος ve θα + υπερσυντέλικος: olmadı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-speak-space-cost",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "exam_task": "b2keg.speaking.monologue",
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "rubric": {
+   "el": "Αναπτύσσω την άποψή μου.",
+   "en": "Develop your view.",
+   "tr": "Görüşünü geliştir."
+  },
+  "prompt": {
+   "el": "Αξίζει η διαστημική έρευνα τα χρήματα που κοστίζει; Τι θα άλλαζε στη ζωή μας αν σταματούσε;",
+   "en": "Is space research worth the money it costs? What would change in our lives if it stopped?",
+   "tr": "Uzay araştırmaları harcanan paraya değiyor mu? Dursaydı hayatımızda ne değişirdi?"
+  },
+  "seconds": 120,
+  "model": {
+   "el": "Κατά τη γνώμη μου, η διαστημική έρευνα αξίζει τα χρήματα που κοστίζει. Πρώτον, η καθημερινή μας ζωή εξαρτάται από τους δορυφόρους: χωρίς αυτούς δεν θα είχαμε ούτε χάρτες στο κινητό ούτε καλές προβλέψεις για τον καιρό. Δεύτερον, αν ένας μεγάλος αστεροειδής ερχόταν προς τη Γη, θα έπρεπε να τον ανακαλύψουμε έγκαιρα. Για παράδειγμα, το 2022 οι επιστήμονες κατάφεραν να αλλάξουν την τροχιά που ακολουθούσε ένας μικρός αστεροειδής. Βέβαια, υπάρχουν και σοβαρά προβλήματα εδώ στη Γη. Με λίγα λόγια, δεν θα σταματούσα την έρευνα, αλλά θα πρόσεχα περισσότερο τα έξοδα.",
+   "en": "In my opinion, space research is worth the money it costs. First, our daily life depends on satellites: without them we would have neither maps on our phones nor good weather forecasts. Second, if a large asteroid were coming towards the Earth, we would need to discover it in time. For example, in 2022 scientists managed to change the orbit a small asteroid was following. Of course, there are also serious problems here on Earth. In short, I would not stop the research, but I would watch the spending more carefully.",
+   "tr": "Bence uzay araştırmaları harcanan paraya değiyor. Birincisi, günlük hayatımız uydulara bağlı: onlar olmasaydı ne telefonda haritamız olurdu ne de iyi hava tahminleri. İkincisi, büyük bir asteroit Dünya'ya doğru geliyor olsaydı onu zamanında keşfetmemiz gerekirdi. Örneğin 2022'de bilim insanları küçük bir asteroidin izlediği yörüngeyi değiştirmeyi başardı. Elbette burada, Dünya'da da ciddi sorunlar var. Kısacası araştırmayı durdurmazdım ama harcamalara daha çok dikkat ederdim."
+  },
+  "useful": [
+   "Κατά τη γνώμη μου…",
+   "Πρώτον… Δεύτερον…",
+   "Για παράδειγμα…",
+   "Αν δεν υπήρχαν…, δεν θα…",
+   "Με λίγα λόγια…"
+  ],
+  "explain": {
+   "en": "Give a view, two reasons, an example and a short conclusion. Use at least two unreal conditions (αν + imperfect, θα + imperfect).",
+   "tr": "Bir görüş, iki gerekçe, bir örnek ve kısa bir sonuç söyle. En az iki gerçek dışı koşul kur (αν + παρατατικός, θα + παρατατικός)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch08-speak-life-found",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "exam_task": "b2keg.speaking.monologue",
+  "topics": [
+   "unit:b2-08",
+   "stage:b2-08"
+  ],
+  "rubric": {
+   "el": "Αναπτύσσω την άποψή μου.",
+   "en": "Develop your view.",
+   "tr": "Görüşünü geliştir."
+  },
+  "prompt": {
+   "el": "Αν αύριο οι επιστήμονες ανακοίνωναν ότι βρήκαν ζωή σε άλλον πλανήτη, τι θα άλλαζε στον κόσμο; Ποια είναι η γνώμη σας;",
+   "en": "If scientists announced tomorrow that they had found life on another planet, what would change in the world? What is your opinion?",
+   "tr": "Bilim insanları yarın başka bir gezegende yaşam bulduklarını açıklasaydı dünyada ne değişirdi? Görüşünüz nedir?"
+  },
+  "seconds": 120,
+  "model": {
+   "el": "Πιστεύω ότι στην αρχή όλοι θα μιλούσαν μόνο γι' αυτό. Πρώτον, θα ήταν μια τεράστια ανακάλυψη για την επιστήμη, γιατί πολλές θεωρίες για τη ζωή θα άλλαζαν. Δεύτερον, νομίζω ότι θα βλέπαμε διαφορετικά και τον δικό μας πλανήτη. Για παράδειγμα, ίσως θα καταλαβαίναμε καλύτερα πόσο πολύτιμη είναι η φύση. Η καθημερινότητά μας όμως δεν θα άλλαζε πολύ: αν αυτή η ζωή ήταν απλή, σαν τα βακτήρια, τη Δευτέρα θα πηγαίναμε κανονικά στη δουλειά. Με λίγα λόγια, θα άλλαζε κυρίως ο τρόπος που σκεφτόμαστε.",
+   "en": "I believe that at first everyone would talk about nothing else. First, it would be a huge discovery for science, because many theories about life would change. Second, I think we would also see our own planet differently. For example, we might understand better how precious nature is. Our daily routine, though, would not change much: if that life were simple, like bacteria, on Monday we would go to work as usual. In short, what would change is mainly the way we think.",
+   "tr": "Bence başta herkes yalnızca bundan söz ederdi. Birincisi, bilim için dev bir keşif olurdu, çünkü yaşamla ilgili birçok teori değişirdi. İkincisi, sanırım kendi gezegenimize de farklı bakardık. Örneğin doğanın ne kadar değerli olduğunu belki daha iyi anlardık. Ama günlük hayatımız pek değişmezdi: o yaşam bakteriler gibi basit olsaydı pazartesi yine her zamanki gibi işe giderdik. Kısacası en çok düşünme biçimimiz değişirdi."
+  },
+  "useful": [
+   "Πιστεύω ότι…",
+   "Πρώτον… Δεύτερον…",
+   "Για παράδειγμα…",
+   "Αν…, θα…",
+   "Με λίγα λόγια…"
+  ],
+  "explain": {
+   "en": "Keep the whole answer imagined: θα + imperfect for what would happen, αν + imperfect for each condition. End with one clear sentence.",
+   "tr": "Bütün cevabı hayalî tut: olacaklar için θα + παρατατικός, her koşul için αν + παρατατικός. Net bir cümleyle bitir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-08",
+   "by": "opus-draft"
+  }
+ }
+]

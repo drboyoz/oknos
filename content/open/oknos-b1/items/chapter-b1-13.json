@@ -1,0 +1,1632 @@
+[
+ {
+  "id": "ch13-taxidi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το ταξίδι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "ταξίδι",
+  "en": "trip; journey",
+  "tr": "yolculuk; seyahat",
+  "example": {
+   "el": "Το ταξίδι με το πλοίο ήταν πολύ ευχάριστο.",
+   "en": "The journey by ferry was very pleasant.",
+   "tr": "Vapurla yolculuk çok keyifliydi."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-proorismos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο προορισμός",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "προορισμός",
+  "en": "destination",
+  "tr": "varış yeri; gidilecek yer",
+  "example": {
+   "el": "Η Κέρκυρα είναι αγαπημένος προορισμός για το Πάσχα.",
+   "en": "Corfu is a favourite destination for Easter.",
+   "tr": "Korfu, Paskalya için sevilen bir yer."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-diamoni",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η διαμονή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "διαμονή",
+  "en": "stay; accommodation",
+  "tr": "konaklama",
+  "example": {
+   "el": "Η διαμονή και το πρωινό είναι μέσα στην τιμή.",
+   "en": "Accommodation and breakfast are included in the price.",
+   "tr": "Konaklama ve kahvaltı fiyata dahil."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-xenodocheio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το ξενοδοχείο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "ξενοδοχείο",
+  "en": "hotel",
+  "tr": "otel",
+  "example": {
+   "el": "Το ξενοδοχείο μας είναι δίπλα στο λιμάνι.",
+   "en": "Our hotel is next to the port.",
+   "tr": "Otelimiz limanın yanında."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-ptisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η πτήση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "πτήση",
+  "en": "flight",
+  "tr": "uçuş; sefer",
+  "example": {
+   "el": "Η πρωινή πτήση για την Αθήνα είναι γεμάτη.",
+   "en": "The morning flight to Athens is full.",
+   "tr": "Atina'ya sabah uçuşu dolu."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-ploio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το πλοίο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "πλοίο",
+  "en": "ship; ferry",
+  "tr": "gemi; vapur",
+  "example": {
+   "el": "Το πλοίο φεύγει από την Ηγουμενίτσα κάθε ώρα.",
+   "en": "The ferry leaves Igoumenitsa every hour.",
+   "tr": "Vapur İgumenitsa'dan saat başı kalkıyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-anachorisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η αναχώρηση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "αναχώρηση",
+  "en": "departure",
+  "tr": "kalkış; ayrılış",
+  "example": {
+   "el": "Η αναχώρηση του λεωφορείου είναι στις εφτά.",
+   "en": "The bus departs at seven.",
+   "tr": "Otobüsün kalkışı saat yedide."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-afixi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η άφιξη",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "άφιξη",
+  "en": "arrival",
+  "tr": "varış",
+  "example": {
+   "el": "Η άφιξη στην Κέρκυρα είναι στις έντεκα και μισή.",
+   "en": "Arrival on Corfu is at half past eleven.",
+   "tr": "Korfu'ya varış on bir buçukta."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-limani",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το λιμάνι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "λιμάνι",
+  "en": "port; harbour",
+  "tr": "liman",
+  "example": {
+   "el": "Φτάσαμε στο λιμάνι μία ώρα πριν φύγει το πλοίο.",
+   "en": "We got to the port an hour before the ferry left.",
+   "tr": "Limana vapur kalkmadan bir saat önce vardık."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-praktoreio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το πρακτορείο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "πρακτορείο",
+  "en": "agency; travel agency",
+  "tr": "acente; seyahat acentesi",
+  "example": {
+   "el": "Κλείσαμε τα εισιτήρια σε ένα πρακτορείο.",
+   "en": "We booked the tickets at a travel agency.",
+   "tr": "Biletleri bir seyahat acentesinden aldık."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-axiotheata",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "τα αξιοθέατα",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "αξιοθέατα",
+  "en": "sights; attractions",
+  "tr": "görülecek yerler",
+  "example": {
+   "el": "Την πρώτη μέρα είδαμε τα αξιοθέατα της παλιάς πόλης.",
+   "en": "On the first day we saw the sights of the old town.",
+   "tr": "İlk gün eski şehrin görülecek yerlerini gezdik."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-pascha",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το Πάσχα",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "Πάσχα",
+  "en": "Easter",
+  "tr": "Paskalya",
+  "example": {
+   "el": "Φέτος θα κάνουμε Πάσχα στο χωριό.",
+   "en": "This year we'll spend Easter in the village.",
+   "tr": "Bu yıl Paskalya'yı köyde geçireceğiz."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-giorti",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η γιορτή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "γιορτή",
+  "en": "holiday; celebration; name day",
+  "tr": "bayram; kutlama; isim günü",
+  "example": {
+   "el": "Σήμερα έχω τη γιορτή μου και θα κεράσω γλυκά.",
+   "en": "It's my name day today and I'll treat everyone to sweets.",
+   "tr": "Bugün isim günüm, tatlı ikram edeceğim."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-giortazo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "γιορτάζω",
+  "pos": "verb",
+  "lemma": "γιορτάζω",
+  "en": "to celebrate; to have one's name day",
+  "tr": "kutlamak; isim günü olmak",
+  "example": {
+   "el": "Η Αναστασία γιορτάζει την Κυριακή του Πάσχα.",
+   "en": "Anastasia has her name day on Easter Sunday.",
+   "tr": "Anastasia'nın isim günü Paskalya pazarında."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-paradosi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η παράδοση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "παράδοση",
+  "en": "tradition; delivery",
+  "tr": "gelenek; teslimat",
+  "example": {
+   "el": "Στην Κέρκυρα η παράδοση με τους μπότηδες είναι πολύ παλιά.",
+   "en": "On Corfu the tradition of the jugs is very old.",
+   "tr": "Korfu'da testi atma geleneği çok eskidir."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-ethimo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το έθιμο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "έθιμο",
+  "en": "custom",
+  "tr": "âdet; gelenek",
+  "example": {
+   "el": "Τα κόκκινα αυγά είναι ένα γνωστό έθιμο του Πάσχα.",
+   "en": "Red eggs are a well-known Easter custom.",
+   "tr": "Kırmızı yumurta bilinen bir Paskalya âdetidir."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-efchomai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "εύχομαι",
+  "pos": "verb",
+  "lemma": "εύχομαι",
+  "en": "to wish",
+  "tr": "dilemek",
+  "example": {
+   "el": "Σας εύχομαι καλό ταξίδι!",
+   "en": "I wish you a good journey!",
+   "tr": "Size iyi yolculuklar dilerim!"
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-efchi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η ευχή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ευχή",
+  "en": "wish",
+  "tr": "dilek; iyi dilek",
+  "example": {
+   "el": "Στη γιορτή του δέχτηκε πολλές ευχές.",
+   "en": "He received many good wishes on his name day.",
+   "tr": "İsim gününde bir sürü iyi dilek aldı."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-ntopios",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο ντόπιος",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "ντόπιος",
+  "en": "a local (a woman: η ντόπια)",
+  "tr": "yerli; oralı (kadın için: η ντόπια)",
+  "example": {
+   "el": "Ρωτήσαμε έναν ντόπιο πού έχει καλό ψάρι.",
+   "en": "We asked a local where to find good fish.",
+   "tr": "Bir yerliye iyi balığın nerede olduğunu sorduk."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-anastasi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η Ανάσταση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "Ανάσταση",
+  "en": "Resurrection; the midnight Easter service",
+  "tr": "Diriliş; Paskalya gecesi ayini",
+  "example": {
+   "el": "Μετά την Ανάσταση γυρίσαμε σπίτι για φαγητό.",
+   "en": "After the Resurrection service we went home to eat.",
+   "tr": "Diriliş ayininden sonra yemek için eve döndük."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-eftychos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ευτυχώς",
+  "pos": "adverb",
+  "lemma": "ευτυχώς",
+  "en": "fortunately; luckily",
+  "tr": "neyse ki; iyi ki",
+  "example": {
+   "el": "Ευτυχώς, βρήκαμε δωμάτιο την τελευταία στιγμή.",
+   "en": "Luckily, we found a room at the last minute.",
+   "tr": "Neyse ki son anda oda bulduk."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-dystychos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "δυστυχώς",
+  "pos": "adverb",
+  "lemma": "δυστυχώς",
+  "en": "unfortunately",
+  "tr": "maalesef; ne yazık ki",
+  "example": {
+   "el": "Δυστυχώς, δεν μπορούμε να έρθουμε φέτος.",
+   "en": "Unfortunately, we can't come this year.",
+   "tr": "Maalesef bu yıl gelemiyoruz."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-amesos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "αμέσως",
+  "pos": "adverb",
+  "lemma": "αμέσως",
+  "en": "immediately; right away",
+  "tr": "hemen; derhal",
+  "example": {
+   "el": "Μόλις διάβασα το μήνυμα, απάντησα αμέσως.",
+   "en": "As soon as I read the message, I replied right away.",
+   "tr": "Mesajı okur okumaz hemen cevap verdim."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-akrivos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ακριβώς",
+  "pos": "adverb",
+  "lemma": "ακριβώς",
+  "en": "exactly",
+  "tr": "tam; tam olarak",
+  "example": {
+   "el": "Το πλοίο έφυγε στις εννιά ακριβώς.",
+   "en": "The ferry left at nine exactly.",
+   "tr": "Vapur tam dokuzda kalktı."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-q-answer-fast",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "rubric": {
+   "el": "Διαλέξτε τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seçin."
+  },
+  "prompt": {
+   "el": "Γιατί η Σελίν και ο Εμρέ πρέπει να απαντήσουν γρήγορα;",
+   "en": "Why do Selin and Emre have to answer quickly?",
+   "tr": "Selin ile Emre neden çabuk cevap vermeli?"
+  },
+  "options": [
+   "Γιατί το πρακτορείο θα κλείσει την Παρασκευή.",
+   "Γιατί μέχρι την Παρασκευή άλλοι πελάτες θα έχουν κλείσει τα σπίτια.",
+   "Γιατί η τελευταία αναχώρηση του πλοίου είναι την Παρασκευή."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "Stella says: «Μέχρι την Παρασκευή άλλοι πελάτες θα έχουν κλείσει όλα τα σπίτια». Here κλείνω means «to book», not «to shut»; the last ferry is a time of day (ten in the evening), not Friday.",
+   "tr": "Stella şöyle diyor: «Μέχρι την Παρασκευή άλλοι πελάτες θα έχουν κλείσει όλα τα σπίτια». Burada κλείνω «yer ayırtmak» demek, «kapatmak» değil; son vapur ise bir saat (akşam on), cuma günü değil."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-q-customs-tf",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "rubric": {
+   "el": "Σύμφωνα με τον δεύτερο διάλογο, σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "According to the second dialogue, mark TRUE or FALSE.",
+   "tr": "İkinci diyaloğa göre DOĞRU veya YANLIŞ işaretleyin."
+  },
+  "statements": [
+   {
+    "el": "Οι μπότηδες πέφτουν το Μεγάλο Σάββατο στις έντεκα.",
+    "en": "The jugs are thrown on Holy Saturday at eleven.",
+    "tr": "Testiler Paskalya'dan önceki cumartesi saat on birde atılıyor.",
+    "answer": true
+   },
+   {
+    "el": "Το «Αληθώς Ανέστη» το λέμε πριν από τα μεσάνυχτα.",
+    "en": "We say «Truly He is risen» before midnight.",
+    "tr": "«Alithós Anésti» gece yarısından önce söylenir.",
+    "answer": false
+   },
+   {
+    "el": "Ο άντρας της κυρίας Φωτεινής γιορτάζει την Κυριακή του Πάσχα.",
+    "en": "Mrs Foteini's husband has his name day on Easter Sunday.",
+    "tr": "Fotini Hanım'ın kocasının isim günü Paskalya pazarında.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "«Σήμερα είναι Μεγάλο Σάββατο και στις έντεκα ακριβώς θα πέσουν οι μπότηδες». Before midnight the wish is «Καλή Ανάσταση»; «Αληθώς Ανέστη» is the reply after the Resurrection. «Την Κυριακή του Πάσχα γιορτάζει ο άντρας μου».",
+   "tr": "«Σήμερα είναι Μεγάλο Σάββατο και στις έντεκα ακριβώς θα πέσουν οι μπότηδες». Gece yarısından önceki dilek «Καλή Ανάσταση»; «Αληθώς Ανέστη» Dirilişten sonra verilen cevaptır. «Την Κυριακή του Πάσχα γιορτάζει ο άντρας μου»."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-try-future-perfect",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.future_perfect"
+  ],
+  "text": "Μέχρι αύριο το βράδυ θα έχουμε {1}. Πριν φύγουμε, η Ντενίζ θα {2} τη βαλίτσα της.",
+  "answer": {
+   "1": [
+    "αποφασίσει"
+   ],
+   "2": [
+    "έχει ετοιμάσει"
+   ]
+  },
+  "options": {
+   "1": [
+    "αποφασίσει",
+    "αποφασίσουμε",
+    "αποφασίζουμε"
+   ],
+   "2": [
+    "έχει ετοιμάσει",
+    "έχουν ετοιμάσει",
+    "είναι ετοιμάσει"
+   ]
+  },
+  "translation": {
+   "en": "By tomorrow evening we will have decided. Before we leave, Deniz will have packed her suitcase.",
+   "tr": "Yarın akşama kadar karar vermiş olacağız. Biz çıkmadan Deniz bavulunu hazırlamış olacak."
+  },
+  "explain": {
+   "en": "1: after θα έχουμε the main verb stays invariable: αποφασίσει. 2: Ντενίζ is one person, so έχει; the future perfect is built with έχω, never with είμαι.",
+   "tr": "1: θα έχουμε'den sonra asıl fiil değişmez: αποφασίσει. 2: Ντενίζ tek kişi, bu yüzden έχει; bu zaman έχω ile kurulur, είμαι ile değil."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-try-participle",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.participle"
+  ],
+  "text": "{1} με τους ντόπιους, μάθαμε πολλά έθιμα. {2} να ξεχάσει τίποτα, ο Εμρέ τα έγραψε όλα.",
+  "answer": {
+   "1": [
+    "Μιλώντας"
+   ],
+   "2": [
+    "Μη θέλοντας"
+   ]
+  },
+  "options": {
+   "1": [
+    "Μιλώντας",
+    "Μιλόντας",
+    "Μιλήσοντας"
+   ],
+   "2": [
+    "Μη θέλοντας",
+    "Δεν θέλοντας",
+    "Μη θέλωντας"
+   ]
+  },
+  "translation": {
+   "en": "By talking to the locals, we learned many customs. Not wanting to forget anything, Emre wrote it all down.",
+   "tr": "Buralılarla konuşarak birçok gelenek öğrendik. Hiçbir şeyi unutmak istemediği için Emre hepsini yazdı."
+  },
+  "explain": {
+   "en": "1: μιλάω takes the stressed ending -ώντας, built on the present stem. 2: the participle is negated with μη, and the unstressed ending is written -οντας with ο.",
+   "tr": "1: μιλάω vurgulu -ώντας alır ve şimdiki zaman gövdesinden kurulur. 2: ulacın olumsuzu μη ile yapılır; vurgusuz ek ο ile -οντας yazılır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-try-poios-posos",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "syntax.interrogative"
+  ],
+  "text": "— {1} είναι αυτή η λαμπάδα; — Της Ντενίζ. — {2} στάσεις είναι μέχρι το λιμάνι; — Τρεις. — Με {3} θα πάτε; — Με τον κύριο Λάμπρο.",
+  "answer": {
+   "1": [
+    "Ποιανού",
+    "Ποιανής"
+   ],
+   "2": [
+    "Πόσες"
+   ],
+   "3": [
+    "ποιον"
+   ]
+  },
+  "options": {
+   "1": [
+    "Ποιανού",
+    "Ποιος",
+    "Ποιον"
+   ],
+   "2": [
+    "Πόσες",
+    "Πόσοι",
+    "Πόσα"
+   ],
+   "3": [
+    "ποιον",
+    "ποιος",
+    "ποιανού"
+   ]
+  },
+  "translation": {
+   "en": "— Whose is this candle? — Deniz's. — How many stops is it to the port? — Three. — Who will you go with? — With Mr Lambros.",
+   "tr": "— Bu mum kimin? — Deniz'in. — Limana kaç durak var? — Üç. — Kiminle gideceksiniz? — Lambros Bey'le."
+  },
+  "explain": {
+   "en": "1: the answer is a genitive (της Ντενίζ), so the question asks «whose?»: ποιανού, the usual form when you don't yet know the owner (ποιανής is also right if you already know it is a woman's). 2: στάση is feminine and stops can be counted: πόσες. 3: after με comes the accusative: ποιον.",
+   "tr": "1: cevap -in hâlinde (της Ντενίζ), yani soru «kimin?»: sahibini henüz bilmiyorsan ποιανού kullanılır (sahibinin kadın olduğunu biliyorsan ποιανής de doğru). 2: στάση dişil ve sayılabilir: πόσες. 3: με'den sonra nesne hâli gelir: ποιον."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-try-relatives",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "clause.relative"
+  ],
+  "text": "Στο τραπέζι μπορείς να φας {1} θέλεις. Η κυρία Φωτεινή λέει {2} το αρνί θα είναι έτοιμο στις δύο. {3} θέλει, μπορεί να βοηθήσει.",
+  "answer": {
+   "1": [
+    "ό,τι"
+   ],
+   "2": [
+    "ότι"
+   ],
+   "3": [
+    "Όποιος"
+   ]
+  },
+  "options": {
+   "1": [
+    "ό,τι",
+    "ότι",
+    "που"
+   ],
+   "2": [
+    "ότι",
+    "ό,τι",
+    "όποιος"
+   ],
+   "3": [
+    "Όποιος",
+    "Ποιος",
+    "Όσοι"
+   ]
+  },
+  "translation": {
+   "en": "At the table you can eat whatever you like. Mrs Foteini says that the lamb will be ready at two. Whoever wants to can help.",
+   "tr": "Sofrada ne istersen yiyebilirsin. Fotini Hanım kuzunun saat ikide hazır olacağını söylüyor. Kim isterse yardım edebilir."
+  },
+  "explain": {
+   "en": "1: «whatever» is ό,τι, with a comma. 2: after λέει, «that» is ότι (πως). 3: θέλει is singular and there is no noun before: Όποιος (ποιος only asks a question; όσοι needs θέλουν).",
+   "tr": "1: «ne … -se» virgüllü ό,τι. 2: λέει'den sonraki bağlaç ότι (πως). 3: θέλει tekil ve önde isim yok: Όποιος (ποιος yalnızca soru sorar; όσοι ile θέλουν gerekir)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-try-wishes",
+  "type": "match",
+  "skill": "vocab",
+  "level": "B1",
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίστε κάθε περίπτωση με τη σωστή ευχή.",
+   "en": "Match each situation with the right wish.",
+   "tr": "Her durumu doğru dilekle eşleştirin."
+  },
+  "left": [
+   "Ένας φίλος σας φεύγει με το πλοίο.",
+   "Καινούργιοι πελάτες φτάνουν στο ξενοδοχείο.",
+   "Ο κύριος Λάμπρος έχει σήμερα τη γιορτή του.",
+   "Είναι Μεγάλο Σάββατο, πριν από τα μεσάνυχτα.",
+   "Κάποιος σας λέει «Χριστός Ανέστη!»."
+  ],
+  "right": [
+   "Αληθώς Ανέστη!",
+   "Καλή διαμονή!",
+   "Καλή Ανάσταση!",
+   "Καλό ταξίδι!",
+   "Χρόνια πολλά!"
+  ],
+  "answer": [
+   3,
+   1,
+   4,
+   2,
+   0
+  ],
+  "explain": {
+   "en": "Travellers get «Καλό ταξίδι», guests «Καλή διαμονή», a name day «Χρόνια πολλά». Before the Resurrection it is «Καλή Ανάσταση»; the reply to «Χριστός Ανέστη» is «Αληθώς Ανέστη».",
+   "tr": "Yolcuya «Καλό ταξίδι», misafire «Καλή διαμονή», isim gününde «Χρόνια πολλά» denir. Dirilişten önce «Καλή Ανάσταση»; «Χριστός Ανέστη» selamının cevabı «Αληθώς Ανέστη»."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-pr-adverbs",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "syntax.adverb"
+  ],
+  "text": "Το τελευταίο πλοίο έφυγε στις οχτώ {1}. Εμείς φτάσαμε στο λιμάνι στις οχτώ και πέντε. {2}, το χάσαμε και δεν είδαμε την Ανάσταση στο νησί.",
+  "answer": {
+   "1": [
+    "ακριβώς"
+   ],
+   "2": [
+    "Δυστυχώς"
+   ]
+  },
+  "options": {
+   "1": [
+    "ακριβώς",
+    "ακριβά",
+    "ακριβός"
+   ],
+   "2": [
+    "Δυστυχώς",
+    "Ευτυχώς",
+    "Συνεχώς"
+   ]
+  },
+  "translation": {
+   "en": "The last ferry left at eight exactly. We got to the port at five past eight. Unfortunately, we missed it and didn't see the Resurrection service on the island.",
+   "tr": "Son vapur tam sekizde kalktı. Biz limana sekizi beş geçe vardık. Maalesef onu kaçırdık ve adadaki Diriliş ayinini göremedik."
+  },
+  "explain": {
+   "en": "1: «exactly» is ακριβώς (ακριβά means «expensively», ακριβός is the adjective «expensive»). 2: missing the ferry and the service is bad news: δυστυχώς.",
+   "tr": "1: «tam» ακριβώς (ακριβά «pahalıya» demek, ακριβός ise «pahalı» sıfatı). 2: vapuru ve ayini kaçırmak kötü haber: δυστυχώς."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-pr-future-meaning",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "rubric": {
+   "el": "Διαλέξτε τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seçin."
+  },
+  "prompt": {
+   "el": "«Μέχρι τις δώδεκα θα έχει γεμίσει η πλατεία.» Τι σημαίνει αυτό;",
+   "en": "«By twelve the square will have filled up.» What does this mean?",
+   "tr": "«On ikiye kadar meydan dolmuş olacak.» Bu ne demek?"
+  },
+  "options": [
+   "Η πλατεία θα αρχίσει να γεμίζει στις δώδεκα.",
+   "Στις δώδεκα η πλατεία θα είναι ήδη γεμάτη.",
+   "Η πλατεία ήταν γεμάτη χθες στις δώδεκα."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "The future perfect with μέχρι says the action is complete by that time: at twelve the square is already full.",
+   "tr": "μέχρι ile bu zaman, işin o saate kadar tamamlanacağını söyler: saat on ikide meydan çoktan dolu."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-pr-bus-questions",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "syntax.interrogative"
+  ],
+  "text": "{1} λεωφορείο πάει στο αεροδρόμιο; {2} ώρα θα κάνουμε; Και σε {3} στάση πρέπει να κατεβούμε;",
+  "answer": {
+   "1": [
+    "Ποιο"
+   ],
+   "2": [
+    "Πόση"
+   ],
+   "3": [
+    "ποια"
+   ]
+  },
+  "options": {
+   "1": [
+    "Ποιο",
+    "Ποιος",
+    "Ποια"
+   ],
+   "2": [
+    "Πόση",
+    "Πόσο",
+    "Πόσες"
+   ],
+   "3": [
+    "ποια",
+    "ποιο",
+    "ποιον"
+   ]
+  },
+  "translation": {
+   "en": "Which bus goes to the airport? How long will it take us? And at which stop do we have to get off?",
+   "tr": "Havalimanına hangi otobüs gidiyor? Ne kadar süre sürer? Hangi durakta inmemiz gerekiyor?"
+  },
+  "explain": {
+   "en": "1: λεωφορείο is neuter: ποιο. 2: ώρα is feminine singular, «how long»: πόση ώρα. 3: στάση is feminine: ποια.",
+   "tr": "1: λεωφορείο nötr: ποιο. 2: ώρα dişil tekil, «ne kadar süre»: πόση ώρα. 3: στάση dişil: ποια."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-pr-relative-pronoun",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "clause.relative"
+  ],
+  "text": "Αυτή είναι η κυρία που {1} στείλαμε το μήνυμα. Τα παιδιά που {2} δώσαμε τα αυγά χάρηκαν πολύ. {3} θέλουν να δουν τους μπότηδες, ας έρθουν μαζί μου.",
+  "answer": {
+   "1": [
+    "της"
+   ],
+   "2": [
+    "τους"
+   ],
+   "3": [
+    "Όσοι"
+   ]
+  },
+  "options": {
+   "1": [
+    "της",
+    "του",
+    "τους"
+   ],
+   "2": [
+    "τους",
+    "της",
+    "του"
+   ],
+   "3": [
+    "Όσοι",
+    "Όποιος",
+    "Όσο"
+   ]
+  },
+  "translation": {
+   "en": "This is the lady we sent the message to. The children we gave the eggs to were very happy. Those who want to see the jugs, come with me.",
+   "tr": "Mesajı gönderdiğimiz hanım bu. Yumurtaları verdiğimiz çocuklar çok sevindi. Testileri görmek isteyenler benimle gelsin."
+  },
+  "explain": {
+   "en": "1: «to her» (η κυρία): της. 2: «to them» (τα παιδιά): τους. 3: the verb θέλουν is plural: Όσοι.",
+   "tr": "1: «ona» (η κυρία, dişil): της. 2: «onlara» (τα παιδιά): τους. 3: fiil çoğul (θέλουν): Όσοι."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-pr-gap-words",
+  "type": "gap_bank",
+  "skill": "vocab",
+  "level": "B1",
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldurun. İki kelime fazladır."
+  },
+  "text": "Για το φετινό {1} διαλέξαμε έναν καινούργιο {2}: την Κέρκυρα. Κλείσαμε τα εισιτήρια σε ένα {3}. Η {4} του πλοίου από την Ηγουμενίτσα είναι στις δέκα και η {5} στο νησί στις έντεκα και μισή. Εκεί θα δούμε τα {6}, όπως το Παλαιό Φρούριο, και θα γνωρίσουμε τα πασχαλινά {7}.",
+  "bank": [
+   "Πάσχα",
+   "προορισμό",
+   "πρακτορείο",
+   "αναχώρηση",
+   "άφιξη",
+   "αξιοθέατα",
+   "έθιμα",
+   "ευχή",
+   "ντόπιο"
+  ],
+  "answer": {
+   "1": "Πάσχα",
+   "2": "προορισμό",
+   "3": "πρακτορείο",
+   "4": "αναχώρηση",
+   "5": "άφιξη",
+   "6": "αξιοθέατα",
+   "7": "έθιμα"
+  },
+  "translation": {
+   "en": "For this Easter we chose a new destination: Corfu. We booked the tickets at a travel agency. The ferry's departure from Igoumenitsa is at ten and the arrival on the island at half past eleven. There we will see the sights, such as the Old Fortress, and get to know the Easter customs.",
+   "tr": "Bu Paskalya için yeni bir yer seçtik: Korfu. Biletleri bir acenteden aldık. Vapurun İgumenitsa'dan kalkışı saat onda, adaya varışı on bir buçukta. Orada Eski Kale gibi görülecek yerleri gezip Paskalya âdetlerini tanıyacağız."
+  },
+  "explain": {
+   "en": "The ferry first departs (αναχώρηση) and later arrives (άφιξη). The Old Fortress is one of the sights (αξιοθέατα); «πασχαλινά» goes with customs (έθιμα).",
+   "tr": "Vapur önce kalkar (αναχώρηση), sonra varır (άφιξη). Eski Kale görülecek yerlerden biri (αξιοθέατα); «πασχαλινά» ise âdetlerle (έθιμα) kullanılır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-read-compare-packages",
+  "type": "table_fill",
+  "skill": "reading",
+  "exam_task": "b1keg.reading.compare",
+  "level": "B1",
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "rubric": {
+   "el": "Διαβάστε τα δύο κείμενα και συμπληρώστε τον πίνακα.",
+   "en": "Read the two texts and complete the table.",
+   "tr": "İki metni okuyun ve tabloyu doldurun."
+  },
+  "stimulus": {
+   "text": "Πακέτο Α: «Πάσχα στην πόλη»\nΜε το πρώτο μας πακέτο φτάνετε στην Κέρκυρα με αεροπλάνο από την Αθήνα. Η αναχώρηση είναι τη Μεγάλη Πέμπτη στις εννιά το πρωί και η πτήση κρατάει μία ώρα. Θα μείνετε τέσσερις νύχτες σε ένα ξενοδοχείο στην παλιά πόλη, δίπλα στη Σπιανάδα. Το πρωινό είναι μέσα στην τιμή, το πασχαλινό τραπέζι όμως όχι. Όποιος το θέλει, μπορεί να το κλείσει χωριστά και να πληρώσει τριάντα ευρώ. Τα αξιοθέατα είναι πολύ κοντά, γι' αυτό δεν θα χρειαστείτε αυτοκίνητο. Η τιμή του πακέτου είναι τετρακόσια ογδόντα ευρώ το άτομο.\n\nΠακέτο Β: «Λαμπρή στο χωριό»\nΌσοι αγαπούν την ησυχία θα προτιμήσουν το δεύτερο πακέτο. Ταξιδεύετε με λεωφορείο από την Αθήνα μέχρι την Ηγουμενίτσα και μετά με πλοίο. Φεύγετε τη Μεγάλη Τετάρτη στις οχτώ το πρωί και, φτάνοντας στο νησί το απόγευμα, πηγαίνετε σε έναν μικρό ξενώνα σε ένα χωριό, είκοσι χιλιόμετρα από την πόλη. Θα μείνετε πέντε νύχτες. Μέσα στην τιμή είναι το πρωινό και το πασχαλινό τραπέζι με την οικογένεια του ξενώνα. Το Μεγάλο Σάββατο ένα λεωφορείο θα σας πάει στην πόλη, για να δείτε τους μπότηδες. Η τιμή του πακέτου είναι τριακόσια πενήντα ευρώ το άτομο."
+  },
+  "columns": [
+   "Πακέτο Α",
+   "Πακέτο Β"
+  ],
+  "rows": [
+   "Ημέρα αναχώρησης",
+   "Πόσες νύχτες",
+   "Τιμή του πακέτου το άτομο (€)",
+   "Διαμονή: σε πόλη ή σε χωριό;"
+  ],
+  "answer": [
+   [
+    [
+     "Μεγάλη Πέμπτη",
+     "τη Μεγάλη Πέμπτη",
+     "Πέμπτη",
+     "την Πέμπτη",
+     "Μ. Πέμπτη"
+    ],
+    [
+     "Μεγάλη Τετάρτη",
+     "τη Μεγάλη Τετάρτη",
+     "Τετάρτη",
+     "την Τετάρτη",
+     "Μ. Τετάρτη"
+    ]
+   ],
+   [
+    [
+     "4",
+     "τέσσερις",
+     "4 νύχτες",
+     "τέσσερις νύχτες"
+    ],
+    [
+     "5",
+     "πέντε",
+     "5 νύχτες",
+     "πέντε νύχτες"
+    ]
+   ],
+   [
+    [
+     "480",
+     "480 €",
+     "480€",
+     "480 ευρώ",
+     "τετρακόσια ογδόντα",
+     "τετρακόσια ογδόντα ευρώ"
+    ],
+    [
+     "350",
+     "350 €",
+     "350€",
+     "350 ευρώ",
+     "τριακόσια πενήντα",
+     "τριακόσια πενήντα ευρώ"
+    ]
+   ],
+   [
+    [
+     "πόλη",
+     "σε πόλη",
+     "στην πόλη",
+     "στην παλιά πόλη",
+     "παλιά πόλη"
+    ],
+    [
+     "χωριό",
+     "σε χωριό",
+     "σε ένα χωριό",
+     "στο χωριό"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "A leaves on Holy Thursday, four nights, 480 euros, in the old town. B leaves on Holy Wednesday, five nights, 350 euros, in a village. Thirty euros is only the extra Easter meal in A; twenty is the distance in kilometres from the village to the town.",
+   "tr": "A: Paskalya'dan önceki perşembe kalkış, dört gece, 480 avro, eski şehirde. B: çarşamba kalkış, beş gece, 350 avro, bir köyde. Otuz avro yalnızca A'daki ek Paskalya yemeği; yirmi ise köyün şehre kilometre olarak uzaklığı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-read-compare-easter",
+  "type": "table_fill",
+  "skill": "reading",
+  "exam_task": "b1keg.reading.compare",
+  "level": "B1",
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "rubric": {
+   "el": "Διαβάστε τα δύο κείμενα και συμπληρώστε τον πίνακα.",
+   "en": "Read the two texts and complete the table.",
+   "tr": "İki metni okuyun ve tabloyu doldurun."
+  },
+  "stimulus": {
+   "text": "Ο Μανώλης: Φέτος γιόρτασα το Πάσχα στην Πάτμο, όπου δεν είχα πάει ποτέ. Ταξίδεψα με πλοίο από τον Πειραιά και το ταξίδι κράτησε εφτά ώρες, αλλά ευτυχώς είχα κλείσει καμπίνα και κοιμήθηκα. Έμεινα τέσσερις μέρες σε ένα μικρό ξενοδοχείο κοντά στο λιμάνι. Όσοι φίλοι μου είχαν πάει εκεί μου έλεγαν ότι το Πάσχα στο νησί είναι πολύ όμορφο, και είχαν δίκιο. Δυστυχώς, οι ταβέρνες ήταν γεμάτες και δύο βράδια έφαγα μόνο ένα σάντουιτς. Του χρόνου όμως θα ξαναπάω.\n\nΗ Χαρά: Εγώ πήγα, όπως κάθε χρόνο, στο χωριό της γιαγιάς μου, κοντά στα Ιωάννινα. Πήγα με το αυτοκίνητο ενός συναδέλφου, που πήγαινε κι αυτός προς τα εκεί. Φεύγοντας από την Αθήνα, πέσαμε σε μεγάλη κίνηση και κάναμε έξι ώρες. Η γιαγιά, βλέποντάς με, άρχισε αμέσως να μαγειρεύει, σαν να μην είχα φάει έναν μήνα! Έμεινα μία εβδομάδα. Τη Μεγάλη Πέμπτη βάψαμε αυγά και την Κυριακή ψήσαμε αρνί στην αυλή. Όποιος περνούσε, καθόταν μαζί μας. Το χωριό δεν έχει αξιοθέατα, όμως εγώ εκεί ξεκουράζομαι όσο πουθενά αλλού."
+  },
+  "columns": [
+   "Ο Μανώλης",
+   "Η Χαρά"
+  ],
+  "rows": [
+   "Με τι ταξίδεψε",
+   "Πόσες ώρες κράτησε το ταξίδι",
+   "Πόσες μέρες έμεινε"
+  ],
+  "answer": [
+   [
+    [
+     "πλοίο",
+     "με πλοίο",
+     "με το πλοίο",
+     "καράβι",
+     "με καράβι",
+     "με το καράβι"
+    ],
+    [
+     "αυτοκίνητο",
+     "με αυτοκίνητο",
+     "με το αυτοκίνητο",
+     "αμάξι",
+     "με αμάξι",
+     "με το αμάξι"
+    ]
+   ],
+   [
+    [
+     "7",
+     "εφτά",
+     "επτά",
+     "7 ώρες",
+     "εφτά ώρες",
+     "επτά ώρες"
+    ],
+    [
+     "6",
+     "έξι",
+     "6 ώρες",
+     "έξι ώρες"
+    ]
+   ],
+   [
+    [
+     "4",
+     "τέσσερις",
+     "4 μέρες",
+     "τέσσερις μέρες",
+     "τέσσερις ημέρες"
+    ],
+    [
+     "7",
+     "εφτά",
+     "επτά",
+     "7 μέρες",
+     "εφτά μέρες",
+     "επτά μέρες",
+     "μία εβδομάδα",
+     "μια εβδομάδα",
+     "1 εβδομάδα",
+     "εβδομάδα"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "Manolis went by ship, seven hours, and stayed four days. Chara went in a colleague's car, six hours because of the traffic, and stayed a week. «Δύο βράδια» counts the evenings with only a sandwich, not the stay.",
+   "tr": "Manolis gemiyle gitti, yedi saat sürdü, dört gün kaldı. Chara bir iş arkadaşının arabasıyla gitti, trafik yüzünden altı saat sürdü, bir hafta kaldı. «Δύο βράδια» yalnızca sandviç yediği akşamlar, kalış süresi değil."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-write-agency",
+  "type": "write",
+  "skill": "writing",
+  "level": "B1",
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα email (60–80 λέξεις).",
+   "en": "Write an email (60–80 words).",
+   "tr": "Bir e-posta yazın (60–80 kelime)."
+  },
+  "prompt": {
+   "el": "Θέλετε να περάσετε το Πάσχα σε ένα ελληνικό νησί. Γράψτε ένα email σε ένα πρακτορείο. Πείτε πότε θέλετε να ταξιδέψετε και με ποιους, ρωτήστε δύο πράγματα για το ταξίδι ή τη διαμονή και πείτε μέχρι πότε θα έχετε αποφασίσει.",
+   "en": "You want to spend Easter on a Greek island. Write an email to a travel agency. Say when you want to travel and with whom, ask two things about the journey or the accommodation, and say by when you will have decided.",
+   "tr": "Paskalya'yı bir Yunan adasında geçirmek istiyorsunuz. Bir seyahat acentesine e-posta yazın. Ne zaman ve kimlerle gitmek istediğinizi belirtin, yolculuk ya da konaklama hakkında iki şey sorun ve ne zamana kadar karar vermiş olacağınızı yazın."
+  },
+  "words": [
+   60,
+   80
+  ],
+  "must_include": [
+   {
+    "en": "when and with whom you travel",
+    "tr": "ne zaman ve kimlerle gideceğiniz"
+   },
+   {
+    "en": "two questions about the journey or the accommodation",
+    "tr": "yolculuk ya da konaklama hakkında iki soru"
+   },
+   {
+    "en": "by when you will have decided (future perfect)",
+    "tr": "ne zamana kadar karar vermiş olacağınız (gelecekte bitmiş zaman)"
+   }
+  ],
+  "explain": {
+   "en": "Use polite εσείς, question words (πόσο, ποιο, πόσες) and θα έχω / θα έχουμε αποφασίσει.",
+   "tr": "Resmî εσείς, soru sözcükleri (πόσο, ποιο, πόσες) ve θα έχω / θα έχουμε αποφασίσει kullanın."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft",
+   "model_answer": "Καλημέρα σας. Θέλω να περάσω το Πάσχα στη Νάξο με τον άντρα μου και τα δύο παιδιά μας, από τη Μεγάλη Πέμπτη μέχρι τη Δευτέρα του Πάσχα. Θα ήθελα να ρωτήσω πόσες ώρες κάνει το πλοίο από τον Πειραιά. Επίσης, ποιο ξενοδοχείο μας προτείνετε κοντά στη θάλασσα και πόσο κοστίζει με πρωινό; Μέχρι την Παρασκευή θα έχουμε αποφασίσει. Περιμένω την απάντησή σας. Ευχαριστώ πολύ."
+  }
+ },
+ {
+  "id": "ch13-speak-holiday",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B1",
+  "topics": [
+   "unit:b1-13",
+   "stage:b1-13"
+  ],
+  "rubric": {
+   "el": "Μιλήστε για μια γιορτή.",
+   "en": "Talk about a holiday.",
+   "tr": "Bir bayramı anlatın."
+  },
+  "prompt": {
+   "el": "Ποια γιορτή της χώρας σας αγαπάτε περισσότερο; Πώς τη γιορτάζετε; Τι έθιμα υπάρχουν και τι ευχές λέτε;",
+   "en": "Which holiday in your country do you love most? How do you celebrate it? What customs are there and what wishes do you give?",
+   "tr": "Ülkenizdeki en sevdiğiniz bayram hangisi? Nasıl kutlarsınız? Hangi âdetler var, hangi dilekleri söylersiniz?"
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Μου αρέσει πολύ το μπαϊράμι. Το πρωί φοράμε καλά ρούχα και πηγαίνουμε στους παππούδες. Όποιος έρχεται στο σπίτι, παίρνει ένα γλυκό. Τα παιδιά παίρνουν και λίγα χρήματα, και αυτό είναι ένα έθιμο που αγαπούν πολύ. Ευχόμαστε σε όλους χρόνια πολλά.",
+   "en": "I love Bayram. In the morning we put on nice clothes and visit our grandparents. Whoever comes to the house gets a sweet. The children also get a little money, a custom they love. We wish everyone many happy returns.",
+   "tr": "Bayramı çok severim. Sabah güzel giysilerimizi giyip dede ve ninelerimize gideriz. Eve kim gelirse bir tatlı alır. Çocuklara biraz para da verilir, bu çok sevdikleri bir âdettir. Herkese iyi bayramlar dileriz."
+  },
+  "useful": [
+   "Μου αρέσει πολύ…",
+   "Συνήθως γιορτάζουμε…",
+   "Ένα έθιμο που…",
+   "Όποιος…",
+   "Ευχόμαστε…"
+  ],
+  "explain": {
+   "en": "Name the holiday, describe two customs in order, use one relative clause and finish with the wish.",
+   "tr": "Bayramın adını söyleyin, iki âdeti sırayla anlatın, bir ilgi cümlesi kullanın ve dilekle bitirin."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-13",
+   "by": "opus-draft"
+  }
+ }
+]

@@ -1,0 +1,837 @@
+{
+  "id": "oknos-b2.b2-07",
+  "curriculum": "oknos-b2",
+  "stage": "b2-07",
+  "level": "B2",
+  "title": {
+    "tr": "Kuşaktan kuşağa ekranlar: έχω κάνει ve είχα κάνει",
+    "en": "Screens across generations: the perfect and the pluperfect"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde deneyimlerini ve yakın zamandaki değişiklikleri anlatacak, geçmişteki olayları sıraya koyacak, kuşakların teknolojiyle ilişkisini karşılaştıracaksın. Bir haberin doğru olup olmadığını sormayı, şüpheni ve hayal kırıklığını söylemeyi de öğreneceksin.\n\nAnahtar nokta: **έχω κάνει** geçmişi bugüne bağlar, **είχα κάνει** ise geçmişteki başka bir andan **daha önce** olanı gösterir.",
+          "en": "In this chapter you will talk about experiences and recent changes, put past events in order, and compare how different generations live with technology. You will also learn to ask whether a piece of news is true and to express doubt and disappointment.\n\nThe key point: **έχω κάνει** links the past to now, while **είχα κάνει** shows what happened **before** another moment in the past."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Okumadan önce yüksek sesle cevap ver:\n*Έχεις παίξει ποτέ ηλεκτρονικό παιχνίδι;*\n*Πότε πήρες το πρώτο σου κινητό;*\n*Είχαν υπολογιστή οι γονείς σου όταν ήταν παιδιά;*",
+          "en": "Before you read, answer aloud:\n*Έχεις παίξει ποτέ ηλεκτρονικό παιχνίδι;*\n*Πότε πήρες το πρώτο σου κινητό;*\n*Είχαν υπολογιστή οι γονείς σου όταν ήταν παιδιά;*"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Limasol'da bir akşam: yeni ekran kuralı",
+        "en": "An evening in Limassol: the new screen rule"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Dinle, sonra oku. [[γονικό έλεγχο]] «ebeveyn denetimi» demek. *Συνδεδεμένος* (bağlı, çevrim içi) sözcüğünü şimdilik bir sıfat olarak öğren; bu yapıyı B2 · 9 bölümünde göreceksin.",
+          "en": "Listen, then read. [[γονικό έλεγχο]] means parental control. Learn *συνδεδεμένος* (connected, online) as an adjective for now; this form is taught in B2 · 9."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Limasol'da bir daire. Marina, annesi Elpida ve 13 yaşındaki oğlu Lukas mutfak masasında.",
+            "en": "A flat in Limassol. Marina, her mother Elpida and her 13-year-old son Loukas are at the kitchen table."
+          },
+          "lines": [
+            {
+              "who": "Μαρίνα",
+              "el": "Λουκά, από σήμερα έχουμε καινούριο κανόνα: μία ώρα μπροστά στην οθόνη τις καθημερινές. Και η φορητή κονσόλα μένει στο σαλόνι.",
+              "tr": "Lukas, bugünden itibaren yeni bir kuralımız var: hafta içi ekran başında bir saat. Taşınabilir konsol da salonda kalacak.",
+              "en": "Loukas, from today we have a new rule: one hour in front of a screen on weekdays. And the handheld console stays in the living room."
+            },
+            {
+              "who": "Λουκάς",
+              "el": "Μόνο μία ώρα; Γιατί; Δεν έχω κάνει τίποτα!",
+              "tr": "Sadece bir saat mi? Neden? Ben bir şey yapmadım ki!",
+              "en": "Only one hour? Why? I haven't done anything!"
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Χθες έπαιζες μέχρι τις έντεκα. Και τον σκύλο τον έχεις βγάλει βόλτα αυτή την εβδομάδα; Ούτε μία φορά. Τον έχεις παραμελήσει.",
+              "tr": "Dün saat on bire kadar oynuyordun. Peki bu hafta köpeği gezmeye çıkardın mı? Bir kere bile çıkarmadın. Onu ihmal ettin.",
+              "en": "Yesterday you were playing until eleven. And have you taken the dog for a walk this week? Not once. You've been neglecting him."
+            },
+            {
+              "who": "Λουκάς",
+              "el": "Μα χθες είχα ήδη τελειώσει τα μαθήματά μου όταν άρχισα να παίζω! Είχα διαβάσει ιστορία και είχα λύσει όλες τις ασκήσεις.",
+              "tr": "Ama dün oynamaya başladığımda ödevlerimi çoktan bitirmiştim! Tarih çalışmış, bütün alıştırmaları çözmüştüm.",
+              "en": "But yesterday I had already finished my homework when I started playing! I had studied history and I had done all the exercises."
+            },
+            {
+              "who": "Ελπίδα",
+              "el": "Αλήθεια λέει, Μαρίνα. Τον είδα εγώ. Όταν άνοιξε την κονσόλα, είχε ήδη κλείσει τα βιβλία του.",
+              "tr": "Doğru söylüyor, Marina. Ben gördüm. Konsolu açtığında kitaplarını çoktan kapatmıştı.",
+              "en": "He's telling the truth, Marina. I saw him myself. When he switched on the console, he had already closed his books."
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Μαμά, το πρόβλημα δεν είναι μόνο τα μαθήματα. Κοιμάται λίγο και έχει κουραστεί. Και έχω ακούσει για εκφοβισμό μέσα στα παιχνίδια.",
+              "tr": "Anne, sorun sadece dersler değil. Az uyuyor, yorgun düştü. Ayrıca oyunların içinde zorbalık olduğunu duydum.",
+              "en": "Mum, the problem isn't only the homework. He doesn't sleep enough and he's worn out. And I've heard about bullying inside games."
+            },
+            {
+              "who": "Λουκάς",
+              "el": "Εμένα δεν μου έχει συμβεί ποτέ. Και δεν εξαρτώμαι από το παιχνίδι! Εκεί είναι συνδεδεμένοι όλοι οι φίλοι μου. Δεν παίζουμε μόνο, μιλάμε κιόλας.",
+              "tr": "Benim başıma hiç gelmedi. Hem oyuna bağımlı da değilim! Bütün arkadaşlarım orada çevrim içi. Sadece oynamıyoruz, konuşuyoruz da.",
+              "en": "It has never happened to me. And I'm not hooked on the game! All my friends are online there. We don't just play, we talk too."
+            },
+            {
+              "who": "Ελπίδα",
+              "el": "Εμείς μιλούσαμε στην αυλή. Την πρώτη τηλεόραση στο χωριό μου την έφερε ο καφετζής, το 1965. Μέχρι τότε δεν είχα δει ποτέ τηλεόραση.",
+              "tr": "Biz avluda konuşurduk. Köyüme ilk televizyonu 1965'te kahveci getirdi. O zamana kadar hiç televizyon görmemiştim.",
+              "en": "We used to talk in the yard. The coffee-house keeper brought the first television to my village, in 1965. Until then I had never seen a television."
+            },
+            {
+              "who": "Λουκάς",
+              "el": "Αλήθεια, γιαγιά; Και τη βλέπατε όλη μέρα;",
+              "tr": "Sahi mi, anneanne? Bütün gün onu mu izlerdiniz?",
+              "en": "Really, Grandma? And did you watch it all day?"
+            },
+            {
+              "who": "Ελπίδα",
+              "el": "Όχι, χαλούσε συχνά! Όταν όμως άναβε, μαζευόταν όλο το χωριό. Μια φορά πήγα χωρίς να πω τίποτα στη μητέρα μου. Όταν με βρήκε, είχα κοιμηθεί πάνω σε μια καρέκλα.",
+              "tr": "Yok, sık sık bozulurdu! Ama açıldığında bütün köy toplanırdı. Bir keresinde anneme hiçbir şey söylemeden gittim. Beni bulduğunda bir sandalyenin üstünde uyuyakalmıştım.",
+              "en": "No, it often broke down! But when it was on, the whole village would gather. Once I went without telling my mother anything. When she found me, I had fallen asleep on a chair."
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Βλέπεις; Και τότε χρειάζονταν κανόνες.",
+              "tr": "Gördün mü? O zaman da kurallar gerekiyordu.",
+              "en": "You see? Rules were needed back then too."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Marina'ya bir arkadaşı bir haber gönderdi. [[κεφαλαία]] büyük harfler, [[πρόσβαση]] erişim, [[επαφές]] rehberdeki kişiler demek. *Είναι αλήθεια ότι …;* (… doğru mu?) ve *Απ' ό,τι ξέρω …* (bildiğim kadarıyla …) kalıp ifadelerdir; olduğu gibi öğren.",
+          "en": "A friend has sent Marina a news story. [[κεφαλαία]] means capital letters, [[πρόσβαση]] access, [[επαφές]] contacts. *Είναι αλήθεια ότι …;* (is it true that …?) and *Απ' ό,τι ξέρω …* (as far as I know …) are stock phrases; learn them as they are."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Marina telefonunu masaya koyuyor.",
+            "en": "Marina puts her phone on the table."
+          },
+          "lines": [
+            {
+              "who": "Μαρίνα",
+              "el": "Υπάρχει και κάτι άλλο. Είναι αλήθεια ότι το παιχνίδι σου κλέβει δεδομένα από τους χρήστες;",
+              "tr": "Bir şey daha var. Oyununun kullanıcılardan veri çaldığı doğru mu?",
+              "en": "There's something else. Is it true that your game steals data from its users?"
+            },
+            {
+              "who": "Λουκάς",
+              "el": "Πού το διάβασες;",
+              "tr": "Bunu nerede okudun?",
+              "en": "Where did you read that?"
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Μου το έστειλε μια φίλη. Το έχουν δει χιλιάδες άνθρωποι.",
+              "tr": "Bir arkadaşım gönderdi. Binlerce kişi gördü.",
+              "en": "A friend sent it to me. Thousands of people have seen it."
+            },
+            {
+              "who": "Λουκάς",
+              "el": "Αυτό δεν σημαίνει ότι είναι αλήθεια. Ποια είναι η πηγή;",
+              "tr": "Bu, doğru olduğu anlamına gelmez. Kaynağı ne?",
+              "en": "That doesn't mean it's true. What's the source?"
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Δεν γράφει. Έχει μόνο μια φωτογραφία και πολλά κεφαλαία.",
+              "tr": "Yazmıyor. Sadece bir fotoğraf ve bir sürü büyük harf var.",
+              "en": "It doesn't say. There's just a photo and lots of capital letters."
+            },
+            {
+              "who": "Ελπίδα",
+              "el": "Εγώ αμφιβάλλω. Πέρσι διάβασα ότι ένα ρομπότ θα γίνει δήμαρχος. Ακόμα το περιμένω!",
+              "tr": "Benim şüphem var. Geçen yıl bir robotun belediye başkanı olacağını okudum. Hâlâ bekliyorum!",
+              "en": "I have my doubts. Last year I read that a robot was going to become mayor. I'm still waiting!"
+            },
+            {
+              "who": "Λουκάς",
+              "el": "Απ' ό,τι ξέρω, η εταιρεία το έχει διαψεύσει. Να, η ανακοίνωση βγήκε σήμερα το πρωί.",
+              "tr": "Bildiğim kadarıyla şirket bunu yalanladı. Bak, açıklama bu sabah yayımlandı.",
+              "en": "As far as I know, the company has denied it. Look, the statement came out this morning."
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Η εταιρεία, φυσικά, λέει ότι όλα είναι καλά. Δεν την εμπιστεύομαι.",
+              "tr": "Şirket tabii ki her şeyin yolunda olduğunu söylüyor. Ben ona güvenmiyorum.",
+              "en": "The company, of course, says everything is fine. I don't trust it."
+            },
+            {
+              "who": "Λουκάς",
+              "el": "Τότε κοίτα αυτή τη σελίδα, που ελέγχει τις ειδήσεις. Η φωτογραφία είναι παλιά. Έχει ήδη χρησιμοποιηθεί σε μια είδηση για άλλη εφαρμογή.",
+              "tr": "O zaman şu haber doğrulama sayfasına bak. Fotoğraf eski. Daha önce başka bir uygulamayla ilgili bir haberde kullanılmış.",
+              "en": "Then look at this page, which checks news stories. The photo is old. It has already been used in a story about a different app."
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Δηλαδή η είδηση είναι ψεύτικη;",
+              "tr": "Yani haber asılsız mı?",
+              "en": "So the story is fake?"
+            },
+            {
+              "who": "Λουκάς",
+              "el": "Κανείς δεν την έχει επιβεβαιώσει. Το παιχνίδι όμως ζητάει πρόσβαση στις επαφές. Αυτό το έχω δει κι εγώ.",
+              "tr": "Haberi doğrulayan olmadı. Ama oyun rehbere erişim istiyor. Bunu ben de gördüm.",
+              "en": "Nobody has confirmed it. But the game does ask for access to your contacts. I've seen that myself."
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Και δεν μου είπες τίποτα; Έχω απογοητευτεί, Λουκά.",
+              "tr": "Ve bana hiçbir şey söylemedin, öyle mi? Hayal kırıklığına uğradım, Lukas.",
+              "en": "And you didn't tell me anything? I'm disappointed, Loukas."
+            },
+            {
+              "who": "Λουκάς",
+              "el": "Συγγνώμη. Δεν είχα καταλάβει ότι ήταν σοβαρό.",
+              "tr": "Özür dilerim. Bunun ciddi olduğunu anlamamıştım.",
+              "en": "Sorry. I hadn't realised it was serious."
+            },
+            {
+              "who": "Ελπίδα",
+              "el": "Λοιπόν, ο Λουκάς θα κλείσει την πρόσβαση στις επαφές και θα ενημερώσει το λογισμικό. Κι εσύ, κορίτσι μου, θα αφήνεις το κινητό σου στο άλλο δωμάτιο όταν τρώμε.",
+              "tr": "O zaman Lukas rehbere erişimi kapatacak ve yazılımı güncelleyecek. Sen de kızım, yemek yerken telefonunu başka odada bırakacaksın.",
+              "en": "Right then, Loukas will turn off access to the contacts and update the software. And you, my girl, will leave your phone in the other room when we eat."
+            },
+            {
+              "who": "Μαρίνα",
+              "el": "Αυτό δεν το είχα σκεφτεί… Εντάξει. Αλλά θα ενεργοποιήσω και τον γονικό έλεγχο.",
+              "tr": "Bunu hiç düşünmemiştim… Tamam. Ama ebeveyn denetimini de açacağım.",
+              "en": "I hadn't thought of that… All right. But I'm going to turn on parental control too."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Bilgi teyit etmek, şüphe ve hayal kırıklığı belirtmek, suçlamayı reddetmek ve öğüt vermek için işine yarayacak cümleler:",
+          "en": "Useful sentences for checking information, expressing doubt and disappointment, denying an accusation and giving advice:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Είναι αλήθεια ότι το σχολείο απαγόρευσε τα κινητά;",
+              "tr": "Okulun cep telefonlarını yasakladığı doğru mu?",
+              "en": "Is it true that the school has banned mobile phones?"
+            },
+            {
+              "el": "Απ' ό,τι ξέρω, δεν έχει αποφασιστεί ακόμα.",
+              "tr": "Bildiğim kadarıyla henüz karar verilmedi.",
+              "en": "As far as I know, it hasn't been decided yet."
+            },
+            {
+              "el": "Αμφιβάλλω αν είναι έτσι. Δεν υπάρχει σοβαρή πηγή.",
+              "tr": "Öyle olduğundan şüpheliyim. Ciddi bir kaynak yok.",
+              "en": "I doubt that's so. There's no serious source."
+            },
+            {
+              "el": "Δεν έκανα τίποτα τέτοιο!",
+              "tr": "Ben öyle bir şey yapmadım!",
+              "en": "I did nothing of the sort!"
+            },
+            {
+              "el": "Κρίμα, περίμενα κάτι άλλο από σένα.",
+              "tr": "Yazık, senden bunu beklemezdim.",
+              "en": "That's a pity, I expected better of you."
+            },
+            {
+              "el": "Καλύτερα να ελέγξεις την πηγή πριν στείλεις την είδηση.",
+              "tr": "Haberi göndermeden önce kaynağını kontrol etsen iyi olur.",
+              "en": "You'd better check the source before you forward the story."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metne göre:",
+          "en": "According to the text:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch07-q-loukas",
+            "oknos-b2/ch07-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Παρακείμενος: geçmiş, bugüne bağlı",
+        "en": "The present perfect: the past that matters now"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "[[Παρακείμενος]] iki parçadan oluşur: **έχω** + hiç değişmeyen bir biçim. Bu biçim αόριστος gövdesinden gelir:\nEtken: *κατέβασα → έχω κατεβάσει* (sonda vurgusuz **-ει**).\nEdilgen: *συνδέθηκα → έχω συνδεθεί* (vurgulu **-εί**).\n\nNe zaman kullanılır? Sonucu **şimdi** önemli olan bir eylemde, zamanı söylenmeyen deneyimlerde (*ποτέ, πολλές φορές*) ve bugüne kadar olan ya da olmayan şeylerde (*ήδη, ακόμα, μέχρι τώρα*).\n\nHâlâ süren bir durum için Yunanca şimdiki zaman kullanır: *Μένω εδώ από το 2015.*",
+          "en": "The [[παρακείμενος]] (present perfect) has two parts: **έχω** + a form that never changes. That form comes from the aorist stem:\nActive: *κατέβασα → έχω κατεβάσει* (unstressed **-ει**).\nPassive: *συνδέθηκα → έχω συνδεθεί* (stressed **-εί**).\n\nWhen do you use it? For an action whose result matters **now**, for experiences with no stated time (*ποτέ, πολλές φορές*), and for what has or has not happened so far (*ήδη, ακόμα, μέχρι τώρα*).\n\nFor a state that is still going on, Greek uses the present: *Μένω εδώ από το 2015.*"
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Etken: κατεβάζω",
+            "en": "Active: κατεβάζω"
+          },
+          "head": [
+            "",
+            "κατεβάζω"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "έχω κατεβάσει"
+            ],
+            [
+              "εσύ",
+              "έχεις κατεβάσει"
+            ],
+            [
+              "αυτός, αυτή",
+              "έχει κατεβάσει"
+            ],
+            [
+              "εμείς",
+              "έχουμε κατεβάσει"
+            ],
+            [
+              "εσείς",
+              "έχετε κατεβάσει"
+            ],
+            [
+              "αυτοί, αυτές",
+              "έχουν κατεβάσει"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Edilgen: συνδέομαι",
+            "en": "Passive: συνδέομαι"
+          },
+          "head": [
+            "",
+            "συνδέομαι"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "έχω συνδεθεί"
+            ],
+            [
+              "εσύ",
+              "έχεις συνδεθεί"
+            ],
+            [
+              "αυτός, αυτή",
+              "έχει συνδεθεί"
+            ],
+            [
+              "εμείς",
+              "έχουμε συνδεθεί"
+            ],
+            [
+              "εσείς",
+              "έχετε συνδεθεί"
+            ],
+            [
+              "αυτοί, αυτές",
+              "έχουν συνδεθεί"
+            ]
+          ],
+          "note": {
+            "tr": "*Δεν* ve zamirler **έχω** sözcüğünden önce gelir, araya girmez: *Δεν το έχω δει ακόμα.* Edilgen fiillerde de yardımcı fiil hep *έχω* olur, *είμαι* kullanılmaz.",
+            "en": "*Δεν* and the object pronouns go **before** έχω, never in between: *Δεν το έχω δει ακόμα.* The auxiliary is *έχω* for passive verbs too, never *είμαι*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Έχω κατεβάσει την εφαρμογή, αλλά δεν την έχω ανοίξει ακόμα.",
+              "tr": "Uygulamayı indirdim ama henüz açmadım.",
+              "en": "I've downloaded the app, but I haven't opened it yet."
+            },
+            {
+              "el": "Η τηλεόραση της γιαγιάς έχει συνδεθεί στο διαδίκτυο.",
+              "tr": "Anneannenin televizyonu internete bağlandı.",
+              "en": "Grandma's television has been connected to the internet."
+            },
+            {
+              "el": "Τις φωτογραφίες τις έχουμε αποθηκεύσει στον υπολογιστή.",
+              "tr": "Fotoğrafları bilgisayara kaydettik.",
+              "en": "We've saved the photos on the computer."
+            },
+            {
+              "el": "Με την αυτοματοποίηση πολλές δουλειές έχουν αλλάξει.",
+              "tr": "Otomasyonla birlikte birçok iş değişti.",
+              "en": "With automation, many jobs have changed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Düzensiz biçimler ve -μαι fiilleri",
+        "en": "Irregular forms and -μαι verbs"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "αόριστος düzensizse παρακείμενος da düzensizdir: *είπα → έχω πει*, *είδα → έχω δει*. Her fiili αόριστος biçimiyle birlikte ezberle.\n\n**-μαι** ile biten fiillerde αόριστος biçiminin sonundaki *-ηκα* düşer, yerine vurgulu **-εί** gelir: *θυμήθηκα → έχω θυμηθεί*, *κουράστηκα → έχω κουραστεί*. *γίνομαι* ile *έρχομαι* ise farklıdır, çünkü αόριστος biçimleri de düzensizdir (*έγινα, ήρθα*): **έχω γίνει, έχω έρθει**.\n\nHatırlamak, unutmak, hatırlatmak: *Θυμάμαι.* · *Το έχω ξεχάσει.* · *Μπορείς να μου το θυμίσεις;*",
+          "en": "If the aorist is irregular, so is the perfect: *είπα → έχω πει*, *είδα → έχω δει*. Learn each verb together with its aorist.\n\nFor **-μαι** verbs, drop *-ηκα* from the aorist and add stressed **-εί**: *θυμήθηκα → έχω θυμηθεί*, *κουράστηκα → έχω κουραστεί*. *Γίνομαι* and *έρχομαι* are different, because their aorists are irregular (*έγινα, ήρθα*): **έχω γίνει, έχω έρθει**.\n\nRemembering, forgetting, reminding: *Θυμάμαι.* · *Το έχω ξεχάσει.* · *Μπορείς να μου το θυμίσεις;*"
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Düzensiz etken fiiller",
+            "en": "Irregular active verbs"
+          },
+          "head": [
+            {
+              "tr": "şimdiki zaman",
+              "en": "present"
+            },
+            "αόριστος",
+            "παρακείμενος"
+          ],
+          "rows": [
+            [
+              "λέω",
+              "είπα",
+              "έχω πει"
+            ],
+            [
+              "βλέπω",
+              "είδα",
+              "έχω δει"
+            ],
+            [
+              "τρώω",
+              "έφαγα",
+              "έχω φάει"
+            ],
+            [
+              "πίνω",
+              "ήπια",
+              "έχω πιει"
+            ],
+            [
+              "βρίσκω",
+              "βρήκα",
+              "έχω βρει"
+            ],
+            [
+              "παίρνω",
+              "πήρα",
+              "έχω πάρει"
+            ],
+            [
+              "πηγαίνω",
+              "πήγα",
+              "έχω πάει"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "-μαι fiilleri",
+            "en": "-μαι verbs"
+          },
+          "head": [
+            {
+              "tr": "şimdiki zaman",
+              "en": "present"
+            },
+            "αόριστος",
+            "παρακείμενος"
+          ],
+          "rows": [
+            [
+              "γίνομαι",
+              "έγινα",
+              "έχω γίνει"
+            ],
+            [
+              "έρχομαι",
+              "ήρθα",
+              "έχω έρθει"
+            ],
+            [
+              "θυμάμαι",
+              "θυμήθηκα",
+              "έχω θυμηθεί"
+            ],
+            [
+              "κουράζομαι",
+              "κουράστηκα",
+              "έχω κουραστεί"
+            ],
+            [
+              "εξαρτώμαι",
+              "εξαρτήθηκα",
+              "έχω εξαρτηθεί"
+            ],
+            [
+              "απογοητεύομαι",
+              "απογοητεύτηκα",
+              "έχω απογοητευτεί"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Σου έχω πει εκατό φορές να κλείνεις την κονσόλα.",
+              "tr": "Konsolu kapatmanı sana yüz kere söyledim.",
+              "en": "I've told you a hundred times to switch off the console."
+            },
+            {
+              "el": "Το κινητό έχει γίνει κομμάτι της ζωής μας.",
+              "tr": "Cep telefonu hayatımızın bir parçası oldu.",
+              "en": "The mobile phone has become part of our lives."
+            },
+            {
+              "el": "Έχω κουραστεί να σου θυμίζω τον κανόνα.",
+              "tr": "Sana kuralı hatırlatmaktan yoruldum.",
+              "en": "I'm tired of reminding you of the rule."
+            },
+            {
+              "el": "Έχετε ξεχάσει τον κωδικό σας;",
+              "tr": "Şifrenizi mi unuttunuz?",
+              "en": "Have you forgotten your password?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Υπερσυντέλικος: geçmişin geçmişi",
+        "en": "The pluperfect: the past before the past"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "[[Υπερσυντέλικος]], geçmişteki bir andan ya da olaydan **önce** bitmiş eylemi anlatır. Yapısı kolaydır: **είχα** + παρακείμενος konusunda gördüğün aynı değişmeyen biçim.\n\nFarka bak:\n*Όταν έφτασα, ο Νίκος έφυγε.* (Ben gelince o gitti.)\n*Όταν έφτασα, ο Νίκος είχε φύγει.* (Ben geldiğimde o çoktan gitmişti.)\n\nSık birlikte geldiği sözcükler: *ήδη, ακόμα (δεν), ποτέ, μέχρι τότε, πριν*.",
+          "en": "The [[υπερσυντέλικος]] (pluperfect) tells what was already finished **before** another past moment or event. It is easy to build: **είχα** + the same unchanging form as in the perfect.\n\nSee the difference:\n*Όταν έφτασα, ο Νίκος έφυγε.* (When I arrived, Nikos left.)\n*Όταν έφτασα, ο Νίκος είχε φύγει.* (When I arrived, Nikos had already left.)\n\nIt often comes with *ήδη, ακόμα (δεν), ποτέ, μέχρι τότε, πριν*."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Etken: κλείνω",
+            "en": "Active: κλείνω"
+          },
+          "head": [
+            "",
+            "κλείνω"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "είχα κλείσει"
+            ],
+            [
+              "εσύ",
+              "είχες κλείσει"
+            ],
+            [
+              "αυτός, αυτή",
+              "είχε κλείσει"
+            ],
+            [
+              "εμείς",
+              "είχαμε κλείσει"
+            ],
+            [
+              "εσείς",
+              "είχατε κλείσει"
+            ],
+            [
+              "αυτοί, αυτές",
+              "είχαν κλείσει"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "-μαι fiili: κοιμάμαι",
+            "en": "A -μαι verb: κοιμάμαι"
+          },
+          "head": [
+            "",
+            "κοιμάμαι"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "είχα κοιμηθεί"
+            ],
+            [
+              "εσύ",
+              "είχες κοιμηθεί"
+            ],
+            [
+              "αυτός, αυτή",
+              "είχε κοιμηθεί"
+            ],
+            [
+              "εμείς",
+              "είχαμε κοιμηθεί"
+            ],
+            [
+              "εσείς",
+              "είχατε κοιμηθεί"
+            ],
+            [
+              "αυτοί, αυτές",
+              "είχαν κοιμηθεί"
+            ]
+          ],
+          "note": {
+            "tr": "Zamir ve *δεν* yine yardımcı fiilden önce gelir: *Δεν το είχα σκεφτεί.*",
+            "en": "Again, the pronoun and *δεν* come before the auxiliary: *Δεν το είχα σκεφτεί.*"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Είχα ήδη κλείσει τον υπολογιστή όταν με πήρε ο Νίκος.",
+              "tr": "Nikos beni aradığında bilgisayarı çoktan kapatmıştım.",
+              "en": "I had already shut down the computer when Nikos called me."
+            },
+            {
+              "el": "Όταν γύρισε η μαμά, τα παιδιά είχαν κοιμηθεί.",
+              "tr": "Anne eve döndüğünde çocuklar uyumuştu.",
+              "en": "When Mum got back, the children had gone to sleep."
+            },
+            {
+              "el": "Δεν μπόρεσε να συνδεθεί, γιατί είχε ξεχάσει τον κωδικό.",
+              "tr": "Bağlanamadı, çünkü şifreyi unutmuştu.",
+              "en": "She couldn't log in, because she had forgotten the password."
+            },
+            {
+              "el": "Μέχρι τότε ο παππούς δεν είχε αγγίξει ποτέ υπολογιστή.",
+              "tr": "O zamana kadar dedem bilgisayara hiç dokunmamıştı.",
+              "en": "Until then, Grandpa had never touched a computer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Hangi geçmiş zaman?",
+        "en": "Which past tense?"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Aynı metinde üç zaman yan yana gelebilir. Kendine şunu sor:\nZamanı belli, bitmiş bir olay mı (*χθες, πέρσι, το 1990*)? → **αόριστος**.\nBugünle bağı olan, zamanı belirtilmemiş bir şey mi? → **παρακείμενος**.\nGeçmişteki bir andan daha önce mi? → **υπερσυντέλικος**.\n\nKuşakları karşılaştırırken sık görülen sıra: *Έχεις παίξει ποτέ …;* (deneyim) → *Ναι, πρώτη φορά έπαιξα το …* (tarihli olay).",
+          "en": "All three tenses can stand in one text. Ask yourself:\nA finished event at a definite time (*χθες, πέρσι, το 1990*)? → **aorist**.\nSomething linked to now, with no definite time? → **perfect**.\nEarlier than another past moment? → **pluperfect**.\n\nWhen comparing generations, you will often move like this: *Έχεις παίξει ποτέ …;* (experience) → *Ναι, πρώτη φορά έπαιξα το …* (dated event)."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "anlam",
+              "en": "meaning"
+            },
+            {
+              "tr": "zaman",
+              "en": "tense"
+            },
+            {
+              "tr": "ipucu",
+              "en": "signal words"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "tarihli olay",
+                "en": "dated event"
+              },
+              "αόριστος",
+              "χθες, πέρσι",
+              "Χθες το είδα."
+            ],
+            [
+              {
+                "tr": "deneyim",
+                "en": "experience"
+              },
+              "παρακείμενος",
+              "ποτέ, πολλές φορές",
+              "Το έχω δει."
+            ],
+            [
+              {
+                "tr": "bugüne kadar",
+                "en": "up to now"
+              },
+              "παρακείμενος",
+              "ήδη, ακόμα",
+              "Δεν το έχω δει ακόμα."
+            ],
+            [
+              {
+                "tr": "daha önce",
+                "en": "earlier past"
+              },
+              "υπερσυντέλικος",
+              "μέχρι τότε",
+              "Το είχα ήδη δει."
+            ]
+          ],
+          "note": {
+            "tr": "Olayları oldukları sırayla anlatıyorsan αόριστος yeter: *Γύρισα, έφαγα και κοιμήθηκα.* Konuşma dilinde *ήδη* ve *ακόμα* ile αόριστος da duyarsın: *Δεν έφαγα ακόμα.*",
+            "en": "If you tell events in the order they happened, the aorist is enough: *Γύρισα, έφαγα και κοιμήθηκα.* In everyday speech you will also hear the aorist with *ήδη* and *ακόμα*: *Δεν έφαγα ακόμα.*"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Έχεις γράψει ποτέ γράμμα με το χέρι; Ναι, το τελευταίο το έγραψα το 2019.",
+              "tr": "Hiç elle mektup yazdın mı? Evet, sonuncusunu 2019'da yazdım.",
+              "en": "Have you ever written a letter by hand? Yes, I wrote the last one in 2019."
+            },
+            {
+              "el": "Φέτος έχω δει μόνο δύο ταινίες, ενώ πέρσι είδα πάνω από είκοσι.",
+              "tr": "Bu yıl sadece iki film izledim, geçen yıl ise yirmiden fazla izledim.",
+              "en": "This year I've seen only two films, while last year I saw more than twenty."
+            },
+            {
+              "el": "Η γιαγιά μου πήρε κινητό στα εξήντα της. Μέχρι τότε τηλεφωνούσε από το περίπτερο.",
+              "tr": "Anneannem altmışında cep telefonu aldı. O zamana kadar büfeden telefon ederdi.",
+              "en": "My grandmother got a mobile at sixty. Until then she used to phone from the kiosk."
+            },
+            {
+              "el": "Οι γονείς μας περίμεναν μια εβδομάδα για ένα γράμμα, ενώ εμείς έχουμε συνηθίσει να παίρνουμε απάντηση αμέσως.",
+              "tr": "Anne babalarımız bir mektup için bir hafta beklerdi, biz ise hemen cevap almaya alıştık.",
+              "en": "Our parents would wait a week for a letter, whereas we have got used to getting an answer at once."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b2/ch07-othoni",
+            "oknos-b2/ch07-konsola",
+            "oknos-b2/ch07-foritos",
+            "oknos-b2/ch07-efarmogi",
+            "oknos-b2/ch07-logismiko",
+            "oknos-b2/ch07-christis",
+            "oknos-b2/ch07-dedomena",
+            "oknos-b2/ch07-syndedemenos",
+            "oknos-b2/ch07-syndeomai",
+            "oknos-b2/ch07-katevazo",
+            "oknos-b2/ch07-apothikevo",
+            "oknos-b2/ch07-energopoio",
+            "oknos-b2/ch07-chalao",
+            "oknos-b2/ch07-robot",
+            "oknos-b2/ch07-aftomatopoiisi",
+            "oknos-b2/ch07-exartomai",
+            "oknos-b2/ch07-paramelo",
+            "oknos-b2/ch07-ekfovismos",
+            "oknos-b2/ch07-eidisi",
+            "oknos-b2/ch07-pigi",
+            "oknos-b2/ch07-pseftikos",
+            "oknos-b2/ch07-epivevaiono",
+            "oknos-b2/ch07-diapsevdo",
+            "oknos-b2/ch07-amfivallo",
+            "oknos-b2/ch07-apogoitevomai"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**-mıştı / -mişti neredeyse birebir karşılık.** «Bitirmiştim» = *είχα τελειώσει*.\n\n**Ama έχω τελειώσει, «bitirmişim» değildir.** Yunanca παρακείμενος duyduğun bir şeyi aktarmaz. «Nikos evlenmiş (öyle diyorlar)» demek istiyorsan: *Λένε ότι ο Νίκος παντρεύτηκε.*\n\nTersine, Türkçede düz *-di* ile söylediğin birçok cümle Yunancada παρακείμενος ister, yeter ki belli bir zaman söylemeyesin: «Bu filmi gördüm» (yani biliyorum) = *Αυτή την ταινία την έχω δει.* Ama «Dün gördüm» = *Χθες την είδα.*",
+          "en": "**Close to English, with two limits.** *Έχω δει* often matches *I have seen*, and *είχα δει* matches *I had seen*.\n\nBut for something that is still going on, Greek uses the present: *I have lived here for five years* = *Μένω εδώ πέντε χρόνια.*\n\nGreek also uses the aorist where English often wants the perfect: *Have you eaten?* is very often just *Έφαγες;*"
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Dört tipik hata.**\n1. Belli geçmiş zamanla παρακείμενος olmaz: *Χθες είδα τον Νίκο*, *Χθες έχω δει τον Νίκο* değil.\n2. İkinci parça değişmez: *έχουμε γράψει*, *έχουμε γράψουμε* değil.\n3. Şimdiki zaman gövdesi kullanılmaz: *έχω κατεβάσει*, *έχω κατεβάζει* değil.\n4. Zamir öne gelir: *Το έχω δει*, *Έχω το δει* değil.",
+          "en": "**Four typical mistakes.**\n1. No perfect with a definite past time: *Χθες είδα τον Νίκο*, not *Χθες έχω δει τον Νίκο*.\n2. The second part never changes: *έχουμε γράψει*, not *έχουμε γράψουμε*.\n3. Do not use the present stem: *έχω κατεβάσει*, not *έχω κατεβάζει*.\n4. The pronoun comes first: *Το έχω δει*, not *Έχω το δει*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda: dört seçenekli okuma.** Daha uzun ve daha samimi bir metin gelir, 7 soru. Önce metni ana hattı için bir kez oku, sonra sorulara geç. Okuma bölümünde her göreve yaklaşık 15 dakika ayır.\nTuzak çoğu zaman **zamandadır**: bir seçenek metindeki sözcükleri tekrarlar ama olayların sırasını değiştirir. *είχε ήδη, ακόμα δεν, μέχρι τότε, από τότε* sözcüklerinin altını çiz.",
+          "en": "**In the exam: four-option reading.** You get a longer, less formal text with 7 questions. Read it once for the main line, then turn to the questions. In the reading paper, give each task about 15 minutes.\nThe trap is often in the **time**: an option repeats words from the text but changes the order of events. Underline *είχε ήδη, ακόμα δεν, μέχρι τότε, από τότε*.",
+          "exam_task": "b2keg.reading.mcq"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch07-try-perfect",
+            "oknos-b2/ch07-try-irregular",
+            "oknos-b2/ch07-try-pluperfect",
+            "oknos-b2/ch07-try-choice",
+            "oknos-b2/ch07-try-news"
+          ]
+        }
+      ]
+    }
+  ]
+}

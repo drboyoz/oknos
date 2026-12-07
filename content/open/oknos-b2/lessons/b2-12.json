@@ -1,0 +1,854 @@
+{
+  "id": "oknos-b2.b2-12",
+  "curriculum": "oknos-b2",
+  "stage": "b2-12",
+  "level": "B2",
+  "title": {
+    "tr": "Meslek seçimi: να, ότι, μακάρι ve ας",
+    "en": "Choosing a career: να, ότι, μακάρι and ας"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde işini, görevlerini ve becerilerini ayrıntılı anlatacaksın. Neyin gerekli olduğunu, neyi yapıp yapamadığını söyleyecek, birine kariyeri için öğüt verip iyi dileklerde bulunacaksın.\n\nAnahtar nokta: **ότι** gerçek olarak sunulan bir bilgiyi getirir (*ξέρω ότι οδηγεί*), **να** ise istenen, mümkün olan ya da yapılacak olan şeyi (*ξέρω να οδηγώ*).",
+          "en": "In this chapter you will describe your work, duties and skills in detail. You will say what is necessary and what you can or cannot do, give someone advice about their career and wish them well.\n\nThe key point: **ότι** brings in something presented as a fact (*ξέρω ότι οδηγεί*), while **να** brings in something wanted, possible or still to be done (*ξέρω να οδηγώ*)."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Okumadan önce düşün ve yüksek sesle cevap ver:\n*Τι δουλειά κάνεις ή θέλεις να κάνεις;*\n*Τι είναι πιο σημαντικό για σένα: η σιγουριά ή η εξέλιξη;*\n*Θα πήγαινες σε άλλη χώρα για μια καλή θέση;*",
+          "en": "Before you read, think and answer aloud:\n*Τι δουλειά κάνεις ή θέλεις να κάνεις;*\n*Τι είναι πιο σημαντικό για σένα: η σιγουριά ή η εξέλιξη;*\n*Θα πήγαινες σε άλλη χώρα για μια καλή θέση;*"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "İki teklif, bir karar",
+        "en": "Two offers, one decision"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Hristina Kandiye'de genç bir inşaat mühendisi. Dinle, sonra oku. [[διαγωνισμό]] (kamu sınavı), [[μελέτες]] (teknik projeler), [[φωτοβολταϊκά]] (güneş panelleri), [[μεταπτυχιακό]] (yüksek lisans), [[σχεδιαστικά προγράμματα]] (çizim programları), [[βιαστικά]] (aceleyle). *Στη θέση σου θα …* (senin yerinde olsam …) öğüt verirken kullanılan hazır bir kalıp.",
+          "en": "Christina is a young civil engineer in Heraklion. Listen, then read. [[διαγωνισμό]] is a public-service exam, [[μελέτες]] technical plans, [[φωτοβολταϊκά]] solar panels, [[μεταπτυχιακό]] a master's degree, [[σχεδιαστικά προγράμματα]] design software, [[βιαστικά]] in a hurry. *Στη θέση σου θα …* (if I were you, I would …) is a fixed phrase for giving advice."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Pazar öğleden sonrası, Fotini teyzenin balkonu. Otuz yıldır çalışan teyze Hristina'yı dinliyor.",
+            "en": "Sunday afternoon on aunt Fotini's balcony. Her aunt, who has been working for thirty years, listens to Christina."
+          },
+          "lines": [
+            {
+              "who": "Χριστίνα",
+              "el": "Θεία, πρέπει να σου πω κάτι. Έχω δύο προτάσεις για δουλειά και δεν ξέρω ποια να διαλέξω.",
+              "tr": "Teyze, sana bir şey söylemem lazım. İki iş teklifim var ve hangisini seçeceğimi bilmiyorum.",
+              "en": "Auntie, I have to tell you something. I have two job offers and I don't know which one to choose."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Δύο; Μπράβο σου! Με την αγορά εργασίας όπως είναι σήμερα, δεν είναι και λίγο. Θέλω να τα ακούσω όλα. Ποια είναι η πρώτη;",
+              "tr": "İki mi? Aferin sana! İş piyasasının bugünkü haliyle az şey değil. Hepsini duymak istiyorum. Birincisi hangisi?",
+              "en": "Two? Well done! With the job market the way it is today, that's no small thing. I want to hear it all. What's the first one?"
+            },
+            {
+              "who": "Χριστίνα",
+              "el": "Πέρασα στον διαγωνισμό της Περιφέρειας Κρήτης. Είναι μόνιμη θέση με σταθερό ωράριο. Τα καθήκοντά μου θα είναι να ελέγχω μελέτες και να επιβλέπω έργα σε δρόμους και σχολεία.",
+              "tr": "Girit Bölge Yönetimi'nin sınavını kazandım. Sabit çalışma saatli, kadrolu bir iş. Görevlerim teknik projeleri kontrol etmek ve yollarda, okullarda yapılan işleri denetlemek olacak.",
+              "en": "I passed the exam for the Region of Crete. It's a permanent post with fixed hours. My duties will be to check plans and supervise building work on roads and schools."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Καθόλου άσχημα. Και η άλλη;",
+              "tr": "Hiç fena değil. Ya öteki?",
+              "en": "Not bad at all. And the other one?"
+            },
+            {
+              "who": "Χριστίνα",
+              "el": "Είναι μια νεοφυής επιχείρηση στη Λευκωσία, που βάζει φωτοβολταϊκά σε σχολεία και νοσοκομεία. Εκεί θέλουν να αναλάβω ολόκληρα έργα: να κάνω τον σχεδιασμό, να μιλάω με τους πελάτες και να πηγαίνω στο εργοτάξιο.",
+              "tr": "Lefkoşa'da okullara ve hastanelere güneş paneli kuran yeni bir girişim. Orada projeleri baştan sona üstlenmemi istiyorlar: tasarımı yapmamı, müşterilerle konuşmamı ve şantiyeye gitmemi.",
+              "en": "It's a start-up in Nicosia that puts solar panels on schools and hospitals. There they want me to take on whole projects: do the design, talk to the clients and go to the building site."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Μεγάλη ευθύνη! Πιστεύεις ότι είσαι έτοιμη;",
+              "tr": "Büyük sorumluluk! Hazır olduğuna inanıyor musun?",
+              "en": "That's a big responsibility! Do you think you're ready?"
+            },
+            {
+              "who": "Χριστίνα",
+              "el": "Πιστεύω ότι έχω τα προσόντα: πτυχίο, μεταπτυχιακό στην ενέργεια και καλά αγγλικά. Ξέρω να δουλεύω με σχεδιαστικά προγράμματα. Η εμπειρία εργασίας μου όμως είναι μικρή, μόνο δύο χρόνια.",
+              "tr": "Niteliklerimin yeterli olduğunu düşünüyorum: diploma, enerji alanında yüksek lisans ve iyi İngilizce. Çizim programlarıyla çalışmayı biliyorum. Ama iş deneyimim az, yalnızca iki yıl.",
+              "en": "I believe I have the qualifications: a degree, a master's in energy and good English. I know how to work with design software. But my work experience is limited, only two years."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Και οι άλλες δεξιότητες; Ένας καλός επαγγελματίας πρέπει να ξέρει να συνεργάζεται, ακόμα και με ανθρώπους που φωνάζουν.",
+              "tr": "Ya öteki becerilerin? İyi bir profesyonel birlikte çalışmayı bilmeli, bağırıp çağıran insanlarla bile.",
+              "en": "And your other skills? A good professional has to know how to work with others, even with people who shout."
+            },
+            {
+              "who": "Χριστίνα",
+              "el": "Συνεργάζομαι εύκολα. Δεν μπορώ όμως να λέω «όχι». Φοβάμαι μήπως αναλάβω πάρα πολλά και δεν προλάβω τίποτα.",
+              "tr": "İnsanlarla kolay çalışırım. Ama «hayır» diyemiyorum. Çok fazla iş üstlenip hiçbirine yetişememekten korkuyorum.",
+              "en": "I work well with others. But I can't say “no”. I'm afraid I might take on far too much and not manage any of it."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Αυτό μαθαίνεται. Εγώ δουλεύω εδώ και τριάντα χρόνια και ακόμα προσπαθώ να το μάθω! Και οι συνθήκες εργασίας;",
+              "tr": "Bu öğrenilir. Ben otuz yıldır çalışıyorum, hâlâ öğrenmeye uğraşıyorum! Peki çalışma koşulları?",
+              "en": "That can be learned. I've been working for thirty years and I'm still trying to learn it! And the working conditions?"
+            },
+            {
+              "who": "Χριστίνα",
+              "el": "Στην Περιφέρεια ο μισθός είναι χαμηλότερος, αλλά κανείς δεν μπορεί να με απολύσει εύκολα. Η εταιρεία πληρώνει καλύτερα και δίνει ευελιξία: δύο μέρες την εβδομάδα μπορώ να δουλεύω από το σπίτι. Υπάρχει όμως δοκιμαστική περίοδος έξι μηνών.",
+              "tr": "Bölge yönetiminde maaş daha düşük, ama kimse beni kolay kolay işten çıkaramaz. Şirket daha iyi ödüyor ve esneklik tanıyor: haftada iki gün evden çalışabiliyorum. Ama altı aylık bir deneme süresi var.",
+              "en": "At the Region the pay is lower, but nobody can dismiss me easily. The company pays better and offers flexibility: I can work from home two days a week. There's a six-month probation period, though."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Υπάρχει προοπτική για προαγωγή;",
+              "tr": "Terfi ihtimali var mı?",
+              "en": "Is there any prospect of promotion?"
+            },
+            {
+              "who": "Χριστίνα",
+              "el": "Στην Περιφέρεια μπορεί να χρειαστεί να περιμένω πολλά χρόνια. Στη Λευκωσία λένε ότι σε δύο χρόνια μπορεί να γίνω υπεύθυνη ομάδας.",
+              "tr": "Bölge yönetiminde yıllarca beklemem gerekebilir. Lefkoşa'dakiler iki yıl içinde ekip sorumlusu olabileceğimi söylüyor.",
+              "en": "At the Region I may have to wait many years. In Nicosia they say that in two years I could become a team leader."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Εσύ τι θέλεις; Όχι η μαμά σου, εσύ.",
+              "tr": "Sen ne istiyorsun? Annen değil, sen.",
+              "en": "What do you want? Not your mum, you."
+            },
+            {
+              "who": "Χριστίνα",
+              "el": "Θέλω να μαθαίνω συνέχεια και να βλέπω ότι η δουλειά μου αλλάζει κάτι. Η μαμά όμως θέλει να μείνω κοντά της.",
+              "tr": "Sürekli bir şeyler öğrenmek ve işimin bir şeyi değiştirdiğini görmek istiyorum. Ama annem yakınında kalmamı istiyor.",
+              "en": "I want to keep learning and to see that my work changes something. But Mum wants me to stay close to her."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Στη θέση σου θα ζητούσα να δω τη σύμβαση και θα μιλούσα με κάποιον που δουλεύει ήδη εκεί. Δεν πρέπει να αποφασίσεις βιαστικά, αλλά ούτε και να το σκέφτεσαι μήνες.",
+              "tr": "Senin yerinde olsam sözleşmeyi görmek ister, orada zaten çalışan biriyle konuşurdum. Aceleyle karar vermemelisin, ama aylarca düşünüp durmamalısın da.",
+              "en": "If I were you, I'd ask to see the contract and talk to someone who already works there. You mustn't decide in a hurry, but you mustn't spend months thinking about it either."
+            },
+            {
+              "who": "Χριστίνα",
+              "el": "Έχεις δίκιο. Μήπως να τους ζητήσω λίγες μέρες ακόμα;",
+              "tr": "Haklısın. Onlardan birkaç gün daha mı istesem?",
+              "en": "You're right. Maybe I should ask them for a few more days?"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Να τους ζητήσεις! Και ας μη φοβόμαστε τις αλλαγές. Μακάρι να είχα τολμήσει κι εγώ στην ηλικία σου! Να πάνε όλα καλά και καλή σταδιοδρομία!",
+              "tr": "Tabii iste! Değişikliklerden de korkmayalım. Keşke ben de senin yaşındayken cesaret etseydim! Her şey yolunda gitsin, meslek hayatında başarılar!",
+              "en": "Do ask them! And let's not be afraid of change. I wish I had dared to at your age! May it all go well, and every success in your career!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Bir hafta sonra Hristina arkadaşı Danai'ye yazıyor. [[σε πνίγει η δουλειά]] işten başını kaldıramıyorsun demek.",
+          "en": "A week later Christina writes to her friend Danae. [[σε πνίγει η δουλειά]] means you are swamped with work."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Hristina'nın Danai'ye e-postası.",
+            "en": "Christina's email to Danae."
+          },
+          "lines": [
+            {
+              "who": "Χριστίνα",
+              "el": "Δανάη μου, τι κάνεις; Ελπίζω να είσαι καλά και να μη σε πνίγει η δουλειά.",
+              "tr": "Danai'ciğim, nasılsın? Umarım iyisindir ve işten başını kaldırabiliyorsundur.",
+              "en": "Dear Danae, how are you? I hope you're well and not swamped with work."
+            },
+            {
+              "who": "Χριστίνα",
+              "el": "Έχω νέα: αποφάσισα να πάω στη Λευκωσία! Διάβασα τη σύμβαση, μίλησα με μια συνάδελφο που δουλεύει ήδη εκεί και μετά είπα το μεγάλο «ναι».",
+              "tr": "Haberlerim var: Lefkoşa'ya gitmeye karar verdim! Sözleşmeyi okudum, orada çalışan bir meslektaşımla konuştum, sonra da o büyük «evet»i dedim.",
+              "en": "I have news: I've decided to go to Nicosia! I read the contract, talked to a fellow engineer who already works there, and then I said the big “yes”."
+            },
+            {
+              "who": "Χριστίνα",
+              "el": "Ξέρω ότι δεν είναι η πιο σίγουρη λύση, αλλά θέλω να δοκιμάσω τις δυνάμεις μου.",
+              "tr": "En garantili yol olmadığını biliyorum, ama kendimi sınamak istiyorum.",
+              "en": "I know it isn't the safest choice, but I want to test myself."
+            },
+            {
+              "who": "Χριστίνα",
+              "el": "Τους πρώτους μήνες θα πρέπει να δουλεύω πολύ και να μαθαίνω γρήγορα. Η θεία μου λέει ότι η υπευθυνότητα φαίνεται στα μικρά πράγματα.",
+              "tr": "İlk aylarda çok çalışmam ve hızlı öğrenmem gerekecek. Teyzem sorumluluk bilincinin küçük şeylerde belli olduğunu söylüyor.",
+              "en": "For the first months I'll have to work a lot and learn fast. My aunt says that a sense of responsibility shows in the small things."
+            },
+            {
+              "who": "Χριστίνα",
+              "el": "Μακάρι να μπορούσες να έρθεις μαζί μου! Ας μιλήσουμε την Κυριακή. Σε φιλώ.",
+              "tr": "Keşke benimle gelebilsen! Pazar günü konuşalım. Öpüyorum.",
+              "en": "I wish you could come with me! Let's talk on Sunday. Love."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metne göre:",
+          "en": "According to the text:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch12-q-weakness",
+            "oknos-b2/ch12-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Υποτακτική: iki görünüş, iki çatı",
+        "en": "The subjunctive: two aspects, two voices"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "[[Υποτακτική]] (dilek kipi), **να** ve **ας** gibi sözcüklerden sonra gelen fiil biçimidir. Yunanca eylemin **görünüşünü** ayırır: eylem sürüyor mu, yoksa bir kerede tamamlanıyor mu? Bu yüzden her fiilin iki υποτακτική biçimi vardır:\n**Süren ya da tekrarlanan** eylem: şimdiki zaman biçimi aynen kalır (*να γράφω*).\n**Bir kerelik, tamamlanan** eylem: αόριστος gövdesinden kurulur, başa *ε-* gelmez. Etken: *έγραψα → να γράψω*. Edilgen: *γράφτηκα → να γραφτώ*; vurgu her zaman ektedir.",
+          "en": "The [[υποτακτική]] (subjunctive) is the verb form after words such as **να** and **ας**. Greek marks **aspect**, whether an action is seen as ongoing or as one complete event, so every verb has two subjunctive forms:\nFor an action that is **ongoing or repeated**, the present form stays as it is (*να γράφω*).\nFor a **single, complete** action, you build on the aorist stem, without the *ε-*. Active: *έγραψα → να γράψω*. Passive: *γράφτηκα → να γραφτώ*, always stressed on the ending."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Etken çatı",
+            "en": "Active voice"
+          },
+          "head": [
+            "",
+            {
+              "tr": "süren, tekrar",
+              "en": "ongoing, repeated"
+            },
+            {
+              "tr": "bir kez, tamam",
+              "en": "once, complete"
+            }
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "να γράφω",
+              "να γράψω"
+            ],
+            [
+              "εσύ",
+              "να γράφεις",
+              "να γράψεις"
+            ],
+            [
+              "αυτός, αυτή",
+              "να γράφει",
+              "να γράψει"
+            ],
+            [
+              "εμείς",
+              "να γράφουμε",
+              "να γράψουμε"
+            ],
+            [
+              "εσείς",
+              "να γράφετε",
+              "να γράψετε"
+            ],
+            [
+              "αυτοί, αυτές",
+              "να γράφουν",
+              "να γράψουν"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Edilgen çatı",
+            "en": "Passive voice"
+          },
+          "head": [
+            "",
+            {
+              "tr": "süren, tekrar",
+              "en": "ongoing, repeated"
+            },
+            {
+              "tr": "bir kez, tamam",
+              "en": "once, complete"
+            }
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "να γράφομαι",
+              "να γραφτώ"
+            ],
+            [
+              "εσύ",
+              "να γράφεσαι",
+              "να γραφτείς"
+            ],
+            [
+              "αυτός, αυτή",
+              "να γράφεται",
+              "να γραφτεί"
+            ],
+            [
+              "εμείς",
+              "να γραφόμαστε",
+              "να γραφτούμε"
+            ],
+            [
+              "εσείς",
+              "να γράφεστε",
+              "να γραφτείτε"
+            ],
+            [
+              "αυτοί, αυτές",
+              "να γράφονται",
+              "να γραφτούν"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Ezberlenecek düzensiz biçimler",
+            "en": "Irregular forms to learn by heart"
+          },
+          "head": [
+            {
+              "tr": "şimdiki zaman",
+              "en": "present"
+            },
+            "εγώ",
+            "εσύ",
+            "εμείς"
+          ],
+          "rows": [
+            [
+              "λέω",
+              "να πω",
+              "να πεις",
+              "να πούμε"
+            ],
+            [
+              "βλέπω",
+              "να δω",
+              "να δεις",
+              "να δούμε"
+            ],
+            [
+              "βρίσκω",
+              "να βρω",
+              "να βρεις",
+              "να βρούμε"
+            ],
+            [
+              "έρχομαι",
+              "να έρθω",
+              "να έρθεις",
+              "να έρθουμε"
+            ],
+            [
+              "γίνομαι",
+              "να γίνω",
+              "να γίνεις",
+              "να γίνουμε"
+            ],
+            [
+              "βρίσκομαι",
+              "να βρεθώ",
+              "να βρεθείς",
+              "να βρεθούμε"
+            ]
+          ],
+          "note": {
+            "tr": "Bu bölümün fiilleri: *αναλαμβάνω → να αναλάβω*, *προσλαμβάνω → να προσλάβω* (edilgen *να προσληφθώ*), *απολύω → να απολύσω* (edilgen *να απολυθώ*). *Είμαι, έχω, ξέρω* fiillerinin tek biçimi vardır: *να είμαι, να έχω, να ξέρω*.",
+            "en": "This chapter's verbs: *αναλαμβάνω → να αναλάβω*, *προσλαμβάνω → να προσλάβω* (passive *να προσληφθώ*), *απολύω → να απολύσω* (passive *να απολυθώ*). *Είμαι, έχω, ξέρω* have only one form: *να είμαι, να έχω, να ξέρω*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Θέλω να στείλω την απάντησή μου σήμερα.",
+              "tr": "Cevabımı bugün göndermek istiyorum.",
+              "en": "I want to send my answer today."
+            },
+            {
+              "el": "Θέλω να στέλνω κάθε Παρασκευή μια σύντομη αναφορά.",
+              "tr": "Her cuma kısa bir rapor göndermek istiyorum.",
+              "en": "I want to send a short report every Friday."
+            },
+            {
+              "el": "Οι αιτήσεις πρέπει να σταλούν ως την Παρασκευή.",
+              "tr": "Başvurular cumaya kadar gönderilmeli.",
+              "en": "The applications must be sent by Friday."
+            },
+            {
+              "el": "Ελπίζω να προσληφθώ πριν από το καλοκαίρι.",
+              "tr": "Umarım yazdan önce işe alınırım.",
+              "en": "I hope to be hired before the summer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Να: gereklilik, yapabilme, istek",
+        "en": "Να: necessity, ability, wanting"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Yunancada mastar yoktur: *-mek istemek, -meli, -ebilmek* anlamları **να** ve çekimli bir fiille kurulur. Fiil kendi öznesine göre çekilir: *θέλω να μείνω* (kalmak istiyorum), *θέλω να μείνεις* (kalmanı istiyorum).\n\nGörünüşü anlam belirler. Tek bir sefer için *να μείνω*, her zamanki durum için *να μένω*. Ama **αρχίζω, συνεχίζω, σταματάω, μου αρέσει** her zaman süren biçimi ister. Olumsuzu **μη(ν)** ile yapılır, *δεν* ile değil.",
+          "en": "Greek has no infinitive: what English says with *to + verb*, *must* or *can* is built with **να** and a verb that has a person ending. It agrees with its own subject: *θέλω να μείνω* (I want to stay), *θέλω να μείνεις* (I want you to stay).\n\nMeaning decides the aspect: *να μείνω* for one occasion, *να μένω* for the usual state. But **αρχίζω, συνεχίζω, σταματάω, μου αρέσει** always take the ongoing form. The negative is **μη(ν)**, never *δεν*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "kalıp",
+              "en": "frame"
+            },
+            {
+              "tr": "anlam",
+              "en": "meaning"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              "πρέπει να",
+              {
+                "tr": "zorunluluk",
+                "en": "obligation"
+              },
+              "Πρέπει να φύγω."
+            ],
+            [
+              "χρειάζεται να",
+              {
+                "tr": "gerek",
+                "en": "need"
+              },
+              "Χρειάζεται να υπογράψετε."
+            ],
+            [
+              "δεν χρειάζεται να",
+              {
+                "tr": "gerek yok",
+                "en": "no need"
+              },
+              "Δεν χρειάζεται να έρθεις."
+            ],
+            [
+              "μπορώ να",
+              {
+                "tr": "yapabilme",
+                "en": "ability"
+              },
+              "Μπορώ να βοηθήσω."
+            ],
+            [
+              "δεν μπορώ να",
+              {
+                "tr": "yapamama",
+                "en": "inability"
+              },
+              "Δεν μπορώ να περιμένω."
+            ],
+            [
+              "μπορεί να",
+              {
+                "tr": "olasılık",
+                "en": "possibility"
+              },
+              "Μπορεί να αργήσει."
+            ],
+            [
+              "μήπως να …;",
+              {
+                "tr": "yumuşak öneri",
+                "en": "gentle suggestion"
+              },
+              "Μήπως να ρωτήσεις;"
+            ],
+            [
+              "αρχίζω να",
+              {
+                "tr": "başlama",
+                "en": "beginning"
+              },
+              "Αρχίζω να καταλαβαίνω."
+            ]
+          ],
+          "note": {
+            "tr": "*Μπορώ* kişiye göre çekilir (*μπορείς, μπορούμε*). *Μπορεί να* ise «belki» anlamında değişmeden kalabilir: *Μπορεί να έρθω.*",
+            "en": "*Μπορώ* changes with the person (*μπορείς, μπορούμε*). *Μπορεί να* meaning *maybe* can stay unchanged: *Μπορεί να έρθω.*"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Από τον άλλο μήνα πρέπει να σηκώνομαι στις έξι.",
+              "tr": "Gelecek aydan itibaren altıda kalkmam gerekiyor.",
+              "en": "From next month I have to get up at six."
+            },
+            {
+              "el": "Αύριο όμως πρέπει να σηκωθώ στις πέντε.",
+              "tr": "Ama yarın beşte kalkmam lazım.",
+              "en": "Tomorrow, though, I have to get up at five."
+            },
+            {
+              "el": "Δεν μπορώ να έρθω στη σύσκεψη, αλλά μπορείς να μου στείλεις τις σημειώσεις.",
+              "tr": "Toplantıya gelemiyorum ama bana notları gönderebilirsin.",
+              "en": "I can't come to the meeting, but you can send me the notes."
+            },
+            {
+              "el": "Μήπως να μην απαντήσεις αμέσως;",
+              "tr": "Hemen cevap vermesen mi?",
+              "en": "Maybe you shouldn't answer straight away?"
+            },
+            {
+              "el": "Συνεχίζω να στέλνω βιογραφικά.",
+              "tr": "Özgeçmiş göndermeye devam ediyorum.",
+              "en": "I'm still sending out CVs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Ότι / πως mi, να mı?",
+        "en": "Ότι / πως or να?"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**Ότι** ya da **πως** (ikisi aynı) bir bilgiyi, düşünceyi ya da haberi getirir. Ardından fiil herhangi bir zamanda olabilir (şimdiki, geçmiş ya da θα ile gelecek); olumsuzu **δεν** ile yapılır. **Να** ise istenen, gereken ya da yapılacak bir şeyi, ya da bir beceriyi getirir; olumsuzu **μην**.\n\n*Νομίζω, πιστεύω* normalde **ότι** alır; *θέλω, μπορώ, προσπαθώ, αποφασίζω* ise **να**. Bazı fiiller ikisini de alır ve anlam değişir, tıpkı Türkçedeki *-diğini bilmek* ile *-meyi bilmek* gibi. Dikkat: *πως* (ki) vurgusuz, *πώς* (nasıl) vurguludur.",
+          "en": "**Ότι** or **πως** (they mean the same) brings in a fact, an opinion or a piece of news. The verb after it can be in any tense, and the negative is **δεν**. **Να** brings in something wanted, needed or still to be done, or a skill; its negative is **μην**.\n\n*Νομίζω, πιστεύω* normally take **ότι**; *θέλω, μπορώ, προσπαθώ, αποφασίζω* take **να**. Some verbs take both, and the meaning changes, much as English *remember that* differs from *remember to*. Note: *πως* (that) has no accent, *πώς* (how) has one."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "fiil",
+              "en": "verb"
+            },
+            "+ ότι / πως",
+            "+ να"
+          ],
+          "rows": [
+            [
+              "ξέρω",
+              {
+                "tr": "-diğini bilmek",
+                "en": "know that"
+              },
+              {
+                "tr": "-meyi bilmek",
+                "en": "know how to"
+              }
+            ],
+            [
+              "θυμάμαι",
+              {
+                "tr": "-diğini hatırlamak",
+                "en": "remember that"
+              },
+              {
+                "tr": "-meyi unutmamak",
+                "en": "remember to"
+              }
+            ],
+            [
+              "μαθαίνω",
+              {
+                "tr": "-diğini öğrenmek",
+                "en": "find out that"
+              },
+              {
+                "tr": "-meyi öğrenmek",
+                "en": "learn (how) to"
+              }
+            ],
+            [
+              "λέω",
+              {
+                "tr": "-diğini söylemek",
+                "en": "say that"
+              },
+              {
+                "tr": "-mesini söylemek",
+                "en": "tell someone to"
+              }
+            ],
+            [
+              "ελπίζω",
+              {
+                "tr": "-eceğini, -diğini ummak",
+                "en": "hope that … will / did"
+              },
+              {
+                "tr": "-mesini ummak",
+                "en": "hope to; hope that …"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "*Ελπίζω ότι θα έρθει* ile *ελπίζω να έρθει* anlamca çok yakındır. Sevinç ve üzüntü fiillerinden sonra gerçek bir neden için çoğunlukla **που** gelir: *Χαίρομαι που σε βλέπω.*",
+            "en": "*Ελπίζω ότι θα έρθει* and *ελπίζω να έρθει* are very close in meaning. After verbs of joy or sorrow, a real cause usually takes **που**: *Χαίρομαι που σε βλέπω.*"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ξέρω ότι η Χριστίνα οδηγεί. Η Χριστίνα ξέρει να οδηγεί.",
+              "tr": "Hristina'nın araba kullandığını biliyorum. Hristina araba kullanmayı biliyor.",
+              "en": "I know that Christina drives. Christina knows how to drive."
+            },
+            {
+              "el": "Θυμάμαι ότι έστειλα το βιογραφικό. Πρέπει να θυμηθώ να στείλω και τη φωτογραφία.",
+              "tr": "Özgeçmişi gönderdiğimi hatırlıyorum. Fotoğrafı da göndermeyi unutmamalıyım.",
+              "en": "I remember that I sent the CV. I must remember to send the photo too."
+            },
+            {
+              "el": "Έμαθα ότι η εταιρεία προσλαμβάνει. Μαθαίνω να δουλεύω σε ομάδα.",
+              "tr": "Şirketin eleman aldığını öğrendim. Ekiple çalışmayı öğreniyorum.",
+              "en": "I found out that the company is hiring. I'm learning to work in a team."
+            },
+            {
+              "el": "Η θεία μου λέει ότι η θέση είναι καλή. Μου λέει όμως να μη βιαστώ.",
+              "tr": "Teyzem işin iyi olduğunu söylüyor. Ama acele etmememi de söylüyor.",
+              "en": "My aunt says the post is a good one. But she tells me not to rush."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Dilek ve teşvik: να, μακάρι, ας",
+        "en": "Wishes and encouragement: να, μακάρι, ας"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**Να** tek başına dilek ya da yumuşak bir istek olur: *Να είσαι καλά.* **Μακάρι να** umut ya da pişmanlık bildirir; hangisi olduğunu ardından gelen fiil gösterir: υποτακτική gelirse dilek hâlâ gerçekleşebilir (*inşallah, umarım*), παρατατικός ya da υπερσυντέλικος gelirse gerçek değildir (*keşke*). **Ας** «-elim» ya da «-sin» demektir.\n\nHiçbirinden sonra *θα* gelmez. Olumsuzu yine **μη(ν)**.",
+          "en": "**Να** on its own makes a wish or a soft request: *Να είσαι καλά.* **Μακάρι να** expresses hope or regret, and the verb after it tells which: with the subjunctive the wish can still come true (*I hope*); with the imperfect or the pluperfect it is unreal (*I wish*). **Ας** means *let's* or *let him/her*.\n\nNone of them is ever followed by *θα*. The negative is again **μη(ν)**."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "kalıp",
+              "en": "pattern"
+            },
+            {
+              "tr": "anlam",
+              "en": "meaning"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              "να + υποτακτική",
+              {
+                "tr": "iyi dilek",
+                "en": "blessing"
+              },
+              "Να είσαι καλά."
+            ],
+            [
+              "μακάρι να + υποτακτική",
+              {
+                "tr": "gerçekleşebilir umut",
+                "en": "real hope"
+              },
+              "Μακάρι να πάρεις τη θέση!"
+            ],
+            [
+              "μακάρι να + παρατατικός",
+              {
+                "tr": "şimdiye dair keşke",
+                "en": "wish about now"
+              },
+              "Μακάρι να ήξερα!"
+            ],
+            [
+              "μακάρι να + υπερσυντέλικος",
+              {
+                "tr": "geçmişe dair pişmanlık",
+                "en": "regret about the past"
+              },
+              "Μακάρι να είχα πάει!"
+            ],
+            [
+              "ας + εμείς",
+              {
+                "tr": "öneri",
+                "en": "suggestion"
+              },
+              "Ας περιμένουμε λίγο."
+            ],
+            [
+              "ας + αυτός, αυτοί",
+              {
+                "tr": "izin, «yapsın»",
+                "en": "permission, let them"
+              },
+              "Ας περιμένουν."
+            ]
+          ],
+          "note": {
+            "tr": "[[Παρατατικός]]: *ήξερα* gibi süren geçmiş zaman. [[Υπερσυντέλικος]]: B2 · 7'de gördüğün *είχα πάει* zamanı. Hazır dilekler: *Καλή αρχή! Καλή σταδιοδρομία!*",
+            "en": "The [[παρατατικός]] is the imperfect (*ήξερα*); the [[υπερσυντέλικος]] is the pluperfect of B2 · 7 (*είχα πάει*). Stock wishes: *Καλή αρχή! Καλή σταδιοδρομία!*"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Μακάρι να μη σε στείλουν μακριά!",
+              "tr": "İnşallah seni uzağa göndermezler!",
+              "en": "I hope they don't send you far away!"
+            },
+            {
+              "el": "Μακάρι να είχα περισσότερη εμπειρία.",
+              "tr": "Keşke daha fazla deneyimim olsa.",
+              "en": "I wish I had more experience."
+            },
+            {
+              "el": "Ας μη μιλήσουμε σήμερα για δουλειά.",
+              "tr": "Bugün işten konuşmayalım.",
+              "en": "Let's not talk about work today."
+            },
+            {
+              "el": "Να έχεις μια όμορφη πρώτη μέρα!",
+              "tr": "İlk günün güzel geçsin!",
+              "en": "Have a lovely first day!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b2/ch12-epangelmatias",
+            "oknos-b2/ch12-politikos-michanikos",
+            "oknos-b2/ch12-prosonta",
+            "oknos-b2/ch12-dexiotita",
+            "oknos-b2/ch12-embeiria-ergasias",
+            "oknos-b2/ch12-agora-ergasias",
+            "oknos-b2/ch12-synthikes-ergasias",
+            "oknos-b2/ch12-kathikon",
+            "oknos-b2/ch12-analamvano",
+            "oknos-b2/ch12-epivlepo",
+            "oknos-b2/ch12-proslamvano",
+            "oknos-b2/ch12-apolyo",
+            "oknos-b2/ch12-symvasi",
+            "oknos-b2/ch12-dokimastiki-periodos",
+            "oknos-b2/ch12-orario",
+            "oknos-b2/ch12-monimos",
+            "oknos-b2/ch12-proagogi",
+            "oknos-b2/ch12-prooptiki",
+            "oknos-b2/ch12-evelixia",
+            "oknos-b2/ch12-ypefthynotita",
+            "oknos-b2/ch12-perifereia",
+            "oknos-b2/ch12-neofyis",
+            "oknos-b2/ch12-ergotaxio",
+            "oknos-b2/ch12-elpizo",
+            "oknos-b2/ch12-kali-stadiodromia"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "Türkçede ayrı eklerle söylediğin birçok şey Yunancada **να** ya da **ας** ve aynı fiil biçimiyle kurulur:\n*gitmek istiyorum* → *θέλω να πάω*\n*gitmeliyim* → *πρέπει να πάω*\n*gidebilirim* → *μπορώ να πάω*\n*gidelim* → *ας πάμε*\n*gitsin* → *ας πάει*\n**Μακάρι** iki Türkçe sözcüğü karşılar: *inşallah gelir* = *μακάρι να έρθει*; *keşke gelse (ama gelmiyor)* = *μακάρι να ερχόταν*.",
+          "en": "English changes the whole construction; Greek mostly keeps **να** or **ας** with the same verb form:\n*I want to go* → *θέλω να πάω*\n*I must go* → *πρέπει να πάω*\n*I can go* → *μπορώ να πάω*\n*let's go* → *ας πάμε*\n*let her go* → *ας πάει*\nThe difference between *I hope* and *I wish* is made by the tense after **μακάρι**: *μακάρι να έρθει* (I hope she comes), *μακάρι να ερχόταν* (I wish she would come)."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Üç tipik hata.**\n1. *Να* sonrasında *δεν* kullanma: *να μην αργήσεις*, *να δεν αργήσεις* değil.\n2. *Ε-* ekini atmayı unutma: *να γράψω*, *να έγραψα* değil.\n3. Başlama ve sürdürme fiillerinden sonra süren biçimi kullan: *άρχισα να δουλεύω*, *άρχισα να δουλέψω* değil.",
+          "en": "**Three typical mistakes.**\n1. No *δεν* after *να*: *να μην αργήσεις*, not *να δεν αργήσεις*.\n2. Drop the *ε-*: *να γράψω*, not *να έγραψα*.\n3. After verbs of beginning and continuing use the ongoing form: *άρχισα να δουλεύω*, not *άρχισα να δουλέψω*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "exam_task": "b2keg.writing.friendly",
+          "tr": "**Sınavda.** Samimi mektup ya da forum yazısı 180–220 kelime olur; buna yaklaşık 35 dakika ayır. Dört paragraf planla: selam ve konuya giriş, artılar ve eksiler, öğüt, dilek ve veda.\nÖğüt için: *Στη θέση σου θα…*, *Καλό είναι να…*, *Μήπως να…;*\nBağlamak için: *ωστόσο, επιπλέον, παρόλο που*.\nKâğıda gerçek adını yazma.",
+          "en": "**In the exam.** The friendly letter or forum post is 180–220 words; give it about 35 minutes. Plan four paragraphs: greeting and topic, pros and cons, advice, wish and goodbye.\nFor advice: *Στη θέση σου θα…*, *Καλό είναι να…*, *Μήπως να…;*\nTo link ideas: *ωστόσο, επιπλέον, παρόλο που*.\nNever write your real name on the paper."
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch12-try-forms",
+            "oknos-b2/ch12-try-aspect",
+            "oknos-b2/ch12-try-oti-na",
+            "oknos-b2/ch12-try-wishes",
+            "oknos-b2/ch12-try-match"
+          ]
+        }
+      ]
+    }
+  ]
+}

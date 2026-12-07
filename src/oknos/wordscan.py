@@ -16,8 +16,8 @@ from typing import Iterable
 
 from oknos import greek
 from oknos.chapters import Bi, Chapter, Table
-from oknos.packs import (GAP_RE, CategoriseItem, FormItem, GapBankItem, MatchItem, McqItem, SpeakItem,
-                               TableFillItem, TrueFalseItem, VocabItem, WriteItem)
+from oknos.packs import (GAP_RE, CategoriseItem, FormItem, GapBankItem, MatchItem, McqItem, OddWordItem,
+                               SpeakItem, TableFillItem, TrueFalseItem, VocabItem, WriteItem)
 
 
 def item_texts(item) -> Iterable[str]:
@@ -43,6 +43,8 @@ def item_texts(item) -> Iterable[str]:
         yield GAP_RE.sub(" ", item.text)
     elif isinstance(item, TrueFalseItem):
         yield from (s.el for s in item.statements)
+    elif isinstance(item, OddWordItem):
+        yield from (line.el for line in item.lines)
     elif isinstance(item, MatchItem):
         yield from item.left
         yield from item.right

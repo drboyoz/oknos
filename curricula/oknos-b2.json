@@ -1,0 +1,597 @@
+{
+ "id": "oknos-b2",
+ "title": {
+  "en": "Oknos B2: a confident independent user",
+  "tr": "Oknos B2: kendinden emin bağımsız kullanıcı"
+ },
+ "source": "Original, written for Oknos from the workshop's B2 knowledge (outline: content/open/oknos-b2/lessons/outline.json). Items of a stage carry the topic unit:<stage id>.",
+ "for_pack": "oknos-b2",
+ "after": "oknos-b1",
+ "stages": [
+  {
+   "id": "b2-01",
+   "title": {
+    "en": "B2 · 1 · Peoples and origins",
+    "tr": "B2 · 1 · Halklar ve kökenler"
+   },
+   "theme": {
+    "en": "Where families come from and how they settled: aorist and imperfect (active, passive, compound verbs) and nouns of place, trade and origin",
+    "tr": "Ailelerin nereden geldiği ve nasıl yerleştiği: aorist ve imperfect (etken, edilgen, bileşik fiiller); yer, meslek ve köken bildiren isimler"
+   },
+   "level": "B2",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b2-01"
+     ]
+    },
+    {
+     "lemmas": [
+      "μεταναστεύω",
+      "εγκαθίσταμαι"
+     ],
+     "levels": [
+      "B2"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Tell the story of a family's move to a new place with completed and ongoing past actions",
+     "tr": "Bir ailenin yeni bir yere göçünü, tamamlanmış ve süregelen geçmiş eylemlerle anlatabilirim"
+    },
+    {
+     "en": "Introduce yourself and others, including origin and background",
+     "tr": "Kendimi ve başkalarını köken ve geçmişleriyle birlikte tanıtabilirim"
+    },
+    {
+     "en": "Describe a photo of people and predict what a text about them will say",
+     "tr": "İnsanların olduğu bir fotoğrafı betimleyip onlarla ilgili bir metnin ne anlatacağını tahmin edebilirim"
+    },
+    {
+     "en": "Name people by origin and trade, and shops by what they sell",
+     "tr": "İnsanları kökenlerine ve mesleklerine, dükkânları da sattıklarına göre adlandırabilirim"
+    }
+   ]
+  },
+  {
+   "id": "b2-02",
+   "title": {
+    "en": "B2 · 2 · Faces and traditions",
+    "tr": "B2 · 2 · Yüzler ve gelenekler"
+   },
+   "theme": {
+    "en": "Traditional ways of life, portraits and character: word families, linking cause, purpose and result, clauses of worry, learned passive stems",
+    "tr": "Geleneksel yaşam biçimleri, portreler ve karakter: kelime aileleri, neden-amaç-sonuç bağlama, endişe cümleleri, resmî edilgen gövdeler"
+   },
+   "level": "B2",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b2-02"
+     ]
+    },
+    {
+     "lemmas": [
+      "φωτογραφίζω",
+      "ποζάρω",
+      "χαρακτηρίζω"
+     ],
+     "levels": [
+      "B2"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Describe a person's appearance and character from a portrait",
+     "tr": "Bir portreden yola çıkarak bir kişinin dış görünüşünü ve karakterini betimleyebilirim"
+    },
+    {
+     "en": "Explain a word by naming the verb, noun or adjective it belongs to",
+     "tr": "Bir kelimeyi ait olduğu fiil, isim ya da sıfatı söyleyerek açıklayabilirim"
+    },
+    {
+     "en": "Give causes, purposes and consequences in linked sentences",
+     "tr": "Nedenleri, amaçları ve sonuçları birbirine bağlı cümlelerle ifade edebilirim"
+    },
+    {
+     "en": "Express worry that something might go wrong",
+     "tr": "Bir şeylerin ters gidebileceğine dair endişemi dile getirebilirim"
+    }
+   ]
+  },
+  {
+   "id": "b2-03",
+   "title": {
+    "en": "B2 · 3 · Buildings and homes",
+    "tr": "B2 · 3 · Binalar ve evler"
+   },
+   "theme": {
+    "en": "Describing buildings and flats: less common noun declensions, diminutives and augmentatives, nouns with irregular number or gender, spelling rules",
+    "tr": "Binaları ve daireleri betimleme: az rastlanan isim çekimleri, küçültme ve büyütme ekleri, sayısı ya da cinsi düzensiz isimler, yazım kuralları"
+   },
+   "level": "B2",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b2-03"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Describe a building or flat: its rooms, materials and condition",
+     "tr": "Bir binayı ya da daireyi odaları, malzemeleri ve durumuyla betimleyebilirim"
+    },
+    {
+     "en": "Ask for and give detailed information when viewing a flat",
+     "tr": "Ev bakarken ayrıntılı bilgi isteyip verebilirim"
+    },
+    {
+     "en": "Compare places to live and explain your preference",
+     "tr": "Oturulacak yerleri karşılaştırıp tercihimi açıklayabilirim"
+    },
+    {
+     "en": "Apologise to a neighbour and accept an apology",
+     "tr": "Bir komşudan özür dileyebilir ve bir özrü kabul edebilirim"
+    }
+   ]
+  },
+  {
+   "id": "b2-04",
+   "title": {
+    "en": "B2 · 4 · A roof for everyone",
+    "tr": "B2 · 4 · Herkese bir çatı"
+   },
+   "theme": {
+    "en": "Student housing, rent and homelessness: perfective and imperfective future (active, passive), special uses of the present, word order with clitic pronouns",
+    "tr": "Öğrenci barınması, kira ve evsizlik: süreklilik bildiren ve bildirmeyen gelecek zaman (etken, edilgen), şimdiki zamanın özel kullanımları, zayıf zamirlerle söz dizimi"
+   },
+   "level": "B2",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b2-04"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Talk about plans and predictions with the right future aspect",
+     "tr": "Plan ve tahminlerden doğru gelecek zaman görünüşüyle söz edebilirim"
+    },
+    {
+     "en": "Speculate about what will happen to people and places",
+     "tr": "İnsanların ve yerlerin başına ne geleceği hakkında tahminlerde bulunabilirim"
+    },
+    {
+     "en": "Give advice and say what is necessary about housing problems",
+     "tr": "Barınma sorunları hakkında öğüt verebilir ve neyin gerekli olduğunu söyleyebilirim"
+    },
+    {
+     "en": "Phone an office and write a formal complaint",
+     "tr": "Bir ofisi telefonla arayabilir ve resmî bir şikâyet yazısı yazabilirim"
+    }
+   ]
+  },
+  {
+   "id": "b2-05",
+   "title": {
+    "en": "B2 · 5 · Birds on the move",
+    "tr": "B2 · 5 · Yolculuktaki kuşlar"
+   },
+   "theme": {
+    "en": "Animals, flocks and bird migration: compound words, opposites with α(ν)-, verbs with ξε-, agreement with collective subjects",
+    "tr": "Hayvanlar, sürüler ve kuş göçü: bileşik kelimeler, α(ν)- ile zıt anlamlılar, ξε- önekli fiiller, topluluk özneleriyle uyum"
+   },
+   "level": "B2",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b2-05"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Describe animals, their habitats and their journeys",
+     "tr": "Hayvanları, yaşam alanlarını ve yolculuklarını betimleyebilirim"
+    },
+    {
+     "en": "Explain unknown words to a partner and ask for definitions",
+     "tr": "Bilinmeyen kelimeleri bir arkadaşıma açıklayabilir ve tanımlarını sorabilirim"
+    },
+    {
+     "en": "Build compounds and opposites to work out new words",
+     "tr": "Yeni kelimeleri anlamak için bileşik ve zıt anlamlı kelimeler türetebilirim"
+    },
+    {
+     "en": "Express surprise at facts about the natural world",
+     "tr": "Doğayla ilgili bilgiler karşısında şaşkınlığımı dile getirebilirim"
+    }
+   ]
+  },
+  {
+   "id": "b2-06",
+   "title": {
+    "en": "B2 · 6 · Islands and turtles",
+    "tr": "B2 · 6 · Adalar ve kaplumbağalar"
+   },
+   "theme": {
+    "en": "Greek islands, protected coasts and endangered species: numeral adjectives, κατά, learned prepositions, concession, ούτε … ούτε / είτε … είτε",
+    "tr": "Yunan adaları, korunan kıyılar ve nesli tükenmekte olan türler: sayı sıfatları, κατά, resmî edatlar, karşıtlık bağlaçları, ούτε … ούτε / είτε … είτε"
+   },
+   "level": "B2",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b2-06"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Describe an island's landscape, coast and climate in a short text",
+     "tr": "Bir adanın manzarasını, kıyısını ve iklimini kısa bir metinde betimleyebilirim"
+    },
+    {
+     "en": "Give figures, proportions and rankings accurately",
+     "tr": "Sayıları, oranları ve sıralamaları doğru biçimde verebilirim"
+    },
+    {
+     "en": "Present an argument while admitting the other side",
+     "tr": "Karşı görüşü de kabul ederek bir argüman sunabilirim"
+    },
+    {
+     "en": "Warn people and urge them to protect nature",
+     "tr": "İnsanları uyarabilir ve doğayı korumaya çağırabilirim"
+    }
+   ]
+  },
+  {
+   "id": "b2-07",
+   "title": {
+    "en": "B2 · 7 · Screens across generations",
+    "tr": "B2 · 7 · Kuşaktan kuşağa ekranlar"
+   },
+   "theme": {
+    "en": "Connected devices, children and gaming: present perfect, pluperfect and the choice between past tenses",
+    "tr": "Bağlantılı cihazlar, çocuklar ve oyunlar: yakın geçmiş (present perfect), miş'li geçmişin hikâyesi (pluperfect) ve geçmiş zamanlar arasında seçim"
+   },
+   "level": "B2",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b2-07"
+     ]
+    },
+    {
+     "lemmas": [
+      "αποθηκεύω",
+      "ενεργοποιώ",
+      "εξαρτώμαι",
+      "παραμελώ",
+      "χαλάω"
+     ],
+     "levels": [
+      "B2"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Talk about experiences and recent changes with the present perfect",
+     "tr": "Deneyimlerden ve yakın zamandaki değişikliklerden present perfect ile söz edebilirim"
+    },
+    {
+     "en": "Put past events in order with the pluperfect",
+     "tr": "Geçmişteki olayları pluperfect ile sıraya koyabilirim"
+    },
+    {
+     "en": "Compare how different generations use technology",
+     "tr": "Farklı kuşakların teknolojiyi nasıl kullandığını karşılaştırabilirim"
+    },
+    {
+     "en": "Check whether a piece of news is true and express doubt or disappointment",
+     "tr": "Bir haberin doğru olup olmadığını teyit edebilir, şüphe ya da hayal kırıklığımı dile getirebilirim"
+    }
+   ]
+  },
+  {
+   "id": "b2-08",
+   "title": {
+    "en": "B2 · 8 · Is anybody out there?",
+    "tr": "B2 · 8 · Orada kimse var mı?"
+   },
+   "theme": {
+    "en": "Space research and life on other planets: future perfect, conditional mood, real and unreal conditional sentences with αν",
+    "tr": "Uzay araştırmaları ve diğer gezegenlerde yaşam: gelecekte tamamlanmış zaman, şart kipi (θα + imperfect / pluperfect), αν ile gerçek ve gerçek dışı koşul cümleleri"
+   },
+   "level": "B2",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b2-08"
+     ]
+    },
+    {
+     "lemmas": [
+      "υποθέτω"
+     ],
+     "levels": [
+      "B2"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Say what will have happened by a point in the future",
+     "tr": "Gelecekteki bir ana kadar nelerin olmuş olacağını söyleyebilirim"
+    },
+    {
+     "en": "Build real, unreal and past unreal hypotheses",
+     "tr": "Gerçek, gerçek dışı ve geçmişe dönük gerçek dışı varsayımlar kurabilirim"
+    },
+    {
+     "en": "Ask for someone's opinion and develop your own on a big question",
+     "tr": "Büyük bir soru hakkında birinin görüşünü sorabilir ve kendi görüşümü geliştirebilirim"
+    },
+    {
+     "en": "Make promises about future results",
+     "tr": "Gelecekteki sonuçlar hakkında söz verebilirim"
+    }
+   ]
+  },
+  {
+   "id": "b2-09",
+   "title": {
+    "en": "B2 · 9 · Walls that speak",
+    "tr": "B2 · 9 · Konuşan duvarlar"
+   },
+   "theme": {
+    "en": "Street art, murals and the city: active participle in -οντας / -ώντας, passive participles, relative clauses",
+    "tr": "Sokak sanatı, duvar resimleri ve şehir: -οντας / -ώντας etken ortaç, edilgen ortaçlar, sıfat (ilgi) cümleleri"
+   },
+   "level": "B2",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b2-09"
+     ]
+    },
+    {
+     "lemmas": [
+      "απεικονίζω",
+      "εκθέτω"
+     ],
+     "levels": [
+      "B2"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Describe a mural and what it shows",
+     "tr": "Bir duvar resmini ve neyi gösterdiğini betimleyebilirim"
+    },
+    {
+     "en": "Express and support an opinion about art in public space",
+     "tr": "Kamusal alandaki sanat hakkında görüşümü dile getirip destekleyebilirim"
+    },
+    {
+     "en": "Criticise a work or a decision politely",
+     "tr": "Bir eseri ya da bir kararı kibarca eleştirebilirim"
+    },
+    {
+     "en": "Say what is allowed and what is forbidden in public space",
+     "tr": "Kamusal alanda neyin serbest, neyin yasak olduğunu söyleyebilirim"
+    }
+   ]
+  },
+  {
+   "id": "b2-10",
+   "title": {
+    "en": "B2 · 10 · Lives in art",
+    "tr": "B2 · 10 · Sanata adanmış hayatlar"
+   },
+   "theme": {
+    "en": "Artists' lives and working habits: adjectives in -ύς / -ής, descriptive words in -άς / -ού / -άδικο, the article making nouns of other words, discourse markers",
+    "tr": "Sanatçıların hayatları ve çalışma alışkanlıkları: -ύς / -ής sıfatları, -άς / -ού / -άδικο ile biten betimleyici kelimeler, artikelin başka kelimeleri isimleştirmesi, söylem belirleyicileri"
+   },
+   "level": "B2",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b2-10"
+     ]
+    },
+    {
+     "lemmas": [
+      "συνθέτω"
+     ],
+     "levels": [
+      "B2"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Read an artist's profile for specific information and explain their motivations",
+     "tr": "Bir sanatçı portresinde belirli bilgileri bulabilir ve sanatçının güdülerini açıklayabilirim"
+    },
+    {
+     "en": "Describe people with vivid character words",
+     "tr": "İnsanları canlı karakter kelimeleriyle betimleyebilirim"
+    },
+    {
+     "en": "Organise a longer text with clear markers and draw conclusions",
+     "tr": "Uzunca bir metni açık bağlayıcılarla düzenleyip sonuç çıkarabilirim"
+    },
+    {
+     "en": "Invite someone to a cultural event and accept or refuse an invitation",
+     "tr": "Birini kültürel bir etkinliğe davet edebilir, bir daveti kabul ya da reddedebilirim"
+    }
+   ]
+  },
+  {
+   "id": "b2-11",
+   "title": {
+    "en": "B2 · 11 · Friends online and off",
+    "tr": "B2 · 11 · İnternette ve hayatta arkadaşlar"
+   },
+   "theme": {
+    "en": "Social media, friendship and volunteering: comparison of adjectives and adverbs, comparative constructions, intensifying prefixes, forms of address and special uses of person",
+    "tr": "Sosyal medya, arkadaşlık ve gönüllülük: sıfat ve zarflarda karşılaştırma, karşılaştırma yapıları, pekiştirme önekleri, hitap biçimleri ve kişinin özel kullanımları"
+   },
+   "level": "B2",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b2-11"
+     ]
+    },
+    {
+     "lemmas": [
+      "εκμυστηρεύομαι",
+      "μαλώνω"
+     ],
+     "levels": [
+      "B2"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Compare people, friendships and ways of communicating",
+     "tr": "İnsanları, arkadaşlıkları ve iletişim biçimlerini karşılaştırabilirim"
+    },
+    {
+     "en": "Discuss relationships, agreeing and disagreeing with arguments",
+     "tr": "İlişkileri tartışabilir, gerekçelerle katılabilir ya da karşı çıkabilirim"
+    },
+    {
+     "en": "Address people warmly and ask how they feel",
+     "tr": "İnsanlara sıcak bir dille hitap edebilir ve nasıl hissettiklerini sorabilirim"
+    },
+    {
+     "en": "Offer help, suggest doing something together and thank people",
+     "tr": "Yardım önerebilir, birlikte bir şey yapmayı teklif edebilir ve teşekkür edebilirim"
+    }
+   ]
+  },
+  {
+   "id": "b2-12",
+   "title": {
+    "en": "B2 · 12 · Choosing a career",
+    "tr": "B2 · 12 · Meslek seçimi"
+   },
+   "theme": {
+    "en": "Work, skills and job offers: subjunctive forms and uses, ότι vs να, wishes and exhortation with μακάρι and ας",
+    "tr": "İş, beceriler ve iş teklifleri: dilek kipinin (subjunctive) biçimleri ve kullanımları, ότι ile να arasında seçim, μακάρι ve ας ile dilek ve teşvik"
+   },
+   "level": "B2",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b2-12"
+     ]
+    },
+    {
+     "lemmas": [
+      "αναλαμβάνω",
+      "προσλαμβάνω",
+      "απολύω",
+      "ελπίζω"
+     ],
+     "levels": [
+      "B2"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Describe your own work, duties and skills in detail",
+     "tr": "Kendi işimi, görevlerimi ve becerilerimi ayrıntılı biçimde anlatabilirim"
+    },
+    {
+     "en": "Express necessity, obligation, ability and inability",
+     "tr": "Gereklilik, zorunluluk, yapabilme ve yapamama bildirebilirim"
+    },
+    {
+     "en": "Give advice and express wishes about someone's career",
+     "tr": "Birinin kariyeri hakkında öğüt verebilir ve dileklerimi iletebilirim"
+    },
+    {
+     "en": "Choose between ότι and να after verbs of saying, thinking and wanting",
+     "tr": "Söyleme, düşünme ve isteme fiillerinden sonra ότι ile να arasında doğru seçimi yapabilirim"
+    }
+   ]
+  },
+  {
+   "id": "b2-13",
+   "title": {
+    "en": "B2 · 13 · Starting something new",
+    "tr": "B2 · 13 · Yeni bir iş kurmak"
+   },
+   "theme": {
+    "en": "Entrepreneurship, careers fairs and applications: perfective imperative (active and passive), temporal conjunctions, reported speech",
+    "tr": "Girişimcilik, kariyer fuarları ve başvurular: süreklilik bildirmeyen emir kipi (etken ve edilgen), zaman bağlaçları, dolaylı anlatım"
+   },
+   "level": "B2",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b2-13"
+     ]
+    },
+    {
+     "lemmas": [
+      "επενδύω",
+      "χρηματοδοτώ"
+     ],
+     "levels": [
+      "B2"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Give clear instructions and urge or dissuade someone",
+     "tr": "Açık talimatlar verebilir, birini bir şeye teşvik edebilir ya da vazgeçirebilirim"
+    },
+    {
+     "en": "Report what people said, asked and advised",
+     "tr": "İnsanların ne söylediğini, ne sorduğunu ve ne öğütlediğini aktarabilirim"
+    },
+    {
+     "en": "Link events in time when telling how a business started",
+     "tr": "Bir işin nasıl başladığını anlatırken olayları zaman bakımından birbirine bağlayabilirim"
+    },
+    {
+     "en": "Ask for specific information and make polite or insistent requests",
+     "tr": "Belirli bilgiler isteyebilir, kibar ya da ısrarcı ricalarda bulunabilirim"
+    }
+   ]
+  }
+ ],
+ "pools": [
+  {
+   "level": "B2",
+   "from_stage": "b2-01"
+  }
+ ]
+}

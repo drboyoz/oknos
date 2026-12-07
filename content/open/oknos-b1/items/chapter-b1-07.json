@@ -1,0 +1,1449 @@
+[
+ {
+  "id": "ch07-anamnisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η ανάμνηση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ανάμνηση",
+  "en": "memory; recollection",
+  "tr": "anı, hatıra",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Έχω πολλές ωραίες αναμνήσεις από εκείνο το καλοκαίρι.",
+   "en": "I have many lovely memories of that summer.",
+   "tr": "O yazdan pek çok güzel anım var."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-thymamai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "θυμάμαι",
+  "pos": "verb",
+  "lemma": "θυμάμαι",
+  "en": "to remember",
+  "tr": "hatırlamak",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Θυμάμαι ακόμα το πρώτο μου σχολείο.",
+   "en": "I still remember my first school.",
+   "tr": "İlk okulumu hâlâ hatırlıyorum."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-thymizo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "θυμίζω",
+  "pos": "verb",
+  "lemma": "θυμίζω",
+  "en": "to remind; to resemble",
+  "tr": "hatırlatmak; andırmak",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Αυτό το τραγούδι μου θυμίζει τη μητέρα μου.",
+   "en": "This song reminds me of my mother.",
+   "tr": "Bu şarkı bana annemi hatırlatıyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-paidikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "παιδικός",
+  "pos": "adjective",
+  "lemma": "παιδικός",
+  "en": "children's; childhood",
+  "tr": "çocuk, çocukluk (sıfat)",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Αυτή είναι μια φωτογραφία από τα παιδικά μου χρόνια.",
+   "en": "This is a photo from my childhood.",
+   "tr": "Bu, çocukluk yıllarımdan bir fotoğraf."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-parelthon",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το παρελθόν",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "παρελθόν",
+  "en": "the past",
+  "tr": "geçmiş",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Ο παππούς μιλάει συχνά για το παρελθόν.",
+   "en": "Grandpa often talks about the past.",
+   "tr": "Dedem sık sık geçmişten söz eder."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-kapote",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "κάποτε",
+  "pos": "adverb",
+  "lemma": "κάποτε",
+  "en": "once; at some time; sometimes",
+  "tr": "bir zamanlar; bir gün; bazen",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Κάποτε σε αυτό το σπίτι ζούσαν εννέα άνθρωποι.",
+   "en": "Once nine people lived in this house.",
+   "tr": "Bir zamanlar bu evde dokuz kişi yaşardı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-synithizo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "συνηθίζω",
+  "pos": "verb",
+  "lemma": "συνηθίζω",
+  "en": "to get used to; to be in the habit of",
+  "tr": "alışmak; âdeti olmak",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Στην αρχή ο θόρυβος με ενοχλούσε, αλλά τελικά τον συνήθισα.",
+   "en": "At first the noise bothered me, but in the end I got used to it.",
+   "tr": "Başta gürültü beni rahatsız ediyordu ama sonunda alıştım."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-chorio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το χωριό",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "χωριό",
+  "en": "village",
+  "tr": "köy",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Το χωριό μας έχει μόνο διακόσιους κατοίκους.",
+   "en": "Our village has only two hundred inhabitants.",
+   "tr": "Köyümüzde yalnızca iki yüz kişi yaşıyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-giagia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η γιαγιά",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "γιαγιά",
+  "en": "grandmother; granny",
+  "tr": "büyükanne, nine",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Η γιαγιά μου έφτιαχνε την καλύτερη πίτα.",
+   "en": "My grandmother used to make the best pie.",
+   "tr": "Ninem en güzel böreği yapardı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-paichnidi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το παιχνίδι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "παιχνίδι",
+  "en": "game; toy; match",
+  "tr": "oyun; oyuncak; maç",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Το αγαπημένο μου παιχνίδι ήταν ένα μικρό κόκκινο αυτοκίνητο.",
+   "en": "My favourite toy was a little red car.",
+   "tr": "En sevdiğim oyuncak küçük kırmızı bir arabaydı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-dekaetia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η δεκαετία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "δεκαετία",
+  "en": "decade",
+  "tr": "on yıl",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Τη δεκαετία του εβδομήντα πολλοί έφυγαν από τα χωριά.",
+   "en": "In the seventies many people left the villages.",
+   "tr": "Yetmişli yıllarda pek çok kişi köylerden ayrıldı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-fotografia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η φωτογραφία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "φωτογραφία",
+  "en": "photograph; photography",
+  "tr": "fotoğraf; fotoğrafçılık",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Σε αυτή τη φωτογραφία είμαι πέντε χρονών.",
+   "en": "In this photo I am five years old.",
+   "tr": "Bu fotoğrafta beş yaşındayım."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-allagi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η αλλαγή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "αλλαγή",
+  "en": "change",
+  "tr": "değişiklik, değişim",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Ο νέος δρόμος έφερε μεγάλες αλλαγές.",
+   "en": "The new road brought big changes.",
+   "tr": "Yeni yol büyük değişiklikler getirdi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-xafnika",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ξαφνικά",
+  "pos": "adverb",
+  "lemma": "ξαφνικά",
+  "en": "suddenly",
+  "tr": "aniden, birdenbire",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Περπατούσαμε ήσυχα και ξαφνικά άρχισε η βροχή.",
+   "en": "We were walking along quietly and suddenly the rain started.",
+   "tr": "Sakin sakin yürüyorduk, birden yağmur başladı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-palios",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "παλιός",
+  "pos": "adjective",
+  "lemma": "παλιός",
+  "en": "old; former",
+  "tr": "eski",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Το παλιό σχολείο είναι τώρα καφενείο.",
+   "en": "The old school is now a café.",
+   "tr": "Eski okul şimdi kahvehane."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-kafeneio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το καφενείο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "καφενείο",
+  "en": "traditional coffee house",
+  "tr": "kahvehane",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Ο παππούς έπινε καφέ στο καφενείο κάθε πρωί.",
+   "en": "Grandpa used to drink coffee at the coffee house every morning.",
+   "tr": "Dedem her sabah kahvehanede kahve içerdi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-avli",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η αυλή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "αυλή",
+  "en": "yard; courtyard",
+  "tr": "avlu, bahçe",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Τα καλοκαίρια τρώγαμε στην αυλή.",
+   "en": "In summer we used to eat in the yard.",
+   "tr": "Yazları avluda yemek yerdik."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-megalono",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "μεγαλώνω",
+  "pos": "verb",
+  "lemma": "μεγαλώνω",
+  "en": "to grow up; to bring up",
+  "tr": "büyümek; büyütmek",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Μεγάλωσα σε ένα χωριό κοντά στα Γιάννενα.",
+   "en": "I grew up in a village near Ioannina.",
+   "tr": "Yanya yakınlarında bir köyde büyüdüm."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-kouvalao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "κουβαλάω",
+  "pos": "verb",
+  "lemma": "κουβαλάω",
+  "en": "to carry (something heavy), to lug",
+  "tr": "(ağır bir şeyi) taşımak",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Κάθε πρωί κουβαλούσαμε νερό από τη βρύση.",
+   "en": "Every morning we used to carry water from the fountain.",
+   "tr": "Her sabah çeşmeden su taşırdık."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-asfaltos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η άσφαλτος",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "άσφαλτος",
+  "en": "asphalt; tarred road",
+  "tr": "asfalt; asfalt yol",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Η άσφαλτος έφτασε στο χωριό μας πολύ αργά.",
+   "en": "The asphalt road reached our village very late.",
+   "tr": "Asfalt köyümüze çok geç ulaştı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-kryfto",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το κρυφτό",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "κρυφτό",
+  "en": "hide-and-seek",
+  "tr": "saklambaç",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Παίζαμε κρυφτό ώσπου να νυχτώσει.",
+   "en": "We used to play hide-and-seek until it got dark.",
+   "tr": "Hava kararana kadar saklambaç oynardık."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-ostoso",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ωστόσο",
+  "pos": "adverb",
+  "lemma": "ωστόσο",
+  "en": "however; nevertheless",
+  "tr": "yine de, ne var ki",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Το σπίτι ήταν μικρό. Ωστόσο, χωρούσαμε όλοι.",
+   "en": "The house was small. However, we all fitted in.",
+   "tr": "Ev küçüktü. Yine de hepimiz sığardık."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-ichografo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ηχογραφώ",
+  "pos": "verb",
+  "lemma": "ηχογραφώ",
+  "en": "to record (sound)",
+  "tr": "(ses) kaydetmek",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "example": {
+   "el": "Ηχογράφησα τη συνέντευξη με το κινητό μου.",
+   "en": "I recorded the interview on my mobile.",
+   "tr": "Röportajı cep telefonumla kaydettim."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-q-school",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Πώς πήγαινε η γιαγιά της Ιωάννας στο σχολείο;",
+   "en": "How did Ioanna's grandmother get to school?",
+   "tr": "Ioanna'nın ninesi okula nasıl giderdi?"
+  },
+  "options": [
+   "Με τα πόδια, σε άλλο χωριό.",
+   "Με το λεωφορείο, στα Γιάννενα.",
+   "Με τα πόδια, μέσα στο δικό της χωριό."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "The school was «στο διπλανό χωριό» (in the next village) and «περπατούσαμε μία ώρα» (we walked for an hour).",
+   "tr": "Okul «στο διπλανό χωριό» (yandaki köyde) idi ve «περπατούσαμε μία ώρα» (bir saat yürürdük)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-q-road",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Πριν από την άσφαλτο, κάθε σπίτι στο χωριό είχε τηλεόραση.",
+    "en": "Before the asphalt road, every house in the village had a television.",
+    "tr": "Asfalttan önce köyde her evde televizyon vardı.",
+    "answer": false
+   },
+   {
+    "el": "Η άσφαλτος έφτασε στο χωριό ένα καλοκαίρι.",
+    "en": "The asphalt road reached the village one summer.",
+    "tr": "Asfalt köye bir yaz ulaştı.",
+    "answer": true
+   },
+   {
+    "el": "Μετά τον νέο δρόμο, πολλοί νέοι έφυγαν από το χωριό.",
+    "en": "After the new road, many young people left the village.",
+    "tr": "Yeni yoldan sonra pek çok genç köyden ayrıldı.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "There was only one television, in the coffee house; sets in every house came later. The road arrived «τον Αύγουστο» (in August). «Από τον ίδιο δρόμο έφυγαν πολλοί νέοι».",
+   "tr": "Yalnızca bir televizyon vardı, kahvehanede; her eve televizyon sonradan geldi. Yol «τον Αύγουστο» (ağustosta) geldi. «Από τον ίδιο δρόμο έφυγαν πολλοί νέοι»."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-try-forms",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.imperfect"
+  ],
+  "text": "Όταν ήμουν μικρός, {1} κάθε μέρα στην αυλή. Το βράδυ εμείς {2} πάντα όλοι μαζί. Η γιαγιά μάς {3} παλιές ιστορίες.",
+  "answer": {
+   "1": [
+    "έπαιζα"
+   ],
+   "2": [
+    "τρώγαμε"
+   ],
+   "3": [
+    "έλεγε"
+   ]
+  },
+  "options": {
+   "1": [
+    "έπαιζα",
+    "παίζα",
+    "έπαιξα"
+   ],
+   "2": [
+    "τρώγαμε",
+    "έτρωγαμε",
+    "έτρωγα"
+   ],
+   "3": [
+    "έλεγε",
+    "έλεγαν",
+    "έλεγα"
+   ]
+  },
+  "translation": {
+   "en": "When I was little, I used to play in the yard every day. In the evening we always ate all together. Grandma used to tell us old stories.",
+   "tr": "Küçükken her gün avluda oynardım. Akşamları hep birlikte yemek yerdik. Ninem bize eski hikâyeler anlatırdı."
+  },
+  "explain": {
+   "en": "1: κάθε μέρα is a habit, so the imperfect, not the aorist έπαιξα; the short verb needs έ-: έπαιζα. 2: εμείς: the stress moves, so there is no έ-: τρώγαμε. 3: one grandmother: έλεγε.",
+   "tr": "1: κάθε μέρα alışkanlıktır, aorist έπαιξα değil παρατατικός gerekir; kısa fiil έ- alır: έπαιζα. 2: εμείς: vurgu kayar, έ- gelmez: τρώγαμε. 3: tek kişi, nine: έλεγε."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-try-aspect",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Διαλέγω παρατατικό ή αόριστο.",
+   "en": "Choose the imperfect or the aorist.",
+   "tr": "Παρατατικός mı aorist mi, seç."
+  },
+  "grammar": [
+   "verb.imperfect",
+   "verb.aspect"
+  ],
+  "text": "Κάθε Σάββατο ο παππούς {1} στο καφενείο. Ένα Σάββατο όμως {2} στο σπίτι. Ενώ {3} τον καφέ του, ξαφνικά {4} το τηλέφωνο.",
+  "answer": {
+   "1": [
+    "πήγαινε"
+   ],
+   "2": [
+    "έμεινε"
+   ],
+   "3": [
+    "έπινε"
+   ],
+   "4": [
+    "χτύπησε"
+   ]
+  },
+  "options": {
+   "1": [
+    "πήγαινε",
+    "πήγε"
+   ],
+   "2": [
+    "έμεινε",
+    "έμενε"
+   ],
+   "3": [
+    "έπινε",
+    "ήπιε"
+   ],
+   "4": [
+    "χτύπησε",
+    "χτυπούσε"
+   ]
+  },
+  "translation": {
+   "en": "Every Saturday Grandpa used to go to the coffee house. One Saturday, though, he stayed at home. While he was drinking his coffee, the phone suddenly rang.",
+   "tr": "Dedem her cumartesi kahvehaneye giderdi. Ama bir cumartesi evde kaldı. Kahvesini içerken birden telefon çaldı."
+  },
+  "explain": {
+   "en": "1: a habit (κάθε Σάββατο). 2: one particular Saturday, the exception to the habit. 3: the action in progress after ενώ. 4: the single event that breaks into it.",
+   "tr": "1: alışkanlık (κάθε Σάββατο). 2: alışkanlığı bozan belirli tek bir cumartesi. 3: ενώ sonrasında süren iş. 4: onu bölen tek olay."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-try-until",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "clause.temporal"
+  ],
+  "text": "Παίζαμε στην πλατεία ώσπου να {1}. Η μητέρα μου δεν έτρωγε μέχρι να {2} ο πατέρας μου. {3} ήμουν μικρή, δεν είχαμε τηλεόραση.",
+  "answer": {
+   "1": [
+    "νυχτώσει"
+   ],
+   "2": [
+    "γυρίσει"
+   ],
+   "3": [
+    "Όταν"
+   ]
+  },
+  "options": {
+   "1": [
+    "νυχτώσει",
+    "νυχτώνει",
+    "νύχτωσε"
+   ],
+   "2": [
+    "γυρίσει",
+    "γυρίζει",
+    "γύρισε"
+   ],
+   "3": [
+    "Όταν",
+    "Μέχρι να",
+    "Ώσπου"
+   ]
+  },
+  "translation": {
+   "en": "We used to play in the square until it got dark. My mother wouldn't eat until my father came home. When I was little, we didn't have a television.",
+   "tr": "Hava kararana kadar meydanda oynardık. Annem, babam eve dönene kadar yemek yemezdi. Ben küçükken televizyonumuz yoktu."
+  },
+  "explain": {
+   "en": "After ώσπου να and μέχρι να comes the simple (perfective) form, even when the story is in the past: νυχτώσει, γυρίσει. «When I was little» is όταν.",
+   "tr": "ώσπου να ve μέχρι να sonrasında, hikâye geçmişte olsa bile basit biçim gelir: νυχτώσει, γυρίσει. «Küçükken» için όταν."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-try-linkers",
+  "type": "gap_bank",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τα κενά. Δύο λέξεις ή φράσεις περισσεύουν.",
+   "en": "Fill the gaps. Two words or phrases are not needed.",
+   "tr": "Boşlukları doldur. İki kelime ya da ifade fazla."
+  },
+  "text": "Το πρωί {1} βοηθούσαμε τον πατέρα στο χωράφι και {2} παίζαμε. Η μητέρα, {3}, μαγείρευε στο σπίτι. Η δουλειά ήταν δύσκολη. {4}, γελούσαμε πολύ.",
+  "bank": [
+   "πρώτα",
+   "μετά",
+   "στο μεταξύ",
+   "Ωστόσο",
+   "είτε",
+   "μέχρι να"
+  ],
+  "answer": {
+   "1": "πρώτα",
+   "2": "μετά",
+   "3": "στο μεταξύ",
+   "4": "Ωστόσο"
+  },
+  "translation": {
+   "en": "In the morning we first helped our father in the field and then we played. Mother, meanwhile, was cooking at home. The work was hard. However, we laughed a lot.",
+   "tr": "Sabah önce tarlada babama yardım eder, sonra oynardık. Annem de bu arada evde yemek yapardı. İş zordu. Yine de çok gülerdik."
+  },
+  "explain": {
+   "en": "πρώτα … μετά give the order; στο μεταξύ is what was happening in the meantime; ωστόσο contrasts the hard work with the laughing. είτε needs a second είτε, and μέχρι να needs a verb.",
+   "tr": "πρώτα … μετά sırayı verir; στο μεταξύ bu arada olanı anlatır; ωστόσο zor işle gülmeyi karşılaştırır. είτε ikinci bir είτε ister, μέχρι να ise fiil ister."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-form-bverbs",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Γράφω το ρήμα στον παρατατικό.",
+   "en": "Write the verb in the imperfect.",
+   "tr": "Fiili παρατατικός ile yaz."
+  },
+  "grammar": [
+   "verb.imperfect"
+  ],
+  "text": "Ο παππούς μου {1} (κουβαλάω) νερό από τη βρύση. Εμείς {2} (περπατάω) μία ώρα κάθε πρωί. Τότε τα παιδιά δεν {3} (μπορώ) να πάνε εύκολα στη θάλασσα.",
+  "answer": {
+   "1": [
+    "κουβαλούσε",
+    "κουβάλαγε"
+   ],
+   "2": [
+    "περπατούσαμε",
+    "περπατάγαμε"
+   ],
+   "3": [
+    "μπορούσαν",
+    "μπορούσανε"
+   ]
+  },
+  "translation": {
+   "en": "My grandfather used to carry water from the fountain. We walked for an hour every morning. In those days children couldn't easily go to the sea.",
+   "tr": "Dedem çeşmeden su taşırdı. Biz her sabah bir saat yürürdük. O zamanlar çocuklar denize kolayca gidemezdi."
+  },
+  "explain": {
+   "en": "Verbs in -άω and -ώ take -ούσα, stressed on ού. The -άω verbs also have the colloquial -αγα form.",
+   "tr": "-άω ve -ώ fiilleri -ούσα alır, vurgu ού üzerindedir. -άω fiillerinin konuşma dilinde -αγα biçimi de vardır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-form-story",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Γράφω το ρήμα στον παρατατικό ή στον αόριστο.",
+   "en": "Write the verb in the imperfect or the aorist.",
+   "tr": "Fiili παρατατικός ya da aorist ile yaz."
+  },
+  "grammar": [
+   "verb.imperfect",
+   "verb.aspect"
+  ],
+  "text": "Ήταν Αύγουστος και {1} (κάνω) πολλή ζέστη. Εγώ {2} (παίζω) στην αυλή, όταν ξαφνικά {3} (ακούω) έναν δυνατό θόρυβο. Πρώτα {4} (τρέχω) στον δρόμο να δω και μετά {5} (φωνάζω) τη μητέρα μου.",
+  "answer": {
+   "1": [
+    "έκανε"
+   ],
+   "2": [
+    "έπαιζα"
+   ],
+   "3": [
+    "άκουσα"
+   ],
+   "4": [
+    "έτρεξα"
+   ],
+   "5": [
+    "φώναξα"
+   ]
+  },
+  "translation": {
+   "en": "It was August and it was very hot. I was playing in the yard when I suddenly heard a loud noise. First I ran to the road to look and then I called my mother.",
+   "tr": "Ağustos ayıydı ve hava çok sıcaktı. Avluda oynuyordum ki birden güçlü bir gürültü duydum. Önce bakmak için yola koştum, sonra annemi çağırdım."
+  },
+  "explain": {
+   "en": "1–2 are the background (imperfect). 3–5 are single events one after another (aorist): ξαφνικά, πρώτα … μετά.",
+   "tr": "1–2 arka plan (παρατατικός). 3–5 art arda gelen tek olaylar (aorist): ξαφνικά, πρώτα … μετά."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-match-temporal",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω τα μέρη των προτάσεων.",
+   "en": "Match the sentence halves.",
+   "tr": "Cümle yarılarını eşleştir."
+  },
+  "left": [
+   "Ενώ η μητέρα μου μαγείρευε,",
+   "Περιμέναμε στη στάση",
+   "Την ώρα που άνοιγα την πόρτα,",
+   "Όσο καιρό ζούσαμε στο χωριό,"
+  ],
+  "right": [
+   "έσπασε το κλειδί.",
+   "δεν είχαμε αυτοκίνητο.",
+   "εγώ τη βοηθούσα.",
+   "μέχρι να έρθει το λεωφορείο."
+  ],
+  "answer": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "Two actions side by side: while my mother cooked, I helped her (τη points back to the mother). We waited «until» the bus came. The key broke just as I was opening the door. A state that lasted the whole time in the village.",
+   "tr": "Yan yana süren iki iş: annem yemek yaparken ben ona yardım ediyordum (τη anneyi gösterir). Otobüs gelene «kadar» bekledik. Tam kapıyı açarken anahtar kırıldı. Köyde geçen bütün süre boyunca devam eden bir durum."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-cat-aspect",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Βάζω κάθε πρόταση στη σωστή ομάδα.",
+   "en": "Put each sentence in the right group.",
+   "tr": "Her cümleyi doğru gruba koy."
+  },
+  "categories": [
+   "Συνήθεια ή διάρκεια",
+   "Έγινε μία φορά"
+  ],
+  "items": [
+   "Διαβάζαμε με μια μικρή λάμπα.",
+   "Ο Λευτέρης έπεσε στο ποτάμι.",
+   "Πηγαίναμε στο καφενείο.",
+   "Έφτασε το πρώτο λεωφορείο.",
+   "Βοηθούσαμε στα χωράφια.",
+   "Έσβησαν τα φώτα."
+  ],
+  "answer": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "The imperfect (διαβάζαμε, πηγαίναμε, βοηθούσαμε) shows habit or duration; the aorist (έπεσε, έφτασε, έσβησαν) shows one completed event.",
+   "tr": "Παρατατικός (διαβάζαμε, πηγαίναμε, βοηθούσαμε) alışkanlık ya da süre gösterir; aorist (έπεσε, έφτασε, έσβησαν) olup biten tek olayı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-listen-notes-manolis",
+  "type": "table_fill",
+  "skill": "listening",
+  "exam_task": "b1keg.listening.notes",
+  "level": "B1",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Ακούστε τη συνέντευξη δύο φορές και συμπληρώστε τον πίνακα με σύντομες σημειώσεις.",
+   "en": "Listen to the interview twice and complete the table with short notes.",
+   "tr": "Röportajı iki kez dinleyin ve tabloyu kısa notlarla doldurun."
+  },
+  "stimulus": {
+   "tts": "— Κύριε Μανώλη, πού μεγαλώσατε; — Μεγάλωσα σε ένα μικρό χωριό στην Κρήτη. Είχα τέσσερις αδελφές και ήμουν ο μόνος γιος. — Πώς πηγαίνατε στο σχολείο; — Με τα πόδια. Ο πατέρας μου είχε ένα γαϊδουράκι, αλλά το έπαιρνε κάθε πρωί στα χωράφια. — Ποιο ήταν το αγαπημένο σας παιχνίδι; — Το ποδόσφαιρο. Μπάλα δεν είχαμε, φτιάχναμε μία από παλιές κάλτσες. — Πότε ήρθε το ρεύμα στο χωριό; — Το εξήντα οκτώ… όχι, λάθος, το εβδομήντα. Θυμάμαι ότι ήμουν δέκα χρονών. — Και τι δουλειά κάνατε αργότερα; — Στα δεκαοκτώ μου πήγα στο Ηράκλειο. Στην αρχή δούλευα σερβιτόρος, αλλά τελικά έγινα ηλεκτρολόγος.",
+   "plays": 2
+  },
+  "columns": [
+   "Ο κύριος Μανώλης"
+  ],
+  "rows": [
+   "Πόσες αδελφές είχε",
+   "Πώς πήγαινε στο σχολείο",
+   "Αγαπημένο παιχνίδι",
+   "Χρονιά που ήρθε το ρεύμα",
+   "Επάγγελμα αργότερα"
+  ],
+  "answer": [
+   [
+    [
+     "4",
+     "τέσσερις",
+     "τέσσερις αδελφές",
+     "4 αδελφές"
+    ]
+   ],
+   [
+    [
+     "με τα πόδια",
+     "με πόδια",
+     "τα πόδια",
+     "πόδια",
+     "πεζός",
+     "περπατώντας",
+     "περπατούσε"
+    ]
+   ],
+   [
+    [
+     "ποδόσφαιρο",
+     "το ποδόσφαιρο",
+     "μπάλα"
+    ]
+   ],
+   [
+    [
+     "1970",
+     "το 1970",
+     "70",
+     "το 70",
+     "'70",
+     "το '70",
+     "εβδομήντα",
+     "το εβδομήντα",
+     "χίλια εννιακόσια εβδομήντα"
+    ]
+   ],
+   [
+    [
+     "ηλεκτρολόγος",
+     "ο ηλεκτρολόγος",
+     "έγινε ηλεκτρολόγος"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "He corrects the year: «το εξήντα οκτώ… όχι, λάθος, το εβδομήντα». The donkey went to the fields, not to school. Waiter was only his first job: «τελικά έγινα ηλεκτρολόγος».",
+   "tr": "Yılı düzeltiyor: «το εξήντα οκτώ… όχι, λάθος, το εβδομήντα». Eşek okula değil, tarlaya giderdi. Garsonluk yalnızca ilk işiydi: «τελικά έγινα ηλεκτρολόγος»."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-listen-notes-evgenia",
+  "type": "table_fill",
+  "skill": "listening",
+  "exam_task": "b1keg.listening.notes",
+  "level": "B1",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Ακούστε την κυρία Ευγενία δύο φορές και συμπληρώστε τον πίνακα: τότε και σήμερα.",
+   "en": "Listen to Mrs Evgenia twice and complete the table: then and today.",
+   "tr": "Evgenia Hanım'ı iki kez dinleyin ve tabloyu doldurun: o zaman ve bugün."
+  },
+  "stimulus": {
+   "tts": "Μεγάλωσα στη Λάρισα και θυμάμαι πολύ καλά τη γειτονιά μου. Τότε στη γωνία υπήρχε ένας φούρνος, που μύριζε υπέροχα. Σήμερα στο ίδιο μέρος υπάρχει ένα φαρμακείο. Εμείς τα παιδιά παίζαμε στον δρόμο, γιατί περνούσαν πολύ λίγα αυτοκίνητα. Τώρα τα παιδιά παίζουν στο πάρκο, δίπλα στην εκκλησία. Μια αλλαγή μου αρέσει πολύ: τότε πηγαίναμε στο κέντρο με ένα παλιό λεωφορείο, που αργούσε πάντα, ενώ τώρα η εγγονή μου πηγαίνει με το ποδήλατό της.",
+   "plays": 2
+  },
+  "columns": [
+   "Τότε",
+   "Σήμερα"
+  ],
+  "rows": [
+   "Τι υπάρχει στη γωνία",
+   "Πού παίζουν τα παιδιά",
+   "Πώς πηγαίνουν στο κέντρο"
+  ],
+  "answer": [
+   [
+    [
+     "φούρνος",
+     "ένας φούρνος",
+     "ο φούρνος",
+     "φούρνο"
+    ],
+    [
+     "φαρμακείο",
+     "ένα φαρμακείο",
+     "το φαρμακείο"
+    ]
+   ],
+   [
+    [
+     "στον δρόμο",
+     "στο δρόμο",
+     "δρόμο",
+     "δρόμος",
+     "ο δρόμος"
+    ],
+    [
+     "στο πάρκο",
+     "πάρκο",
+     "το πάρκο"
+    ]
+   ],
+   [
+    [
+     "λεωφορείο",
+     "με λεωφορείο",
+     "με το λεωφορείο",
+     "με παλιό λεωφορείο"
+    ],
+    [
+     "ποδήλατο",
+     "με ποδήλατο",
+     "με το ποδήλατο"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "«Τότε… υπήρχε ένας φούρνος», «Σήμερα… ένα φαρμακείο»; «παίζαμε στον δρόμο», «Τώρα… στο πάρκο»; the old bus then, the granddaughter's bicycle now. The church only says where the park is.",
+   "tr": "«Τότε… υπήρχε ένας φούρνος», «Σήμερα… ένα φαρμακείο»; «παίζαμε στον δρόμο», «Τώρα… στο πάρκο»; o zaman eski otobüs, şimdi torunun bisikleti. Kilise yalnızca parkın yerini söylüyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-speak-photo",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B1",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Περιγράφω μια παλιά φωτογραφία.",
+   "en": "Describe an old photograph.",
+   "tr": "Eski bir fotoğrafı betimle."
+  },
+  "prompt": {
+   "el": "Διαλέξτε μια φωτογραφία από τα παιδικά σας χρόνια. Πού είστε; Ποιοι είναι μαζί σας; Τι κάνατε συνήθως εκεί; Τι άλλαξε από τότε;",
+   "en": "Choose a photo from your childhood. Where are you? Who is with you? What did you usually do there? What has changed since then?",
+   "tr": "Çocukluğunuzdan bir fotoğraf seçin. Neredesiniz? Yanınızda kimler var? Orada genellikle ne yapardınız? O zamandan beri ne değişti?"
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Σε αυτή τη φωτογραφία είμαι έξι χρονών. Είμαστε στην αυλή της γιαγιάς μου, στη Σμύρνη. Δεξιά είναι ο αδελφός μου και πίσω μας ο παππούς μου. Κάθε καλοκαίρι τρώγαμε εκεί και παίζαμε ώσπου να νυχτώσει. Σήμερα στο ίδιο μέρος υπάρχει μια πολυκατοικία.",
+   "en": "In this photo I am six. We are in my grandmother's yard in Izmir. On the right is my brother, and behind us is my grandfather. Every summer we used to eat there and play until it got dark. Today there is a block of flats in the same place.",
+   "tr": "Bu fotoğrafta altı yaşındayım. İzmir'de, ninemin avlusundayız. Sağda kardeşim, arkamızda dedem var. Her yaz orada yemek yer, hava kararana kadar oynardık. Bugün aynı yerde bir apartman var."
+  },
+  "useful": [
+   "Σε αυτή τη φωτογραφία…",
+   "Δεξιά / αριστερά είναι…",
+   "Τότε συνήθως…",
+   "Ενώ σήμερα…"
+  ],
+  "explain": {
+   "en": "Use the present for what you see in the photo, the imperfect for habits, and the aorist for what changed.",
+   "tr": "Fotoğrafta gördüğün için şimdiki zaman, alışkanlıklar için παρατατικός, değişen şeyler için aorist kullan."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch07-write-summers",
+  "type": "write",
+  "skill": "writing",
+  "level": "B1",
+  "topics": [
+   "unit:b1-07",
+   "stage:b1-07"
+  ],
+  "rubric": {
+   "el": "Γράφω ένα email (80–100 λέξεις).",
+   "en": "Write an email (80–100 words).",
+   "tr": "Bir e-posta yaz (80–100 kelime)."
+  },
+  "prompt": {
+   "el": "Γράψτε ένα email σε μια φίλη ή έναν φίλο για τα καλοκαίρια σας όταν ήσασταν παιδί. Πού πηγαίνατε; Τι κάνατε συνήθως; Τι έγινε μια φορά;",
+   "en": "Write an email to a friend about your summers when you were a child. Where did you use to go? What did you usually do? What happened once?",
+   "tr": "Bir arkadaşınıza çocukluğunuzdaki yazları anlatan bir e-posta yazın. Nereye giderdiniz? Genellikle ne yapardınız? Bir keresinde ne oldu?"
+  },
+  "words": [
+   80,
+   100
+  ],
+  "must_include": [
+   {
+    "en": "where you used to go",
+    "tr": "nereye giderdiniz"
+   },
+   {
+    "en": "what you usually did (imperfect)",
+    "tr": "genellikle ne yapardınız (παρατατικός)"
+   },
+   {
+    "en": "one event that happened once (aorist)",
+    "tr": "bir kez olan bir olay (aorist)"
+   }
+  ],
+  "explain": {
+   "en": "Set the scene and the habits in the imperfect, then tell the one event in the aorist. Link the parts with μετά, ώσπου να, ωστόσο.",
+   "tr": "Sahneyi ve alışkanlıkları παρατατικός ile kur, tek olayı aorist ile anlat. Bölümleri μετά, ώσπου να, ωστόσο ile bağla."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-07",
+   "by": "opus-draft",
+   "model_answer": "Γεια σου, Μαρία! Θέλεις να μάθεις για τα παιδικά μου καλοκαίρια; Κάθε καλοκαίρι πηγαίναμε στο χωριό της γιαγιάς μου. Το πρωί βοηθούσα στον κήπο και το απόγευμα έπαιζα κρυφτό με τα ξαδέλφια μου, ώσπου να νυχτώσει. Το βράδυ τρώγαμε όλοι μαζί στην αυλή. Μια χρονιά όμως έπεσα από ένα δέντρο και έσπασα το χέρι μου. Για έναν μήνα δεν μπορούσα να κολυμπήσω! Ωστόσο, ήταν υπέροχα χρόνια. Σήμερα τα παιδιά μου προτιμούν το κινητό. Εσύ τι θυμάσαι; Φιλιά, Ελίφ"
+  }
+ }
+]

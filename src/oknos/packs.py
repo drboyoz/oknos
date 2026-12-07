@@ -25,13 +25,32 @@ log = logging.getLogger("oknos.packs")
 
 OPEN_LICENCES = {"CC-BY-SA-4.0", "CC-BY-4.0", "CC0-1.0", "MIT"}
 SUPPORTED_TYPES = {"vocab", "form", "mcq", "true_false", "match", "gap_bank", "categorise", "table_fill",
-                   "write", "speak"}
+                   "odd_word", "write", "speak"}
 # Types the spec defines that later phases build. Items of these types are skipped quietly.
 LATER_TYPES: set[str] = set()
 GAP_RE = re.compile(r"\{(\w+)\}")
+# A word of a line the learner taps (odd_word): letters, with an elided ending (Γι', σ') kept on.
+WORD_RE = re.compile(r"[^\W\d_]+(?:['’][^\W\d_]*)?")
+
+
+def word_pieces(text: str) -> list[tuple[str, bool]]:
+    """A line cut into its words (True) and what lies between them (False), in order."""
+    out, at = [], 0
+    for m in WORD_RE.finditer(text):
+        if m.start() > at:
+            out.append((text[at:m.start()], False))
+        out.append((m.group(), True))
+        at = m.end()
+    if at < len(text):
+        out.append((text[at:], False))
+    return out
+
+
+def words_of(text: str) -> list[str]:
+    return [p for p, word in word_pieces(text) if word]
 
 Skill = Literal["vocab", "grammar", "history", "listening", "reading", "writing", "speaking"]
-Level = Literal["A1", "A2", "B1"]
+Level = Literal["A1", "A2", "B1", "B2"]
 
 
 class Strict(BaseModel):
@@ -237,6 +256,31 @@ class CategoriseItem(BaseItem):
         return self
 
 
+class OddLine(Strict):
+    el: str = Field(min_length=1)
+    answer: str = Field(min_length=1)   # the word that does not belong, as it stands in the line
+
+
+class OddWordItem(BaseItem):
+    """Find the extra word: each line has one word too many (the B2 exam's use of language)."""
+
+    type: Literal["odd_word"]
+    lines: list[OddLine] = Field(min_length=1)
+    translation: Text | None = None
+
+    @model_validator(mode="after")
+    def _answers_in_lines(self) -> "OddWordItem":
+        for i, line in enumerate(self.lines):
+            if line.answer.casefold() not in {w.casefold() for w in words_of(line.el)}:
+                raise ValueError(f"lines[{i}]: the answer {line.answer!r} is not a word of the line")
+        return self
+
+    def right_index(self, i: int) -> int:
+        """The position, among line i's words, of its extra word (its first occurrence)."""
+        words = [w.casefold() for w in words_of(self.lines[i].el)]
+        return words.index(self.lines[i].answer.casefold())
+
+
 class TableFillItem(BaseItem):
     """Complete the cells of a table from a text or recording (SPEC §4.4). Note-taking is a
     one-column table. Each cell lists its accepted answers; a null cell is given (shown filled)."""
@@ -313,14 +357,14 @@ class SpeakItem(BaseItem):
 
 
 ITEM_CLASSES = (VocabItem, FormItem, McqItem, TrueFalseItem, MatchItem, GapBankItem, CategoriseItem,
-                TableFillItem, WriteItem, SpeakItem)
+                TableFillItem, OddWordItem, WriteItem, SpeakItem)
 # Exam-format tasks the app checks itself (table_fill is typed, but checked like form).
-SELECTION_TASKS = (McqItem, TrueFalseItem, MatchItem, GapBankItem, CategoriseItem, TableFillItem)
+SELECTION_TASKS = (McqItem, TrueFalseItem, MatchItem, GapBankItem, CategoriseItem, TableFillItem, OddWordItem)
 OPEN_TASKS = (WriteItem, SpeakItem)
 TASK_TYPES = SELECTION_TASKS + OPEN_TASKS
 Item = Annotated[
     Union[VocabItem, FormItem, McqItem, TrueFalseItem, MatchItem, GapBankItem, CategoriseItem, TableFillItem,
-          WriteItem, SpeakItem],
+          OddWordItem, WriteItem, SpeakItem],
     Field(discriminator="type"),
 ]
 _item_adapter: TypeAdapter[Item] = TypeAdapter(Item)

@@ -1,0 +1,1289 @@
+[
+ {
+  "id": "ch04-stegi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η στέγη",
+  "pos": "noun",
+  "en": "roof; shelter, a home",
+  "tr": "çatı; barınak",
+  "lemma": "στέγη",
+  "gender": "f",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Κανένας άνθρωπος δεν πρέπει να μένει χωρίς στέγη.",
+   "en": "No one should be left without a roof over their head.",
+   "tr": "Hiç kimse başını sokacak bir çatıdan yoksun kalmamalı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-stegasi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η στέγαση",
+  "pos": "noun",
+  "en": "housing, accommodation",
+  "tr": "barınma, konut sağlama",
+  "lemma": "στέγαση",
+  "gender": "f",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Η στέγαση των φοιτητών είναι μεγάλο πρόβλημα.",
+   "en": "Student housing is a big problem.",
+   "tr": "Öğrencilerin barınması büyük bir sorun."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-stegazo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "στεγάζω",
+  "pos": "verb",
+  "en": "to house, to accommodate",
+  "tr": "barındırmak",
+  "lemma": "στεγάζω",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Το παλιό ξενοδοχείο θα στεγάσει σαράντα φοιτητές.",
+   "en": "The old hotel will house forty students.",
+   "tr": "Eski otel kırk öğrenciyi barındıracak."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-estia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η εστία",
+  "pos": "noun",
+  "en": "hall of residence; hob ring; hearth",
+  "tr": "yurt; ocak gözü; ocak",
+  "lemma": "εστία",
+  "gender": "f",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Μένω στη φοιτητική εστία, δίπλα στο πανεπιστήμιο.",
+   "en": "I live in the student hall, next to the university.",
+   "tr": "Üniversitenin yanındaki öğrenci yurdunda kalıyorum."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-foititikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "φοιτητικός",
+  "pos": "adjective",
+  "en": "student (adj.)",
+  "tr": "öğrenciye ait; öğrenci",
+  "lemma": "φοιτητικός",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Η φοιτητική ζωή στην Πάτρα έχει πολύ ενδιαφέρον.",
+   "en": "Student life in Patras is very interesting.",
+   "tr": "Patras'ta öğrenci hayatı çok ilginç."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-prositos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "προσιτός",
+  "pos": "adjective",
+  "en": "affordable; accessible; approachable",
+  "tr": "uygun (fiyatlı); erişilebilir",
+  "lemma": "προσιτός",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Δύσκολα βρίσκεις διαμέρισμα με προσιτό ενοίκιο.",
+   "en": "It's hard to find a flat with an affordable rent.",
+   "tr": "Uygun kiralı bir daire zor bulunur."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-astegos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "άστεγος",
+  "pos": "adjective",
+  "en": "homeless (οι άστεγοι: homeless people)",
+  "tr": "evsiz (οι άστεγοι: evsizler)",
+  "lemma": "άστεγος",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Μετά τη φωτιά πολλές οικογένειες έμειναν άστεγες.",
+   "en": "After the fire many families were left homeless.",
+   "tr": "Yangından sonra birçok aile evsiz kaldı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-eggyisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η εγγύηση",
+  "pos": "noun",
+  "en": "deposit; guarantee, warranty",
+  "tr": "depozito; garanti",
+  "lemma": "εγγύηση",
+  "gender": "f",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Ο ιδιοκτήτης ζητάει εγγύηση δύο μηνών.",
+   "en": "The landlord is asking for a two-month deposit.",
+   "tr": "Ev sahibi iki aylık depozito istiyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-eisodima",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το εισόδημα",
+  "pos": "noun",
+  "en": "income",
+  "tr": "gelir",
+  "lemma": "εισόδημα",
+  "gender": "n",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Το μηνιαίο μας εισόδημα δεν φτάνει για μεγαλύτερο σπίτι.",
+   "en": "Our monthly income isn't enough for a bigger home.",
+   "tr": "Aylık gelirimiz daha büyük bir eve yetmiyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-epidotisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η επιδότηση",
+  "pos": "noun",
+  "en": "subsidy; grant",
+  "tr": "sübvansiyon; maddi destek",
+  "lemma": "επιδότηση",
+  "gender": "f",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Έκανα αίτηση για επιδότηση ενοικίου.",
+   "en": "I applied for a rent subsidy.",
+   "tr": "Kira yardımı için başvurdum."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-proypothesi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η προϋπόθεση",
+  "pos": "noun",
+  "en": "condition, prerequisite",
+  "tr": "şart, ön koşul",
+  "lemma": "προϋπόθεση",
+  "gender": "f",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Το χαμηλό εισόδημα είναι μία από τις προϋποθέσεις.",
+   "en": "A low income is one of the conditions.",
+   "tr": "Düşük gelir şartlardan biri."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-dikaiologitiko",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το δικαιολογητικό",
+  "pos": "noun",
+  "en": "supporting document",
+  "tr": "gerekli belge, evrak",
+  "lemma": "δικαιολογητικό",
+  "gender": "n",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Λείπει ένα δικαιολογητικό από την αίτησή σας.",
+   "en": "One document is missing from your application.",
+   "tr": "Başvurunuzda bir belge eksik."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-lista-anamonis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η λίστα αναμονής",
+  "pos": "noun",
+  "en": "waiting list",
+  "tr": "bekleme listesi",
+  "lemma": "λίστα αναμονής",
+  "gender": "f",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Είμαι πέμπτος στη λίστα αναμονής.",
+   "en": "I'm fifth on the waiting list.",
+   "tr": "Bekleme listesinde beşinci sıradayım."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-kathysterisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η καθυστέρηση",
+  "pos": "noun",
+  "en": "delay",
+  "tr": "gecikme",
+  "lemma": "καθυστέρηση",
+  "gender": "f",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Ζητάμε συγγνώμη για την καθυστέρηση.",
+   "en": "We apologise for the delay.",
+   "tr": "Gecikme için özür dileriz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-diamartyromai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "διαμαρτύρομαι",
+  "pos": "verb",
+  "en": "to protest, to complain",
+  "tr": "şikâyet etmek, protesto etmek",
+  "lemma": "διαμαρτύρομαι",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Οι φοιτητές διαμαρτύρονται για τα ακριβά ενοίκια.",
+   "en": "The students are protesting about the high rents.",
+   "tr": "Öğrenciler pahalı kiraları protesto ediyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-tilefonima",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το τηλεφώνημα",
+  "pos": "noun",
+  "en": "phone call",
+  "tr": "telefon araması",
+  "lemma": "τηλεφώνημα",
+  "gender": "n",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Πρέπει να κάνω ένα τηλεφώνημα στον ιδιοκτήτη.",
+   "en": "I have to make a phone call to the landlord.",
+   "tr": "Ev sahibine bir telefon etmem lazım."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-anergia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ανεργία",
+  "pos": "noun",
+  "en": "unemployment",
+  "tr": "işsizlik",
+  "lemma": "ανεργία",
+  "gender": "f",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Η ανεργία των νέων παραμένει υψηλή.",
+   "en": "Youth unemployment remains high.",
+   "tr": "Genç işsizliği hâlâ yüksek."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-anasfaleia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ανασφάλεια",
+  "pos": "noun",
+  "en": "insecurity",
+  "tr": "güvencesizlik; güvensizlik",
+  "lemma": "ανασφάλεια",
+  "gender": "f",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Με συμβόλαιο λίγων μηνών νιώθεις μεγάλη ανασφάλεια.",
+   "en": "With a contract of just a few months you feel very insecure.",
+   "tr": "Birkaç aylık sözleşmeyle kendini çok güvencesiz hissedersin."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-stirixi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η στήριξη",
+  "pos": "noun",
+  "en": "support, backing",
+  "tr": "destek",
+  "lemma": "στήριξη",
+  "gender": "f",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Το κέντρο χρειάζεται τη στήριξη όλων μας.",
+   "en": "The centre needs the support of all of us.",
+   "tr": "Merkezin hepimizin desteğine ihtiyacı var."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-paremvasi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η παρέμβαση",
+  "pos": "noun",
+  "en": "intervention",
+  "tr": "müdahale",
+  "lemma": "παρέμβαση",
+  "gender": "f",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Μετά την παρέμβαση του δημάρχου άρχισαν τα έργα.",
+   "en": "After the mayor stepped in, the works began.",
+   "tr": "Belediye başkanının müdahalesinden sonra çalışmalar başladı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-efthyni",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ευθύνη",
+  "pos": "noun",
+  "en": "responsibility",
+  "tr": "sorumluluk",
+  "lemma": "ευθύνη",
+  "gender": "f",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Ποιος έχει την ευθύνη για την καθυστέρηση;",
+   "en": "Who is responsible for the delay?",
+   "tr": "Gecikmenin sorumlusu kim?"
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-dimotikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "δημοτικός",
+  "pos": "adjective",
+  "en": "municipal; folk (of songs); το δημοτικό: primary school",
+  "tr": "belediyeye ait; halk (türküsü); το δημοτικό: ilkokul",
+  "lemma": "δημοτικός",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Δίπλα στο σπίτι μου υπάρχει ένα δημοτικό πάρκινγκ.",
+   "en": "There is a municipal car park next to my house.",
+   "tr": "Evimin yanında bir belediye otoparkı var."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-metatrepo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "μετατρέπω",
+  "pos": "verb",
+  "en": "to convert, to turn into",
+  "tr": "dönüştürmek",
+  "lemma": "μετατρέπω",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Ο δήμος θα μετατρέψει το σχολείο σε εστία.",
+   "en": "The municipality will turn the school into a hall of residence.",
+   "tr": "Belediye okulu yurda dönüştürecek."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-ethelontis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο εθελοντής",
+  "pos": "noun",
+  "en": "volunteer (a woman: η εθελόντρια)",
+  "tr": "gönüllü (kadın için: η εθελόντρια)",
+  "lemma": "εθελοντής",
+  "gender": "m",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "example": {
+   "el": "Ο αδελφός μου είναι εθελοντής σε ένα κέντρο ημέρας.",
+   "en": "My brother is a volunteer at a day centre.",
+   "tr": "Erkek kardeşim bir gündüz merkezinde gönüllü."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-q-buildings",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Στο πρόγραμμα του δήμου, τι θα γίνουν τα άδεια κτίρια;",
+   "en": "In the municipality's programme, what will the empty buildings become?",
+   "tr": "Belediyenin programında boş binalar neye dönüşecek?"
+  },
+  "options": [
+   "Γραφεία του πανεπιστημίου.",
+   "Διαμερίσματα με προσιτό ενοίκιο.",
+   "Κέντρα ημέρας για άστεγους."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "The clerk says «άδεια δημοτικά κτίρια θα γίνουν διαμερίσματα με προσιτό ενοίκιο». The day centre is a different place, which Maria visits later.",
+   "tr": "Görevli «άδεια δημοτικά κτίρια θα γίνουν διαμερίσματα με προσιτό ενοίκιο» diyor. Gündüz merkezi Maria'nın sonradan gittiği başka bir yer."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "rubric": {
+   "el": "Σημειώνω ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Mark TRUE or FALSE.",
+   "tr": "DOĞRU ya da YANLIŞ işaretle."
+  },
+  "statements": [
+   {
+    "el": "Η Μαρία μαθαίνει στο τηλέφωνο ότι πήρε θέση στην εστία.",
+    "en": "Maria learns on the phone that she has got a place in the halls.",
+    "tr": "Maria telefonda yurtta yer aldığını öğreniyor.",
+    "answer": false
+   },
+   {
+    "el": "Το κέντρο ημέρας μένει ανοιχτό και τη νύχτα.",
+    "en": "The day centre stays open at night too.",
+    "tr": "Gündüz merkezi gece de açık kalıyor.",
+    "answer": false
+   },
+   {
+    "el": "Από τον άλλο μήνα η Μαρία θα πηγαίνει στο κέντρο κάθε Σάββατο.",
+    "en": "From next month Maria will be going to the centre every Saturday.",
+    "tr": "Gelecek aydan itibaren Maria her cumartesi merkeze gidecek.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "The clerk cannot promise a place and expects a waiting list. Thodoris says «Το βράδυ όμως κλείνουμε». Maria says «από τον άλλο μήνα θα έρχομαι κάθε Σάββατο».",
+   "tr": "Görevli yer sözü veremiyor, bekleme listesi bekliyor. Thodoris «Το βράδυ όμως κλείνουμε» diyor. Maria ise «από τον άλλο μήνα θα έρχομαι κάθε Σάββατο» diyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-try-aspect",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.future",
+   "verb.aspect"
+  ],
+  "text": "Αύριο θα {1} την αίτηση και αμέσως μετά θα τη στείλω. Από τον Οκτώβριο θα {2} ενοίκιο κάθε μήνα. Τα αποτελέσματα θα {3} την Παρασκευή στις δώδεκα.",
+  "answer": {
+   "1": [
+    "συμπληρώσω"
+   ],
+   "2": [
+    "πληρώνω"
+   ],
+   "3": [
+    "ανακοινωθούν"
+   ]
+  },
+  "options": {
+   "1": [
+    "συμπληρώσω",
+    "συμπληρώνω",
+    "συμπλήρωσα"
+   ],
+   "2": [
+    "πληρώνω",
+    "πληρώσω",
+    "πλήρωσα"
+   ],
+   "3": [
+    "ανακοινωθούν",
+    "ανακοινώνονται",
+    "ανακοίνωσαν"
+   ]
+  },
+  "translation": {
+   "en": "Tomorrow I will fill in the application and send it straight afterwards. From October I will pay rent every month. The results will be announced on Friday at twelve.",
+   "tr": "Yarın başvuruyu dolduracağım ve hemen ardından göndereceğim. Ekimden itibaren her ay kira ödeyeceğim. Sonuçlar cuma günü saat on ikide açıklanacak."
+  },
+  "explain": {
+   "en": "1: one action that must be finished before the next one («αμέσως μετά»): θα συμπληρώσω. 2: «κάθε μήνα» is repetition: θα πληρώνω. 3: one moment, passive: θα ανακοινωθούν. A past form never follows θα for the future.",
+   "tr": "1: bir sonraki işten («αμέσως μετά») önce bitmesi gereken tek bir iş: θα συμπληρώσω. 2: «κάθε μήνα» tekrar bildirir: θα πληρώνω. 3: tek bir an, edilgen: θα ανακοινωθούν. Gelecek için θα'dan sonra geçmiş biçim gelmez."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-try-irregular",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.future",
+   "verb.passive"
+  ],
+  "text": "Σε δύο χρόνια το άδειο σχολείο θα {1} εστία. Για την αίτηση εσείς θα {2} δύο φωτογραφίες. Μην ανησυχείτε, σύντομα θα {3} λύση.",
+  "answer": {
+   "1": [
+    "γίνει"
+   ],
+   "2": [
+    "χρειαστείτε"
+   ],
+   "3": [
+    "βρεθεί"
+   ]
+  },
+  "options": {
+   "1": [
+    "γίνει",
+    "γίνεται",
+    "έγινε"
+   ],
+   "2": [
+    "χρειαστείτε",
+    "χρειαστεί",
+    "χρειαστήκατε"
+   ],
+   "3": [
+    "βρεθεί",
+    "βρεθούν",
+    "βρέθηκε"
+   ]
+  },
+  "translation": {
+   "en": "In two years the empty school will become a hall of residence. For the application you will need two photos. Don't worry, a solution will be found soon.",
+   "tr": "İki yıl içinde boş okul yurt olacak. Başvuru için iki fotoğrafa ihtiyacınız olacak. Merak etmeyin, yakında bir çözüm bulunacak."
+  },
+  "explain": {
+   "en": "1: one change in the future: θα γίνει. 2: the subject is εσείς: θα χρειαστείτε. 3: one solution (singular): θα βρεθεί.",
+   "tr": "1: gelecekte tek bir değişim: θα γίνει. 2: özne εσείς: θα χρειαστείτε. 3: tek çözüm (tekil): θα βρεθεί."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-try-present",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ποια πρόταση μιλάει για το μέλλον;",
+   "en": "Which sentence is about the future?",
+   "tr": "Hangi cümle gelecekten söz ediyor?"
+  },
+  "options": [
+   "Υπογράψαμε το συμβόλαιο την Τρίτη.",
+   "Μένουμε σ' αυτό το σπίτι εδώ και έναν χρόνο.",
+   "Την άλλη Τρίτη υπογράφουμε το συμβόλαιο."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "The present with «την άλλη Τρίτη» (next Tuesday) is an arranged future. «Υπογράψαμε» is past, and «εδώ και» tells what has been going on until now.",
+   "tr": "«Την άλλη Τρίτη» (gelecek salı) ile kullanılan şimdiki zaman kararlaştırılmış geleceği anlatır. «Υπογράψαμε» geçmiş; «εδώ και» ise şimdiye kadar süren bir durum."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-try-clitics",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "«Θα μου στείλετε τη βεβαίωση;»",
+   "en": "\"Will you send me the certificate?\"",
+   "tr": "«Belgeyi bana gönderecek misiniz?»"
+  },
+  "options": [
+   "Ναι, θα τη σας στείλω αύριο.",
+   "Ναι, θα σας τη στείλω αύριο.",
+   "Ναι, θα στείλω σας τη αύριο."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "The pronouns go between θα and the verb, first «to whom» (σας), then «what» (τη): θα σας τη στείλω.",
+   "tr": "Zamirler θα ile fiil arasına girer; önce «kime» (σας), sonra «neyi» (τη): θα σας τη στείλω."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-try-fronted",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.word_order",
+   "syntax.clitics"
+  ],
+  "text": "Το συμβόλαιο {1} υπογράψαμε χθες. Την εγγύηση θα {2} πληρώσω τη Δευτέρα. Τα κλειδιά θα μας {3} δώσει ο ιδιοκτήτης.",
+  "answer": {
+   "1": [
+    "το"
+   ],
+   "2": [
+    "την"
+   ],
+   "3": [
+    "τα"
+   ]
+  },
+  "options": {
+   "1": [
+    "το",
+    "τον",
+    "του"
+   ],
+   "2": [
+    "την",
+    "το",
+    "της"
+   ],
+   "3": [
+    "τα",
+    "τους",
+    "το"
+   ]
+  },
+  "translation": {
+   "en": "We signed the contract yesterday. I will pay the deposit on Monday. The landlord will give us the keys.",
+   "tr": "Sözleşmeyi dün imzaladık. Depozitoyu pazartesi ödeyeceğim. Anahtarları bize ev sahibi verecek."
+  },
+  "explain": {
+   "en": "The pronoun repeats the object at the front and agrees with it: το συμβόλαιο → το, την εγγύηση → την, τα κλειδιά → τα.",
+   "tr": "Zamir baştaki nesneyi tekrar eder ve onunla uyumludur: το συμβόλαιο → το, την εγγύηση → την, τα κλειδιά → τα."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-cat-aspect",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "rubric": {
+   "el": "Βάζω κάθε τύπο στη σωστή ομάδα.",
+   "en": "Put each form in the right group.",
+   "tr": "Her biçimi doğru gruba koy."
+  },
+  "categories": [
+   "Μία φορά",
+   "Διάρκεια ή επανάληψη"
+  ],
+  "items": [
+   "θα ψάξω",
+   "θα ψάχνω",
+   "θα πληρώνουμε",
+   "θα ανακοινωθεί",
+   "θα στεγάζονται",
+   "θα έρθει",
+   "θα βρεθεί",
+   "θα έρχεσαι"
+  ],
+  "answer": [
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "Forms built on the present stem (ψάχν-, πληρών-, στεγάζ-, έρχ-) show duration or repetition. Forms on the aorist stem (ψαξ-, ανακοινωθ-, ερθ-, βρεθ-) show one complete action.",
+   "tr": "Şimdiki zaman gövdesinden kurulanlar (ψάχν-, πληρών-, στεγάζ-, έρχ-) süreklilik ya da tekrar bildirir. Αόριστος gövdesinden kurulanlar (ψαξ-, ανακοινωθ-, ερθ-, βρεθ-) tek, bütün bir işi anlatır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-form-passive",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.future",
+   "verb.passive"
+  ],
+  "text": "Στη νέα εστία θα {1} εκατό φοιτητές κάθε χρόνο. Τα κλειδιά θα {2} στη Μαρία την Πέμπτη στις δέκα.",
+  "answer": {
+   "1": [
+    "στεγάζονται"
+   ],
+   "2": [
+    "δοθούν"
+   ]
+  },
+  "options": {
+   "1": [
+    "στεγάζονται",
+    "στεγαστούν",
+    "στεγάστηκαν"
+   ],
+   "2": [
+    "δοθούν",
+    "δίνονται",
+    "δόθηκαν"
+   ]
+  },
+  "translation": {
+   "en": "The new hall will house a hundred students every year. The keys will be given to Maria on Thursday at ten.",
+   "tr": "Yeni yurtta her yıl yüz öğrenci barınacak. Anahtarlar Maria'ya perşembe saat onda verilecek."
+  },
+  "explain": {
+   "en": "1: «κάθε χρόνο» is repetition: θα στεγάζονται. 2: one moment: θα δοθούν, the irregular simple future of δίνομαι.",
+   "tr": "1: «κάθε χρόνο» tekrar bildirir: θα στεγάζονται. 2: tek bir an: θα δοθούν (δίνομαι fiilinin düzensiz biçimi)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-match-phone",
+  "type": "match",
+  "skill": "vocab",
+  "level": "B2",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω κάθε φράση με την απάντησή της.",
+   "en": "Match each phrase with its reply.",
+   "tr": "Her cümleyi cevabıyla eşleştir."
+  },
+  "left": [
+   "Θα ήθελα να μιλήσω με την κυρία Ζέρβα.",
+   "Ποιος τη ζητάει;",
+   "Η κυρία Ζέρβα λείπει σήμερα.",
+   "Πότε θα μπορέσω να τη βρω;",
+   "Σας ευχαριστώ για τη βοήθεια."
+  ],
+  "right": [
+   "Αύριο, μετά τις δώδεκα.",
+   "Μια στιγμή, μην κλείσετε.",
+   "Παρακαλώ, καλή σας μέρα.",
+   "Η Μαρία Αντωνίου, μια φοιτήτρια.",
+   "Τότε μπορώ να της αφήσω ένα μήνυμα;"
+  ],
+  "answer": [
+   1,
+   3,
+   4,
+   0,
+   2
+  ],
+  "explain": {
+   "en": "Asking for someone gets «μην κλείσετε» (don't hang up); «Ποιος τη ζητάει;» asks who is calling; if the person is out, you offer a message.",
+   "tr": "Birini istediğinde «μην κλείσετε» (kapatmayın) denir; «Ποιος τη ζητάει;» kimin aradığını sorar; kişi yoksa mesaj bırakmayı önerirsin."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-gap-advice",
+  "type": "gap_bank",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldur. İki kelime fazla."
+  },
+  "text": "Ψάχνεις σπίτι; Πρώτα δες πόσα μπορείς να πληρώνεις με το μηνιαίο σου {1}. Ρώτα αν ο ιδιοκτήτης ζητάει {2} ενός ή δύο μηνών. Για την {3} ενοικίου πρέπει να καταθέσεις όλα τα {4}. Όσο περιμένεις θέση στην {5}, καλό θα ήταν να γραφτείς και στη λίστα {6} του δήμου.",
+  "bank": [
+   "εισόδημα",
+   "εγγύηση",
+   "επιδότηση",
+   "δικαιολογητικά",
+   "εστία",
+   "αναμονής",
+   "ανεργία",
+   "τηλεφώνημα"
+  ],
+  "answer": {
+   "1": "εισόδημα",
+   "2": "εγγύηση",
+   "3": "επιδότηση",
+   "4": "δικαιολογητικά",
+   "5": "εστία",
+   "6": "αναμονής"
+  },
+  "translation": {
+   "en": "Looking for a home? First see how much you can pay on your monthly income. Ask whether the landlord wants a deposit of one or two months. For the rent subsidy you must hand in all the documents. While you wait for a place in the halls, it would be a good idea to put your name on the municipality's waiting list too.",
+   "tr": "Ev mi arıyorsun? Önce aylık gelirinle ne kadar ödeyebileceğine bak. Ev sahibinin bir mi iki mi aylık depozito istediğini sor. Kira yardımı için bütün belgeleri vermelisin. Yurtta yer beklerken belediyenin bekleme listesine de yazılman iyi olur."
+  },
+  "explain": {
+   "en": "You pay from your income (εισόδημα); a landlord asks for a deposit (εγγύηση); you apply for a subsidy (επιδότηση) with documents (δικαιολογητικά); you wait for a place in the halls (εστία); the list is «λίστα αναμονής».",
+   "tr": "Kirayı gelirinden (εισόδημα) ödersin; ev sahibi depozito (εγγύηση) ister; yardım (επιδότηση) için belge (δικαιολογητικά) verirsin; yurtta (εστία) yer beklersin; listenin adı «λίστα αναμονής»."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-write-complaint",
+  "type": "write",
+  "skill": "writing",
+  "exam_task": "b2keg.writing.formal",
+  "level": "B2",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "rubric": {
+   "el": "Γράψτε μια επιστολή διαμαρτυρίας (180–220 λέξεις).",
+   "en": "Write a letter of complaint (180–220 words).",
+   "tr": "Bir şikâyet yazısı yazın (180–220 kelime)."
+  },
+  "prompt": {
+   "el": "Μένετε σε μια φοιτητική εστία. Εδώ και έναν μήνα δεν λειτουργεί η θέρμανση. Το γραφείο της εστίας υποσχέθηκε επισκευή, αλλά δεν έγινε τίποτα. Γράψτε στη διεύθυνση της εστίας. Εξηγήστε το πρόβλημα, πείτε ποιες συνέπειες έχει για εσάς και τους άλλους φοιτητές και τι ζητάτε να γίνει και ως πότε. Υπογράψτε με το όνομα Α. Παππά.",
+   "en": "You live in a student hall of residence. The heating has not been working for a month. The hall office promised a repair, but nothing has happened. Write to the management of the hall. Explain the problem, say what effects it has on you and the other students, and what you ask to be done and by when. Sign as A. Pappa.",
+   "tr": "Bir öğrenci yurdunda kalıyorsunuz. Bir aydır kalorifer çalışmıyor. Yurt ofisi onarım sözü verdi ama hiçbir şey yapılmadı. Yurt yönetimine yazın. Sorunu anlatın, size ve diğer öğrencilere etkilerini, ne yapılmasını ve ne zamana kadar istediğinizi belirtin. A. Pappa adıyla imzalayın."
+  },
+  "words": [
+   180,
+   220
+  ],
+  "must_include": [
+   {
+    "en": "the problem and how long it has lasted",
+    "tr": "sorun ve ne zamandır sürdüğü"
+   },
+   {
+    "en": "the promise that was not kept",
+    "tr": "tutulmayan söz"
+   },
+   {
+    "en": "the effects on the students",
+    "tr": "öğrencilere etkileri"
+   },
+   {
+    "en": "what you ask for and by when",
+    "tr": "ne istediğiniz ve ne zamana kadar"
+   }
+  ],
+  "explain": {
+   "en": "Use «Προς», «Θέμα», a formal greeting and four paragraphs, then «Με εκτίμηση». Use «εδώ και» with the present for the lasting problem, the aorist for the promise, and «θα» for what you will do if nothing changes. Keep to the plural of politeness.",
+   "tr": "«Προς», «Θέμα», resmî bir hitap ve dört paragraf kullanın, sonda «Με εκτίμηση» yazın. Süren sorun için «εδώ και» ile şimdiki zaman, verilen söz için αόριστος, bir şey değişmezse yapacaklarınız için «θα» kullanın. Nezaket çoğulunu koruyun."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-write-leave",
+  "type": "write",
+  "skill": "writing",
+  "exam_task": "b2keg.writing.formal",
+  "level": "B2",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "rubric": {
+   "el": "Γράψτε μια αίτηση άδειας με αιτιολόγηση (180–220 λέξεις).",
+   "en": "Write a reasoned request for leave (180–220 words).",
+   "tr": "Gerekçeli bir izin dilekçesi yazın (180–220 kelime)."
+  },
+  "prompt": {
+   "el": "Δουλεύετε σε ένα βιβλιοπωλείο. Πρέπει να αδειάσετε το σπίτι σας ως το τέλος του μήνα και βρήκατε άλλο διαμέρισμα. Γράψτε στη διευθύντρια και ζητήστε άδεια δύο ημερών. Εξηγήστε πότε θα λείψετε και γιατί, γιατί δεν μπορείτε να το κάνετε άλλες μέρες και ποιος θα κάνει τη δουλειά σας. Υπογράψτε με το όνομα Δ. Νικολάου.",
+   "en": "You work in a bookshop. You have to move out of your home by the end of the month and you have found another flat. Write to the manager and ask for two days' leave. Explain when you will be away and why, why you cannot do it on other days, and who will do your work. Sign as D. Nikolaou.",
+   "tr": "Bir kitabevinde çalışıyorsunuz. Ay sonuna kadar evinizi boşaltmanız gerekiyor ve başka bir daire buldunuz. Müdirenize yazıp iki günlük izin isteyin. Ne zaman ve neden gelemeyeceğinizi, bunu neden başka günlerde yapamayacağınızı ve işinizi kimin yapacağını açıklayın. D. Nikolau adıyla imzalayın."
+  },
+  "words": [
+   180,
+   220
+  ],
+  "must_include": [
+   {
+    "en": "the two dates you ask for",
+    "tr": "istediğiniz iki tarih"
+   },
+   {
+    "en": "the reason, and why other days will not do",
+    "tr": "gerekçe ve neden başka günlerin olmayacağı"
+   },
+   {
+    "en": "who will cover your work",
+    "tr": "işinizi kimin üstleneceği"
+   },
+   {
+    "en": "a polite request and closing",
+    "tr": "kibar bir rica ve kapanış"
+   }
+  ],
+  "explain": {
+   "en": "Use «Προς», «Θέμα», a formal greeting and «Θα ήθελα να ζητήσω άδεια…». Say what will happen with the right future: «θα λείψω» (those two days), «ο συνάδελφος θα εξυπηρετεί τους πελάτες» (all that time). End with «Με εκτίμηση».",
+   "tr": "«Προς», «Θέμα», resmî bir hitap ve «Θα ήθελα να ζητήσω άδεια…» kalıbını kullanın. Olacakları doğru gelecek zamanla söyleyin: «θα λείψω» (o iki gün), «ο συνάδελφος θα εξυπηρετεί τους πελάτες» (o süre boyunca). «Με εκτίμηση» ile bitirin."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch04-speak-phone",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "topics": [
+   "unit:b2-04",
+   "stage:b2-04"
+  ],
+  "rubric": {
+   "el": "Κάντε το τηλεφώνημα.",
+   "en": "Make the phone call.",
+   "tr": "Telefon görüşmesini yapın."
+  },
+  "prompt": {
+   "el": "Τηλεφωνείτε στο γραφείο στέγασης του δήμου. Ζητήστε τον υπεύθυνο, εξηγήστε το πρόβλημά σας με το σπίτι και ρωτήστε τι θα χρειαστείτε για την αίτηση και πότε θα μάθετε την απάντηση.",
+   "en": "You phone the municipal housing office. Ask for the person in charge, explain your housing problem, and ask what you will need for the application and when you will hear the answer.",
+   "tr": "Belediyenin barınma ofisini arıyorsunuz. Sorumluyu isteyin, ev sorununuzu anlatın, başvuru için neye ihtiyacınız olacağını ve cevabı ne zaman öğreneceğinizi sorun."
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Καλημέρα σας. Θα ήθελα να μιλήσω με τον υπεύθυνο για τη στέγαση. Ψάχνω σπίτι εδώ και δύο μήνες, αλλά τα ενοίκια είναι πολύ ψηλά για το εισόδημά μου. Σε έναν μήνα πρέπει να φύγω από το διαμέρισμά μου. Ποια δικαιολογητικά θα χρειαστώ για την αίτηση; Και πότε θα μάθω την απάντηση;",
+   "en": "Good morning. I'd like to speak to the person in charge of housing. I've been looking for a home for two months, but the rents are far too high for my income. In a month I have to leave my flat. Which documents will I need for the application? And when will I hear the answer?",
+   "tr": "Günaydın. Barınma sorumlusuyla görüşmek istiyordum. İki aydır ev arıyorum ama kiralar gelirime göre çok yüksek. Bir ay içinde dairemden çıkmam gerekiyor. Başvuru için hangi belgeler gerekecek? Cevabı ne zaman öğreneceğim?"
+  },
+  "useful": [
+   "Θα ήθελα να μιλήσω με…",
+   "Ψάχνω σπίτι εδώ και…",
+   "Θα χρειαστώ…;",
+   "Μπορώ να αφήσω ένα μήνυμα;"
+  ],
+  "explain": {
+   "en": "Greet, ask for the person, give the problem in two or three sentences with «εδώ και», then ask your two questions with the simple future (θα χρειαστώ, θα μάθω).",
+   "tr": "Selam verin, kişiyi isteyin, sorunu «εδώ και» ile iki üç cümlede anlatın, sonra iki sorunuzu bir kerelik gelecekle sorun (θα χρειαστώ, θα μάθω)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-04",
+   "by": "opus-draft"
+  }
+ }
+]

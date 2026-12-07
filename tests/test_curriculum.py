@@ -168,7 +168,8 @@ def test_the_curriculum_can_be_switched_off(learner, catalog):
 def test_curriculum_files_are_valid():
     for path in sorted(curriculum.CURRICULA_DIR.glob("*.json")):
         cur = curriculum.load_file(path)
-        assert cur.stages[0].level == "A1"
+        # a course starts at A1, unless it continues another (oknos-b1 after the book)
+        assert cur.stages[0].level == "A1" or cur.after
     with pytest.raises(Exception, match="earlier"):
         curriculum.Curriculum.model_validate({
             "id": "x", "title": {"en": "x"}, "source": "t",

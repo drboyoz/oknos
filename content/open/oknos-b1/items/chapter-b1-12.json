@@ -1,0 +1,1341 @@
+[
+ {
+  "id": "ch12-chobi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το χόμπι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "χόμπι",
+  "en": "hobby",
+  "tr": "hobi",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Το καινούριο μου χόμπι είναι η κηπουρική.",
+   "en": "My new hobby is gardening.",
+   "tr": "Yeni hobim bahçe işleri."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-eleftheros",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ελεύθερος",
+  "pos": "adjective",
+  "lemma": "ελεύθερος",
+  "en": "free; available; single",
+  "tr": "özgür; serbest, boş; bekâr",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Τον ελεύθερο χρόνο μου τον περνάω με φίλους.",
+   "en": "I spend my free time with friends.",
+   "tr": "Boş zamanımı arkadaşlarımla geçiriyorum."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-empeiria",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η εμπειρία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "εμπειρία",
+  "en": "experience",
+  "tr": "deneyim, tecrübe",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Το πρώτο μου ταξίδι με πλοίο ήταν μεγάλη εμπειρία.",
+   "en": "My first journey by ship was a great experience.",
+   "tr": "İlk gemi yolculuğum büyük bir deneyimdi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-drastiriotita",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η δραστηριότητα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "δραστηριότητα",
+  "en": "activity",
+  "tr": "etkinlik, faaliyet",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Ο δήμος οργανώνει δραστηριότητες για παιδιά.",
+   "en": "The municipality organises activities for children.",
+   "tr": "Belediye çocuklar için etkinlikler düzenliyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-oreivasia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η ορειβασία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ορειβασία",
+  "en": "mountaineering; mountain climbing",
+  "tr": "dağcılık",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Για την ορειβασία χρειάζεσαι γερά παπούτσια.",
+   "en": "You need sturdy shoes for mountaineering.",
+   "tr": "Dağcılık için sağlam ayakkabı gerekir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-psarema",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το ψάρεμα",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "ψάρεμα",
+  "en": "fishing",
+  "tr": "balık tutma",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Ο θείος μου πάει για ψάρεμα πολύ πρωί.",
+   "en": "My uncle goes fishing very early in the morning.",
+   "tr": "Amcam sabah çok erkenden balık tutmaya gider."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-katadysi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η κατάδυση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "κατάδυση",
+  "en": "diving; a dive",
+  "tr": "dalış",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Το καλοκαίρι θα κάνω μαθήματα κατάδυσης.",
+   "en": "This summer I'm going to take diving lessons.",
+   "tr": "Bu yaz dalış dersi alacağım."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-skaki",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το σκάκι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "σκάκι",
+  "en": "chess",
+  "tr": "satranç",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Η κόρη μου με κερδίζει πάντα στο σκάκι.",
+   "en": "My daughter always beats me at chess.",
+   "tr": "Kızım satrançta beni hep yeniyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-theatro",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το θέατρο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "θέατρο",
+  "en": "theatre",
+  "tr": "tiyatro",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Απόψε έχουμε εισιτήρια για το θέατρο.",
+   "en": "We have theatre tickets for tonight.",
+   "tr": "Bu akşam için tiyatro biletimiz var."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-synavlia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η συναυλία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "συναυλία",
+  "en": "concert",
+  "tr": "konser",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Η συναυλία τελείωσε λίγο πριν από τα μεσάνυχτα.",
+   "en": "The concert finished just before midnight.",
+   "tr": "Konser gece yarısından biraz önce bitti."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-symmetecho",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "συμμετέχω",
+  "pos": "verb",
+  "lemma": "συμμετέχω",
+  "en": "to take part, participate (σε); past: συμμετείχα; perfect: έχω συμμετάσχει",
+  "tr": "katılmak (σε); geçmiş: συμμετείχα; perfect: έχω συμμετάσχει",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Φέτος συμμετέχω σε μια χορωδία.",
+   "en": "This year I'm in a choir.",
+   "tr": "Bu yıl bir koroya katılıyorum."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-diaskedazo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "διασκεδάζω",
+  "pos": "verb",
+  "lemma": "διασκεδάζω",
+  "en": "to have fun; to entertain",
+  "tr": "eğlenmek; eğlendirmek",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Χθες διασκεδάσαμε πολύ στο πάρτι.",
+   "en": "We had a great time at the party yesterday.",
+   "tr": "Dün partide çok eğlendik."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-dechomai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "δέχομαι",
+  "pos": "verb",
+  "lemma": "δέχομαι",
+  "en": "to accept; past: δέχτηκα; perfect: έχω δεχτεί",
+  "tr": "kabul etmek; geçmiş: δέχτηκα; perfect: έχω δεχτεί",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Δέχτηκα την πρόσκληση με χαρά.",
+   "en": "I gladly accepted the invitation.",
+   "tr": "Daveti memnuniyetle kabul ettim."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-marathonios",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο μαραθώνιος",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "μαραθώνιος",
+  "en": "marathon",
+  "tr": "maraton",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Ο αδελφός μου τρέχει στον μαραθώνιο κάθε χρόνο.",
+   "en": "My brother runs in the marathon every year.",
+   "tr": "Kardeşim her yıl maratonda koşar."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-agonas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο αγώνας",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "αγώνας",
+  "en": "race; match; struggle",
+  "tr": "yarış, maç; mücadele",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Ο αγώνας αρχίζει στις εννιά το πρωί.",
+   "en": "The race starts at nine in the morning.",
+   "tr": "Yarış sabah dokuzda başlıyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-dromeas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο/η δρομέας",
+  "pos": "noun",
+  "lemma": "δρομέας",
+  "en": "runner",
+  "tr": "koşucu",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Ένας δρομέας σταμάτησε για να πιει νερό.",
+   "en": "One runner stopped to drink some water.",
+   "tr": "Bir koşucu su içmek için durdu."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-zesti",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η ζέστη",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ζέστη",
+  "en": "heat; hot weather",
+  "tr": "sıcak, sıcaklık",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Με τόση ζέστη δεν θέλω να βγω έξω.",
+   "en": "In this heat I don't want to go out.",
+   "tr": "Bu sıcakta dışarı çıkmak istemiyorum."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-diarkeia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η διάρκεια",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "διάρκεια",
+  "en": "duration; κατά τη διάρκεια (+ genitive): during",
+  "tr": "süre; κατά τη διάρκεια (+ -in hâli): sırasında",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Κατά τη διάρκεια του μαθήματος δεν τρώμε.",
+   "en": "We don't eat during the lesson.",
+   "tr": "Ders sırasında yemek yemiyoruz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-exaitias",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "εξαιτίας",
+  "pos": "preposition",
+  "lemma": "εξαιτίας",
+  "en": "because of (+ genitive)",
+  "tr": "yüzünden (+ -in hâli)",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Ακυρώσαμε την εκδρομή εξαιτίας της βροχής.",
+   "en": "We cancelled the trip because of the rain.",
+   "tr": "Yağmur yüzünden geziyi iptal ettik."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-idi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ήδη",
+  "pos": "adverb",
+  "lemma": "ήδη",
+  "en": "already",
+  "tr": "çoktan, zaten",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Το κατάστημα έχει ήδη κλείσει.",
+   "en": "The shop has already closed.",
+   "tr": "Dükkân çoktan kapandı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-akoma",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ακόμα",
+  "pos": "adverb",
+  "lemma": "ακόμα",
+  "en": "still; yet (with δεν); even",
+  "tr": "hâlâ; henüz (δεν ile); daha",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Δεν έχω αποφασίσει ακόμα.",
+   "en": "I haven't decided yet.",
+   "tr": "Henüz karar vermedim."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-kiolas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "κιόλας",
+  "pos": "adverb",
+  "lemma": "κιόλας",
+  "en": "already; even; as well",
+  "tr": "bile, şimdiden; hem de",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Νύχτωσε κιόλας!",
+   "en": "It's dark already!",
+   "tr": "Hava karardı bile!"
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-molis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "μόλις",
+  "pos": "adverb",
+  "lemma": "μόλις",
+  "en": "just (now); as soon as; barely",
+  "tr": "az önce; -ir -mez; ancak",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "example": {
+   "el": "Μόλις ξύπνησα.",
+   "en": "I've just woken up.",
+   "tr": "Az önce uyandım."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-q-stella",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Τι είχε γίνει όταν η Στέλλα έφτασε στο πόστο της;",
+   "en": "What had happened by the time Stella got to her post?",
+   "tr": "Stella görev yerine vardığında ne olmuştu?"
+  },
+  "options": [
+   "Οι πρώτοι δρομείς είχαν ήδη περάσει.",
+   "Ο αγώνας είχε ήδη αρχίσει.",
+   "Το νερό είχε ήδη τελειώσει."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "Stella says «ο αγώνας είχε ήδη αρχίσει», and also that the first runners «δεν είχαν περάσει ακόμα». Nobody says the water had run out.",
+   "tr": "Stella «ο αγώνας είχε ήδη αρχίσει» diyor; ilk koşucular için de «δεν είχαν περάσει ακόμα» diyor. Suyun bittiğini kimse söylemiyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-q-friends",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Ο Μανόλης δούλεψε στο Αμβούργο πριν από οχτώ χρόνια.",
+    "en": "Manolis worked in Hamburg eight years ago.",
+    "tr": "Manolis sekiz yıl önce Hamburg'da çalıştı.",
+    "answer": false
+   },
+   {
+    "el": "Ο Εμρέ δεν έχει ανέβει ποτέ σε βουνό.",
+    "en": "Emre has never climbed a mountain.",
+    "tr": "Emre hiç dağa çıkmadı.",
+    "answer": true
+   },
+   {
+    "el": "Η Στέλλα έχει δοκιμάσει ψάρεμα.",
+    "en": "Stella has tried fishing.",
+    "tr": "Stella balık tutmayı denedi.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "Manolis was offered the job but stayed in Athens. Emre says «δεν έχω ανέβει ποτέ σε βουνό». Asked about fishing, Stella answers «Όχι, ποτέ»; what she has tried is diving.",
+   "tr": "Manolis'e iş teklif edildi ama Atina'da kaldı. Emre «δεν έχω ανέβει ποτέ σε βουνό» diyor. Stella balık tutma sorusuna «Όχι, ποτέ» diyor; denediği şey dalış."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-try-perfect",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.perfect"
+  ],
+  "text": "Δεν {1} ποτέ στην Κρήτη. Η αδελφή μου όμως έχει {2} εκεί πολλές φορές.",
+  "answer": {
+   "1": [
+    "έχω πάει"
+   ],
+   "2": [
+    "πάει"
+   ]
+  },
+  "options": {
+   "1": [
+    "έχω πάει",
+    "έχω πήγα",
+    "έχω πηγαίνει"
+   ],
+   "2": [
+    "πάει",
+    "πήγε",
+    "πάω"
+   ]
+  },
+  "translation": {
+   "en": "I've never been to Crete. My sister, though, has been there many times.",
+   "tr": "Girit'e hiç gitmedim. Ama kız kardeşim oraya birçok kez gitti."
+  },
+  "explain": {
+   "en": "After έχω comes the fixed -ει form, πάει: not the aorist (πήγα, πήγε) and not the present.",
+   "tr": "έχω kelimesinden sonra değişmeyen -ει biçimi gelir: πάει. Aorist (πήγα, πήγε) ya da şimdiki zaman gelmez."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-try-pluperfect",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "verb.pluperfect"
+  ],
+  "text": "Όταν φτάσαμε στο θέατρο, η παράσταση {1} ήδη. Γι' αυτό δεν είδαμε την αρχή.",
+  "answer": {
+   "1": [
+    "είχε αρχίσει"
+   ]
+  },
+  "options": {
+   "1": [
+    "είχε αρχίσει",
+    "έχει αρχίσει",
+    "θα αρχίσει"
+   ]
+  },
+  "translation": {
+   "en": "When we got to the theatre, the performance had already started. So we missed the beginning.",
+   "tr": "Tiyatroya vardığımızda oyun çoktan başlamıştı. Bu yüzden başını göremedik."
+  },
+  "explain": {
+   "en": "The performance started before another past event (φτάσαμε), so it takes the pluperfect: είχε αρχίσει.",
+   "tr": "Oyun başka bir geçmiş olaydan (φτάσαμε) önce başladı, bu yüzden pluperfect: είχε αρχίσει."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-try-tense",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τον σωστό χρόνο.",
+   "en": "Choose the right tense.",
+   "tr": "Doğru zamanı seç."
+  },
+  "grammar": [
+   "verb.aspect"
+  ],
+  "text": "Όταν ήταν μικρός, ο Εμρέ {1} για ψάρεμα κάθε Σαββατοκύριακο. Πέρσι {2} στην Αθήνα.",
+  "answer": {
+   "1": [
+    "πήγαινε"
+   ],
+   "2": [
+    "μετακόμισε"
+   ]
+  },
+  "options": {
+   "1": [
+    "πήγαινε",
+    "πήγε",
+    "έχει πάει"
+   ],
+   "2": [
+    "μετακόμισε",
+    "έχει μετακομίσει",
+    "μετακόμιζε"
+   ]
+  },
+  "translation": {
+   "en": "When he was little, Emre used to go fishing every weekend. Last year he moved to Athens.",
+   "tr": "Emre küçükken her hafta sonu balık tutmaya giderdi. Geçen yıl Atina'ya taşındı."
+  },
+  "explain": {
+   "en": "1: a past habit (κάθε Σαββατοκύριακο) takes the imperfect. 2: one finished event with a specific time (πέρσι) takes the aorist, not the present perfect.",
+   "tr": "1: geçmişteki alışkanlık (κάθε Σαββατοκύριακο) imperfect ister. 2: belli zamanlı (πέρσι) tek olay aorist ister, present perfect değil."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-try-conditional",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gap.",
+   "tr": "Boşluğu doldur."
+  },
+  "grammar": [
+   "clause.conditional"
+  ],
+  "text": "Αν η Στέλλα {1} πιο νωρίς, δεν θα είχε αργήσει.",
+  "answer": {
+   "1": [
+    "είχε ξεκινήσει"
+   ]
+  },
+  "options": {
+   "1": [
+    "είχε ξεκινήσει",
+    "θα είχε ξεκινήσει",
+    "έχει ξεκινήσει"
+   ]
+  },
+  "translation": {
+   "en": "If Stella had set off earlier, she wouldn't have been late.",
+   "tr": "Stella daha erken yola çıksaydı geç kalmazdı."
+  },
+  "explain": {
+   "en": "In a past unreal condition, αν takes the pluperfect. θα belongs only in the result.",
+   "tr": "Gerçekleşmemiş geçmiş koşulunda αν kelimesinden sonra pluperfect gelir. θα yalnızca sonuç kısmında olur."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-try-genitive",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "case.genitive"
+  ],
+  "text": "{1} της ζέστης πολλοί δρομείς κουράστηκαν. Κατά τη διάρκεια {2} δεν καθίσαμε καθόλου.",
+  "answer": {
+   "1": [
+    "Εξαιτίας"
+   ],
+   "2": [
+    "του αγώνα"
+   ]
+  },
+  "options": {
+   "1": [
+    "Εξαιτίας",
+    "Μεταξύ",
+    "Υπέρ"
+   ],
+   "2": [
+    "του αγώνα",
+    "τον αγώνα",
+    "ο αγώνας"
+   ]
+  },
+  "translation": {
+   "en": "Because of the heat many runners got tired. We didn't sit down at all during the race.",
+   "tr": "Sıcak yüzünden birçok koşucu yoruldu. Yarış boyunca hiç oturmadık."
+  },
+  "explain": {
+   "en": "1: the heat is the cause: εξαιτίας (μεταξύ is «between», υπέρ «in favour of»). 2: κατά τη διάρκεια is followed by the genitive: του αγώνα.",
+   "tr": "1: sıcak sebep: εξαιτίας (μεταξύ «arasında», υπέρ «lehinde»). 2: κατά τη διάρκεια ifadesinden sonra -in hâli gelir: του αγώνα."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-listen-compare-table",
+  "type": "table_fill",
+  "skill": "listening",
+  "exam_task": "b1keg.listening.compare",
+  "level": "B1",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "rubric": {
+   "el": "Ακούστε τη συζήτηση δύο φορές και συμπληρώστε τον πίνακα.",
+   "en": "Listen to the discussion twice and complete the table.",
+   "tr": "Konuşmayı iki kez dinleyin ve tabloyu doldurun."
+  },
+  "stimulus": {
+   "tts": "— Σωκράτη, τι χόμπι έχεις; — Παλιά πήγαινα για ψάρεμα, τώρα όμως παίζω μόνο σκάκι. Εσύ, Δήμητρα; — Εγώ κάνω ορειβασία εδώ και δύο χρόνια. Παλιά έπαιζα και θέατρο, αλλά τώρα δεν έχω χρόνο. — Έχεις πάει ποτέ για ψάρεμα, Δήμητρα; — Όχι, ποτέ. Εσύ, Σωκράτη, έχεις κάνει κατάδυση; — Όχι, δεν έχω κάνει ποτέ. Φοβάμαι το βαθύ νερό. — Πόσα χρόνια είσαι στην ομάδα των εθελοντών, Σωκράτη; — Μπήκα πριν από πέντε χρόνια. Εσύ, Δήμητρα; — Εγώ είμαι στην ομάδα εδώ και τρία χρόνια.",
+   "plays": 2
+  },
+  "columns": [
+   "Η Δήμητρα",
+   "Ο Σωκράτης"
+  ],
+  "rows": [
+   "Το χόμπι τώρα",
+   "Δεν έχει κάνει ποτέ",
+   "Χρόνια στην ομάδα"
+  ],
+  "answer": [
+   [
+    [
+     "ορειβασία",
+     "η ορειβασία",
+     "την ορειβασία",
+     "κάνει ορειβασία"
+    ],
+    [
+     "σκάκι",
+     "το σκάκι",
+     "παίζει σκάκι"
+    ]
+   ],
+   [
+    [
+     "ψάρεμα",
+     "το ψάρεμα",
+     "για ψάρεμα",
+     "πάει για ψάρεμα"
+    ],
+    [
+     "κατάδυση",
+     "η κατάδυση",
+     "την κατάδυση",
+     "καταδύσεις",
+     "κάνει κατάδυση"
+    ]
+   ],
+   [
+    [
+     "3",
+     "τρία",
+     "3 χρόνια",
+     "τρία χρόνια"
+    ],
+    [
+     "5",
+     "πέντε",
+     "5 χρόνια",
+     "πέντε χρόνια"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "Dimitra: «κάνω ορειβασία» (theatre was in the past: «Παλιά έπαιζα και θέατρο»), has never been fishing, and has been in the group «εδώ και τρία χρόνια» (two years is how long she has been climbing). Sokratis: «τώρα όμως παίζω μόνο σκάκι» (fishing was in the past), has never been diving, and joined five years ago.",
+   "tr": "Dimitra: «κάνω ορειβασία» diyor (tiyatro geçmişte kaldı: «Παλιά έπαιζα και θέατρο»), hiç balık tutmaya gitmemiş ve «εδώ και τρία χρόνια» grupta (iki yıl, dağcılık yaptığı süre). Sokratis: «τώρα όμως παίζω μόνο σκάκι» (balık tutma geçmişte kaldı), hiç dalış yapmamış ve beş yıl önce gruba girmiş."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-listen-compare-who",
+  "type": "categorise",
+  "skill": "listening",
+  "level": "B1",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "rubric": {
+   "el": "Ακούστε τη συζήτηση δύο φορές. Ποιος έχει κάνει τι;",
+   "en": "Listen to the discussion twice. Who has done what?",
+   "tr": "Konuşmayı iki kez dinleyin. Kim neyi yapmış?"
+  },
+  "stimulus": {
+   "tts": "— Μαρίνα, έχεις κάνει ποτέ κατάδυση; — Ναι, πέρσι στη Μήλο. Εσύ, Ανδρέα; — Όχι, ποτέ. Φοβάμαι. — Στον Όλυμπο έχεις ανέβει, Ανδρέα; — Ναι, δύο φορές. Εσύ, Μαρίνα; — Κι εγώ, μία φορά, όταν ήμουν φοιτήτρια. — Και θέατρο έχεις παίξει ποτέ, Μαρίνα; — Όχι, δεν έχω παίξει ποτέ. Εσύ; — Εγώ ναι. Στο λύκειο έπαιζα κάθε χρόνο. — Μαραθώνιο έχεις τρέξει, Ανδρέα; — Όχι ακόμα. Είχα γραφτεί πέρσι, αλλά εξαιτίας ενός ατυχήματος δεν έτρεξα. Εσύ; — Ούτε εγώ. Εγώ μόνο μοιράζω νερό! — Έχεις ζήσει ποτέ στη Γερμανία, Μαρίνα; — Ναι, έμεινα έναν χρόνο στο Βερολίνο. Εσύ; — Όχι. Μου είχαν προτείνει δουλειά στο Μόναχο, αλλά τελικά δεν πήγα.",
+   "plays": 2
+  },
+  "categories": [
+   "η Μαρίνα",
+   "ο Ανδρέας",
+   "και οι δύο",
+   "κανένας από τους δύο"
+  ],
+  "items": [
+   "Έχει κάνει κατάδυση.",
+   "Έχει ανέβει στον Όλυμπο.",
+   "Έχει παίξει θέατρο.",
+   "Έχει τρέξει σε μαραθώνιο.",
+   "Έχει ζήσει στη Γερμανία."
+  ],
+  "answer": [
+   0,
+   2,
+   1,
+   3,
+   0
+  ],
+  "explain": {
+   "en": "Marina dived at Milos; Andreas never has. Both have been up Olympus («Κι εγώ»). Only Andreas has acted, at school. Neither has run a marathon: Andreas had signed up but did not run. Marina lived in Berlin; Andreas was offered a job in Munich but did not go.",
+   "tr": "Marina Milos'ta dalmış; Andreas hiç dalmamış. İkisi de Olimpos'a çıkmış («Κι εγώ»). Yalnızca Andreas lisede tiyatroda oynamış. İkisi de maraton koşmamış: Andreas kaydolmuş ama koşmamış. Marina Berlin'de yaşamış; Andreas'a Münih'te iş teklif edilmiş ama gitmemiş."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-form-irregular",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.perfect"
+  ],
+  "text": "Δεν έχω {1} ποτέ τόσο νόστιμο τυρί. Έχετε {2} αυτή την ταινία; Η Φωτεινή έχει {3} σε πολλούς αγώνες.",
+  "answer": {
+   "1": [
+    "φάει"
+   ],
+   "2": [
+    "δει"
+   ],
+   "3": [
+    "συμμετάσχει"
+   ]
+  },
+  "options": {
+   "1": [
+    "φάει",
+    "έφαγα",
+    "τρώει"
+   ],
+   "2": [
+    "δει",
+    "είδατε",
+    "βλέπετε"
+   ],
+   "3": [
+    "συμμετάσχει",
+    "συμμετείχε",
+    "συμμετέχουν"
+   ]
+  },
+  "translation": {
+   "en": "I've never eaten such tasty cheese. Have you seen this film? Fotini has taken part in many races.",
+   "tr": "Hiç bu kadar lezzetli peynir yemedim. Bu filmi gördünüz mü? Fotini birçok yarışta yer aldı."
+  },
+  "explain": {
+   "en": "All three need the fixed -ει form: φάει (τρώω), δει (βλέπω), συμμετάσχει (συμμετέχω). Only έχω changes for the person.",
+   "tr": "Üçü de değişmeyen -ει biçimini ister: φάει (τρώω), δει (βλέπω), συμμετάσχει (συμμετέχω). Kişiye göre yalnızca έχω değişir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-gap-time-words",
+  "type": "gap_bank",
+  "skill": "vocab",
+  "level": "B1",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldur. İki kelime fazla."
+  },
+  "text": "— Έχεις δει {1} από κοντά έναν μαραθώνιο; — Όχι, μόνο στην τηλεόραση. — Πού είναι η Στέλλα; — Η Στέλλα {2} έφυγε, πριν από ένα λεπτό. — Τελείωσες το βιβλίο; — Δεν το έχω τελειώσει {3}. Μου μένουν είκοσι σελίδες. — Είναι μόνο εννιά το πρωί και έχεις μαγειρέψει {4}; Μπράβο!",
+  "bank": [
+   "ποτέ",
+   "μόλις",
+   "ακόμα",
+   "κιόλας",
+   "αύριο",
+   "συνήθως"
+  ],
+  "answer": {
+   "1": "ποτέ",
+   "2": "μόλις",
+   "3": "ακόμα",
+   "4": "κιόλας"
+  },
+  "translation": {
+   "en": "— Have you ever seen a marathon up close? — No, only on television. — Where's Stella? — She has just left, a minute ago. — Did you finish the book? — I haven't finished it yet. I have twenty pages left. — It's only nine in the morning and you've cooked already? Well done!",
+   "tr": "— Hiç yakından maraton gördün mü? — Hayır, yalnızca televizyonda. — Stella nerede? — Stella az önce çıktı, bir dakika oldu. — Kitabı bitirdin mi? — Henüz bitirmedim. Yirmi sayfam kaldı. — Saat daha sabahın dokuzu, sen yemeği şimdiden yaptın mı? Bravo!"
+  },
+  "explain": {
+   "en": "ποτέ = ever; μόλις = just now (with the aorist); δεν … ακόμα = not yet; κιόλας = already. αύριο points to the future and συνήθως to a habit.",
+   "tr": "ποτέ = hiç; μόλις = az önce (aorist ile); δεν … ακόμα = henüz değil; κιόλας = bile, çoktan. αύριο geleceği, συνήθως alışkanlığı gösterir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-match-conditionals",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω τα μέρη των προτάσεων.",
+   "en": "Match the sentence halves.",
+   "tr": "Cümle yarılarını eşleştir."
+  },
+  "left": [
+   "Αν είχα πάρει ομπρέλα,",
+   "Αν είχα φάει πρωινό,",
+   "Αν είχα μάθει γερμανικά,",
+   "Αν είχα κλείσει εισιτήρια,"
+  ],
+  "right": [
+   "θα είχα δει τη συναυλία.",
+   "δεν θα είχα βραχεί.",
+   "θα είχα δεχτεί τη δουλειά στη Γερμανία.",
+   "δεν θα πεινούσα τώρα."
+  ],
+  "answer": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "explain": {
+   "en": "An umbrella keeps you dry; breakfast stops you being hungry now (a present result, so θα + imperfect); German helps with a job in Germany; tickets get you into the concert.",
+   "tr": "Şemsiye ıslanmanı önler; kahvaltı şimdi aç olmanı önler (sonuç şimdi, bu yüzden θα + imperfect); Almanca Almanya'daki işe yarar; bilet konsere sokar."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-form-genitive",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "case.genitive"
+  ],
+  "text": "Λόγω {1} το κέντρο ήταν κλειστό. Αυτό να μείνει μεταξύ {2}. Έχασα το τρένο εξαιτίας {3}!",
+  "answer": {
+   "1": [
+    "του μαραθωνίου"
+   ],
+   "2": [
+    "μας"
+   ],
+   "3": [
+    "σου"
+   ]
+  },
+  "options": {
+   "1": [
+    "του μαραθωνίου",
+    "τον μαραθώνιο",
+    "ο μαραθώνιος"
+   ],
+   "2": [
+    "μας",
+    "εμείς",
+    "με"
+   ],
+   "3": [
+    "σου",
+    "εσύ",
+    "σε"
+   ]
+  },
+  "translation": {
+   "en": "The centre was closed owing to the marathon. Let this stay between us. I missed the train because of you!",
+   "tr": "Maraton nedeniyle merkez kapalıydı. Bu aramızda kalsın. Senin yüzünden treni kaçırdım!"
+  },
+  "explain": {
+   "en": "All three take the genitive: του μαραθωνίου, and the weak genitive pronouns μας and σου.",
+   "tr": "Üçü de -in hâli ister: του μαραθωνίου ve -in hâlindeki kısa zamirler μας, σου."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-form-order",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή σειρά.",
+   "en": "Choose the right word order.",
+   "tr": "Doğru sözcük sırasını seç."
+  },
+  "grammar": [
+   "syntax.pronoun_order",
+   "verb.perfect"
+  ],
+  "text": "— Είδες την Κατερίνα; — Όχι, {1} σήμερα. — Της είπες για τη συναυλία; — Όχι, {2} ακόμα.",
+  "answer": {
+   "1": [
+    "δεν την έχω δει"
+   ],
+   "2": [
+    "δεν της το έχω πει"
+   ]
+  },
+  "options": {
+   "1": [
+    "δεν την έχω δει",
+    "δεν έχω την δει",
+    "την δεν έχω δει"
+   ],
+   "2": [
+    "δεν της το έχω πει",
+    "δεν έχω της το πει",
+    "δεν το της έχω πει"
+   ]
+  },
+  "translation": {
+   "en": "— Did you see Katerina? — No, I haven't seen her today. — Did you tell her about the concert? — No, I haven't told her yet.",
+   "tr": "— Katerina'yı gördün mü? — Hayır, bugün görmedim. — Ona konseri söyledin mi? — Hayır, henüz söylemedim."
+  },
+  "explain": {
+   "en": "The order is δεν + pronoun(s) + έχω + -ει form, with «to whom» (της) before «what» (το).",
+   "tr": "Sıra: δεν + zamir(ler) + έχω + -ει biçimi; «kime» (της) «neyi» (το) kelimesinden önce gelir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-speak-experiences",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B1",
+  "topics": [
+   "unit:b1-12",
+   "stage:b1-12"
+  ],
+  "rubric": {
+   "el": "Μιλήστε για τις εμπειρίες σας.",
+   "en": "Talk about your experiences.",
+   "tr": "Deneyimlerinizi anlatın."
+  },
+  "prompt": {
+   "el": "Τι σας αρέσει να κάνετε όταν έχετε ελεύθερο χρόνο; Τι δεν έχετε δοκιμάσει ποτέ; Έχετε αργήσει ποτέ κάπου; Τι είχε ήδη γίνει όταν φτάσατε; Τι θα είχατε κάνει διαφορετικά;",
+   "en": "What do you like doing when you have free time? What have you never tried? Have you ever been late for something? What had already happened when you arrived? What would you have done differently?",
+   "tr": "Boş zamanınız olduğunda ne yapmayı seversiniz? Neyi hiç denemediniz? Hiç bir yere geç kaldınız mı? Vardığınızda ne çoktan olmuştu? Neyi farklı yapardınız?"
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Στον ελεύθερο χρόνο μου παίζω σκάκι και πηγαίνω στο θέατρο. Δεν έχω κάνει ποτέ ορειβασία. Μια φορά άργησα σε μια συναυλία. Όταν έφτασα, είχε ήδη αρχίσει. Αν είχα φύγει πιο νωρίς, θα είχα βρει καλύτερη θέση.",
+   "en": "In my free time I play chess and go to the theatre. I've never been mountaineering. Once I was late for a concert. When I got there, it had already started. If I had left earlier, I would have found a better seat.",
+   "tr": "Boş zamanımda satranç oynar, tiyatroya giderim. Hiç dağcılık yapmadım. Bir keresinde bir konsere geç kaldım. Vardığımda çoktan başlamıştı. Daha erken çıksaydım daha iyi bir yer bulurdum."
+  },
+  "useful": [
+   "Δεν έχω … ποτέ.",
+   "Όταν έφτασα, είχε ήδη …",
+   "Αν είχα …, θα είχα …"
+  ],
+  "explain": {
+   "en": "Use four patterns: the present for what you still do, the present perfect for experience, the pluperfect for what came first, and αν + είχα for what might have been.",
+   "tr": "Dört yapıyı da kullanın: hâlâ yaptıklarınız için şimdiki zaman, deneyim için present perfect, önce olan için pluperfect, olabilecekler için αν + είχα."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-12",
+   "by": "opus-draft"
+  }
+ }
+]

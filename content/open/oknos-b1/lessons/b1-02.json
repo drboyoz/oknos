@@ -1,0 +1,1122 @@
+{
+  "id": "oknos-b1.b1-02",
+  "curriculum": "oknos-b1",
+  "stage": "b1-02",
+  "level": "B1",
+  "title": {
+    "tr": "Hanya'da bir sergi: yüzler ve karakterler",
+    "en": "An exhibition in Chania: faces and characters"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde bir portre sergisini geziyorsun. Birinin dış görünüşünü ve karakterini anlatmayı, kimin kimin akrabası olduğunu ve kime benzediğini söylemeyi öğreneceksin.\n\nAnahtar nokta: Yunancada bir insanı anlatırken **artikel, isim ve sıfat birlikte değişir**: *η ψηλή κοπέλα, της ψηλής κοπέλας*. Sahip ise isimden **sonra** gelir: *η κόρη της Ειρήνης*.",
+          "en": "In this chapter you walk round an exhibition of portraits. You will describe how people look and what they are like, and say whose relative someone is and who they look like.\n\nThe key point: when you describe a person in Greek, **article, noun and adjective change together**: *η ψηλή κοπέλα, της ψηλής κοπέλας*. The owner comes **after** the noun: *η κόρη της Ειρήνης*."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Aile fotoğraflarını düşün. Kime benziyorsun: annene mi, babana mı, yoksa dedene mi? Gözlerin mi benziyor, karakterin mi?",
+          "en": "Think of your family photos. Who do you look like: your mother, your father or a grandparent? Is it your eyes that are alike, or your character?"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Küçük bir galeri",
+        "en": "A small gallery"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Nikos, İzmir'den ziyarete gelen arkadaşı Can'ı Hanya'da ([[Χανιά]]) küçük bir galeriye ([[γκαλερί]]) götürüyor. Sergideki portrelerin çoğu Nikos'un akrabaları ve komşuları. [[γειτόνισσα]] «kadın komşu», [[γκρίζα]] «gri, kır», [[μελαχρινή]] «esmer» demek. *Μοιάζει στη μητέρα της* (annesine benziyor) ve *γιατί* (çünkü) şimdilik hazır kalıp: *μοιάζω* aşağıda açıklanıyor, *γιατί* ve öbür sebep bağlaçları 3. bölümde geliyor.",
+          "en": "Nikos takes his friend Can, who is visiting from Izmir, to a small gallery ([[γκαλερί]]) in Chania ([[Χανιά]]). Most of the portraits show Nikos's relatives and neighbours. [[γειτόνισσα]] is a woman neighbour, [[γκρίζα]] means «grey» and [[μελαχρινή]] «dark-haired». Take *μοιάζει στη μητέρα της* (she takes after her mother) and *γιατί* (because) as set phrases for now: *μοιάζω* is explained below, and *γιατί* comes with the other reason words in stage 3."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Cumartesi sabahı. İlk salonda aile portreleri var.",
+            "en": "Saturday morning. The first room has the family portraits."
+          },
+          "lines": [
+            {
+              "who": "Τζαν",
+              "el": "Τι ωραία γκαλερί! Ποιος είναι ο ζωγράφος, Νίκο;",
+              "tr": "Ne güzel bir galeri! Ressam kim, Nikos?",
+              "en": "What a lovely gallery! Who's the painter, Nikos?"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Η ζωγράφος. Τη λένε Αργυρώ και είναι μια γειτόνισσα της μητέρας μου.",
+              "tr": "Ressam bir kadın. Adı Argiro, annemin komşularından biri.",
+              "en": "The painter is a woman. Her name's Argyro, and she's a neighbour of my mother's."
+            },
+            {
+              "who": "Τζαν",
+              "el": "Και ο κύριος με το άσπρο μουστάκι; Μοιάζει πολύ αυστηρός.",
+              "tr": "Peki beyaz bıyıklı bey kim? Çok sert birine benziyor.",
+              "en": "And the gentleman with the white moustache? He looks very strict."
+            },
+            {
+              "who": "Νίκος",
+              "el": "Είναι ο παππούς μου, ο Μανόλης. Αυστηρός είναι μόνο στον πίνακα! Στη ζωή είναι ένας πολύ αισιόδοξος άνθρωπος.",
+              "tr": "Dedem Manolis. Yalnızca tabloda sert! Gerçek hayatta çok iyimser bir insandır.",
+              "en": "That's my grandfather, Manolis. He's only strict in the painting! In real life he's a very optimistic man."
+            },
+            {
+              "who": "Τζαν",
+              "el": "Πόσων χρονών είναι;",
+              "tr": "Kaç yaşında?",
+              "en": "How old is he?"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Ογδόντα τριών. Ήταν δάσκαλος, αλλά οι φίλοι του είναι όλοι ψαράδες.",
+              "tr": "Seksen üç. Öğretmendi ama arkadaşlarının hepsi balıkçı.",
+              "en": "Eighty-three. He was a teacher, but his friends are all fishermen."
+            },
+            {
+              "who": "Τζαν",
+              "el": "Και η κυρία δίπλα, με τα γκρίζα μαλλιά;",
+              "tr": "Ya yanındaki kır saçlı hanım?",
+              "en": "And the lady next to him, with the grey hair?"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Η γιαγιά μου, η Ελπίδα. Είναι κοντή και αδύνατη, αλλά έχει δυνατό χαρακτήρα. Στο σπίτι αυτή αποφασίζει για όλα, όχι ο παππούς.",
+              "tr": "Ninem Elpida. Kısa boylu ve zayıf ama güçlü bir karakteri var. Evde her şeye o karar verir, dedem değil.",
+              "en": "My grandmother, Elpida. She's short and thin, but she has a strong character. At home she decides everything, not Grandpa."
+            },
+            {
+              "who": "Τζαν",
+              "el": "Έχει τα μάτια σου!",
+              "tr": "Gözleri seninkiler gibi!",
+              "en": "She has your eyes!"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Όχι, εγώ έχω τα μάτια της!",
+              "tr": "Hayır, onun gözleri bende!",
+              "en": "No, I have hers!"
+            },
+            {
+              "who": "Τζαν",
+              "el": "Η ψηλή κοπέλα με τα ξανθά μαλλιά ποια είναι;",
+              "tr": "Sarı saçlı uzun boylu kız kim?",
+              "en": "Who's the tall young woman with the blond hair?"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Η Στέλλα, η κόρη της θείας Ειρήνης. Είναι φοιτήτρια στο Ηράκλειο.",
+              "tr": "Stella, İrini Teyze'nin kızı. Heraklion'da üniversite öğrencisi.",
+              "en": "Stella, Aunt Irini's daughter. She's a student in Heraklion."
+            },
+            {
+              "who": "Τζαν",
+              "el": "Μοιάζει στη μητέρα της;",
+              "tr": "Annesine benziyor mu?",
+              "en": "Does she take after her mother?"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Στην εμφάνιση όχι, γιατί η θεία μου είναι κοντή και μελαχρινή. Στην προσωπικότητα όμως ναι: είναι και οι δύο πολύ ευγενικές.",
+              "tr": "Görünüş olarak hayır, çünkü teyzem kısa boylu ve esmer. Ama kişilik olarak evet: ikisi de çok kibar.",
+              "en": "Not in looks, because my aunt is short and dark. In personality, though, yes: they're both very kind."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "İkinci salonda komşular var. [[καπέλο]] «şapka», [[βάρκα]] «kayık», [[καφενείο]] «kahvehane», [[ποδιά]] «önlük», [[απ' έξω]] «ezbere», [[ζωντανά]] «canlı», [[Σαββατοκύριακο]] «hafta sonu» demek. [[Να]] burada «işte», [[από εδώ]] ise birini tanıştırırken «bu da…» anlamında.",
+          "en": "The second room has the neighbours. [[καπέλο]] is «hat», [[βάρκα]] «small boat», [[καφενείο]] «coffee house», [[ποδιά]] «apron», [[απ' έξω]] «by heart», [[ζωντανά]] «alive, lively» and [[Σαββατοκύριακο]] «weekend». [[Να]] here means «here is», and [[από εδώ]] introduces someone: «this is…»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "İkinci salon. Sonunda ressam da yanlarına geliyor.",
+            "en": "The second room. In the end the painter joins them."
+          },
+          "lines": [
+            {
+              "who": "Νίκος",
+              "el": "Εδώ είναι οι γείτονες. Ο κύριος με το μαύρο καπέλο είναι ο Σήφης, ένας ψαράς από τη γειτονιά μας.",
+              "tr": "Burada komşular var. Siyah şapkalı bey Sifis, mahallemizden bir balıkçı.",
+              "en": "Here are the neighbours. The gentleman in the black hat is Sifis, a fisherman from our neighbourhood."
+            },
+            {
+              "who": "Τζαν",
+              "el": "Έχει ωραίο χαμόγελο.",
+              "tr": "Güzel bir gülümsemesi var.",
+              "en": "He has a nice smile."
+            },
+            {
+              "who": "Νίκος",
+              "el": "Είναι πολύ ήσυχος άνθρωπος. Κάθε πρωί βγαίνει στη θάλασσα με τη βάρκα του, αλλά την Κυριακή πίνει καφέ στο καφενείο του κυρίου Μιχάλη.",
+              "tr": "Çok sakin bir insan. Her sabah kayığıyla denize açılır ama pazar günleri Mihalis Bey'in kahvehanesinde kahve içer.",
+              "en": "He's a very quiet man. Every morning he goes out to sea in his boat, but on Sunday he has coffee at Mr Michalis's coffee house."
+            },
+            {
+              "who": "Τζαν",
+              "el": "Ο καφετζής είναι ο κοντός με την άσπρη ποδιά;",
+              "tr": "Kahveci, beyaz önlüklü kısa boylu olan mı?",
+              "en": "Is the coffee-house owner the short one in the white apron?"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Ναι. Ξέρει απ' έξω τους καφέδες όλων των πελατών.",
+              "tr": "Evet. Bütün müşterilerin kahvesini ezbere bilir.",
+              "en": "Yes. He knows all his customers' coffee orders by heart."
+            },
+            {
+              "who": "Τζαν",
+              "el": "Στη Σμύρνη οι καφετζήδες ξέρουν και τα νέα όλης της γειτονιάς!",
+              "tr": "İzmir'de kahveciler bütün mahallenin haberlerini de bilir!",
+              "en": "In Izmir the coffee-house owners know the whole neighbourhood's news too!"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Κι εδώ! Αυτή είναι η μικρή Μυρτώ, η εγγονή του Σήφη. Είναι τεσσάρων χρονών και μοιάζει με τον παππού της.",
+              "tr": "Burada da! Bu da küçük Mirto, Sifis'in torunu. Dört yaşında ve dedesine benziyor.",
+              "en": "Here too! This is little Myrto, Sifis's granddaughter. She's four and she looks like her grandfather."
+            },
+            {
+              "who": "Τζαν",
+              "el": "Αλλά χωρίς το μουστάκι!",
+              "tr": "Ama bıyıksız!",
+              "en": "But without the moustache!"
+            },
+            {
+              "who": "Νίκος",
+              "el": "Να και η ζωγράφος! Κυρία Αργυρώ, από εδώ ο Τζαν, ένας φίλος μου από τη Σμύρνη.",
+              "tr": "İşte ressam da geldi! Argiro Hanım, bu Can, İzmirli bir arkadaşım.",
+              "en": "And here's the painter! Mrs Argyro, this is Can, a friend of mine from Izmir."
+            },
+            {
+              "who": "Αργυρώ",
+              "el": "Χαίρω πολύ! Σας αρέσουν τα πορτρέτα;",
+              "tr": "Memnun oldum! Portreleri beğendiniz mi?",
+              "en": "Pleased to meet you! Do you like the portraits?"
+            },
+            {
+              "who": "Τζαν",
+              "el": "Πάρα πολύ. Τα μάτια των ανθρώπων στους πίνακες είναι πολύ ζωντανά!",
+              "tr": "Çok beğendim. Tablolardaki insanların gözleri capcanlı!",
+              "en": "Very much. The eyes of the people in the paintings are so alive!"
+            },
+            {
+              "who": "Αργυρώ",
+              "el": "Ευχαριστώ. Για μένα ο χαρακτήρας είναι στα μάτια και στο χαμόγελο.",
+              "tr": "Teşekkür ederim. Bence karakter gözlerde ve gülümsemede gizli.",
+              "en": "Thank you. For me, character is in the eyes and the smile."
+            },
+            {
+              "who": "Τζαν",
+              "el": "Ζωγραφίζετε πολλά χρόνια;",
+              "tr": "Uzun zamandır mı resim yapıyorsunuz?",
+              "en": "Have you been painting for many years?"
+            },
+            {
+              "who": "Αργυρώ",
+              "el": "Είκοσι ένα χρόνια. Είμαι δασκάλα και ζωγραφίζω τα βράδια και τα Σαββατοκύριακα.",
+              "tr": "Yirmi bir yıldır. Öğretmenim; akşamları ve hafta sonları resim yapıyorum.",
+              "en": "Twenty-one years. I'm a teacher, and I paint in the evenings and at weekends."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Diyaloglara göre:",
+          "en": "According to the dialogues:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch02-q-grandfather",
+            "oknos-b1/ch02-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Artikel: biçimleri ve ne zaman kullanılmadığı",
+        "en": "The article: its forms and when to drop it"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Türkçede artikel yok; Yunancada ismin önünde neredeyse hep bir artikel durur. *Ο, η, το* belirli artikeldir; *ένας, μια, ένα* «bir» demektir. Artikel ismin cinsiyetine, sayısına ve hâline uyar: *ο ζωγράφος* erkek, *η ζωγράφος* kadın.\nKişi adları da artikel alır: *ο Μανόλης, τη Στέλλα*. Ama birine seslenirken ve *με λένε*'den sonra artikel yoktur. *Είμαι*'den sonra meslek, milliyet ya da yakınlık söylerken de genellikle artikel kullanmazsın: *Είμαι δασκάλα*. Araya niteleyen bir sıfat girince çoğu zaman *ένας / μια* gelir: *είναι ένας πολύ αισιόδοξος άνθρωπος*.",
+          "en": "English says «she is **a** teacher»; Greek usually says it with no article at all: *Είναι δασκάλα*. *Ο, η, το* mean «the»; *ένας, μια, ένα* mean «a». The article agrees with the noun's gender, number and case: *ο ζωγράφος* is a man, *η ζωγράφος* a woman.\nPeople's names take the article too: *ο Μανόλης, τη Στέλλα*. There is none when you address someone or after *με λένε*. After *είμαι* a job, nationality or relationship usually has no article. When a describing adjective is added, *ένας / μια* often appears: *είναι ένας πολύ αισιόδοξος άνθρωπος*."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Belirli artikel",
+            "en": "The definite article"
+          },
+          "head": [
+            "",
+            {
+              "tr": "eril",
+              "en": "masc."
+            },
+            {
+              "tr": "dişil",
+              "en": "fem."
+            },
+            {
+              "tr": "nötr",
+              "en": "neut."
+            },
+            {
+              "tr": "eril çoğ.",
+              "en": "masc. pl."
+            },
+            {
+              "tr": "dişil çoğ.",
+              "en": "fem. pl."
+            },
+            {
+              "tr": "nötr çoğ.",
+              "en": "neut. pl."
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın",
+                "en": "nominative"
+              },
+              "ο",
+              "η",
+              "το",
+              "οι",
+              "οι",
+              "τα"
+            ],
+            [
+              {
+                "tr": "-in hâli",
+                "en": "genitive"
+              },
+              "του",
+              "της",
+              "του",
+              "των",
+              "των",
+              "των"
+            ],
+            [
+              {
+                "tr": "-i hâli",
+                "en": "accusative"
+              },
+              "τον",
+              "τη(ν)",
+              "το",
+              "τους",
+              "τις",
+              "τα"
+            ]
+          ],
+          "note": {
+            "tr": "Belirsiz artikel yalnızca tekildir: *ένας, μια, ένα* (yalın); *ενός, μιας, ενός* (-in hâli); *έναν, μια, ένα* (-i hâli). *Την* son harfini ünlülerden ve κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ'den önce korur. *Σε* artikelle birleşir: *στον, στην, στο*.",
+            "en": "The indefinite article is singular only: *ένας, μια, ένα* (nominative); *ενός, μιας, ενός* (genitive); *έναν, μια, ένα* (accusative). *Την* keeps its ν before vowels and before κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ. *Σε* joins the article: *στον, στην, στο*."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Artikel var mı, yok mu?",
+            "en": "Article or no article?"
+          },
+          "head": [
+            {
+              "tr": "durum",
+              "en": "situation"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "ad: özne ya da nesne",
+                "en": "name as subject or object"
+              },
+              "ο Νίκος, τον Νίκο"
+            ],
+            [
+              {
+                "tr": "seslenme",
+                "en": "addressing someone"
+              },
+              "Νίκο!"
+            ],
+            [
+              {
+                "tr": "με λένε'den sonra",
+                "en": "after με λένε"
+              },
+              "Τη λένε Αργυρώ."
+            ],
+            [
+              {
+                "tr": "meslek, milliyet",
+                "en": "job, nationality"
+              },
+              "Είναι ψαράς."
+            ],
+            [
+              {
+                "tr": "sıfatla niteleme",
+                "en": "with a describing adjective"
+              },
+              "Είναι ένας καλός ψαράς."
+            ],
+            [
+              {
+                "tr": "belli bir kişi",
+                "en": "one particular person"
+              },
+              "Είναι ο παππούς μου."
+            ],
+            [
+              {
+                "tr": "şehir, ülke, gün",
+                "en": "city, country, day"
+              },
+              "η Σμύρνη, την Κυριακή"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Η Αργυρώ είναι ζωγράφος.",
+              "tr": "Argiro ressam.",
+              "en": "Argyro is a painter.",
+              "note": {
+                "tr": "Ad artikel alır, meslek almaz.",
+                "en": "The name takes the article; the job does not."
+              }
+            },
+            {
+              "el": "Ο Τζαν είναι Τούρκος, από τη Σμύρνη.",
+              "tr": "Can Türk, İzmirli.",
+              "en": "Can is Turkish, from Izmir."
+            },
+            {
+              "el": "Η Αργυρώ είναι μια πολύ καλή ζωγράφος.",
+              "tr": "Argiro çok iyi bir ressam.",
+              "en": "Argyro is a very good painter."
+            },
+            {
+              "el": "Μια φίλη μου μοιάζει με τη Στέλλα.",
+              "tr": "Bir kız arkadaşım Stella'ya benziyor.",
+              "en": "A friend of mine looks like Stella.",
+              "note": {
+                "tr": "*Μια φίλη μου*: arkadaşlarımdan biri; *η φίλη μου*: dinleyenin bildiği arkadaş.",
+                "en": "*Μια φίλη μου* is one of my friends; *η φίλη μου* is the one you know about."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "İsim grupları: hâl ve sayı",
+        "en": "Noun classes: case and number"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Yalın hâl özne içindir ve *είμαι*'den sonra gelir; -i hâli nesne içindir ve edatlardan sonra gelir; -in hâli «-in» anlamı verir. Sözlükteki son ek, ismin hangi gruba girdiğini gösterir. Üç şeye dikkat et:\n1. Eril **-ης, -ας, -ος** tekil -i hâlinde son ς'yi kaybeder.\n2. *η πόλη* gibi isimlerin çoğulu **-εις** olur: *οι πόλεις, των πόλεων*.\n3. *το όνομα* gibi **-μα** isimleri ek alırken **-τ-** kazanır ve vurgu kayar: *των ονομάτων*.",
+          "en": "The nominative is for the subject and comes after *είμαι*; the accusative is for the object and follows prepositions; the genitive means «of». The dictionary ending tells you the class. Watch three things:\n1. Masculine **-ης, -ας, -ος** lose the final ς in the accusative singular.\n2. Nouns like *η πόλη* make the plural in **-εις**: *οι πόλεις, των πόλεων*.\n3. Neuters in **-μα** like *το όνομα* gain a **-τ-**, and the stress moves: *των ονομάτων*."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Eril",
+            "en": "Masculine"
+          },
+          "head": [
+            "",
+            "-ης",
+            "-ας",
+            "-ος"
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın",
+                "en": "nom."
+              },
+              "ο φοιτητής",
+              "ο πίνακας",
+              "ο άνθρωπος"
+            ],
+            [
+              {
+                "tr": "-in",
+                "en": "gen."
+              },
+              "του φοιτητή",
+              "του πίνακα",
+              "του ανθρώπου"
+            ],
+            [
+              {
+                "tr": "-i",
+                "en": "acc."
+              },
+              "τον φοιτητή",
+              "τον πίνακα",
+              "τον άνθρωπο"
+            ],
+            [
+              {
+                "tr": "çoğ. yalın",
+                "en": "nom. pl."
+              },
+              "οι φοιτητές",
+              "οι πίνακες",
+              "οι άνθρωποι"
+            ],
+            [
+              {
+                "tr": "çoğ. -in",
+                "en": "gen. pl."
+              },
+              "των φοιτητών",
+              "των πινάκων",
+              "των ανθρώπων"
+            ],
+            [
+              {
+                "tr": "çoğ. -i",
+                "en": "acc. pl."
+              },
+              "τους φοιτητές",
+              "τους πίνακες",
+              "τους ανθρώπους"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Dişil",
+            "en": "Feminine"
+          },
+          "head": [
+            "",
+            "-η",
+            "-α",
+            "-η / -εις"
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın",
+                "en": "nom."
+              },
+              "η αδερφή",
+              "η γυναίκα",
+              "η πόλη"
+            ],
+            [
+              {
+                "tr": "-in",
+                "en": "gen."
+              },
+              "της αδερφής",
+              "της γυναίκας",
+              "της πόλης"
+            ],
+            [
+              {
+                "tr": "-i",
+                "en": "acc."
+              },
+              "την αδερφή",
+              "τη γυναίκα",
+              "την πόλη"
+            ],
+            [
+              {
+                "tr": "çoğ. yalın",
+                "en": "nom. pl."
+              },
+              "οι αδερφές",
+              "οι γυναίκες",
+              "οι πόλεις"
+            ],
+            [
+              {
+                "tr": "çoğ. -in",
+                "en": "gen. pl."
+              },
+              "των αδερφών",
+              "των γυναικών",
+              "των πόλεων"
+            ],
+            [
+              {
+                "tr": "çoğ. -i",
+                "en": "acc. pl."
+              },
+              "τις αδερφές",
+              "τις γυναίκες",
+              "τις πόλεις"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Nötr",
+            "en": "Neuter"
+          },
+          "head": [
+            "",
+            "-ο",
+            "-ι",
+            "-μα"
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın / -i",
+                "en": "nom. / acc."
+              },
+              "το πορτρέτο",
+              "το παιδί",
+              "το όνομα"
+            ],
+            [
+              {
+                "tr": "-in",
+                "en": "gen."
+              },
+              "του πορτρέτου",
+              "του παιδιού",
+              "του ονόματος"
+            ],
+            [
+              {
+                "tr": "çoğ. yalın / -i",
+                "en": "nom. / acc. pl."
+              },
+              "τα πορτρέτα",
+              "τα παιδιά",
+              "τα ονόματα"
+            ],
+            [
+              {
+                "tr": "çoğ. -in",
+                "en": "gen. pl."
+              },
+              "των πορτρέτων",
+              "των παιδιών",
+              "των ονομάτων"
+            ]
+          ],
+          "note": {
+            "tr": "Nötr isimlerde yalın ve -i hâli hep aynıdır. Her grupta çoğul -in hâli **-ων** ile biter.",
+            "en": "In neuters the nominative and accusative are always the same. In every class the genitive plural ends in **-ων**."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Βλέπουμε τους πίνακες της Αργυρώς.",
+              "tr": "Argiro'nun tablolarına bakıyoruz.",
+              "en": "We are looking at Argyro's paintings."
+            },
+            {
+              "el": "Τα ονόματα των ανθρώπων είναι κάτω από τους πίνακες.",
+              "tr": "İnsanların adları tabloların altında.",
+              "en": "The people's names are under the paintings."
+            },
+            {
+              "el": "Το χρώμα των ματιών της είναι πράσινο.",
+              "tr": "Göz rengi yeşil.",
+              "en": "The colour of her eyes is green."
+            },
+            {
+              "el": "Οι δύο αδερφές μένουν σε διαφορετικές πόλεις.",
+              "tr": "İki kız kardeş farklı şehirlerde oturuyor.",
+              "en": "The two sisters live in different cities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "-in hâli: kimin, kaç yaşında. -i hâli: ne zaman",
+        "en": "The genitive for whose and how old; the accusative for when"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Türkçede «Maria'nın kızı» dersin; Yunancada sıra terstir: önce kız, sonra Maria: *η κόρη της Μαρίας*. Kişi adları da -in hâline girer: *ο Σήφης → του Σήφη*, *η Στέλλα → της Στέλλας*.\nYaş da -in hâliyle söylenir: *χρονών*. Sonu *ένα, τρία, τέσσερα* ile biten sayılar değişir: *είκοσι ενός, τριών, εξήντα τεσσάρων*. Öbürleri aynı kalır: *έντεκα, δέκα, είκοσι πέντε χρονών*. Konuşmada *τρία χρονών* da duyarsın, ama yazıda ve sınavda *τριών* kullan.\n«Ne zaman?» sorusunun cevabı ise -i hâlindedir: *κάθε Κυριακή, το πρωί, τα βράδια*.",
+          "en": "Where English says «Maria's daughter», Greek puts the daughter first: *η κόρη της Μαρίας*. Names go into the genitive too: *ο Σήφης → του Σήφη*, *η Στέλλα → της Στέλλας*.\nAge uses the genitive as well, with *χρονών*. Numbers whose last word is *ένα, τρία* or *τέσσερα* change: *είκοσι ενός, τριών, εξήντα τεσσάρων*. The others stay as they are: *έντεκα, δέκα, είκοσι πέντε χρονών*. You also hear *τρία χρονών* in speech, but use *τριών* in writing and in the exam.\nThe answer to «when?» is in the accusative: *κάθε Κυριακή, το πρωί, τα βράδια*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "ne için?",
+              "en": "what for?"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "sahip",
+                "en": "owner"
+              },
+              "το καπέλο του Σήφη"
+            ],
+            [
+              {
+                "tr": "akrabalık",
+                "en": "family"
+              },
+              "ο άντρας της Ειρήνης"
+            ],
+            [
+              {
+                "tr": "yaş: 3",
+                "en": "age: 3"
+              },
+              "τριών χρονών"
+            ],
+            [
+              {
+                "tr": "yaş: 24",
+                "en": "age: 24"
+              },
+              "είκοσι τεσσάρων χρονών"
+            ],
+            [
+              {
+                "tr": "yaş: 10",
+                "en": "age: 10"
+              },
+              "δέκα χρονών"
+            ],
+            [
+              {
+                "tr": "her …",
+                "en": "every …"
+              },
+              "κάθε Κυριακή"
+            ],
+            [
+              {
+                "tr": "günün vakti",
+                "en": "time of day"
+              },
+              "το πρωί, τα βράδια"
+            ],
+            [
+              {
+                "tr": "ay, mevsim",
+                "en": "month, season"
+              },
+              "τον Μάιο, το καλοκαίρι"
+            ]
+          ],
+          "note": {
+            "tr": "Benzerlik için kalıp: *μοιάζω σε* ya da *μοιάζω με* + -i hâli: *μοιάζει στη μητέρα του*, *μοιάζει με τη μητέρα του*. Doğum yılı için *γεννήθηκε το…* kalıbını olduğu gibi öğren; kuralı 8. bölümde.",
+            "en": "For likeness use the set pattern *μοιάζω σε* or *μοιάζω με* + accusative: *μοιάζει στη μητέρα του*, *μοιάζει με τη μητέρα του*. For a year of birth learn *γεννήθηκε το…* as a set phrase; its rule comes in stage 8."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Το πορτρέτο της γιαγιάς είναι δίπλα στον πίνακα του παππού.",
+              "tr": "Ninenin portresi, dedenin tablosunun yanında.",
+              "en": "The grandmother's portrait is next to the grandfather's painting."
+            },
+            {
+              "el": "Η Μυρτώ είναι ένα κορίτσι τεσσάρων χρονών.",
+              "tr": "Mirto dört yaşında bir kız.",
+              "en": "Myrto is a four-year-old girl."
+            },
+            {
+              "el": "Ο παππούς του Νίκου γεννήθηκε το 1943.",
+              "tr": "Nikos'un dedesi 1943'te doğdu.",
+              "en": "Nikos's grandfather was born in 1943."
+            },
+            {
+              "el": "Στην εμφάνιση η Στέλλα μοιάζει στον πατέρα της.",
+              "tr": "Stella görünüş olarak babasına benziyor.",
+              "en": "In looks Stella takes after her father."
+            },
+            {
+              "el": "Κάθε Κυριακή πάμε στους παππούδες.",
+              "tr": "Her pazar dedemlere gideriz.",
+              "en": "Every Sunday we go to our grandparents'.",
+              "note": {
+                "tr": "Edatsız, -i hâlinde: *κάθε Κυριακή*.",
+                "en": "No preposition, accusative: *κάθε Κυριακή*."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Çoğulda hece kazanan eril isimler: παππούδες, ψαράδες",
+        "en": "Masculine nouns that gain a syllable: παππούδες, ψαράδες"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bazı eril isimler çoğulda araya bir **-δ-** alır: *ο ψαράς → οι ψαράδες*. Bunlar çoğunlukla aile, meslek ve gündelik hayat kelimeleridir. Tekilde iş kolay: son ς'yi at, hem -i hem -in hâli hazır: *τον παππού, του παππού*.\nHer **-ας** ya da **-ης** ismi böyle değildir: *οι άντρες, οι γείτονες, οι φοιτητές*. Yeni bir isim öğrenirken çoğulunu da öğren.",
+          "en": "Some masculine nouns add a **-δ-** in the plural: *ο ψαράς → οι ψαράδες*. They are mostly words for family, trades and daily life. The singular is easy: drop the final ς and you have both the accusative and the genitive: *τον παππού, του παππού*.\nNot every noun in **-ας** or **-ης** does this: *οι άντρες, οι γείτονες, οι φοιτητές*. Learn each new noun with its plural."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "-ούς",
+            "-άς",
+            "-τζής",
+            "-ές"
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın",
+                "en": "nom."
+              },
+              "ο παππούς",
+              "ο ψαράς",
+              "ο καφετζής",
+              "ο καφές"
+            ],
+            [
+              {
+                "tr": "-in",
+                "en": "gen."
+              },
+              "του παππού",
+              "του ψαρά",
+              "του καφετζή",
+              "του καφέ"
+            ],
+            [
+              {
+                "tr": "-i",
+                "en": "acc."
+              },
+              "τον παππού",
+              "τον ψαρά",
+              "τον καφετζή",
+              "τον καφέ"
+            ],
+            [
+              {
+                "tr": "çoğ. yalın",
+                "en": "nom. pl."
+              },
+              "οι παππούδες",
+              "οι ψαράδες",
+              "οι καφετζήδες",
+              "οι καφέδες"
+            ],
+            [
+              {
+                "tr": "çoğ. -in",
+                "en": "gen. pl."
+              },
+              "των παππούδων",
+              "των ψαράδων",
+              "των καφετζήδων",
+              "των καφέδων"
+            ],
+            [
+              {
+                "tr": "çoğ. -i",
+                "en": "acc. pl."
+              },
+              "τους παππούδες",
+              "τους ψαράδες",
+              "τους καφετζήδες",
+              "τους καφέδες"
+            ]
+          ],
+          "note": {
+            "tr": "Vurgusuz **-ης** ile biten bazı meslek adları da böyledir: *ο μανάβης → οι μανάβηδες, των μανάβηδων*. Vurgu yer değiştirmez. *Οι παππούδες* hem «dedeler» hem «dede ile nine» demek olabilir.",
+            "en": "Some trade names in unstressed **-ης** work the same way: *ο μανάβης → οι μανάβηδες, των μανάβηδων*. The stress does not move. *Οι παππούδες* can mean «grandfathers» or «grandparents»."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ο Σήφης είναι ψαράς και οι φίλοι του είναι ψαράδες.",
+              "tr": "Sifis balıkçı, arkadaşları da balıkçı.",
+              "en": "Sifis is a fisherman, and his friends are fishermen."
+            },
+            {
+              "el": "Δύο καφέδες για τους παππούδες, παρακαλώ.",
+              "tr": "Dedelere iki kahve, lütfen.",
+              "en": "Two coffees for the grandpas, please."
+            },
+            {
+              "el": "Το καφενείο των ψαράδων είναι στο λιμάνι.",
+              "tr": "Balıkçıların kahvehanesi limanda.",
+              "en": "The fishermen's coffee house is at the harbour."
+            },
+            {
+              "el": "Στη γειτονιά μας μένουν δύο ταξιτζήδες και ένας μανάβης.",
+              "tr": "Mahallemizde iki taksici ve bir manav oturuyor.",
+              "en": "Two taxi drivers and a greengrocer live in our neighbourhood."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Sıfat uyumu: ψηλή γυναίκα, ωραία μάτια",
+        "en": "Adjective agreement: ψηλή γυναίκα, ωραία μάτια"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Sıfat, ismin **cinsiyetine, sayısına ve hâline** uyar; ismin son ekini kopyalamaz: *ήσυχοι παππούδες* (isim *-δες* ile bitiyor ama sıfat eril çoğul *-οι* alıyor). *Είμαι* ve *μοιάζω*'dan sonra da uyum sürer: *τα μάτια της είναι πράσινα*.\nDişil genellikle **-η** ile biter: *ψηλή, κοντή*. Ekten hemen önce ünlü varsa **-α** olur: *ωραίος → ωραία, νέος → νέα*. Kadın ve erkek birlikteyse sıfat eril çoğuldur.",
+          "en": "An adjective agrees with its noun in **gender, number and case**; it does not copy the noun's ending: *ήσυχοι παππούδες* (the noun ends in *-δες*, the adjective takes the masculine plural *-οι*). Agreement holds after *είμαι* and *μοιάζω* too: *τα μάτια της είναι πράσινα*.\nThe feminine usually ends in **-η**: *ψηλή, κοντή*. With a vowel right before the ending it is **-α**: *ωραίος → ωραία, νέος → νέα*. A mixed group of women and men takes the masculine plural."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "eril",
+              "en": "masc."
+            },
+            {
+              "tr": "dişil",
+              "en": "fem."
+            },
+            {
+              "tr": "nötr",
+              "en": "neut."
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın",
+                "en": "nom."
+              },
+              "ψηλός",
+              "ψηλή",
+              "ψηλό"
+            ],
+            [
+              {
+                "tr": "-in",
+                "en": "gen."
+              },
+              "ψηλού",
+              "ψηλής",
+              "ψηλού"
+            ],
+            [
+              {
+                "tr": "-i",
+                "en": "acc."
+              },
+              "ψηλό",
+              "ψηλή",
+              "ψηλό"
+            ],
+            [
+              {
+                "tr": "çoğ. yalın",
+                "en": "nom. pl."
+              },
+              "ψηλοί",
+              "ψηλές",
+              "ψηλά"
+            ],
+            [
+              {
+                "tr": "çoğ. -in",
+                "en": "gen. pl."
+              },
+              "ψηλών",
+              "ψηλών",
+              "ψηλών"
+            ],
+            [
+              {
+                "tr": "çoğ. -i",
+                "en": "acc. pl."
+              },
+              "ψηλούς",
+              "ψηλές",
+              "ψηλά"
+            ]
+          ],
+          "note": {
+            "tr": "*Ωραίος* aynı ekleri alır, yalnızca dişil tekil **-α** ile: *ωραία, της ωραίας*. Sıfatta vurgu yerinde kalır: *αδύνατος, αδύνατου*. *Ξανθός*'un dişili *ξανθή* ya da *ξανθιά* olur.",
+            "en": "*Ωραίος* takes the same endings, except for **-α** in the feminine singular: *ωραία, της ωραίας*. The stress of an adjective stays put: *αδύνατος, αδύνατου*. The feminine of *ξανθός* is *ξανθή* or *ξανθιά*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Η Στέλλα είναι μια ψηλή και ευγενική κοπέλα.",
+              "tr": "Stella uzun boylu, kibar bir kız.",
+              "en": "Stella is a tall, polite young woman."
+            },
+            {
+              "el": "Η γιαγιά έχει ωραία πράσινα μάτια.",
+              "tr": "Ninemin güzel yeşil gözleri var.",
+              "en": "Grandma has beautiful green eyes."
+            },
+            {
+              "el": "Οι παππούδες μου είναι ήσυχοι άνθρωποι.",
+              "tr": "Dedemle ninem sakin insanlar.",
+              "en": "My grandparents are quiet people."
+            },
+            {
+              "el": "Ο Νίκος και η Στέλλα είναι αισιόδοξοι.",
+              "tr": "Nikos ile Stella iyimser.",
+              "en": "Nikos and Stella are optimistic.",
+              "note": {
+                "tr": "Karışık grup: eril çoğul.",
+                "en": "A mixed group: masculine plural."
+              }
+            },
+            {
+              "el": "Το πορτρέτο της μικρής Μυρτώς είναι πολύ όμορφο.",
+              "tr": "Küçük Mirto'nun portresi çok güzel.",
+              "en": "Little Myrto's portrait is very pretty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b1/ch02-emfanisi",
+            "oknos-b1/ch02-psilos",
+            "oknos-b1/ch02-kontos",
+            "oknos-b1/ch02-adynatos",
+            "oknos-b1/ch02-xanthos",
+            "oknos-b1/ch02-mallia",
+            "oknos-b1/ch02-matia",
+            "oknos-b1/ch02-moustaki",
+            "oknos-b1/ch02-chamogelo",
+            "oknos-b1/ch02-charaktiras",
+            "oknos-b1/ch02-prosopikotita",
+            "oknos-b1/ch02-evgenikos",
+            "oknos-b1/ch02-aisiodoxos",
+            "oknos-b1/ch02-afstiros",
+            "oknos-b1/ch02-isychos",
+            "oknos-b1/ch02-moiazo",
+            "oknos-b1/ch02-pappous",
+            "oknos-b1/ch02-engoni",
+            "oknos-b1/ch02-xaderfos",
+            "oknos-b1/ch02-geitonas",
+            "oknos-b1/ch02-psaras",
+            "oknos-b1/ch02-kafetzis",
+            "oknos-b1/ch02-zografos",
+            "oknos-b1/ch02-pinakas",
+            "oknos-b1/ch02-portreto"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Kahveci = καφετζής.** Türkçedeki *-ci* eki Yunancada *-τζής* olarak yaşıyor: *καφετζής* (kahveci), *ταξιτζής* (taksici), *μπογιατζής* (boyacı). Çoğulları *-τζήδες*. *Μανάβης* (manav) da tanıdık. Ama tamlamada sıra ters: «balıkçının şapkası» → *το καπέλο του ψαρά*.",
+          "en": "**The owner comes second.** English often says «the fisherman's hat»; Greek says «the hat of the fisherman»: *το καπέλο του ψαρά*. And a bonus: the trade ending *-τζής* comes from Turkish *-ci*: *καφετζής* (coffee-house owner), *ταξιτζής* (taxi driver), *μπογιατζής* (house painter)."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Sık yapılan hatalar.** «Στέλλα είναι φοιτήτρια» değil, *Η Στέλλα είναι φοιτήτρια*. «Η κόρη του Ειρήνης» değil, *της Ειρήνης*. «Δύο παππούς» değil, *δύο παππούδες*. «Η γυναίκα είναι ψηλός» değil, *ψηλή*: Türkçede cinsiyet olmadığı için sıfatın sonunu iki kez kontrol et.",
+          "en": "**Typical mistakes.** Not «Στέλλα είναι φοιτήτρια» but *Η Στέλλα είναι φοιτήτρια*. Not «η κόρη του Ειρήνης» but *της Ειρήνης*. Not «δύο παππούς» but *δύο παππούδες*. Not «η γυναίκα είναι ψηλός» but *ψηλή*: English adjectives never change, so check the ending twice."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda: eşleştirme.** Kısa metinleri ya da cümleleri birbiriyle eşleştirirsin. Aynı kelimeyi arama; aynı anlamı ara: «her gün iyi şeyler bekliyor» = *αισιόδοξος*, «hep *ευχαριστώ* diyor» = *ευγενικός*. Önce emin olduklarını eşleştir, sonra kalanlara bak. Olumsuzluklara dikkat et: *δεν είναι καθόλου ψηλός*.",
+          "en": "**In the exam: matching.** You match short texts or sentences with each other. Don't hunt for the same word; look for the same meaning: «always expects good things» = *αισιόδοξος*, «always says *ευχαριστώ*» = *ευγενικός*. Do the pairs you are sure of first, then look at what is left. Watch the negatives: *δεν είναι καθόλου ψηλός*.",
+          "exam_task": "b1keg.reading.match"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch02-try-article",
+            "oknos-b1/ch02-try-genitive",
+            "oknos-b1/ch02-try-plural",
+            "oknos-b1/ch02-try-adjective",
+            "oknos-b1/ch02-try-age-time"
+          ]
+        }
+      ]
+    }
+  ]
+}

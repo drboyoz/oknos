@@ -1474,6 +1474,38 @@ RENDERERS.true_false = (card) => {
     h("div", { class: "statements" }, statements), row, h("div", { class: "slot" }));
 };
 
+RENDERERS.odd_word = (card) => {
+  // Each line has one word too many: tap it. A word tapped again stays the choice; another word replaces it.
+  const picks = state.card.odd = [];
+  const [row, checkBtn] = checkRow(() => submit({ answers: card.lines.map((_, i) => picks[i]) }));
+  const lines = card.lines.map((pieces, i) => {
+    let n = 0;
+    const words = pieces.map(pc => {
+      if (!pc.w) return pc.t;
+      const k = n++;
+      return h("button", { type: "button", class: "odd-w", lang: "el", "data-k": k, "aria-pressed": "false",
+        onclick: () => {
+          if (state.card.answered) return;
+          picks[i] = k;
+          line.querySelectorAll(".odd-w").forEach(b => b.setAttribute("aria-pressed", String(Number(b.dataset.k) === k)));
+          checkBtn.disabled = card.lines.some((_, j) => typeof picks[j] !== "number");
+        } }, pc.t);
+    });
+    const line = h("div", { class: "statement odd-line" }, h("p", { class: "el", lang: "el" }, ...words));
+    return line;
+  });
+  state.card.paintOdd = (answer, parts) => lines.forEach((line, i) => {
+    line.querySelectorAll(".odd-w").forEach(b => {
+      const k = Number(b.dataset.k);
+      if (k === answer[i]) b.classList.add("right");
+      else if (k === picks[i] && !parts[i]) b.classList.add("wrong");
+    });
+    line.append(h("span", { class: `mark ${parts[i] ? "good" : "bad"}`, "aria-hidden": "true" }, parts[i] ? "✓" : "✗"));
+  });
+  return h("article", { class: "card" }, rubricLine(card.rubric, card.ask), stimulusBlock(card),
+    ...translatable(h("div", { class: "statements" }, lines), tr(card.translation)), row, h("div", { class: "slot" }));
+};
+
 RENDERERS.match = (card) => {
   // Tap a left item, then the right item that goes with it. Tap a paired left item to undo.
   const picks = state.card.picks;
@@ -1880,6 +1912,7 @@ function showFeedback(result, ui) {
     if (card.type === "gap_bank") state.card.paintGaps(result.answer, result.parts);
     if (card.type === "categorise") state.card.paintCats(result.answer, result.parts);
     if (card.type === "table_fill") state.card.paintTable(result.answer, result.parts);
+    if (card.type === "odd_word") state.card.paintOdd(result.answer, result.parts);
     parts.push(h("p", {}, t("parts_score", { right: result.parts.filter(Boolean).length, total: result.parts.length })));
   }
   cardRoot().querySelector(".check-row")?.remove();
@@ -2038,7 +2071,7 @@ async function renderSubmission(id) {
   if (fb?.score && fb.score.points != null) {
     const sc = fb.score;
     blocks.push(h("div", { class: "score" },
-      h("p", { class: "score-line" }, t("score_line", { points: sc.points, out_of: sc.out_of ?? "?", exam: sc.exam === "b1-keg" ? "B1" : sc.exam === "a2ltr" ? "A2" : (sc.exam || "") })),
+      h("p", { class: "score-line" }, t("score_line", { points: sc.points, out_of: sc.out_of ?? "?", exam: sc.exam === "b1-keg" ? "B1" : sc.exam === "b2-keg" ? "B2" : sc.exam === "a2ltr" ? "A2" : (sc.exam || "") })),
       sc.criteria?.length ? h("table", { class: "criteria" }, sc.criteria.map(c => h("tr", {},
         h("td", {}, c.name), h("td", { class: "num" }, c.points != null ? `${c.points}/${c.out_of ?? "?"}` : ""),
         h("td", { class: "muted small" }, c.comment || "")))) : null,
@@ -2126,7 +2159,7 @@ function lessonTile(cur, words) {
     h("div", { class: "row-btn" }, actions));
 }
 
-const LEVEL_NAMES = { A1: "lvl_a1", A2: "lvl_a2", B1: "lvl_b1" };
+const LEVEL_NAMES = { A1: "lvl_a1", A2: "lvl_a2", B1: "lvl_b1", B2: "lvl_b2" };
 
 function picStrip(pics, n = 3, size = 44) {
   // A few of a lesson's words, as small pictures (phase 9)
@@ -2216,7 +2249,21 @@ async function renderBook() {
         h("p", { class: "bk-films" }, navLink("films", [icon("film"), t("films_link_book")], null, "tile-link"))),
       h("div", { class: "bk-total" }, h("span", {}, h("strong", {}, `${cur.stages_done} / ${cur.stages_total}`), " ",
         h("span", { class: "muted" }, t("bk_lessons_done"))), ropeBar(cur.stages_done, cur.stages_total))),
-    hero, ...sections);
+    hero, ...sections, nextCourseCard(cur.next_course));
+}
+
+function nextCourseCard(next) {
+  // The course that continues this one (Oknos B1 after the book): offered first once every lesson is done,
+  // and always open to a learner who wants to move on sooner. Settings → Course switches back.
+  if (!next) return null;
+  const go_ = async () => {
+    try { await api("/api/settings", { changes: { curriculum: next.id } }); } catch { return showError(); }
+    renderBook();
+  };
+  return h("section", { class: `bk-next${next.ready ? " ready" : ""}` },
+    h("p", { class: "eyebrow" }, t(next.ready ? "bk_next_ready" : "bk_next_later")),
+    h("h2", {}, tr(next.title)),
+    h("button", { class: next.ready ? "primary" : "secondary", type: "button", onclick: go_ }, t("bk_next_go", { course: tr(next.title) })));
 }
 
 function statusChip(status) {
@@ -3088,7 +3135,7 @@ async function renderExam() {
           h("ul", { class: "small" }, e.coverage.beyond_a2.map(b => h("li", { class: b.tried ? "" : "muted" },
             `${tr(b.title)}: `, b.tried ? t("beyond_tried", { n: b.tried, of: b.available }) : b.available ? t("beyond_unseen", { n: b.available }) : t("beyond_nothing")))))
       : null;
-    const below = pos && ({ A1: 0, A2: 1, B1: 2 }[pos.level] ?? 0) < ({ A1: 0, A2: 1, B1: 2 }[e.level] ?? 1);
+    const below = pos && ({ A1: 0, A2: 1, B1: 2, B2: 3 }[pos.level] ?? 0) < ({ A1: 0, A2: 1, B1: 2, B2: 3 }[e.level] ?? 1);
     return h("section", { class: "panel ex-card", "data-exam": e.id },
       h("div", { class: "panel-head" }, h("h2", {}, t("ex2_pass_title"))),
       h("p", { class: "muted small" }, tr(e.pass_rule.text), " ", t("ex2_first_tries", { level: e.level })),
@@ -4443,7 +4490,7 @@ const SETTINGS_BODY = {
     const minuteOpts = [...new Set([5, 10, 15, 20, 25, 30, 45, 60, f.minutes.value ?? f.minutes.default])].sort((a, b) => a - b);
     const cur = f.curriculum;
     const autoName = cur.active && cur.titles[cur.active] ? tr(cur.titles[cur.active]) : "";
-    const exams = { "b1-keg": "Ελληνομάθεια B1", a2ltr: t("set_exam_a2ltr"), undecided: t("set_exam_undecided") };
+    const exams = { "b1-keg": "Ελληνομάθεια B1", "b2-keg": "Ελληνομάθεια B2", a2ltr: t("set_exam_a2ltr"), undecided: t("set_exam_undecided") };
     return h("div", { class: "set-body" },
       setGroup("set_group_app",
         setRow("ui_lang", setSegments([["tr", "Türkçe"], ["en", "English"]], state.lang, (v) => setLanguage(v), { label: t("set_ui_lang") })),

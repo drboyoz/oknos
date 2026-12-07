@@ -1,0 +1,823 @@
+{
+  "id": "oknos-b2.b2-08",
+  "curriculum": "oknos-b2",
+  "stage": "b2-08",
+  "level": "B2",
+  "title": {
+    "tr": "Orada kimse var mı? Gelecek, varsayım ve αν cümleleri",
+    "en": "Is anybody out there? The future, hypotheses and αν sentences"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde gelecekteki bir ana kadar neyin olmuş olacağını söyleyecek, gerçek ve gerçek dışı varsayımlar kuracak, büyük bir soru hakkında görüş soracak ve kendi görüşünü savunacaksın.\n\nAnahtar nokta: **θα** ve **αν** sözcüklerinden sonra gelen fiile iyi bak. *θα πάω* «gideceğim», *θα πήγαινα* ise «giderdim» demektir.",
+          "en": "In this chapter you will say what will have happened by a point in the future, build real and unreal hypotheses, ask for opinions on a big question and defend your own.\n\nThe key point: look closely at the verb that follows **θα** and **αν**. *θα πάω* means «I will go», but *θα πήγαινα* means «I would go»."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Okumadan önce yüksek sesle cevap ver. [[διάστημα]] «uzay» demek.\n*Σου αρέσει να κοιτάζεις τα άστρα;*\n*Πιστεύεις ότι είμαστε μόνοι στο σύμπαν;*\n*Αν μπορούσες να ταξιδέψεις στο διάστημα, θα πήγαινες;*",
+          "en": "Before you read, answer aloud. [[διάστημα]] means «space».\n*Σου αρέσει να κοιτάζεις τα άστρα;*\n*Πιστεύεις ότι είμαστε μόνοι στο σύμπαν;*\n*Αν μπορούσες να ταξιδέψεις στο διάστημα, θα πήγαινες;*"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Skinakas gözlemevinde bir akşam",
+        "en": "An evening at the Skinakas observatory"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Kandiye'den bir lise sınıfı, İda Dağı ([[Ψηλορείτης]]) üzerindeki gözlemevinde. Dinle, sonra oku. [[πάγος]] buz, [[ωκεανός]] okyanus, [[ενδείξεις]] belirtiler, [[βακτήρια]] bakteriler, [[δεν έχει αποδειχτεί]] kanıtlanmadı demek. [[πιθανότατα]] (büyük olasılıkla) şimdilik kalıp bir sözcük; bu tür biçimler B2 · 11 bölümünde.",
+          "en": "A secondary-school class from Heraklion is at the observatory on Mount Ida ([[Ψηλορείτης]]). Listen, then read. [[πάγος]] is ice, [[ωκεανός]] ocean, [[ενδείξεις]] signs or evidence, [[βακτήρια]] bacteria, [[δεν έχει αποδειχτεί]] has not been proved. [[πιθανότατα]] (most probably) is a set word for now; forms like this come in B2 · 11."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Genç astrofizikçi İfigenia, öğrencileri kapıda karşılıyor. Sınıfta İzmirli Deniz de var.",
+            "en": "Ifigenia, a young astrophysicist, meets the pupils at the door. Deniz, from Izmir, is in the class too."
+          },
+          "lines": [
+            {
+              "who": "Ιφιγένεια",
+              "el": "Καλώς ήρθατε στο αστεροσκοπείο του Σκίνακα! Εδώ είμαστε σε υψόμετρο 1.750 μέτρων, μακριά από τα φώτα της πόλης. Αν ο ουρανός μείνει καθαρός, απόψε θα δούμε τον Δία με ένα μικρό τηλεσκόπιο.",
+              "tr": "Skinakas gözlemevine hoş geldiniz! Burada 1.750 metre yükseklikteyiz, şehrin ışıklarından uzaktayız. Gökyüzü açık kalırsa bu akşam küçük bir teleskopla Jüpiter'i göreceğiz.",
+              "en": "Welcome to the Skinakas observatory! We are at an altitude of 1,750 metres here, far from the city lights. If the sky stays clear, tonight we'll see Jupiter through a small telescope."
+            },
+            {
+              "who": "Μυρτώ",
+              "el": "Κι αν έρθουν σύννεφα;",
+              "tr": "Ya bulutlar gelirse?",
+              "en": "And what if clouds come?"
+            },
+            {
+              "who": "Ιφιγένεια",
+              "el": "Τα πράγματα είναι απλά: αν έχει συννεφιά, δεν βλέπουμε τίποτα. Τότε θα σας δείξω φωτογραφίες.",
+              "tr": "Durum basit: hava bulutluysa hiçbir şey göremeyiz. O zaman size fotoğraf gösteririm.",
+              "en": "It's simple: if it's cloudy, we see nothing. In that case I'll show you photos."
+            },
+            {
+              "who": "Ορέστης",
+              "el": "Το μεγάλο ερώτημα: υπάρχει ζωή εκεί έξω; Εσείς τι λέτε;",
+              "tr": "Büyük soru şu: orada, uzayda yaşam var mı? Siz ne dersiniz?",
+              "en": "The big question: is there life out there? What do you think?"
+            },
+            {
+              "who": "Ιφιγένεια",
+              "el": "Δεν το ξέρουμε ακόμα. Μόνο στον γαλαξία μας υπάρχουν δισεκατομμύρια πλανήτες, άρα πιθανότητες υπάρχουν. Η ύπαρξη εξωγήινης ζωής όμως δεν έχει αποδειχτεί.",
+              "tr": "Henüz bilmiyoruz. Yalnızca bizim galaksimizde milyarlarca gezegen var, yani olasılık var. Ama dünya dışı yaşamın varlığı kanıtlanmış değil.",
+              "en": "We don't know yet. In our galaxy alone there are billions of planets, so there is a chance. But the existence of extraterrestrial life has not been proved."
+            },
+            {
+              "who": "Ντενίζ",
+              "el": "Διάβασα ότι η Ευρώπη, ένας δορυφόρος του Δία, έχει ωκεανό κάτω από τον πάγο.",
+              "tr": "Jüpiter'in uydularından Europa'nın buzun altında bir okyanusu olduğunu okudum.",
+              "en": "I read that Europa, one of Jupiter's moons, has an ocean under the ice."
+            },
+            {
+              "who": "Ιφιγένεια",
+              "el": "Έτσι υποθέτουμε, και οι ενδείξεις είναι σοβαρές. Ένα διαστημόπλοιο ταξιδεύει ήδη προς τα εκεί. Αν όλα πάνε καλά, θα φτάσει γύρω στο 2030.",
+              "tr": "Öyle varsayıyoruz, belirtiler de güçlü. Bir uzay aracı şimdiden o yöne doğru yol alıyor. Her şey yolunda giderse 2030 dolaylarında varacak.",
+              "en": "That's what we assume, and the evidence is strong. A spacecraft is already on its way there. If all goes well, it will arrive around 2030."
+            },
+            {
+              "who": "Ντενίζ",
+              "el": "Αν βρίσκατε ζωή σ' αυτόν τον ωκεανό, τι θα άλλαζε;",
+              "tr": "O okyanusta yaşam bulsaydınız ne değişirdi?",
+              "en": "If you found life in that ocean, what would change?"
+            },
+            {
+              "who": "Ιφιγένεια",
+              "el": "Πάρα πολλά! Θα ξέραμε ότι η ζωή δεν εμφανίστηκε μόνο στη Γη. Κάποιες θεωρίες θα άλλαζαν, κι εγώ δεν θα κοιμόμουν για μια εβδομάδα από τη χαρά μου.",
+              "tr": "Çok şey! Yaşamın yalnızca Dünya'da ortaya çıkmadığını bilirdik. Bazı teoriler değişirdi, ben de sevincimden bir hafta uyuyamazdım.",
+              "en": "A great deal! We would know that life didn't appear only on Earth. Some theories would change, and I wouldn't sleep for a week from joy."
+            },
+            {
+              "who": "Μυρτώ",
+              "el": "Δηλαδή θα είχαμε πράσινα ανθρωπάκια για γείτονες;",
+              "tr": "Yani yeşil adamcıklar komşumuz mu olurdu?",
+              "en": "So we'd have little green men for neighbours?"
+            },
+            {
+              "who": "Ιφιγένεια",
+              "el": "Μάλλον όχι. Αν υπήρχε ζωή εκεί, θα ήταν πιθανότατα πολύ απλή, σαν τα βακτήρια.",
+              "tr": "Pek sanmam. Orada yaşam olsaydı büyük olasılıkla çok basit olurdu, bakteriler gibi.",
+              "en": "Probably not. If there were life there, it would most probably be very simple, like bacteria."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Sorular sürüyor. [[μάντισσα]] falcı kadın, [[δεινόσαυροι]] dinozorlar, [[σκόνη]] toz, [[έγκαιρα]] zamanında, [[επίτηδες]] bilerek, kasten, [[ορκίζομαι]] yemin etmek demek. *Σας υπόσχομαι ότι…* (size söz veriyorum) şimdilik kalıp; *ότι* ve *να* farkı B2 · 12 bölümünde.",
+          "en": "The questions go on. [[μάντισσα]] is a fortune-teller, [[δεινόσαυροι]] dinosaurs, [[σκόνη]] dust, [[έγκαιρα]] in time, [[επίτηδες]] on purpose, [[ορκίζομαι]] to swear. *Σας υπόσχομαι ότι…* (I promise you that…) is a set phrase for now; *ότι* versus *να* comes in B2 · 12."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Teleskoba geçmeden önce sorular sürüyor; sonunda öğretmenleri Bay Markakis herkesin görüşünü istiyor.",
+            "en": "The questions go on before they move to the telescope; at the end their teacher, Mr Markakis, asks everyone for an opinion."
+          },
+          "lines": [
+            {
+              "who": "Ορέστης",
+              "el": "Τι θα έχουν μάθει οι επιστήμονες ως το 2050;",
+              "tr": "Bilim insanları 2050'ye kadar neler öğrenmiş olacak?",
+              "en": "What will scientists have learnt by 2050?"
+            },
+            {
+              "who": "Ιφιγένεια",
+              "el": "Δεν είμαι μάντισσα! Πιστεύω όμως ότι ως το 2050 θα έχουμε μελετήσει την ατμόσφαιρα πολλών μακρινών πλανητών και θα έχουν κατασκευαστεί πολύ μεγαλύτερα τηλεσκόπια. Θα έχουν απαντηθεί όλες οι ερωτήσεις; Σίγουρα όχι.",
+              "tr": "Falcı değilim! Ama bence 2050'ye kadar pek çok uzak gezegenin atmosferini incelemiş olacağız, çok daha büyük teleskoplar da yapılmış olacak. Bütün sorular cevaplanmış olacak mı? Kesinlikle hayır.",
+              "en": "I'm no fortune-teller! But I believe that by 2050 we will have studied the atmosphere of many distant planets, and much bigger telescopes will have been built. Will all the questions have been answered? Certainly not."
+            },
+            {
+              "who": "Μυρτώ",
+              "el": "Πριν από εξήντα έξι εκατομμύρια χρόνια ένας αστεροειδής συγκρούστηκε με τη Γη και χάθηκαν οι δεινόσαυροι. Αν αργότερα είχε πέσει άλλος ένας τόσο μεγάλος, τι θα είχε γίνει;",
+              "tr": "Altmış altı milyon yıl önce bir asteroit Dünya'ya çarptı ve dinozorlar yok oldu. Sonradan o kadar büyük bir tane daha düşmüş olsaydı ne olurdu?",
+              "en": "Sixty-six million years ago an asteroid collided with the Earth and the dinosaurs died out. If another one that big had fallen later, what would have happened?"
+            },
+            {
+              "who": "Ιφιγένεια",
+              "el": "Αν είχε συμβεί κάτι τέτοιο, η σκόνη θα είχε κρύψει τον ήλιο για μήνες και πιθανότατα δεν θα συζητούσαμε εδώ απόψε.",
+              "tr": "Böyle bir şey olmuş olsaydı toz, güneşi aylarca kapatırdı ve büyük olasılıkla bu akşam burada konuşuyor olmazdık.",
+              "en": "If something like that had happened, the dust would have hidden the sun for months, and we most probably wouldn't be talking here tonight."
+            },
+            {
+              "who": "Ντενίζ",
+              "el": "Κι αν ερχόταν ένας τώρα;",
+              "tr": "Peki şimdi bir tane geliyor olsaydı?",
+              "en": "And if one were coming now?"
+            },
+            {
+              "who": "Ιφιγένεια",
+              "el": "Αν τον ανακαλύπταμε έγκαιρα, θα μπορούσαμε να αλλάξουμε την τροχιά του. Το 2022 ένα διαστημόπλοιο χτύπησε επίτηδες έναν μικρό αστεροειδή και άλλαξε λίγο την τροχιά του.",
+              "tr": "Onu zamanında keşfetsek yörüngesini değiştirebilirdik. 2022'de bir uzay aracı küçük bir asteroide bilerek çarptı ve yörüngesini biraz değiştirdi.",
+              "en": "If we discovered it in time, we could change its orbit. In 2022 a spacecraft hit a small asteroid on purpose and changed its orbit a little."
+            },
+            {
+              "who": "κ. Μαρκάκης",
+              "el": "Τώρα η σειρά σας, παιδιά. Αξίζει η διαστημική έρευνα τα λεφτά που κοστίζει; Μυρτώ, ποια είναι η γνώμη σου;",
+              "tr": "Şimdi sıra sizde çocuklar. Uzay araştırmaları harcanan paraya değiyor mu? Myrto, senin görüşün ne?",
+              "en": "Now it's your turn, everyone. Is space research worth what it costs? Myrto, what is your opinion?"
+            },
+            {
+              "who": "Μυρτώ",
+              "el": "Κατά τη γνώμη μου, όχι πάντα. Αν δίναμε ένα μέρος από αυτά τα χρήματα στα νοσοκομεία, θα βοηθούσαμε ανθρώπους σήμερα.",
+              "tr": "Bence her zaman değil. Bu paranın bir kısmını hastanelere versek bugün insanlara yardım ederdik.",
+              "en": "In my opinion, not always. If we gave part of that money to hospitals, we would be helping people today."
+            },
+            {
+              "who": "Ορέστης",
+              "el": "Συμφωνώ εν μέρει, αλλά χωρίς τους δορυφόρους δεν θα είχαμε ούτε χάρτες στο κινητό ούτε σωστές προβλέψεις για τον καιρό.",
+              "tr": "Kısmen katılıyorum ama uydular olmasaydı ne telefonda haritamız olurdu ne de doğru hava tahminleri.",
+              "en": "I partly agree, but without satellites we would have neither maps on our phones nor accurate weather forecasts."
+            },
+            {
+              "who": "Ντενίζ",
+              "el": "Κι εγώ πιστεύω ότι αξίζει. Αν οι άνθρωποι δεν είχαν κοιτάξει ποτέ ψηλά, δεν θα ήξεραν ούτε πού βρίσκονται.",
+              "tr": "Ben de değdiğine inanıyorum. İnsanlar hiç yukarı bakmamış olsaydı nerede bulunduklarını bile bilmezlerdi.",
+              "en": "I believe it's worth it too. If people had never looked up, they wouldn't even know where they are."
+            },
+            {
+              "who": "Ιφιγένεια",
+              "el": "Ωραία επιχειρήματα! Και τώρα στο τηλεσκόπιο. Αν τα σύννεφα δεν μας χαλάσουν τη βραδιά, σας υπόσχομαι ότι ως τις έντεκα θα έχετε δει όλοι τον Δία.",
+              "tr": "Güzel argümanlar! Haydi şimdi teleskoba. Bulutlar akşamımızı bozmazsa size söz veriyorum, saat on bire kadar hepiniz Jüpiter'i görmüş olacaksınız.",
+              "en": "Good arguments! And now to the telescope. If the clouds don't spoil our evening, I promise you that by eleven you will all have seen Jupiter."
+            },
+            {
+              "who": "Μυρτώ",
+              "el": "Το ορκίζεστε;",
+              "tr": "Yemin eder misiniz?",
+              "en": "Do you swear?"
+            },
+            {
+              "who": "Ιφιγένεια",
+              "el": "Όρκο για τον καιρό του Ψηλορείτη δεν παίρνω!",
+              "tr": "İda Dağı'nın havası için yemin edemem!",
+              "en": "I'm not swearing any oaths about the weather on Mount Ida!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Görüş sormak, tahmin yürütmek ve söz vermek için işine yarayacak cümleler:",
+          "en": "Useful sentences for asking opinions, speculating and promising:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Εσύ τι λες; Ποια είναι η γνώμη σου;",
+              "tr": "Sen ne dersin? Senin görüşün ne?",
+              "en": "What do you think? What's your opinion?"
+            },
+            {
+              "el": "Συμφωνώ μεν, αλλά το κόστος είναι πολύ μεγάλο.",
+              "tr": "Katılıyorum, ancak maliyeti çok yüksek.",
+              "en": "I agree, but the cost is very high."
+            },
+            {
+              "el": "Υποθέτω ότι έχεις δίκιο.",
+              "tr": "Sanırım haklısın.",
+              "en": "I suppose you're right."
+            },
+            {
+              "el": "Σου υπόσχομαι ότι θα σου τηλεφωνήσω.",
+              "tr": "Seni arayacağıma söz veriyorum.",
+              "en": "I promise you I'll phone you."
+            },
+            {
+              "el": "Σου το ορκίζομαι, δεν το ήξερα.",
+              "tr": "Yemin ederim, bilmiyordum.",
+              "en": "I swear to you, I didn't know."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metne göre:",
+          "en": "According to the text:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch08-q-europa",
+            "oknos-b2/ch08-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Gelecekte tamamlanmış zaman: θα έχω μάθει",
+        "en": "The future perfect: θα έχω μάθει"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "«2050'ye kadar öğrenmiş olacağız» demek için **θα + έχω + -ει ile biten değişmez biçim** kullanılır: *θα έχουμε μάθει*. Kişiye göre yalnızca *έχω* değişir. Edilgende ikinci sözcük **-εί** ile biter: *θα έχει κατασκευαστεί* (yapılmış olacak).\n\nÇoğu zaman bir sınır gösteren sözlerle gelir: *ως το 2050, μέχρι τότε, σε δέκα χρόνια*. Güçlü bir tahmin de anlatabilir: *θα έχει φύγει* = gitmiştir.",
+          "en": "To say «by 2050 we will have learnt», use **θα + έχω + the unchanging form in -ει**: *θα έχουμε μάθει*. Only *έχω* changes with the person. In the passive the second word ends in **-εί**: *θα έχει κατασκευαστεί* (will have been built).\n\nIt often comes with a time limit: *ως το 2050, μέχρι τότε, σε δέκα χρόνια*. It can also express a confident guess: *θα έχει φύγει* = he or she must have left."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Etken: μαθαίνω",
+            "en": "Active: μαθαίνω"
+          },
+          "head": [
+            "",
+            "μαθαίνω"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "θα έχω μάθει"
+            ],
+            [
+              "εσύ",
+              "θα έχεις μάθει"
+            ],
+            [
+              "αυτός, αυτή",
+              "θα έχει μάθει"
+            ],
+            [
+              "εμείς",
+              "θα έχουμε μάθει"
+            ],
+            [
+              "εσείς",
+              "θα έχετε μάθει"
+            ],
+            [
+              "αυτοί, αυτές",
+              "θα έχουν μάθει"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Edilgen: ενημερώνομαι",
+            "en": "Passive: ενημερώνομαι"
+          },
+          "head": [
+            "",
+            "ενημερώνομαι"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "θα έχω ενημερωθεί"
+            ],
+            [
+              "εσύ",
+              "θα έχεις ενημερωθεί"
+            ],
+            [
+              "αυτός, αυτή",
+              "θα έχει ενημερωθεί"
+            ],
+            [
+              "εμείς",
+              "θα έχουμε ενημερωθεί"
+            ],
+            [
+              "εσείς",
+              "θα έχετε ενημερωθεί"
+            ],
+            [
+              "αυτοί, αυτές",
+              "θα έχουν ενημερωθεί"
+            ]
+          ],
+          "note": {
+            "tr": "Değişmez biçim αόριστος gövdesinden gelir: *να στείλω → θα έχω στείλει*, *να σταλώ → θα έχω σταλεί*, *να βρω → θα έχω βρει*. Olumsuzda *δεν* en başta, zamir *θα* ile *έχω* arasındadır: *δεν θα το έχω τελειώσει*.",
+            "en": "The unchanging form comes from the aorist stem: *να στείλω → θα έχω στείλει*, *να σταλώ → θα έχω σταλεί*, *να βρω → θα έχω βρει*. For the negative, *δεν* goes first; the pronoun goes between *θα* and *έχω*: *δεν θα το έχω τελειώσει*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ως το 2040 θα έχουμε στείλει νέα διαστημόπλοια στους πλανήτες.",
+              "tr": "2040'a kadar gezegenlere yeni uzay araçları göndermiş olacağız.",
+              "en": "By 2040 we will have sent new spacecraft to the planets."
+            },
+            {
+              "el": "Μέχρι τότε θα έχει κατασκευαστεί ένα τεράστιο τηλεσκόπιο.",
+              "tr": "O zamana kadar devasa bir teleskop yapılmış olacak.",
+              "en": "By then a huge telescope will have been built."
+            },
+            {
+              "el": "Δεν θα το έχω τελειώσει ως την Παρασκευή.",
+              "tr": "Cumaya kadar onu bitirmiş olmayacağım.",
+              "en": "I won't have finished it by Friday."
+            },
+            {
+              "el": "Αργήσαμε· το λεωφορείο θα έχει φύγει.",
+              "tr": "Geç kaldık; otobüs gitmiştir.",
+              "en": "We're late; the bus must have left."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Şart kipi: θα πήγαινα, θα είχα πάει",
+        "en": "The conditional: θα πήγαινα, θα είχα πάει"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**θα + geçmiş zaman** biçimi gelecek zaman değildir. **θα + παρατατικός** «giderdim», **θα + υπερσυντέλικος** (*είχα πάει*) «gitmiş olurdum / gidecektim ama gitmedim» anlamını verir.\n\nKibar istekte de kullanılır: *θα ήθελα, θα μπορούσατε*. Dikkat: bir hikâyede *θα + παρατατικός* geçmişteki bir alışkanlığı da anlatabilir: *θα πήγαινε κάθε μέρα* = her gün giderdi. Hangisi olduğunu bağlam söyler.",
+          "en": "**θα + a past form** is not a future. **θα + imperfect** means «I would go»; **θα + pluperfect** (*είχα πάει*) means «I would have gone».\n\nIt is also the polite form for requests: *θα ήθελα, θα μπορούσατε*. Careful: in a story, *θα + imperfect* can also describe a past habit: *θα πήγαινε κάθε μέρα* = he would go every day. The context tells you which is meant."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "θα ile dört biçim",
+            "en": "Four forms with θα"
+          },
+          "head": [
+            {
+              "tr": "biçim",
+              "en": "form"
+            },
+            {
+              "tr": "θα sözcüğünden sonra",
+              "en": "after θα"
+            },
+            {
+              "tr": "anlam",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "θα πάω",
+              "πάω",
+              {
+                "tr": "gideceğim",
+                "en": "I will go"
+              }
+            ],
+            [
+              "θα έχω πάει",
+              "έχω πάει",
+              {
+                "tr": "gitmiş olacağım",
+                "en": "I will have gone"
+              }
+            ],
+            [
+              "θα πήγαινα",
+              "πήγαινα",
+              {
+                "tr": "giderdim",
+                "en": "I would go"
+              }
+            ],
+            [
+              "θα είχα πάει",
+              "είχα πάει",
+              {
+                "tr": "gitmiş olurdum",
+                "en": "I would have gone"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "θα + παρατατικός, bütün kişiler",
+            "en": "θα + imperfect, all persons"
+          },
+          "head": [
+            "",
+            "θα + παρατατικός"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "θα πήγαινα"
+            ],
+            [
+              "εσύ",
+              "θα πήγαινες"
+            ],
+            [
+              "αυτός, αυτή",
+              "θα πήγαινε"
+            ],
+            [
+              "εμείς",
+              "θα πηγαίναμε"
+            ],
+            [
+              "εσείς",
+              "θα πηγαίνατε"
+            ],
+            [
+              "αυτοί, αυτές",
+              "θα πήγαιναν"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "θα + υπερσυντέλικος, bütün kişiler",
+            "en": "θα + pluperfect, all persons"
+          },
+          "head": [
+            "",
+            "θα + υπερσυντέλικος"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "θα είχα πάει"
+            ],
+            [
+              "εσύ",
+              "θα είχες πάει"
+            ],
+            [
+              "αυτός, αυτή",
+              "θα είχε πάει"
+            ],
+            [
+              "εμείς",
+              "θα είχαμε πάει"
+            ],
+            [
+              "εσείς",
+              "θα είχατε πάει"
+            ],
+            [
+              "αυτοί, αυτές",
+              "θα είχαν πάει"
+            ]
+          ],
+          "note": {
+            "tr": "*έχω → θα είχα*, *είμαι → θα ήμουν*, *μπορώ → θα μπορούσα*. Dolaylı anlatımdaki kullanımı (*είπε ότι θα ερχόταν*) B2 · 13 bölümünde.",
+            "en": "*έχω → θα είχα*, *είμαι → θα ήμουν*, *μπορώ → θα μπορούσα*. Its use in reported speech (*είπε ότι θα ερχόταν*) comes in B2 · 13."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Θα ήθελα να κοιτάξω κι εγώ λίγο με το τηλεσκόπιο.",
+              "tr": "Ben de teleskopla biraz bakmak isterdim.",
+              "en": "I would like to have a quick look through the telescope too."
+            },
+            {
+              "el": "Θα μπορούσατε να μας εξηγήσετε αυτή τη θεωρία;",
+              "tr": "Bize bu teoriyi açıklayabilir misiniz?",
+              "en": "Could you explain this theory to us?"
+            },
+            {
+              "el": "Στη θέση σου θα πήγαινα στο αστεροσκοπείο.",
+              "tr": "Senin yerinde olsam gözlemevine giderdim.",
+              "en": "In your place I would go to the observatory."
+            },
+            {
+              "el": "Θα είχα έρθει μαζί σας, αλλά δούλευα.",
+              "tr": "Sizinle gelecektim ama çalışıyordum.",
+              "en": "I would have come with you, but I was working."
+            },
+            {
+              "el": "Τα βράδια ο παππούς θα έβγαινε στην αυλή και θα μας έδειχνε τα άστρα.",
+              "tr": "Akşamları dedem avluya çıkar, bize yıldızları gösterirdi.",
+              "en": "In the evenings Grandpa would go out into the yard and show us the stars."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Gerçek koşul: olabilir ya da hep olur",
+        "en": "Real conditions: it may happen, or it always does"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**Genel doğru ya da alışkanlık** için iki tarafta da şimdiki zaman kullanılır: *Αν έχει συννεφιά, δεν βλέπουμε τίποτα.*\n\n**Gelecekte olabilecek tek bir olay** için *αν* + αόριστος gövdesinden gelen biçim (*να* olmadan) kullanılır; sonuçta *θα* ya da emir gelir: *Αν βρούμε νερό, θα ψάξουμε και για ζωή.* *αν* sözcüğünden sonra **θα gelmez**; olumsuzu **δεν** ile yapılır.",
+          "en": "For a **general truth or habit**, use the present on both sides: *Αν έχει συννεφιά, δεν βλέπουμε τίποτα.*\n\nFor a **single possible future event**, use *αν* + the form on the aorist stem (without *να*); the result takes *θα* or an imperative: *Αν βρούμε νερό, θα ψάξουμε και για ζωή.* **θα never follows** *αν*, and the negative is **δεν**."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "durum",
+              "en": "situation"
+            },
+            "αν …",
+            {
+              "tr": "sonuç",
+              "en": "result"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "genel doğru",
+                "en": "general truth"
+              },
+              "αν βρέχει",
+              {
+                "tr": "şimdiki zaman",
+                "en": "present"
+              },
+              "Αν βρέχει, μένω μέσα."
+            ],
+            [
+              {
+                "tr": "tek olay",
+                "en": "single event"
+              },
+              "αν βρέξει",
+              "θα …",
+              "Αν βρέξει, θα μείνω μέσα."
+            ],
+            [
+              {
+                "tr": "öneri, rica",
+                "en": "advice, request"
+              },
+              "αν βρέξει",
+              {
+                "tr": "emir",
+                "en": "imperative"
+              },
+              "Αν βρέξει, πάρε ταξί."
+            ]
+          ],
+          "note": {
+            "tr": "Süren ya da tekrarlanan bir şey gelecekte de şimdiki gövdeyle söylenir: *Αν διαβάζεις κάθε μέρα, θα μάθεις πολλά.*",
+            "en": "Something ongoing or repeated keeps the present stem even about the future: *Αν διαβάζεις κάθε μέρα, θα μάθεις πολλά.*"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Αν ο ουρανός είναι καθαρός, βλέπουμε τον γαλαξία μας.",
+              "tr": "Gökyüzü açıksa galaksimizi görürüz.",
+              "en": "If the sky is clear, we can see our galaxy."
+            },
+            {
+              "el": "Αν δεν φυσάει απόψε, θα ανεβούμε στο βουνό.",
+              "tr": "Bu akşam rüzgâr esmiyorsa dağa çıkacağız.",
+              "en": "If it isn't windy tonight, we'll go up the mountain."
+            },
+            {
+              "el": "Αν έχεις απορίες, ρώτησε την αστροφυσικό.",
+              "tr": "Aklına takılan bir şey varsa astrofizikçiye sor.",
+              "en": "If you have any questions, ask the astrophysicist."
+            },
+            {
+              "el": "Αν πετύχει το πείραμα, θα το γράψουν όλες οι εφημερίδες.",
+              "tr": "Deney başarılı olursa bütün gazeteler yazacak.",
+              "en": "If the experiment succeeds, all the newspapers will write about it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Gerçek dışı koşul: olsaydı…",
+        "en": "Unreal conditions: if it were, if it had been"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**Şu an gerçek olmayan** bir durum için koşulda *αν* + παρατατικός, sonuçta *θα* + παρατατικός kullanılır. Örnek: *Αν ζούσαμε στη Σελήνη, θα βλέπαμε τη Γη στον ουρανό.* (Orada yaşamıyoruz.)\n\n**Geçmişte olmamış** bir şey için: *αν* + υπερσυντέλικος, sonuçta *θα* + υπερσυντέλικος. *Αν είχαν βρει ζωή, θα το είχαμε μάθει.* (Bulmadılar.)\n\nİkisi karışabilir: geçmişteki bir koşulun sonucu bugün olabilir.",
+          "en": "For something **not true now**, the condition takes *αν* + imperfect and the result *θα* + imperfect. For example: *Αν ζούσαμε στη Σελήνη, θα βλέπαμε τη Γη στον ουρανό.* (We don't live there.)\n\nFor something that **did not happen**: *αν* + pluperfect, and *θα* + pluperfect. *Αν είχαν βρει ζωή, θα το είχαμε μάθει.* (They didn't find it.)\n\nThe two can mix: a past condition can have a result today."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "zaman",
+              "en": "time"
+            },
+            "αν …",
+            "θα …",
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "şimdi",
+                "en": "now"
+              },
+              "παρατατικός",
+              "παρατατικός",
+              "Αν είχα χρόνο, θα ερχόμουν."
+            ],
+            [
+              {
+                "tr": "geçmiş",
+                "en": "past"
+              },
+              "υπερσυντέλικος",
+              "υπερσυντέλικος",
+              "Αν το είχα δει, θα σου το είχα πει."
+            ],
+            [
+              {
+                "tr": "karışık",
+                "en": "mixed"
+              },
+              "υπερσυντέλικος",
+              "παρατατικός",
+              "Αν είχα σπουδάσει, θα ήξερα."
+            ]
+          ],
+          "note": {
+            "tr": "*Αν είχα χρόνο* cümlesindeki *είχα*, *έχω* fiilinin παρατατικός biçimidir; υπερσυντέλικος için *είχα* + *-ει* gerekir (*είχαν βρει*). Günlük konuşmada geçmiş için de çoğu zaman παρατατικός duyarsın: *Αν το ήξερα, θα ερχόμουν* (bilseydim gelirdim).",
+            "en": "In *Αν είχα χρόνο*, *είχα* is simply the imperfect of *έχω*; a pluperfect needs *είχα* + *-ει* (*είχαν βρει*). In everyday speech the imperfect is often used for the past too: *Αν το ήξερα, θα ερχόμουν* (if I had known, I would have come)."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Αν ζούσα στον Άρη, θα μου έλειπε η θάλασσα.",
+              "tr": "Mars'ta yaşasaydım denizi özlerdim.",
+              "en": "If I lived on Mars, I would miss the sea."
+            },
+            {
+              "el": "Αν η Γη δεν είχε ατμόσφαιρα, δεν θα μπορούσαμε να αναπνεύσουμε.",
+              "tr": "Dünya'nın atmosferi olmasaydı nefes alamazdık.",
+              "en": "If the Earth had no atmosphere, we couldn't breathe."
+            },
+            {
+              "el": "Αν είχαμε φύγει νωρίτερα, θα είχαμε προλάβει το ηλιοβασίλεμα.",
+              "tr": "Daha erken çıkmış olsaydık gün batımına yetişirdik.",
+              "en": "If we had left earlier, we would have caught the sunset."
+            },
+            {
+              "el": "Αν είχα σπουδάσει φυσική, τώρα θα δούλευα εδώ.",
+              "tr": "Fizik okumuş olsaydım şimdi burada çalışıyor olurdum.",
+              "en": "If I had studied physics, I would be working here now."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b2/ch08-diastima",
+            "oknos-b2/ch08-sympan",
+            "oknos-b2/ch08-galaxias",
+            "oknos-b2/ch08-planitis",
+            "oknos-b2/ch08-selini",
+            "oknos-b2/ch08-doryforos",
+            "oknos-b2/ch08-asteroeidis",
+            "oknos-b2/ch08-trochia",
+            "oknos-b2/ch08-atmosfaira",
+            "oknos-b2/ch08-asteroskopeio",
+            "oknos-b2/ch08-tileskopio",
+            "oknos-b2/ch08-tileskopikos",
+            "oknos-b2/ch08-astrofysikos",
+            "oknos-b2/ch08-diastimikos",
+            "oknos-b2/ch08-diastimoploio",
+            "oknos-b2/ch08-exogiinos",
+            "oknos-b2/ch08-yparxi",
+            "oknos-b2/ch08-anakalypsi",
+            "oknos-b2/ch08-peirama",
+            "oknos-b2/ch08-theoria",
+            "oknos-b2/ch08-pithanotita",
+            "oknos-b2/ch08-ypotheto",
+            "oknos-b2/ch08-sygkrouomai",
+            "oknos-b2/ch08-yposchomai",
+            "oknos-b2/ch08-yposchesi"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Üç koşul, Türkçedeki gibi.**\n*-irse*: «Su bulursak» = *Αν βρούμε νερό*.\n*-se / -seydi … -irdi* (şimdi için): «Param olsa giderdim» = *Αν είχα λεφτά, θα πήγαινα*.\n*-miş olsaydı … -irdi*: «Bulmuş olsalardı öğrenirdik» = *Αν είχαν βρει, θα το είχαμε μάθει*.\n\n**Bir de tahmin.** «Gitmiştir» = *θα έχει φύγει*.\n\n**Fark:** Türkçede koşul eki fiilin sonundadır; Yunancada başa *αν* gelir ve anlamı fiilin zamanı belirler.",
+          "en": "**Close to English.** Greek puts the condition one step into the past, as English does: *if I had money, I would travel* = *αν είχα λεφτά, θα ταξίδευα*.\n\n**The difference:** English has *would* plus a bare verb; Greek has *θα* plus a **past** form. And *will have left* and *must have left* can both be *θα έχει φύγει*."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Dört tipik hata.**\n1. *αν* sözcüğünden sonra *θα* gelmez: *αν έρθεις*, *αν θα έρθεις* değil.\n2. Olumsuzu *δεν* ile yapılır: *αν δεν έρθεις*, *αν μην έρθεις* değil.\n3. Gerçek dışı sonuçta αόριστος olmaz: *θα αγόραζα*, *θα αγόρασα* değil.\n4. *θα έχω πάει* (gitmiş olacağım) ile *θα είχα πάει* (gitmiş olurdum) aynı şey değil.",
+          "en": "**Four typical mistakes.**\n1. No *θα* after *αν*: *αν έρθεις*, not *αν θα έρθεις*.\n2. The negative is *δεν*: *αν δεν έρθεις*, not *αν μην έρθεις*.\n3. No aorist in an unreal result: *θα αγόραζα*, not *θα αγόρασα*.\n4. *θα έχω πάει* (I will have gone) and *θα είχα πάει* (I would have gone) are different."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda.** Konuşma sınavında bir soru hakkında görüşünü geliştirmen istenir. Sıran: görüş, iki gerekçe, bir örnek, kısa bir sonuç. Koşul cümlesi savını güçlendirir.\nİşine yarar: *Κατά τη γνώμη μου…*, *Πρώτον… Δεύτερον…*, *Για παράδειγμα…*, *Αν δεν υπήρχε…, δεν θα…*, *Με λίγα λόγια…*",
+          "en": "**In the exam.** In the speaking test you develop your view on a question. Follow this order: your view, two reasons, one example, a short conclusion. A conditional sentence makes your argument stronger.\nUseful: *Κατά τη γνώμη μου…*, *Πρώτον… Δεύτερον…*, *Για παράδειγμα…*, *Αν δεν υπήρχε…, δεν θα…*, *Με λίγα λόγια…*",
+          "exam_task": "b2keg.speaking.monologue"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch08-try-futperf",
+            "oknos-b2/ch08-try-conditional",
+            "oknos-b2/ch08-try-real",
+            "oknos-b2/ch08-try-unreal",
+            "oknos-b2/ch08-try-match"
+          ]
+        }
+      ]
+    }
+  ]
+}

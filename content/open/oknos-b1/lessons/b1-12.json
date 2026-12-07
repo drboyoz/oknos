@@ -1,0 +1,779 @@
+{
+  "id": "oknos-b1.b1-12",
+  "curriculum": "oknos-b1",
+  "stage": "b1-12",
+  "level": "B1",
+  "title": {
+    "tr": "Maratondan sonra: yaptıklarımız, hiç yapmadıklarımız ve olabilecekler",
+    "en": "After the marathon: what we have done, what we never have, and what might have been"
+  },
+  "minutes": 19,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde boş zaman, hobiler ve gönüllülük üzerine konuşacaksın. Yaşadığın ve hiç yaşamadığın şeyleri anlatacak, geçmişteki bir olaydan önce ne olduğunu söyleyecek ve «öyle olsaydı ne olurdu?» diye düşüneceksin.\n\nAnahtar nokta: **έχω** ya da **είχα** + hiç değişmeyen, **-ει** ile biten bir biçim: *έχω δει*, *είχα δει*. Kişiyi yalnızca ilk kelime gösterir.",
+          "en": "In this chapter you talk about free time, hobbies and volunteering. You will say what you have and have never experienced, what had happened before another past event, and how things could have turned out differently.\n\nThe key point: **έχω** or **είχα** + one form that never changes and ends in **-ει**: *έχω δει*, *είχα δει*. Only the first word shows the person."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Hiç gönüllü olarak çalıştın mı? Bir kez denemek istediğin ama henüz denemediğin bir şey var mı? Geçmişte başka bir karar verseydin bugün hayatın nasıl olurdu?",
+          "en": "Have you ever volunteered? Is there something you would like to try but haven't yet? If you had made a different decision in the past, what would your life be like today?"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Maratondan sonra, Pangrati",
+        "en": "After the marathon, Pangrati"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Atina maratonu yeni bitti. Gönüllü grubundan Fotini, Stella, Manolis ve İzmirli Emre, Pangrati'de bir kahvehanede ([[καφενείο]]) oturuyor. Stella sabah görev yerine ([[πόστο]]) geç kalmış. Yardımcı ifadeler: [[Άσε]] (hiç sorma), [[πάλι καλά]] (neyse ki), [[μπουκάλι]] (şişe), [[Πώς τα πήγες;]] (Nasıl geçti, ne yaptın?), [[ούτε λεπτό]] (bir dakika bile), [[πεζοδρόμιο]] (kaldırım).",
+          "en": "The Athens marathon has just finished. Fotini, Stella, Manolis and Emre from Izmir, all members of a volunteer group, are sitting in a [[καφενείο]] (traditional café) in Pangrati. Stella was late getting to her [[πόστο]] (post) this morning. Helpful phrases: [[Άσε]] (don't ask), [[πάλι καλά]] (luckily), [[μπουκάλι]] (bottle), [[Πώς τα πήγες;]] (How did you get on?), [[ούτε λεπτό]] (not even a minute), [[πεζοδρόμιο]] (pavement)."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Kahvehanede, yarıştan sonra.",
+            "en": "At the café, after the race."
+          },
+          "lines": [
+            {
+              "who": "Φωτεινή",
+              "el": "Μπράβο σε όλους, παιδιά! Στέλλα, πού ήσουν το πρωί; Δεν σε είδα στην αρχή.",
+              "tr": "Hepinize bravo, arkadaşlar! Stella, sabah neredeydin? Başta seni görmedim.",
+              "en": "Well done, everyone! Stella, where were you this morning? I didn't see you at the start."
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Άσε, άργησα! Το μετρό είχε πολύ κόσμο. Όταν έφτασα στο πόστο μου, ο αγώνας είχε ήδη αρχίσει.",
+              "tr": "Hiç sorma, geç kaldım! Metro çok kalabalıktı. Görev yerime vardığımda yarış çoktan başlamıştı.",
+              "en": "Don't ask, I was late! The metro was packed. By the time I got to my post, the race had already started."
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Σοβαρά; Και τι έκανες;",
+              "tr": "Ciddi misin? Peki ne yaptın?",
+              "en": "Seriously? So what did you do?"
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Πήρα τα μπουκάλια με το νερό κι έτρεξα. Πάλι καλά, οι πρώτοι δρομείς δεν είχαν περάσει ακόμα.",
+              "tr": "Su şişelerini kapıp koştum. Neyse ki ilk koşucular henüz geçmemişti.",
+              "en": "I grabbed the water bottles and ran. Luckily, the first runners hadn't come past yet."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Εμρέ, εσύ πώς τα πήγες; Έχεις δουλέψει άλλη φορά ως εθελοντής;",
+              "tr": "Emre, sende nasıl geçti? Daha önce hiç gönüllü olarak çalıştın mı?",
+              "en": "Emre, how did you get on? Have you worked as a volunteer before?"
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Δεν είχα συμμετάσχει ποτέ σε τέτοιον αγώνα. Ήταν υπέροχη εμπειρία! Αλλά κατά τη διάρκεια του αγώνα δεν κάθισα ούτε λεπτό.",
+              "tr": "Böyle bir yarışta hiç görev almamıştım. Harika bir deneyimdi! Ama yarış boyunca bir dakika bile oturmadım.",
+              "en": "I'd never taken part in a race like this before. It was a wonderful experience! But during the race I didn't sit down for a single minute."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Εξαιτίας της ζέστης όλοι ζητούσαν νερό. Έχω δουλέψει σε πέντε μαραθωνίους, αλλά τέτοια ζέστη τον Νοέμβριο δεν έχω δει ποτέ.",
+              "tr": "Sıcak yüzünden herkes su istiyordu. Beş maratonda çalıştım ama kasımda böyle bir sıcak hiç görmedim.",
+              "en": "Because of the heat everyone was asking for water. I've worked at five marathons, but I've never seen heat like this in November."
+            },
+            {
+              "who": "Μανόλης",
+              "el": "Εγώ, μόλις τελείωσε ο αγώνας, κάθισα στο πεζοδρόμιο και δεν μπορούσα να σηκωθώ.",
+              "tr": "Ben, yarış biter bitmez kaldırıma oturdum ve kalkamadım.",
+              "en": "As soon as the race finished, I sat down on the pavement and couldn't get up."
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Και τώρα; Έχεις φάει τίποτα;",
+              "tr": "Peki şimdi? Bir şey yedin mi?",
+              "en": "And now? Have you had anything to eat?"
+            },
+            {
+              "who": "Μανόλης",
+              "el": "Έχω φάει κιόλας δύο τυρόπιτες!",
+              "tr": "İki peynirli börek yedim bile!",
+              "en": "I've already had two cheese pies!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Sohbet hobilere ve eski kararlara geliyor. [[Όλυμπος]] (Olimpos Dağı), [[Αμβούργο]] (Hamburg), [[εταιρεία]] (şirket), [[προτείνω]] (teklif etmek), [[μέχρι και]] (hatta, bile), [[αρρωσταίνω]] (hastalanmak), [[μετανιώνω]] (pişman olmak), [[λεφτά]] (para), [[μεταξύ μας]] (aramızda kalsın), [[υπέρ της ιδέας]] (bu fikirden yanayım), [[Μέσα!]] (Ben varım!).",
+          "en": "The talk turns to hobbies and old decisions. [[Όλυμπος]] (Mount Olympus), [[Αμβούργο]] (Hamburg), [[εταιρεία]] (company), [[προτείνω]] (to offer, suggest), [[μέχρι και]] (even), [[αρρωσταίνω]] (to fall ill), [[μετανιώνω]] (to regret), [[λεφτά]] (money), [[μεταξύ μας]] (between you and me), [[υπέρ της ιδέας]] (in favour of the idea), [[Μέσα!]] (I'm in!)."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Bir saat sonra, aynı masada.",
+            "en": "An hour later, at the same table."
+          },
+          "lines": [
+            {
+              "who": "Φωτεινή",
+              "el": "Λοιπόν, όταν δεν μοιράζετε νερό, τι σας αρέσει να κάνετε;",
+              "tr": "Eee, su dağıtmadığınız zamanlarda ne yapmayı seversiniz?",
+              "en": "So, when you're not handing out water, what do you like doing?"
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Έχω πολλά χόμπι. Πέρσι ξεκίνησα ορειβασία και έχω ανέβει δύο φορές στον Όλυμπο.",
+              "tr": "Birçok hobim var. Geçen yıl dağcılığa başladım ve iki kez Olimpos'a çıktım.",
+              "en": "I have lots of hobbies. Last year I took up mountaineering, and I've been up Olympus twice."
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Εγώ δεν έχω ανέβει ποτέ σε βουνό. Όταν ήμουν μικρός, πήγαινα για ψάρεμα με τον πατέρα μου κάθε Σαββατοκύριακο. Εσύ έχεις δοκιμάσει ποτέ ψάρεμα;",
+              "tr": "Ben hiç dağa çıkmadım. Küçükken her hafta sonu babamla balık tutmaya giderdim. Sen hiç balık tutmayı denedin mi?",
+              "en": "I've never climbed a mountain. When I was little, I used to go fishing with my father every weekend. Have you ever tried fishing?"
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Όχι, ποτέ. Έχω δοκιμάσει όμως κατάδυση.",
+              "tr": "Hayır, hiç. Ama dalışı denedim.",
+              "en": "No, never. I have tried diving, though."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Μανόλη, εσύ;",
+              "tr": "Ya sen, Manolis?",
+              "en": "And you, Manolis?"
+            },
+            {
+              "who": "Μανόλης",
+              "el": "Σκάκι και θέατρο. Παίζω σκάκι εδώ και είκοσι χρόνια και συμμετέχω σε μια ομάδα θεάτρου. Διασκεδάζω πολύ. Και ξέρετε κάτι; Αν είχα πάει στη Γερμανία, δεν θα είχα γνωρίσει κανέναν από εσάς.",
+              "tr": "Satranç ve tiyatro. Yirmi yıldır satranç oynuyorum, bir de tiyatro grubundayım. Çok eğleniyorum. Biliyor musunuz? Almanya'ya gitseydim hiçbirinizi tanımazdım.",
+              "en": "Chess and theatre. I've been playing chess for twenty years, and I'm in a theatre group. I have a great time. And you know what? If I had gone to Germany, I wouldn't have met any of you."
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Στη Γερμανία; Πότε;",
+              "tr": "Almanya'ya mı? Ne zaman?",
+              "en": "To Germany? When?"
+            },
+            {
+              "who": "Μανόλης",
+              "el": "Πριν από οχτώ χρόνια μια εταιρεία στο Αμβούργο μου πρότεινε δουλειά. Είχα αγοράσει μέχρι και το εισιτήριο, αλλά η μητέρα μου αρρώστησε και έμεινα στην Αθήνα.",
+              "tr": "Sekiz yıl önce Hamburg'daki bir şirket bana iş teklif etti. Biletimi bile almıştım, ama annem hastalandı ve Atina'da kaldım.",
+              "en": "Eight years ago a company in Hamburg offered me a job. I had even bought my ticket, but my mother fell ill and I stayed in Athens."
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Το έχεις μετανιώσει;",
+              "tr": "Pişman oldun mu?",
+              "en": "Have you ever regretted it?"
+            },
+            {
+              "who": "Μανόλης",
+              "el": "Μερικές φορές το σκέφτομαι. Αν είχα δεχτεί τη δουλειά, τώρα θα έμενα στο Αμβούργο, θα μιλούσα γερμανικά και θα είχα περισσότερα λεφτά.",
+              "tr": "Bazen düşünüyorum. İşi kabul etseydim şimdi Hamburg'da yaşıyor, Almanca konuşuyor olurdum ve daha çok param olurdu.",
+              "en": "I think about it sometimes. If I had taken the job, I'd be living in Hamburg now, I'd speak German and I'd have more money."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Και αν δεν είχες μείνει εδώ, ποιος θα μας μάθαινε σκάκι;",
+              "tr": "Burada kalmasaydın bize satranç kim öğretirdi?",
+              "en": "And if you hadn't stayed here, who would be teaching us chess?"
+            },
+            {
+              "who": "Μανόλης",
+              "el": "Μεταξύ μας, δεν το μετανιώνω.",
+              "tr": "Aramızda kalsın, pişman değilim.",
+              "en": "Between you and me, I don't regret it."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Ωραία! Το Σάββατο έχει μια συναυλία στο πάρκο. Γιατί να μην πάμε όλοι μαζί;",
+              "tr": "Güzel! Cumartesi parkta bir konser var. Neden hep birlikte gitmeyelim?",
+              "en": "Lovely! There's a concert in the park on Saturday. Why don't we all go together?"
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Εγώ είμαι υπέρ της ιδέας! Δεν έχω πάει ακόμα σε συναυλία στην Ελλάδα.",
+              "tr": "Ben bu fikirden yanayım! Yunanistan'da henüz hiç konsere gitmedim.",
+              "en": "I'm all for it! I haven't been to a concert in Greece yet."
+            },
+            {
+              "who": "Στέλλα",
+              "el": "Μέσα!",
+              "tr": "Ben varım!",
+              "en": "I'm in!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Diyaloglara göre:",
+          "en": "According to the dialogues:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch12-q-stella",
+            "oknos-b1/ch12-q-friends"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Deneyim ve sonuç: έχω δοκιμάσει",
+        "en": "Experiences and results: έχω δοκιμάσει"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Emre *Δεν έχω ανέβει ποτέ σε βουνό* diyor. Bu zamana **παρακείμενος** (present perfect) denir: *έχω* + değişmeyen bir biçim. Yalnızca *έχω* kişiye göre değişir; ikinci kelime hep **-ει** ile biter. Onu bulmak için gelecek zamanın «o» biçiminden *θα* kelimesini at: *θα δοκιμάσει* → *έχω δοκιμάσει*.\nÜç yerde kullanılır: hayat deneyimi (*ποτέ, πολλές φορές*), sonucu şimdi önemli olan bir iş (*ήδη, κιόλας*, *ακόμα δεν*) ve şimdiye kadar süren bir dönem (*μέχρι τώρα*, olumsuz cümlede *εδώ και*).\n*Δεν* ve kısa zamirler *έχω* kelimesinden önce gelir: *δεν το έχω δει*.",
+          "en": "Emre says *Δεν έχω ανέβει ποτέ σε βουνό*. This is the **παρακείμενος** (present perfect): *έχω* + one fixed form. Only *έχω* changes for the person; the second word always ends in **-ει**. To find it, take the «he/she» form of the future and drop *θα*: *θα δοκιμάσει* → *έχω δοκιμάσει*.\nIt has three main uses: life experience (*ποτέ, πολλές φορές*), an action whose result matters now (*ήδη, κιόλας*, *ακόμα δεν*) and a period reaching up to now (*μέχρι τώρα*, and *εδώ και* in negative sentences).\n*Δεν* and weak pronouns go before *έχω*: *δεν το έχω δει*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "δοκιμάζω"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "έχω δοκιμάσει"
+            ],
+            [
+              "εσύ",
+              "έχεις δοκιμάσει"
+            ],
+            [
+              "αυτός, αυτή, αυτό",
+              "έχει δοκιμάσει"
+            ],
+            [
+              "εμείς",
+              "έχουμε δοκιμάσει"
+            ],
+            [
+              "εσείς",
+              "έχετε δοκιμάσει"
+            ],
+            [
+              "αυτοί, αυτές, αυτά",
+              "έχουν δοκιμάσει"
+            ]
+          ],
+          "note": {
+            "tr": "Sık kullanılan biçimler: *βλέπω → δει, τρώω → φάει, πίνω → πιει, λέω → πει, πάω → πάει, βρίσκω → βρει, ανεβαίνω → ανέβει, έρχομαι → έρθει, συμμετέχω → συμμετάσχει*. *-ομαι* fiillerinde de biçim *-ει* ile biter: *δέχομαι → έχω δεχτεί, κουράζομαι → έχω κουραστεί*.",
+            "en": "Common forms: *βλέπω → δει, τρώω → φάει, πίνω → πιει, λέω → πει, πάω → πάει, βρίσκω → βρει, ανεβαίνω → ανέβει, έρχομαι → έρθει, συμμετέχω → συμμετάσχει*. Verbs in *-ομαι* also end in *-ει* here: *δέχομαι → έχω δεχτεί, κουράζομαι → έχω κουραστεί*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "— Έχεις κάνει ποτέ κατάδυση; — Όχι, δεν έχω κάνει ποτέ.",
+              "tr": "— Hiç dalış yaptın mı? — Hayır, hiç yapmadım.",
+              "en": "— Have you ever been diving? — No, I never have.",
+              "note": {
+                "tr": "*Ποτέ* soruda «hiç», olumsuz cevapta «hiçbir zaman» demek.",
+                "en": "*Ποτέ* means «ever» in a question and «never» in a negative."
+              }
+            },
+            {
+              "el": "Έχω δει αυτή την ταινία τρεις φορές.",
+              "tr": "Bu filmi üç kez gördüm.",
+              "en": "I've seen this film three times."
+            },
+            {
+              "el": "Δεν έχουμε βρει ακόμα εισιτήρια για τη συναυλία.",
+              "tr": "Konser için henüz bilet bulamadık.",
+              "en": "We haven't found tickets for the concert yet."
+            },
+            {
+              "el": "Την Κατερίνα; Δεν την έχω δει εδώ και χρόνια.",
+              "tr": "Katerina mı? Onu yıllardır görmedim.",
+              "en": "Katerina? I haven't seen her for years.",
+              "note": {
+                "tr": "Sıra: *δεν* + *την* + *έχω* + *δει*.",
+                "en": "The order: *δεν* + *την* + *έχω* + *δει*."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Daha önce olmuştu: είχε ήδη αρχίσει",
+        "en": "It had already happened: είχε ήδη αρχίσει"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Stella iki geçmiş olayı sıralıyor: *Όταν έφτασα, ο αγώνας είχε ήδη αρχίσει.* Önce yarış başladı, sonra Stella vardı. Önceki olay **υπερσυντέλικος** (pluperfect) ile söylenir: **είχα** + aynı *-ει* biçimi. Sonraki olay genellikle basit geçmişle (aorist) gelir.\nFarka dikkat et: *Όταν έφτασα, ο αγώνας άρχισε* «Ben varınca yarış başladı» demek; yani başlangıcı kaçırmadım.",
+          "en": "Stella puts two past events in order: *Όταν έφτασα, ο αγώνας είχε ήδη αρχίσει.* The race started first, then she arrived. The earlier event takes the **υπερσυντέλικος** (pluperfect): **είχα** + the same *-ει* form. The later event is usually in the aorist (simple past).\nMind the difference: *Όταν έφτασα, ο αγώνας άρχισε* means the race started when I arrived, so I didn't miss the start."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "αρχίζω"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "είχα αρχίσει"
+            ],
+            [
+              "εσύ",
+              "είχες αρχίσει"
+            ],
+            [
+              "αυτός, αυτή, αυτό",
+              "είχε αρχίσει"
+            ],
+            [
+              "εμείς",
+              "είχαμε αρχίσει"
+            ],
+            [
+              "εσείς",
+              "είχατε αρχίσει"
+            ],
+            [
+              "αυτοί, αυτές, αυτά",
+              "είχαν αρχίσει"
+            ]
+          ],
+          "note": {
+            "tr": "Diğer fiillerde de aynı: *φεύγω → είχα φύγει, τρώω → είχα φάει*. Sık gelen kelimeler: *ήδη, κιόλας* (çoktan), *δεν … ακόμα* (henüz değil), *μέχρι τότε* (o zamana kadar). Olumsuzda ve zamirle sıra aynı: *δεν το είχα δει*.",
+            "en": "Other verbs work the same way: *φεύγω → είχα φύγει, τρώω → είχα φάει*. Frequent companions: *ήδη, κιόλας* (already), *δεν … ακόμα* (not yet), *μέχρι τότε* (until then). Negatives and pronouns go before *είχα*: *δεν το είχα δει*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Όταν τηλεφώνησα στη Μαρίνα, είχε κιόλας φύγει από το γραφείο.",
+              "tr": "Marina'yı aradığımda ofisten çoktan çıkmıştı.",
+              "en": "When I phoned Marina, she had already left the office."
+            },
+            {
+              "el": "Δεν πεινούσα, γιατί είχα φάει στο σπίτι.",
+              "tr": "Aç değildim, çünkü evde yemiştim.",
+              "en": "I wasn't hungry because I had eaten at home."
+            },
+            {
+              "el": "Μέχρι το μεσημέρι είχαμε μοιράσει όλο το νερό.",
+              "tr": "Öğlene kadar bütün suyu dağıtmıştık.",
+              "en": "By midday we had handed out all the water."
+            },
+            {
+              "el": "Ο Εμρέ δεν είχε δουλέψει ποτέ σε μαραθώνιο πριν από την Κυριακή.",
+              "tr": "Emre pazar gününden önce hiç maratonda çalışmamıştı.",
+              "en": "Emre had never worked at a marathon before Sunday."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Hangi geçmiş zaman?",
+        "en": "Which past tense?"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Kendine iki soru sor: Belli bir geçmiş zaman var mı? Olay bitmiş tek bir olay mı, süren ya da tekrarlanan bir şey mi, yoksa başka bir olaydan önce mi?\n*Χθες, πέρσι, πριν από δύο μέρες* gibi bir zaman varsa παρακείμενος **kullanılmaz**: *Πέρσι ξεκίνησα ορειβασία*. Alışkanlık ve arka plan için imperfect gerekir: *πήγαινα για ψάρεμα*.\n*Μόλις* + aorist «az önce» demek: *Μόλις έφτασα*. Cümlenin başında «-ir -mez» anlamına da gelir: *Μόλις τελείωσε ο αγώνας, κάθισα*.\nHâlâ süren bir durum için Yunanca **şimdiki zaman** kullanır: *Παίζω σκάκι εδώ και είκοσι χρόνια*.",
+          "en": "Ask yourself two questions: is there a specific past time? Is it one finished event, something ongoing or repeated, or something earlier than another past event?\nWith a time such as *χθες, πέρσι, πριν από δύο μέρες* the present perfect is **not** used: *Πέρσι ξεκίνησα ορειβασία*. Habits and background need the imperfect: *πήγαινα για ψάρεμα*.\n*Μόλις* + aorist means «just now»: *Μόλις έφτασα* (I've just arrived). At the start of a clause it can also mean «as soon as»: *Μόλις τελείωσε ο αγώνας, κάθισα*.\nFor a situation that is still going on, Greek uses the **present**: *Παίζω σκάκι εδώ και είκοσι χρόνια*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "ne anlatır?",
+              "en": "what it shows"
+            },
+            "παίζω",
+            {
+              "tr": "ipuçları",
+              "en": "clues"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "bitmiş tek olay",
+                "en": "one finished event"
+              },
+              "έπαιξα",
+              "χθες, πέρσι"
+            ],
+            [
+              {
+                "tr": "alışkanlık, süren eylem",
+                "en": "habit, ongoing action"
+              },
+              "έπαιζα",
+              "κάθε, συνήθως, ενώ"
+            ],
+            [
+              {
+                "tr": "deneyim, şimdiki sonuç",
+                "en": "experience, present result"
+              },
+              "έχω παίξει",
+              "ποτέ, μέχρι τώρα"
+            ],
+            [
+              {
+                "tr": "başka bir geçmişten önce",
+                "en": "before another past event"
+              },
+              "είχα παίξει",
+              "πριν, μέχρι τότε"
+            ]
+          ],
+          "note": {
+            "tr": "Yunanca παρακείμενος zamanını az kullanır. Yakın bir olayı sorarken aorist çok doğaldır: *Έφαγες; Τελείωσες;* *Ήδη* ve *κιόλας* her iki zamanla da gelebilir.",
+            "en": "Greek uses the present perfect far less than English. For recent events the aorist is very natural: *Έφαγες; Τελείωσες;* *Ήδη* and *κιόλας* can go with either tense."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Την περασμένη Κυριακή ανέβηκα στην Πάρνηθα.",
+              "tr": "Geçen pazar Parnitha Dağı'na çıktım.",
+              "en": "Last Sunday I went up Mount Parnitha.",
+              "note": {
+                "tr": "Belli zaman: aorist.",
+                "en": "A specific time: aorist."
+              }
+            },
+            {
+              "el": "Όταν ήμουν φοιτήτρια, πήγαινα συχνά στο θέατρο.",
+              "tr": "Öğrenciyken sık sık tiyatroya giderdim.",
+              "en": "When I was a student, I often used to go to the theatre."
+            },
+            {
+              "el": "Ενώ μοίραζα νερό, με πήρε τηλέφωνο η μαμά μου.",
+              "tr": "Ben su dağıtırken annem beni aradı.",
+              "en": "While I was handing out water, my mum phoned me.",
+              "note": {
+                "tr": "Süren eylem (*μοίραζα*) + araya giren olay (*πήρε*).",
+                "en": "An ongoing action (*μοίραζα*) interrupted by an event (*πήρε*)."
+              }
+            },
+            {
+              "el": "Έχω δοκιμάσει πολλά χόμπι, αλλά κανένα δεν μου άρεσε τόσο όσο το σκάκι.",
+              "tr": "Birçok hobi denedim ama hiçbiri satranç kadar hoşuma gitmedi.",
+              "en": "I've tried lots of hobbies, but I didn't like any of them as much as chess."
+            },
+            {
+              "el": "Μόλις γύρισα σπίτι, κατάλαβα ότι είχα ξεχάσει το κινητό μου.",
+              "tr": "Eve döner dönmez cep telefonumu unuttuğumu fark ettim.",
+              "en": "As soon as I got home, I realised I had forgotten my mobile."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Öyle olsaydı: αν είχα δεχτεί…",
+        "en": "If it had been different: αν είχα δεχτεί…"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Manolis olmamış bir şeyi hayal ediyor: *Αν είχα δεχτεί τη δουλειά, τώρα θα έμενα στο Αμβούργο.* İşi kabul etmedi. Koşul kısmında **αν + είχα + -ει** kullanılır.\nSonuç da geçmişte kalıyorsa **θα είχα + -ει**: *θα είχα μείνει*. Sonuç bugünle ilgiliyse **θα + imperfect**: *θα έμενα*.\nKonuşma dilinde iki tarafta da imperfect duyarsın; geçmiş olduğunu *χθες, τότε* gibi kelimeler gösterir. Koşul kısmında *αν* kelimesinden sonra asla *θα* gelmez. (*Δεν ξέρω αν θα έρθει* cümlesindeki *αν* ise «gelip gelmeyeceğini» sorar; o başka bir yapı.)",
+          "en": "Manolis imagines something that did not happen: *Αν είχα δεχτεί τη δουλειά, τώρα θα έμενα στο Αμβούργο.* He did not take the job. The condition uses **αν + είχα + -ει**.\nIf the result is also in the past, use **θα είχα + -ει**: *θα είχα μείνει*. If the result concerns today, use **θα + imperfect**: *θα έμενα*.\nIn speech you also hear the imperfect on both sides; words such as *χθες, τότε* show that it is about the past. In the «if» half, *θα* never follows *αν*. (In *δεν ξέρω αν θα έρθει*, *αν* means «whether»: that is a different structure.)"
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "koşul",
+              "en": "condition"
+            },
+            {
+              "tr": "sonuç",
+              "en": "result"
+            },
+            {
+              "tr": "sonuç ne zaman?",
+              "en": "when is the result?"
+            }
+          ],
+          "rows": [
+            [
+              "αν είχα δεχτεί",
+              "θα είχα μείνει",
+              {
+                "tr": "geçmişte",
+                "en": "in the past"
+              }
+            ],
+            [
+              "αν είχα δεχτεί",
+              "θα έμενα",
+              {
+                "tr": "şimdi",
+                "en": "now"
+              }
+            ],
+            [
+              "αν πήγαινες χθες",
+              "θα διασκέδαζες",
+              {
+                "tr": "geçmişte (konuşma dili)",
+                "en": "in the past (spoken)"
+              }
+            ],
+            [
+              "αν δεν είχα αργήσει",
+              "δεν θα είχα τρέξει",
+              {
+                "tr": "geçmişte, olumsuz",
+                "en": "in the past, negative"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "*Ξέρω* ve *είμαι* fiillerinin *-ει* biçimi yok; imperfect kullan: *αν ήξερα, αν ήμουν*. Kısa zamir *είχα* önüne, *θα* ile fiilin arasına girer: *αν το είχα δει, θα σου το είχα πει*.",
+            "en": "*Ξέρω* and *είμαι* have no *-ει* form, so use the imperfect: *αν ήξερα, αν ήμουν*. Weak pronouns go before *είχα*, and between *θα* and the verb: *αν το είχα δει, θα σου το είχα πει*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Αν είχα φύγει νωρίτερα, δεν θα είχα αργήσει.",
+              "tr": "Daha erken çıksaydım geç kalmazdım.",
+              "en": "If I had left earlier, I wouldn't have been late."
+            },
+            {
+              "el": "Αν είχες έρθει στη συναυλία, θα είχες διασκεδάσει πολύ.",
+              "tr": "Konsere gelseydin çok eğlenirdin.",
+              "en": "If you had come to the concert, you would have had a great time."
+            },
+            {
+              "el": "Αν είχα μάθει γερμανικά, τώρα θα δούλευα στο Βερολίνο.",
+              "tr": "Almanca öğrenmiş olsaydım şimdi Berlin'de çalışıyor olurdum.",
+              "en": "If I had learnt German, I would be working in Berlin now.",
+              "note": {
+                "tr": "Geçmişteki koşul, bugünkü sonuç.",
+                "en": "A past condition with a present result."
+              }
+            },
+            {
+              "el": "Αν το ήξερα, θα σου το είχα πει.",
+              "tr": "Bilseydim sana söylerdim.",
+              "en": "If I had known, I would have told you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "-in hâli alan edatlar: εξαιτίας της ζέστης",
+        "en": "Prepositions with the genitive: εξαιτίας της ζέστης"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Yunancada edatların çoğundan sonra -i hâli (accusative) gelir. Birkaçı ise **-in hâli** (genitive) ister. Artikel *του, της, του*, çoğulda *των* olur: *εξαιτίας **της** ζέστης*, *μεταξύ **των** εθελοντών*.\n*Εξαιτίας* ve *λόγω* «yüzünden, nedeniyle» demek. *Εξαιτίας* çoğunlukla kötü bir sonucun sebebini söyler; *λόγω* daha tarafsız ve resmîdir.\n*Κατά τη διάρκεια* «sırasında, boyunca» demek ve ardından gelen isim -in hâline girer: *κατά τη διάρκεια **του αγώνα***. Tek başına *κατά* + genitive ise «karşı» demek: *κατά της ιδέας*; tersi *υπέρ*.",
+          "en": "Most Greek prepositions take the accusative. A few take the **genitive**, with the article *του, της, του*, plural *των*: *εξαιτίας **της** ζέστης*, *μεταξύ **των** εθελοντών*.\n*Εξαιτίας* and *λόγω* both mean «because of». *Εξαιτίας* often names the cause of something bad; *λόγω* is more neutral and formal.\n*Κατά τη διάρκεια* means «during», and the noun after it is genitive: *κατά τη διάρκεια **του αγώνα***. *Κατά* + genitive on its own means «against»: *κατά της ιδέας*; its opposite is *υπέρ*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "anlam",
+              "en": "meaning"
+            },
+            {
+              "tr": "isimle",
+              "en": "with a noun"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "sırasında",
+                "en": "during"
+              },
+              "κατά τη διάρκεια του αγώνα"
+            ],
+            [
+              {
+                "tr": "yüzünden",
+                "en": "because of"
+              },
+              "εξαιτίας της ζέστης"
+            ],
+            [
+              {
+                "tr": "nedeniyle",
+                "en": "owing to"
+              },
+              "λόγω του μαραθωνίου"
+            ],
+            [
+              {
+                "tr": "arasında",
+                "en": "between, among"
+              },
+              "μεταξύ των εθελοντών"
+            ],
+            [
+              {
+                "tr": "lehinde",
+                "en": "in favour of"
+              },
+              "υπέρ της ιδέας"
+            ],
+            [
+              {
+                "tr": "karşı",
+                "en": "against"
+              },
+              "κατά της ιδέας"
+            ]
+          ],
+          "note": {
+            "tr": "Kişi zamiriyle: *εξαιτίας μου, μεταξύ μας, υπέρ του*. *Λόγω* zamir almaz: «λόγω σου» yanlış, *εξαιτίας σου* doğru. *Ο μαραθώνιος* kelimesinde -in hâlinde vurgu kayar: *του μαραθωνίου*.",
+            "en": "With pronouns: *εξαιτίας μου, μεταξύ μας, υπέρ του*. *Λόγω* takes no pronoun: «λόγω σου» is wrong, say *εξαιτίας σου*. In *ο μαραθώνιος* the stress moves in the genitive: *του μαραθωνίου*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Κατά τη διάρκεια της συναυλίας έκλεισα το κινητό μου.",
+              "tr": "Konser sırasında cep telefonumu kapattım.",
+              "en": "I switched off my mobile during the concert."
+            },
+            {
+              "el": "Λόγω του μαραθωνίου πολλοί δρόμοι ήταν κλειστοί.",
+              "tr": "Maraton nedeniyle birçok yol kapalıydı.",
+              "en": "Many roads were closed owing to the marathon."
+            },
+            {
+              "el": "Εξαιτίας σου έχασα το λεωφορείο!",
+              "tr": "Senin yüzünden otobüsü kaçırdım!",
+              "en": "Because of you I missed the bus!"
+            },
+            {
+              "el": "Μεταξύ των εθελοντών υπήρχαν πολλοί φοιτητές.",
+              "tr": "Gönüllüler arasında çok sayıda üniversite öğrencisi vardı.",
+              "en": "There were many students among the volunteers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b1/ch12-chobi",
+            "oknos-b1/ch12-eleftheros",
+            "oknos-b1/ch09-ethelontis",
+            "oknos-b1/ch12-empeiria",
+            "oknos-b1/ch12-drastiriotita",
+            "oknos-b1/ch12-oreivasia",
+            "oknos-b1/ch12-psarema",
+            "oknos-b1/ch12-katadysi",
+            "oknos-b1/ch12-skaki",
+            "oknos-b1/ch12-theatro",
+            "oknos-b1/ch12-synavlia",
+            "oknos-b1/ch12-symmetecho",
+            "oknos-b1/ch03-dokimazo",
+            "oknos-b1/ch12-diaskedazo",
+            "oknos-b1/ch12-dechomai",
+            "oknos-b1/ch12-marathonios",
+            "oknos-b1/ch12-agonas",
+            "oknos-b1/ch12-dromeas",
+            "oknos-b1/ch12-zesti",
+            "oknos-b1/ch12-diarkeia",
+            "oknos-b1/ch12-exaitias",
+            "oknos-b1/ch12-idi",
+            "oknos-b1/ch12-akoma",
+            "oknos-b1/ch12-kiolas",
+            "oknos-b1/ch12-molis"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**-mişti tanıdık gelir, -miş ise yanıltır.** *Είχε αρχίσει* çoğu zaman «başlamıştı» demek. «Gelseydin, eğlenirdin» de *Αν είχες έρθει, θα είχες διασκεδάσει* olur. Ama *έχω* + *-ει*, Türkçedeki **-miş gibi duyum bildirmez**: *Έχει φύγει* «gitmiş (diyorlar)» değil, «gitti, şu an yok» demek. Duyduğun bir şeyi aktarırken *λένε ότι* de: *Λένε ότι ο Νίκος παντρεύτηκε*. «Hiç gittin mi?» ise *Έχεις πάει ποτέ;*",
+          "en": "**Greek is thriftier with the perfect than English.** «I've seen him yesterday» is wrong in both languages, but Greek also prefers the aorist where English says «Have you eaten?»: *Έφαγες;* And «I've lived in Athens for three years» is a **present** in Greek: *Μένω στην Αθήνα εδώ και τρία χρόνια*. The pluperfect and the past «if» work much like English: *Αν είχες έρθει, θα είχες διασκεδάσει*, but *θα* never goes in the «if» half."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**İkinci kelime hep -ει.** Yanlış: «έχω πήγα», «έχουμε δούμε», «είχα γράφει». Doğrusu: *έχω πάει, έχουμε δει, είχα γράψει*. Zamir araya girmez: «έχω το δει» değil, *το έχω δει*. Koşulda *θα* yok: «αν θα είχα χρόνο» değil, *αν είχα χρόνο*. Belli zamanla aorist: «χθες έχω πάει» değil, *χθες πήγα*.",
+          "en": "**The second word always ends in -ει.** Wrong: «έχω πήγα», «έχουμε δούμε», «είχα γράφει». Right: *έχω πάει, έχουμε δει, είχα γράψει*. No pronoun in the middle: not «έχω το δει» but *το έχω δει*. No *θα* in the condition: not «αν θα είχα χρόνο» but *αν είχα χρόνο*. With a specific time use the aorist: not «χθες έχω πάει» but *χθες πήγα*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda: konuşmayı dinleyip tabloyu doldurmak.** İki ya da daha çok kişi ne yaptığını anlatır; sen «kim neyi yapmış?» tablosunu doldurursun. Dinlemeden önce satırları ve sütunları oku. Şunlara kulak ver: *ποτέ, όχι ακόμα, ούτε εγώ, κι εγώ*. Tuzak çoğu zaman gerçekleşmeyen şeydir: *θέλω να δοκιμάσω* ya da *είχα αγοράσει εισιτήριο, αλλά δεν πήγα* «yaptı» sayılmaz.",
+          "en": "**In the exam: completing a table from a discussion.** Two or more people talk about what they have done, and you fill in who has done what. Read the rows and columns before you listen. Listen for *ποτέ, όχι ακόμα, ούτε εγώ, κι εγώ*. The trap is often something that never happened: *θέλω να δοκιμάσω* or *είχα αγοράσει εισιτήριο, αλλά δεν πήγα* does not count as done.",
+          "exam_task": "b1keg.listening.compare"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch12-try-perfect",
+            "oknos-b1/ch12-try-pluperfect",
+            "oknos-b1/ch12-try-tense",
+            "oknos-b1/ch12-try-conditional",
+            "oknos-b1/ch12-try-genitive"
+          ]
+        }
+      ]
+    }
+  ]
+}

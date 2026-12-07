@@ -1,0 +1,1036 @@
+{
+  "id": "oknos-b2.b2-11",
+  "curriculum": "oknos-b2",
+  "stage": "b2-11",
+  "level": "B2",
+  "title": {
+    "tr": "İnternette ve hayatta arkadaşlar: karşılaştırma ve hitap",
+    "en": "Friends online and off: comparing and addressing people"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde insanları, arkadaşlıkları ve iletişim biçimlerini karşılaştıracaksın. Gerekçe göstererek katılacak ya da karşı çıkacak, birine nasıl hissettiğini soracak, yardım önerecek ve teşekkür edeceksin.\n\nAnahtar nokta: karşılaştırmada **ya** *πιο* kullanırsın **ya da** *-τερος* ekini, ikisini birden değil. İkinci taraf çoğunlukla **από** ve -i hâliyle (αιτιατική) gelir: *καλύτερος από τον Νίκο*.",
+          "en": "In this chapter you will compare people, friendships and ways of communicating. You will agree and disagree with reasons, ask how someone feels, offer help and say thank you.\n\nThe key point: to compare, use **either** *πιο* **or** the ending *-τερος*, never both. The second side usually follows **από** in the accusative: *καλύτερος από τον Νίκο*."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Okumadan önce kendi arkadaşlarını düşün ve yüksek sesle cevap ver:\n*Με ποιον φίλο σου μιλάς πιο συχνά;*\n*Προτιμάς να γράφεις μηνύματα ή να μιλάς από κοντά (yüz yüze);*\n*Έχεις μαλώσει ποτέ με κάποιον εξαιτίας ενός μηνύματος;*",
+          "en": "Before you read, think about your own friends and answer aloud:\n*Με ποιον φίλο σου μιλάς πιο συχνά;*\n*Προτιμάς να γράφεις μηνύματα ή να μιλάς από κοντά (face to face);*\n*Έχεις μαλώσει ποτέ με κάποιον εξαιτίας ενός μηνύματος;*"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Kısa bir mesaj, uzun bir küslük",
+        "en": "A short message, a long silence"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Atina'da bir grup arkadaş cumartesi günü plaj temizliği yapacak. Önce mesajlaşma grubunu oku. [[γερός]] «sağlam» demek; «[[ηρεμία]]!» de «sakin olun!» anlamında.",
+          "en": "A group of friends in Athens are going to clean a beach on Saturday. First read their group chat. [[γερός]] means sturdy; «[[ηρεμία]]!» means «calm down!»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Cuma akşamı, «Καθαρή παραλία» adlı mesajlaşma grubu.",
+            "en": "Friday evening, a group chat called «Καθαρή παραλία» (Clean beach)."
+          },
+          "lines": [
+            {
+              "who": "Δανάη",
+              "el": "Καλησπέρα σε όλους! Αύριο στις δέκα έχουμε καθαρισμό στην πολυαγαπημένη μας παραλία, στη Βάρκιζα. Φέτος η ομάδα εθελοντών είναι μεγαλύτερη από ποτέ: δεκαοχτώ άτομα!",
+              "tr": "Herkese iyi akşamlar! Yarın saat onda çok sevdiğimiz plajda, Varkiza'da temizlik yapıyoruz. Bu yıl gönüllü ekibi her zamankinden büyük: on sekiz kişi!",
+              "en": "Good evening, everyone! Tomorrow at ten we're doing a clean-up on our much-loved beach in Varkiza. This year the volunteer team is bigger than ever: eighteen people!"
+            },
+            {
+              "who": "Λευτέρης",
+              "el": "Τέλεια! Πέρσι ήμασταν πολύ λιγότεροι. Θα φέρω ολοκαίνουργιες σακούλες, πιο γερές από τις περσινές. Το μέγιστο βάρος για κάθε σακούλα είναι πέντε κιλά.",
+              "tr": "Harika! Geçen yıl çok daha azdık. Yepyeni torbalar getireceğim, geçen yılkilerden daha sağlam. Her torba için azami ağırlık beş kilo.",
+              "en": "Great! Last year there were far fewer of us. I'll bring brand-new bags, sturdier than last year's. The maximum weight for each bag is five kilos."
+            },
+            {
+              "who": "Δανάη",
+              "el": "Πέτρο, θα φέρεις κι εσύ γάντια, όπως πέρσι;",
+              "tr": "Petro, sen de geçen yılki gibi eldiven getirecek misin?",
+              "en": "Petros, will you bring gloves too, like last year?"
+            },
+            {
+              "who": "Πέτρος",
+              "el": "Ό,τι θες.",
+              "tr": "Nasıl istersen.",
+              "en": "Whatever you want."
+            },
+            {
+              "who": "Δανάη",
+              "el": "Τι θα πει «ό,τι θες»; Αν δεν θέλεις να έρθεις, καλύτερα να το πεις καθαρά παρά να απαντάς έτσι.",
+              "tr": "«Nasıl istersen» ne demek? Gelmek istemiyorsan böyle cevap vereceğine açıkça söylesen daha iyi.",
+              "en": "What's «whatever you want» supposed to mean? If you don't want to come, it's better to say so clearly than to answer like that."
+            },
+            {
+              "who": "Λευτέρης",
+              "el": "Παιδιά, ηρεμία! Στην οθόνη όλα ακούγονται χειρότερα απ' ό,τι είναι.",
+              "tr": "Arkadaşlar, sakin olun! Ekranda her şey kulağa olduğundan daha kötü geliyor.",
+              "en": "Guys, calm down! On a screen everything sounds worse than it is."
+            },
+            {
+              "who": "Δανάη",
+              "el": "Εντάξει, Πέτρο. Δεν χρειάζεται να κουραστείς.",
+              "tr": "Peki Petro. Zahmet etmene gerek yok.",
+              "en": "Fine, Petros. No need to trouble yourself."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Petros bir daha yazmıyor. Ertesi gün plajda yüz yüze geliyorlar. [[αχώριστοι]] ayrılmaz ikili, [[παλικάρι]] delikanlı, [[κερνάω]] ısmarlarım, [[τα βρήκατε]] barıştınız demek. *Να 'σαι καλά* (sağ ol) teşekküre cevap olarak kullanılan bir kalıp.",
+          "en": "Petros doesn't write again. The next day they meet face to face on the beach. [[αχώριστοι]] means inseparable, [[παλικάρι]] young man, [[κερνάω]] I'm paying (my treat), [[τα βρήκατε]] you've made it up. *Να 'σαι καλά* (bless you) is a set reply to thanks."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Cumartesi sabahı, Varkiza plajı. Bayan Varvara mahalleden emekli bir komşu ve ekibin en yaşlı gönüllüsü.",
+            "en": "Saturday morning on Varkiza beach. Mrs Varvara is a retired neighbour and the oldest volunteer in the team."
+          },
+          "lines": [
+            {
+              "who": "Βαρβάρα",
+              "el": "Δανάη, καλή μου, πώς είμαστε σήμερα; Δεν κοιμηθήκαμε καλά, ε;",
+              "tr": "Danai, canım, bugün nasılız bakalım? İyi uyuyamamışız, ha?",
+              "en": "Danai, my dear, how are we today? We didn't sleep well, did we?"
+            },
+            {
+              "who": "Δανάη",
+              "el": "Όχι και τόσο καλά, κυρία Βαρβάρα. Μάλωσα με τον Πέτρο στην ομαδική συνομιλία.",
+              "tr": "Pek iyi değil, Varvara Hanım. Grup sohbetinde Petros'la tartıştım.",
+              "en": "Not too well, Mrs Varvara. I had a row with Petros in the group chat."
+            },
+            {
+              "who": "Βαρβάρα",
+              "el": "Εσείς οι δύο; Ήσασταν αχώριστοι! Αλλά λένε ότι με τα μηνύματα μαλώνεις πολύ πιο εύκολα παρά από κοντά.",
+              "tr": "Siz ikiniz mi? Ayrılmaz ikiliydiniz! Ama derler ki insan mesajla, yüz yüze olduğundan çok daha kolay kavga eder.",
+              "en": "You two? You were inseparable! But they say you quarrel much more easily by message than face to face."
+            },
+            {
+              "who": "Πέτρος",
+              "el": "Καλημέρα. Έφερα τα γάντια.",
+              "tr": "Günaydın. Eldivenleri getirdim.",
+              "en": "Good morning. I've brought the gloves."
+            },
+            {
+              "who": "Δανάη",
+              "el": "Ευχαριστώ. Νόμιζα ότι δεν θα έρθεις. Πώς είσαι;",
+              "tr": "Teşekkürler. Gelmeyeceksin sanıyordum. Nasılsın?",
+              "en": "Thanks. I thought you wouldn't come. How are you?"
+            },
+            {
+              "who": "Πέτρος",
+              "el": "Τώρα καλύτερα. Χθες, όταν σου έγραψα, ήμουν στο νοσοκομείο με τον πατέρα μου. Δεν ήταν κάτι σοβαρό και έχει ήδη γυρίσει σπίτι.",
+              "tr": "Şimdi daha iyiyim. Dün sana yazdığımda babamla hastanedeydim. Ciddi bir şey değilmiş, eve döndü bile.",
+              "en": "Better now. Yesterday, when I wrote to you, I was at the hospital with my father. It was nothing serious and he's already back home."
+            },
+            {
+              "who": "Δανάη",
+              "el": "Στο νοσοκομείο; Και γιατί δεν μου είπες τίποτα; Είσαι ο πιο κοντινός μου φίλος!",
+              "tr": "Hastanede mi? Neden bana hiçbir şey söylemedin? Sen benim en yakın arkadaşımsın!",
+              "en": "At the hospital? And why didn't you tell me anything? You're my closest friend!"
+            },
+            {
+              "who": "Πέτρος",
+              "el": "Δεν ήθελα να ανησυχήσεις. Και όσο πιο αγχωμένος είμαι, τόσο λιγότερο γράφω.",
+              "tr": "Endişelenmeni istemedim. Hem ne kadar gergin olursam o kadar az yazarım.",
+              "en": "I didn't want you to worry. And the more stressed I am, the less I write."
+            },
+            {
+              "who": "Δανάη",
+              "el": "Κι εγώ διάβασα το μήνυμά σου με τον χειρότερο τόνο που μπορούσα να φανταστώ. Συγγνώμη.",
+              "tr": "Ben de mesajını aklıma gelebilecek en kötü tonla okudum. Özür dilerim.",
+              "en": "And I read your message in the worst tone I could imagine. I'm sorry."
+            },
+            {
+              "who": "Πέτρος",
+              "el": "Συγγνώμη κι από μένα. Από κοντά βλέπεις το πρόσωπο του άλλου, ακούς τη φωνή του. Στην οθόνη δεν έχεις τίποτα από αυτά.",
+              "tr": "Ben de özür dilerim. Yüz yüzeyken karşındakinin yüzünü görürsün, sesini duyarsın. Ekranda bunların hiçbiri yok.",
+              "en": "I'm sorry too. Face to face you see the other person's face, you hear their voice. On a screen you have none of that."
+            },
+            {
+              "who": "Δανάη",
+              "el": "Σωστά. Εγώ όμως τα προβλήματά μου τα εκμυστηρεύομαι πιο εύκολα με μήνυμα απ' ό,τι από κοντά.",
+              "tr": "Doğru. Ama ben dertlerimi mesajla, yüz yüze olduğundan daha kolay açıyorum.",
+              "en": "True. But I confide my problems more easily by message than face to face."
+            },
+            {
+              "who": "Πέτρος",
+              "el": "Εγώ το αντίθετο: τα σοβαρά τα συζητάω καλύτερα όταν σε βλέπω.",
+              "tr": "Ben tam tersi: ciddi şeyleri seni görürken daha iyi konuşuyorum.",
+              "en": "I'm the opposite: I talk about serious things better when I can see you."
+            },
+            {
+              "who": "Δανάη",
+              "el": "Τότε πρέπει να βρισκόμαστε συχνότερα. Από τον Σεπτέμβριο έχουμε βρεθεί ελάχιστα, ενώ παλιά βλεπόμασταν συχνότατα. Τι λες να πάμε για καφέ μετά;",
+              "tr": "O zaman daha sık buluşmalıyız. Eylülden beri çok az görüştük, oysa eskiden çok sık görüşürdük. Sonra kahveye gitmeye ne dersin?",
+              "en": "Then we should meet more often. Since September we've hardly met, whereas we used to see each other very often. How about going for a coffee afterwards?"
+            },
+            {
+              "who": "Πέτρος",
+              "el": "Με μεγάλη μου ευχαρίστηση. Και κερνάω εγώ.",
+              "tr": "Büyük bir zevkle. Üstelik benden.",
+              "en": "With great pleasure. And it's my treat."
+            },
+            {
+              "who": "Λευτέρης",
+              "el": "Πέτρο, φίλε μου, επιτέλους! Τα βρήκατε, βλέπω. Εγώ έγινα κατακόκκινος από τον ήλιο, αλλά γέμισα τρεις σακούλες.",
+              "tr": "Petro, dostum, nihayet! Barışmışsınız bakıyorum. Ben güneşten kıpkırmızı oldum ama üç torba doldurdum.",
+              "en": "Petros, my friend, at last! You've made it up, I see. I've gone bright red from the sun, but I've filled three bags."
+            },
+            {
+              "who": "Δανάη",
+              "el": "Φίλοι μου, εθελοντές και εθελόντριες, σας ευχαριστούμε πολύ! Χωρίς εσάς η παραλία δεν θα ήταν τόσο καθαρή όσο είναι τώρα. Είναι πανέμορφη!",
+              "tr": "Arkadaşlar, sevgili gönüllüler, çok teşekkür ederiz! Siz olmasaydınız plaj şimdiki kadar temiz olmazdı. Muhteşem görünüyor!",
+              "en": "My friends, volunteers, thank you very much! Without you the beach wouldn't be as clean as it is now. It's gorgeous!"
+            },
+            {
+              "who": "Πέτρος",
+              "el": "Κυρία Βαρβάρα, θέλετε να σας πάω σπίτι με το αυτοκίνητο;",
+              "tr": "Varvara Hanım, sizi arabayla eve bırakayım mı?",
+              "en": "Mrs Varvara, would you like me to drive you home?"
+            },
+            {
+              "who": "Βαρβάρα",
+              "el": "Να 'σαι καλά, παλικάρι μου. Και του χρόνου, παιδιά μου!",
+              "tr": "Sağ ol aslanım. Seneye yine, çocuklarım!",
+              "en": "Bless you, young man. Same again next year, my dears!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Tartışırken, hâl hatır sorarken ve yardım önerirken işine yarayacak cümleler. *Ας κανονίσουμε* («… ayarlayalım») ve diyalogdaki *Τι λες να…;* («… ne dersin?») şimdilik kalıp olarak öğren; *ας* yapısı B2 · 12 bölümünde gelecek.",
+          "en": "Useful sentences for discussing, asking how someone is and offering help. *Ας κανονίσουμε* (let's arrange) and *Τι λες να…;* (how about …?) from the dialogue are set phrases for now; *ας* comes in B2 · 12."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Συμφωνώ μαζί σου, αλλά μόνο εν μέρει.",
+              "tr": "Sana katılıyorum ama yalnızca kısmen.",
+              "en": "I agree with you, but only partly."
+            },
+            {
+              "el": "Δεν νομίζω ότι έχεις δίκιο, γιατί από κοντά καταλαβαίνεις καλύτερα τον άλλο.",
+              "tr": "Haklı olduğunu sanmıyorum, çünkü yüz yüzeyken karşındakini daha iyi anlarsın.",
+              "en": "I don't think you're right, because face to face you understand the other person better."
+            },
+            {
+              "el": "Εσύ τι λες; Δεν συμφωνείς;",
+              "tr": "Sen ne diyorsun? Katılmıyor musun?",
+              "en": "What do you think? Don't you agree?"
+            },
+            {
+              "el": "Σε βλέπω στενοχωρημένο. Τι συμβαίνει;",
+              "tr": "Seni üzgün görüyorum. Ne oluyor?",
+              "en": "You look upset. What's going on?"
+            },
+            {
+              "el": "Θέλεις να σε βοηθήσω;",
+              "tr": "Sana yardım edeyim mi?",
+              "en": "Would you like me to help you?"
+            },
+            {
+              "el": "Ας κανονίσουμε έναν καθαρισμό και τον Ιούνιο.",
+              "tr": "Haziranda da bir temizlik ayarlayalım.",
+              "en": "Let's arrange a clean-up in June too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metne göre:",
+          "en": "According to the text:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch11-q-why",
+            "oknos-b2/ch11-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Sıfatlarda üstünlük: καλύτερος, ο καλύτερος, άριστος",
+        "en": "Comparing adjectives: καλύτερος, ο καλύτερος, άριστος"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**Daha …** demenin iki yolu var: *πιο ψηλός* ya da tek sözcükle *ψηλότερος*. Ek, sıfatın sonuna göre değişir: **-ος → -ότερος**, **-ύς → -ύτερος**, **-ής → -έστερος**.\n\n**En …** için artikel eklersin: *ο πιο ψηλός* = *ο ψηλότερος*. Grubu *από* ile ya da -in hâliyle söylersin: *ο καλύτερος απ' όλους*, *ο καλύτερος της τάξης*.\n\nKarşılaştırma olmadan **çok, son derece …** demek için *πολύ ωραίος* ya da *ωραιότατος* dersin. Sık kullanılan birkaç sıfat düzensizdir.",
+          "en": "There are two ways to say **more …** / **-er**: *πιο ψηλός* or the single word *ψηλότερος*. The ending depends on the adjective: **-ος → -ότερος**, **-ύς → -ύτερος**, **-ής → -έστερος**.\n\nFor **the most …**, add the article: *ο πιο ψηλός* = *ο ψηλότερος*. Name the group with *από* or the genitive: *ο καλύτερος απ' όλους*, *ο καλύτερος της τάξης*.\n\nTo say **very, extremely …** with no comparison, use *πολύ ωραίος* or *ωραιότατος*. A few very common adjectives are irregular."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Düzenli sıfatlar",
+            "en": "Regular adjectives"
+          },
+          "head": [
+            {
+              "tr": "sıfat",
+              "en": "adjective"
+            },
+            {
+              "tr": "daha …",
+              "en": "more …"
+            },
+            {
+              "tr": "son derece …",
+              "en": "extremely …"
+            }
+          ],
+          "rows": [
+            [
+              "ψηλός",
+              "ψηλότερος",
+              "ψηλότατος"
+            ],
+            [
+              "βαθύς",
+              "βαθύτερος",
+              "βαθύτατος"
+            ],
+            [
+              "ακριβής",
+              "ακριβέστερος",
+              "ακριβέστατος"
+            ],
+            [
+              "δημοφιλής",
+              "δημοφιλέστερος",
+              "δημοφιλέστατος"
+            ]
+          ],
+          "note": {
+            "tr": "Tek sözcüklü biçimlerin hepsi *-ος, -η, -ο* gibi çekilir: *βαθύς*, ama *η βαθύτερη*, *το βαθύτερο*.",
+            "en": "All the one-word forms decline like *-ος, -η, -ο* adjectives: *βαθύς*, but *η βαθύτερη*, *το βαθύτερο*."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Düzensiz sıfatlar",
+            "en": "Irregular adjectives"
+          },
+          "head": [
+            {
+              "tr": "sıfat",
+              "en": "adjective"
+            },
+            {
+              "tr": "daha …",
+              "en": "comparative"
+            },
+            {
+              "tr": "en üst derece",
+              "en": "superlative"
+            }
+          ],
+          "rows": [
+            [
+              "καλός",
+              "καλύτερος",
+              "άριστος"
+            ],
+            [
+              "κακός",
+              "χειρότερος",
+              "κάκιστος"
+            ],
+            [
+              "μεγάλος",
+              "μεγαλύτερος",
+              "μέγιστος"
+            ],
+            [
+              "μικρός",
+              "μικρότερος",
+              "ελάχιστος"
+            ],
+            [
+              "λίγος",
+              "λιγότερος",
+              "ελάχιστος"
+            ],
+            [
+              "πολύς",
+              "περισσότερος",
+              "—"
+            ],
+            [
+              "απλός",
+              "απλούστερος",
+              "απλούστατος"
+            ]
+          ],
+          "note": {
+            "tr": "*Μέγιστος* ve *ελάχιστος* biraz resmîdir; günlük dilde *πολύ μεγάλος*, *πολύ μικρός* daha sık duyulur. Bazı biçimlerin yalın sıfatı yoktur: *ανώτερος* (üstün), *κατώτερος* (aşağı), *προτιμότερος* (tercih edilir).",
+            "en": "*Μέγιστος* and *ελάχιστος* sound rather formal; in everyday speech *πολύ μεγάλος*, *πολύ μικρός* are more common. Some forms have no basic adjective: *ανώτερος* (superior), *κατώτερος* (inferior), *προτιμότερος* (preferable)."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ο Λευτέρης είναι ο πιο κοντινός μου γείτονας.",
+              "tr": "Lefteris en yakın komşum.",
+              "en": "Lefteris is my nearest neighbour."
+            },
+            {
+              "el": "Αυτή ήταν η χειρότερη εβδομάδα του μήνα.",
+              "tr": "Bu, ayın en kötü haftasıydı.",
+              "en": "This was the worst week of the month."
+            },
+            {
+              "el": "Η ασφάλεια των εθελοντών είναι μέγιστης σημασίας.",
+              "tr": "Gönüllülerin güvenliği son derece önemli.",
+              "en": "The volunteers' safety is of the utmost importance."
+            },
+            {
+              "el": "Με ελάχιστα χρήματα οργανώσαμε μια ωραιότατη γιορτή.",
+              "tr": "Çok az parayla çok güzel bir şenlik düzenledik.",
+              "en": "With very little money we organised a lovely party."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "İkinci taraf: από, από ό,τι, παρά, τόσο … όσο",
+        "en": "The second side: από, από ό,τι, παρά, τόσο … όσο"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bir **ad ya da zamir** geliyorsa **από** + -i hâli: *από τον Πέτρο*, *από μένα*.\n\nArkasından **cümle**, **edatlı bir söz** ya da **zarf** geliyorsa **από ό,τι** (kısaca *απ' ό,τι*): *απ' ό,τι νόμιζα*, *απ' ό,τι στην Αθήνα*, *απ' ό,τι πέρσι*.\n\nİki eylemi karşılaştırırken **παρά να**: *Προτιμώ να περπατήσω παρά να περιμένω.* *Παρά*, edatlı bir sözden önce *από ό,τι* yerine de geçebilir: *πιο εύκολα παρά από κοντά*.\n\nEşitlik için **τόσο … όσο** (… kadar), orantı için **όσο … τόσο** (ne kadar … o kadar). Farkın büyüklüğünü **λίγο, πολύ, ακόμα** ile gösterirsin.",
+          "en": "Before a **noun or pronoun**, use **από** + accusative: *από τον Πέτρο*, *από μένα*.\n\nBefore a **clause**, a **prepositional phrase** or an **adverb**, use **από ό,τι** (short *απ' ό,τι*): *απ' ό,τι νόμιζα*, *απ' ό,τι στην Αθήνα*, *απ' ό,τι πέρσι*.\n\nTo compare two actions, use **παρά να**: *Προτιμώ να περπατήσω παρά να περιμένω.* Before a prepositional phrase, *παρά* can also stand in for *από ό,τι*: *πιο εύκολα παρά από κοντά*.\n\nFor equality use **τόσο … όσο** (as … as), for proportion **όσο … τόσο** (the more … the more). Show the size of the difference with **λίγο, πολύ, ακόμα**."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "yapı",
+              "en": "pattern"
+            },
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              "από",
+              {
+                "tr": "-den (daha)",
+                "en": "than (+ noun)"
+              },
+              "πιο ψηλός από μένα"
+            ],
+            [
+              "από ό,τι",
+              {
+                "tr": "-diğinden, -dekinden",
+                "en": "than (+ clause, phrase)"
+              },
+              "καλύτερα απ' ό,τι πέρσι"
+            ],
+            [
+              "παρά",
+              {
+                "tr": "-mektense",
+                "en": "rather than"
+              },
+              "να μιλήσω παρά να γράψω"
+            ],
+            [
+              "τόσο … όσο",
+              {
+                "tr": "… kadar",
+                "en": "as … as"
+              },
+              "τόσο καλός όσο εσύ"
+            ],
+            [
+              "όσο … τόσο",
+              {
+                "tr": "ne kadar … o kadar",
+                "en": "the more … the more"
+              },
+              "όσο πιο νωρίς, τόσο καλύτερα"
+            ],
+            [
+              "πολύ / λίγο πιο",
+              {
+                "tr": "çok / biraz daha",
+                "en": "much / a bit more"
+              },
+              "λίγο πιο αργά"
+            ]
+          ],
+          "note": {
+            "tr": "*Ό,τι* virgülle yazılır; virgülsüz *ότι* «-diğini» anlamındaki bağlaçtır. Tek sözcüklü biçimden sonra kısa zamir de gelebilir, o zaman ikinci bir vurgu işareti konur: *μεγαλύτερός μου* = benden büyük.",
+            "en": "*Ό,τι* is written with a comma; *ότι* without it means «that». After a one-word comparative you can use a short pronoun, and a second accent appears: *μεγαλύτερός μου* = older than me."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Η Δανάη είναι δύο χρόνια μεγαλύτερή μου.",
+              "tr": "Danai benden iki yaş büyük.",
+              "en": "Danai is two years older than me."
+            },
+            {
+              "el": "Οι διαπροσωπικές σχέσεις είναι πιο δύσκολες απ' ό,τι νομίζουμε.",
+              "tr": "Kişiler arası ilişkiler sandığımızdan daha zor.",
+              "en": "Interpersonal relationships are harder than we think."
+            },
+            {
+              "el": "Ένα μήνυμα δεν είναι τόσο ζεστό όσο μια αγκαλιά.",
+              "tr": "Bir mesaj bir kucaklama kadar sıcak değildir.",
+              "en": "A message isn't as warm as a hug."
+            },
+            {
+              "el": "Προτιμώ να σου τηλεφωνήσω παρά να γράφω μια ώρα.",
+              "tr": "Bir saat yazmaktansa seni aramayı tercih ederim.",
+              "en": "I'd rather phone you than type for an hour."
+            },
+            {
+              "el": "Όσο περισσότερο μιλάμε, τόσο καλύτερα καταλαβαινόμαστε.",
+              "tr": "Ne kadar çok konuşursak o kadar iyi anlaşırız.",
+              "en": "The more we talk, the better we understand each other."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Zarflarda derece: συχνότερα, καλύτερα, χειρότερα",
+        "en": "Degrees of adverbs: συχνότερα, καλύτερα, χειρότερα"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Zarf, eylemin **nasıl** ya da **ne sıklıkta** yapıldığını söyler. O da derecelenir: *πιο συχνά* ya da *συχνότερα* (daha sık), *πολύ συχνά* ya da *συχνότατα* (çok sık).\n\nGünlük konuşmada *πιο* ile olan biçim daha yaygındır. *Καλά, άσχημα, πολύ, λίγο* düzensizdir.",
+          "en": "An adverb says **how** or **how often** something is done. It has degrees too: *πιο συχνά* or *συχνότερα* (more often), *πολύ συχνά* or *συχνότατα* (very often).\n\nThe form with *πιο* is more common in everyday speech. *Καλά, άσχημα, πολύ, λίγο* are irregular."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "zarf",
+              "en": "adverb"
+            },
+            "πιο …",
+            {
+              "tr": "tek sözcük",
+              "en": "one word"
+            },
+            {
+              "tr": "son derece",
+              "en": "extremely"
+            }
+          ],
+          "rows": [
+            [
+              "συχνά",
+              "πιο συχνά",
+              "συχνότερα",
+              "συχνότατα"
+            ],
+            [
+              "γρήγορα",
+              "πιο γρήγορα",
+              "γρηγορότερα",
+              "γρηγορότατα"
+            ],
+            [
+              "καλά",
+              "πιο καλά",
+              "καλύτερα",
+              "άριστα"
+            ],
+            [
+              "άσχημα",
+              "πιο άσχημα",
+              "χειρότερα",
+              "πολύ άσχημα"
+            ],
+            [
+              "πολύ",
+              "πιο πολύ",
+              "περισσότερο",
+              "πάρα πολύ"
+            ],
+            [
+              "λίγο",
+              "πιο λίγο",
+              "λιγότερο",
+              "ελάχιστα"
+            ],
+            [
+              "νωρίς",
+              "πιο νωρίς",
+              "νωρίτερα",
+              "πολύ νωρίς"
+            ]
+          ],
+          "note": {
+            "tr": "*Περισσότερο* ve *λιγότερο* **-ο** ile biter. Yer zarfları yalnızca *πιο* alır: *πιο πάνω, πιο μέσα, πιο πίσω*. Ayrıca: *όλο και πιο συχνά* (giderek daha sık), *όσο πιο γρήγορα γίνεται* (olabildiğince hızlı).",
+            "en": "*Περισσότερο* and *λιγότερο* end in **-ο**. Adverbs of place take only *πιο*: *πιο πάνω, πιο μέσα, πιο πίσω*. Also: *όλο και πιο συχνά* (more and more often), *όσο πιο γρήγορα γίνεται* (as fast as possible)."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Φέτος βγαίνουμε πιο συχνά απ' ό,τι πέρσι.",
+              "tr": "Bu yıl geçen yıla göre daha sık çıkıyoruz.",
+              "en": "This year we go out more often than last year."
+            },
+            {
+              "el": "Σήμερα η Δανάη νιώθει πολύ καλύτερα.",
+              "tr": "Bugün Danai kendini çok daha iyi hissediyor.",
+              "en": "Today Danai feels much better."
+            },
+            {
+              "el": "Θα έρθω όσο πιο νωρίς γίνεται.",
+              "tr": "Olabildiğince erken geleceğim.",
+              "en": "I'll come as early as possible."
+            },
+            {
+              "el": "Όλο και περισσότεροι γείτονες βοηθούν, και διαφωνούμε όλο και λιγότερο.",
+              "tr": "Giderek daha çok komşu yardım ediyor ve giderek daha az anlaşmazlığa düşüyoruz.",
+              "en": "More and more neighbours are helping, and we disagree less and less."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Pekiştirme önekleri: κατακόκκινος, ολοκαίνουργιος",
+        "en": "Intensifying prefixes: κατακόκκινος, ολοκαίνουργιος"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bir sıfatın başına önek koyarak tek sözcükle **çok, tamamen** anlamı verebilirsin: *καινούργιος → ολοκαίνουργιος*. Sözcük bitişik yazılır ve normal bir *-ος, -η, -ο* sıfatı gibi çekilir.\n\nVurgu çoğu zaman sondan üçüncü heceye kayar: *μαύρος → κατάμαυρος*, *καινούργιος → ολοκαίνουργιος*. Hangi önekin hangi sıfatla kullanılacağı bellidir; sözcükleri hazır hâliyle öğren.",
+          "en": "A prefix on an adjective gives, in one word, the meaning **very, completely**: *καινούργιος → ολοκαίνουργιος*. It is written as one word and declines like an ordinary *-ος, -η, -ο* adjective.\n\nThe stress often moves back to the third syllable from the end: *μαύρος → κατάμαυρος*, *καινούργιος → ολοκαίνουργιος*. Usage fixes which prefix goes with which adjective, so learn each word whole."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "önek",
+              "en": "prefix"
+            },
+            {
+              "tr": "sıfat",
+              "en": "adjective"
+            },
+            {
+              "tr": "bileşik",
+              "en": "compound"
+            },
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "ολο-",
+              "καινούργιος",
+              "ολοκαίνουργιος",
+              {
+                "tr": "yepyeni",
+                "en": "brand-new"
+              }
+            ],
+            [
+              "ολο-",
+              "μόναχος",
+              "ολομόναχος",
+              {
+                "tr": "yapayalnız",
+                "en": "all alone"
+              }
+            ],
+            [
+              "κατα-",
+              "κόκκινος",
+              "κατακόκκινος",
+              {
+                "tr": "kıpkırmızı",
+                "en": "bright red"
+              }
+            ],
+            [
+              "κατα-",
+              "μαύρος",
+              "κατάμαυρος",
+              {
+                "tr": "simsiyah",
+                "en": "pitch-black"
+              }
+            ],
+            [
+              "παν-",
+              "όμορφος",
+              "πανέμορφος",
+              {
+                "tr": "çok güzel, şahane",
+                "en": "gorgeous"
+              }
+            ],
+            [
+              "θεο-",
+              "σκοτεινός",
+              "θεοσκότεινος",
+              {
+                "tr": "zifirî karanlık",
+                "en": "pitch-dark"
+              }
+            ],
+            [
+              "πολυ-",
+              "αγαπημένος",
+              "πολυαγαπημένος",
+              {
+                "tr": "çok sevilen",
+                "en": "much loved"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "Bu sözcüklerin önüne *πολύ* ya da *πιο* gelmez: anlam zaten içinde. *Θεο-* günlük konuşma diline aittir.",
+            "en": "Do not put *πολύ* or *πιο* before these words: the meaning is already inside. *Θεο-* is colloquial."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Το παλιό μου κινητό χάλασε και πήρα ένα ολοκαίνουργιο.",
+              "tr": "Eski telefonum bozuldu, yepyeni bir tane aldım.",
+              "en": "My old phone broke and I got a brand-new one."
+            },
+            {
+              "el": "Μετά από τέσσερις ώρες στον ήλιο, τα χέρια μου ήταν κατακόκκινα.",
+              "tr": "Güneşte dört saatten sonra ellerim kıpkırmızıydı.",
+              "en": "After four hours in the sun, my hands were bright red."
+            },
+            {
+              "el": "Τον πρώτο μήνα στην Αθήνα ένιωθα ολομόναχη.",
+              "tr": "Atina'daki ilk ay kendimi yapayalnız hissediyordum.",
+              "en": "In my first month in Athens I felt all alone."
+            },
+            {
+              "el": "Η Βαρβάρα είναι η πολυαγαπημένη γειτόνισσα όλων μας.",
+              "tr": "Varvara hepimizin çok sevdiği komşu.",
+              "en": "Varvara is the neighbour we all love dearly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Hitap ve kişinin özel kullanımları",
+        "en": "Address and special uses of person"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Birine seslenirken **artikelsiz** seslenme hâlini kullanırsın: *Πέτρο!*, *φίλε μου!*, *καλή μου!* Sondaki *μου* çoğu zaman sıcaklık katar; ama ses tonu sertse *φίλε μου* alaylı da olabilir.\n\nBazen fiilin kişisi, kimden söz edildiğini doğrudan göstermez. *Μαλώνεις* «insan kavga eder», *λένε* «derler» olabilir. *Πώς είμαστε;* («nasılız?») aslında «nasılsın?» demektir.",
+          "en": "To address someone, use the vocative **without an article**: *Πέτρο!*, *φίλε μου!*, *καλή μου!* The *μου* usually adds warmth, but in a sharp tone *φίλε μου* can sound ironic.\n\nSometimes the person of the verb does not point to who you would expect. *Μαλώνεις* can mean «one quarrels», *λένε* «people say». *Πώς είμαστε;* («how are we?») really means «how are you?»."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Sıcak (ve bazen soğuk) hitaplar",
+            "en": "Warm (and sometimes cold) forms of address"
+          },
+          "head": [
+            {
+              "tr": "hitap",
+              "en": "phrase"
+            },
+            {
+              "tr": "tonu",
+              "en": "tone"
+            }
+          ],
+          "rows": [
+            [
+              "φίλε μου",
+              {
+                "tr": "dostça; sert söylenirse soğuk",
+                "en": "friendly; cold if said sharply"
+              }
+            ],
+            [
+              "καλέ μου, καλή μου",
+              {
+                "tr": "sevecen (canım)",
+                "en": "affectionate (my dear)"
+              }
+            ],
+            [
+              "χρυσέ μου, χρυσή μου",
+              {
+                "tr": "çok sıcak (canım benim)",
+                "en": "very warm (sweetheart)"
+              }
+            ],
+            [
+              "παιδί μου",
+              {
+                "tr": "büyükten küçüğe (evladım)",
+                "en": "older to younger (my child)"
+              }
+            ],
+            [
+              "κύριέ μου",
+              {
+                "tr": "kibar ya da kızgın (beyefendi)",
+                "en": "polite or annoyed (my good sir)"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "*Κύριε* + *μου* → *κύριέ μου*: ikinci bir vurgu işareti gelir. Kısa erkek adları *-ο* alır: *Πέτρο, Γιώργο*.",
+            "en": "*Κύριε* + *μου* → *κύριέ μου*: a second accent appears. Short men's names take *-ο*: *Πέτρο, Γιώργο*."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Kim kastediliyor?",
+            "en": "Who is meant?"
+          },
+          "head": [
+            {
+              "tr": "kastedilen",
+              "en": "meaning"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "genel olarak insan (sen)",
+                "en": "people in general (you)"
+              },
+              "Ποτέ δεν ξέρεις."
+            ],
+            [
+              {
+                "tr": "hiç kimse",
+                "en": "nobody"
+              },
+              "Κανείς δεν ξέρει."
+            ],
+            [
+              {
+                "tr": "insan, bir kimse",
+                "en": "one, anyone"
+              },
+              "Αν θέλει κανείς, μπορεί."
+            ],
+            [
+              {
+                "tr": "birileri, el âlem",
+                "en": "someone, people"
+              },
+              "Λένε ότι θα βρέξει."
+            ],
+            [
+              {
+                "tr": "karşındaki müşteri (kibar)",
+                "en": "the customer you are talking to (polite)"
+              },
+              "Τι θα πάρει ο κύριος;"
+            ],
+            [
+              {
+                "tr": "karşındaki kişi (ilgi ya da sitem)",
+                "en": "the listener (care or reproach)"
+              },
+              "Πάλι αργήσαμε;"
+            ]
+          ],
+          "note": {
+            "tr": "*Κανείς* her zaman tekil fiil alır. Garsonlar ve satıcılar bazen müşteriye üçüncü kişiyle seslenir; Türkçedeki «Beyefendi ne alırlar?» gibi.",
+            "en": "*Κανείς* always takes a singular verb. Waiters and shop staff sometimes address a customer in the third person, a little like «And what would madam like?»."
+          }
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Temizlikten sonra kafede.",
+            "en": "At a café after the clean-up."
+          },
+          "lines": [
+            {
+              "who": "Σερβιτόρος",
+              "el": "Καλησπέρα σας. Τι θα πάρει η κυρία;",
+              "tr": "İyi günler. Hanımefendi ne alırlar?",
+              "en": "Good afternoon. What will madam have?"
+            },
+            {
+              "who": "Βαρβάρα",
+              "el": "Έναν ελληνικό μέτριο, αγόρι μου.",
+              "tr": "Bir orta şekerli Yunan kahvesi, evladım.",
+              "en": "A medium-sweet Greek coffee, my boy."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Δανάη, χρυσή μου, τι έχεις;",
+              "tr": "Danai, canım benim, neyin var?",
+              "en": "Danai, sweetheart, what's the matter?"
+            },
+            {
+              "el": "Όταν διαβάζεις βιαστικά ένα μήνυμα, εύκολα το παρεξηγείς.",
+              "tr": "İnsan bir mesajı aceleyle okuyunca kolayca yanlış anlar.",
+              "en": "When you read a message in a hurry, you easily misunderstand it."
+            },
+            {
+              "el": "Αν θέλει κανείς να βοηθήσει, μπορεί να γράψει στην ομάδα.",
+              "tr": "Yardım etmek isteyen gruba yazabilir.",
+              "en": "Anyone who wants to help can write to the group."
+            },
+            {
+              "el": "Λένε ότι η ανωνυμία κάνει τους ανθρώπους πιο σκληρούς.",
+              "tr": "Derler ki anonimlik insanları daha acımasız yapar.",
+              "en": "They say anonymity makes people harsher."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b2/ch11-filia",
+            "oknos-b2/ch11-syntrofia",
+            "oknos-b2/ch11-synomilia",
+            "oknos-b2/ch11-anartisi",
+            "oknos-b2/ch11-anonymia",
+            "oknos-b2/ch11-diaprosopikos",
+            "oknos-b2/ch11-ekmystirevomai",
+            "oknos-b2/ch11-eilikrinis",
+            "oknos-b2/ch11-tonos",
+            "oknos-b2/ch11-parexigisi",
+            "oknos-b2/ch11-parexigo",
+            "oknos-b2/ch11-malono",
+            "oknos-b2/ch11-symfilionomai",
+            "oknos-b2/ch11-ethelontismos",
+            "oknos-b2/ch04-ethelontis",
+            "oknos-b2/ch11-ethelontria",
+            "oknos-b2/ch11-omada-ethelonton",
+            "oknos-b2/ch11-katharismos",
+            "oknos-b2/ch11-aftoektimisi",
+            "oknos-b2/ch11-efcharistisi",
+            "oknos-b2/ch11-omoiotita",
+            "oknos-b2/ch11-sygkritika",
+            "oknos-b2/ch11-polyagapimenos",
+            "oknos-b2/ch11-olokainourgios"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Tanıdık mantık.** *Πιο* = daha, *ο πιο* = en. Pekiştirme de benzer: *κατακόκκινος* = kıpkırmızı, *ολοκαίνουργιος* = yepyeni, *κατάμαυρος* = simsiyah.\n\n**Fark nerede?** Türkçede «-den daha» yeter. Yunancada *από* sözcüğünden sonra artikel de -i hâline girer (*από τον Νίκο*), arkasından cümle gelirse de *από ό,τι* gerekir: «düşündüğümden daha kolay» = *πιο εύκολο απ' ό,τι νόμιζα*.",
+          "en": "**Close to English.** *Πιο* works like *more*, *-τερος* like *-er*, and as in English you never use both (not *more better*). *Ο πιο* / *ο -τερος* is *the most* / *the -est*.\n\n**Where it differs.** English has one word, *than*. Greek has two: *από* before a noun or pronoun (*από τον Νίκο*), and *από ό,τι* before a clause or phrase: «easier than I thought» = *πιο εύκολο απ' ό,τι νόμιζα*."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Dört tipik hata.**\n1. Çift derece: *πιο καλύτερος* değil, *καλύτερος* ya da *πιο καλός*.\n2. Zamir: *από εγώ* değil, *από μένα*.\n3. Önekli sıfat: *πολύ πανέμορφος* değil, *πανέμορφος*.\n4. Seslenme: *Ο Πέτρος, τι έχεις;* değil, *Πέτρο, τι έχεις;*",
+          "en": "**Four typical mistakes.**\n1. Double comparison: *καλύτερος* or *πιο καλός*, not *πιο καλύτερος*.\n2. Pronoun: *από μένα*, not *από εγώ*.\n3. Prefixed adjective: *πανέμορφος*, not *πολύ πανέμορφος*.\n4. Address: not *Ο Πέτρος, τι έχεις;* but *Πέτρο, τι έχεις;*"
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda.** Tartışma bölümünde bir görüş, iki gerekçe, bir örnek ve kısa bir sonuç söyle. Karşındaki aday konuşunca önce onun dediğine cevap ver, sonra kendi gerekçeni ekle.\nİşine yarar: *Κατά τη γνώμη μου…*, *Συμφωνώ μεν, αλλά…*, *Από τη μια… από την άλλη…*, *Εσύ τι λες;*",
+          "en": "**In the exam.** In the discussion, give a view, two reasons, an example and a short conclusion. When your partner speaks, answer what they said first, then add your own argument.\nUseful: *Κατά τη γνώμη μου…*, *Συμφωνώ μεν, αλλά…*, *Από τη μια… από την άλλη…*, *Εσύ τι λες;*",
+          "exam_task": "b2keg.speaking.discussion"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch11-try-comparison",
+            "oknos-b2/ch11-try-constructions",
+            "oknos-b2/ch11-try-adverbs",
+            "oknos-b2/ch11-try-prefixes",
+            "oknos-b2/ch11-try-address"
+          ]
+        }
+      ]
+    }
+  ]
+}

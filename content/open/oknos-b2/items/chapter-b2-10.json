@@ -1,0 +1,1359 @@
+[
+ {
+  "id": "ch10-zografos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο/η ζωγράφος",
+  "lemma": "ζωγράφος",
+  "pos": "noun",
+  "en": "painter",
+  "tr": "ressam",
+  "example": {
+   "el": "Η ζωγράφος δουλεύει σε ένα μικρό υπόγειο.",
+   "en": "The painter works in a small basement.",
+   "tr": "Ressam küçük bir bodrumda çalışıyor."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-ergo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το έργο",
+  "lemma": "έργο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "work (of art); project; film",
+  "tr": "eser; iş; film",
+  "example": {
+   "el": "Το νέο της έργο δείχνει την αγορά της πόλης.",
+   "en": "Her new work shows the town market.",
+   "tr": "Yeni eseri şehrin pazarını gösteriyor."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-ekthesi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η έκθεση",
+  "lemma": "έκθεση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "exhibition; also: essay, report",
+  "tr": "sergi; ayrıca: kompozisyon, rapor",
+  "example": {
+   "el": "Η έκθεση μένει ανοιχτή ως το τέλος του μήνα.",
+   "en": "The exhibition stays open until the end of the month.",
+   "tr": "Sergi ay sonuna kadar açık."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-egkainia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "τα εγκαίνια",
+  "lemma": "εγκαίνια",
+  "pos": "noun",
+  "gender": "n",
+  "en": "opening (ceremony), inauguration (always plural)",
+  "tr": "açılış (töreni) (hep çoğul)",
+  "example": {
+   "el": "Στα εγκαίνια ήρθε πολύς κόσμος.",
+   "en": "Lots of people came to the opening.",
+   "tr": "Açılışa çok kişi geldi."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-prosklisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η πρόσκληση",
+  "lemma": "πρόσκληση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "invitation",
+  "tr": "davet; davetiye",
+  "example": {
+   "el": "Σας ευχαριστώ για την πρόσκληση, θα έρθω.",
+   "en": "Thank you for the invitation, I will come.",
+   "tr": "Davetiniz için teşekkür ederim, geleceğim."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-syntheto",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "συνθέτω",
+  "lemma": "συνθέτω",
+  "pos": "verb",
+  "en": "to compose; to put together (past: συνέθεσα)",
+  "tr": "bestelemek; oluşturmak (geçmiş: συνέθεσα)",
+  "example": {
+   "el": "Ο αδελφός μου συνθέτει μουσική για ταινίες.",
+   "en": "My brother composes music for films.",
+   "tr": "Erkek kardeşim filmler için müzik besteliyor."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-vravevmenos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "βραβευμένος",
+  "lemma": "βραβευμένος",
+  "pos": "adjective",
+  "en": "award-winning",
+  "tr": "ödüllü",
+  "example": {
+   "el": "Απόψε θα δούμε μια βραβευμένη ταινία.",
+   "en": "Tonight we are going to see an award-winning film.",
+   "tr": "Bu akşam ödüllü bir film izleyeceğiz."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-talento",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το ταλέντο",
+  "lemma": "ταλέντο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "talent",
+  "tr": "yetenek",
+  "example": {
+   "el": "Το παιδί έχει ταλέντο στο σχέδιο.",
+   "en": "The child has a talent for drawing.",
+   "tr": "Çocuğun çizime yeteneği var."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-pathos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το πάθος",
+  "lemma": "πάθος",
+  "pos": "noun",
+  "gender": "n",
+  "en": "passion",
+  "tr": "tutku",
+  "example": {
+   "el": "Μιλάει για τη φωτογραφία με πάθος.",
+   "en": "She talks about photography with passion.",
+   "tr": "Fotoğrafçılığı tutkuyla anlatıyor."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-thavmasmos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο θαυμασμός",
+  "lemma": "θαυμασμός",
+  "pos": "noun",
+  "gender": "m",
+  "en": "admiration",
+  "tr": "hayranlık",
+  "example": {
+   "el": "Κοιτούσαμε τα έργα με θαυμασμό.",
+   "en": "We looked at the works with admiration.",
+   "tr": "Eserlere hayranlıkla bakıyorduk."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-kinitro",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το κίνητρο",
+  "lemma": "κίνητρο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "motive, motivation, incentive",
+  "tr": "güdü, motivasyon, teşvik",
+  "example": {
+   "el": "Ποιο ήταν το κίνητρό σου για να μάθεις ελληνικά;",
+   "en": "What was your motivation for learning Greek?",
+   "tr": "Yunanca öğrenme motivasyonun neydi?"
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-dimofilis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "δημοφιλής",
+  "lemma": "δημοφιλής",
+  "pos": "adjective",
+  "en": "popular (neuter: δημοφιλές)",
+  "tr": "popüler, sevilen (nötr: δημοφιλές)",
+  "example": {
+   "el": "Αυτό το τραγούδι είναι πολύ δημοφιλές στους νέους.",
+   "en": "This song is very popular with young people.",
+   "tr": "Bu şarkı gençler arasında çok popüler."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-akrivis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ακριβής",
+  "lemma": "ακριβής",
+  "pos": "adjective",
+  "en": "exact, accurate, punctual (neuter: ακριβές)",
+  "tr": "kesin, doğru, dakik (nötr: ακριβές)",
+  "example": {
+   "el": "Θέλω να μάθω την ακριβή ώρα της πτήσης.",
+   "en": "I want to know the exact time of the flight.",
+   "tr": "Uçuşun tam saatini öğrenmek istiyorum."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-synechis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "συνεχής",
+  "lemma": "συνεχής",
+  "pos": "adjective",
+  "en": "constant, continuous (neuter: συνεχές)",
+  "tr": "sürekli, kesintisiz (nötr: συνεχές)",
+  "example": {
+   "el": "Ο συνεχής θόρυβος δεν με αφήνει να δουλέψω.",
+   "en": "The constant noise won't let me work.",
+   "tr": "Sürekli gürültü çalışmama izin vermiyor."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-vathys",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "βαθύς",
+  "lemma": "βαθύς",
+  "pos": "adjective",
+  "en": "deep (feminine: βαθιά, neuter: βαθύ)",
+  "tr": "derin; (renk) koyu (dişil: βαθιά, nötr: βαθύ)",
+  "example": {
+   "el": "Η λίμνη είναι πολύ βαθιά σε αυτό το σημείο.",
+   "en": "The lake is very deep at this spot.",
+   "tr": "Göl bu noktada çok derin."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-fonaklas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο φωνακλάς",
+  "lemma": "φωνακλάς",
+  "pos": "noun",
+  "gender": "m",
+  "en": "loudmouth (a woman: η φωνακλού)",
+  "tr": "yaygaracı, bağıra çağıra konuşan (kadın için: η φωνακλού)",
+  "example": {
+   "el": "Ο γείτονας είναι φωνακλάς, αλλά καλός άνθρωπος.",
+   "en": "Our neighbour is a loudmouth, but a good person.",
+   "tr": "Komşu yaygaracıdır ama iyi insandır."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-polylogas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο πολυλογάς",
+  "lemma": "πολυλογάς",
+  "pos": "noun",
+  "gender": "m",
+  "en": "chatterbox (a woman: η πολυλογού)",
+  "tr": "geveze (kadın için: η πολυλογού)",
+  "example": {
+   "el": "Ο ταξιτζής ήταν τόσο πολυλογάς που ξέχασε να στρίψει.",
+   "en": "The taxi driver was such a chatterbox that he forgot to turn.",
+   "tr": "Taksici o kadar gevezeydi ki sapağı unuttu."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-paramythas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο παραμυθάς",
+  "lemma": "παραμυθάς",
+  "pos": "noun",
+  "gender": "m",
+  "en": "storyteller; fibber (a woman: η παραμυθού)",
+  "tr": "masalcı; palavracı (kadın için: η παραμυθού)",
+  "example": {
+   "el": "Μην τον πιστεύεις, είναι μεγάλος παραμυθάς.",
+   "en": "Don't believe him, he is a great fibber.",
+   "tr": "Ona inanma, büyük palavracıdır."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-ypnaras",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο υπναράς",
+  "lemma": "υπναράς",
+  "pos": "noun",
+  "gender": "m",
+  "en": "sleepyhead (a woman: η υπναρού)",
+  "tr": "uykucu (kadın için: η υπναρού)",
+  "example": {
+   "el": "Ο γιος μας είναι υπναράς και αργεί πάντα στο σχολείο.",
+   "en": "Our son is a sleepyhead and is always late for school.",
+   "tr": "Oğlumuz uykucu, okula hep geç kalıyor."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-dichty",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το δίχτυ",
+  "lemma": "δίχτυ",
+  "pos": "noun",
+  "gender": "n",
+  "en": "net",
+  "tr": "ağ (balık ağı, file)",
+  "example": {
+   "el": "Οι ψαράδες απλώνουν τα δίχτυα στον ήλιο.",
+   "en": "The fishermen spread their nets out in the sun.",
+   "tr": "Balıkçılar ağları güneşe seriyor."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-katarchas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "καταρχάς",
+  "lemma": "καταρχάς",
+  "pos": "adverb",
+  "en": "to begin with, first of all",
+  "tr": "ilk olarak, öncelikle",
+  "example": {
+   "el": "Καταρχάς, θα ήθελα να σας ευχαριστήσω.",
+   "en": "First of all, I would like to thank you.",
+   "tr": "Öncelikle size teşekkür etmek isterim."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-synepos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "συνεπώς",
+  "lemma": "συνεπώς",
+  "pos": "adverb",
+  "en": "consequently, therefore",
+  "tr": "dolayısıyla, bu nedenle",
+  "example": {
+   "el": "Το μουσείο είναι κλειστό τις Δευτέρες. Συνεπώς, θα πάμε την Τρίτη.",
+   "en": "The museum is closed on Mondays. Consequently, we will go on Tuesday.",
+   "tr": "Müze pazartesileri kapalı. Dolayısıyla salı günü gideceğiz."
+  },
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-q-motive",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "stimulus": {
+   "text": "Πριν από δεκατέσσερα χρόνια ένα πρόβλημα στη μέση ανάγκασε τον Στρατή να αφήσει τη βάρκα. Τότε βρήκε τις μπογιές της κόρης του και ζωγράφισε έναν γέρο καπετάνιο. «Το κίνητρό μου δεν ήταν να γίνω καλλιτέχνης», εξηγεί. «Ήθελα να μη χαθούν αυτά τα πρόσωπα»."
+  },
+  "prompt": {
+   "el": "Ποιο ήταν το κίνητρο του Στρατή;",
+   "en": "What was Stratis's motive?",
+   "tr": "Stratis'i harekete geçiren neydi?"
+  },
+  "options": [
+   "Ήθελε να γίνει διάσημος καλλιτέχνης.",
+   "Ήθελε να μη χαθούν τα πρόσωπα των ανθρώπων που ήξερε.",
+   "Ήθελε να κάνει δώρο στην κόρη του καινούριες μπογιές."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "He says it himself: «Ήθελα να μη χαθούν αυτά τα πρόσωπα». Becoming an artist is exactly what he says was not his motive; the paints were already his daughter's.",
+   "tr": "Kendisi söylüyor: «Ήθελα να μη χαθούν αυτά τα πρόσωπα». Sanatçı olmak, tam da amacının olmadığını söylediği şey; boyalar da zaten kızınındı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "rubric": {
+   "el": "Σημειώνω ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Mark TRUE or FALSE.",
+   "tr": "DOĞRU ya da YANLIŞ işaretle."
+  },
+  "stimulus": {
+   "text": "Όσο ο Στρατής ζωγραφίζει κάποιον, του λέει ιστορίες. Αντίθετα, όταν δουλεύει μόνος, δεν λέει λέξη. Δεν σπούδασε ποτέ ζωγραφική.\n\n— Μήπως θα ήθελες να έρθεις στα εγκαίνια;\n— Μακάρι να μπορούσα, αλλά το Σάββατο δουλεύω ως τις τρεις.\n…\n— Καλά, με έπεισες. Θα έρθω με μεγάλη χαρά."
+  },
+  "statements": [
+   {
+    "el": "Όταν δουλεύει μόνος, ο Στρατής λέει συνέχεια ιστορίες.",
+    "en": "When he works alone, Stratis tells stories all the time.",
+    "tr": "Stratis yalnız çalışırken sürekli hikâye anlatır.",
+    "answer": false
+   },
+   {
+    "el": "Ο Στρατής δεν έχει σπουδάσει ζωγραφική.",
+    "en": "Stratis has not studied painting.",
+    "tr": "Stratis resim eğitimi almamış.",
+    "answer": true
+   },
+   {
+    "el": "Ο Εμρέ στην αρχή αρνείται, αλλά τελικά δέχεται την πρόσκληση.",
+    "en": "Emre refuses at first but accepts the invitation in the end.",
+    "tr": "Emre önce reddediyor ama sonunda daveti kabul ediyor.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "Alone he «δεν λέει λέξη», so the first is false. «Δεν σπούδασε ποτέ ζωγραφική» makes the second true. Emre first says «Μακάρι να μπορούσα, αλλά…» and later «Θα έρθω».",
+   "tr": "Yalnızken «δεν λέει λέξη», birinci yanlış. «Δεν σπούδασε ποτέ ζωγραφική» ikinciyi doğru yapar. Emre önce «Μακάρι να μπορούσα, αλλά…», sonra «Θα έρθω» diyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-try-ys",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "adjective.ys"
+  ],
+  "text": "Στο λιμάνι τα νερά είναι {1}. Στα έργα του Στρατή υπάρχουν {2} σκιές. Το χρώμα του {3} νερού είναι δύσκολο να το ζωγραφίσεις.",
+  "answer": {
+   "1": [
+    "βαθιά"
+   ],
+   "2": [
+    "βαθιές"
+   ],
+   "3": [
+    "βαθιού"
+   ]
+  },
+  "options": {
+   "1": [
+    "βαθιά",
+    "βαθιοί",
+    "βαθείς"
+   ],
+   "2": [
+    "βαθιές",
+    "βαθείς",
+    "βαθιά"
+   ],
+   "3": [
+    "βαθιού",
+    "βαθιάς",
+    "βαθιών"
+   ]
+  },
+  "translation": {
+   "en": "The water in the harbour is deep. There are deep shadows in Stratis's works. The colour of deep water is hard to paint.",
+   "tr": "Limandaki sular derin. Stratis'in eserlerinde koyu gölgeler var. Derin suyun rengini resmetmek zor."
+  },
+  "explain": {
+   "en": "1: τα νερά is neuter plural: βαθιά. 2: σκιές is feminine plural: βαθιές. 3: του … νερού is neuter genitive singular: βαθιού.",
+   "tr": "1: τα νερά nötr çoğul: βαθιά. 2: σκιές dişil çoğul: βαθιές. 3: του … νερού nötr tekil tamlayan: βαθιού."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-try-is",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "adjective.is"
+  ],
+  "text": "Ο Στρατής είναι ένας {1} ζωγράφος. Τα έργα του είναι πολύ {2} στο νησί. Οι συνεντεύξεις των {3} καλλιτεχνών διαβάζονται πολύ.",
+  "answer": {
+   "1": [
+    "δημοφιλής"
+   ],
+   "2": [
+    "δημοφιλή"
+   ],
+   "3": [
+    "δημοφιλών"
+   ]
+  },
+  "options": {
+   "1": [
+    "δημοφιλής",
+    "δημοφιλή",
+    "δημοφιλές"
+   ],
+   "2": [
+    "δημοφιλή",
+    "δημοφιλές",
+    "δημοφιλείς"
+   ],
+   "3": [
+    "δημοφιλών",
+    "δημοφιλείς",
+    "δημοφιλούς"
+   ]
+  },
+  "translation": {
+   "en": "Stratis is a popular painter. His works are very popular on the island. Interviews with popular artists are widely read.",
+   "tr": "Stratis popüler bir ressam. Eserleri adada çok seviliyor. Popüler sanatçıların röportajları çok okunuyor."
+  },
+  "explain": {
+   "en": "1: masculine nominative singular: δημοφιλής. 2: τα έργα is neuter plural: δημοφιλή. 3: των … καλλιτεχνών is genitive plural: δημοφιλών.",
+   "tr": "1: eril tekil yalın: δημοφιλής. 2: τα έργα nötr çoğul: δημοφιλή. 3: των … καλλιτεχνών çoğul tamlayan: δημοφιλών."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-try-as",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "noun.descriptive_as"
+  ],
+  "text": "Η θεία Μυρσίνη είναι μεγάλη {1}. Στα εγκαίνια ήταν και δύο {2} που δεν σταματούσαν να μιλούν. Ο εγγονός του Στρατή είναι ένα {3} παιδί.",
+  "answer": {
+   "1": [
+    "φωνακλού"
+   ],
+   "2": [
+    "πολυλογάδες"
+   ],
+   "3": [
+    "φωνακλάδικο"
+   ]
+  },
+  "options": {
+   "1": [
+    "φωνακλού",
+    "φωνακλάς",
+    "φωνακλή"
+   ],
+   "2": [
+    "πολυλογάδες",
+    "πολυλογάς",
+    "πολυλογούς"
+   ],
+   "3": [
+    "φωνακλάδικο",
+    "φωνακλάς",
+    "φωνακλού"
+   ]
+  },
+  "translation": {
+   "en": "Aunt Myrsini is a real loudmouth. At the opening there were also two chatterboxes who would not stop talking. Stratis's grandson is a noisy child.",
+   "tr": "Mirsini teyze çok yaygaracı. Açılışta konuşmayı hiç bırakmayan iki geveze de vardı. Stratis'in torunu yaygaracı bir çocuk."
+  },
+  "explain": {
+   "en": "1: a woman: φωνακλού. 2: after δύο the plural with -δ-: πολυλογάδες. 3: ένα παιδί is neuter: φωνακλάδικο.",
+   "tr": "1: kadın: φωνακλού. 2: δύο'dan sonra -δ- ile çoğul: πολυλογάδες. 3: ένα παιδί nötr: φωνακλάδικο."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-try-article",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.nominalisation"
+  ],
+  "text": "{1} του χωριού θαυμάζουν τον Στρατή. Εκείνος δεν ανησυχεί για {2}. Το εργαστήρι του είναι ψηλά στο χωριό· από το λιμάνι περπατάς προς {3}.",
+  "answer": {
+   "1": [
+    "Οι νέοι"
+   ],
+   "2": [
+    "το αύριο"
+   ],
+   "3": [
+    "τα πάνω"
+   ]
+  },
+  "options": {
+   "1": [
+    "Οι νέοι",
+    "Τα νέα",
+    "Το νέο"
+   ],
+   "2": [
+    "το αύριο",
+    "τα αύρια",
+    "τον αύριο"
+   ],
+   "3": [
+    "τα πάνω",
+    "το πάνω",
+    "την πάνω"
+   ]
+  },
+  "translation": {
+   "en": "The young people of the village admire Stratis. He does not worry about tomorrow. His studio is high up in the village; from the harbour you walk upwards.",
+   "tr": "Köyün gençleri Stratis'e hayran. O ise yarını dert etmiyor. Atölyesi köyün yukarısında; limandan yukarı doğru yürüyorsun."
+  },
+  "explain": {
+   "en": "1: people who admire: οι νέοι (τα νέα is the news). 2: an adverb used as a noun is neuter singular and does not change: το αύριο. 3: direction is προς τα + adverb.",
+   "tr": "1: hayran olan insanlar: οι νέοι (τα νέα haberlerdir). 2: isimleşen zarf nötr tekildir ve çekilmez: το αύριο. 3: yön için προς τα + zarf."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-try-markers",
+  "type": "gap_bank",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τα κενά. Μία έκφραση περισσεύει.",
+   "en": "Fill the gaps. One expression is not needed.",
+   "tr": "Boşlukları doldur. Bir ifade fazladır."
+  },
+  "text": "Η έκθεση αξίζει τον κόπο. {1}, έχει πενήντα πορτρέτα ανθρώπων του νησιού. {2}, παρουσιάζει και τα πρώτα σχέδια του ζωγράφου. Η είσοδος είναι δωρεάν. {3}, μπορεί να τη δει όποιος θέλει. {4}, μια συμβουλή: πριν φύγετε, μη χάσετε τη μουσική στην τελευταία αίθουσα.",
+  "bank": [
+   "Καταρχάς",
+   "Επιπλέον",
+   "Συνεπώς",
+   "Τέλος",
+   "Αντίθετα"
+  ],
+  "answer": {
+   "1": "Καταρχάς",
+   "2": "Επιπλέον",
+   "3": "Συνεπώς",
+   "4": "Τέλος"
+  },
+  "translation": {
+   "en": "The exhibition is worth it. To begin with, it has fifty portraits of the islanders. In addition, it shows the painter's first sketches. Admission is free. So anyone who wants to can see it. Finally, a tip: before you leave, don't miss the music in the last room.",
+   "tr": "Sergi görmeye değer. İlk olarak, adalıların elli portresi var. Üstelik ressamın ilk eskizleri de sergileniyor. Giriş ücretsiz. Dolayısıyla isteyen herkes görebilir. Son olarak bir tavsiye: çıkmadan önce son salondaki müziği kaçırmayın."
+  },
+  "explain": {
+   "en": "1 opens the list, 2 adds to it, 3 draws a result from free admission, 4 introduces the closing tip («Τέλος, μια συμβουλή»). Nothing here is contrasted, so Αντίθετα is not needed.",
+   "tr": "1 sıralamayı açar, 2 ekleme yapar, 3 ücretsiz girişten sonuç çıkarır, 4 kapanıştaki tavsiyeyi tanıtır («Τέλος, μια συμβουλή»). Karşıtlık olmadığı için Αντίθετα fazladır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-sum-stratis",
+  "type": "gap_bank",
+  "skill": "reading",
+  "level": "B2",
+  "exam_task": "b2keg.reading.summary",
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "rubric": {
+   "el": "Διαβάστε το κείμενο και συμπληρώστε την περίληψη. Δύο λέξεις περισσεύουν.",
+   "en": "Read the text and complete the summary. Two words are not needed.",
+   "tr": "Metni okuyun ve özeti tamamlayın. İki kelime fazladır."
+  },
+  "stimulus": {
+   "text": "Ο Στρατής Καρανικόλας γεννήθηκε σε ένα ψαροχώρι της Λέσβου και μέχρι τα πενήντα του ζούσε από τη θάλασσα. Ένα πρόβλημα στη μέση τον ανάγκασε να αφήσει τη βάρκα. Τότε βρήκε τις μπογιές της κόρης του και ζωγράφισε έναν γέρο καπετάνιο. Δεν ονειρευόταν τη δόξα: ήθελε να μη χαθούν τα πρόσωπα του λιμανιού. Όσο ζωγραφίζει κάποιον, του λέει ιστορίες. Όταν όμως δουλεύει μόνος, δεν λέει λέξη. Δεν σπούδασε ποτέ ζωγραφική και δεν ακολουθεί κανόνες. Τα έργα του θα τα δούμε από το Σάββατο στη Μυτιλήνη."
+  },
+  "text": "Ο Στρατής ήταν {1} ως τα πενήντα του. Άρχισε να ζωγραφίζει {2} ένα πρόβλημα υγείας τον κράτησε μακριά από τη θάλασσα. Το βασικό του {3} δεν ήταν η δόξα: ήθελε να {4} τα πρόσωπα των ανθρώπων του λιμανιού. Όταν έχει κάποιον μπροστά του, μιλάει συνέχεια, {5} όταν δουλεύει μόνος μένει σιωπηλός. Δεν έκανε ποτέ σπουδές ζωγραφικής· {6}, δεν ακολουθεί κανόνες. Σύντομα το κοινό θα δει τα έργα του σε μια {7} στη Μυτιλήνη.",
+  "bank": [
+   "ψαράς",
+   "όταν",
+   "κίνητρο",
+   "σώσει",
+   "ενώ",
+   "συνεπώς",
+   "έκθεση",
+   "ταλέντο",
+   "πρόσκληση"
+  ],
+  "answer": {
+   "1": "ψαράς",
+   "2": "όταν",
+   "3": "κίνητρο",
+   "4": "σώσει",
+   "5": "ενώ",
+   "6": "συνεπώς",
+   "7": "έκθεση"
+  },
+  "translation": {
+   "en": "Stratis was a fisherman until he was fifty. He started painting when a health problem kept him away from the sea. His main motive was not fame: he wanted to save the faces of the people of the harbour. When he has someone in front of him he talks all the time, whereas when he works alone he stays silent. He never studied painting; consequently, he follows no rules. Soon the public will see his works at an exhibition in Mytilene.",
+   "tr": "Stratis elli yaşına kadar balıkçıydı. Bir sağlık sorunu onu denizden uzak tutunca resim yapmaya başladı. Asıl güdüsü şöhret değildi: liman insanlarının yüzlerini kurtarmak istiyordu. Karşısında biri varken sürekli konuşur, yalnız çalışırken ise sessizdir. Hiç resim eğitimi almadı; dolayısıyla kurallara uymuyor. Yakında halk eserlerini Midilli'deki bir sergide görecek."
+  },
+  "explain": {
+   "en": "«Ζούσε από τη θάλασσα» = ψαράς. «Να μη χαθούν» = να σώσει. The contrast between painting a sitter and working alone needs ενώ; the lack of studies leads to a result: συνεπώς.",
+   "tr": "«Ζούσε από τη θάλασσα» = ψαράς. «Να μη χαθούν» = να σώσει. Modelle çalışmak ile yalnız çalışmak arasındaki karşıtlık ενώ ister; eğitim almamış olması bir sonuca götürür: συνεπώς."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-sum-danai",
+  "type": "gap_bank",
+  "skill": "reading",
+  "level": "B2",
+  "exam_task": "b2keg.reading.summary",
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "rubric": {
+   "el": "Διαβάστε το κείμενο και συμπληρώστε την περίληψη. Δύο εκφράσεις περισσεύουν.",
+   "en": "Read the text and complete the summary. Two expressions are not needed.",
+   "tr": "Metni okuyun ve özeti tamamlayın. İki ifade fazladır."
+  },
+  "stimulus": {
+   "text": "Η Δανάη Σταματίου γράφει σήμερα μουσική για το θέατρο. Σπούδασε οικονομικά και δούλευε δέκα χρόνια σε τράπεζα. Τα βράδια όμως έγραφε τραγούδια, χωρίς να τα δείχνει σε κανέναν. Κάποτε μια φίλη της από το θέατρο άκουσε ένα από αυτά και της ζήτησε μουσική για μια παράσταση. Η Δανάη στην αρχή δεν ήθελε, γιατί φοβόταν την κριτική. Τελικά δέχτηκε. Η μουσική της άρεσε πολύ και βραβεύτηκε. Έναν χρόνο αργότερα η Δανάη παραιτήθηκε από την τράπεζα. Τώρα δουλεύει κυρίως τη νύχτα, γιατί τότε, όπως λέει, υπάρχει απόλυτη ησυχία."
+  },
+  "text": "Η Δανάη είναι σήμερα {1}, αν και έχει σπουδάσει κάτι εντελώς διαφορετικό. Όσο δούλευε στην τράπεζα, έγραφε τραγούδια {2} από όλους. Η αλλαγή ήρθε χάρη σε {3}, που της ζήτησε μουσική για το θέατρο. Στην αρχή η Δανάη {4}, επειδή φοβόταν τι θα πουν οι άλλοι. Η δουλειά της όμως άρεσε και μάλιστα πήρε {5}. {6}, η Δανάη άφησε την τράπεζα. Τώρα προτιμά να δουλεύει {7}.",
+  "bank": [
+   "συνθέτρια",
+   "κρυφά",
+   "μια φίλη",
+   "δίστασε",
+   "βραβείο",
+   "Στη συνέχεια",
+   "τη νύχτα",
+   "το πρωί",
+   "Αντίθετα"
+  ],
+  "answer": {
+   "1": "συνθέτρια",
+   "2": "κρυφά",
+   "3": "μια φίλη",
+   "4": "δίστασε",
+   "5": "βραβείο",
+   "6": "Στη συνέχεια",
+   "7": "τη νύχτα"
+  },
+  "translation": {
+   "en": "Danae is a composer today, although she studied something completely different. While she worked at the bank, she wrote songs in secret from everyone. The change came thanks to a friend, who asked her for music for the theatre. At first Danae hesitated, because she was afraid of what others would say. But her work was liked and even won an award. Then Danae left the bank. Now she prefers to work at night.",
+   "tr": "Danai bambaşka bir alanda okumuş olsa da bugün besteci. Bankada çalışırken herkesten gizli şarkılar yazıyordu. Değişim, ondan tiyatro için müzik isteyen bir arkadaşı sayesinde geldi. Danai başta başkalarının ne diyeceğinden korktuğu için tereddüt etti. Ama çalışması beğenildi, hatta ödül aldı. Ardından Danai bankadan ayrıldı. Şimdi geceleri çalışmayı tercih ediyor."
+  },
+  "explain": {
+   "en": "The summary rewords the text: «χωρίς να τα δείχνει σε κανέναν» = κρυφά (only κρυφά fits before «από όλους»), «στην αρχή δεν ήθελε» = δίστασε, «βραβεύτηκε» = πήρε βραβείο. Leaving the bank came next in time, so Στη συνέχεια, not Αντίθετα.",
+   "tr": "Özet metni başka sözlerle anlatır: «χωρίς να τα δείχνει σε κανέναν» = κρυφά («από όλους» öncesine yalnız κρυφά uyar), «στην αρχή δεν ήθελε» = δίστασε, «βραβεύτηκε» = πήρε βραβείο. Bankadan ayrılmak zaman sırasında sonra gelir: Αντίθετα değil, Στη συνέχεια."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-match-character",
+  "type": "match",
+  "skill": "vocab",
+  "level": "B2",
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω κάθε λέξη με τη συμπεριφορά.",
+   "en": "Match each word with the behaviour.",
+   "tr": "Her kelimeyi davranışla eşleştir."
+  },
+  "left": [
+   "ο υπναράς",
+   "ο πολυλογάς",
+   "ο φωνακλάς",
+   "ο παραμυθάς",
+   "ο μερακλής"
+  ],
+  "right": [
+   "Διηγείται απίστευτες ιστορίες σαν να είναι αληθινές.",
+   "Φωνάζει τόσο δυνατά που τον ακούει όλη η γειτονιά.",
+   "Δύσκολα σηκώνεται από το κρεβάτι.",
+   "Φτιάχνει το καθετί με αγάπη και προσοχή στη λεπτομέρεια.",
+   "Μιλάει ασταμάτητα και δεν αφήνει τους άλλους να πουν τίποτα."
+  ],
+  "answer": [
+   2,
+   4,
+   1,
+   0,
+   3
+  ],
+  "explain": {
+   "en": "υπναράς – sleep; πολυλογάς – talks a lot; φωνακλάς – talks loudly; παραμυθάς – tells tales; μερακλής – does things with loving care.",
+   "tr": "υπναράς – uyku; πολυλογάς – çok konuşur; φωνακλάς – yüksek sesle konuşur; παραμυθάς – masal anlatır; μερακλής – işini özenle yapar."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-match-markers",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω τα μέρη.",
+   "en": "Match the two halves.",
+   "tr": "İki parçayı eşleştir."
+  },
+  "left": [
+   "Δεν υπήρχαν εισιτήρια για το πλοίο. Συνεπώς,",
+   "Η αδελφή μου ξυπνάει στις έξι. Αντίθετα,",
+   "Η έκθεση έχει πενήντα πορτρέτα. Επιπλέον,",
+   "Πρώτα ο Στρατής σχεδιάζει το πρόσωπο με μολύβι. Στη συνέχεια,"
+  ],
+  "right": [
+   "εγώ είμαι μεγάλος υπναράς.",
+   "βάζει τα χρώματα.",
+   "πήραμε το αεροπλάνο.",
+   "υπάρχουν και είκοσι σχέδια."
+  ],
+  "answer": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "explain": {
+   "en": "No boat tickets leads to the plane (result); the early riser is set against the sleepyhead (contrast); twenty sketches are added to the portraits; the colours come after the pencil.",
+   "tr": "Bilet olmaması uçağa götürür (sonuç); erken kalkan ile uykucu karşılaştırılır (karşıtlık); portrelere yirmi eskiz eklenir; renkler kurşun kalemden sonra gelir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-form-adj-mix",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "adjective.is",
+   "adjective.ys"
+  ],
+  "text": "Δεν έχουμε ακόμα {1} στοιχεία για την πτήση. Οι οδηγίες της Μυρσίνης, όμως, ήταν πολύ {2}. Για δύο μέρες δεν χρειαζόμαστε {3} βαλίτσα.",
+  "answer": {
+   "1": [
+    "ακριβή"
+   ],
+   "2": [
+    "σαφείς"
+   ],
+   "3": [
+    "βαριά"
+   ]
+  },
+  "options": {
+   "1": [
+    "ακριβή",
+    "ακριβές",
+    "ακριβείς"
+   ],
+   "2": [
+    "σαφείς",
+    "σαφής",
+    "σαφή"
+   ],
+   "3": [
+    "βαριά",
+    "βαρύ",
+    "βαρεία"
+   ]
+  },
+  "translation": {
+   "en": "We don't have exact information about the flight yet. Myrsini's instructions, though, were very clear. For two days we don't need a heavy suitcase.",
+   "tr": "Uçuşla ilgili henüz kesin bilgimiz yok. Ama Mirsini'nin talimatları çok netti. İki gün için ağır bir bavula ihtiyacımız yok."
+  },
+  "explain": {
+   "en": "1: τα στοιχεία, neuter plural: ακριβή. 2: οι οδηγίες, feminine plural: σαφείς. 3: η βαλίτσα, feminine of βαρύς: βαριά (with ι, not the learned -εία).",
+   "tr": "1: τα στοιχεία nötr çoğul: ακριβή. 2: οι οδηγίες dişil çoğul: σαφείς. 3: η βαλίτσα dişil, βαρύς sıfatının dişili: βαριά (resmî -εία değil, ι ile)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-cat-nominal",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "rubric": {
+   "el": "Από τι έγινε κάθε ουσιαστικό; Από επίθετο ή από επίρρημα;",
+   "en": "What was each noun made from: an adjective or an adverb?",
+   "tr": "Her isim neyden yapılmış: sıfattan mı, zarftan mı?"
+  },
+  "categories": [
+   "από επίθετο",
+   "από επίρρημα"
+  ],
+  "items": [
+   "το ωραίο",
+   "το αύριο",
+   "οι νέοι",
+   "το σήμερα",
+   "οι άνεργοι",
+   "το πριν"
+  ],
+  "answer": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "ωραίος, νέος and άνεργος are adjectives and change their endings; αύριο, σήμερα and πριν are adverbs and stay as they are.",
+   "tr": "ωραίος, νέος ve άνεργος sıfattır ve çekilir; αύριο, σήμερα ve πριν zarftır, değişmez."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-mcq-refuse",
+  "type": "mcq",
+  "skill": "speaking",
+  "level": "B2",
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "ask": {
+   "tr": "Gitmek istiyorsun ama gidemiyorsun. Daveti nazikçe nasıl reddedersin?",
+   "en": "You would like to go but you can't. How do you refuse politely?"
+  },
+  "prompt": {
+   "el": "Θα ήθελες να έρθεις στα εγκαίνια το Σάββατο;",
+   "en": "Would you like to come to the opening on Saturday?",
+   "tr": "Cumartesi günkü açılışa gelmek ister miydin?"
+  },
+  "options": [
+   "Με μεγάλη μου χαρά, θα είμαι εκεί!",
+   "Όχι. Αυτά τα πράγματα είναι βαρετά.",
+   "Μακάρι να μπορούσα, αλλά δουλεύω εκείνο το βράδυ."
+  ],
+  "answer": 2,
+  "explain": {
+   "en": "«Μακάρι να μπορούσα, αλλά…» shows you wish you could and gives a reason. The first accepts; the second refuses rudely.",
+   "tr": "«Μακάρι να μπορούσα, αλλά…» gelmek istediğini gösterir ve neden belirtir. Birincisi kabul, ikincisi kaba bir ret."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch10-write-invite",
+  "type": "write",
+  "skill": "writing",
+  "level": "B2",
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα μήνυμα (90–130 λέξεις).",
+   "en": "Write a message (90–130 words).",
+   "tr": "Bir mesaj yazın (90–130 kelime)."
+  },
+  "prompt": {
+   "el": "Έχετε δύο προσκλήσεις για τα εγκαίνια μιας έκθεσης. Γράψτε μήνυμα σε έναν φίλο σας. Προσκαλέστε τον, δώστε τρεις λόγους για να έρθει και πείτε πότε και πού θα συναντηθείτε.",
+   "en": "You have two invitations to the opening of an exhibition. Write a message to a friend. Invite them, give three reasons to come and say when and where you will meet.",
+   "tr": "Bir serginin açılışı için iki davetiyeniz var. Bir arkadaşınıza mesaj yazın. Onu davet edin, gelmesi için üç neden söyleyin ve ne zaman, nerede buluşacağınızı yazın."
+  },
+  "words": [
+   90,
+   130
+  ],
+  "must_include": [
+   {
+    "en": "a polite invitation (θα ήθελες να …;)",
+    "tr": "nazik bir davet (θα ήθελες να …;)"
+   },
+   {
+    "en": "three reasons, linked with καταρχάς, επιπλέον, τέλος",
+    "tr": "καταρχάς, επιπλέον, τέλος ile bağlanmış üç neden"
+   },
+   {
+    "en": "the time and place of meeting",
+    "tr": "buluşma saati ve yeri"
+   }
+  ],
+  "explain": {
+   "en": "Open with a greeting, invite, list the reasons with clear markers, then fix the meeting and ask for a reply.",
+   "tr": "Selamla başlayın, davet edin, nedenleri açık bağlayıcılarla sıralayın, sonra buluşmayı belirleyip cevap isteyin."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft",
+   "model_answer": "Γεια σου, Λευτέρη! Τι κάνεις; Σου γράφω γιατί το άλλο Σάββατο ανοίγει στο δημαρχείο μια έκθεση με πορτρέτα και έχω δύο προσκλήσεις για τα εγκαίνια. Θα ήθελες να έρθεις μαζί μου; Καταρχάς, η ζωγράφος είναι από τη γειτονιά μας και είναι πολύ δημοφιλής. Επιπλέον, στα εγκαίνια θα παίζει ζωντανή μουσική. Ξέρω ότι δεν σου αρέσουν οι πολυλογάδες, αλλά θα φύγουμε όποτε θέλεις. Τέλος, μετά μπορούμε να πάμε για φαγητό στο καινούριο μεζεδοπωλείο. Τα εγκαίνια αρχίζουν στις οκτώ, γι' αυτό θα περάσω να σε πάρω στις επτά και μισή. Περιμένω απάντηση! Φιλιά, Ντενίζ"
+  }
+ },
+ {
+  "id": "ch10-speak-person",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "topics": [
+   "unit:b2-10",
+   "stage:b2-10"
+  ],
+  "rubric": {
+   "el": "Μιλήστε για ενάμισι λεπτό.",
+   "en": "Speak for a minute and a half.",
+   "tr": "Bir buçuk dakika konuşun."
+  },
+  "prompt": {
+   "el": "Περιγράψτε έναν άνθρωπο που θαυμάζετε. Πώς είναι ο χαρακτήρας του; Τι κάνει με πάθος; Γιατί τον θαυμάζετε;",
+   "en": "Describe a person you admire. What is their character like? What do they do with passion? Why do you admire them?",
+   "tr": "Hayran olduğunuz bir insanı anlatın. Karakteri nasıl? Neyi tutkuyla yapıyor? Ona neden hayransınız?"
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Θαυμάζω πολύ τη γειτόνισσά μου, την κυρία Ουρανία. Καταρχάς, είναι μερακλού: ράβει κάθε ρούχο με υπομονή και προσοχή. Επιπλέον, είναι ειλικρινής και λέει πάντα τη γνώμη της. Το μόνο κακό είναι ότι είναι λίγο πολυλογού. Γι' αυτό, όταν περνάω για πέντε λεπτά, μένω μία ώρα! Τέλος, αυτό που θαυμάζω πιο πολύ είναι το πάθος της για τη δουλειά.",
+   "en": "I really admire my neighbour, Mrs Ourania. To begin with, she takes loving care over everything: she sews each garment with patience and attention. What is more, she is sincere and always says what she thinks. The only bad thing is that she is a bit of a chatterbox. So when I drop by for five minutes, I stay an hour! Finally, what I admire most is her passion for her work.",
+   "tr": "Komşum Urania Hanım'a çok hayranım. İlk olarak işini özene bezene yapar: her giysiyi sabırla ve dikkatle diker. Üstelik dürüsttür, düşüncesini hep söyler. Tek kusuru biraz geveze olması. Bu yüzden beş dakikalığına uğrasam bir saat kalıyorum! Son olarak, en çok hayran olduğum şey işine duyduğu tutku."
+  },
+  "useful": [
+   "Θαυμάζω πολύ…",
+   "Καταρχάς,…",
+   "Αυτό που μου αρέσει είναι ότι…",
+   "Το μόνο κακό είναι ότι…",
+   "Συνεπώς,…"
+  ],
+  "explain": {
+   "en": "Give a clear structure: who, two qualities with an example each, one small fault, a conclusion.",
+   "tr": "Açık bir yapı kurun: kim, birer örnekle iki özellik, küçük bir kusur, sonuç."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-10",
+   "by": "opus-draft"
+  }
+ }
+]

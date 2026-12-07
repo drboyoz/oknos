@@ -1,0 +1,1391 @@
+[
+ {
+  "id": "ch12-epangelmatias",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο/η επαγγελματίας",
+  "lemma": "επαγγελματίας",
+  "pos": "noun",
+  "en": "professional",
+  "tr": "profesyonel; meslek sahibi",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Μια καλή επαγγελματίας ξέρει να ζητάει βοήθεια.",
+   "en": "A good professional knows how to ask for help.",
+   "tr": "İyi bir profesyonel yardım istemeyi bilir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-politikos-michanikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο/η πολιτικός μηχανικός",
+  "lemma": "πολιτικός μηχανικός",
+  "pos": "phrase",
+  "en": "civil engineer",
+  "tr": "inşaat mühendisi",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Ο αδελφός μου σπουδάζει για να γίνει πολιτικός μηχανικός.",
+   "en": "My brother is studying to become a civil engineer.",
+   "tr": "Erkek kardeşim inşaat mühendisi olmak için okuyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-prosonta",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "τα προσόντα",
+  "lemma": "προσόν",
+  "pos": "noun",
+  "gender": "n",
+  "en": "qualifications; qualities (singular: το προσόν)",
+  "tr": "nitelikler; vasıflar (tekili: το προσόν)",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Για αυτή τη θέση τα προσόντα σου είναι αρκετά.",
+   "en": "Your qualifications are enough for this post.",
+   "tr": "Bu iş için niteliklerin yeterli."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-dexiotita",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η δεξιότητα",
+  "lemma": "δεξιότητα",
+  "pos": "noun",
+  "gender": "f",
+  "en": "skill",
+  "tr": "beceri",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Η συνεργασία είναι μια δεξιότητα που μαθαίνεται.",
+   "en": "Teamwork is a skill that can be learned.",
+   "tr": "Birlikte çalışmak öğrenilebilen bir beceridir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-embeiria-ergasias",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η εμπειρία εργασίας",
+  "lemma": "εμπειρία εργασίας",
+  "pos": "phrase",
+  "gender": "f",
+  "en": "work experience",
+  "tr": "iş deneyimi",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Έχω τρία χρόνια εμπειρία εργασίας σε ξενοδοχεία.",
+   "en": "I have three years' work experience in hotels.",
+   "tr": "Otellerde üç yıllık iş deneyimim var."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-agora-ergasias",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η αγορά εργασίας",
+  "lemma": "αγορά εργασίας",
+  "pos": "phrase",
+  "gender": "f",
+  "en": "job market",
+  "tr": "iş piyasası",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Η αγορά εργασίας αλλάζει πολύ γρήγορα.",
+   "en": "The job market changes very fast.",
+   "tr": "İş piyasası çok hızlı değişiyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-synthikes-ergasias",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "οι συνθήκες εργασίας",
+  "lemma": "συνθήκες εργασίας",
+  "pos": "phrase",
+  "gender": "f",
+  "en": "working conditions",
+  "tr": "çalışma koşulları",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Οι συνθήκες εργασίας στην αποθήκη ήταν δύσκολες.",
+   "en": "The working conditions in the warehouse were hard.",
+   "tr": "Depodaki çalışma koşulları zordu."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-kathikon",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το καθήκον",
+  "lemma": "καθήκον",
+  "pos": "noun",
+  "gender": "n",
+  "en": "duty",
+  "tr": "görev; vazife",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Ένα από τα καθήκοντά μου είναι να απαντάω στα τηλέφωνα.",
+   "en": "One of my duties is to answer the phones.",
+   "tr": "Görevlerimden biri telefonlara bakmak."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-analamvano",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "αναλαμβάνω",
+  "lemma": "αναλαμβάνω",
+  "pos": "verb",
+  "en": "to undertake; to take on (aorist ανέλαβα, να αναλάβω)",
+  "tr": "üstlenmek (αόριστος ανέλαβα, να αναλάβω)",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Από τον Ιούνιο θα αναλάβω την οργάνωση του γραφείου.",
+   "en": "From June I will take on the running of the office.",
+   "tr": "Haziran'dan itibaren ofisin düzenlenmesini ben üstleneceğim."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-epivlepo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "επιβλέπω",
+  "lemma": "επιβλέπω",
+  "pos": "verb",
+  "en": "to supervise; to oversee",
+  "tr": "denetlemek; başında durmak",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Η κυρία Αντωνίου επιβλέπει δύο νέους υπαλλήλους.",
+   "en": "Mrs Antoniou supervises two new employees.",
+   "tr": "Bayan Antoniu iki yeni çalışanı denetliyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-proslamvano",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "προσλαμβάνω",
+  "lemma": "προσλαμβάνω",
+  "pos": "verb",
+  "en": "to hire; to recruit (aorist προσέλαβα, να προσλάβω)",
+  "tr": "işe almak (αόριστος προσέλαβα, να προσλάβω)",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Το νοσοκομείο θα προσλάβει δέκα νοσοκόμους.",
+   "en": "The hospital will hire ten nurses.",
+   "tr": "Hastane on hemşire işe alacak."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-apolyo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "απολύω",
+  "lemma": "απολύω",
+  "pos": "verb",
+  "en": "to dismiss; to fire (aorist απέλυσα, passive απολύθηκα)",
+  "tr": "işten çıkarmak (αόριστος απέλυσα, edilgen απολύθηκα)",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Η εταιρεία δεν θέλει να απολύσει κανέναν.",
+   "en": "The company doesn't want to dismiss anyone.",
+   "tr": "Şirket kimseyi işten çıkarmak istemiyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-symvasi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η σύμβαση",
+  "lemma": "σύμβαση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "contract",
+  "tr": "sözleşme",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Η σύμβασή μου λήγει τον Δεκέμβριο.",
+   "en": "My contract ends in December.",
+   "tr": "Sözleşmem aralık ayında bitiyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-dokimastiki-periodos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η δοκιμαστική περίοδος",
+  "lemma": "δοκιμαστική περίοδος",
+  "pos": "phrase",
+  "gender": "f",
+  "en": "probation period",
+  "tr": "deneme süresi",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Η δοκιμαστική περίοδος κρατάει τρεις μήνες.",
+   "en": "The probation period lasts three months.",
+   "tr": "Deneme süresi üç ay sürüyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-orario",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το ωράριο",
+  "lemma": "ωράριο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "working hours",
+  "tr": "çalışma saatleri; mesai",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Το ωράριο στο φαρμακείο αλλάζει κάθε εβδομάδα.",
+   "en": "The working hours at the pharmacy change every week.",
+   "tr": "Eczanedeki çalışma saatleri her hafta değişiyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-monimos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "μόνιμος",
+  "lemma": "μόνιμος",
+  "pos": "adjective",
+  "en": "permanent",
+  "tr": "kalıcı; kadrolu",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Ύστερα από πέντε χρόνια βρήκε μόνιμη δουλειά.",
+   "en": "After five years he found a permanent job.",
+   "tr": "Beş yılın ardından kalıcı bir iş buldu."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-proagogi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η προαγωγή",
+  "lemma": "προαγωγή",
+  "pos": "noun",
+  "gender": "f",
+  "en": "promotion (at work)",
+  "tr": "terfi",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Ο Στέλιος πήρε προαγωγή και τώρα είναι διευθυντής.",
+   "en": "Stelios got a promotion and is now a manager.",
+   "tr": "Stelios terfi aldı, artık müdür."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-prooptiki",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η προοπτική",
+  "lemma": "προοπτική",
+  "pos": "noun",
+  "gender": "f",
+  "en": "prospect",
+  "tr": "ileriye dönük olanak; gelecek",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Η δουλειά έχει καλές προοπτικές.",
+   "en": "The job has good prospects.",
+   "tr": "İşin iyi bir geleceği var."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-evelixia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ευελιξία",
+  "lemma": "ευελιξία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "flexibility",
+  "tr": "esneklik",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Ως γονιός χρειάζομαι ευελιξία στο ωράριο.",
+   "en": "As a parent I need flexibility in my hours.",
+   "tr": "Bir ebeveyn olarak mesaide esnekliğe ihtiyacım var."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-ypefthynotita",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η υπευθυνότητα",
+  "lemma": "υπευθυνότητα",
+  "pos": "noun",
+  "gender": "f",
+  "en": "sense of responsibility",
+  "tr": "sorumluluk bilinci",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Δουλεύει πάντα με υπευθυνότητα.",
+   "en": "She always works responsibly.",
+   "tr": "Her zaman sorumluluk bilinciyle çalışır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-perifereia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η περιφέρεια",
+  "lemma": "περιφέρεια",
+  "pos": "noun",
+  "gender": "f",
+  "en": "region; the regional authority",
+  "tr": "bölge; bölge yönetimi",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Η περιφέρεια θα φτιάξει τον δρόμο προς το χωριό.",
+   "en": "The regional authority will fix the road to the village.",
+   "tr": "Bölge yönetimi köy yolunu yaptıracak."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-neofyis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "νεοφυής",
+  "lemma": "νεοφυής",
+  "pos": "adjective",
+  "en": "newly founded; νεοφυής επιχείρηση = start-up",
+  "tr": "yeni kurulmuş; νεοφυής επιχείρηση = girişim (start-up)",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Δύο φίλες μου άνοιξαν μια νεοφυή επιχείρηση.",
+   "en": "Two friends of mine opened a start-up.",
+   "tr": "İki arkadaşım bir girişim kurdu."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-ergotaxio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το εργοτάξιο",
+  "lemma": "εργοτάξιο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "building site",
+  "tr": "şantiye",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Στο εργοτάξιο όλοι πρέπει να φοράνε κράνος.",
+   "en": "Everyone on the building site must wear a helmet.",
+   "tr": "Şantiyede herkes baret takmalı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-elpizo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ελπίζω",
+  "lemma": "ελπίζω",
+  "pos": "verb",
+  "en": "to hope",
+  "tr": "ummak; umut etmek",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Ελπίζω να με καλέσουν για συνέντευξη.",
+   "en": "I hope they call me for an interview.",
+   "tr": "Umarım beni görüşmeye çağırırlar."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-kali-stadiodromia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "καλή σταδιοδρομία",
+  "lemma": "καλή σταδιοδρομία",
+  "pos": "phrase",
+  "en": "(I wish you) a successful career",
+  "tr": "meslek hayatında başarılar",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "example": {
+   "el": "Συγχαρητήρια για το πτυχίο σου και καλή σταδιοδρομία!",
+   "en": "Congratulations on your degree, and every success in your career!",
+   "tr": "Diploman için tebrikler, meslek hayatında başarılar!"
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-q-weakness",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Τι δεν μπορεί να κάνει εύκολα η Χριστίνα;",
+   "en": "What can't Christina do easily?",
+   "tr": "Hristina neyi kolay yapamıyor?"
+  },
+  "options": [
+   "Να λέει «όχι».",
+   "Να συνεργάζεται με άλλους.",
+   "Να δουλεύει με σχεδιαστικά προγράμματα."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "Christina says «Δεν μπορώ όμως να λέω “όχι”». She also says she works well with others and knows how to use design software.",
+   "tr": "Hristina «Δεν μπορώ όμως να λέω “όχι”» diyor. İnsanlarla kolay çalıştığını ve çizim programlarını bildiğini de söylüyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "rubric": {
+   "el": "Σύμφωνα με το κείμενο, σωστό ή λάθος;",
+   "en": "According to the text, true or false?",
+   "tr": "Metne göre doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Στην Περιφέρεια ο μισθός είναι χαμηλότερος από ό,τι στην εταιρεία.",
+    "en": "The pay at the Region is lower than at the company.",
+    "tr": "Bölge yönetiminde maaş şirkettekinden düşük.",
+    "answer": true
+   },
+   {
+    "el": "Η Χριστίνα έχει μεγάλη εμπειρία εργασίας.",
+    "en": "Christina has a lot of work experience.",
+    "tr": "Hristina'nın çok iş deneyimi var.",
+    "answer": false
+   },
+   {
+    "el": "Στη θέση της Χριστίνας, η θεία θα ζητούσε να δει τη σύμβαση.",
+    "en": "In Christina's place, her aunt would ask to see the contract.",
+    "tr": "Teyzesi Hristina'nın yerinde olsa sözleşmeyi görmek isterdi.",
+    "answer": true
+   },
+   {
+    "el": "Τελικά η Χριστίνα διαλέγει τη θέση στην Περιφέρεια.",
+    "en": "In the end Christina chooses the post at the Region.",
+    "tr": "Hristina sonunda bölge yönetimindeki işi seçiyor.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "The company «πληρώνει καλύτερα»; her experience is only two years; the aunt says «θα ζητούσα να δω τη σύμβαση»; the email says «αποφάσισα να πάω στη Λευκωσία».",
+   "tr": "Şirket «πληρώνει καλύτερα»; deneyimi yalnızca iki yıl; teyze «θα ζητούσα να δω τη σύμβαση» diyor; e-postada «αποφάσισα να πάω στη Λευκωσία» yazıyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-try-forms",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.subjunctive",
+   "verb.passive"
+  ],
+  "text": "Αύριο θέλω να {1} τον διευθυντή. Το όνομά σου πρέπει να {2} στη λίστα ως την Τρίτη. Δεν ξέρω τι να {3} στη συνέντευξη.",
+  "answer": {
+   "1": [
+    "δω"
+   ],
+   "2": [
+    "γραφτεί"
+   ],
+   "3": [
+    "πω"
+   ]
+  },
+  "options": {
+   "1": [
+    "δω",
+    "είδα",
+    "βλέψω"
+   ],
+   "2": [
+    "γραφτεί",
+    "γράψει",
+    "γραφτείς"
+   ],
+   "3": [
+    "πω",
+    "είπα",
+    "λέξω"
+   ]
+  },
+  "translation": {
+   "en": "Tomorrow I want to see the manager. Your name must be put on the list by Tuesday. I don't know what to say at the interview.",
+   "tr": "Yarın müdürü görmek istiyorum. Adın salıya kadar listeye yazılmalı. Görüşmede ne diyeceğimi bilmiyorum."
+  },
+  "explain": {
+   "en": "1: βλέπω has an irregular form, να δω. 2: the name is written by someone, so passive, third person: να γραφτεί. 3: λέω → να πω.",
+   "tr": "1: βλέπω fiilinin biçimi düzensizdir: να δω. 2: ad yazılan şeydir; edilgen, 3. kişi: να γραφτεί. 3: λέω → να πω."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-try-aspect",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.subjunctive",
+   "verb.aspect",
+   "syntax.negation"
+  ],
+  "text": "Από τον Σεπτέμβριο άρχισα να {1} κάθε μέρα στις έξι. Μπορείς να μου {2} το βιογραφικό σου απόψε; Σε παρακαλώ, να {3} αργήσεις στη συνέντευξη.",
+  "answer": {
+   "1": [
+    "ξυπνάω"
+   ],
+   "2": [
+    "στείλεις"
+   ],
+   "3": [
+    "μην"
+   ]
+  },
+  "options": {
+   "1": [
+    "ξυπνάω",
+    "ξυπνήσω",
+    "ξύπνησα"
+   ],
+   "2": [
+    "στείλεις",
+    "στέλνεις",
+    "έστειλες"
+   ],
+   "3": [
+    "μην",
+    "δεν",
+    "όχι"
+   ]
+  },
+  "translation": {
+   "en": "Since September I have started waking up at six every day. Can you send me your CV tonight? Please don't be late for the interview.",
+   "tr": "Eylülden beri her gün altıda uyanmaya başladım. Özgeçmişini bana bu akşam gönderebilir misin? Lütfen görüşmeye geç kalma."
+  },
+  "explain": {
+   "en": "1: after άρχισα the verb takes the ongoing form. 2: one file, once tonight: να στείλεις. 3: να is negated with μην.",
+   "tr": "1: άρχισα fiilinden sonra süren biçim gelir. 2: bu akşam tek seferlik: να στείλεις. 3: να olumsuzu μην ile yapılır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-try-oti-na",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "clause.complement",
+   "syntax.complement"
+  ],
+  "text": "Δεν έκανα ποτέ μαθήματα οδήγησης, γι' αυτό δεν ξέρω {1} οδηγώ. Νομίζω {2} η δεύτερη πρόταση είναι καλύτερη. Θέλουμε {3} μας απαντήσετε ως την Παρασκευή. Θυμάμαι πολύ καλά {4} η συνέντευξη είναι στις δέκα.",
+  "answer": {
+   "1": [
+    "να"
+   ],
+   "2": [
+    "ότι"
+   ],
+   "3": [
+    "να"
+   ],
+   "4": [
+    "ότι"
+   ]
+  },
+  "options": {
+   "1": [
+    "να",
+    "ότι",
+    "μην"
+   ],
+   "2": [
+    "ότι",
+    "να",
+    "μην"
+   ],
+   "3": [
+    "να",
+    "ότι",
+    "πως"
+   ],
+   "4": [
+    "ότι",
+    "να",
+    "μην"
+   ]
+  },
+  "translation": {
+   "en": "I never had driving lessons, so I don't know how to drive. I think the second offer is better. We want you to answer us by Friday. I remember very well that the interview is at ten.",
+   "tr": "Hiç sürücü dersi almadım, o yüzden araba kullanmayı bilmiyorum. İkinci teklifin daha iyi olduğunu düşünüyorum. Cumaya kadar bize cevap vermenizi istiyoruz. Görüşmenin saat onda olduğunu çok iyi hatırlıyorum."
+  },
+  "explain": {
+   "en": "1: a skill: ξέρω να. 2: an opinion: νομίζω ότι. 3: a wish: θέλω να. 4: a remembered fact: θυμάμαι ότι.",
+   "tr": "1: beceri: ξέρω να. 2: görüş: νομίζω ότι. 3: istek: θέλω να. 4: hatırlanan bir gerçek: θυμάμαι ότι."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-try-wishes",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "clause.wish",
+   "verb.subjunctive"
+  ],
+  "text": "Αύριο έχεις συνέντευξη; {1} πάρεις τη θέση! Έχουμε ακόμα χρόνο, ας {2} λίγο. Δεν ξέρω γερμανικά. Μακάρι να {3}!",
+  "answer": {
+   "1": [
+    "Μακάρι να"
+   ],
+   "2": [
+    "περιμένουμε"
+   ],
+   "3": [
+    "ήξερα"
+   ]
+  },
+  "options": {
+   "1": [
+    "Μακάρι να",
+    "Μακάρι θα",
+    "Ας θα"
+   ],
+   "2": [
+    "περιμένουμε",
+    "θα περιμένουμε",
+    "περίμενε"
+   ],
+   "3": [
+    "ήξερα",
+    "ξέρω",
+    "θα ήξερα"
+   ]
+  },
+  "translation": {
+   "en": "You have an interview tomorrow? I hope you get the job! We still have time, let's wait a little. I don't know German. I wish I did!",
+   "tr": "Yarın görüşmen mi var? İnşallah işi alırsın! Daha vaktimiz var, biraz bekleyelim. Almanca bilmiyorum. Keşke bilsem!"
+  },
+  "explain": {
+   "en": "1: μακάρι takes να, never θα. 2: ας takes the subjunctive: ας περιμένουμε. 3: an unreal wish about now takes the imperfect: να ήξερα.",
+   "tr": "1: μακάρι sözcüğünden sonra να gelir, θα gelmez. 2: ας ile υποτακτική: ας περιμένουμε. 3: şimdiye dair gerçek olmayan dilek παρατατικός ister: να ήξερα."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-try-match",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω κάθε πρόταση με το νόημά της.",
+   "en": "Match each sentence with its meaning.",
+   "tr": "Her cümleyi anlamıyla eşleştir."
+  },
+  "left": [
+   "Ξέρω ότι ο Μάρκος οδηγεί.",
+   "Ο Μάρκος ξέρει να οδηγεί.",
+   "Θυμήθηκα να κλειδώσω.",
+   "Μακάρι να είχα κλειδώσει.",
+   "Ας κλειδώσει ο Μάρκος."
+  ],
+  "right": [
+   "Δεν κλείδωσα και τώρα λυπάμαι.",
+   "Έχω αυτή την πληροφορία για τον Μάρκο.",
+   "Προτείνω να το κάνει εκείνος.",
+   "Δεν το ξέχασα: η πόρτα είναι κλειδωμένη.",
+   "Ο Μάρκος έχει αυτή την ικανότητα."
+  ],
+  "answer": [
+   1,
+   4,
+   3,
+   0,
+   2
+  ],
+  "explain": {
+   "en": "ξέρω ότι is knowing a fact, ξέρει να is a skill; θυμήθηκα να means I did not forget to do it; μακάρι να + pluperfect is regret; ας + third person hands the job to someone else.",
+   "tr": "ξέρω ότι bir bilgiyi, ξέρει να bir beceriyi anlatır; θυμήθηκα να «unutmadım, yaptım» demek; μακάρι να ve υπερσυντέλικος pişmanlık; ας ve 3. kişi işi başkasına bırakır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-form-passive",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.subjunctive",
+   "verb.passive"
+  ],
+  "text": "Ο Πέτρος δουλεύει σκληρά, γιατί δεν θέλει να {1} από την εταιρεία. Για να {2} σε αυτή τη θέση, πρέπει να έχεις πτυχίο. Η νέα σύμβαση πρέπει να {3} σήμερα.",
+  "answer": {
+   "1": [
+    "απολυθεί"
+   ],
+   "2": [
+    "προσληφθείς"
+   ],
+   "3": [
+    "υπογραφεί"
+   ]
+  },
+  "options": {
+   "1": [
+    "απολυθεί",
+    "απολύσει",
+    "απολύθηκε"
+   ],
+   "2": [
+    "προσληφθείς",
+    "προσλάβεις",
+    "προσλήφθηκες"
+   ],
+   "3": [
+    "υπογραφεί",
+    "υπογράψει",
+    "υπογραφούν"
+   ]
+  },
+  "translation": {
+   "en": "Petros works hard because he doesn't want to be dismissed from the company. To be hired for this post you must have a degree. The new contract must be signed today.",
+   "tr": "Petros sıkı çalışıyor, çünkü şirketten çıkarılmak istemiyor. Bu işe alınman için diploman olmalı. Yeni sözleşme bugün imzalanmalı."
+  },
+  "explain": {
+   "en": "In all three the subject receives the action, so the passive subjunctive, stressed on the ending: να απολυθεί, να προσληφθείς, να υπογραφεί (one contract, so singular).",
+   "tr": "Üçünde de eylem özneye yapılıyor; vurgusu ekte olan edilgen υποτακτική gerekir: να απολυθεί, να προσληφθείς, να υπογραφεί (tek sözleşme, tekil)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-gap-ad",
+  "type": "gap_bank",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω την αγγελία με λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Complete the job advert with words from the box. Two words are not needed.",
+   "tr": "İş ilanını kutudaki kelimelerle tamamla. İki kelime fazladır."
+  },
+  "text": "Νεοφυής επιχείρηση θέλει να {1} πολιτικό μηχανικό. Ζητάμε τουλάχιστον δύο χρόνια {2} εργασίας. Προσφέρουμε {3} στο ωράριο και καλές προοπτικές για {4}. Οι πρώτοι έξι μήνες είναι {5} περίοδος.",
+  "bank": [
+   "προσλάβει",
+   "εμπειρία",
+   "ευελιξία",
+   "προαγωγή",
+   "δοκιμαστική",
+   "απολύσει",
+   "καθήκον"
+  ],
+  "answer": {
+   "1": "προσλάβει",
+   "2": "εμπειρία",
+   "3": "ευελιξία",
+   "4": "προαγωγή",
+   "5": "δοκιμαστική"
+  },
+  "translation": {
+   "en": "A start-up wants to hire a civil engineer. We ask for at least two years' work experience. We offer flexible hours and good prospects of promotion. The first six months are a probation period.",
+   "tr": "Bir girişim inşaat mühendisi işe almak istiyor. En az iki yıllık iş deneyimi arıyoruz. Esnek mesai ve iyi bir terfi imkânı sunuyoruz. İlk altı ay deneme süresidir."
+  },
+  "explain": {
+   "en": "An advert looks for someone to hire (προσλάβει, not απολύσει). The fixed expressions are εμπειρία εργασίας and δοκιμαστική περίοδος.",
+   "tr": "İlan işe alacak birini arar (προσλάβει, απολύσει değil). εμπειρία εργασίας ve δοκιμαστική περίοδος kalıp ifadelerdir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-cat-functions",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "rubric": {
+   "el": "Τι εκφράζει κάθε πρόταση;",
+   "en": "What does each sentence express?",
+   "tr": "Her cümle neyi ifade ediyor?"
+  },
+  "categories": [
+   "υποχρέωση",
+   "ικανότητα ή αδυναμία",
+   "ευχή",
+   "συμβουλή"
+  ],
+  "items": [
+   "Πρέπει να είμαι στο γραφείο στις οκτώ.",
+   "Δεν μπορώ να λέω «όχι».",
+   "Μακάρι να σε προσλάβουν!",
+   "Στη θέση σου θα περίμενα.",
+   "Είμαι υποχρεωμένη να δουλεύω ένα Σάββατο τον μήνα.",
+   "Ξέρω να οργανώνω μια ομάδα.",
+   "Να έχεις μια καλή αρχή!",
+   "Μήπως να ρωτήσεις έναν συνάδελφο;"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3,
+   0,
+   1,
+   2,
+   3
+  ],
+  "explain": {
+   "en": "πρέπει να and είμαι υποχρεωμένη να are obligation; δεν μπορώ να and ξέρω να are about ability; μακάρι να and a stand-alone να are wishes; στη θέση σου θα and μήπως να give advice.",
+   "tr": "πρέπει να ve είμαι υποχρεωμένη να zorunluluk; δεν μπορώ να ve ξέρω να beceriyle ilgili; μακάρι να ve tek başına να dilek; στη θέση σου θα ve μήπως να öğüt bildirir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-mcq-aspect",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή πρόταση.",
+   "en": "Choose the right sentence.",
+   "tr": "Doğru cümleyi seç."
+  },
+  "prompt": {
+   "el": "Ποια πρόταση μιλάει για κάτι που θέλω να γίνεται κάθε μέρα;",
+   "en": "Which sentence is about something I want to happen every day?",
+   "tr": "Hangi cümle her gün olmasını istediğim bir şeyden söz ediyor?"
+  },
+  "options": [
+   "Θέλω να τελειώνω νωρίς.",
+   "Θέλω να τελειώσω νωρίς.",
+   "Μακάρι να είχα τελειώσει νωρίς."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "να τελειώνω is the ongoing, repeated form; να τελειώσω is one occasion; να είχα τελειώσει is regret about the past.",
+   "tr": "να τελειώνω süren, tekrarlanan biçimdir; να τελειώσω tek bir sefer; να είχα τελειώσει geçmişe dair pişmanlıktır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-mcq-wish",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή ευχή.",
+   "en": "Choose the right wish.",
+   "tr": "Doğru dileği seç."
+  },
+  "prompt": {
+   "el": "Μια φίλη σου αρχίζει αύριο καινούρια δουλειά. Τι της λες;",
+   "en": "A friend of yours starts a new job tomorrow. What do you say to her?",
+   "tr": "Bir arkadaşın yarın yeni işine başlıyor. Ona ne dersin?"
+  },
+  "options": [
+   "Καλή αρχή! Μακάρι να πάνε όλα καλά!",
+   "Μακάρι να είχαν πάει όλα καλά!",
+   "Ας μην πάνε όλα καλά!"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "The day has not come yet, so μακάρι να + subjunctive. The second option regrets something past; the third wishes her ill.",
+   "tr": "O gün henüz gelmedi, bu yüzden μακάρι να ve υποτακτική. İkinci seçenek geçmişe dair pişmanlık, üçüncüsü kötü dilek."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-speak-work",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "rubric": {
+   "el": "Μιλήστε για τη δουλειά σας.",
+   "en": "Talk about your work.",
+   "tr": "İşinizden söz edin."
+  },
+  "prompt": {
+   "el": "Ποια είναι τα καθήκοντά σας στη δουλειά (ή στη δουλειά που θέλετε να κάνετε); Τι ξέρετε να κάνετε καλά; Τι πρέπει να κάνετε κάθε μέρα; Τι θα θέλατε να αλλάξει;",
+   "en": "What are your duties at work (or in the job you would like to do)? What do you know how to do well? What do you have to do every day? What would you like to change?",
+   "tr": "İşinizdeki (ya da yapmak istediğiniz işteki) görevleriniz neler? Neyi iyi yapmayı biliyorsunuz? Her gün ne yapmanız gerekiyor? Neyin değişmesini isterdiniz?"
+  },
+  "seconds": 120,
+  "model": {
+   "el": "Δουλεύω σε ένα λογιστικό γραφείο. Τα καθήκοντά μου είναι να ετοιμάζω έγγραφα και να απαντάω στους πελάτες. Ξέρω να οργανώνω τον χρόνο μου, αλλά δεν μπορώ να δουλεύω με θόρυβο. Κάθε πρωί πρέπει να διαβάζω πολλά μηνύματα. Θα ήθελα να έχω περισσότερη ευελιξία στο ωράριο. Μακάρι να μπορούσα να δουλεύω μία μέρα την εβδομάδα από το σπίτι.",
+   "en": "I work in an accountant's office. My duties are to prepare documents and answer clients. I know how to organise my time, but I can't work with noise. Every morning I have to read a lot of messages. I would like more flexibility in my hours. I wish I could work from home one day a week.",
+   "tr": "Bir muhasebe bürosunda çalışıyorum. Görevlerim belge hazırlamak ve müşterilere cevap vermek. Zamanımı düzenlemeyi biliyorum ama gürültüde çalışamıyorum. Her sabah bir sürü mesaj okumam gerekiyor. Mesaide daha fazla esneklik isterdim. Keşke haftada bir gün evden çalışabilsem."
+  },
+  "useful": [
+   "Τα καθήκοντά μου είναι να…",
+   "Ξέρω να…",
+   "Πρέπει να…",
+   "Δεν μπορώ να…",
+   "Μακάρι να…"
+  ],
+  "explain": {
+   "en": "Answer all four questions and use να with both aspects: habits with the ongoing form, single goals with the other.",
+   "tr": "Dört soruyu da cevaplayın ve να ile iki görünüşü de kullanın: alışkanlıklarda süren biçim, tek seferlik hedeflerde öteki."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch12-write-letter",
+  "type": "write",
+  "skill": "writing",
+  "level": "B2",
+  "exam_task": "b2keg.writing.friendly",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα φιλικό γράμμα (180–220 λέξεις).",
+   "en": "Write a friendly letter (180–220 words).",
+   "tr": "Samimi bir mektup yazın (180–220 kelime)."
+  },
+  "prompt": {
+   "el": "Ο φίλος σας ο Άρης έχει δύο προτάσεις για δουλειά: μια μόνιμη θέση στον δήμο με χαμηλό μισθό και μια θέση σε μια νεοφυή επιχείρηση με καλύτερο μισθό αλλά χωρίς σιγουριά. Σας ζητάει τη γνώμη σας. Γράψτε του ένα γράμμα: συγκρίνετε τις δύο θέσεις, δώστε του συμβουλές και κάντε του μια ευχή. Μη γράψετε το πραγματικό σας όνομα.",
+   "en": "Your friend Aris has two job offers: a permanent post at the town hall with low pay, and a job at a start-up with better pay but no security. He asks for your opinion. Write him a letter: compare the two jobs, give him advice and wish him well. Do not write your real name.",
+   "tr": "Arkadaşınız Aris'in iki iş teklifi var: belediyede düşük maaşlı kadrolu bir iş ve bir girişimde daha iyi maaşlı ama güvencesiz bir iş. Sizin fikrinizi soruyor. Ona bir mektup yazın: iki işi karşılaştırın, öğüt verin ve bir dilekte bulunun. Gerçek adınızı yazmayın."
+  },
+  "words": [
+   180,
+   220
+  ],
+  "must_include": [
+   {
+    "en": "a comparison of the two jobs",
+    "tr": "iki işin karşılaştırması"
+   },
+   {
+    "en": "advice",
+    "tr": "öğüt"
+   },
+   {
+    "en": "a wish",
+    "tr": "bir dilek"
+   }
+  ],
+  "explain": {
+   "en": "Plan four paragraphs: opening, the two jobs side by side, advice (Στη θέση σου θα…, καλό είναι να…), then a wish with μακάρι and a goodbye.",
+   "tr": "Dört paragraf planlayın: giriş, iki işin yan yana değerlendirilmesi, öğüt (Στη θέση σου θα…, καλό είναι να…), sonra μακάρι ile dilek ve veda."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft",
+   "model_answer": "Άρη μου,\nχάρηκα πολύ με τα νέα σου! Ξέρω ότι δεν κοιμάσαι καλά τις τελευταίες μέρες, γι' αυτό αποφάσισα να σου γράψω αμέσως τη γνώμη μου.\nΚαταρχάς, οι δύο προτάσεις δείχνουν ότι έχεις πολλά προσόντα. Η θέση στον δήμο είναι μόνιμη, το ωράριο είναι σταθερό και κανείς δεν μπορεί να σε απολύσει εύκολα. Ωστόσο, ο μισθός είναι χαμηλός και μπορεί να χρειαστεί να περιμένεις χρόνια για προαγωγή.\nΑπό την άλλη, στη νεοφυή επιχείρηση θα έχεις την ευκαιρία να αναλάβεις ευθύνες από την αρχή και να αποκτήσεις εμπειρία. Παρόλο που υπάρχει κάποιο ρίσκο, πιστεύω ότι σου ταιριάζει περισσότερο, επειδή σου αρέσει να δοκιμάζεις καινούρια πράγματα. Θυμάμαι ότι στη σχολή ονειρευόσουν ακριβώς μια τέτοια δουλειά.\nΣτη θέση σου, θα ζητούσα να δω τη σύμβαση και θα ρωτούσα για τις συνθήκες εργασίας. Μην ξεχάσεις να ρωτήσεις και για τη δοκιμαστική περίοδο. Επίσης, καλό είναι να μιλήσεις με κάποιον που δουλεύει ήδη εκεί. Δεν πρέπει να αποφασίσεις βιαστικά, ούτε όμως να αφήσεις την ευκαιρία να χαθεί.\nΌποια κι αν είναι η απόφασή σου, εγώ θα είμαι δίπλα σου. Μακάρι να πάνε όλα καλά! Ας βρεθούμε το Σάββατο, για να τα πούμε από κοντά.\nΣε φιλώ,\nΑ."
+  }
+ },
+ {
+  "id": "ch12-write-forum",
+  "type": "write",
+  "skill": "writing",
+  "level": "B2",
+  "exam_task": "b2keg.writing.friendly",
+  "topics": [
+   "unit:b2-12",
+   "stage:b2-12"
+  ],
+  "rubric": {
+   "el": "Γράψτε μια απάντηση σε φόρουμ (180–220 λέξεις).",
+   "en": "Write a reply on a forum (180–220 words).",
+   "tr": "Bir forumda cevap yazın (180–220 kelime)."
+  },
+  "prompt": {
+   "el": "Σε ένα φόρουμ για νέους η Μαρία γράφει: «Τελείωσα τις σπουδές μου και στέλνω βιογραφικά εδώ και έξι μήνες, χωρίς καμία απάντηση. Τι να κάνω;» Απαντήστε της: πείτε της ότι την καταλαβαίνετε, δώστε της πληροφορίες και συμβουλές και κάντε της μια ευχή. Μη γράψετε το πραγματικό σας όνομα.",
+   "en": "On a forum for young people Maria writes: “I've finished my studies and I've been sending out CVs for six months, with no reply at all. What should I do?” Answer her: show that you understand, give her information and advice, and wish her well. Do not write your real name.",
+   "tr": "Gençler için bir forumda Maria şöyle yazıyor: «Okulumu bitirdim, altı aydır özgeçmiş gönderiyorum, hiç cevap yok. Ne yapayım?» Ona cevap yazın: onu anladığınızı söyleyin, bilgi ve öğüt verin, bir dilekte bulunun. Gerçek adınızı yazmayın."
+  },
+  "words": [
+   180,
+   220
+  ],
+  "must_include": [
+   {
+    "en": "that you understand her",
+    "tr": "onu anladığınız"
+   },
+   {
+    "en": "at least two pieces of advice",
+    "tr": "en az iki öğüt"
+   },
+   {
+    "en": "a wish",
+    "tr": "bir dilek"
+   }
+  ],
+  "explain": {
+   "en": "A forum reply is friendly and uses εσύ. Give each piece of advice its own paragraph and a reason, and link them with πρώτα απ' όλα, επιπλέον, τέλος.",
+   "tr": "Forum cevabı samimidir ve εσύ kullanır. Her öğüde bir paragraf ve bir gerekçe verin; πρώτα απ' όλα, επιπλέον, τέλος ile bağlayın."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-12",
+   "by": "opus-draft",
+   "model_answer": "Γεια σου, Μαρία!\nΔιάβασα το μήνυμά σου και σε καταλαβαίνω απόλυτα. Κι εγώ, όταν τελείωσα τις σπουδές μου, έστελνα βιογραφικά για σχεδόν έναν χρόνο. Ξέρω ότι η αναμονή κουράζει, αλλά δεν πρέπει να χάνεις το θάρρος σου.\nΠρώτα απ' όλα, μήπως να κοιτάξεις ξανά το βιογραφικό σου; Καλό είναι να αλλάζεις μερικά σημεία για κάθε θέση και να γράφεις καθαρά ποιες δεξιότητες έχεις. Θα βοηθούσε επίσης να το διαβάσει κάποιος φίλος σου, για να βρει τα λάθη.\nΕπιπλέον, επειδή οι περισσότερες εταιρείες ζητούν εμπειρία εργασίας, θα μπορούσες να κάνεις πρακτική άσκηση ή να βοηθήσεις σε μια ομάδα εθελοντών. Έτσι θα αποκτήσεις εμπειρία και θα γνωρίσεις ανθρώπους του χώρου. Εγώ βρήκα την πρώτη μου δουλειά ακριβώς έτσι.\nΤέλος, ας μην ξεχνάμε ότι η αγορά εργασίας αλλάζει γρήγορα. Ένα σύντομο σεμινάριο στους υπολογιστές ή σε μια ξένη γλώσσα μπορεί να σε βοηθήσει πολύ. Στη θέση σου, θα έψαχνα και σε άλλες πόλεις. Δεν είναι ντροπή να ξεκινήσεις από μια μικρή θέση. Αξίζει να συνεχίσεις να προσπαθείς.\nΜακάρι να έχεις σύντομα καλά νέα! Ελπίζω να μας ξαναγράψεις.\nΚαλή επιτυχία!\nΝ."
+  }
+ }
+]

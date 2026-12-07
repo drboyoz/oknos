@@ -27,7 +27,7 @@ log = logging.getLogger("oknos.exams")
 
 EXAMS_DIR = paths.REPO_ROOT / "exams"
 NOT_BLUEPRINTS = {"watch-sources.json"}
-LEVELS = ("A1", "A2", "B1")
+LEVELS = ("A1", "A2", "B1", "B2")
 
 
 class Strict(BaseModel):
@@ -63,7 +63,7 @@ class TaskSpec(Strict):
 
 class UnitSpec(Strict):
     id: str
-    skill: Literal["history", "listening", "reading", "writing", "speaking"]
+    skill: Literal["history", "listening", "reading", "writing", "speaking", "grammar"]  # grammar: B2's use of language
     title: Text
     points: float = Field(gt=0)
     minutes: int = Field(gt=0)
@@ -120,7 +120,7 @@ class Blueprint(Strict):
     kind: Literal["exam", "level"] = "exam"
     title: Text
     short: str                              # "B1", "A2+"
-    level: Literal["A1", "A2", "B1"]
+    level: Literal["A1", "A2", "B1", "B2"]
     task_prefix: str                        # exam_task ids start with "<task_prefix>."
     checked_at: str
     total_points: float
@@ -130,7 +130,10 @@ class Blueprint(Strict):
     sessions_note: Text | None = None
     sources: list[Source] = []
     watch: WatchSpec | None = None
+    # what this level adds over the one below: B1's file names it beyond_a2, B2's beyond_b1; both
+    # are read into beyond_a2, the one name the report, the plan and readiness use
     beyond_a2: list[Beyond] = []
+    beyond_b1: list[Beyond] = []
     # a level test only: the curriculum stage it closes, and the real exam whose rule its result also shows
     after_stage: str | None = None
     exam: str | None = None
@@ -138,6 +141,8 @@ class Blueprint(Strict):
 
     @model_validator(mode="after")
     def _consistent(self) -> "Blueprint":
+        if self.beyond_b1:
+            self.beyond_a2, self.beyond_b1 = self.beyond_a2 + self.beyond_b1, []
         if self.kind == "exam" and (self.watch is None or self.hours_estimate is None):
             raise ValueError("an exam blueprint needs watch and hours_estimate")
         if self.kind == "level" and not self.after_stage:
@@ -227,6 +232,23 @@ def load_blueprints(folder: Path | None = None, levels: bool = False) -> dict[st
     stamp = tuple((p.name, p.stat().st_mtime_ns) for p in blueprint_files(folder))
     every = _load_cached(str(folder), stamp)
     return dict(every) if levels else {k: v for k, v in every.items() if v.kind == "exam"}
+
+
+# An exam above the two the app tracks side by side (A2 + history and B1): counted, shown on the Exam
+# screen and planned for only by a learner who aims at it or studies its course.
+OPT_IN = {"b2-keg": "oknos-b2"}
+
+
+def tracked(profile: dict | None = None) -> dict[str, Blueprint]:
+    """The exams this learner tracks: A2 + history and B1 always, B2 when target_exam or the course is B2's."""
+    if profile is None:
+        try:
+            profile = json.loads(paths.profile_path().read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            profile = {}
+        profile = profile if isinstance(profile, dict) else {}
+    return {k: bp for k, bp in load_blueprints().items()
+            if k not in OPT_IN or profile.get("target_exam") == k or profile.get("curriculum") == OPT_IN[k]}
 
 
 def level_blueprints(folder: Path | None = None) -> dict[str, Blueprint]:

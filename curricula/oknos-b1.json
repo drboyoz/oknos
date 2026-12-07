@@ -1,0 +1,620 @@
+{
+ "id": "oknos-b1",
+ "title": {
+  "en": "Oknos B1: an independent user",
+  "tr": "Oknos B1: bağımsız kullanıcı"
+ },
+ "source": "Original, written for Oknos from the workshop's B1 knowledge (outline: content/open/oknos-b1/lessons/outline.json). Items of a stage carry the topic unit:<stage id>.",
+ "for_pack": "oknos-b1",
+ "after": "oknos-book",
+ "stages": [
+  {
+   "id": "b1-01",
+   "title": {
+    "en": "B1 · 1 · Introductions and phone calls",
+    "tr": "B1 · 1 · Tanışma ve telefon görüşmeleri"
+   },
+   "theme": {
+    "en": "Personal information, family and the telephone. Reviews είμαι, present-tense verbs, strong and weak pronouns, formal address, numbers, and sound and spelling in connected speech.",
+    "tr": "Kişisel bilgiler, aile ve telefon. είμαι, şimdiki zaman fiilleri, güçlü ve zayıf zamirler, resmî hitap, sayılar ve bağlantılı konuşmada ses ve yazım tekrar edilir."
+   },
+   "level": "B1",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b1-01"
+     ]
+    },
+    {
+     "lemmas": [
+      "τηλεφωνώ",
+      "γνωρίζω"
+     ],
+     "levels": [
+      "B1"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Introduce yourself and others formally and informally, with job, family and contact details.",
+     "tr": "Kendini ve başkalarını resmî ya da samimi biçimde, meslek, aile ve iletişim bilgileriyle tanıtmak."
+    },
+    {
+     "en": "Make a phone call, ask for someone and leave a clear message.",
+     "tr": "Telefonla arayıp birini istemek ve anlaşılır bir mesaj bırakmak."
+    },
+    {
+     "en": "Note down names, numbers and times from a phone message.",
+     "tr": "Bir telefon mesajından ad, numara ve saatleri not almak."
+    },
+    {
+     "en": "Choose strong or weak pronouns for emphasis and contrast.",
+     "tr": "Vurgu ve karşıtlık için güçlü ya da zayıf zamiri seçmek."
+    }
+   ]
+  },
+  {
+   "id": "b1-02",
+   "title": {
+    "en": "B1 · 2 · Faces and characters",
+    "tr": "B1 · 2 · Yüzler ve karakterler"
+   },
+   "theme": {
+    "en": "Describing looks and personality, family resemblance and portraits. Reviews articles and their omission, noun classes and cases, the genitive, masculine nouns with plurals in -άδες/-ήδες, and adjective agreement.",
+    "tr": "Dış görünüşü ve kişiliği, aile benzerliğini ve portreleri anlatmak. Tanımlıklar ve kullanılmadıkları yerler, isim sınıfları ve haller, genitif, çoğulu -άδες/-ήδες olan eril isimler ve sıfat uyumu tekrar edilir."
+   },
+   "level": "B1",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b1-02"
+     ]
+    },
+    {
+     "lemmas": [
+      "μοιάζω"
+     ],
+     "levels": [
+      "B1"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Describe a person's appearance and character in detail.",
+     "tr": "Bir kişinin dış görünüşünü ve karakterini ayrıntılı anlatmak."
+    },
+    {
+     "en": "Say whose relative someone is and who they look like, using the genitive.",
+     "tr": "Genitif kullanarak birinin kimin akrabası olduğunu ve kime benzediğini söylemek."
+    },
+    {
+     "en": "Describe a portrait or a photo of people.",
+     "tr": "İnsanların yer aldığı bir portreyi ya da fotoğrafı betimlemek."
+    },
+    {
+     "en": "Decide when a name, job or nationality takes an article.",
+     "tr": "Bir adın, mesleğin ya da milliyetin ne zaman tanımlık aldığına karar vermek."
+    }
+   ]
+  },
+  {
+   "id": "b1-03",
+   "title": {
+    "en": "B1 · 3 · Sales, sizes and spending",
+    "tr": "B1 · 3 · İndirimler, bedenler ve harcamalar"
+   },
+   "theme": {
+    "en": "Clothes shopping and consumer habits. Covers adjectives in -ης/-α/-ικο and -ύς/-ιά/-ύ, colour adjectives, comparison, όσο…τόσο, αρέσει/πάει with weak pronouns, and cause and concession.",
+    "tr": "Giyim alışverişi ve tüketim alışkanlıkları. -ης/-α/-ικο ve -ύς/-ιά/-ύ sıfatları, renk sıfatları, karşılaştırma, όσο…τόσο, zayıf zamirlerle αρέσει/πάει, sebep ve karşıtlık işlenir."
+   },
+   "level": "B1",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b1-03"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Buy, try on and exchange clothes, asking about sizes, colours and prices.",
+     "tr": "Beden, renk ve fiyat sorarak giysi almak, denemek ve değiştirmek."
+    },
+    {
+     "en": "Compare products and shops and say which you prefer and why.",
+     "tr": "Ürünleri ve mağazaları karşılaştırıp hangisini neden tercih ettiğini söylemek."
+    },
+    {
+     "en": "Express contrast and concession while weighing up a purchase.",
+     "tr": "Bir alışverişi tartarken karşıtlık ve 'rağmen' anlamını ifade etmek."
+    },
+    {
+     "en": "Describe shopping habits and types of shopper.",
+     "tr": "Alışveriş alışkanlıklarını ve alışverişçi tiplerini anlatmak."
+    }
+   ]
+  },
+  {
+   "id": "b1-04",
+   "title": {
+    "en": "B1 · 4 · Getting around the city",
+    "tr": "B1 · 4 · Şehirde dolaşmak"
+   },
+   "theme": {
+    "en": "City places, public transport and a visit to a public office. Covers demonstratives, υπάρχει vs είναι, prepositions of place, feminine nouns in -ος, adverbs from adjectives and the present of mediopassive verbs.",
+    "tr": "Şehirdeki yerler, toplu taşıma ve bir resmî daire ziyareti. İşaret zamirleri, υπάρχει ile είναι, yer edatları, -ος ile biten dişil isimler, sıfattan türeyen zarflar ve orta-edilgen fiillerin şimdiki zamanı işlenir."
+   },
+   "level": "B1",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b1-04"
+     ]
+    },
+    {
+     "lemmas": [
+      "ταλαιπωρούμαι"
+     ],
+     "levels": [
+      "B1"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Ask for and give directions and say where places are.",
+     "tr": "Yol sormak, yol tarif etmek ve yerlerin nerede olduğunu söylemek."
+    },
+    {
+     "en": "Use public transport: buy tickets and ask about routes and delays.",
+     "tr": "Toplu taşımayı kullanmak: bilet almak, güzergâh ve gecikmeler hakkında soru sormak."
+    },
+    {
+     "en": "Handle a simple procedure at a public office: ask which documents are needed and where to go.",
+     "tr": "Bir resmî dairede basit bir işlemi yürütmek: hangi belgelerin gerektiğini ve nereye gidileceğini sormak."
+    },
+    {
+     "en": "Say how city life feels, using mediopassive verbs (κουράζομαι, βαριέμαι, ταλαιπωρούμαι).",
+     "tr": "Orta-edilgen fiillerle (κουράζομαι, βαριέμαι, ταλαιπωρούμαι) şehir hayatının insana nasıl geldiğini anlatmak."
+    }
+   ]
+  },
+  {
+   "id": "b1-05",
+   "title": {
+    "en": "B1 · 5 · Housing and neighbours",
+    "tr": "B1 · 5 · Ev ve komşular"
+   },
+   "theme": {
+    "en": "Renting, moving and household repairs. Covers possessives and δικός, μόνος and comparison of adverbs. It then reviews perfective stems and irregular verbs and builds the simple subjunctive with να and για να on them.",
+    "tr": "Kiralama, taşınma ve evdeki tamirler. İyelik zamirleri ve δικός, μόνος ve zarfların karşılaştırması işlenir. Ardından perfektif kökler ve düzensiz fiiller tekrar edilir ve να ile για να kullanılan yalın dilek kipi bunların üzerine kurulur."
+   },
+   "level": "B1",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b1-05"
+     ]
+    },
+    {
+     "lemmas": [
+      "νοικιάζω",
+      "μετακομίζω"
+     ],
+     "levels": [
+      "B1"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Arrange a viewing and ask about rent, bills and the condition of a flat.",
+     "tr": "Ev görmek için randevu ayarlamak; kira, giderler ve evin durumu hakkında soru sormak."
+    },
+    {
+     "en": "Report a household problem and arrange a repair.",
+     "tr": "Evdeki bir sorunu bildirip tamir ayarlamak."
+    },
+    {
+     "en": "Compare two neighbourhoods and say where you would rather live.",
+     "tr": "İki semti karşılaştırıp nerede yaşamayı tercih ettiğini söylemek."
+    },
+    {
+     "en": "Write a notice or advert to find a flatmate.",
+     "tr": "Ev arkadaşı bulmak için bir duyuru ya da ilan yazmak."
+    }
+   ]
+  },
+  {
+   "id": "b1-06",
+   "title": {
+    "en": "B1 · 6 · Eating out",
+    "tr": "B1 · 6 · Dışarıda yemek"
+   },
+   "theme": {
+    "en": "Restaurants, reservations, complaints and recipes. Covers the active aorist in narration, feminine nouns in -ά/-ού, κρέας and γάλα, πολύς vs πολύ, and ίδιος and άλλος.",
+    "tr": "Restoranlar, rezervasyon, şikâyetler ve tarifler. Anlatımda etken aorist, -ά/-ού ile biten dişil isimler, κρέας ve γάλα, πολύς ile πολύ, ίδιος ve άλλος işlenir."
+   },
+   "level": "B1",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b1-06"
+     ]
+    },
+    {
+     "lemmas": [
+      "παραγγέλνω",
+      "κερνάω"
+     ],
+     "levels": [
+      "B1"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Book a table, order and ask about dishes.",
+     "tr": "Masa ayırtmak, sipariş vermek ve yemekler hakkında soru sormak."
+    },
+    {
+     "en": "Complain politely about food, service or the bill.",
+     "tr": "Yemek, servis ya da hesap hakkında kibarca şikâyet etmek."
+    },
+    {
+     "en": "Tell what happened at a meal, using the aorist.",
+     "tr": "Aoristi kullanarak bir yemekte neler olduğunu anlatmak."
+    },
+    {
+     "en": "Explain a simple recipe with quantities.",
+     "tr": "Miktarlarıyla birlikte basit bir tarifi açıklamak."
+    }
+   ]
+  },
+  {
+   "id": "b1-07",
+   "title": {
+    "en": "B1 · 7 · When we were young",
+    "tr": "B1 · 7 · Biz küçükken"
+   },
+   "theme": {
+    "en": "Childhood memories and how life has changed. Covers the imperfect, imperfect vs aorist in narration, temporal clauses and linking words.",
+    "tr": "Çocukluk anıları ve hayatın nasıl değiştiği. İmperfekt, anlatımda imperfekt ile aorist, zaman yan cümleleri ve bağlaçlar işlenir."
+   },
+   "level": "B1",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b1-07"
+     ]
+    },
+    {
+     "lemmas": [
+      "θυμάμαι",
+      "θυμίζω",
+      "συνηθίζω"
+     ],
+     "levels": [
+      "B1"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Describe what life was like and what you used to do as a child.",
+     "tr": "Hayatın nasıl olduğunu ve çocukken neler yaptığını anlatmak."
+    },
+    {
+     "en": "Tell a story, separating background from events.",
+     "tr": "Arka planı olaylardan ayırarak bir hikâye anlatmak."
+    },
+    {
+     "en": "Compare life in the past with life today.",
+     "tr": "Geçmişteki hayatı bugünküyle karşılaştırmak."
+    },
+    {
+     "en": "Describe an old photograph.",
+     "tr": "Eski bir fotoğrafı betimlemek."
+    }
+   ]
+  },
+  {
+   "id": "b1-08",
+   "title": {
+    "en": "B1 · 8 · Weather and weekend plans",
+    "tr": "B1 · 8 · Hava durumu ve hafta sonu planları"
+   },
+   "theme": {
+    "en": "Weather, seasons and outdoor plans. Covers the simple future, the past and future of mediopassive verbs, real conditionals, κάποιος/κάτι and negative words.",
+    "tr": "Hava, mevsimler ve açık hava planları. Yalın gelecek zaman, orta-edilgen fiillerin geçmişi ve geleceği, gerçek koşul cümleleri, κάποιος/κάτι ve olumsuz sözcükler işlenir."
+   },
+   "level": "B1",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b1-08"
+     ]
+    },
+    {
+     "lemmas": [
+      "βρέχει",
+      "χιονίζει"
+     ],
+     "levels": [
+      "B1"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Describe the weather and understand a forecast.",
+     "tr": "Havayı anlatmak ve bir hava tahminini anlamak."
+    },
+    {
+     "en": "Make plans and predictions for the weekend.",
+     "tr": "Hafta sonu için plan ve tahmin yapmak."
+    },
+    {
+     "en": "Set conditions: say what you will do if something happens.",
+     "tr": "Koşul koymak: bir şey olursa ne yapacağını söylemek."
+    },
+    {
+     "en": "Talk about an unspecified person or thing, or about nobody and nothing.",
+     "tr": "Belirsiz biri ya da bir şeyden, ya da hiç kimse ve hiçbir şeyden söz etmek."
+    }
+   ]
+  },
+  {
+   "id": "b1-09",
+   "title": {
+    "en": "B1 · 9 · Living greener",
+    "tr": "B1 · 9 · Daha yeşil yaşamak"
+   },
+   "theme": {
+    "en": "Environment, recycling and climate worries. Covers the continuous future, indirect questions, hypothetical conditionals, wishes with μακάρι, fear clauses and word families.",
+    "tr": "Çevre, geri dönüşüm ve iklim kaygıları. Sürekli gelecek zaman, dolaylı sorular, varsayımsal koşul cümleleri, μακάρι ile dilekler, korku bildiren yan cümleler ve sözcük aileleri işlenir."
+   },
+   "level": "B1",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b1-09"
+     ]
+    },
+    {
+     "lemmas": [
+      "ανακυκλώνω",
+      "καταναλώνω",
+      "φοβάμαι"
+     ],
+     "levels": [
+      "B1"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Talk about new habits you will keep up from now on.",
+     "tr": "Bundan sonra sürdüreceğin yeni alışkanlıklardan söz etmek."
+    },
+    {
+     "en": "Report questions someone asked you.",
+     "tr": "Birinin sana sorduğu soruları aktarmak."
+    },
+    {
+     "en": "Imagine what you would do in a different situation and express wishes.",
+     "tr": "Farklı bir durumda ne yapacağını hayal etmek ve dilek bildirmek."
+    },
+    {
+     "en": "Express fear and concern about the environment.",
+     "tr": "Çevreyle ilgili korku ve kaygılarını dile getirmek."
+    }
+   ]
+  },
+  {
+   "id": "b1-10",
+   "title": {
+    "en": "B1 · 10 · Fit and healthy",
+    "tr": "B1 · 10 · Formda ve sağlıklı"
+   },
+   "theme": {
+    "en": "Exercise, diet and a long life. Covers aspect after να, suggestions and advice with να and ας, τόσος/τέτοιος, quantity words and neuter nouns in -ος.",
+    "tr": "Egzersiz, beslenme ve uzun yaşam. να'dan sonra görünüş seçimi, να ve ας ile öneri ve tavsiye, τόσος/τέτοιος, miktar sözcükleri ve -ος ile biten nötr isimler işlenir."
+   },
+   "level": "B1",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b1-10"
+     ]
+    },
+    {
+     "lemmas": [
+      "γυμνάζομαι",
+      "συμβουλεύω"
+     ],
+     "levels": [
+      "B1"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Give and take advice on exercise and diet.",
+     "tr": "Egzersiz ve beslenme konusunda tavsiye vermek ve almak."
+    },
+    {
+     "en": "Make suggestions and accept or turn them down.",
+     "tr": "Öneride bulunmak, önerileri kabul etmek ya da geri çevirmek."
+    },
+    {
+     "en": "Say how often and how much you eat or train.",
+     "tr": "Ne sıklıkta ve ne kadar yediğini ya da antrenman yaptığını anlatmak."
+    },
+    {
+     "en": "Describe an extreme degree and its result (τόσο κουρασμένος που…).",
+     "tr": "Aşırı bir derece ve sonucunu anlatmak (τόσο κουρασμένος που…)."
+    }
+   ]
+  },
+  {
+   "id": "b1-11",
+   "title": {
+    "en": "B1 · 11 · Emergencies and paperwork",
+    "tr": "B1 · 11 · Acil durumlar ve evrak işleri"
+   },
+   "theme": {
+    "en": "Accidents, hospital, banks and public services. Covers obligation and possibility with πρέπει να/μπορεί να, negation with δεν and μη(ν), simple and continuous imperatives with pronouns, and negative commands.",
+    "tr": "Kazalar, hastane, bankalar ve kamu hizmetleri. πρέπει να/μπορεί να ile zorunluluk ve olasılık, δεν ve μη(ν) ile olumsuzluk, zamirli yalın ve sürekli emir kipi ve olumsuz emirler işlenir."
+   },
+   "level": "B1",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b1-11"
+     ]
+    },
+    {
+     "lemmas": [
+      "απαγορεύεται",
+      "επιτρέπεται"
+     ],
+     "levels": [
+      "B1"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Describe an accident and follow instructions from emergency staff.",
+     "tr": "Bir kazayı anlatmak ve acil durum ekibinin talimatlarına uymak."
+    },
+    {
+     "en": "Say what is allowed, forbidden, possible or necessary.",
+     "tr": "Neyin serbest, yasak, mümkün ya da gerekli olduğunu söylemek."
+    },
+    {
+     "en": "Give instructions and advice with positive and negative commands.",
+     "tr": "Olumlu ve olumsuz emirlerle talimat ve tavsiye vermek."
+    },
+    {
+     "en": "Write a formal complaint to a bank or a public service.",
+     "tr": "Bir bankaya ya da kamu kurumuna resmî bir şikâyet yazmak."
+    }
+   ]
+  },
+  {
+   "id": "b1-12",
+   "title": {
+    "en": "B1 · 12 · Things I have done",
+    "tr": "B1 · 12 · Yaptığım şeyler"
+   },
+   "theme": {
+    "en": "Free time, hobbies, volunteering and life experiences. Covers the present perfect, the pluperfect, choosing a past tense, past counterfactuals and prepositions with the genitive.",
+    "tr": "Boş zaman, hobiler, gönüllülük ve hayat deneyimleri. έχω ile perfect, είχα ile pluperfect (önceki geçmiş), geçmiş zaman seçimi, gerçekleşmemiş geçmiş koşulları ve genitif alan edatlar işlenir."
+   },
+   "level": "B1",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b1-12"
+     ]
+    },
+    {
+     "lemmas": [
+      "συμμετέχω",
+      "διασκεδάζω"
+     ],
+     "levels": [
+      "B1"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Talk about experiences you have had or have never had.",
+     "tr": "Yaşadığın ya da hiç yaşamadığın deneyimlerden söz etmek."
+    },
+    {
+     "en": "Say what had already happened before another past event.",
+     "tr": "Başka bir geçmiş olaydan önce neyin çoktan olmuş olduğunu söylemek."
+    },
+    {
+     "en": "Imagine how things could have turned out differently.",
+     "tr": "İşlerin nasıl farklı sonuçlanabileceğini hayal etmek."
+    },
+    {
+     "en": "Choose the right past tense when talking about your free time.",
+     "tr": "Boş zamanını anlatırken doğru geçmiş zamanı seçmek."
+    }
+   ]
+  },
+  {
+   "id": "b1-13",
+   "title": {
+    "en": "B1 · 13 · Easter on the island",
+    "tr": "B1 · 13 · Adada Paskalya"
+   },
+   "theme": {
+    "en": "Travel, transport and celebrations. Covers the future perfect, adverbs in -ως, the active participle in -οντας/-ώντας, ποιος/πόσος, relative που and the indefinite relatives όποιος, όσος, ό,τι.",
+    "tr": "Seyahat, ulaşım ve kutlamalar. Gelecekte bitmiş zaman, -ως ile biten zarflar, -οντας/-ώντας ulacı, ποιος/πόσος, ilgi που ve belirsiz ilgi sözcükleri όποιος, όσος, ό,τι işlenir."
+   },
+   "level": "B1",
+   "review_of": [],
+   "include": [
+    {
+     "units": [
+      "b1-13"
+     ]
+    },
+    {
+     "lemmas": [
+      "γιορτάζω",
+      "εύχομαι"
+     ],
+     "levels": [
+      "B1"
+     ]
+    }
+   ],
+   "can_do": [
+    {
+     "en": "Plan a trip, compare offers and ask for detailed information.",
+     "tr": "Bir gezi planlamak, teklifleri karşılaştırmak ve ayrıntılı bilgi istemek."
+    },
+    {
+     "en": "Say what will be done by a certain time.",
+     "tr": "Belli bir zamana kadar neyin bitmiş olacağını söylemek."
+    },
+    {
+     "en": "Describe customs and give wishes for holidays and name days.",
+     "tr": "Gelenekleri anlatmak, bayram ve isim günleri için iyi dileklerde bulunmak."
+    },
+    {
+     "en": "Link ideas with relative clauses and participles.",
+     "tr": "Fikirleri ilgi cümleleri ve ulaçlarla birbirine bağlamak."
+    }
+   ]
+  }
+ ],
+ "pools": [
+  {
+   "level": "B1",
+   "from_stage": "b1-01"
+  }
+ ]
+}

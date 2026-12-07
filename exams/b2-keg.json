@@ -1,0 +1,563 @@
+{
+ "id": "b2-keg",
+ "title": {
+  "el": "Πιστοποιητικό Ελληνομάθειας, επίπεδο Β2 (Κέντρο Ελληνικής Γλώσσας)",
+  "en": "Ελληνομάθεια B2 (Centre for the Greek Language)",
+  "tr": "Ελληνομάθεια B2 (Yunan Dili Merkezi)"
+ },
+ "short": "B2",
+ "level": "B2",
+ "task_prefix": "b2keg",
+ "checked_at": "2026-12-07",
+ "total_points": 100,
+ "hours_estimate": [
+  250,
+  400
+ ],
+ "pass_rule": {
+  "min_total": null,
+  "unit_min_share": 0.6,
+  "units_needed": 5,
+  "text": {
+   "el": "Για να πετύχει ο υποψήφιος, πρέπει να συγκεντρώσει τουλάχιστον το 60% της βαθμολογίας της κάθε δεξιότητας.",
+   "en": "At least 60% (12 of 20) in each of the five units. Failing one unit fails the whole exam; there is no overall total.",
+   "tr": "Beş bölümün her birinde en az %60 (20 üzerinden 12). Tek bir bölümden kalmak bütün sınavdan kalmak demektir; toplam puan kuralı yoktur."
+  }
+ },
+ "sessions_note": {
+  "en": "Every May, for all levels, in Greece and abroad. The written exam (3 hours 10 minutes) comes in two booklets: reading, listening and use of language; then writing. Speaking is a separate appointment, in pairs.",
+  "tr": "Her yıl mayısta, tüm seviyeler için, Yunanistan'da ve yurt dışında. Yazılı sınav (3 saat 10 dakika) iki kitapçıktır: okuma, dinleme ve dil kullanımı; sonra yazma. Konuşma ayrı bir randevuda, çiftler halinde yapılır."
+ },
+ "units": [
+  {
+   "id": "reading",
+   "skill": "reading",
+   "title": {
+    "el": "Κατανόηση γραπτού λόγου",
+    "en": "Reading",
+    "tr": "Okuma"
+   },
+   "points": 20,
+   "minutes": 45,
+   "marked_by": "app",
+   "tasks": [
+    {
+     "id": "b2keg.reading.gap_phrases",
+     "title": {
+      "en": "Fill the gaps in a formal text with phrases (12 gaps, 6 extra phrases)",
+      "tr": "Resmî bir metindeki boşlukları ifadelerle doldurun (12 boşluk, 6 fazla ifade)"
+     },
+     "types": [
+      "gap_bank"
+     ],
+     "questions": 12,
+     "points": 6
+    },
+    {
+     "id": "b2keg.reading.mcq",
+     "title": {
+      "en": "Multiple choice on a longer, less formal text (four options)",
+      "tr": "Daha uzun, daha az resmî bir metin üzerine çoktan seçmeli (dört seçenek)"
+     },
+     "types": [
+      "mcq"
+     ],
+     "questions": 7,
+     "points": 7
+    },
+    {
+     "id": "b2keg.reading.summary",
+     "title": {
+      "en": "Complete a summary of the same text with words or phrases",
+      "tr": "Aynı metnin özetini kelime veya ifadelerle tamamlayın"
+     },
+     "types": [
+      "gap_bank"
+     ],
+     "questions": 7,
+     "points": 7
+    }
+   ],
+   "technique": {
+    "en": [
+     "Three tasks and about 1,000 words in 45 minutes: about 15 minutes each. Reading is the first paper of the day.",
+     "Gap fill 1: half a point per gap. Read the whole paragraph, then decide what kind of phrase fits (a reason, a contrast, a result).",
+     "Tasks 2 and 3 use the same text: read it once for the main line, then answer the questions, then use them to write the summary.",
+     "Each phrase or word is used once; cross out what you have used."
+    ],
+    "tr": [
+     "45 dakikada üç görev ve yaklaşık 1.000 kelime: her biri için yaklaşık 15 dakika. Okuma günün ilk sınavıdır.",
+     "1. boşluk doldurma: boşluk başına yarım puan. Paragrafın tamamını okuyun, sonra ne tür bir ifadenin uyduğuna karar verin (sebep, karşıtlık, sonuç).",
+     "2. ve 3. görev aynı metni kullanır: ana fikir için bir kez okuyun, soruları cevaplayın, sonra bunları özeti doldurmak için kullanın.",
+     "Her ifade veya kelime bir kez kullanılır; kullandıklarınızın üstünü çizin."
+    ]
+   }
+  },
+  {
+   "id": "use",
+   "skill": "grammar",
+   "title": {
+    "el": "Χρήση γλώσσας",
+    "en": "Use of language",
+    "tr": "Dil kullanımı"
+   },
+   "points": 20,
+   "minutes": 30,
+   "marked_by": "app",
+   "tasks": [
+    {
+     "id": "b2keg.use.extra_word",
+     "title": {
+      "en": "Find the extra word in each line of a formal text",
+      "tr": "Resmî bir metnin her satırındaki fazla kelimeyi bulun"
+     },
+     "types": [
+      "odd_word"
+     ],
+     "questions": 7,
+     "points": 7
+    },
+    {
+     "id": "b2keg.use.derivation",
+     "title": {
+      "en": "Choose the right derived or compound word (four options)",
+      "tr": "Doğru türemiş veya birleşik kelimeyi seçin (dört seçenek)"
+     },
+     "types": [
+      "mcq"
+     ],
+     "questions": 6,
+     "points": 6
+    },
+    {
+     "id": "b2keg.use.gap_fill",
+     "title": {
+      "en": "Fill the gaps in a friendly or literary text (7 gaps, 5 extra words)",
+      "tr": "Samimi veya edebî bir metindeki boşlukları doldurun (7 boşluk, 5 fazla kelime)"
+     },
+     "types": [
+      "gap_bank"
+     ],
+     "questions": 7,
+     "points": 7
+    }
+   ],
+   "technique": {
+    "en": [
+     "Three short texts (200–250 words each) in 30 minutes: ten minutes each.",
+     "The extra word is usually a connector, an article or a pronoun that breaks the syntax: read each line aloud in your head.",
+     "For derived words, decide the part of speech the gap needs first (noun, adjective, adverb), then the meaning."
+    ],
+    "tr": [
+     "30 dakikada üç kısa metin (her biri 200–250 kelime): her biri için on dakika.",
+     "Fazla kelime genellikle cümle yapısını bozan bir bağlaç, artikel veya zamirdir: her satırı içinizden sesli okuyun.",
+     "Türemiş kelimelerde önce boşluğun hangi sözcük türünü istediğine karar verin (isim, sıfat, zarf), sonra anlama bakın."
+    ]
+   },
+   "note": {
+    "en": "Use of language is a separate unit from B2 up; it is written in the same booklet as reading and listening.",
+    "tr": "Dil kullanımı B2'den itibaren ayrı bir bölümdür; okuma ve dinleme ile aynı kitapçıkta yazılır."
+   }
+  },
+  {
+   "id": "listening",
+   "skill": "listening",
+   "title": {
+    "el": "Κατανόηση προφορικού λόγου",
+    "en": "Listening",
+    "tr": "Dinleme"
+   },
+   "points": 20,
+   "minutes": 30,
+   "marked_by": "app",
+   "tasks": [
+    {
+     "id": "b2keg.listening.notes",
+     "title": {
+      "en": "Take notes from a monologue (about 500 words)",
+      "tr": "Bir monologdan not alın (yaklaşık 500 kelime)"
+     },
+     "types": [
+      "table_fill"
+     ],
+     "questions": 10,
+     "points": 10,
+     "points_verified": false
+    },
+    {
+     "id": "b2keg.listening.compare",
+     "title": {
+      "en": "Complete a table from a discussion between three people",
+      "tr": "Üç kişi arasındaki bir tartışmadan tabloyu doldurun"
+     },
+     "types": [
+      "table_fill"
+     ],
+     "questions": 10,
+     "points": 10,
+     "points_verified": false
+    }
+   ],
+   "technique": {
+    "en": [
+     "Read the note headings and the table before each recording: they tell you what each gap needs.",
+     "Notes are one to three words, in lower-case letters.",
+     "In the discussion, write down who says what: the table compares the three speakers."
+    ],
+    "tr": [
+     "Her kayıttan önce not başlıklarını ve tabloyu okuyun: her boşluğun ne istediğini söylerler.",
+     "Notlar bir ila üç kelimedir, küçük harfle yazılır.",
+     "Tartışmada kimin ne dediğini not edin: tablo üç konuşmacıyı karşılaştırır."
+    ]
+   },
+   "note": {
+    "en": "KEG gives the items (10 + 10) and the unit's 20 points, not points per task; one point per item is assumed.",
+    "tr": "ΚΕΓ maddeleri (10 + 10) ve bölümün 20 puanını verir, görev başına puanı vermez; madde başına bir puan varsayıldı."
+   }
+  },
+  {
+   "id": "writing",
+   "skill": "writing",
+   "title": {
+    "el": "Παραγωγή γραπτού λόγου",
+    "en": "Writing",
+    "tr": "Yazma"
+   },
+   "points": 20,
+   "minutes": 85,
+   "marked_by": "coach",
+   "tasks": [
+    {
+     "id": "b2keg.writing.friendly",
+     "title": {
+      "en": "A friendly letter or forum post with advice, information or arguments (200 words)",
+      "tr": "Tavsiye, bilgi veya gerekçe içeren samimi bir mektup ya da forum yazısı (200 kelime)"
+     },
+     "types": [
+      "write"
+     ],
+     "questions": 1,
+     "points": 10,
+     "words": [
+      180,
+      220
+     ]
+    },
+    {
+     "id": "b2keg.writing.formal",
+     "title": {
+      "en": "A formal text: information, a reasoned request for leave, or a reasoned complaint (200 words)",
+      "tr": "Resmî metin: bilgi, gerekçeli izin isteği veya gerekçeli şikâyet (200 kelime)"
+     },
+     "types": [
+      "write"
+     ],
+     "questions": 1,
+     "points": 10,
+     "words": [
+      180,
+      220
+     ]
+    }
+   ],
+   "technique": {
+    "en": [
+     "85 minutes for 400 words: about 35 minutes per text and 15 to check.",
+     "Plan four paragraphs and link them with B2 connectors: ωστόσο, επομένως, εφόσον, παρόλο που, με αποτέλεσμα.",
+     "Never write your real name in the paper; sign with the name the task gives or none."
+    ],
+    "tr": [
+     "400 kelime için 85 dakika: metin başına yaklaşık 35 dakika ve kontrol için 15 dakika.",
+     "Dört paragraf planlayın ve B2 bağlaçlarıyla bağlayın: ωστόσο, επομένως, εφόσον, παρόλο που, με αποτέλεσμα.",
+     "Kâğıda asla gerçek adınızı yazmayın; görevin verdiği adla imzalayın ya da imzasız bırakın."
+    ]
+   }
+  },
+  {
+   "id": "speaking",
+   "skill": "speaking",
+   "title": {
+    "el": "Παραγωγή προφορικού λόγου",
+    "en": "Speaking",
+    "tr": "Konuşma"
+   },
+   "points": 20,
+   "minutes": 15,
+   "marked_by": "coach",
+   "tasks": [
+    {
+     "id": "b2keg.speaking.interview",
+     "title": {
+      "en": "Short personal questions to warm up",
+      "tr": "Isınmak için kısa kişisel sorular"
+     },
+     "types": [
+      "speak"
+     ],
+     "questions": 1,
+     "points": 4,
+     "points_verified": false
+    },
+    {
+     "id": "b2keg.speaking.monologue",
+     "title": {
+      "en": "Develop your views on a question",
+      "tr": "Bir soru hakkında görüşlerinizi geliştirin"
+     },
+     "types": [
+      "speak"
+     ],
+     "questions": 1,
+     "points": 8,
+     "points_verified": false
+    },
+    {
+     "id": "b2keg.speaking.discussion",
+     "title": {
+      "en": "Discuss and argue with the other candidate",
+      "tr": "Diğer adayla tartışın ve gerekçe sunun"
+     },
+     "types": [
+      "speak"
+     ],
+     "questions": 1,
+     "points": 8,
+     "points_verified": false
+    }
+   ],
+   "technique": {
+    "en": [
+     "Two examiners, two candidates, about 15 minutes per pair. There is no preparation time, except about two minutes to read your role in part 3.",
+     "In part 2, give a view, two reasons and an example, then a short conclusion.",
+     "In part 3, answer what your partner says before adding your own argument: agree in part, then disagree (συμφωνώ μεν, αλλά …)."
+    ],
+    "tr": [
+     "İki sınav görevlisi, iki aday, çift başına yaklaşık 15 dakika. Hazırlık süresi yoktur; yalnızca 3. bölümde rolünüzü okumak için yaklaşık iki dakika verilir.",
+     "2. bölümde bir görüş, iki gerekçe ve bir örnek verin, sonra kısa bir sonuç söyleyin.",
+     "3. bölümde kendi gerekçenizi eklemeden önce partnerinizin söylediğine cevap verin: kısmen katılın, sonra karşı çıkın (συμφωνώ μεν, αλλά …)."
+    ]
+   },
+   "note": {
+    "en": "KEG does not publish how the 20 speaking points split across the three parts; 4/8/8 is an estimate.",
+    "tr": "ΚΕΓ konuşmanın 20 puanının üç bölüme nasıl dağıldığını yayımlamaz; 4/8/8 bir tahmindir."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.greek-language.gr/certification/sites/greeklanguage.gr.certification/files/b2.pdf",
+   "what": "ΚΕΓ B2 structure table: tasks, items, points, text lengths, minutes",
+   "checked": "2026-12-07"
+  },
+  {
+   "url": "https://www.greek-language.gr/certification/sites/greeklanguage.gr.certification/files/odigos_ell_2022.pdf",
+   "what": "ΚΕΓ exam guide: timings (pp. 14–15), the pass rule (p. 22), teaching hours (pp. 26–27)",
+   "checked": "2026-12-07"
+  },
+  {
+   "url": "https://www.greek-language.gr/certification/files/document/rsrh_content/13/B2-BOOK-FINAL.pdf",
+   "what": "ΚΕΓ B2 programme (professional purposes, 2013): functions and language elements",
+   "checked": "2026-12-07"
+  }
+ ],
+ "watch": {
+  "what": "Ελληνομάθεια B2 (Centre for the Greek Language)",
+  "what_tr": "Ελληνομάθεια B2 (Yunan Dili Merkezi)",
+  "urls": [
+   "https://www.greek-language.gr/certification/node/15.html",
+   "https://www.greek-language.gr/certification/news/index.html"
+  ],
+  "look_for": "The next May exam date for B2 and the registration window (opens / closes)."
+ },
+ "beyond_b1": [
+  {
+   "id": "grammar.past-aspect",
+   "area": "grammar",
+   "title": {
+    "en": "Aspect in the past: imperfect and aorist, active and passive",
+    "tr": "Geçmişte görünüş: süreklilik ve aorist, etken ve edilgen"
+   },
+   "match": {
+    "grammar": [
+     "verb.imperfect",
+     "verb.aorist",
+     "verb.passive.aorist"
+    ]
+   }
+  },
+  {
+   "id": "grammar.perfect-tenses",
+   "area": "grammar",
+   "title": {
+    "en": "Perfect, pluperfect and future perfect",
+    "tr": "Yakın geçmiş, miş'li geçmiş ve gelecekte tamamlanmış zaman"
+   },
+   "match": {
+    "grammar": [
+     "verb.perfect",
+     "verb.pluperfect",
+     "verb.future.perfect"
+    ]
+   }
+  },
+  {
+   "id": "grammar.participles",
+   "area": "grammar",
+   "title": {
+    "en": "Participles in -οντας and -μένος",
+    "tr": "-οντας ve -μένος ortaçları"
+   },
+   "match": {
+    "grammar": [
+     "verb.participle"
+    ]
+   }
+  },
+  {
+   "id": "grammar.subjunctive",
+   "area": "grammar",
+   "title": {
+    "en": "The subjunctive and its uses (να, ας, για να, πριν)",
+    "tr": "Dilek kipi ve kullanımları (να, ας, για να, πριν)"
+   },
+   "match": {
+    "grammar": [
+     "verb.subjunctive",
+     "clause.purpose"
+    ]
+   }
+  },
+  {
+   "id": "grammar.reported",
+   "area": "grammar",
+   "title": {
+    "en": "Reported speech with tense shift",
+    "tr": "Zaman kaydırmalı dolaylı anlatım"
+   },
+   "match": {
+    "grammar": [
+     "syntax.reported"
+    ]
+   }
+  },
+  {
+   "id": "grammar.conditional-past",
+   "area": "grammar",
+   "title": {
+    "en": "Unreal conditions in the present and past (αν + θα + imperfect / pluperfect)",
+    "tr": "Gerçek dışı koşullar (αν + θα + süreklilik / miş'li geçmiş)"
+   },
+   "match": {
+    "grammar": [
+     "syntax.conditional"
+    ]
+   }
+  },
+  {
+   "id": "grammar.relative",
+   "area": "grammar",
+   "title": {
+    "en": "Relative clauses with ο οποίος, όποιος, όσος",
+    "tr": "ο οποίος, όποιος, όσος ile ilgi cümleleri"
+   },
+   "match": {
+    "grammar": [
+     "clause.relative"
+    ]
+   }
+  },
+  {
+   "id": "grammar.comparison",
+   "area": "grammar",
+   "title": {
+    "en": "Comparison of adjectives and adverbs, including irregular and learned forms",
+    "tr": "Sıfat ve zarflarda karşılaştırma, düzensiz ve λόγια biçimler dahil"
+   },
+   "match": {
+    "grammar": [
+     "adj.comparative",
+     "adv.comparative"
+    ]
+   }
+  },
+  {
+   "id": "grammar.nouns-irregular",
+   "area": "grammar",
+   "title": {
+    "en": "Nouns with two plurals, two genders or only a plural",
+    "tr": "İki çoğullu, iki cinsiyetli veya yalnızca çoğul isimler"
+   },
+   "match": {
+    "grammar": [
+     "noun.irregular"
+    ]
+   }
+  },
+  {
+   "id": "linking.b2",
+   "area": "linking",
+   "title": {
+    "en": "Connectors of cause, result, concession and contrast (εφόσον, με αποτέλεσμα, παρόλο που, ωστόσο)",
+    "tr": "Sebep, sonuç, ödünleme ve karşıtlık bağlaçları (εφόσον, με αποτέλεσμα, παρόλο που, ωστόσο)"
+   },
+   "match": {
+    "grammar": [
+     "syntax.linking",
+     "clause.concessive",
+     "clause.causal",
+     "clause.result"
+    ]
+   }
+  },
+  {
+   "id": "vocabulary.derivation",
+   "area": "vocabulary",
+   "title": {
+    "en": "Word formation: prefixes, suffixes and compounds",
+    "tr": "Kelime türetme: önekler, sonekler ve birleşik kelimeler"
+   },
+   "match": {
+    "grammar": [
+     "word.derivation"
+    ]
+   }
+  },
+  {
+   "id": "text.register",
+   "area": "text",
+   "title": {
+    "en": "Formal and friendly registers in the same task family",
+    "tr": "Aynı görev ailesinde resmî ve samimi üslup"
+   },
+   "match": {
+    "grammar": [
+     "formal_informal"
+    ]
+   }
+  },
+  {
+   "id": "task_type.extra_word",
+   "area": "task_type",
+   "title": {
+    "en": "Find the extra word (use of language)",
+    "tr": "Fazla kelimeyi bulma (dil kullanımı)"
+   },
+   "match": {
+    "grammar": []
+   }
+  },
+  {
+   "id": "spelling.b2",
+   "area": "spelling",
+   "title": {
+    "en": "Final -ν, syllabification and spelling–meaning pairs",
+    "tr": "Sondaki -ν, hecelere ayırma ve yazım–anlam çiftleri"
+   },
+   "match": {
+    "grammar": [
+     "spelling"
+    ]
+   }
+  }
+ ]
+}

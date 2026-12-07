@@ -19,11 +19,13 @@ from oknos.packs import (
     Item,
     MatchItem,
     McqItem,
+    OddWordItem,
     SpeakItem,
     TableFillItem,
     TrueFalseItem,
     VocabItem,
     WriteItem,
+    words_of,
 )
 
 # el_meaning: Greek shown, pick the meaning. meaning_el: meaning shown, pick the Greek.
@@ -185,6 +187,17 @@ def check(item: Item, card: dict[str, Any], response: dict[str, Any]) -> Result:
             raise CheckError(f"a true_false answer needs {len(item.statements)} answers")
         parts = [a is s.answer for a, s in zip(answers, item.statements)]
         return _per_part(parts, [s.answer for s in item.statements])
+
+    if isinstance(item, OddWordItem):
+        answers = response.get("answers")
+        if not isinstance(answers, list) or len(answers) != len(item.lines):
+            raise CheckError(f"an odd_word answer needs {len(item.lines)} answers, a word position for each line")
+        right = [item.right_index(i) for i in range(len(item.lines))]
+        words = [[w.casefold() for w in words_of(line.el)] for line in item.lines]
+        picked = [_index(a, len(w), "each odd_word answer") for a, w in zip(answers, words)]
+        # the same word twice in a line (να … να): either one is right
+        parts = [w[p] == line.answer.casefold() for p, w, line in zip(picked, words, item.lines)]
+        return _per_part(parts, right)
 
     if isinstance(item, (MatchItem, CategoriseItem)):
         answers = response.get("answers")

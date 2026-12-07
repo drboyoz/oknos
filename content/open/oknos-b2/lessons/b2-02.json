@@ -1,0 +1,909 @@
+{
+  "id": "oknos-b2.b2-02",
+  "curriculum": "oknos-b2",
+  "stage": "b2-02",
+  "level": "B2",
+  "title": {
+    "tr": "Yüzler ve gelenekler: portreler, kelime aileleri ve endişeler",
+    "en": "Faces and traditions: portraits, word families and worries"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde bir portreye bakıp birinin görünüşünü ve karakterini anlatacak, nedenleri, amaçları ve sonuçları birbirine bağlayacak ve bir şeyin ters gitmesinden endişe ettiğini söyleyebileceksin.\n\nAnahtar nokta: Yunanca kelimeler **aileler** hâlinde yaşar (*γράφω, η γραφή, γραπτός*). Aileyi tanırsan yeni bir kelimeyi çoğu zaman sözlüğe bakmadan çözersin.",
+          "en": "In this chapter you will describe someone's looks and character from a portrait, link causes, purposes and results, and say that you are worried something may go wrong.\n\nThe key point: Greek words live in **families** (*γράφω, η γραφή, γραπτός*). Once you know the family, you can often work out a new word without a dictionary."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Okumadan önce evindeki eski bir fotoğrafı düşün ve yüksek sesle cevap ver:\n*Ποιος είναι στη φωτογραφία;*\n*Πώς είναι το πρόσωπό του;*\n*Τι άνθρωπος ήταν;*",
+          "en": "Before you read, think of an old photo at home and answer aloud:\n*Ποιος είναι στη φωτογραφία;*\n*Πώς είναι το πρόσωπό του;*\n*Τι άνθρωπος ήταν;*"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Bir sergi hazırlanıyor",
+        "en": "Getting an exhibition ready"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Fotoğrafçı Fotini, Epir köylerinde ve Girit'te bir köy şenliğinde portreler çekti. Dinle, sonra oku. [[λύρα]] Girit kemençesi, [[στολή]] yöresel kıyafet, [[μαντίλι]] başörtüsü, yazma, [[εγκαίνια]] açılış demek. *Ντυμένη στα μαύρα* (siyahlar içinde) ve *όπως φαίνεται στη φωτογραφία* (fotoğrafta görüldüğü gibi) şimdilik kalıp olarak öğren; ilkindeki *ντυμένη* biçimini B2 · 9'da göreceksin.",
+          "en": "Fotini, a photographer, has taken portraits in villages of Epirus and at a village festival in Crete. Listen, then read. [[λύρα]] is the Cretan lyra, [[στολή]] a traditional costume, [[μαντίλι]] a headscarf, [[εγκαίνια]] the opening of an exhibition. *Ντυμένη στα μαύρα* (dressed in black) and *όπως φαίνεται στη φωτογραφία* (as you can see in the photo) are set phrases for now; the form *ντυμένη* comes in B2 · 9."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Patras'ta Fotini'nin stüdyosu. Masanın üstü fotoğraf dolu; arkadaşı Stelios yardıma gelmiş.",
+            "en": "Fotini's studio in Patras. The table is covered in photos; her friend Stelios has come to help."
+          },
+          "lines": [
+            {
+              "who": "Στέλιος",
+              "el": "Πόσες φωτογραφίες! Όλες αυτές θα μπουν στην έκθεση;",
+              "tr": "Ne çok fotoğraf! Bunların hepsi sergiye girecek mi?",
+              "en": "So many photos! Are all of these going into the exhibition?"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Όχι, χωράνε μόνο δώδεκα, γι' αυτό σε φώναξα. Θέλω πορτρέτα από τα χωριά της Ηπείρου και από το πανηγύρι στην Κρήτη.",
+              "tr": "Hayır, yalnızca on iki tane sığıyor, seni onun için çağırdım. Epir köylerinden ve Girit'teki şenlikten portreler istiyorum.",
+              "en": "No, there's only room for twelve, that's why I called you. I want portraits from the villages of Epirus and from the festival in Crete."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Έχω στο σπίτι ένα άλμπουμ με πορτρέτα ιθαγενών της Αυστραλίας. Από αυτό έμαθα να κοιτάζω πρώτα τα μάτια. Αυτόν με τη λύρα να τον βάλεις οπωσδήποτε. Έχει τόσο ζωντανό βλέμμα που νομίζεις ότι θα σου μιλήσει.",
+              "tr": "Evde Avustralya yerlilerinin portrelerinden oluşan bir albümüm var. Önce gözlere bakmayı ondan öğrendim. Şu lyralı adamı mutlaka koy. Bakışı o kadar canlı ki seninle konuşacak sanıyorsun.",
+              "en": "I have an album at home with portraits of Indigenous Australians. It taught me to look at the eyes first. You must put in the man with the lyra. His gaze is so alive you think he's about to speak to you."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Είναι ο κύριος Σήφης, εβδομήντα πέντε χρονών, γελαστός και αυθόρμητος. Με είδε με τη μηχανή και άρχισε να ποζάρει χωρίς να του πω τίποτα. Λύρα διδάχτηκε από τον θείο του, δεν πήγε ποτέ σε μουσική σχολή.",
+              "tr": "O, Sifis Bey; yetmiş beş yaşında, güler yüzlü, içinden geldiği gibi davranan biri. Beni makineyle görünce ben bir şey demeden poz vermeye başladı. Lyra çalmayı amcasından öğrenmiş, hiç müzik okuluna gitmemiş.",
+              "en": "That's Mr Sifis, seventy-five, cheerful and spontaneous. He saw me with the camera and started posing without my saying a word. He learned the lyra from his uncle; he never went to a music school."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Και η μικρή με την παραδοσιακή στολή;",
+              "tr": "Peki yöresel kıyafetli küçük kız?",
+              "en": "And the little girl in the traditional costume?"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Η εγγονή του, η Αργυρώ. Αντίθετα με τον παππού της, είναι τόσο ντροπαλή που στην αρχή δεν σήκωνε τα μάτια της από το πάτωμα. Τράβηξα είκοσι φωτογραφίες για να πετύχω μία.",
+              "tr": "Torunu Argiro. Dedesinin tersine o kadar utangaç ki başta gözlerini yerden kaldırmıyordu. Bir tane tutturabilmek için yirmi fotoğraf çektim.",
+              "en": "His granddaughter, Argyro. Unlike her grandfather, she is so shy that at first she wouldn't lift her eyes from the floor. I took twenty photos to get one right."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Εγώ όμως βλέπω και κάτι τολμηρό στο βλέμμα της.",
+              "tr": "Ama ben bakışında cesur bir şey de görüyorum.",
+              "en": "I can see something bold in her eyes too, though."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Αφού σου αρέσουν και οι δύο, θα τις κρεμάσουμε τη μία δίπλα στην άλλη.",
+              "tr": "Madem ikisini de beğendin, onları yan yana asarız.",
+              "en": "Since you like them both, we'll hang them side by side."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Στη λεζάντα να γράψουμε και για τη φιλοξενία τους. Εξάλλου, αυτή σου έκανε τη μεγαλύτερη εντύπωση, έτσι δεν είναι;",
+              "tr": "Fotoğraf altı yazısına misafirperverliklerini de yazalım. Zaten seni en çok etkileyen de o olmuştu, değil mi?",
+              "en": "Let's mention their hospitality in the caption too. After all, that's what impressed you most, isn't it?"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Ναι. Είναι τόσο φιλόξενοι άνθρωποι που με κράτησαν τρεις μέρες στο σπίτι τους, επειδή δεν ήθελαν να κοιμηθώ σε ξενοδοχείο.",
+              "tr": "Evet. O kadar misafirperver insanlar ki beni üç gün evlerinde tuttular, çünkü otelde yatmamı istemediler.",
+              "en": "Yes. They are such hospitable people that they had me stay three days at their house, because they didn't want me to sleep at a hotel."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Sıra dokumacı Evanthia Hanım'ın portresinde.",
+          "en": "Next comes the portrait of Mrs Evanthia, a weaver."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Stelios siyah beyaz, büyük bir portreyi eline alıyor.",
+            "en": "Stelios picks up a large black-and-white portrait."
+          },
+          "lines": [
+            {
+              "who": "Στέλιος",
+              "el": "Κι αυτή η γυναίκα; Τι πρόσωπο!",
+              "tr": "Ya bu kadın? Ne yüz ama!",
+              "en": "And this woman? What a face!"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Η κυρία Ευανθία, υφάντρα από ένα χωριό στα Τζουμέρκα. Είναι ογδόντα έξι χρονών και υφαίνει ακόμα στον αργαλειό της.",
+              "tr": "Evanthia Hanım, Tzumerka dağlarındaki bir köyden bir dokumacı. Seksen altı yaşında ve hâlâ tezgâhında dokuyor.",
+              "en": "Mrs Evanthia, a weaver from a village in the Tzoumerka mountains. She is eighty-six and still weaves on her loom."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Όπως φαίνεται στη φωτογραφία, είναι ντυμένη στα μαύρα και φοράει μαντίλι. Έχει αυστηρή όψη, τα μάτια της όμως γελάνε.",
+              "tr": "Fotoğrafta görüldüğü gibi siyahlar içinde ve başında yazma var. Görünüşü sert ama gözleri gülüyor.",
+              "en": "As you can see in the photo, she is dressed in black and wears a headscarf. She looks stern, but her eyes are smiling."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Είναι το καλύτερο πορτρέτο μου, κι όμως φοβάμαι μήπως δεν της αρέσει.",
+              "tr": "En iyi portrem bu, ama yine de beğenmez diye korkuyorum.",
+              "en": "It's my best portrait, and yet I'm afraid she may not like it."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Γιατί να μην της αρέσει; Είναι υπέροχο!",
+              "tr": "Neden beğenmesin? Harika!",
+              "en": "Why wouldn't she like it? It's wonderful!"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Φαίνονται όλες οι ρυτίδες της. Ανησυχώ μην πει ότι τη δείχνει πολύ γριά.",
+              "tr": "Bütün kırışıklıkları görünüyor. Fotoğraf onu çok yaşlı gösteriyor der diye endişeleniyorum.",
+              "en": "All her wrinkles show. I'm worried she may say it makes her look very old."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Οι ρυτίδες της λένε την ιστορία μιας ολόκληρης ζωής. Ήθελε να τη φωτογραφίσεις;",
+              "tr": "O kırışıklıklar koca bir ömrün hikâyesini anlatıyor. Fotoğrafını çekmeni istemiş miydi?",
+              "en": "Those wrinkles tell the story of a whole life. Did she want you to photograph her?"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Στην αρχή όχι. Έλεγε ότι οι φωτογραφίες είναι για τους νέους. Μετά άνοιξε ένα παλιό άλμπουμ, μου έδειξε τη μάνα της μπροστά στον αργαλειό και δέχτηκε.",
+              "tr": "Başta istemedi. Fotoğrafın gençlere göre olduğunu söylüyordu. Sonra eski bir albüm açtı, annesini tezgâh başında gösterdi ve kabul etti.",
+              "en": "Not at first. She kept saying photos were for young people. Then she opened an old album, showed me her mother at the loom, and agreed."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Αυτή η τέχνη είναι κομμάτι της πολιτιστικής μας κληρονομιάς. Τη μαθαίνει κανείς σήμερα;",
+              "tr": "Bu zanaat kültürel mirasımızın bir parçası. Bugün öğrenen var mı?",
+              "en": "That craft is part of our cultural heritage. Is anyone learning it today?"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Στο χωριό όχι. Οι νέοι φεύγουν για την πόλη και η κυρία Ευανθία φοβάται μήπως χαθεί η παράδοση.",
+              "tr": "Köyde yok. Gençler şehre gidiyor, Evanthia Hanım da gelenek yok olur diye korkuyor.",
+              "en": "Not in the village. The young people are leaving for the city, and Mrs Evanthia is afraid the tradition may be lost."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Να της δείξεις τη φωτογραφία πριν από τα εγκαίνια, για να μην ανησυχείς. Εξάλλου, έχει δικαίωμα να τη δει πρώτη.",
+              "tr": "Endişelenmemek için fotoğrafı açılıştan önce ona göster. Zaten fotoğrafı ilk görmek onun hakkı.",
+              "en": "Show her the photo before the opening, so that you stop worrying. Besides, she has a right to see it first."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Έχεις δίκιο. Θα ανέβω στο χωριό την άλλη εβδομάδα. Φοβάμαι μόνο μην κλείσει ο δρόμος από τα χιόνια.",
+              "tr": "Haklısın. Gelecek hafta köye çıkacağım. Tek korkum kar yüzünden yolun kapanması.",
+              "en": "You're right. I'll go up to the village next week. I'm only afraid the snow may close the road."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Serginin fotoğraf altı yazıları daha resmî bir dille yazılmış. [[λυράρης]] lyra çalan kişi, [[καημοί]] dertler, [[κτηνοτρόφος]] hayvan yetiştiricisi, [[συγχωριανοί]] köylüleri, hemşerileri, [[κοινό]] izleyiciler demek.",
+          "en": "The exhibition captions are written in a more formal style. [[λυράρης]] is a lyra player, [[καημοί]] sorrows, [[κτηνοτρόφος]] a livestock farmer, [[συγχωριανοί]] fellow villagers, [[κοινό]] the public."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Η έκθεση οργανώθηκε προκειμένου να γνωρίσει το κοινό έναν τρόπο ζωής που αλλάζει.",
+              "tr": "Sergi, izleyicilerin değişmekte olan bir yaşam biçimini tanıması amacıyla düzenlendi.",
+              "en": "The exhibition was organised in order to introduce the public to a changing way of life."
+            },
+            {
+              "el": "Ευανθία, υφάντρα. Διδάχθηκε την τέχνη του αργαλειού από τη μητέρα της. Αυστηρή στην όψη, ζεστή στην καρδιά.",
+              "tr": "Evanthia, dokumacı. Tezgâh sanatını annesinden öğrendi. Görünüşü sert, yüreği sıcak.",
+              "en": "Evanthia, weaver. She was taught the art of the loom by her mother. Stern in appearance, warm at heart."
+            },
+            {
+              "el": "Σήφης, λυράρης. Με τη λύρα του εκφράσθηκαν οι χαρές και οι καημοί ολόκληρου του χωριού.",
+              "tr": "Sifis, lyracı. Onun lyrasıyla bütün köyün sevinçleri ve dertleri dile geldi.",
+              "en": "Sifis, lyra player. Through his lyra the joys and sorrows of a whole village found expression."
+            },
+            {
+              "el": "Λάμπρος, κτηνοτρόφος. Οι συγχωριανοί του τον χαρακτηρίζουν άνθρωπο έντιμο, με σπάνιο ήθος.",
+              "tr": "Lambros, hayvan yetiştiricisi. Köylüleri onu dürüst, ender rastlanır bir karaktere sahip biri olarak nitelendiriyor.",
+              "en": "Lambros, livestock farmer. His fellow villagers describe him as an honest man of rare integrity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metne göre:",
+          "en": "According to the text:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch02-q-worry",
+            "oknos-b2/ch02-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Kelime aileleri: bir gövde, birçok kelime",
+        "en": "Word families: one stem, many words"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bir fiilden çoğu zaman bir **isim** ve bir **sıfat** çıkar. Bir kelimeyi açıklamanın kolay yolu ailesini söylemektir: *Γελαστός είναι αυτός που γελάει.*\n\nEk eklerken gövde de değişebilir: **φ + τ → πτ** (*γράφω → γραπτός*), ünlü değişebilir (*ντρέπομαι → ντροπή*), vurgu yer değiştirebilir (*φιλοξενία → φιλόξενος*). Bu yüzden her yeni kelimeyi artikeli ve vurgusuyla öğren.\n\nBir sıfattan da o özelliğin adı çıkar: *έντιμος → η εντιμότητα*. İkinci tablo bunu gösteriyor.\n\nBu tablolar senin **aile defterin**: sonraki bölümlerde yeni aileler ekle.",
+          "en": "A verb often gives you a **noun** and an **adjective**. An easy way to explain a word is to name its family: *Γελαστός είναι αυτός που γελάει.*\n\nThe stem may change when an ending is added: **φ + τ → πτ** (*γράφω → γραπτός*), a vowel may shift (*ντρέπομαι → ντροπή*), the stress may move (*φιλοξενία → φιλόξενος*). So learn each new word with its article and its stress.\n\nAn adjective also gives you the name of its quality: *έντιμος → η εντιμότητα*. The second table shows this.\n\nThese tables are the start of your **family notebook**: add new families in later chapters."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Fiil, isim, sıfat",
+            "en": "Verb, noun, adjective"
+          },
+          "head": [
+            {
+              "tr": "fiil",
+              "en": "verb"
+            },
+            {
+              "tr": "isim",
+              "en": "noun"
+            },
+            {
+              "tr": "sıfat",
+              "en": "adjective"
+            }
+          ],
+          "rows": [
+            [
+              "γράφω",
+              "η γραφή",
+              "γραπτός"
+            ],
+            [
+              "φωτογραφίζω",
+              "η φωτογραφία",
+              "φωτογραφικός"
+            ],
+            [
+              "εκφράζω",
+              "η έκφραση",
+              "εκφραστικός"
+            ],
+            [
+              "χαρακτηρίζω",
+              "ο χαρακτηρισμός",
+              "χαρακτηριστικός"
+            ],
+            [
+              "υφαίνω",
+              "το υφαντό",
+              "υφαντός"
+            ],
+            [
+              "γελάω",
+              "το γέλιο",
+              "γελαστός"
+            ],
+            [
+              "τολμάω",
+              "η τόλμη",
+              "τολμηρός"
+            ],
+            [
+              "ντρέπομαι",
+              "η ντροπή",
+              "ντροπαλός"
+            ],
+            [
+              "φιλοξενώ",
+              "η φιλοξενία",
+              "φιλόξενος"
+            ]
+          ],
+          "note": {
+            "tr": "*Γραπτός* = yazılı (sözlü değil). *Το υφαντό* = dokuma parça. Kişi adı da aynı aileden gelir: *ο/η φωτογράφος*, *η υφάντρα*.",
+            "en": "*Γραπτός* = written (not spoken). *Το υφαντό* = a woven piece. The person comes from the same family too: *ο/η φωτογράφος*, *η υφάντρα*."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Sıfattan özellik adına",
+            "en": "From an adjective to the name of the quality"
+          },
+          "head": [
+            {
+              "tr": "sıfat",
+              "en": "adjective"
+            },
+            {
+              "tr": "isim",
+              "en": "noun"
+            }
+          ],
+          "rows": [
+            [
+              "έντιμος",
+              "η εντιμότητα"
+            ],
+            [
+              "σοβαρός",
+              "η σοβαρότητα"
+            ],
+            [
+              "καλός",
+              "η καλοσύνη"
+            ],
+            [
+              "όμορφος",
+              "η ομορφιά"
+            ],
+            [
+              "αυθόρμητος",
+              "ο αυθορμητισμός"
+            ]
+          ],
+          "note": {
+            "tr": "Ters yön de olur: isimden sıfat. *ο πολιτισμός → πολιτιστικός*, *η παράδοση → παραδοσιακός*.",
+            "en": "It works the other way too, from noun to adjective: *ο πολιτισμός → πολιτιστικός*, *η παράδοση → παραδοσιακός*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Φιλόξενος είναι αυτός που δείχνει φιλοξενία στους ξένους.",
+              "tr": "«Φιλόξενος», yabancılara misafirperverlik gösteren kişidir.",
+              "en": "A φιλόξενος person is one who shows hospitality to strangers."
+            },
+            {
+              "el": "Έχει σοβαρή έκφραση, τα μάτια της όμως είναι πολύ εκφραστικά.",
+              "tr": "Yüz ifadesi ciddi ama gözleri çok anlamlı.",
+              "en": "She has a serious expression, but her eyes are very expressive."
+            },
+            {
+              "el": "Πήρα τη φωτογραφική μηχανή για να φωτογραφίσω το πανηγύρι.",
+              "tr": "Şenliğin fotoğrafını çekmek için fotoğraf makinesini aldım.",
+              "en": "I took the camera to photograph the festival."
+            },
+            {
+              "el": "Αυτό που μου αρέσει στον Σήφη είναι ο αυθορμητισμός του.",
+              "tr": "Sifis'te hoşuma giden şey doğallığı, içinden geldiği gibi davranması.",
+              "en": "What I like about Sifis is his spontaneity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Resmî edilgen gövdeler: -χθ-, -σθ-",
+        "en": "Formal passive stems: -χθ-, -σθ-"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bazı fiillerin edilgen geçmiş zamanının (aorist) iki biçimi vardır. Konuşurken **-χτ-, -στ-** duyarsın (*διδάχτηκε, εκφράστηκε*); haberlerde, resmî yazılarda **-χθ-, -σθ-** görürsün (*διδάχθηκε, εκφράσθηκε*). Anlam aynıdır. Aynı ilişki **-φτ- / -φθ-** ve **-ευτ- / -ευθ-** için de geçerlidir.\n\nSenin için kural basit: konuşurken günlük biçimi **kullan**, resmî biçimi okurken **tanı**. Şimdiki zaman değişmez: *διδάσκεται*.",
+          "en": "Some verbs have two forms of the passive aorist. In speech you hear **-χτ-, -στ-** (*διδάχτηκε, εκφράστηκε*); in the news and in official writing you see **-χθ-, -σθ-** (*διδάχθηκε, εκφράσθηκε*). The meaning is the same. The same goes for **-φτ- / -φθ-** and **-ευτ- / -ευθ-**.\n\nYour rule is simple: **use** the everyday form when you speak, and **recognise** the formal one when you read. The present does not change: *διδάσκεται*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "şimdiki zaman",
+              "en": "present"
+            },
+            {
+              "tr": "günlük",
+              "en": "everyday"
+            },
+            {
+              "tr": "resmî",
+              "en": "formal"
+            }
+          ],
+          "rows": [
+            [
+              "διδάσκομαι",
+              "διδάχτηκε",
+              "διδάχθηκε"
+            ],
+            [
+              "δέχομαι",
+              "δέχτηκε",
+              "δέχθηκε"
+            ],
+            [
+              "αναπτύσσομαι",
+              "αναπτύχτηκε",
+              "αναπτύχθηκε"
+            ],
+            [
+              "εκφράζομαι",
+              "εκφράστηκε",
+              "εκφράσθηκε"
+            ],
+            [
+              "αναγκάζομαι",
+              "αναγκάστηκε",
+              "αναγκάσθηκε"
+            ],
+            [
+              "απαγορεύομαι",
+              "απαγορεύτηκε",
+              "απαγορεύθηκε"
+            ]
+          ],
+          "note": {
+            "tr": "Aynı değişim *να* ve *θα* ile de olur: *να διδαχτεί / να διδαχθεί*. Gövdesinde zaten θ olan fiillerin tek biçimi vardır: *οργανώθηκε*.",
+            "en": "The same change appears after *να* and *θα*: *να διδαχτεί / να διδαχθεί*. Verbs that already have θ have only one form: *οργανώθηκε*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Η τέχνη του αργαλειού διδάχθηκε στο σχολείο του χωριού για πολλά χρόνια.",
+              "tr": "Tezgâh dokumacılığı köy okulunda uzun yıllar öğretildi.",
+              "en": "The art of the loom was taught at the village school for many years."
+            },
+            {
+              "el": "Στη συνάντηση εκφράσθηκε η ανησυχία των κατοίκων.",
+              "tr": "Toplantıda köy sakinlerinin endişesi dile getirildi.",
+              "en": "At the meeting the residents' concern was expressed."
+            },
+            {
+              "el": "Στην αίθουσα απαγορεύθηκε η χρήση φλας.",
+              "tr": "Salonda flaş kullanmak yasaklandı.",
+              "en": "The use of flash was banned in the hall."
+            },
+            {
+              "el": "Η γιαγιά μου δέχτηκε να ποζάρει μόνο μία φορά.",
+              "tr": "Büyükannem yalnızca bir kez poz vermeyi kabul etti.",
+              "en": "My grandmother agreed to pose only once."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Neden, amaç, ekleme, karşıtlık",
+        "en": "Cause, purpose, addition, contrast"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "*Επειδή* ve *για να*'yı zaten biliyorsun. Şimdi onların yanına yenileri geliyor. **Αφού**, karşındakinin zaten bildiği bir nedeni söyler (*madem*). **Προκειμένου να**, *για να* ile aynı işi yapar ama resmîdir. **Επιπλέον** yeni bir bilgi ekler (*ayrıca*); **εξάλλου** söylediğini destekleyen bir gerekçe ekler (*zaten*). **Αντίθετα** iki şeyi karşı karşıya koyar.",
+          "en": "You already know *επειδή* and *για να*. Here are their companions. **Αφού** gives a reason your listener already knows (*since*). **Προκειμένου να** does the job of *για να* but is formal. **Επιπλέον** adds a new piece of information; **εξάλλου** adds a further reason that backs up what you said (*besides, after all*). **Αντίθετα** sets two things against each other."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "ilişki",
+              "en": "relation"
+            },
+            {
+              "tr": "bağlaç",
+              "en": "connector"
+            },
+            {
+              "tr": "ardından",
+              "en": "followed by"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "neden",
+                "en": "cause"
+              },
+              "επειδή",
+              {
+                "tr": "normal fiil",
+                "en": "ordinary verb"
+              }
+            ],
+            [
+              {
+                "tr": "bilinen neden",
+                "en": "known reason"
+              },
+              "αφού",
+              {
+                "tr": "normal fiil",
+                "en": "ordinary verb"
+              }
+            ],
+            [
+              {
+                "tr": "amaç",
+                "en": "purpose"
+              },
+              "για να",
+              {
+                "tr": "να'lı fiil biçimi",
+                "en": "subjunctive"
+              }
+            ],
+            [
+              {
+                "tr": "amaç (resmî)",
+                "en": "purpose (formal)"
+              },
+              "προκειμένου να",
+              {
+                "tr": "να'lı fiil biçimi",
+                "en": "subjunctive"
+              }
+            ],
+            [
+              {
+                "tr": "ekleme",
+                "en": "addition"
+              },
+              "επιπλέον",
+              {
+                "tr": "yeni cümle",
+                "en": "a new sentence"
+              }
+            ],
+            [
+              {
+                "tr": "destekleyen gerekçe",
+                "en": "supporting reason"
+              },
+              "εξάλλου",
+              {
+                "tr": "cümle",
+                "en": "a clause"
+              }
+            ],
+            [
+              {
+                "tr": "karşıtlık",
+                "en": "contrast"
+              },
+              "αντίθετα",
+              {
+                "tr": "cümle; με + isim",
+                "en": "a clause; με + noun"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "Amaç cümlesinde olumsuzluk **μην** ile yapılır: *για να μην αργήσουμε*.",
+            "en": "A purpose clause is negated with **μην**: *για να μην αργήσουμε*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Αφού ήρθες ως την Πάτρα, να μείνεις και για τα εγκαίνια.",
+              "tr": "Madem ta Patras'a kadar geldin, açılışa da kal.",
+              "en": "Since you've come all the way to Patras, stay for the opening too."
+            },
+            {
+              "el": "Ο δήμος έδωσε μια αίθουσα προκειμένου να γίνει η έκθεση.",
+              "tr": "Belediye serginin yapılabilmesi için bir salon verdi.",
+              "en": "The municipality provided a hall so that the exhibition could take place."
+            },
+            {
+              "el": "Η είσοδος είναι δωρεάν. Επιπλέον, η έκθεση μένει ανοιχτή και τις Κυριακές.",
+              "tr": "Giriş ücretsiz. Ayrıca sergi pazar günleri de açık.",
+              "en": "Admission is free. What is more, the exhibition is open on Sundays too."
+            },
+            {
+              "el": "Δεν χρειάζεται να βιαστούμε· εξάλλου, τα εγκαίνια είναι τον Μάρτιο.",
+              "tr": "Acele etmemize gerek yok; zaten açılış martta.",
+              "en": "There's no need to rush; after all, the opening is in March."
+            },
+            {
+              "el": "Ο Σήφης μιλάει με όλους. Αντίθετα, η εγγονή του κρύβεται πίσω από την πόρτα.",
+              "tr": "Sifis herkesle konuşuyor. Torunu ise tersine kapının arkasına saklanıyor.",
+              "en": "Sifis talks to everyone. His granddaughter, by contrast, hides behind the door."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Sonuç: τόσο … που, τέτοιος … που",
+        "en": "Result: τόσο … που, τέτοιος … που"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bir şeyin derecesi bir sonuç doğuruyorsa **τόσο … που** kullan: *o kadar … ki*. Sıfat, zarf ve fiille **τόσο** değişmez. İsimle ise **τόσος** (miktar) ya da **τέτοιος** (tür, nitelik: *öyle bir*) gelir ve isme uyar.\n\nSonuç gerçekten olduysa *που*'dan sonra normal fiil gelir, olumsuzu da **δεν** ile yapılır.",
+          "en": "When the degree of something leads to a result, use **τόσο … που**: *so … that*. With an adjective, an adverb or a verb, **τόσο** never changes. With a noun you need **τόσος** (amount) or **τέτοιος** (kind or quality: *such*), and it agrees with the noun.\n\nIf the result really happened, an ordinary verb follows *που*, negated with **δεν**."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "kelime",
+              "en": "word"
+            },
+            {
+              "tr": "neyle kullanılır",
+              "en": "goes with"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              "τόσο",
+              {
+                "tr": "sıfat, zarf",
+                "en": "adjective, adverb"
+              },
+              "τόσο ντροπαλός"
+            ],
+            [
+              "τόσο (πολύ)",
+              {
+                "tr": "fiil",
+                "en": "verb"
+              },
+              "γέλασε τόσο πολύ"
+            ],
+            [
+              "τόσος, -η, -ο",
+              {
+                "tr": "isim: miktar",
+                "en": "noun: amount"
+              },
+              "τόση δουλειά"
+            ],
+            [
+              "τέτοιος, -α, -ο",
+              {
+                "tr": "isim: nitelik",
+                "en": "noun: quality"
+              },
+              "τέτοιο βλέμμα"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ήταν τόσο ντροπαλός που δεν μιλούσε σε κανέναν.",
+              "tr": "O kadar utangaçtı ki kimseyle konuşmuyordu.",
+              "en": "He was so shy that he didn't talk to anyone."
+            },
+            {
+              "el": "Στο πανηγύρι μαζεύτηκαν τόσοι άνθρωποι που δεν βρίσκαμε καρέκλα.",
+              "tr": "Şenlikte o kadar çok insan toplandı ki sandalye bulamıyorduk.",
+              "en": "So many people gathered at the festival that we couldn't find a chair."
+            },
+            {
+              "el": "Έχει τέτοια φωνή που όλοι σταματούν για να ακούσουν.",
+              "tr": "Öyle bir sesi var ki herkes durup dinliyor.",
+              "en": "She has such a voice that everyone stops to listen."
+            },
+            {
+              "el": "Γελούσε τόσο πολύ που δεν μπορούσα να τη φωτογραφίσω.",
+              "tr": "O kadar çok gülüyordu ki fotoğrafını çekemiyordum.",
+              "en": "She was laughing so much that I couldn't photograph her."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Endişe: μήπως ve μην",
+        "en": "Worry: μήπως and μην"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "*Φοβάμαι, ανησυχώ* gibi fiillerden sonra, olmasından korktuğun şeyi **μήπως** ya da **μην** ile söylersin. Dikkat: buradaki **μην olumsuzluk değildir**. *Φοβάμαι μην αργήσω* = geç kalırım diye korkuyorum.\n\nBir şeyin **olmamasından** korkuyorsan **μήπως δεν** de. Arkasına *θα* ya da ayrı bir *να* gelmez. Tek seferlik bir olayda fiil, *να*'dan sonra kullandığın tamamlanmış (aorist) biçimdedir: *μήπως χαθεί*.",
+          "en": "After verbs such as *φοβάμαι* and *ανησυχώ*, you introduce what you fear with **μήπως** or **μην**. Note: this **μην is not a negative**. *Φοβάμαι μην αργήσω* = I'm afraid I may be late.\n\nIf you fear that something will **not** happen, say **μήπως δεν**. No *θα* and no extra *να* follows. For a single event the verb is the same perfective form you use after *να*: *μήπως χαθεί*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "korkulan şey",
+              "en": "what you fear"
+            },
+            {
+              "tr": "yapı",
+              "en": "pattern"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "olabilecek bir olay",
+                "en": "a possible event"
+              },
+              "μήπως / μην",
+              "μην αργήσω"
+            ],
+            [
+              {
+                "tr": "olmaması",
+                "en": "it not happening"
+              },
+              "μήπως δεν",
+              "μήπως δεν έρθει"
+            ],
+            [
+              {
+                "tr": "şu anki durum",
+                "en": "a present state"
+              },
+              "μήπως",
+              "μήπως είναι άρρωστη"
+            ],
+            [
+              {
+                "tr": "olmuş olabilir",
+                "en": "it may have happened"
+              },
+              "μήπως",
+              "μήπως χάθηκε"
+            ],
+            [
+              {
+                "tr": "kendin yapmaktan",
+                "en": "doing it yourself"
+              },
+              "φοβάμαι να",
+              "φοβάμαι να οδηγήσω"
+            ]
+          ],
+          "note": {
+            "tr": "Son satır farklıdır: *φοβάμαι να* = bir şeyi yapmaya korkuyorum.",
+            "en": "The last row is different: *φοβάμαι να* = I'm afraid to do something."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ανησυχώ μήπως δεν προλάβουμε να γράψουμε όλες τις λεζάντες.",
+              "tr": "Bütün alt yazıları yetiştiremeyiz diye endişeleniyorum.",
+              "en": "I'm worried we may not manage to write all the captions."
+            },
+            {
+              "el": "Η κυρία Ευανθία δεν απαντάει στο τηλέφωνο. Φοβάμαι μήπως είναι άρρωστη.",
+              "tr": "Evanthia Hanım telefona cevap vermiyor. Hasta olmasından korkuyorum.",
+              "en": "Mrs Evanthia isn't answering the phone. I'm afraid she may be ill."
+            },
+            {
+              "el": "Φοβόμουν μην πέσει το κάδρο από τον τοίχο.",
+              "tr": "Çerçeve duvardan düşer diye korkuyordum.",
+              "en": "I was afraid the frame might fall off the wall."
+            },
+            {
+              "el": "Ανοίξαμε το παράθυρο και τώρα φοβάμαι μην πάρει ο αέρας τις φωτογραφίες.",
+              "tr": "Pencereyi açtık, şimdi de rüzgâr fotoğrafları uçurur diye korkuyorum.",
+              "en": "We opened the window, and now I'm afraid the wind may blow the photos away."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b2/ch02-portreto",
+            "oknos-b2/ch02-fotografizo",
+            "oknos-b2/ch02-pozaro",
+            "oknos-b2/ch02-almpoum",
+            "oknos-b2/ch02-lezanta",
+            "oknos-b2/ch02-opsi",
+            "oknos-b2/ch02-vlemma",
+            "oknos-b2/ch02-rytida",
+            "oknos-b2/ch02-charaktirizo",
+            "oknos-b2/ch02-ithos",
+            "oknos-b2/ch02-entimos",
+            "oknos-b2/ch02-afthormitos",
+            "oknos-b2/ch02-ntropalos",
+            "oknos-b2/ch02-tolmiros",
+            "oknos-b2/ch02-filoxenos",
+            "oknos-b2/ch02-gelastos",
+            "oknos-b2/ch02-paradosi",
+            "oknos-b2/ch02-klironomia",
+            "oknos-b2/ch02-politistikos",
+            "oknos-b2/ch02-ithagenis",
+            "oknos-b2/ch02-yfantra",
+            "oknos-b2/ch02-yfaino",
+            "oknos-b2/ch02-argaleios"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Aile mantığı sana tanıdık.** *Yaz-, yazı, yazılı* gibi: *γράφω, γραφή, γραπτός*. Fark şu: Türkçede kök pek değişmez, Yunancada değişebilir.\n\n**«Diye korkuyorum».** *Yağmur yağar diye korkuyorum* = *Φοβάμαι μήπως βρέξει.* Türkçede olumlu söylediğin şey Yunancada da olumludur; *μην* seni yanıltmasın.\n\n**«O kadar … ki».** *Τόσο … που* kalıbı neredeyse birebir aynıdır.",
+          "en": "**Families work a little like English.** *Hospitable, hospitality* are like *φιλόξενος, φιλοξενία*, but in Greek watch the stress and the consonants as well as the ending.\n\n**Think of «lest».** *Φοβάμαι μην πέσει* is like the old *I fear lest it fall*: the *μην* does not make the fear negative.\n\n**«So … that».** *Τόσο … που* matches it almost word for word."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Üç tipik hata.**\n1. *Φοβάμαι μην έρθει* «gelmez diye korkuyorum» demek değildir; «gelir diye korkuyorum» demektir.\n2. İsimden önce *τόσο* isme uyar: *τόση δουλειά*, *τόσο δουλειά* değil.\n3. *Μήπως*'tan sonra *θα* gelmez: *μήπως αργήσει*, *μήπως θα αργήσει* değil.",
+          "en": "**Three typical mistakes.**\n1. *Φοβάμαι μην έρθει* does not mean «I'm afraid he won't come»; it means «I'm afraid he may come».\n2. Before a noun, *τόσο* has to agree: *τόση δουλειά*, not *τόσο δουλειά*.\n3. No *θα* after *μήπως*: *μήπως αργήσει*, not *μήπως θα αργήσει*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda.** Dil kullanımı bölümünde dört seçenekten doğru türemiş kelimeyi seçersin. Önce boşluğun ne istediğine bak: isim mi (artikelden sonra), sıfat mı (ismin yanında), zarf mı (fiilin yanında)? Sonra anlama bak. Seçeneklerin çoğu aynı aileden gelir, bu yüzden kelime türü çoğu zaman cevabı verir.",
+          "en": "**In the exam.** In the use-of-language paper you choose the right derived word from four options. First decide what the gap needs: a noun (after an article), an adjective (next to a noun) or an adverb (next to a verb). Only then look at the meaning. Most options come from the same family, so the word class often gives you the answer.",
+          "exam_task": "b2keg.use.derivation"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch02-try-family",
+            "oknos-b2/ch02-try-learned",
+            "oknos-b2/ch02-try-connectors",
+            "oknos-b2/ch02-try-result",
+            "oknos-b2/ch02-try-fear"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8070 @@
+{
+ "source": "Meanings from the workshop's lexicon (written new by Claude Sonnet, 2026-12-07); inflected forms mapped by the workshop's lemma batches.",
+ "licence": "CC-BY-SA-4.0",
+ "note": "Drafted by Claude (lexicon meanings by Sonnet; words Oknos's scan could not place glossed by Sonnet with their context, 2026-12-08); not checked by a person.",
+ "forms": {
+  "άδειασε": "αδειάζω",
+  "αδυνατίσατε": "αδυνατίζω",
+  "αδυνάτισε": "αδυνατίζω",
+  "ακολουθήστε": "ακολουθώ",
+  "ακούγοντας": "ακούω",
+  "ακούσαμε": "ακούω",
+  "ακριβότατα": [
+   "ακριβός",
+   "ακριβά"
+  ],
+  "ακριβότερα": [
+   "ακριβός",
+   "ακριβά"
+  ],
+  "ακριβότερος": "ακριβός",
+  "ακροάτρια": "ακροατής",
+  "ακυρώσαμε": "ακυρώνω",
+  "αλεπούδες": "αλεπού",
+  "αλεπούδων": "αλεπού",
+  "αλεπούς": "αλεπού",
+  "αναβάλουμε": "αναβάλλω",
+  "αναβάλω": "αναβάλλω",
+  "ανανεώνεται": "ανανεώνω",
+  "άναψα": "ανάβω",
+  "ανάψατε": "ανάβω",
+  "ανέβηκε": "ανεβαίνω",
+  "ανέβουμε": "ανεβαίνω",
+  "ανέβουν": "ανεβαίνω",
+  "ανέβω": "ανεβαίνω",
+  "αντέχει": "αντέχω",
+  "αποφασίσω": "αποφασίζω",
+  "αργήσει": "αργώ",
+  "αργούσε": "αργώ",
+  "βαριέσαι": "βαριέμαι",
+  "βαριέστε": "βαριέμαι",
+  "βαριέται": "βαριέμαι",
+  "βαριόμαστε": "βαριέμαι",
+  "βαριόσαστε": "βαριέμαι",
+  "βαριούνται": "βαριέμαι",
+  "βάψαμε": "βάφω",
+  "βάψει": "βάφω",
+  "βγάλαμε": "βγάζω",
+  "βγάλουμε": "βγάζω",
+  "βλεπόμαστε": "βλέπω",
+  "βοηθούσα": "βοηθάω",
+  "βοηθούσαμε": "βοηθάω",
+  "βράχηκα": [
+   "βρέχω",
+   "βρέχομαι"
+  ],
+  "βρέξετε": "βρέχω",
+  "γάλακτος": "γάλα",
+  "γάλατα": "γάλα",
+  "γάλατος": "γάλα",
+  "γελούσαμε": "γελάω",
+  "γεμάτες": "γεμάτος",
+  "γεννήθηκες": [
+   "γεννάω",
+   "γεννιέμαι"
+  ],
+  "γερά": "γερός",
+  "γιαγιάδες": "γιαγιά",
+  "γιαγιάδων": "γιαγιά",
+  "γιόρτασα": "γιορτάζω",
+  "γνωρίσετε": "γνωρίζω",
+  "γνωρίσουμε": "γνωρίζω",
+  "γνωρίσω": "γνωρίζω",
+  "γυμνάζεσαι": "γυμνάζομαι",
+  "γυμναστώ": "γυμνάζομαι",
+  "γυρίσετε": "γυρίζω",
+  "δεχτεί": "δέχομαι",
+  "δέχτηκα": "δέχομαι",
+  "διαβάσατε": "διαβάζω",
+  "διαιτολόγο": "διαιτολόγος",
+  "διόρθωσε": "διορθώνω",
+  "έβαζα": "βάζω",
+  "έβαζαν": "βάζω",
+  "έβαζε": "βάζω",
+  "έβαζες": "βάζω",
+  "έβαλαν": "βάζω",
+  "έβγαινα": "βγαίνω",
+  "έδειξα": "δείχνω",
+  "έδινα": "δίνω",
+  "ειδοποιείτε": "ειδοποιώ",
+  "ειδοποίησε": "ειδοποιώ",
+  "έκλεινα": "κλείνω",
+  "έλεγες": "λέω",
+  "έλειπε": "λείπω",
+  "εμφανίστηκα": "εμφανίζομαι",
+  "εμφανιστούν": "εμφανίζομαι",
+  "εμφανιστώ": "εμφανίζομαι",
+  "ενοχλούσε": "ενοχλώ",
+  "έπαιζαν": "παίζω",
+  "έπαιζες": "παίζω",
+  "επαναλάβετε": "επαναλαμβάνω",
+  "έπιναν": "πίνω",
+  "έπινε": "πίνω",
+  "έσβησαν": "σβήνω",
+  "έσωσε": "σώζω",
+  "ετοιμάσει": "ετοιμάζω",
+  "έτρωγα": [
+   "τρώγω",
+   "τρώω"
+  ],
+  "έτρωγε": [
+   "τρώγω",
+   "τρώω"
+  ],
+  "έτρωγες": [
+   "τρώγω",
+   "τρώω"
+  ],
+  "ευχηθούμε": "εύχομαι",
+  "ευχόμαστε": "εύχομαι",
+  "έφαγε": [
+   "τρώγω",
+   "τρώω"
+  ],
+  "έφευγα": "φεύγω",
+  "έφτιαχνε": "φτιάχνω",
+  "έψησα": "ψήνω",
+  "ζήτα": "ζητάω",
+  "ζούσαμε": "ζω",
+  "ζωγράφου": "ζωγράφος",
+  "ηρωίδα": "ήρωας",
+  "θέλοντας": "θέλω",
+  "καεί": "καίω",
+  "κάηκε": "καίω",
+  "καθίσετε": "κάθομαι",
+  "καθόταν": "κάθομαι",
+  "καινούριας": "καινούριος",
+  "καλέσαμε": "καλώ",
+  "κατεβούμε": "κατεβαίνω",
+  "καφέδων": "καφές",
+  "καφετζήδες": "καφετζής",
+  "καφετζήδων": "καφετζής",
+  "κέρασα": "κερνάω",
+  "κεράσαμε": "κερνάω",
+  "κέρασαν": "κερνάω",
+  "κεράσατε": "κερνάω",
+  "κέρασε": "κερνάω",
+  "κέρασες": "κερνάω",
+  "κεραυνό": "κεραυνός",
+  "κερνάμε": "κερνάω",
+  "κοιμηθήκαμε": "κοιμάμαι",
+  "κοιμήθηκαν": "κοιμάμαι",
+  "κοιτάξει": [
+   "κοιτάζω",
+   "κοιτάω"
+  ],
+  "κολλήσουμε": "κολλάω",
+  "κολυμπήσω": "κολυμπάω",
+  "κουβαλούσαμε": "κουβαλάω",
+  "κουβαλούσαν": "κουβαλάω",
+  "κουβαλούσε": "κουβαλάω",
+  "κουνηθείς": "κουνιέμαι",
+  "κουνηθείτε": "κουνιέμαι",
+  "κουνήστε": "κουνιέμαι",
+  "κουνιέστε": "κουνιέμαι",
+  "κουραστείς": "κουράζω",
+  "κουραστήκαμε": "κουράζω",
+  "κουράστηκαν": "κουράζω",
+  "κουραστώ": "κουράζω",
+  "κρέατα": "κρέας",
+  "κρέατος": "κρέας",
+  "λέγαμε": "λέω",
+  "λέγοντας": "λέω",
+  "μαι": [
+   "Μάιος",
+   "Μαΐου"
+  ],
+  "μεγάλωσα": "μεγαλώνω",
+  "μετράει": "μετράω",
+  "μιας": [
+   "ένας",
+   "μία",
+   "ένα",
+   "μια"
+  ],
+  "μιλούσα": "μιλάω",
+  "μιλούσαμε": "μιλάω",
+  "μιλούσατε": "μιλάω",
+  "μιλούσες": "μιλάω",
+  "μιλώντας": "μιλάω",
+  "μοιράσει": "μοιράζω",
+  "μπλοκαρίστηκε": "μπλοκάρω",
+  "μπορούσες": "μπορώ",
+  "νοίκιασα": "νοικιάζω",
+  "νοικιάσει": "νοικιάζω",
+  "νοικιάσω": "νοικιάζω",
+  "ξεκινάνε": "ξεκινάω",
+  "ξεκινάς": "ξεκινάω",
+  "ξεκινάτε": "ξεκινάω",
+  "ξεκουράζεσαι": "ξεκουράζομαι",
+  "ξεκουράζεστε": "ξεκουράζομαι",
+  "ξεκουραστείς": "ξεκουράζομαι",
+  "ξέροντας": "ξέρω",
+  "ξεχάσουμε": "ξεχνάω",
+  "οδηγήσω": "οδηγώ",
+  "οδηγώντας": "οδηγώ",
+  "όλης": "όλος",
+  "όλων": [
+   "όλος",
+   "όλα"
+  ],
+  "ονομάτων": "όνομα",
+  "παλαιό": "παλιός",
+  "παράγγειλα": "παραγγέλνω",
+  "παραγγείλαμε": "παραγγέλνω",
+  "παράγγειλαν": "παραγγέλνω",
+  "παραγγείλατε": "παραγγέλνω",
+  "παράγγειλε": "παραγγέλνω",
+  "παράγγειλες": "παραγγέλνω",
+  "παραγγείλουμε": "παραγγέλνω",
+  "πεινάει": "πεινάω",
+  "πεινάσουμε": "πεινάω",
+  "πεινάτε": "πεινάω",
+  "πεινούσα": "πεινάω",
+  "περιβάλλοντος": "περιβάλλον",
+  "περνούσαν": "περνάω",
+  "περπατήσω": "περπατάω",
+  "περπατούσα": "περπατάω",
+  "περπατούσαμε": "περπατάω",
+  "περπατούσαν": "περπατάω",
+  "περπατούσατε": "περπατάω",
+  "περπατούσες": "περπατάω",
+  "πέσαμε": "πέφτω",
+  "πέσουν": "πέφτω",
+  "πετάξω": "πετάω",
+  "πετούσε": "πετάω",
+  "πιάσει": "πιάνω",
+  "πλήρωσαν": "πληρώνω",
+  "πόνεσε": "πονάω",
+  "πονέσει": "πονάω",
+  "πονούσε": "πονάω",
+  "πόσης": [
+   "πόσος",
+   "πόση"
+  ],
+  "πόσου": [
+   "ποσό",
+   "πόσος"
+  ],
+  "πουλιούνται": "πουλάω",
+  "προστατέψουμε": "προστατεύω",
+  "προχωρούσε": "προχωράω",
+  "ρίξουμε": "ρίχνω",
+  "ρωτήσαμε": "ρωτάω",
+  "σβήσετε": "σβήνω",
+  "σβήσω": "σβήνω",
+  "σηκωθείς": "σηκώνω",
+  "σηκώθηκα": [
+   "σηκώνομαι",
+   "σηκώνω"
+  ],
+  "σηκωθήκατε": "σηκώνω",
+  "σηκώθηκε": "σηκώνω",
+  "σηκωθώ": "σηκώνω",
+  "σηκώσω": "σηκώνω",
+  "σταματούν": "σταματάω",
+  "συγγενή": "συγγενής",
+  "συγκάτοικό": "συγκάτοικος",
+  "συγκάτοικο": "συγκάτοικος",
+  "συμβούλεψε": "συμβουλεύω",
+  "συμμετάσχει": "συμμετέχω",
+  "συναδέλφου": "συνάδελφος",
+  "συναντήθηκα": [
+   "συναντάω",
+   "συναντιέμαι"
+  ],
+  "συναντηθώ": "συναντάω",
+  "συνεχιστεί": "συνεχίζω",
+  "συνήθισα": "συνηθίζω",
+  "συνταξιούχο": "συνταξιούχος",
+  "ταλαιπωρεί": "ταλαιπωρώ",
+  "ταξιτζήδες": "ταξιτζής",
+  "τελείωσες": "τελειώνω",
+  "τες": [
+   "τα",
+   "τις",
+   "η",
+   "του",
+   "αυτός",
+   "ο"
+  ],
+  "τέτοιοι": "τέτοιος",
+  "τηλεφωνιόμαστε": "τηλεφωνώ",
+  "τοις": "ο",
+  "τόσοι": "τόσος",
+  "τρέξαμε": "τρέχω",
+  "τρώγατε": [
+   "τρώγω",
+   "τρώω"
+  ],
+  "τρώγοντας": [
+   "τρώγω",
+   "τρώω"
+  ],
+  "τσιγκούνηδες": "τσιγκούνης",
+  "τσιγκούνηδων": "τσιγκούνης",
+  "τσιγκούνικα": "τσιγκούνης",
+  "τσιγκούνικο": "τσιγκούνης",
+  "τσιγκούνικου": "τσιγκούνης",
+  "τσιγκούνικων": "τσιγκούνης",
+  "υδραυλικό": "υδραυλικός",
+  "υπήρχα": "υπάρχω",
+  "φαίνεστε": "φαίνομαι",
+  "φαρδιάς": "φαρδύς",
+  "φαρδιού": "φαρδύς",
+  "φαρδιούς": "φαρδύς",
+  "φαρδιών": "φαρδύς",
+  "φαρδύτερος": "φαρδύς",
+  "φέραμε": [
+   "φέρω",
+   "φέρνω"
+  ],
+  "φοβάστε": "φοβάμαι",
+  "φοβήθηκα": "φοβάμαι",
+  "φοβηθώ": "φοβάμαι",
+  "φοιτητών": "φοιτητής",
+  "φορούσα": "φοράω",
+  "φορούσατε": "φοράω",
+  "φτάσατε": "φτάνω",
+  "φτηνότερο": "φτηνός",
+  "φτηνότερος": "φτηνός",
+  "φύγουν": "φεύγω",
+  "φώναξα": "φωνάζω",
+  "φωνάξετε": "φωνάζω",
+  "χαίρεστε": "χαίρομαι",
+  "χαλάσατε": "χαλάω",
+  "χαλάσει": "χαλάω",
+  "χάρηκα": "χαίρομαι",
+  "χρειαζόσαστε": "χρειάζομαι",
+  "χρέωσαν": "χρεώνω",
+  "χρεώσατε": "χρεώνω",
+  "χρέωσε": "χρεώνω",
+  "χτενίζω": "χτενίζομαι",
+  "χτυπάνε": "χτυπάω",
+  "χτυπήσατε": "χτυπάω",
+  "ψάξαμε": "ψάχνω",
+  "ψαράδων": "ψαράς",
+  "ψήσαμε": "ψήνω",
+  "ψωνίζεις": "ψωνίζω",
+  "ψωνίζουμε": "ψωνίζω"
+ },
+ "words": [
+  {
+   "el": "-ηξ-",
+   "pos": "particle",
+   "en": "letters -ηξ- of a verb's past or future stem (e.g. -ηξα)",
+   "tr": "fiilin geçmiş veya gelecek gövdesindeki -ηξ- harfleri (ör. -ηξα)",
+   "forms": [
+    "ηξ"
+   ]
+  },
+  {
+   "el": "άλλος",
+   "pos": "pronoun",
+   "en": "other; another; else",
+   "tr": "başka; diğer"
+  },
+  {
+   "el": "άμα",
+   "pos": "conjunction",
+   "en": "if; when",
+   "tr": "eğer; -ince"
+  },
+  {
+   "el": "άμεσος",
+   "pos": "adj",
+   "en": "direct; immediate",
+   "tr": "doğrudan; acil"
+  },
+  {
+   "el": "η άμυνα",
+   "pos": "noun",
+   "en": "defence (in the street name Ethnikis Amynis, 'National Defence')",
+   "tr": "savunma (Ethnikis Amynis, 'Milli Savunma' cadde adında)",
+   "forms": [
+    "Αμύνης"
+   ]
+  },
+  {
+   "el": "άνετα",
+   "pos": "adv",
+   "en": "comfortably; easily",
+   "tr": "rahatça; kolayca"
+  },
+  {
+   "el": "άνετος",
+   "pos": "adj",
+   "en": "comfortable; relaxed",
+   "tr": "rahat; konforlu"
+  },
+  {
+   "el": "ο άνθρωπος",
+   "forms": [
+    "άνθρωπο",
+    "άνθρωποι",
+    "ανθρώπου",
+    "ανθρώπους",
+    "ανθρώπων"
+   ],
+   "pos": "noun",
+   "en": "human being; person",
+   "tr": "insan; kişi"
+  },
+  {
+   "el": "η άνοιξη",
+   "pos": "noun",
+   "en": "spring",
+   "tr": "ilkbahar"
+  },
+  {
+   "el": "άντε",
+   "pos": "interjection",
+   "en": "come on; go on",
+   "tr": "hadi; haydi"
+  },
+  {
+   "el": "ο άντρας",
+   "forms": [
+    "άντρα",
+    "άντρες"
+   ],
+   "pos": "noun",
+   "en": "man; husband",
+   "tr": "adam; erkek; koca"
+  },
+  {
+   "el": "άνω",
+   "pos": "adv",
+   "en": "above; over; upper",
+   "tr": "yukarı; üstünde"
+  },
+  {
+   "el": "ο Άρης",
+   "pos": "noun",
+   "en": "Mars; Ares",
+   "tr": "Mars; Ares"
+  },
+  {
+   "el": "το άρθρο",
+   "pos": "noun",
+   "en": "article; clause",
+   "tr": "makale; madde; tanımlık"
+  },
+  {
+   "el": "άσπρος",
+   "forms": [
+    "άσπρο"
+   ],
+   "pos": "adj",
+   "en": "white",
+   "tr": "beyaz"
+  },
+  {
+   "el": "άσχημα",
+   "pos": "adv",
+   "en": "badly; unwell",
+   "tr": "kötü; fena"
+  },
+  {
+   "el": "το άτομο",
+   "forms": [
+    "άτομα"
+   ],
+   "pos": "noun",
+   "en": "person; individual; atom",
+   "tr": "kişi; birey; atom"
+  },
+  {
+   "el": "το έδαφος",
+   "pos": "noun",
+   "en": "ground; soil; territory",
+   "tr": "toprak; zemin"
+  },
+  {
+   "el": "η έλλειψη",
+   "pos": "noun",
+   "en": "lack; shortage",
+   "tr": "eksiklik; yokluk"
+  },
+  {
+   "el": "ένας",
+   "pos": "numeral",
+   "en": "one; a, an",
+   "tr": "bir"
+  },
+  {
+   "el": "έντεκα",
+   "pos": "numeral",
+   "en": "eleven",
+   "tr": "on bir"
+  },
+  {
+   "el": "έντονα",
+   "pos": "adv",
+   "en": "intensely; strongly",
+   "tr": "yoğun biçimde; şiddetle"
+  },
+  {
+   "el": "έξι",
+   "pos": "numeral",
+   "en": "six",
+   "tr": "altı"
+  },
+  {
+   "el": "το έξοδο",
+   "forms": [
+    "έξοδα"
+   ],
+   "pos": "noun",
+   "en": "expense",
+   "tr": "masraf; gider"
+  },
+  {
+   "el": "η έξοδος",
+   "pos": "noun",
+   "en": "exit; going out; night out",
+   "tr": "çıkış; dışarı çıkma"
+  },
+  {
+   "el": "έξω",
+   "pos": "adv",
+   "en": "outside; out",
+   "tr": "dışarı; dışarıda"
+  },
+  {
+   "el": "το έργο",
+   "forms": [
+    "έργου"
+   ],
+   "pos": "noun",
+   "en": "work; project; film",
+   "tr": "eser; iş; film"
+  },
+  {
+   "el": "έρχομαι",
+   "forms": [
+    "έλα",
+    "έρθει",
+    "έρθεις",
+    "έρθετε",
+    "έρθουμε",
+    "έρθουν",
+    "έρθω",
+    "έρχεται",
+    "έρχονται",
+    "ήρθα",
+    "ήρθαν",
+    "ήρθατε",
+    "ήρθε",
+    "ελάτε",
+    "ερχόμαστε"
+   ],
+   "pos": "verb",
+   "en": "to come",
+   "tr": "gelmek"
+  },
+  {
+   "el": "έτοιμος",
+   "forms": [
+    "έτοιμη",
+    "έτοιμο",
+    "έτοιμοι"
+   ],
+   "pos": "adj",
+   "en": "ready",
+   "tr": "hazır"
+  },
+  {
+   "el": "έτσι",
+   "pos": "adv",
+   "en": "like this; so; thus",
+   "tr": "böyle; öyle; böylece"
+  },
+  {
+   "el": "έχω",
+   "pos": "verb",
+   "en": "have",
+   "tr": "sahip olmak; var"
+  },
+  {
+   "el": "έως",
+   "pos": "preposition",
+   "en": "until; up to",
+   "tr": "-e kadar"
+  },
+  {
+   "el": "ο ήλιος",
+   "forms": [
+    "ήλιο"
+   ],
+   "pos": "noun",
+   "en": "sun",
+   "tr": "güneş"
+  },
+  {
+   "el": "το ήτα",
+   "pos": "noun",
+   "en": "eta (Greek letter η)",
+   "tr": "ita (Yunanca η harfi)"
+  },
+  {
+   "el": "ίδιος",
+   "forms": [
+    "ίδια",
+    "ίδιο"
+   ],
+   "pos": "adj",
+   "en": "same; oneself",
+   "tr": "aynı; kendisi"
+  },
+  {
+   "el": "το ίντερνετ",
+   "pos": "noun",
+   "en": "internet",
+   "tr": "internet"
+  },
+  {
+   "el": "ο αέρας",
+   "forms": [
+    "αέρα"
+   ],
+   "pos": "noun",
+   "en": "air; wind",
+   "tr": "hava; rüzgâr"
+  },
+  {
+   "el": "το αίμα",
+   "forms": [
+    "αίματος"
+   ],
+   "pos": "noun",
+   "en": "blood",
+   "tr": "kan"
+  },
+  {
+   "el": "αγαπημένος",
+   "forms": [
+    "αγαπημένο"
+   ],
+   "pos": "adj",
+   "en": "favourite; beloved",
+   "tr": "sevgili; en sevilen"
+  },
+  {
+   "el": "αγαπώ",
+   "forms": [
+    "αγαπάει",
+    "αγαπούν"
+   ],
+   "pos": "verb",
+   "en": "love",
+   "tr": "sevmek"
+  },
+  {
+   "el": "η αγκαλιά",
+   "forms": [
+    "αγκαλιές"
+   ],
+   "pos": "noun",
+   "en": "hug; arms, embrace",
+   "tr": "kucak; sarılma"
+  },
+  {
+   "el": "η αγορά",
+   "forms": [
+    "αγοράς"
+   ],
+   "pos": "noun",
+   "en": "market; purchase",
+   "tr": "pazar; satın alma"
+  },
+  {
+   "el": "αγοράζω",
+   "forms": [
+    "αγοράζει",
+    "αγοράζεις",
+    "αγοράζουμε",
+    "αγοράσει",
+    "αγοράσω",
+    "αγόρασα"
+   ],
+   "pos": "verb",
+   "en": "buy",
+   "tr": "satın almak"
+  },
+  {
+   "el": "το αγόρι",
+   "forms": [
+    "αγόρια"
+   ],
+   "pos": "noun",
+   "en": "boy; boyfriend",
+   "tr": "oğlan; erkek arkadaş"
+  },
+  {
+   "el": "η αδελφή",
+   "pos": "noun",
+   "en": "sister; nurse",
+   "tr": "kız kardeş; hemşire"
+  },
+  {
+   "el": "ο αδελφός",
+   "pos": "noun",
+   "en": "brother",
+   "tr": "erkek kardeş"
+  },
+  {
+   "el": "η αδερφή",
+   "forms": [
+    "αδερφές",
+    "αδερφής"
+   ],
+   "pos": "noun",
+   "en": "sister",
+   "tr": "kız kardeş"
+  },
+  {
+   "el": "ο αδερφός",
+   "forms": [
+    "αδερφό"
+   ],
+   "pos": "noun",
+   "en": "brother",
+   "tr": "erkek kardeş"
+  },
+  {
+   "el": "το αεροδρόμιο",
+   "forms": [
+    "αεροδρομίου"
+   ],
+   "pos": "noun",
+   "en": "airport",
+   "tr": "havalimanı"
+  },
+  {
+   "el": "το αεροπλάνο",
+   "pos": "noun",
+   "en": "airplane",
+   "tr": "uçak"
+  },
+  {
+   "el": "ο αθλητής",
+   "forms": [
+    "αθλητές"
+   ],
+   "pos": "noun",
+   "en": "athlete",
+   "tr": "sporcu; atlet"
+  },
+  {
+   "el": "ακολουθώ",
+   "pos": "verb",
+   "en": "to follow",
+   "tr": "takip etmek, peşinden gitmek",
+   "forms": [
+    "ακολουθούσαμε"
+   ]
+  },
+  {
+   "el": "ακούω",
+   "forms": [
+    "άκουσα",
+    "ακούγαμε",
+    "ακούει",
+    "ακούς",
+    "ακούστε"
+   ],
+   "pos": "verb",
+   "en": "hear; listen",
+   "tr": "duymak; dinlemek"
+  },
+  {
+   "el": "ακριβά",
+   "pos": "adv",
+   "en": "dearly; at a high price",
+   "tr": "pahalıya"
+  },
+  {
+   "el": "ακριβής",
+   "pos": "adj",
+   "en": "exact; accurate; punctual",
+   "tr": "kesin; doğru; dakik"
+  },
+  {
+   "el": "Ακριβό",
+   "pos": "adj",
+   "en": "expensive",
+   "tr": "pahalı"
+  },
+  {
+   "el": "η ακτή",
+   "pos": "noun",
+   "en": "coast; shore",
+   "tr": "kıyı; sahil"
+  },
+  {
+   "el": "η ακύρωση",
+   "pos": "noun",
+   "en": "cancellation, cancel",
+   "tr": "iptal"
+  },
+  {
+   "el": "το αλάτι",
+   "pos": "noun",
+   "en": "salt",
+   "tr": "tuz"
+  },
+  {
+   "el": "η αλήθεια",
+   "pos": "noun",
+   "en": "truth",
+   "tr": "gerçek; hakikat"
+  },
+  {
+   "el": "η αλεπού",
+   "pos": "noun",
+   "en": "fox",
+   "tr": "tilki"
+  },
+  {
+   "el": "αλλά",
+   "pos": "conjunction",
+   "en": "but",
+   "tr": "ama; fakat"
+  },
+  {
+   "el": "αλλού",
+   "pos": "adv",
+   "en": "elsewhere; somewhere else",
+   "tr": "başka yerde; başka yere"
+  },
+  {
+   "el": "αν",
+   "pos": "conjunction",
+   "en": "if; whether",
+   "tr": "eğer; -ip -mediği"
+  },
+  {
+   "el": "ανάβω",
+   "pos": "verb",
+   "en": "light; switch on",
+   "tr": "yakmak; açmak; yanmak"
+  },
+  {
+   "el": "ανάμεσα",
+   "pos": "adv",
+   "en": "between; among",
+   "tr": "arasında; arasına"
+  },
+  {
+   "el": "ανήσυχος",
+   "pos": "adj",
+   "en": "worried; restless",
+   "tr": "endişeli; huzursuz"
+  },
+  {
+   "el": "ανακυκλώσιμος",
+   "pos": "adj",
+   "en": "recyclable",
+   "tr": "geri dönüştürülebilir"
+  },
+  {
+   "el": "ανεβαίνω",
+   "forms": [
+    "ανέβει",
+    "ανεβαίνει"
+   ],
+   "pos": "verb",
+   "en": "go up; get on; rise",
+   "tr": "çıkmak; binmek; yükselmek"
+  },
+  {
+   "el": "η ανηφόρα",
+   "pos": "noun",
+   "en": "uphill slope",
+   "tr": "yokuş"
+  },
+  {
+   "el": "ανοίγω",
+   "forms": [
+    "άνοιξε",
+    "ανοίγει",
+    "ανοίγουν",
+    "ανοίξουμε",
+    "ανοίξω"
+   ],
+   "pos": "verb",
+   "en": "open; turn on",
+   "tr": "açmak; açılmak"
+  },
+  {
+   "el": "ανοιχτός",
+   "forms": [
+    "ανοιχτά",
+    "ανοιχτή",
+    "ανοιχτό"
+   ],
+   "pos": "adj",
+   "en": "open; light (colour)",
+   "tr": "açık"
+  },
+  {
+   "el": "το αντηλιακό",
+   "pos": "noun",
+   "en": "sunscreen",
+   "tr": "güneş kremi"
+  },
+  {
+   "el": "αντιστοιχίζω",
+   "pos": "verb",
+   "en": "match",
+   "tr": "eşleştirmek"
+  },
+  {
+   "el": "αξίζει",
+   "pos": "verb",
+   "en": "it is worth; be worth",
+   "tr": "değer; değmek"
+  },
+  {
+   "el": "αξιότιμος",
+   "forms": [
+    "αξιότιμε",
+    "αξιότιμη"
+   ],
+   "pos": "adj",
+   "en": "honourable; dear (formal)",
+   "tr": "sayın; saygıdeğer"
+  },
+  {
+   "el": "η απάντηση",
+   "forms": [
+    "απάντησή",
+    "απαντήσεις"
+   ],
+   "pos": "noun",
+   "en": "answer; reply",
+   "tr": "cevap; yanıt"
+  },
+  {
+   "el": "απέναντι",
+   "pos": "adv",
+   "en": "opposite; across",
+   "tr": "karşıda; karşıya"
+  },
+  {
+   "el": "απαντάω",
+   "forms": [
+    "απαντάει",
+    "απαντήσετε",
+    "απαντήσουμε",
+    "απαντήσουν",
+    "απαντήσω"
+   ],
+   "pos": "verb",
+   "en": "answer; reply",
+   "tr": "cevap vermek"
+  },
+  {
+   "el": "απαραίτητος",
+   "forms": [
+    "απαραίτητη"
+   ],
+   "pos": "adj",
+   "en": "necessary; essential",
+   "tr": "gerekli; vazgeçilmez"
+  },
+  {
+   "el": "Απλό",
+   "pos": "adj",
+   "en": "simple; plain",
+   "tr": "basit; sade"
+  },
+  {
+   "el": "η αποστολή",
+   "forms": [
+    "αποστολής"
+   ],
+   "pos": "noun",
+   "en": "sending; mission",
+   "tr": "gönderme; görev"
+  },
+  {
+   "el": "αποφασίζω",
+   "forms": [
+    "αποφασίζει",
+    "αποφασίσει",
+    "αποφασίσουμε"
+   ],
+   "pos": "verb",
+   "en": "decide",
+   "tr": "karar vermek"
+  },
+  {
+   "el": "αποχαιρετιστήριος",
+   "pos": "adj",
+   "en": "farewell",
+   "tr": "veda (ile ilgili)",
+   "forms": [
+    "αποχαιρετιστήριο"
+   ]
+  },
+  {
+   "el": "από",
+   "pos": "preposition",
+   "en": "from; than; by",
+   "tr": "-den; -dan; tarafından"
+  },
+  {
+   "el": "το απόγευμα",
+   "pos": "noun",
+   "en": "afternoon; early evening",
+   "tr": "öğleden sonra; ikindi"
+  },
+  {
+   "el": "απόψε",
+   "pos": "adv",
+   "en": "tonight; this evening",
+   "tr": "bu gece; bu akşam"
+  },
+  {
+   "el": "αρέσω",
+   "forms": [
+    "άρεσε",
+    "αρέσει",
+    "αρέσουν"
+   ],
+   "pos": "verb",
+   "en": "be pleasing; be liked",
+   "tr": "hoşa gitmek; beğenilmek"
+  },
+  {
+   "el": "αργά",
+   "pos": "adv",
+   "en": "late; slowly",
+   "tr": "geç; yavaşça"
+  },
+  {
+   "el": "αργότερα",
+   "pos": "adv",
+   "en": "later",
+   "tr": "daha sonra"
+  },
+  {
+   "el": "αργώ",
+   "forms": [
+    "άργησα",
+    "άργησε",
+    "αργήσω"
+   ],
+   "pos": "verb",
+   "en": "be late; take long",
+   "tr": "gecikmek; geç kalmak"
+  },
+  {
+   "el": "αριστερά",
+   "pos": "adv",
+   "en": "on the left; to the left",
+   "tr": "solda; sola"
+  },
+  {
+   "el": "αριστερός",
+   "forms": [
+    "αριστερό"
+   ],
+   "pos": "adj",
+   "en": "left; left-wing",
+   "tr": "sol; solcu"
+  },
+  {
+   "el": "αρκετά",
+   "pos": "adv",
+   "en": "quite; enough",
+   "tr": "oldukça; yeterince"
+  },
+  {
+   "el": "το αρνί",
+   "pos": "noun",
+   "en": "lamb",
+   "tr": "kuzu; kuzu eti"
+  },
+  {
+   "el": "αρρωσταίνω",
+   "forms": [
+    "αρρώστησε"
+   ],
+   "pos": "verb",
+   "en": "get sick; make sick",
+   "tr": "hastalanmak; hasta etmek"
+  },
+  {
+   "el": "η αρχή",
+   "pos": "noun",
+   "en": "beginning; principle; authority",
+   "tr": "başlangıç; ilke; makam"
+  },
+  {
+   "el": "αρχίζω",
+   "forms": [
+    "άρχισα",
+    "άρχισε",
+    "αρχίζει",
+    "αρχίσει"
+   ],
+   "pos": "verb",
+   "en": "begin; start",
+   "tr": "başlamak"
+  },
+  {
+   "el": "ας",
+   "pos": "particle",
+   "en": "let's; let",
+   "tr": "-elim; -sin"
+  },
+  {
+   "el": "το ασανσέρ",
+   "pos": "noun",
+   "en": "lift; elevator",
+   "tr": "asansör"
+  },
+  {
+   "el": "ο αστακός",
+   "pos": "noun",
+   "en": "lobster",
+   "tr": "ıstakoz",
+   "forms": [
+    "αστακό"
+   ]
+  },
+  {
+   "el": "το αστείο",
+   "forms": [
+    "αστεία"
+   ],
+   "pos": "noun",
+   "en": "joke",
+   "tr": "şaka; fıkra"
+  },
+  {
+   "el": "ασχολούμαι",
+   "forms": [
+    "ασχολείστε",
+    "ασχολείται",
+    "ασχολούνται",
+    "ασχολούμαστε"
+   ],
+   "pos": "verb",
+   "en": "be engaged in; deal with",
+   "tr": "uğraşmak; ilgilenmek"
+  },
+  {
+   "el": "το αυγό",
+   "forms": [
+    "αυγά"
+   ],
+   "pos": "noun",
+   "en": "egg",
+   "tr": "yumurta"
+  },
+  {
+   "el": "αυτοί",
+   "pos": "pronoun",
+   "en": "they; these",
+   "tr": "onlar; bunlar"
+  },
+  {
+   "el": "το αυτοκίνητο",
+   "forms": [
+    "αυτοκίνητα",
+    "αυτοκίνητό"
+   ],
+   "pos": "noun",
+   "en": "car",
+   "tr": "araba; otomobil"
+  },
+  {
+   "el": "αυτός",
+   "pos": "pronoun",
+   "en": "he; this",
+   "tr": "o; bu"
+  },
+  {
+   "el": "αφήνω",
+   "forms": [
+    "άσε",
+    "αφήνει",
+    "αφήστε",
+    "αφήσω"
+   ],
+   "pos": "verb",
+   "en": "leave; let",
+   "tr": "bırakmak; izin vermek"
+  },
+  {
+   "el": "αφού",
+   "pos": "conjunction",
+   "en": "after; since",
+   "tr": "-dikten sonra; madem; çünkü"
+  },
+  {
+   "el": "αχ",
+   "pos": "interjection",
+   "en": "oh; ah",
+   "tr": "ah"
+  },
+  {
+   "el": "ο αόριστος",
+   "forms": [
+    "αόριστο"
+   ],
+   "pos": "noun",
+   "en": "aorist; simple past",
+   "tr": "belirli geçmiş zaman (aorist)"
+  },
+  {
+   "el": "ο Αύγουστος",
+   "forms": [
+    "αύγουστο"
+   ],
+   "pos": "noun",
+   "en": "August",
+   "tr": "Ağustos"
+  },
+  {
+   "el": "αύριο",
+   "pos": "adv",
+   "en": "tomorrow",
+   "tr": "yarın"
+  },
+  {
+   "el": "βάζω",
+   "forms": [
+    "έβαλα",
+    "βάζετε",
+    "βάζουμε",
+    "βάζουν",
+    "βάλε",
+    "βάλτε",
+    "βάλω"
+   ],
+   "pos": "verb",
+   "en": "put; put on",
+   "tr": "koymak; giymek; takmak"
+  },
+  {
+   "el": "η βάρκα",
+   "pos": "noun",
+   "en": "small boat",
+   "tr": "kayık; sandal"
+  },
+  {
+   "el": "βάφω",
+   "pos": "verb",
+   "en": "paint; dye",
+   "tr": "boyamak"
+  },
+  {
+   "el": "βέβαια",
+   "pos": "adv",
+   "en": "of course; certainly",
+   "tr": "tabii; elbette"
+  },
+  {
+   "el": "βέβαιος",
+   "pos": "adj",
+   "en": "sure; certain",
+   "tr": "emin; kesin"
+  },
+  {
+   "el": "το βήμα",
+   "forms": [
+    "βήματα"
+   ],
+   "pos": "noun",
+   "en": "step; podium",
+   "tr": "adım; kürsü"
+  },
+  {
+   "el": "βαθύς",
+   "forms": [
+    "βαθύ"
+   ],
+   "pos": "adj",
+   "en": "deep; dark (colour)",
+   "tr": "derin; koyu"
+  },
+  {
+   "el": "η βαλίτσα",
+   "forms": [
+    "βαλίτσες"
+   ],
+   "pos": "noun",
+   "en": "suitcase",
+   "tr": "valiz; bavul"
+  },
+  {
+   "el": "βαρύς",
+   "forms": [
+    "βαριά",
+    "βαρύ"
+   ],
+   "pos": "adj",
+   "en": "heavy; severe",
+   "tr": "ağır; sert"
+  },
+  {
+   "el": "βγάζω",
+   "forms": [
+    "βγάλω"
+   ],
+   "pos": "verb",
+   "en": "take out; take off; earn",
+   "tr": "çıkarmak; kazanmak"
+  },
+  {
+   "el": "βγαίνω",
+   "forms": [
+    "βγήκε",
+    "βγαίνει",
+    "βγεις",
+    "βγούμε",
+    "βγω"
+   ],
+   "pos": "verb",
+   "en": "go out; come out",
+   "tr": "çıkmak; dışarı çıkmak"
+  },
+  {
+   "el": "βεβαίως",
+   "pos": "adv",
+   "en": "certainly; of course",
+   "tr": "elbette; tabii"
+  },
+  {
+   "el": "η βενζίνη",
+   "pos": "noun",
+   "en": "petrol; gasoline",
+   "tr": "benzin"
+  },
+  {
+   "el": "βιαστικά",
+   "pos": "adv",
+   "en": "hurriedly; hastily",
+   "tr": "aceleyle"
+  },
+  {
+   "el": "το βιβλίο",
+   "pos": "noun",
+   "en": "book",
+   "tr": "kitap"
+  },
+  {
+   "el": "η Βιβλιοθήκη",
+   "pos": "noun",
+   "en": "library; bookcase",
+   "tr": "kütüphane; kitaplık"
+  },
+  {
+   "el": "βλέπω",
+   "forms": [
+    "έβλεπα",
+    "βλέπετε",
+    "βλέπουμε",
+    "δείτε",
+    "δει",
+    "δεις",
+    "δες",
+    "δουν",
+    "δούμε",
+    "δω",
+    "είδα",
+    "είδαμε",
+    "είδατε",
+    "είδε",
+    "είδες"
+   ],
+   "pos": "verb",
+   "en": "see; look; watch",
+   "tr": "görmek; bakmak; izlemek"
+  },
+  {
+   "el": "η βοήθεια",
+   "pos": "noun",
+   "en": "help; aid",
+   "tr": "yardım"
+  },
+  {
+   "el": "βοηθώ",
+   "forms": [
+    "βοηθάει",
+    "βοηθάω",
+    "βοηθήσει",
+    "βοηθήσεις",
+    "βοηθήσω"
+   ],
+   "pos": "verb",
+   "en": "help",
+   "tr": "yardım etmek"
+  },
+  {
+   "el": "ο βοριάς",
+   "pos": "noun",
+   "en": "north wind",
+   "tr": "poyraz; kuzey rüzgârı"
+  },
+  {
+   "el": "ο βορράς",
+   "pos": "noun",
+   "en": "north",
+   "tr": "kuzey",
+   "forms": [
+    "βορρά"
+   ]
+  },
+  {
+   "el": "το βουνό",
+   "forms": [
+    "βουνά"
+   ],
+   "pos": "noun",
+   "en": "mountain",
+   "tr": "dağ"
+  },
+  {
+   "el": "το βράδυ",
+   "forms": [
+    "βράδια"
+   ],
+   "pos": "noun",
+   "en": "evening; night",
+   "tr": "akşam; gece"
+  },
+  {
+   "el": "βρέχομαι",
+   "pos": "verb",
+   "en": "get wet",
+   "tr": "ıslanmak"
+  },
+  {
+   "el": "βρέχω",
+   "forms": [
+    "έβρεξε",
+    "έβρεχε",
+    "βρέξει",
+    "βραχώ"
+   ],
+   "pos": "verb",
+   "en": "wet; moisten",
+   "tr": "ıslatmak"
+  },
+  {
+   "el": "βρίσκομαι",
+   "forms": [
+    "βρίσκεται"
+   ],
+   "pos": "verb",
+   "en": "be located; meet up",
+   "tr": "bulunmak; buluşmak"
+  },
+  {
+   "el": "βρίσκω",
+   "forms": [
+    "βρήκα",
+    "βρήκαμε",
+    "βρήκε",
+    "βρίσκεις",
+    "βρείτε",
+    "βρεθεί",
+    "βρει",
+    "βρούμε",
+    "βρω"
+   ],
+   "pos": "verb",
+   "en": "find",
+   "tr": "bulmak"
+  },
+  {
+   "el": "η βροντή",
+   "pos": "noun",
+   "en": "thunder",
+   "tr": "gök gürültüsü"
+  },
+  {
+   "el": "η βρύση",
+   "pos": "noun",
+   "en": "tap; faucet; fountain",
+   "tr": "musluk; çeşme"
+  },
+  {
+   "el": "η βόλτα",
+   "forms": [
+    "βόλτες"
+   ],
+   "pos": "noun",
+   "en": "walk; stroll; ride",
+   "tr": "gezinti; tur"
+  },
+  {
+   "el": "ο γάμος",
+   "forms": [
+    "γάμο"
+   ],
+   "pos": "noun",
+   "en": "wedding; marriage",
+   "tr": "düğün; evlilik"
+  },
+  {
+   "el": "η γάτα",
+   "pos": "noun",
+   "en": "cat",
+   "tr": "kedi"
+  },
+  {
+   "el": "η γέννηση",
+   "forms": [
+    "γέννησης"
+   ],
+   "pos": "noun",
+   "en": "birth",
+   "tr": "doğum"
+  },
+  {
+   "el": "γίνομαι",
+   "forms": [
+    "έγινε",
+    "γίνει",
+    "γίνεται",
+    "γίνονται"
+   ],
+   "pos": "verb",
+   "en": "become; happen",
+   "tr": "olmak; gerçekleşmek"
+  },
+  {
+   "el": "το γαϊδουράκι",
+   "pos": "noun",
+   "en": "little donkey",
+   "tr": "küçük eşek, sıpa"
+  },
+  {
+   "el": "γεια",
+   "pos": "interjection",
+   "en": "hi; bye",
+   "tr": "merhaba; hoşça kal"
+  },
+  {
+   "el": "η γειτόνισσα",
+   "pos": "noun",
+   "en": "female neighbour",
+   "tr": "kadın komşu"
+  },
+  {
+   "el": "γεμάτος",
+   "forms": [
+    "γεμάτα",
+    "γεμάτη",
+    "γεμάτοι"
+   ],
+   "pos": "adj",
+   "en": "full",
+   "tr": "dolu"
+  },
+  {
+   "el": "γεμίζω",
+   "forms": [
+    "γεμίσει"
+   ],
+   "pos": "verb",
+   "en": "fill; become full",
+   "tr": "doldurmak; dolmak"
+  },
+  {
+   "el": "γενικός",
+   "forms": [
+    "γενική"
+   ],
+   "pos": "adj",
+   "en": "general",
+   "tr": "genel"
+  },
+  {
+   "el": "γεννιέμαι",
+   "forms": [
+    "γεννήθηκα",
+    "γεννήθηκε"
+   ],
+   "pos": "verb",
+   "en": "be born",
+   "tr": "doğmak"
+  },
+  {
+   "el": "για",
+   "pos": "preposition",
+   "en": "for; about; to",
+   "tr": "için; hakkında; -e doğru"
+  },
+  {
+   "el": "γιατί",
+   "pos": "conjunction",
+   "en": "why; because",
+   "tr": "neden; çünkü"
+  },
+  {
+   "el": "γιατρός",
+   "forms": [
+    "γιατρέ",
+    "γιατρού"
+   ],
+   "pos": "noun",
+   "en": "doctor; physician",
+   "tr": "doktor; hekim"
+  },
+  {
+   "el": "ο γιος",
+   "pos": "noun",
+   "en": "son",
+   "tr": "oğul"
+  },
+  {
+   "el": "το γιώτα",
+   "pos": "noun",
+   "en": "iota (Greek letter ι)",
+   "tr": "yota (Yunanca ι harfi)"
+  },
+  {
+   "el": "η γκαλερί",
+   "pos": "noun",
+   "en": "art gallery",
+   "tr": "sanat galerisi"
+  },
+  {
+   "el": "γκρίζος",
+   "pos": "adj",
+   "en": "grey",
+   "tr": "gri, kır (saç)",
+   "forms": [
+    "γκρίζα"
+   ]
+  },
+  {
+   "el": "η γκρίνια",
+   "pos": "noun",
+   "en": "grumbling, nagging",
+   "tr": "söylenme, dırdır"
+  },
+  {
+   "el": "γκρινιάρης",
+   "pos": "adj",
+   "en": "grumpy; whiny",
+   "tr": "huysuz; mızmız"
+  },
+  {
+   "el": "το γλυκό",
+   "forms": [
+    "γλυκά"
+   ],
+   "pos": "noun",
+   "en": "sweet; dessert",
+   "tr": "tatlı"
+  },
+  {
+   "el": "γλυκός",
+   "pos": "adj",
+   "en": "sweet; gentle",
+   "tr": "tatlı; sevimli"
+  },
+  {
+   "el": "γνωστός",
+   "forms": [
+    "γνωστό"
+   ],
+   "pos": "adj",
+   "en": "known; well-known; familiar",
+   "tr": "bilinen; ünlü; tanıdık"
+  },
+  {
+   "el": "ο γονείς",
+   "pos": "noun",
+   "en": "parents",
+   "tr": "anne baba; ebeveynler"
+  },
+  {
+   "el": "το γράμμα",
+   "forms": [
+    "γράμματα"
+   ],
+   "pos": "noun",
+   "en": "letter (mail or alphabet)",
+   "tr": "mektup; harf"
+  },
+  {
+   "el": "γράφω",
+   "forms": [
+    "έγραψε",
+    "γράφει",
+    "γράψει",
+    "γράψεις",
+    "γράψω",
+    "γραφτεί"
+   ],
+   "pos": "verb",
+   "en": "to write; to record",
+   "tr": "yazmak; kaydetmek"
+  },
+  {
+   "el": "γρήγορα",
+   "forms": [
+    "γρηγορότερα"
+   ],
+   "pos": "adv",
+   "en": "quickly; fast; soon",
+   "tr": "hızlı; çabuk; erken"
+  },
+  {
+   "el": "γρήγορος",
+   "forms": [
+    "γρήγορο"
+   ],
+   "pos": "adj",
+   "en": "fast; quick",
+   "tr": "hızlı; çabuk"
+  },
+  {
+   "el": "η γραμμή",
+   "pos": "noun",
+   "en": "line; route; row of text",
+   "tr": "çizgi; hat; satır"
+  },
+  {
+   "el": "γραμματέας",
+   "pos": "noun",
+   "en": "secretary",
+   "tr": "sekreter"
+  },
+  {
+   "el": "γραπτός",
+   "forms": [
+    "γραπτό"
+   ],
+   "pos": "adj",
+   "en": "written",
+   "tr": "yazılı"
+  },
+  {
+   "el": "το γραφείο",
+   "pos": "noun",
+   "en": "office; desk; agency",
+   "tr": "ofis; çalışma masası; büro"
+  },
+  {
+   "el": "το γυαλί",
+   "pos": "noun",
+   "en": "glass (material)",
+   "tr": "cam"
+  },
+  {
+   "el": "η γυναίκα",
+   "forms": [
+    "γυναίκας",
+    "γυναίκες",
+    "γυναικών"
+   ],
+   "pos": "noun",
+   "en": "woman; wife",
+   "tr": "kadın; eş"
+  },
+  {
+   "el": "γυρίζω",
+   "forms": [
+    "γυρίζει",
+    "γυρίσαμε",
+    "γυρίσει",
+    "γυρίσεις",
+    "γυρίσουμε",
+    "γυρίσω",
+    "γύρισα",
+    "γύρισε"
+   ],
+   "pos": "verb",
+   "en": "to return; to turn; to go around",
+   "tr": "dönmek; çevirmek; gezmek"
+  },
+  {
+   "el": "γύρω",
+   "pos": "adv",
+   "en": "around; about",
+   "tr": "etrafında; çevrede; yaklaşık"
+  },
+  {
+   "el": "ο γύψος",
+   "pos": "noun",
+   "en": "plaster cast",
+   "tr": "alçı",
+   "forms": [
+    "γύψο"
+   ]
+  },
+  {
+   "el": "ο δάσκαλος",
+   "pos": "noun",
+   "en": "teacher",
+   "tr": "öğretmen"
+  },
+  {
+   "el": "η δάφνη",
+   "pos": "noun",
+   "en": "laurel, bay",
+   "tr": "defne"
+  },
+  {
+   "el": "το δάχτυλα",
+   "pos": "noun",
+   "en": "fingers; toes",
+   "tr": "parmaklar"
+  },
+  {
+   "el": "δέκα",
+   "pos": "numeral",
+   "en": "ten",
+   "tr": "on"
+  },
+  {
+   "el": "το δέντρο",
+   "forms": [
+    "δέντρα"
+   ],
+   "pos": "noun",
+   "en": "tree",
+   "tr": "ağaç"
+  },
+  {
+   "el": "η δήλωση",
+   "pos": "noun",
+   "en": "statement; declaration",
+   "tr": "açıklama; beyan; beyanname"
+  },
+  {
+   "el": "δήμαρχος",
+   "forms": [
+    "δήμαρχε"
+   ],
+   "pos": "noun",
+   "en": "mayor",
+   "tr": "belediye başkanı"
+  },
+  {
+   "el": "το δίκιο",
+   "pos": "noun",
+   "en": "being right; justice",
+   "tr": "haklılık; hak"
+  },
+  {
+   "el": "δίνω",
+   "forms": [
+    "έδωσα",
+    "έδωσε",
+    "δίνει",
+    "δίνεις",
+    "δίνετε",
+    "δώσ",
+    "δώσε",
+    "δώσεις",
+    "δώσω"
+   ],
+   "pos": "verb",
+   "en": "to give",
+   "tr": "vermek"
+  },
+  {
+   "el": "δίπλα",
+   "pos": "adv",
+   "en": "next to; next door",
+   "tr": "yanında; bitişikte"
+  },
+  {
+   "el": "το δίπλωμα",
+   "pos": "noun",
+   "en": "diploma; licence",
+   "tr": "diploma; ehliyet"
+  },
+  {
+   "el": "το δίχτυ",
+   "pos": "noun",
+   "en": "net",
+   "tr": "ağ; file"
+  },
+  {
+   "el": "η δασκάλα",
+   "pos": "noun",
+   "en": "female teacher",
+   "tr": "kadın öğretmen"
+  },
+  {
+   "el": "ο Δεκέμβριος",
+   "forms": [
+    "δεκεμβρίου"
+   ],
+   "pos": "noun",
+   "en": "December",
+   "tr": "Aralık"
+  },
+  {
+   "el": "δεξιά",
+   "pos": "adv",
+   "en": "right; on the right",
+   "tr": "sağa; sağda"
+  },
+  {
+   "el": "η Δευτέρα",
+   "pos": "noun",
+   "en": "Monday",
+   "tr": "Pazartesi"
+  },
+  {
+   "el": "δεύτερον",
+   "pos": "adv",
+   "en": "secondly",
+   "tr": "ikinci olarak"
+  },
+  {
+   "el": "δεύτερος",
+   "forms": [
+    "δεύτερη",
+    "δεύτερο"
+   ],
+   "pos": "adj",
+   "en": "second",
+   "tr": "ikinci"
+  },
+  {
+   "el": "η δημοκρατία",
+   "forms": [
+    "δημοκρατίας"
+   ],
+   "pos": "noun",
+   "en": "democracy; republic",
+   "tr": "demokrasi; cumhuriyet"
+  },
+  {
+   "el": "ο διάλογος",
+   "forms": [
+    "διάλογο",
+    "διαλόγους"
+   ],
+   "pos": "noun",
+   "en": "dialogue",
+   "tr": "diyalog; karşılıklı konuşma"
+  },
+  {
+   "el": "διαβάζω",
+   "forms": [
+    "διάβαζα",
+    "διάβαζαν",
+    "διάβαζε",
+    "διάβασα",
+    "διάβασε",
+    "διαβάζαμε",
+    "διαβάζει",
+    "διαβάζετε",
+    "διαβάστε",
+    "διαβάσω"
+   ],
+   "pos": "verb",
+   "en": "to read; to study",
+   "tr": "okumak; ders çalışmak"
+  },
+  {
+   "el": "το διαβατήριο",
+   "forms": [
+    "διαβατήριό"
+   ],
+   "pos": "noun",
+   "en": "passport",
+   "tr": "pasaport"
+  },
+  {
+   "el": "το διαδίκτυο",
+   "forms": [
+    "διαδικτύου"
+   ],
+   "pos": "noun",
+   "en": "internet",
+   "tr": "internet"
+  },
+  {
+   "el": "διαλέγω",
+   "pos": "verb",
+   "en": "to choose; to pick",
+   "tr": "seçmek"
+  },
+  {
+   "el": "διαμαρτύρομαι",
+   "pos": "verb",
+   "en": "to complain, protest",
+   "tr": "şikâyet etmek, itiraz etmek",
+   "forms": [
+    "διαμαρτυρηθείτε",
+    "διαμαρτυρηθώ"
+   ]
+  },
+  {
+   "el": "η διασώστρια",
+   "pos": "noun",
+   "en": "rescuer, paramedic (female)",
+   "tr": "kurtarma görevlisi, ambulans görevlisi (kadın)"
+  },
+  {
+   "el": "η διαφορά",
+   "pos": "noun",
+   "en": "difference; dispute",
+   "tr": "fark; anlaşmazlık"
+  },
+  {
+   "el": "διαφορετικά",
+   "pos": "adv",
+   "en": "differently; otherwise",
+   "tr": "farklı şekilde; yoksa"
+  },
+  {
+   "el": "διαφορετικός",
+   "forms": [
+    "διαφορετικές",
+    "διαφορετικό"
+   ],
+   "pos": "adj",
+   "en": "different",
+   "tr": "farklı; değişik"
+  },
+  {
+   "el": "ο διευθυντής",
+   "forms": [
+    "διευθυντά",
+    "διευθυντή"
+   ],
+   "pos": "noun",
+   "en": "manager; director; headteacher",
+   "tr": "müdür; yönetici"
+  },
+  {
+   "el": "η διευθύντρια",
+   "pos": "noun",
+   "en": "female manager; director; headmistress",
+   "tr": "müdire; kadın yönetici"
+  },
+  {
+   "el": "δικός",
+   "forms": [
+    "δικά",
+    "δικές",
+    "δική",
+    "δικιά",
+    "δικοί",
+    "δικούς",
+    "δικό"
+   ],
+   "pos": "pronoun",
+   "en": "own; mine, yours, etc.",
+   "tr": "kendi; benimki, seninki"
+  },
+  {
+   "el": "διορθώνω",
+   "pos": "verb",
+   "en": "to correct; to fix",
+   "tr": "düzeltmek; tamir etmek"
+  },
+  {
+   "el": "διπλανός",
+   "forms": [
+    "διπλανό"
+   ],
+   "pos": "adj",
+   "en": "next; adjacent; next-door",
+   "tr": "yandaki; bitişik"
+  },
+  {
+   "el": "η δουλειά",
+   "forms": [
+    "δουλειές"
+   ],
+   "pos": "noun",
+   "en": "work; job",
+   "tr": "iş; çalışma"
+  },
+  {
+   "el": "δουλεύω",
+   "forms": [
+    "δουλέψει",
+    "δουλέψω",
+    "δουλεύει",
+    "δουλεύεις",
+    "δουλεύουμε",
+    "δουλεύουν",
+    "δούλευε",
+    "δούλεψε"
+   ],
+   "pos": "verb",
+   "en": "to work; to function",
+   "tr": "çalışmak; işlemek"
+  },
+  {
+   "el": "δροσερός",
+   "pos": "adj",
+   "en": "cool; fresh; refreshing",
+   "tr": "serin; ferah"
+  },
+  {
+   "el": "ο δρόμος",
+   "forms": [
+    "δρόμο",
+    "δρόμοι"
+   ],
+   "pos": "noun",
+   "en": "road; street; way",
+   "tr": "yol; sokak; koşu"
+  },
+  {
+   "el": "δυναμώνω",
+   "pos": "verb",
+   "en": "to strengthen",
+   "tr": "güçlendirmek",
+   "forms": [
+    "δυναμώνει"
+   ]
+  },
+  {
+   "el": "δυνατός",
+   "forms": [
+    "δυνατή",
+    "δυνατούς",
+    "δυνατό"
+   ],
+   "pos": "adj",
+   "en": "strong; loud; possible",
+   "tr": "güçlü; yüksek (ses); mümkün"
+  },
+  {
+   "el": "δυστυχής",
+   "pos": "adj",
+   "en": "unhappy; unfortunate",
+   "tr": "mutsuz; bahtsız"
+  },
+  {
+   "el": "δυτικά",
+   "pos": "adv",
+   "en": "west; westwards",
+   "tr": "batıda; batıya"
+  },
+  {
+   "el": "το Δωμάτιο",
+   "forms": [
+    "δωμάτιό",
+    "δωματίου"
+   ],
+   "pos": "noun",
+   "en": "room",
+   "tr": "oda"
+  },
+  {
+   "el": "δωρεάν",
+   "pos": "adv",
+   "en": "free of charge",
+   "tr": "ücretsiz; bedava"
+  },
+  {
+   "el": "η δύναμη",
+   "pos": "noun",
+   "en": "strength; power; force",
+   "tr": "güç; kuvvet"
+  },
+  {
+   "el": "δύο",
+   "pos": "numeral",
+   "en": "two",
+   "tr": "iki"
+  },
+  {
+   "el": "δύσκολα",
+   "pos": "adv",
+   "en": "with difficulty; hardly",
+   "tr": "zor; güçlükle"
+  },
+  {
+   "el": "δύσκολος",
+   "forms": [
+    "δύσκολες",
+    "δύσκολη"
+   ],
+   "pos": "adj",
+   "en": "difficult; hard",
+   "tr": "zor; güç"
+  },
+  {
+   "el": "το δώρο",
+   "forms": [
+    "δώρα"
+   ],
+   "pos": "noun",
+   "en": "present; gift; bonus",
+   "tr": "hediye; ikramiye"
+  },
+  {
+   "el": "είκοσι",
+   "pos": "numeral",
+   "en": "twenty",
+   "tr": "yirmi"
+  },
+  {
+   "el": "είμαι",
+   "pos": "verb",
+   "en": "to be",
+   "tr": "olmak"
+  },
+  {
+   "el": "η είσοδος",
+   "pos": "noun",
+   "en": "entrance; entry; admission",
+   "tr": "giriş"
+  },
+  {
+   "el": "είτε",
+   "pos": "conjunction",
+   "en": "either ... or; whether",
+   "tr": "ya ... ya; ister ... ister"
+  },
+  {
+   "el": "εαυτός",
+   "forms": [
+    "εαυτό"
+   ],
+   "pos": "pronoun",
+   "en": "self; oneself",
+   "tr": "kendi; öz"
+  },
+  {
+   "el": "η εβδομάδα",
+   "forms": [
+    "εβδομάδας",
+    "εβδομάδες"
+   ],
+   "pos": "noun",
+   "en": "week",
+   "tr": "hafta"
+  },
+  {
+   "el": "η εγγραφή",
+   "pos": "noun",
+   "en": "registration; enrolment; recording",
+   "tr": "kayıt; üyelik"
+  },
+  {
+   "el": "εδώ",
+   "pos": "adv",
+   "en": "here",
+   "tr": "burada; buraya"
+  },
+  {
+   "el": "η εθελόντρια",
+   "pos": "noun",
+   "en": "female volunteer",
+   "tr": "kadın gönüllü"
+  },
+  {
+   "el": "εθνικός",
+   "forms": [
+    "εθνικής"
+   ],
+   "pos": "adj",
+   "en": "national",
+   "tr": "milli; ulusal"
+  },
+  {
+   "el": "ειδικά",
+   "pos": "adv",
+   "en": "especially; specially",
+   "tr": "özellikle; özel olarak"
+  },
+  {
+   "el": "το εικοσιτετράωρο",
+   "pos": "noun",
+   "en": "24-hour period",
+   "tr": "24 saatlik süre"
+  },
+  {
+   "el": "εικοστός",
+   "forms": [
+    "εικοστή"
+   ],
+   "pos": "adj",
+   "en": "twentieth",
+   "tr": "yirminci"
+  },
+  {
+   "el": "η ειρήνη",
+   "pos": "noun",
+   "en": "peace",
+   "tr": "barış"
+  },
+  {
+   "el": "εις",
+   "pos": "preposition",
+   "en": "to; in; into",
+   "tr": "-e; -de"
+  },
+  {
+   "el": "εκ",
+   "pos": "preposition",
+   "en": "from; out of",
+   "tr": "-den; -dan"
+  },
+  {
+   "el": "εκατό",
+   "pos": "numeral",
+   "en": "one hundred",
+   "tr": "yüz"
+  },
+  {
+   "el": "εκεί",
+   "pos": "adv",
+   "en": "there",
+   "tr": "orada; oraya"
+  },
+  {
+   "el": "εκείνη",
+   "pos": "pronoun",
+   "en": "she; that one (feminine)",
+   "tr": "o (kadın); şu"
+  },
+  {
+   "el": "εκείνον",
+   "pos": "pronoun",
+   "en": "him; that one (masculine)",
+   "tr": "onu; ona (erkek)"
+  },
+  {
+   "el": "εκείνος",
+   "forms": [
+    "εκείνα",
+    "εκείνο"
+   ],
+   "pos": "pronoun",
+   "en": "that; that one; he",
+   "tr": "o; şu"
+  },
+  {
+   "el": "η εκκλησία",
+   "pos": "noun",
+   "en": "church",
+   "tr": "kilise"
+  },
+  {
+   "el": "η εκπτώσεις",
+   "pos": "noun",
+   "en": "sales; discounts",
+   "tr": "indirim dönemi; indirimler"
+  },
+  {
+   "el": "η εκτίμηση",
+   "pos": "noun",
+   "en": "esteem; appreciation; estimate",
+   "tr": "saygı; takdir; tahmin"
+  },
+  {
+   "el": "εκτός",
+   "pos": "adv",
+   "en": "outside; except",
+   "tr": "dışında; hariç"
+  },
+  {
+   "el": "ελαφρύς",
+   "forms": [
+    "ελαφρύ"
+   ],
+   "pos": "adj",
+   "en": "light; mild",
+   "tr": "hafif"
+  },
+  {
+   "el": "το ελληνικά",
+   "pos": "noun",
+   "en": "Greek (language)",
+   "tr": "Yunanca"
+  },
+  {
+   "el": "ελληνικός",
+   "forms": [
+    "ελληνική",
+    "ελληνικό"
+   ],
+   "pos": "adj",
+   "en": "Greek",
+   "tr": "Yunan"
+  },
+  {
+   "el": "η ελπίδα",
+   "pos": "noun",
+   "en": "hope",
+   "tr": "umut"
+  },
+  {
+   "el": "ελπίζω",
+   "pos": "verb",
+   "en": "to hope",
+   "tr": "ummak; umut etmek"
+  },
+  {
+   "el": "εμφανίζομαι",
+   "pos": "verb",
+   "en": "to appear; to show up",
+   "tr": "görünmek; ortaya çıkmak"
+  },
+  {
+   "el": "ενάμισης",
+   "forms": [
+    "μιάμιση"
+   ],
+   "pos": "numeral",
+   "en": "one and a half",
+   "tr": "bir buçuk"
+  },
+  {
+   "el": "ο ενικός",
+   "forms": [
+    "ενικό"
+   ],
+   "pos": "noun",
+   "en": "singular",
+   "tr": "tekil"
+  },
+  {
+   "el": "εννέα",
+   "forms": [
+    "εννιά"
+   ],
+   "pos": "numeral",
+   "en": "nine",
+   "tr": "dokuz"
+  },
+  {
+   "el": "ο ενοικιαστής",
+   "forms": [
+    "ενοικιαστή"
+   ],
+   "pos": "noun",
+   "en": "tenant",
+   "tr": "kiracı"
+  },
+  {
+   "el": "εντάξει",
+   "pos": "adv",
+   "en": "OK; all right; fine",
+   "tr": "tamam; peki; yolunda"
+  },
+  {
+   "el": "ενώ",
+   "pos": "conjunction",
+   "en": "while; whereas",
+   "tr": "iken; oysa"
+  },
+  {
+   "el": "εξαφανίζομαι",
+   "pos": "verb",
+   "en": "to disappear; to become extinct",
+   "tr": "kaybolmak; yok olmak"
+  },
+  {
+   "el": "εξαφανίζω",
+   "pos": "verb",
+   "en": "to make disappear; to wipe out",
+   "tr": "yok etmek; ortadan kaldırmak"
+  },
+  {
+   "el": "η εξετάσεις",
+   "pos": "noun",
+   "en": "exams; medical tests",
+   "tr": "sınavlar; tahliller"
+  },
+  {
+   "el": "εξηγώ",
+   "forms": [
+    "εξηγήσετε",
+    "εξηγείτε"
+   ],
+   "pos": "verb",
+   "en": "to explain",
+   "tr": "açıklamak; anlatmak"
+  },
+  {
+   "el": "η εξυπηρέτηση",
+   "pos": "noun",
+   "en": "service; assistance",
+   "tr": "hizmet; yardım"
+  },
+  {
+   "el": "το εξωτερικό",
+   "pos": "noun",
+   "en": "abroad; exterior",
+   "tr": "yurt dışı; dış kısım"
+  },
+  {
+   "el": "Επίσημο",
+   "pos": "adj",
+   "en": "formal; official",
+   "tr": "resmî"
+  },
+  {
+   "el": "επίσης",
+   "pos": "adv",
+   "en": "also; likewise",
+   "tr": "ayrıca; de; size de"
+  },
+  {
+   "el": "επείγων",
+   "forms": [
+    "επείγοντα"
+   ],
+   "pos": "adj",
+   "en": "urgent",
+   "tr": "acil"
+  },
+  {
+   "el": "επειδή",
+   "pos": "conjunction",
+   "en": "because; since",
+   "tr": "çünkü; -diği için"
+  },
+  {
+   "el": "επικίνδυνος",
+   "forms": [
+    "επικίνδυνο"
+   ],
+   "pos": "adj",
+   "en": "dangerous",
+   "tr": "tehlikeli"
+  },
+  {
+   "el": "επιπλέον",
+   "pos": "adv",
+   "en": "moreover; extra",
+   "tr": "ayrıca; ek olarak"
+  },
+  {
+   "el": "επιπλωμένο",
+   "pos": "adj",
+   "en": "furnished",
+   "tr": "mobilyalı"
+  },
+  {
+   "el": "επιτέλους",
+   "pos": "adv",
+   "en": "at last; finally",
+   "tr": "nihayet; artık"
+  },
+  {
+   "el": "επτά",
+   "pos": "numeral",
+   "en": "seven",
+   "tr": "yedi"
+  },
+  {
+   "el": "επόμενος",
+   "forms": [
+    "επόμενη"
+   ],
+   "pos": "adj",
+   "en": "next; following",
+   "tr": "sonraki; gelecek"
+  },
+  {
+   "el": "εργάζομαι",
+   "pos": "verb",
+   "en": "to work",
+   "tr": "çalışmak"
+  },
+  {
+   "el": "εργάσιμος",
+   "forms": [
+    "εργάσιμες"
+   ],
+   "pos": "adj",
+   "en": "working (day, hours)",
+   "tr": "iş (günü, saati)"
+  },
+  {
+   "el": "η εργασία",
+   "pos": "noun",
+   "en": "work; job; assignment",
+   "tr": "iş; çalışma; ödev"
+  },
+  {
+   "el": "η εργοθεραπεύτρια",
+   "pos": "noun",
+   "en": "occupational therapist (female)",
+   "tr": "ergoterapist (kadın)",
+   "forms": [
+    "εργοθεραπεύτριες"
+   ]
+  },
+  {
+   "el": "η ερώτηση",
+   "forms": [
+    "ερωτήσεις"
+   ],
+   "pos": "noun",
+   "en": "question",
+   "tr": "soru"
+  },
+  {
+   "el": "το εσωτερικό",
+   "pos": "noun",
+   "en": "interior; inside; home country",
+   "tr": "iç kısım; yurt içi"
+  },
+  {
+   "el": "η εταιρεία",
+   "forms": [
+    "εταιρείας"
+   ],
+   "pos": "noun",
+   "en": "company; firm; society",
+   "tr": "şirket; dernek"
+  },
+  {
+   "el": "ευγενικά",
+   "pos": "adv",
+   "en": "politely; kindly",
+   "tr": "kibarca; nazikçe"
+  },
+  {
+   "el": "ευθεία",
+   "pos": "adv",
+   "en": "straight ahead",
+   "tr": "dümdüz; doğru"
+  },
+  {
+   "el": "η ευκαιρία",
+   "forms": [
+    "ευκαιρίες"
+   ],
+   "pos": "noun",
+   "en": "opportunity; chance; bargain",
+   "tr": "fırsat; kelepir"
+  },
+  {
+   "el": "το ευρώ",
+   "pos": "noun",
+   "en": "euro",
+   "tr": "avro"
+  },
+  {
+   "el": "ευτυχής",
+   "pos": "adj",
+   "en": "happy; fortunate",
+   "tr": "mutlu; memnun"
+  },
+  {
+   "el": "ευχάριστος",
+   "forms": [
+    "ευχάριστο"
+   ],
+   "pos": "adj",
+   "en": "pleasant; enjoyable",
+   "tr": "hoş; keyifli"
+  },
+  {
+   "el": "ευχαρίστως",
+   "pos": "adv",
+   "en": "gladly; with pleasure",
+   "tr": "memnuniyetle; seve seve"
+  },
+  {
+   "el": "ευχαριστώ",
+   "forms": [
+    "ευχαριστούμε"
+   ],
+   "pos": "verb",
+   "en": "to thank; to please",
+   "tr": "teşekkür etmek; memnun etmek"
+  },
+  {
+   "el": "η εφαρμογή",
+   "pos": "noun",
+   "en": "application; implementation; app",
+   "tr": "uygulama"
+  },
+  {
+   "el": "η εφημερίδα",
+   "pos": "noun",
+   "en": "newspaper",
+   "tr": "gazete"
+  },
+  {
+   "el": "εφτά",
+   "pos": "numeral",
+   "en": "seven",
+   "tr": "yedi"
+  },
+  {
+   "el": "εύκολα",
+   "pos": "adv",
+   "en": "easily",
+   "tr": "kolayca"
+  },
+  {
+   "el": "εύκολος",
+   "forms": [
+    "εύκολες",
+    "εύκολη"
+   ],
+   "pos": "adj",
+   "en": "easy",
+   "tr": "kolay"
+  },
+  {
+   "el": "η ζάχαρη",
+   "pos": "noun",
+   "en": "sugar",
+   "tr": "şeker"
+  },
+  {
+   "el": "η ζακέτα",
+   "pos": "noun",
+   "en": "cardigan, light jacket",
+   "tr": "hırka"
+  },
+  {
+   "el": "ζεσταίνω",
+   "pos": "verb",
+   "en": "to heat; to warm up",
+   "tr": "ısıtmak; ısınmak"
+  },
+  {
+   "el": "ζεστός",
+   "forms": [
+    "ζεστό"
+   ],
+   "pos": "adj",
+   "en": "warm; hot",
+   "tr": "sıcak; samimi"
+  },
+  {
+   "el": "ζητάω",
+   "forms": [
+    "ζητάει",
+    "ζητήσει",
+    "ζητήστε",
+    "ζητήσω"
+   ],
+   "pos": "verb",
+   "en": "to ask for; to look for",
+   "tr": "istemek; aramak"
+  },
+  {
+   "el": "ζητώ",
+   "forms": [
+    "ζήτησε"
+   ],
+   "pos": "verb",
+   "en": "to ask for; to request; to seek",
+   "tr": "istemek; talep etmek; aramak"
+  },
+  {
+   "el": "ζω",
+   "forms": [
+    "ζήσει",
+    "ζουν",
+    "ζούμε",
+    "ζούσαν"
+   ],
+   "pos": "verb",
+   "en": "to live",
+   "tr": "yaşamak"
+  },
+  {
+   "el": "η ζωή",
+   "forms": [
+    "ζωής"
+   ],
+   "pos": "noun",
+   "en": "life",
+   "tr": "hayat; yaşam"
+  },
+  {
+   "el": "ζωγραφίζω",
+   "forms": [
+    "ζωγραφίζει"
+   ],
+   "pos": "verb",
+   "en": "to paint; to draw",
+   "tr": "resim yapmak; çizmek"
+  },
+  {
+   "el": "ζωντανά",
+   "pos": "adv",
+   "en": "live; vividly",
+   "tr": "canlı olarak; canlı yayında"
+  },
+  {
+   "el": "η ζώνη",
+   "pos": "noun",
+   "en": "belt; zone",
+   "tr": "kemer; kuşak; bölge"
+  },
+  {
+   "el": "το ζώο",
+   "forms": [
+    "ζώα"
+   ],
+   "pos": "noun",
+   "en": "animal",
+   "tr": "hayvan"
+  },
+  {
+   "el": "ηλεκτρολόγος",
+   "pos": "noun",
+   "en": "electrician",
+   "tr": "elektrikçi; elektrik mühendisi"
+  },
+  {
+   "el": "ηλεκτρονικά",
+   "pos": "adv",
+   "en": "electronically; online",
+   "tr": "elektronik olarak; internetten"
+  },
+  {
+   "el": "ηλεκτρονικός",
+   "forms": [
+    "ηλεκτρονική"
+   ],
+   "pos": "adj",
+   "en": "electronic",
+   "tr": "elektronik"
+  },
+  {
+   "el": "ηλικιωμένος",
+   "forms": [
+    "ηλικιωμένοι"
+   ],
+   "pos": "adj",
+   "en": "elderly",
+   "tr": "yaşlı"
+  },
+  {
+   "el": "η ημέρα",
+   "forms": [
+    "ημέρες"
+   ],
+   "pos": "noun",
+   "en": "day",
+   "tr": "gün"
+  },
+  {
+   "el": "η ησυχία",
+   "pos": "noun",
+   "en": "quiet; peace",
+   "tr": "sessizlik; huzur"
+  },
+  {
+   "el": "η θάλασσα",
+   "forms": [
+    "θάλασσας"
+   ],
+   "pos": "noun",
+   "en": "sea",
+   "tr": "deniz"
+  },
+  {
+   "el": "θέλω",
+   "forms": [
+    "ήθελα",
+    "θέλαμε",
+    "θέλει",
+    "θέλεις",
+    "θέλετε",
+    "θέλουμε",
+    "θέλουν"
+   ],
+   "pos": "verb",
+   "en": "to want",
+   "tr": "istemek"
+  },
+  {
+   "el": "το θέμα",
+   "pos": "noun",
+   "en": "topic; matter; issue",
+   "tr": "konu; mesele; sorun"
+  },
+  {
+   "el": "η θέση",
+   "pos": "noun",
+   "en": "place; seat; position",
+   "tr": "yer; koltuk; pozisyon"
+  },
+  {
+   "el": "η θεία",
+   "forms": [
+    "θείας"
+   ],
+   "pos": "noun",
+   "en": "aunt",
+   "tr": "teyze; hala; yenge"
+  },
+  {
+   "el": "ο θείος",
+   "pos": "noun",
+   "en": "uncle",
+   "tr": "amca; dayı"
+  },
+  {
+   "el": "η θεραπεία",
+   "pos": "noun",
+   "en": "treatment; therapy; cure",
+   "tr": "tedavi; terapi"
+  },
+  {
+   "el": "η ιδέα",
+   "forms": [
+    "ιδέας"
+   ],
+   "pos": "noun",
+   "en": "idea",
+   "tr": "fikir"
+  },
+  {
+   "el": "η ιδιοκτήτρια",
+   "pos": "noun",
+   "en": "owner (female); landlady",
+   "tr": "(kadın) sahip; ev sahibesi"
+  },
+  {
+   "el": "ο Ιούλιος",
+   "forms": [
+    "ιούλιο"
+   ],
+   "pos": "noun",
+   "en": "July",
+   "tr": "temmuz"
+  },
+  {
+   "el": "ο Ιούνιος",
+   "forms": [
+    "ιούνιο"
+   ],
+   "pos": "noun",
+   "en": "June",
+   "tr": "haziran"
+  },
+  {
+   "el": "η ιστορία",
+   "forms": [
+    "ιστορίες"
+   ],
+   "pos": "noun",
+   "en": "history; story",
+   "tr": "tarih; hikâye"
+  },
+  {
+   "el": "η ιστοσελίδα",
+   "pos": "noun",
+   "en": "web page; website",
+   "tr": "web sayfası; internet sitesi"
+  },
+  {
+   "el": "ισχύει",
+   "pos": "verb",
+   "en": "it applies; it is valid",
+   "tr": "geçerli; geçerlidir"
+  },
+  {
+   "el": "το Ισόγειο",
+   "pos": "noun",
+   "en": "ground floor",
+   "tr": "zemin kat"
+  },
+  {
+   "el": "κάθε",
+   "pos": "pronoun",
+   "en": "every; each",
+   "tr": "her"
+  },
+  {
+   "el": "κάθομαι",
+   "forms": [
+    "κάθισα",
+    "καθίσαμε",
+    "καθόμασταν"
+   ],
+   "pos": "verb",
+   "en": "to sit; to stay",
+   "tr": "oturmak; kalmak"
+  },
+  {
+   "el": "η κάλτσες",
+   "pos": "noun",
+   "en": "socks",
+   "tr": "çorap"
+  },
+  {
+   "el": "κάνει",
+   "pos": "verb",
+   "en": "it costs; it is (weather)",
+   "tr": "eder; (hava) ... yapıyor"
+  },
+  {
+   "el": "κάνω",
+   "forms": [
+    "έκανα",
+    "έκανε",
+    "έκανες",
+    "κάναμε",
+    "κάνατε",
+    "κάνε",
+    "κάνεις",
+    "κάνετε",
+    "κάνουμε",
+    "κάνουν"
+   ],
+   "pos": "verb",
+   "en": "to do; to make",
+   "tr": "yapmak; etmek"
+  },
+  {
+   "el": "το κάπνισμα",
+   "pos": "noun",
+   "en": "smoking",
+   "tr": "sigara içme"
+  },
+  {
+   "el": "κάποιος",
+   "forms": [
+    "κάποια",
+    "κάποιο",
+    "κάποιοι",
+    "κάποιον"
+   ],
+   "pos": "pronoun",
+   "en": "someone; some; a certain",
+   "tr": "biri; birisi; bir"
+  },
+  {
+   "el": "το κάταγμα",
+   "pos": "noun",
+   "en": "fracture",
+   "tr": "kırık (kemik)"
+  },
+  {
+   "el": "κάτι",
+   "pos": "pronoun",
+   "en": "something; some",
+   "tr": "bir şey; biraz"
+  },
+  {
+   "el": "κάτοικος",
+   "forms": [
+    "κατοίκους"
+   ],
+   "pos": "noun",
+   "en": "inhabitant; resident",
+   "tr": "sakin; oturan"
+  },
+  {
+   "el": "κάτω",
+   "pos": "adv",
+   "en": "down; below; downstairs",
+   "tr": "aşağıda; aşağı"
+  },
+  {
+   "el": "το κέντρο",
+   "pos": "noun",
+   "en": "centre; city centre",
+   "tr": "merkez; şehir merkezi"
+  },
+  {
+   "el": "ο κήπος",
+   "forms": [
+    "κήπο"
+   ],
+   "pos": "noun",
+   "en": "garden",
+   "tr": "bahçe"
+  },
+  {
+   "el": "η κίνηση",
+   "pos": "noun",
+   "en": "movement; traffic",
+   "tr": "hareket; trafik"
+  },
+  {
+   "el": "καίω",
+   "forms": [
+    "κάψει"
+   ],
+   "pos": "verb",
+   "en": "to burn",
+   "tr": "yakmak; yanmak"
+  },
+  {
+   "el": "καθένας",
+   "pos": "pronoun",
+   "en": "each one; everyone",
+   "tr": "her biri; herkes"
+  },
+  {
+   "el": "καθαρίζω",
+   "pos": "verb",
+   "en": "to clean; to peel",
+   "tr": "temizlemek; soymak"
+  },
+  {
+   "el": "καθαρός",
+   "forms": [
+    "καθαρό"
+   ],
+   "pos": "adj",
+   "en": "clean; clear; pure",
+   "tr": "temiz; net; saf"
+  },
+  {
+   "el": "η καθηγήτρια",
+   "pos": "noun",
+   "en": "teacher (female); professor",
+   "tr": "(kadın) öğretmen; profesör"
+  },
+  {
+   "el": "ο καθηγητής",
+   "pos": "noun",
+   "en": "teacher; professor",
+   "tr": "öğretmen; profesör"
+  },
+  {
+   "el": "καθόλου",
+   "pos": "adv",
+   "en": "not at all; any",
+   "tr": "hiç; asla"
+  },
+  {
+   "el": "καθώς",
+   "pos": "conjunction",
+   "en": "as; while; since",
+   "tr": "-iken; -dıkça; çünkü"
+  },
+  {
+   "el": "και",
+   "pos": "conjunction",
+   "en": "and; also",
+   "tr": "ve; de/da"
+  },
+  {
+   "el": "καινούργιος",
+   "forms": [
+    "καινούργια",
+    "καινούργιο",
+    "καινούρια",
+    "καινούριο",
+    "καινούριους"
+   ],
+   "pos": "adj",
+   "en": "new",
+   "tr": "yeni"
+  },
+  {
+   "el": "καινούριος",
+   "pos": "adj",
+   "en": "new",
+   "tr": "yeni"
+  },
+  {
+   "el": "κακός",
+   "forms": [
+    "κακό"
+   ],
+   "pos": "adj",
+   "en": "bad; evil",
+   "tr": "kötü"
+  },
+  {
+   "el": "καλά",
+   "pos": "adv",
+   "en": "well; fine; all right",
+   "tr": "iyi; güzelce; tamam"
+  },
+  {
+   "el": "το καλαμαράκια",
+   "pos": "noun",
+   "en": "fried squid; calamari",
+   "tr": "kalamar"
+  },
+  {
+   "el": "καλημέρα",
+   "pos": "interjection",
+   "en": "good morning",
+   "tr": "günaydın"
+  },
+  {
+   "el": "καλησπέρα",
+   "pos": "interjection",
+   "en": "good evening",
+   "tr": "iyi akşamlar"
+  },
+  {
+   "el": "το καλοκαίρι",
+   "forms": [
+    "καλοκαίρια"
+   ],
+   "pos": "noun",
+   "en": "summer",
+   "tr": "yaz"
+  },
+  {
+   "el": "το καλοριφέρ",
+   "pos": "noun",
+   "en": "central heating; radiator",
+   "tr": "kalorifer; radyatör"
+  },
+  {
+   "el": "καλός",
+   "forms": [
+    "καλές",
+    "καλή",
+    "καλό"
+   ],
+   "pos": "adj",
+   "en": "good; kind",
+   "tr": "iyi; güzel"
+  },
+  {
+   "el": "καλύτερα",
+   "pos": "adv",
+   "en": "better",
+   "tr": "daha iyi"
+  },
+  {
+   "el": "καλύτερος",
+   "forms": [
+    "καλύτερες",
+    "καλύτερη",
+    "καλύτερο"
+   ],
+   "pos": "adj",
+   "en": "better; best",
+   "tr": "daha iyi; en iyi"
+  },
+  {
+   "el": "καλώ",
+   "forms": [
+    "κάλεσα"
+   ],
+   "pos": "verb",
+   "en": "call; invite",
+   "tr": "çağırmak; davet etmek; aramak"
+  },
+  {
+   "el": "καλώς",
+   "pos": "adv",
+   "en": "well; fine",
+   "tr": "iyi; peki"
+  },
+  {
+   "el": "η καμπίνα",
+   "pos": "noun",
+   "en": "cabin",
+   "tr": "kamara; kabin"
+  },
+  {
+   "el": "η κανέλα",
+   "pos": "noun",
+   "en": "cinnamon",
+   "tr": "tarçın"
+  },
+  {
+   "el": "κανένα",
+   "pos": "pronoun",
+   "en": "no, none; any",
+   "tr": "hiçbir; herhangi bir"
+  },
+  {
+   "el": "κανένας",
+   "forms": [
+    "καμία",
+    "κανέναν",
+    "κανείς"
+   ],
+   "pos": "pronoun",
+   "en": "no one; no; anyone",
+   "tr": "hiç kimse; hiçbir; herhangi biri"
+  },
+  {
+   "el": "ο καναπές",
+   "forms": [
+    "καναπέ"
+   ],
+   "pos": "noun",
+   "en": "sofa; couch",
+   "tr": "kanepe"
+  },
+  {
+   "el": "κανονικά",
+   "pos": "adv",
+   "en": "normally; properly",
+   "tr": "normalde; düzenli olarak"
+  },
+  {
+   "el": "το Καπέλο",
+   "pos": "noun",
+   "en": "hat",
+   "tr": "şapka"
+  },
+  {
+   "el": "καπνίζω",
+   "forms": [
+    "καπνίζετε"
+   ],
+   "pos": "verb",
+   "en": "smoke",
+   "tr": "sigara içmek; tütsülemek"
+  },
+  {
+   "el": "το καράβι",
+   "pos": "noun",
+   "en": "ship; boat",
+   "tr": "gemi"
+  },
+  {
+   "el": "η καρδιά",
+   "pos": "noun",
+   "en": "heart",
+   "tr": "kalp; yürek"
+  },
+  {
+   "el": "το καρπούζι",
+   "pos": "noun",
+   "en": "watermelon",
+   "tr": "karpuz"
+  },
+  {
+   "el": "καστανός",
+   "forms": [
+    "καστανά"
+   ],
+   "pos": "adj",
+   "en": "brown; brown-haired",
+   "tr": "kahverengi; kumral"
+  },
+  {
+   "el": "κατά",
+   "pos": "preposition",
+   "en": "according to; against; during",
+   "tr": "göre; karşı; sırasında"
+  },
+  {
+   "el": "η κατάσταση",
+   "pos": "noun",
+   "en": "situation; condition",
+   "tr": "durum; hâl"
+  },
+  {
+   "el": "το κατάστημα",
+   "pos": "noun",
+   "en": "shop; store",
+   "tr": "mağaza; dükkân"
+  },
+  {
+   "el": "καταλαβαίνω",
+   "forms": [
+    "κατάλαβα"
+   ],
+   "pos": "verb",
+   "en": "understand; realise",
+   "tr": "anlamak; fark etmek"
+  },
+  {
+   "el": "καταναλωτικός",
+   "pos": "adj",
+   "en": "consumer; consumerist",
+   "tr": "tüketim; tüketici"
+  },
+  {
+   "el": "η καταστροφή",
+   "pos": "noun",
+   "en": "destruction; disaster",
+   "tr": "yıkım; felaket"
+  },
+  {
+   "el": "καταφέρνω",
+   "forms": [
+    "καταφέρω"
+   ],
+   "pos": "verb",
+   "en": "manage; succeed in",
+   "tr": "başarmak; becermek"
+  },
+  {
+   "el": "η κατεύθυνση",
+   "pos": "noun",
+   "en": "direction",
+   "tr": "yön; istikamet"
+  },
+  {
+   "el": "η κατοικία",
+   "forms": [
+    "κατοικίας"
+   ],
+   "pos": "noun",
+   "en": "residence; dwelling",
+   "tr": "konut; ev"
+  },
+  {
+   "el": "καφέ",
+   "pos": "adj",
+   "en": "brown",
+   "tr": "kahverengi"
+  },
+  {
+   "el": "ο καφές",
+   "forms": [
+    "καφέδες"
+   ],
+   "pos": "noun",
+   "en": "coffee",
+   "tr": "kahve"
+  },
+  {
+   "el": "το κείμενο",
+   "forms": [
+    "κείμενα"
+   ],
+   "pos": "noun",
+   "en": "text",
+   "tr": "metin"
+  },
+  {
+   "el": "κεντρικός",
+   "forms": [
+    "κεντρική"
+   ],
+   "pos": "adj",
+   "en": "central; main",
+   "tr": "merkezi; ana"
+  },
+  {
+   "el": "το κενό",
+   "forms": [
+    "κενά"
+   ],
+   "pos": "noun",
+   "en": "gap; blank; void",
+   "tr": "boşluk"
+  },
+  {
+   "el": "ο κεραυνός",
+   "pos": "noun",
+   "en": "thunderbolt; lightning strike",
+   "tr": "yıldırım"
+  },
+  {
+   "el": "κερδίζω",
+   "forms": [
+    "κερδίζει"
+   ],
+   "pos": "verb",
+   "en": "win; earn; gain",
+   "tr": "kazanmak"
+  },
+  {
+   "el": "το κεφάλι",
+   "pos": "noun",
+   "en": "head",
+   "tr": "baş; kafa"
+  },
+  {
+   "el": "το κιλό",
+   "forms": [
+    "κιλά"
+   ],
+   "pos": "noun",
+   "en": "kilo",
+   "tr": "kilo"
+  },
+  {
+   "el": "κινδυνεύω",
+   "forms": [
+    "κινδυνεύουν"
+   ],
+   "pos": "verb",
+   "en": "be in danger; risk",
+   "tr": "tehlikede olmak; riski olmak"
+  },
+  {
+   "el": "κλέβω",
+   "forms": [
+    "έκλεψε"
+   ],
+   "pos": "verb",
+   "en": "steal; rob; cheat",
+   "tr": "çalmak; soymak; kopya çekmek"
+  },
+  {
+   "el": "κλείνω",
+   "forms": [
+    "έκλεισα",
+    "κλείνει",
+    "κλείσει",
+    "κλείσετε",
+    "κλείσουμε",
+    "κλείσω"
+   ],
+   "pos": "verb",
+   "en": "close; turn off; book",
+   "tr": "kapatmak; kapanmak; ayırtmak"
+  },
+  {
+   "el": "το κλειδί",
+   "forms": [
+    "κλειδιά"
+   ],
+   "pos": "noun",
+   "en": "key",
+   "tr": "anahtar"
+  },
+  {
+   "el": "κλειστός",
+   "forms": [
+    "κλειστό"
+   ],
+   "pos": "adj",
+   "en": "closed; indoor; reserved",
+   "tr": "kapalı; içine kapanık"
+  },
+  {
+   "el": "το κλιματιστικό",
+   "pos": "noun",
+   "en": "air conditioner",
+   "tr": "klima"
+  },
+  {
+   "el": "κοιμάμαι",
+   "forms": [
+    "κοιμάται",
+    "κοιμήθηκα",
+    "κοιμήθηκε",
+    "κοιμηθεί",
+    "κοιμηθείς",
+    "κοιμηθώ"
+   ],
+   "pos": "verb",
+   "en": "sleep; go to bed",
+   "tr": "uyumak"
+  },
+  {
+   "el": "το κοινό",
+   "pos": "noun",
+   "en": "public; audience",
+   "tr": "halk; seyirci; kamuoyu"
+  },
+  {
+   "el": "κοιτάζω",
+   "forms": [
+    "κοίτα",
+    "κοιτάζει"
+   ],
+   "pos": "verb",
+   "en": "look at; look after; check",
+   "tr": "bakmak; ilgilenmek"
+  },
+  {
+   "el": "κολυμπάω",
+   "forms": [
+    "κολυμπήσουμε"
+   ],
+   "pos": "verb",
+   "en": "swim",
+   "tr": "yüzmek"
+  },
+  {
+   "el": "το κομμάτι",
+   "pos": "noun",
+   "en": "piece; part; track",
+   "tr": "parça; dilim"
+  },
+  {
+   "el": "κοντά",
+   "pos": "adv",
+   "en": "near; close; nearly",
+   "tr": "yakında; yakın"
+  },
+  {
+   "el": "η κοπέλα",
+   "pos": "noun",
+   "en": "young woman; girlfriend",
+   "tr": "genç kız; kız arkadaş"
+  },
+  {
+   "el": "το κορίτσι",
+   "pos": "noun",
+   "en": "girl",
+   "tr": "kız; kız çocuğu"
+  },
+  {
+   "el": "το κοριτσάκι",
+   "pos": "noun",
+   "en": "little girl",
+   "tr": "küçük kız"
+  },
+  {
+   "el": "κοστίζω",
+   "forms": [
+    "κόστισε"
+   ],
+   "pos": "verb",
+   "en": "cost",
+   "tr": "mal olmak; tutmak"
+  },
+  {
+   "el": "η κοτσίδα",
+   "pos": "noun",
+   "en": "braid, pigtail",
+   "tr": "saç örgüsü",
+   "forms": [
+    "κοτσίδες"
+   ]
+  },
+  {
+   "el": "το κοτόπουλο",
+   "pos": "noun",
+   "en": "chicken",
+   "tr": "tavuk; piliç"
+  },
+  {
+   "el": "η Κουζίνα",
+   "pos": "noun",
+   "en": "kitchen; cooker; cuisine",
+   "tr": "mutfak; ocak"
+  },
+  {
+   "el": "κουράζω",
+   "pos": "verb",
+   "en": "tire; make tired",
+   "tr": "yormak"
+  },
+  {
+   "el": "κουρασμένος",
+   "forms": [
+    "κουρασμένη",
+    "κουρασμένοι"
+   ],
+   "pos": "adj",
+   "en": "tired",
+   "tr": "yorgun"
+  },
+  {
+   "el": "το κουτί",
+   "pos": "noun",
+   "en": "box; tin; can",
+   "tr": "kutu"
+  },
+  {
+   "el": "η κρέμα",
+   "pos": "noun",
+   "en": "cream; custard",
+   "tr": "krem; krema; muhallebi"
+  },
+  {
+   "el": "το κρίμα",
+   "pos": "noun",
+   "en": "pity; shame",
+   "tr": "yazık; günah"
+  },
+  {
+   "el": "το κρασί",
+   "pos": "noun",
+   "en": "wine",
+   "tr": "şarap"
+  },
+  {
+   "el": "κρατάω",
+   "forms": [
+    "κράτησε",
+    "κρατάει",
+    "κρατάτε",
+    "κρατήστε"
+   ],
+   "pos": "verb",
+   "en": "hold; keep; last",
+   "tr": "tutmak; saklamak; sürmek"
+  },
+  {
+   "el": "το Κρεβάτι",
+   "pos": "noun",
+   "en": "bed",
+   "tr": "yatak; karyola"
+  },
+  {
+   "el": "το κρύο",
+   "pos": "noun",
+   "en": "cold",
+   "tr": "soğuk"
+  },
+  {
+   "el": "κρύος",
+   "forms": [
+    "κρύα"
+   ],
+   "pos": "adj",
+   "en": "cold",
+   "tr": "soğuk"
+  },
+  {
+   "el": "το κτίριο",
+   "forms": [
+    "κτίρια"
+   ],
+   "pos": "noun",
+   "en": "building",
+   "tr": "bina"
+  },
+  {
+   "el": "κυβερνάω",
+   "pos": "verb",
+   "en": "to govern, rule",
+   "tr": "yönetmek",
+   "forms": [
+    "κυβερνούσατε"
+   ]
+  },
+  {
+   "el": "η κυρία",
+   "forms": [
+    "κυρίας"
+   ],
+   "pos": "noun",
+   "en": "lady; Mrs/Ms; female teacher",
+   "tr": "hanımefendi; bayan; kadın öğretmen"
+  },
+  {
+   "el": "η Κυριακή",
+   "forms": [
+    "κυριακές"
+   ],
+   "pos": "noun",
+   "en": "Sunday",
+   "tr": "pazar günü"
+  },
+  {
+   "el": "κόκκινος",
+   "forms": [
+    "κόκκινη",
+    "κόκκινο"
+   ],
+   "pos": "adj",
+   "en": "red",
+   "tr": "kırmızı"
+  },
+  {
+   "el": "η κόρη",
+   "forms": [
+    "κόρες"
+   ],
+   "pos": "noun",
+   "en": "daughter",
+   "tr": "kız evlat"
+  },
+  {
+   "el": "ο κόσμος",
+   "forms": [
+    "κόσμο"
+   ],
+   "pos": "noun",
+   "en": "world; people; crowd",
+   "tr": "dünya; insanlar; kalabalık"
+  },
+  {
+   "el": "το κύμα",
+   "pos": "noun",
+   "en": "wave",
+   "tr": "dalga"
+  },
+  {
+   "el": "ο κύριος",
+   "forms": [
+    "κυρίου",
+    "κύριε",
+    "κύριο"
+   ],
+   "pos": "noun",
+   "en": "gentleman; Mr; sir",
+   "tr": "beyefendi; bay; erkek öğretmen"
+  },
+  {
+   "el": "το λάθος",
+   "forms": [
+    "λάθη"
+   ],
+   "pos": "noun",
+   "en": "mistake; error",
+   "tr": "hata; yanlış"
+  },
+  {
+   "el": "η λάμπα",
+   "pos": "noun",
+   "en": "lamp; light bulb",
+   "tr": "lamba; ampul"
+  },
+  {
+   "el": "λέγομαι",
+   "forms": [
+    "λέγεται",
+    "λέγονται"
+   ],
+   "pos": "verb",
+   "en": "to be called; to be said",
+   "tr": "adı olmak; denmek"
+  },
+  {
+   "el": "η λέξη",
+   "forms": [
+    "λέξεις",
+    "λέξης"
+   ],
+   "pos": "noun",
+   "en": "word",
+   "tr": "kelime; sözcük"
+  },
+  {
+   "el": "λέω",
+   "forms": [
+    "έλεγα",
+    "έλεγαν",
+    "έλεγε",
+    "είπα",
+    "είπαν",
+    "είπε",
+    "είπες",
+    "λέγατε",
+    "λέει",
+    "λέμε",
+    "λένε",
+    "λέτε",
+    "λες",
+    "πείτε",
+    "πει",
+    "πεις",
+    "πες",
+    "πω",
+    "πε"
+   ],
+   "pos": "verb",
+   "en": "to say; to tell",
+   "tr": "söylemek; demek"
+  },
+  {
+   "el": "λίγο",
+   "pos": "adv",
+   "en": "a little; a bit",
+   "tr": "biraz; az"
+  },
+  {
+   "el": "λίγοι",
+   "pos": "adj",
+   "en": "few",
+   "tr": "az sayıda; birkaç"
+  },
+  {
+   "el": "λίγος",
+   "forms": [
+    "λίγα",
+    "λίγες",
+    "λίγη",
+    "λίγους"
+   ],
+   "pos": "adj",
+   "en": "little; few; some",
+   "tr": "az; biraz"
+  },
+  {
+   "el": "η λίμνη",
+   "pos": "noun",
+   "en": "lake",
+   "tr": "göl"
+  },
+  {
+   "el": "το λαχανικό",
+   "forms": [
+    "λαχανικά"
+   ],
+   "pos": "noun",
+   "en": "vegetable",
+   "tr": "sebze"
+  },
+  {
+   "el": "η λαϊκή",
+   "pos": "noun",
+   "en": "street market",
+   "tr": "semt pazarı"
+  },
+  {
+   "el": "λείπει",
+   "pos": "verb",
+   "en": "is missing; is away",
+   "tr": "eksik; yok"
+  },
+  {
+   "el": "λειτουργώ",
+   "forms": [
+    "λειτουργεί"
+   ],
+   "pos": "verb",
+   "en": "to work; to function; to operate",
+   "tr": "çalışmak; işlemek; açık olmak"
+  },
+  {
+   "el": "το λεπτό",
+   "forms": [
+    "λεπτά"
+   ],
+   "pos": "noun",
+   "en": "minute; cent",
+   "tr": "dakika; sent"
+  },
+  {
+   "el": "λευκός",
+   "forms": [
+    "λευκό"
+   ],
+   "pos": "adj",
+   "en": "white",
+   "tr": "beyaz"
+  },
+  {
+   "el": "το λεφτά",
+   "pos": "noun",
+   "en": "money",
+   "tr": "para"
+  },
+  {
+   "el": "λιγότερο",
+   "pos": "adv",
+   "en": "less",
+   "tr": "daha az"
+  },
+  {
+   "el": "λιγότερος",
+   "forms": [
+    "λιγότερα",
+    "λιγότερη"
+   ],
+   "pos": "adj",
+   "en": "less; fewer",
+   "tr": "daha az"
+  },
+  {
+   "el": "λογικός",
+   "forms": [
+    "λογικές"
+   ],
+   "pos": "adj",
+   "en": "logical; reasonable",
+   "tr": "mantıklı; makul"
+  },
+  {
+   "el": "λοιπόν",
+   "pos": "particle",
+   "en": "so; well; then",
+   "tr": "peki; yani; öyleyse"
+  },
+  {
+   "el": "ο λουκουμάς",
+   "pos": "noun",
+   "en": "Greek honey doughnut",
+   "tr": "lokma (tatlısı)",
+   "forms": [
+    "λουκουμάδες"
+   ]
+  },
+  {
+   "el": "λυπάμαι",
+   "pos": "verb",
+   "en": "to be sorry; to feel pity for",
+   "tr": "üzülmek; acımak"
+  },
+  {
+   "el": "το λόγια",
+   "pos": "noun",
+   "en": "words",
+   "tr": "sözler; laflar"
+  },
+  {
+   "el": "ο λόγος",
+   "forms": [
+    "λόγου",
+    "λόγους"
+   ],
+   "pos": "noun",
+   "en": "reason; speech",
+   "tr": "neden; konuşma; söz"
+  },
+  {
+   "el": "λόγω",
+   "pos": "preposition",
+   "en": "because of; due to",
+   "tr": "nedeniyle; yüzünden"
+  },
+  {
+   "el": "το λύκειο",
+   "pos": "noun",
+   "en": "upper secondary school",
+   "tr": "lise"
+  },
+  {
+   "el": "το μάθημα",
+   "forms": [
+    "μαθήματα",
+    "μαθήματος"
+   ],
+   "pos": "noun",
+   "en": "lesson; subject; class",
+   "tr": "ders"
+  },
+  {
+   "el": "ο Μάιος",
+   "forms": [
+    "μαΐου"
+   ],
+   "pos": "noun",
+   "en": "May",
+   "tr": "mayıs"
+  },
+  {
+   "el": "μάλιστα",
+   "pos": "adv",
+   "en": "yes, certainly; in fact",
+   "tr": "evet efendim; hatta"
+  },
+  {
+   "el": "μάλλον",
+   "pos": "adv",
+   "en": "probably; rather",
+   "tr": "galiba; daha doğrusu"
+  },
+  {
+   "el": "η μάνα",
+   "pos": "noun",
+   "en": "mother; mum",
+   "tr": "anne; ana"
+  },
+  {
+   "el": "το μάρκετ",
+   "pos": "noun",
+   "en": "market; supermarket",
+   "tr": "market"
+  },
+  {
+   "el": "ο Μάρτιος",
+   "forms": [
+    "μάρτιο",
+    "μαρτίου"
+   ],
+   "pos": "noun",
+   "en": "March",
+   "tr": "mart"
+  },
+  {
+   "el": "το μάτι",
+   "pos": "noun",
+   "en": "eye; stove burner; evil eye",
+   "tr": "göz; ocak gözü; nazar"
+  },
+  {
+   "el": "το μέλι",
+   "pos": "noun",
+   "en": "honey",
+   "tr": "bal"
+  },
+  {
+   "el": "ο μέλλοντας",
+   "forms": [
+    "μέλλοντα"
+   ],
+   "pos": "noun",
+   "en": "future tense",
+   "tr": "gelecek zaman"
+  },
+  {
+   "el": "μένω",
+   "forms": [
+    "έμεινα",
+    "έμεινε",
+    "έμενε",
+    "μένει",
+    "μένετε",
+    "μένουν",
+    "μείναμε",
+    "μείνει",
+    "μείνεις",
+    "μείνετε",
+    "μείνουμε",
+    "μείνουν",
+    "μείνω"
+   ],
+   "pos": "verb",
+   "en": "to live; to stay; to remain",
+   "tr": "oturmak; kalmak"
+  },
+  {
+   "el": "η μέρα",
+   "forms": [
+    "μέρες"
+   ],
+   "pos": "noun",
+   "en": "day",
+   "tr": "gün"
+  },
+  {
+   "el": "το μέρος",
+   "forms": [
+    "μέρη",
+    "μέρους"
+   ],
+   "pos": "noun",
+   "en": "place; part; side",
+   "tr": "yer; bölüm; taraf"
+  },
+  {
+   "el": "μέσα",
+   "pos": "adv",
+   "en": "inside; in",
+   "tr": "içeride; içeri"
+  },
+  {
+   "el": "η μέση",
+   "pos": "noun",
+   "en": "middle; waist; lower back",
+   "tr": "orta; bel"
+  },
+  {
+   "el": "μέσω",
+   "pos": "preposition",
+   "en": "via; through",
+   "tr": "aracılığıyla; üzerinden"
+  },
+  {
+   "el": "το μέτρο",
+   "pos": "noun",
+   "en": "metre; measure",
+   "tr": "metre; önlem; ölçü"
+  },
+  {
+   "el": "μέχρι",
+   "pos": "preposition",
+   "en": "until; up to",
+   "tr": "-e kadar"
+  },
+  {
+   "el": "το μήλο",
+   "pos": "noun",
+   "en": "apple",
+   "tr": "elma"
+  },
+  {
+   "el": "ο μήνας",
+   "forms": [
+    "μήνα",
+    "μήνες"
+   ],
+   "pos": "noun",
+   "en": "month",
+   "tr": "ay"
+  },
+  {
+   "el": "μήπως",
+   "pos": "conjunction",
+   "en": "perhaps; whether; in case",
+   "tr": "acaba; belki; diye"
+  },
+  {
+   "el": "μα",
+   "pos": "conjunction",
+   "en": "but",
+   "tr": "ama; fakat"
+  },
+  {
+   "el": "το μαγαζί",
+   "forms": [
+    "μαγαζιά"
+   ],
+   "pos": "noun",
+   "en": "shop; store",
+   "tr": "dükkân; mağaza"
+  },
+  {
+   "el": "η μαγειρίτσα",
+   "pos": "noun",
+   "en": "Easter offal soup",
+   "tr": "Paskalya sakatat çorbası"
+  },
+  {
+   "el": "μαγειρεύω",
+   "forms": [
+    "μαγειρέψει",
+    "μαγειρεύει",
+    "μαγειρεύουν"
+   ],
+   "pos": "verb",
+   "en": "to cook",
+   "tr": "yemek pişirmek"
+  },
+  {
+   "el": "το Μαγιό",
+   "pos": "noun",
+   "en": "swimsuit; swimming trunks",
+   "tr": "mayo"
+  },
+  {
+   "el": "μαζί",
+   "pos": "adv",
+   "en": "together; with",
+   "tr": "birlikte; beraber"
+  },
+  {
+   "el": "η μαθήτρια",
+   "pos": "noun",
+   "en": "schoolgirl; female pupil",
+   "tr": "kız öğrenci"
+  },
+  {
+   "el": "μαθαίνω",
+   "forms": [
+    "έμαθες",
+    "μάθαμε",
+    "μάθει",
+    "μάθεις",
+    "μάθω",
+    "μαθαίνεις"
+   ],
+   "pos": "verb",
+   "en": "to learn; to teach; to find out",
+   "tr": "öğrenmek; öğretmek; haber almak"
+  },
+  {
+   "el": "το μακαρόνια",
+   "pos": "noun",
+   "en": "pasta; spaghetti",
+   "tr": "makarna; spagetti"
+  },
+  {
+   "el": "μακριά",
+   "pos": "adv",
+   "en": "far; far away",
+   "tr": "uzak; uzakta"
+  },
+  {
+   "el": "η μαμά",
+   "pos": "noun",
+   "en": "mum; mom",
+   "tr": "anne"
+  },
+  {
+   "el": "ο μανάβης",
+   "pos": "noun",
+   "en": "greengrocer",
+   "tr": "manav"
+  },
+  {
+   "el": "το μανίκι",
+   "pos": "noun",
+   "en": "sleeve",
+   "tr": "kol (giysi kolu)",
+   "forms": [
+    "μανίκια"
+   ]
+  },
+  {
+   "el": "το μαξιλάρι",
+   "pos": "noun",
+   "en": "pillow, cushion",
+   "tr": "yastık, minder"
+  },
+  {
+   "el": "μαύρος",
+   "forms": [
+    "μαύρα",
+    "μαύρο"
+   ],
+   "pos": "adj",
+   "en": "black",
+   "tr": "siyah; kara"
+  },
+  {
+   "el": "Μεγάλο",
+   "pos": "adj",
+   "en": "big; large",
+   "tr": "büyük"
+  },
+  {
+   "el": "μεγάλος",
+   "forms": [
+    "μεγάλα",
+    "μεγάλες",
+    "μεγάλη",
+    "μεγάλης",
+    "μεγάλους",
+    "μεγάλων"
+   ],
+   "pos": "adj",
+   "en": "big; great; old",
+   "tr": "büyük; yaşlı"
+  },
+  {
+   "el": "μεγαλύτερος",
+   "forms": [
+    "μεγαλύτερη",
+    "μεγαλύτερο"
+   ],
+   "pos": "adj",
+   "en": "bigger; older; biggest",
+   "tr": "daha büyük; en büyük"
+  },
+  {
+   "el": "μεγαλώνω",
+   "pos": "verb",
+   "en": "to grow up",
+   "tr": "büyümek",
+   "forms": [
+    "μεγαλώσατε"
+   ]
+  },
+  {
+   "el": "μελαχρινός",
+   "pos": "adj",
+   "en": "dark-haired, dark-complexioned",
+   "tr": "esmer",
+   "forms": [
+    "μελαχρινή"
+   ]
+  },
+  {
+   "el": "το μενού",
+   "pos": "noun",
+   "en": "menu",
+   "tr": "menü"
+  },
+  {
+   "el": "το μεσημέρι",
+   "pos": "noun",
+   "en": "noon; early afternoon",
+   "tr": "öğle"
+  },
+  {
+   "el": "μετά",
+   "pos": "adv",
+   "en": "after; afterwards; later",
+   "tr": "sonra"
+  },
+  {
+   "el": "μετανιώνω",
+   "pos": "verb",
+   "en": "to regret; to change one's mind",
+   "tr": "pişman olmak",
+   "forms": [
+    "μετανιώσει"
+   ]
+  },
+  {
+   "el": "μεταξύ",
+   "pos": "preposition",
+   "en": "between; among",
+   "tr": "arasında"
+  },
+  {
+   "el": "μηνιαίος",
+   "forms": [
+    "μηνιαία"
+   ],
+   "pos": "adj",
+   "en": "monthly",
+   "tr": "aylık"
+  },
+  {
+   "el": "η μητέρα",
+   "forms": [
+    "μητέρας"
+   ],
+   "pos": "noun",
+   "en": "mother",
+   "tr": "anne"
+  },
+  {
+   "el": "το μηχάνημα",
+   "forms": [
+    "μηχανήματα"
+   ],
+   "pos": "noun",
+   "en": "machine; device",
+   "tr": "makine; cihaz"
+  },
+  {
+   "el": "μικρός",
+   "forms": [
+    "μικρά",
+    "μικρή",
+    "μικρής",
+    "μικρό"
+   ],
+   "pos": "adj",
+   "en": "small; little; young",
+   "tr": "küçük; genç"
+  },
+  {
+   "el": "μιλάω",
+   "forms": [
+    "μίλα",
+    "μίλησα",
+    "μίλησε",
+    "μιλάει",
+    "μιλάμε",
+    "μιλάνε",
+    "μιλάτε",
+    "μιλήσω",
+    "μιλούσε"
+   ],
+   "pos": "verb",
+   "en": "to speak; to talk",
+   "tr": "konuşmak"
+  },
+  {
+   "el": "το μισθωτήριο",
+   "pos": "noun",
+   "en": "lease, rental contract",
+   "tr": "kira sözleşmesi"
+  },
+  {
+   "el": "ο μισθός",
+   "forms": [
+    "μισθό"
+   ],
+   "pos": "noun",
+   "en": "salary; wage",
+   "tr": "maaş"
+  },
+  {
+   "el": "μισός",
+   "forms": [
+    "μισή",
+    "μισό"
+   ],
+   "pos": "adj",
+   "en": "half",
+   "tr": "yarım; yarı"
+  },
+  {
+   "el": "μοιράζω",
+   "pos": "verb",
+   "en": "to distribute; to share out",
+   "tr": "dağıtmak; paylaştırmak"
+  },
+  {
+   "el": "η μορφή",
+   "pos": "noun",
+   "en": "form; shape; figure",
+   "tr": "biçim; şekil; figür"
+  },
+  {
+   "el": "το μουσείο",
+   "pos": "noun",
+   "en": "museum",
+   "tr": "müze"
+  },
+  {
+   "el": "η μουσική",
+   "pos": "noun",
+   "en": "music",
+   "tr": "müzik"
+  },
+  {
+   "el": "η μπάλα",
+   "pos": "noun",
+   "en": "ball",
+   "tr": "top"
+  },
+  {
+   "el": "το Μπάνιο",
+   "pos": "noun",
+   "en": "bathroom; bath; swim",
+   "tr": "banyo; denize girme"
+  },
+  {
+   "el": "το μπάσκετ",
+   "pos": "noun",
+   "en": "basketball",
+   "tr": "basketbol"
+  },
+  {
+   "el": "μπαίνω",
+   "forms": [
+    "μπήκα",
+    "μπήκε",
+    "μπαίνουν",
+    "μπει",
+    "μπω"
+   ],
+   "pos": "verb",
+   "en": "enter; get in",
+   "tr": "girmek; binmek"
+  },
+  {
+   "el": "το Μπαλκόνι",
+   "pos": "noun",
+   "en": "balcony",
+   "tr": "balkon"
+  },
+  {
+   "el": "ο μπαμπάς",
+   "pos": "noun",
+   "en": "dad",
+   "tr": "baba"
+  },
+  {
+   "el": "η μπαταρία",
+   "forms": [
+    "μπαταρίες"
+   ],
+   "pos": "noun",
+   "en": "battery; mixer tap",
+   "tr": "pil; batarya; musluk bataryası"
+  },
+  {
+   "el": "το μπαϊράμι",
+   "pos": "noun",
+   "en": "Bayram (Muslim religious holiday)",
+   "tr": "bayram"
+  },
+  {
+   "el": "μπλε",
+   "pos": "adj",
+   "en": "blue",
+   "tr": "mavi; lacivert"
+  },
+  {
+   "el": "το μπλοκάρισμα",
+   "pos": "noun",
+   "en": "blocking (of a card)",
+   "tr": "bloke edilme, bloke"
+  },
+  {
+   "el": "η Μπλούζα",
+   "forms": [
+    "μπλούζες"
+   ],
+   "pos": "noun",
+   "en": "blouse; top",
+   "tr": "bluz; üst"
+  },
+  {
+   "el": "μπορώ",
+   "forms": [
+    "μπορεί",
+    "μπορείς",
+    "μπορείτε",
+    "μπορούμε",
+    "μπορούν",
+    "μπορούσα",
+    "μπορούσαμε",
+    "μπορούσαν",
+    "μπορούσατε",
+    "μπορούσε",
+    "μπόρεσα"
+   ],
+   "pos": "verb",
+   "en": "can; be able to",
+   "tr": "-ebilmek"
+  },
+  {
+   "el": "το μποτάκι",
+   "pos": "noun",
+   "en": "ankle boots",
+   "tr": "bot, kısa çizme",
+   "forms": [
+    "μποτάκια"
+   ]
+  },
+  {
+   "el": "το μπουκάλι",
+   "pos": "noun",
+   "en": "bottle",
+   "tr": "şişe"
+  },
+  {
+   "el": "το Μπουφάν",
+   "pos": "noun",
+   "en": "jacket",
+   "tr": "mont"
+  },
+  {
+   "el": "μπράβο",
+   "pos": "interjection",
+   "en": "well done; bravo",
+   "tr": "aferin; bravo"
+  },
+  {
+   "el": "μπροστά",
+   "pos": "adv",
+   "en": "in front; ahead",
+   "tr": "önde; öne"
+  },
+  {
+   "el": "ο μπότης",
+   "pos": "noun",
+   "en": "large clay water jugs (thrown at Easter in Corfu)",
+   "tr": "büyük toprak testiler (Korfu'da Paskalya'da atılan)",
+   "forms": [
+    "μπότηδες"
+   ]
+  },
+  {
+   "el": "το μωρό",
+   "pos": "noun",
+   "en": "baby",
+   "tr": "bebek"
+  },
+  {
+   "el": "η μόδα",
+   "pos": "noun",
+   "en": "fashion",
+   "tr": "moda"
+  },
+  {
+   "el": "μόνο",
+   "pos": "adv",
+   "en": "only; just",
+   "tr": "sadece; yalnız"
+  },
+  {
+   "el": "μόνος",
+   "forms": [
+    "μόνα",
+    "μόνη",
+    "μόνοι"
+   ],
+   "pos": "adj",
+   "en": "alone; only; by oneself",
+   "tr": "yalnız; tek; kendi başına"
+  },
+  {
+   "el": "το νέα",
+   "pos": "noun",
+   "en": "news",
+   "tr": "haberler"
+  },
+  {
+   "el": "νέος",
+   "forms": [
+    "νέας",
+    "νέο",
+    "νέοι",
+    "νέους"
+   ],
+   "pos": "adj",
+   "en": "new; young",
+   "tr": "yeni; genç"
+  },
+  {
+   "el": "η νίκη",
+   "pos": "noun",
+   "en": "victory; win",
+   "tr": "zafer; galibiyet"
+  },
+  {
+   "el": "το νερό",
+   "forms": [
+    "νερά",
+    "νερού"
+   ],
+   "pos": "noun",
+   "en": "water",
+   "tr": "su"
+  },
+  {
+   "el": "το νησί",
+   "forms": [
+    "νησιά"
+   ],
+   "pos": "noun",
+   "en": "island",
+   "tr": "ada"
+  },
+  {
+   "el": "ο Νοέμβριος",
+   "forms": [
+    "νοεμβρίου"
+   ],
+   "pos": "noun",
+   "en": "November",
+   "tr": "Kasım"
+  },
+  {
+   "el": "το νοίκι",
+   "pos": "noun",
+   "en": "rent",
+   "tr": "kira"
+  },
+  {
+   "el": "νομίζω",
+   "forms": [
+    "νόμιζα"
+   ],
+   "pos": "verb",
+   "en": "think; believe",
+   "tr": "sanmak; düşünmek"
+  },
+  {
+   "el": "η νοσοκόμα",
+   "pos": "noun",
+   "en": "nurse (female)",
+   "tr": "hemşire"
+  },
+  {
+   "el": "η ντουλάπα",
+   "pos": "noun",
+   "en": "wardrobe; closet",
+   "tr": "gardırop; dolap"
+  },
+  {
+   "el": "η ντόπια",
+   "pos": "noun",
+   "en": "local woman",
+   "tr": "yerli kadın"
+  },
+  {
+   "el": "ντύνομαι",
+   "pos": "verb",
+   "en": "get dressed; dress",
+   "tr": "giyinmek"
+  },
+  {
+   "el": "νυχτώνει",
+   "pos": "verb",
+   "en": "it is getting dark",
+   "tr": "hava kararıyor; gece oluyor"
+  },
+  {
+   "el": "νυχτώνω",
+   "pos": "verb",
+   "en": "it got dark, night has fallen",
+   "tr": "hava karardı, gece oldu",
+   "forms": [
+    "Νύχτωσε",
+    "νυχτώσει"
+   ]
+  },
+  {
+   "el": "νωρίς",
+   "pos": "adv",
+   "en": "early",
+   "tr": "erken"
+  },
+  {
+   "el": "νωρίτερα",
+   "pos": "adv",
+   "en": "earlier",
+   "tr": "daha erken; önceden"
+  },
+  {
+   "el": "νόστιμος",
+   "forms": [
+    "νόστιμο"
+   ],
+   "pos": "adj",
+   "en": "tasty; cute",
+   "tr": "lezzetli; şirin"
+  },
+  {
+   "el": "η νύχτα",
+   "pos": "noun",
+   "en": "night",
+   "tr": "gece"
+  },
+  {
+   "el": "ξένος",
+   "forms": [
+    "ξένους"
+   ],
+   "pos": "adj",
+   "en": "foreign; strange; someone else's",
+   "tr": "yabancı; başkasına ait"
+  },
+  {
+   "el": "ξέρω",
+   "forms": [
+    "ήξερα",
+    "ξέραμε",
+    "ξέρει",
+    "ξέρεις",
+    "ξέρετε",
+    "ξέρουμε",
+    "ξέρουν"
+   ],
+   "pos": "verb",
+   "en": "know",
+   "tr": "bilmek"
+  },
+  {
+   "el": "η ξαδέρφη",
+   "pos": "noun",
+   "en": "cousin (female)",
+   "tr": "kuzen (kız)"
+  },
+  {
+   "el": "ξανά",
+   "pos": "adv",
+   "en": "again",
+   "tr": "tekrar; yine"
+  },
+  {
+   "el": "ξανάρχομαι",
+   "pos": "verb",
+   "en": "to come again, come back",
+   "tr": "tekrar gelmek",
+   "forms": [
+    "ξανάρθετε"
+   ]
+  },
+  {
+   "el": "ξαναπηγαίνω",
+   "pos": "verb",
+   "en": "to go again",
+   "tr": "tekrar gitmek",
+   "forms": [
+    "ξαναπάω"
+   ]
+  },
+  {
+   "el": "ξεκινάω",
+   "forms": [
+    "ξεκίνησα",
+    "ξεκινάει",
+    "ξεκινάμε",
+    "ξεκινήσει",
+    "ξεκινήσετε",
+    "ξεκινήσουμε",
+    "ξεκινήσω",
+    "ξεκινούν"
+   ],
+   "pos": "verb",
+   "en": "start; set off",
+   "tr": "başlamak; yola çıkmak"
+  },
+  {
+   "el": "ξεκουράζομαι",
+   "forms": [
+    "ξεκουραστούμε"
+   ],
+   "pos": "verb",
+   "en": "rest; relax",
+   "tr": "dinlenmek"
+  },
+  {
+   "el": "ο ξενώνας",
+   "forms": [
+    "ξενώνα"
+   ],
+   "pos": "noun",
+   "en": "guesthouse; hostel",
+   "tr": "pansiyon; misafirhane"
+  },
+  {
+   "el": "ξεχνάω",
+   "forms": [
+    "ξέχασα"
+   ],
+   "pos": "verb",
+   "en": "forget",
+   "tr": "unutmak"
+  },
+  {
+   "el": "ξεχνώ",
+   "forms": [
+    "ξεχάσει",
+    "ξεχάσεις",
+    "ξεχάσετε",
+    "ξεχάσω"
+   ],
+   "pos": "verb",
+   "en": "forget",
+   "tr": "unutmak"
+  },
+  {
+   "el": "ξοδεύω",
+   "pos": "verb",
+   "en": "spend; consume",
+   "tr": "harcamak; tüketmek"
+  },
+  {
+   "el": "το ξυπνητήρι",
+   "pos": "noun",
+   "en": "alarm clock",
+   "tr": "çalar saat"
+  },
+  {
+   "el": "ξυπνώ",
+   "forms": [
+    "ξυπνάω",
+    "ξυπνήσεις",
+    "ξυπνήσουμε",
+    "ξύπνησα"
+   ],
+   "pos": "verb",
+   "en": "wake up",
+   "tr": "uyanmak; uyandırmak"
+  },
+  {
+   "el": "το ξύλο",
+   "pos": "noun",
+   "en": "wood; stick; beating",
+   "tr": "odun; tahta; dayak"
+  },
+  {
+   "el": "ο",
+   "pos": "article",
+   "en": "the",
+   "tr": "belirli tanımlık"
+  },
+  {
+   "el": "ο οδηγός",
+   "forms": [
+    "οδηγοί"
+   ],
+   "pos": "noun",
+   "en": "driver; guide; guidebook",
+   "tr": "sürücü; şoför; rehber"
+  },
+  {
+   "el": "οδηγώ",
+   "forms": [
+    "οδηγεί",
+    "οδηγείτε"
+   ],
+   "pos": "verb",
+   "en": "drive; guide; lead",
+   "tr": "araç sürmek; yönlendirmek; yol açmak"
+  },
+  {
+   "el": "οικογενειακός",
+   "forms": [
+    "οικογενειακή"
+   ],
+   "pos": "adj",
+   "en": "family (adj.)",
+   "tr": "ailevi; aile"
+  },
+  {
+   "el": "η ομάδα",
+   "pos": "noun",
+   "en": "group; team",
+   "tr": "grup; takım; ekip"
+  },
+  {
+   "el": "η ομπρέλα",
+   "pos": "noun",
+   "en": "umbrella; parasol",
+   "tr": "şemsiye"
+  },
+  {
+   "el": "ονομάζω",
+   "forms": [
+    "ονομάζομαι"
+   ],
+   "pos": "verb",
+   "en": "name; call",
+   "tr": "adlandırmak; ad vermek"
+  },
+  {
+   "el": "οπωσδήποτε",
+   "pos": "adv",
+   "en": "definitely; without fail",
+   "tr": "mutlaka; kesinlikle"
+  },
+  {
+   "el": "ορίστε",
+   "pos": "interjection",
+   "en": "here you are; pardon?; yes?",
+   "tr": "buyurun; efendim"
+  },
+  {
+   "el": "οργανώνω",
+   "forms": [
+    "οργανώνει"
+   ],
+   "pos": "verb",
+   "en": "organise; arrange",
+   "tr": "düzenlemek; organize etmek"
+  },
+  {
+   "el": "ορεινός",
+   "forms": [
+    "ορεινά"
+   ],
+   "pos": "adj",
+   "en": "mountainous; mountain (adj.)",
+   "tr": "dağlık; dağ"
+  },
+  {
+   "el": "η ορθογραφία",
+   "pos": "noun",
+   "en": "spelling",
+   "tr": "yazım, imla"
+  },
+  {
+   "el": "η ουρά",
+   "forms": [
+    "ουρές"
+   ],
+   "pos": "noun",
+   "en": "tail; queue",
+   "tr": "kuyruk; sıra"
+  },
+  {
+   "el": "το ούζο",
+   "pos": "noun",
+   "en": "ouzos (glasses of ouzo)",
+   "tr": "uzolar (kadeh uzo)",
+   "forms": [
+    "ούζα"
+   ]
+  },
+  {
+   "el": "ούτε",
+   "pos": "conjunction",
+   "en": "neither; nor; not even",
+   "tr": "ne de; bile değil"
+  },
+  {
+   "el": "ο πάγος",
+   "pos": "noun",
+   "en": "ice",
+   "tr": "buz"
+  },
+  {
+   "el": "πάλι",
+   "pos": "adv",
+   "en": "again",
+   "tr": "yine; tekrar"
+  },
+  {
+   "el": "πάνινος",
+   "pos": "adj",
+   "en": "cloth, made of fabric",
+   "tr": "bez, kumaştan",
+   "forms": [
+    "πάνινη"
+   ]
+  },
+  {
+   "el": "πάντα",
+   "pos": "adv",
+   "en": "always",
+   "tr": "her zaman; hep"
+  },
+  {
+   "el": "πάνω",
+   "pos": "adv",
+   "en": "on; above; up",
+   "tr": "üstünde; yukarıda"
+  },
+  {
+   "el": "το πάρκινγκ",
+   "pos": "noun",
+   "en": "car park; parking",
+   "tr": "otopark; park etme"
+  },
+  {
+   "el": "το πάρκο",
+   "pos": "noun",
+   "en": "park",
+   "tr": "park"
+  },
+  {
+   "el": "το πάρτι",
+   "pos": "noun",
+   "en": "party",
+   "tr": "parti"
+  },
+  {
+   "el": "πάω",
+   "forms": [
+    "πας"
+   ],
+   "pos": "verb",
+   "en": "go; take",
+   "tr": "gitmek; götürmek"
+  },
+  {
+   "el": "η Πέμπτη",
+   "pos": "noun",
+   "en": "Thursday",
+   "tr": "perşembe"
+  },
+  {
+   "el": "πέντε",
+   "pos": "numeral",
+   "en": "five",
+   "tr": "beş"
+  },
+  {
+   "el": "πέρα",
+   "pos": "adv",
+   "en": "beyond; over there",
+   "tr": "ötede; öteye"
+  },
+  {
+   "el": "πέρσι",
+   "pos": "adv",
+   "en": "last year",
+   "tr": "geçen yıl"
+  },
+  {
+   "el": "ο Πέτρος",
+   "pos": "noun",
+   "en": "Peter (male name)",
+   "tr": "Petros (erkek adı)"
+  },
+  {
+   "el": "πέφτω",
+   "forms": [
+    "έπεσε",
+    "πέσει"
+   ],
+   "pos": "verb",
+   "en": "fall; drop",
+   "tr": "düşmek"
+  },
+  {
+   "el": "πίνω",
+   "forms": [
+    "ήπια",
+    "ήπιαμε",
+    "πίνει",
+    "πίνεις",
+    "πιεις"
+   ],
+   "pos": "verb",
+   "en": "drink",
+   "tr": "içmek"
+  },
+  {
+   "el": "πίσω",
+   "pos": "adv",
+   "en": "behind; back",
+   "tr": "arkada; geriye"
+  },
+  {
+   "el": "η πίτα",
+   "pos": "noun",
+   "en": "pie; pita bread",
+   "tr": "börek; pide"
+  },
+  {
+   "el": "η πίτσα",
+   "forms": [
+    "πίτσες"
+   ],
+   "pos": "noun",
+   "en": "pizza",
+   "tr": "pizza"
+  },
+  {
+   "el": "παίζω",
+   "forms": [
+    "έπαιζα",
+    "έπαιζε",
+    "παίζαμε",
+    "παίζει",
+    "παίζουν",
+    "παίξει",
+    "παίξουν"
+   ],
+   "pos": "verb",
+   "en": "play",
+   "tr": "oynamak; çalmak"
+  },
+  {
+   "el": "παίρνω",
+   "forms": [
+    "έπαιρνα",
+    "έπαιρνε",
+    "πάρε",
+    "πάρει",
+    "πάρεις",
+    "πάρετε",
+    "πάρουμε",
+    "πάρτε",
+    "πάρω",
+    "πήρα",
+    "πήρε",
+    "πήρες",
+    "παίρνει",
+    "παίρνετε",
+    "παίρνουμε",
+    "παίρνουν"
+   ],
+   "pos": "verb",
+   "en": "to take; to get; to phone",
+   "tr": "almak; götürmek; telefonla aramak"
+  },
+  {
+   "el": "το παιδί",
+   "forms": [
+    "παιδιού",
+    "παιδιών"
+   ],
+   "pos": "noun",
+   "en": "child; kid",
+   "tr": "çocuk"
+  },
+  {
+   "el": "το παιδιά",
+   "pos": "noun",
+   "en": "children; guys",
+   "tr": "çocuklar; arkadaşlar"
+  },
+  {
+   "el": "το πακέτο",
+   "pos": "noun",
+   "en": "packet; package; parcel",
+   "tr": "paket"
+  },
+  {
+   "el": "παλιά",
+   "pos": "adv",
+   "en": "in the past; formerly",
+   "tr": "eskiden"
+  },
+  {
+   "el": "Παλιό",
+   "pos": "adj",
+   "en": "old",
+   "tr": "eski"
+  },
+  {
+   "el": "το πανεπιστήμιο",
+   "pos": "noun",
+   "en": "university",
+   "tr": "üniversite"
+  },
+  {
+   "el": "το Παντελόνι",
+   "forms": [
+    "παντελόνια"
+   ],
+   "pos": "noun",
+   "en": "trousers; pants",
+   "tr": "pantolon"
+  },
+  {
+   "el": "παντού",
+   "pos": "adv",
+   "en": "everywhere",
+   "tr": "her yerde; her yere"
+  },
+  {
+   "el": "παντρεμένος",
+   "forms": [
+    "παντρεμένη"
+   ],
+   "pos": "adj",
+   "en": "married",
+   "tr": "evli"
+  },
+  {
+   "el": "παντρεύομαι",
+   "forms": [
+    "παντρεύτηκε"
+   ],
+   "pos": "verb",
+   "en": "to get married",
+   "tr": "evlenmek"
+  },
+  {
+   "el": "το Παπούτσια",
+   "pos": "noun",
+   "en": "shoes",
+   "tr": "ayakkabılar"
+  },
+  {
+   "el": "παρά",
+   "pos": "preposition",
+   "en": "despite; rather than; to (in telling time)",
+   "tr": "-e rağmen; -den ziyade; kala"
+  },
+  {
+   "el": "το παράθυρο",
+   "forms": [
+    "παράθυρα"
+   ],
+   "pos": "noun",
+   "en": "window",
+   "tr": "pencere"
+  },
+  {
+   "el": "η παράσταση",
+   "pos": "noun",
+   "en": "performance; show",
+   "tr": "gösteri; temsil"
+  },
+  {
+   "el": "η παρέα",
+   "pos": "noun",
+   "en": "group of friends; company",
+   "tr": "arkadaş grubu; eşlik"
+  },
+  {
+   "el": "παρακαλώ",
+   "pos": "verb",
+   "en": "to ask, to beg; please; you're welcome",
+   "tr": "rica etmek; lütfen; bir şey değil"
+  },
+  {
+   "el": "ο παρακείμενος",
+   "pos": "noun",
+   "en": "present perfect tense",
+   "tr": "yakın geçmiş zaman (perfect)"
+  },
+  {
+   "el": "η παραλία",
+   "forms": [
+    "παραλίες"
+   ],
+   "pos": "noun",
+   "en": "beach; seafront",
+   "tr": "plaj; sahil"
+  },
+  {
+   "el": "ο παραπονιάρης",
+   "pos": "noun",
+   "en": "complainers, whiners",
+   "tr": "sürekli şikâyet edenler, mızmızlar",
+   "forms": [
+    "παραπονιάρηδες"
+   ]
+  },
+  {
+   "el": "η Παρασκευή",
+   "forms": [
+    "παρασκευής"
+   ],
+   "pos": "noun",
+   "en": "Friday",
+   "tr": "cuma"
+  },
+  {
+   "el": "ο παρατατικός",
+   "forms": [
+    "παρατατικό"
+   ],
+   "pos": "noun",
+   "en": "imperfect tense",
+   "tr": "şimdiki zamanın hikâyesi"
+  },
+  {
+   "el": "παρκάρω",
+   "pos": "verb",
+   "en": "(he/she) parked",
+   "tr": "park etti",
+   "forms": [
+    "Πάρκαρε",
+    "παρκάρετε"
+   ]
+  },
+  {
+   "el": "παρόλο",
+   "pos": "phrase",
+   "en": "despite; although",
+   "tr": "-e rağmen"
+  },
+  {
+   "el": "πασχαλινός",
+   "pos": "adj",
+   "en": "Easter (adj.)",
+   "tr": "Paskalya'ya ait, Paskalya",
+   "forms": [
+    "πασχαλινά",
+    "πασχαλινό"
+   ]
+  },
+  {
+   "el": "η πατάτες",
+   "pos": "noun",
+   "en": "potatoes",
+   "tr": "patates"
+  },
+  {
+   "el": "ο πατέρας",
+   "forms": [
+    "πατέρα"
+   ],
+   "pos": "noun",
+   "en": "father",
+   "tr": "baba"
+  },
+  {
+   "el": "το πεζοδρόμιο",
+   "pos": "noun",
+   "en": "pavement; sidewalk",
+   "tr": "kaldırım"
+  },
+  {
+   "el": "ο πεζός",
+   "pos": "noun",
+   "en": "pedestrian",
+   "tr": "yaya"
+  },
+  {
+   "el": "πεινάω",
+   "pos": "verb",
+   "en": "be hungry",
+   "tr": "acıkmak; aç olmak"
+  },
+  {
+   "el": "πειράζει",
+   "pos": "verb",
+   "en": "it matters; it bothers",
+   "tr": "sorun olur; rahatsız eder"
+  },
+  {
+   "el": "ο πελάτης",
+   "forms": [
+    "πελάτες"
+   ],
+   "pos": "noun",
+   "en": "customer; client",
+   "tr": "müşteri"
+  },
+  {
+   "el": "η πελάτισσα",
+   "pos": "noun",
+   "en": "female customer; client",
+   "tr": "kadın müşteri"
+  },
+  {
+   "el": "πενήντα",
+   "pos": "numeral",
+   "en": "fifty",
+   "tr": "elli"
+  },
+  {
+   "el": "περίπου",
+   "pos": "adv",
+   "en": "about; approximately",
+   "tr": "yaklaşık; aşağı yukarı"
+  },
+  {
+   "el": "το περίπτερο",
+   "pos": "noun",
+   "en": "kiosk; exhibition stand",
+   "tr": "büfe; fuar standı"
+  },
+  {
+   "el": "η περίπτωση",
+   "pos": "noun",
+   "en": "case; instance; possibility",
+   "tr": "durum; hâl; olasılık"
+  },
+  {
+   "el": "περασμένος",
+   "forms": [
+    "περασμένη"
+   ],
+   "pos": "adj",
+   "en": "past; last",
+   "tr": "geçen; geçmiş"
+  },
+  {
+   "el": "περιγράφω",
+   "forms": [
+    "περιγράψτε"
+   ],
+   "pos": "verb",
+   "en": "describe",
+   "tr": "tarif etmek; betimlemek"
+  },
+  {
+   "el": "η περιγραφή",
+   "pos": "noun",
+   "en": "description",
+   "tr": "tarif; betimleme"
+  },
+  {
+   "el": "περιμένω",
+   "forms": [
+    "περίμενα",
+    "περιμέναμε",
+    "περιμένει",
+    "περιμένετε",
+    "περιμένουμε",
+    "περιμένουν"
+   ],
+   "pos": "verb",
+   "en": "wait; expect",
+   "tr": "beklemek; ummak"
+  },
+  {
+   "el": "ο περιπτεράς",
+   "pos": "noun",
+   "en": "kiosk owner",
+   "tr": "büfeci"
+  },
+  {
+   "el": "περισσότερο",
+   "pos": "adv",
+   "en": "more",
+   "tr": "daha çok; daha fazla"
+  },
+  {
+   "el": "περισσότερος",
+   "forms": [
+    "περισσότερα",
+    "περισσότερες",
+    "περισσότερη",
+    "περισσότεροι",
+    "περισσότερους"
+   ],
+   "pos": "adj",
+   "en": "more; most",
+   "tr": "daha fazla; çoğu"
+  },
+  {
+   "el": "περνάω",
+   "forms": [
+    "περάσει",
+    "περάσετε",
+    "περάσουμε",
+    "περάστε",
+    "περάσω",
+    "περνάει",
+    "περνάνε",
+    "περνάς",
+    "περνάτε",
+    "περνούν",
+    "περνούσαμε",
+    "περνούσε"
+   ],
+   "pos": "verb",
+   "en": "pass; spend (time); drop by",
+   "tr": "geçmek; geçirmek; uğramak"
+  },
+  {
+   "el": "περνώ",
+   "forms": [
+    "πέρασε"
+   ],
+   "pos": "verb",
+   "en": "pass; spend (time); drop by",
+   "tr": "geçmek; geçirmek; uğramak"
+  },
+  {
+   "el": "περπατάω",
+   "forms": [
+    "περπατάει",
+    "περπατάνε",
+    "περπατούσε"
+   ],
+   "pos": "verb",
+   "en": "walk",
+   "tr": "yürümek"
+  },
+  {
+   "el": "πετάω",
+   "pos": "verb",
+   "en": "fly; throw; throw away",
+   "tr": "uçmak; atmak"
+  },
+  {
+   "el": "η πετσέτα",
+   "pos": "noun",
+   "en": "towel; napkin",
+   "tr": "havlu; peçete"
+  },
+  {
+   "el": "πετυχαίνω",
+   "forms": [
+    "πετύχεις"
+   ],
+   "pos": "verb",
+   "en": "succeed; achieve; hit; come across",
+   "tr": "başarmak; isabet ettirmek; rastlamak"
+  },
+  {
+   "el": "πηγαίνω",
+   "forms": [
+    "πάει",
+    "πάμε",
+    "πάνε",
+    "πάτε",
+    "πήγα",
+    "πήγαινα",
+    "πήγαινε",
+    "πήγαινες",
+    "πήγαμε",
+    "πήγατε",
+    "πήγε",
+    "πήγες",
+    "πηγαίναμε",
+    "πηγαίνει",
+    "πηγαίνεις",
+    "πηγαίνετε",
+    "πηγαίνοντας",
+    "πηγαίνουμε",
+    "πηγαίνουν"
+   ],
+   "pos": "verb",
+   "en": "go; take (someone somewhere)",
+   "tr": "gitmek; götürmek"
+  },
+  {
+   "el": "το πιάτο",
+   "forms": [
+    "πιάτα"
+   ],
+   "pos": "noun",
+   "en": "plate; dish",
+   "tr": "tabak; yemek"
+  },
+  {
+   "el": "πια",
+   "pos": "adv",
+   "en": "anymore; by now; finally",
+   "tr": "artık"
+  },
+  {
+   "el": "πιο",
+   "pos": "adv",
+   "en": "more; most",
+   "tr": "daha; en"
+  },
+  {
+   "el": "πλένομαι",
+   "pos": "verb",
+   "en": "to wash oneself",
+   "tr": "yıkanmak"
+  },
+  {
+   "el": "πλένω",
+   "forms": [
+    "πλένει"
+   ],
+   "pos": "verb",
+   "en": "wash",
+   "tr": "yıkamak"
+  },
+  {
+   "el": "πλαστικός",
+   "forms": [
+    "πλαστικό"
+   ],
+   "pos": "adj",
+   "en": "plastic",
+   "tr": "plastik"
+  },
+  {
+   "el": "ο πληθυντικός",
+   "forms": [
+    "πληθυντικού"
+   ],
+   "pos": "noun",
+   "en": "plural",
+   "tr": "çoğul"
+  },
+  {
+   "el": "πληρώνω",
+   "forms": [
+    "πλήρωσα",
+    "πλήρωσε",
+    "πληρώνει",
+    "πληρώνετε",
+    "πληρώνουμε",
+    "πληρώσει",
+    "πληρώσετε",
+    "πληρώσουμε",
+    "πληρώσω"
+   ],
+   "pos": "verb",
+   "en": "pay",
+   "tr": "ödemek"
+  },
+  {
+   "el": "το ποδήλατο",
+   "forms": [
+    "ποδήλατα"
+   ],
+   "pos": "noun",
+   "en": "bicycle",
+   "tr": "bisiklet"
+  },
+  {
+   "el": "ο ποδηλάτης",
+   "pos": "noun",
+   "en": "cyclist",
+   "tr": "bisikletçi"
+  },
+  {
+   "el": "το ποδόσφαιρο",
+   "pos": "noun",
+   "en": "football; soccer",
+   "tr": "futbol"
+  },
+  {
+   "el": "ποιανού",
+   "pos": "pronoun",
+   "en": "whose",
+   "tr": "kimin"
+  },
+  {
+   "el": "ποιος",
+   "forms": [
+    "ποια",
+    "ποιανής",
+    "ποιανών",
+    "ποιες",
+    "ποιο",
+    "ποιοι",
+    "ποιον",
+    "ποιου",
+    "ποιους"
+   ],
+   "pos": "pronoun",
+   "en": "who; which",
+   "tr": "kim; hangi"
+  },
+  {
+   "el": "η ποιότητα",
+   "pos": "noun",
+   "en": "quality",
+   "tr": "kalite; nitelik"
+  },
+  {
+   "el": "πολλοί",
+   "pos": "pronoun",
+   "en": "many; many people",
+   "tr": "birçok; çoğu kişi"
+  },
+  {
+   "el": "πολύ",
+   "pos": "adv",
+   "en": "very; much; a lot",
+   "tr": "çok; fazla"
+  },
+  {
+   "el": "πολύς",
+   "forms": [
+    "πολλά",
+    "πολλές",
+    "πολλή",
+    "πολλούς"
+   ],
+   "pos": "adj",
+   "en": "much; many",
+   "tr": "çok; bol"
+  },
+  {
+   "el": "πονάω",
+   "forms": [
+    "πονάει",
+    "πονάς"
+   ],
+   "pos": "verb",
+   "en": "to hurt; to ache",
+   "tr": "ağrımak; acımak; acıtmak"
+  },
+  {
+   "el": "το πορτοφόλι",
+   "pos": "noun",
+   "en": "wallet; purse",
+   "tr": "cüzdan"
+  },
+  {
+   "el": "το ποτάμι",
+   "pos": "noun",
+   "en": "river",
+   "tr": "nehir; ırmak"
+  },
+  {
+   "el": "ποτέ",
+   "pos": "adv",
+   "en": "never; ever",
+   "tr": "asla; hiçbir zaman"
+  },
+  {
+   "el": "το ποτήρι",
+   "forms": [
+    "ποτήρια"
+   ],
+   "pos": "noun",
+   "en": "glass",
+   "tr": "bardak"
+  },
+  {
+   "el": "ποτίζω",
+   "pos": "verb",
+   "en": "to water (plants, garden)",
+   "tr": "sulamak",
+   "forms": [
+    "ποτίζουμε"
+   ]
+  },
+  {
+   "el": "το Πουκάμισο",
+   "forms": [
+    "πουκάμισα"
+   ],
+   "pos": "noun",
+   "en": "shirt",
+   "tr": "gömlek"
+  },
+  {
+   "el": "πουλάω",
+   "pos": "verb",
+   "en": "to sell",
+   "tr": "satmak"
+  },
+  {
+   "el": "το Πουλόβερ",
+   "pos": "noun",
+   "en": "pullover; sweater",
+   "tr": "kazak; süveter"
+  },
+  {
+   "el": "πού",
+   "pos": "adv",
+   "en": "where",
+   "tr": "nerede; nereye"
+  },
+  {
+   "el": "το πράγμα",
+   "forms": [
+    "πράγματα"
+   ],
+   "pos": "noun",
+   "en": "thing; stuff",
+   "tr": "şey; eşya"
+  },
+  {
+   "el": "το πράσινο",
+   "pos": "noun",
+   "en": "green; greenery",
+   "tr": "yeşil; yeşillik"
+  },
+  {
+   "el": "πρέπει",
+   "forms": [
+    "έπρεπε"
+   ],
+   "pos": "verb",
+   "en": "must; have to; should",
+   "tr": "gerekmek; -meli"
+  },
+  {
+   "el": "πρήζομαι",
+   "pos": "verb",
+   "en": "swelled up, got swollen",
+   "tr": "şişti",
+   "forms": [
+    "πρήστηκε",
+    "πρηστούν"
+   ]
+  },
+  {
+   "el": "πριν",
+   "pos": "adv",
+   "en": "before; ago",
+   "tr": "önce; -meden önce"
+  },
+  {
+   "el": "προς",
+   "pos": "preposition",
+   "en": "towards; to",
+   "tr": "-e doğru; -e"
+  },
+  {
+   "el": "προσέχω",
+   "forms": [
+    "προσέχετε",
+    "προσέχουμε",
+    "προσέχουν",
+    "πρόσεχε"
+   ],
+   "pos": "verb",
+   "en": "to pay attention; to be careful; to look after",
+   "tr": "dikkat etmek; fark etmek; bakmak"
+  },
+  {
+   "el": "η προσοχή",
+   "pos": "noun",
+   "en": "attention; care",
+   "tr": "dikkat"
+  },
+  {
+   "el": "προσπαθώ",
+   "forms": [
+    "προσπαθήσω"
+   ],
+   "pos": "verb",
+   "en": "to try",
+   "tr": "çalışmak; uğraşmak"
+  },
+  {
+   "el": "ο προστάτης",
+   "pos": "noun",
+   "en": "protector",
+   "tr": "koruyucu, hami"
+  },
+  {
+   "el": "η προστασία",
+   "pos": "noun",
+   "en": "protection",
+   "tr": "koruma"
+  },
+  {
+   "el": "το προσωπικό",
+   "pos": "noun",
+   "en": "staff; personnel",
+   "tr": "personel"
+  },
+  {
+   "el": "προσωπικός",
+   "forms": [
+    "προσωπική"
+   ],
+   "pos": "adj",
+   "en": "personal",
+   "tr": "kişisel; şahsi"
+  },
+  {
+   "el": "προτείνω",
+   "forms": [
+    "προτείνει",
+    "προτείνετε"
+   ],
+   "pos": "verb",
+   "en": "to suggest; to propose",
+   "tr": "önermek; teklif etmek"
+  },
+  {
+   "el": "προτιμώ",
+   "forms": [
+    "προτιμούν",
+    "προτιμήσουν"
+   ],
+   "pos": "verb",
+   "en": "to prefer",
+   "tr": "tercih etmek"
+  },
+  {
+   "el": "προφορικός",
+   "forms": [
+    "προφορικού"
+   ],
+   "pos": "adj",
+   "en": "oral; spoken",
+   "tr": "sözlü"
+  },
+  {
+   "el": "το πρωί",
+   "pos": "noun",
+   "en": "morning",
+   "tr": "sabah"
+  },
+  {
+   "el": "το πρωινό",
+   "pos": "noun",
+   "en": "breakfast; morning",
+   "tr": "kahvaltı; sabah vakti"
+  },
+  {
+   "el": "πρωινός",
+   "forms": [
+    "πρωινή"
+   ],
+   "pos": "adj",
+   "en": "morning (adj.)",
+   "tr": "sabah; sabahki"
+  },
+  {
+   "el": "το πρόβλημα",
+   "forms": [
+    "προβλήματα"
+   ],
+   "pos": "noun",
+   "en": "problem",
+   "tr": "sorun; problem"
+  },
+  {
+   "el": "το πρόγραμμα",
+   "pos": "noun",
+   "en": "programme; schedule; program",
+   "tr": "program"
+  },
+  {
+   "el": "η πρόσκληση",
+   "pos": "noun",
+   "en": "invitation; call",
+   "tr": "davet; davetiye; çağrı"
+  },
+  {
+   "el": "το πρόσωπο",
+   "pos": "noun",
+   "en": "face; person",
+   "tr": "yüz; kişi"
+  },
+  {
+   "el": "η πρόταση",
+   "forms": [
+    "προτάσεις",
+    "προτάσεων",
+    "πρότασης"
+   ],
+   "pos": "noun",
+   "en": "suggestion; proposal; sentence",
+   "tr": "öneri; teklif; cümle"
+  },
+  {
+   "el": "πρότερος",
+   "forms": [
+    "προτέρων"
+   ],
+   "pos": "adj",
+   "en": "former; previous",
+   "tr": "önceki"
+  },
+  {
+   "el": "πρώτα",
+   "pos": "adv",
+   "en": "first; firstly",
+   "tr": "önce; ilk olarak"
+  },
+  {
+   "el": "πρώτον",
+   "pos": "adv",
+   "en": "firstly; first",
+   "tr": "birincisi; ilk olarak"
+  },
+  {
+   "el": "πρώτος",
+   "forms": [
+    "πρώτες",
+    "πρώτη",
+    "πρώτο"
+   ],
+   "pos": "adj",
+   "en": "first",
+   "tr": "birinci; ilk"
+  },
+  {
+   "el": "η πωλήτρια",
+   "pos": "noun",
+   "en": "saleswoman; shop assistant",
+   "tr": "kadın satıcı; tezgâhtar"
+  },
+  {
+   "el": "το πόδι",
+   "pos": "noun",
+   "en": "foot; leg",
+   "tr": "ayak; bacak"
+  },
+  {
+   "el": "το πόδια",
+   "pos": "noun",
+   "en": "feet; legs",
+   "tr": "ayaklar; bacaklar"
+  },
+  {
+   "el": "η Πόλη",
+   "forms": [
+    "πόλεις",
+    "πόλεων",
+    "πόλης"
+   ],
+   "pos": "noun",
+   "en": "Istanbul; Constantinople",
+   "tr": "İstanbul"
+  },
+  {
+   "el": "η πόρτα",
+   "pos": "noun",
+   "en": "door",
+   "tr": "kapı"
+  },
+  {
+   "el": "πόσο",
+   "pos": "adv",
+   "en": "how much; how",
+   "tr": "ne kadar"
+  },
+  {
+   "el": "πόσοι",
+   "pos": "pronoun",
+   "en": "how many",
+   "tr": "kaç; kaç kişi"
+  },
+  {
+   "el": "πόσος",
+   "forms": [
+    "πόσα",
+    "πόσες",
+    "πόση",
+    "πόσους",
+    "πόσων"
+   ],
+   "pos": "pronoun",
+   "en": "how much; how many",
+   "tr": "kaç; ne kadar"
+  },
+  {
+   "el": "το πόστο",
+   "pos": "noun",
+   "en": "post, work station",
+   "tr": "görev yeri, iş başı"
+  },
+  {
+   "el": "πότε",
+   "pos": "adv",
+   "en": "when",
+   "tr": "ne zaman"
+  },
+  {
+   "el": "ο πύργος",
+   "pos": "noun",
+   "en": "tower; castle; rook",
+   "tr": "kule; şato; kale (satranç)"
+  },
+  {
+   "el": "πώς",
+   "pos": "adv",
+   "en": "how",
+   "tr": "nasıl"
+  },
+  {
+   "el": "το ρήμα",
+   "forms": [
+    "ρήματα"
+   ],
+   "pos": "noun",
+   "en": "verb",
+   "tr": "fiil"
+  },
+  {
+   "el": "η ρίγανη",
+   "pos": "noun",
+   "en": "oregano",
+   "tr": "kekik"
+  },
+  {
+   "el": "ρίχνω",
+   "forms": [
+    "ρίχνει",
+    "ρίχνουμε"
+   ],
+   "pos": "verb",
+   "en": "throw; drop; pour",
+   "tr": "atmak; düşürmek; dökmek"
+  },
+  {
+   "el": "το ραδιόφωνο",
+   "pos": "noun",
+   "en": "radio",
+   "tr": "radyo"
+  },
+  {
+   "el": "το ραντεβού",
+   "pos": "noun",
+   "en": "appointment; date; meeting",
+   "tr": "randevu; buluşma"
+  },
+  {
+   "el": "το ρεύμα",
+   "forms": [
+    "ρεύματος"
+   ],
+   "pos": "noun",
+   "en": "electricity; current; draught",
+   "tr": "elektrik; akım; cereyan"
+  },
+  {
+   "el": "το ρούχο",
+   "forms": [
+    "ρούχα"
+   ],
+   "pos": "noun",
+   "en": "garment; clothes",
+   "tr": "giysi; kıyafet"
+  },
+  {
+   "el": "το ρυζόγαλο",
+   "pos": "noun",
+   "en": "rice pudding",
+   "tr": "sütlaç"
+  },
+  {
+   "el": "ρωτώ",
+   "forms": [
+    "ρωτάει",
+    "ρωτήσει",
+    "ρωτήσω",
+    "ρώτησα",
+    "ρώτησε"
+   ],
+   "pos": "verb",
+   "en": "ask",
+   "tr": "sormak"
+  },
+  {
+   "el": "η ρόδα",
+   "forms": [
+    "ρόδες"
+   ],
+   "pos": "noun",
+   "en": "wheel",
+   "tr": "tekerlek"
+  },
+  {
+   "el": "το ρύζι",
+   "pos": "noun",
+   "en": "rice",
+   "tr": "pirinç; pilav"
+  },
+  {
+   "el": "το Σάββατο",
+   "pos": "noun",
+   "en": "Saturday",
+   "tr": "cumartesi"
+  },
+  {
+   "el": "η σάλτσα",
+   "pos": "noun",
+   "en": "sauce",
+   "tr": "sos; salça"
+  },
+  {
+   "el": "το σάντουιτς",
+   "pos": "noun",
+   "en": "sandwich",
+   "tr": "sandviç"
+  },
+  {
+   "el": "σήμερα",
+   "pos": "adv",
+   "en": "today",
+   "tr": "bugün"
+  },
+  {
+   "el": "σίγουρα",
+   "pos": "adv",
+   "en": "surely; definitely",
+   "tr": "kesinlikle; mutlaka"
+  },
+  {
+   "el": "σίγουρος",
+   "pos": "adj",
+   "en": "sure; certain; safe",
+   "tr": "emin; kesin; güvenli"
+  },
+  {
+   "el": "η σακούλα",
+   "forms": [
+    "σακούλες"
+   ],
+   "pos": "noun",
+   "en": "bag (plastic or paper)",
+   "tr": "poşet; torba"
+  },
+  {
+   "el": "η σαλάτα",
+   "forms": [
+    "σαλάτες"
+   ],
+   "pos": "noun",
+   "en": "salad",
+   "tr": "salata"
+  },
+  {
+   "el": "το Σαλόνι",
+   "pos": "noun",
+   "en": "living room; lounge",
+   "tr": "salon; oturma odası"
+  },
+  {
+   "el": "σαν",
+   "pos": "conjunction",
+   "en": "like; as",
+   "tr": "gibi"
+  },
+  {
+   "el": "σαράντα",
+   "pos": "numeral",
+   "en": "forty",
+   "tr": "kırk"
+  },
+  {
+   "el": "σβήνω",
+   "forms": [
+    "σβήνουμε"
+   ],
+   "pos": "verb",
+   "en": "put out; switch off; erase",
+   "tr": "söndürmek; kapatmak; silmek"
+  },
+  {
+   "el": "Σε",
+   "pos": "preposition",
+   "en": "in, at; to",
+   "tr": "-de, -da; -e, -a"
+  },
+  {
+   "el": "η σειρά",
+   "pos": "noun",
+   "en": "row; turn; series",
+   "tr": "sıra; dizi"
+  },
+  {
+   "el": "η σελίδα",
+   "forms": [
+    "σελίδες"
+   ],
+   "pos": "noun",
+   "en": "page",
+   "tr": "sayfa"
+  },
+  {
+   "el": "το σεμινάριο",
+   "pos": "noun",
+   "en": "seminar; course",
+   "tr": "seminer"
+  },
+  {
+   "el": "η σερβιτόρα",
+   "pos": "noun",
+   "en": "waitress",
+   "tr": "kadın garson"
+  },
+  {
+   "el": "σηκώνομαι",
+   "pos": "verb",
+   "en": "get up; stand up",
+   "tr": "kalkmak; ayağa kalkmak"
+  },
+  {
+   "el": "σηκώνω",
+   "pos": "verb",
+   "en": "lift; raise",
+   "tr": "kaldırmak"
+  },
+  {
+   "el": "σημαίνω",
+   "forms": [
+    "σημαίνει"
+   ],
+   "pos": "verb",
+   "en": "mean; signify",
+   "tr": "anlamına gelmek"
+  },
+  {
+   "el": "σημαντικός",
+   "forms": [
+    "σημαντική",
+    "σημαντικό"
+   ],
+   "pos": "adj",
+   "en": "important; significant",
+   "tr": "önemli"
+  },
+  {
+   "el": "σημειώνω",
+   "pos": "verb",
+   "en": "note down; mark; record",
+   "tr": "not etmek; işaretlemek; kaydetmek"
+  },
+  {
+   "el": "σιγά",
+   "pos": "adv",
+   "en": "slowly; quietly",
+   "tr": "yavaşça; alçak sesle"
+  },
+  {
+   "el": "το σινεμά",
+   "pos": "noun",
+   "en": "cinema; movies",
+   "tr": "sinema"
+  },
+  {
+   "el": "σκέφτομαι",
+   "forms": [
+    "σκέφτεσαι",
+    "σκέφτηκα",
+    "σκεφτείτε"
+   ],
+   "pos": "verb",
+   "en": "think; consider",
+   "tr": "düşünmek"
+  },
+  {
+   "el": "το σκοτάδι",
+   "pos": "noun",
+   "en": "darkness; dark",
+   "tr": "karanlık"
+  },
+  {
+   "el": "ο σκύλος",
+   "forms": [
+    "σκύλο"
+   ],
+   "pos": "noun",
+   "en": "dog",
+   "tr": "köpek"
+  },
+  {
+   "el": "σοβαρά",
+   "pos": "adv",
+   "en": "seriously",
+   "tr": "ciddi şekilde; cidden"
+  },
+  {
+   "el": "σοβαρός",
+   "forms": [
+    "σοβαρό"
+   ],
+   "pos": "adj",
+   "en": "serious; severe",
+   "tr": "ciddi; ağır"
+  },
+  {
+   "el": "η σοκολάτα",
+   "pos": "noun",
+   "en": "chocolate",
+   "tr": "çikolata"
+  },
+  {
+   "el": "η σούπα",
+   "pos": "noun",
+   "en": "soup",
+   "tr": "çorba"
+  },
+  {
+   "el": "σούπερ",
+   "pos": "adj",
+   "en": "super; great",
+   "tr": "süper; harika"
+  },
+  {
+   "el": "σπάω",
+   "forms": [
+    "έσπασε"
+   ],
+   "pos": "verb",
+   "en": "break",
+   "tr": "kırmak; kırılmak"
+  },
+  {
+   "el": "το σπίτι",
+   "forms": [
+    "σπίτια",
+    "σπιτιού"
+   ],
+   "pos": "noun",
+   "en": "house; home",
+   "tr": "ev"
+  },
+  {
+   "el": "η σπουδή",
+   "forms": [
+    "σπουδών"
+   ],
+   "pos": "noun",
+   "en": "study; haste",
+   "tr": "inceleme; acele"
+  },
+  {
+   "el": "η στάμνα",
+   "pos": "noun",
+   "en": "clay water jug, pitcher",
+   "tr": "testi"
+  },
+  {
+   "el": "στέλνω",
+   "forms": [
+    "στέλνει",
+    "στέλνουν",
+    "στείλτε",
+    "στείλω"
+   ],
+   "pos": "verb",
+   "en": "send",
+   "tr": "göndermek"
+  },
+  {
+   "el": "ο σταθμός",
+   "forms": [
+    "σταθμό"
+   ],
+   "pos": "noun",
+   "en": "station; milestone",
+   "tr": "istasyon; kanal; dönüm noktası"
+  },
+  {
+   "el": "σταματάω",
+   "forms": [
+    "σταμάτησα",
+    "σταμάτησε",
+    "σταματήσει"
+   ],
+   "pos": "verb",
+   "en": "stop; quit",
+   "tr": "durmak; durdurmak; bırakmak"
+  },
+  {
+   "el": "στενοχωριέμαι",
+   "forms": [
+    "στενοχωρήθηκε"
+   ],
+   "pos": "verb",
+   "en": "be upset; worry",
+   "tr": "üzülmek"
+  },
+  {
+   "el": "το στενό",
+   "pos": "noun",
+   "en": "side street; strait",
+   "tr": "dar sokak; boğaz"
+  },
+  {
+   "el": "η στιγμή",
+   "pos": "noun",
+   "en": "moment",
+   "tr": "an"
+  },
+  {
+   "el": "το στοιχεία",
+   "pos": "noun",
+   "en": "details; data; evidence",
+   "tr": "bilgiler; veriler"
+  },
+  {
+   "el": "το στομάχι",
+   "pos": "noun",
+   "en": "stomach",
+   "tr": "mide"
+  },
+  {
+   "el": "η στροφή",
+   "pos": "noun",
+   "en": "bend; turn; stanza",
+   "tr": "viraj; dönüş; kıta"
+  },
+  {
+   "el": "η συγγνώμη",
+   "pos": "noun",
+   "en": "apology; sorry; excuse me",
+   "tr": "özür; affedersiniz"
+  },
+  {
+   "el": "συγχωρώ",
+   "forms": [
+    "συγχωρείτε"
+   ],
+   "pos": "verb",
+   "en": "to forgive; to excuse",
+   "tr": "affetmek; bağışlamak"
+  },
+  {
+   "el": "η συζήτηση",
+   "pos": "noun",
+   "en": "discussion; conversation",
+   "tr": "tartışma; sohbet"
+  },
+  {
+   "el": "συμβαίνω",
+   "forms": [
+    "συμβαίνει"
+   ],
+   "pos": "verb",
+   "en": "to happen; to occur",
+   "tr": "olmak; meydana gelmek"
+  },
+  {
+   "el": "συμπληρώνω",
+   "pos": "verb",
+   "en": "to fill in; to complete; to add",
+   "tr": "doldurmak; tamamlamak"
+  },
+  {
+   "el": "συμφωνώ",
+   "pos": "verb",
+   "en": "to agree",
+   "tr": "aynı fikirde olmak; anlaşmak"
+  },
+  {
+   "el": "η συνέντευξη",
+   "pos": "noun",
+   "en": "interview",
+   "tr": "röportaj; mülakat"
+  },
+  {
+   "el": "η συνέχεια",
+   "pos": "noun",
+   "en": "continuation; continuity",
+   "tr": "devam; süreklilik"
+  },
+  {
+   "el": "η συνήθεια",
+   "pos": "noun",
+   "en": "habit; custom",
+   "tr": "alışkanlık; âdet"
+  },
+  {
+   "el": "συνήθως",
+   "pos": "adv",
+   "en": "usually",
+   "tr": "genellikle"
+  },
+  {
+   "el": "συναντιέμαι",
+   "forms": [
+    "συναντηθούμε"
+   ],
+   "pos": "verb",
+   "en": "to meet (each other)",
+   "tr": "buluşmak; karşılaşmak"
+  },
+  {
+   "el": "συνδέω",
+   "pos": "verb",
+   "en": "to connect; to link",
+   "tr": "bağlamak; ilişkilendirmek"
+  },
+  {
+   "el": "το συνεργείο",
+   "pos": "noun",
+   "en": "repair garage; work crew",
+   "tr": "tamirhane; ekip"
+  },
+  {
+   "el": "συνεχής",
+   "pos": "adj",
+   "en": "continuous; constant",
+   "tr": "sürekli; kesintisiz"
+  },
+  {
+   "el": "συνεχίζω",
+   "pos": "verb",
+   "en": "to continue; to carry on",
+   "tr": "devam etmek; sürdürmek"
+  },
+  {
+   "el": "συνεχώς",
+   "pos": "adv",
+   "en": "constantly; all the time",
+   "tr": "sürekli; durmadan"
+  },
+  {
+   "el": "συνηθισμένος",
+   "forms": [
+    "συνηθισμένη"
+   ],
+   "pos": "adj",
+   "en": "usual; ordinary; accustomed",
+   "tr": "alışılmış; sıradan; alışkın"
+  },
+  {
+   "el": "συνταξιούχος",
+   "pos": "noun",
+   "en": "pensioner; retired person",
+   "tr": "emekli"
+  },
+  {
+   "el": "συχνά",
+   "pos": "adv",
+   "en": "often; frequently",
+   "tr": "sık sık; çoğu kez"
+  },
+  {
+   "el": "συχνός",
+   "pos": "adj",
+   "en": "frequent",
+   "tr": "sık"
+  },
+  {
+   "el": "το σχέδιο",
+   "pos": "noun",
+   "en": "plan; drawing; design",
+   "tr": "plan; çizim; desen"
+  },
+  {
+   "el": "σχεδόν",
+   "pos": "adv",
+   "en": "almost; nearly",
+   "tr": "neredeyse; hemen hemen"
+  },
+  {
+   "el": "σχετικά",
+   "pos": "adv",
+   "en": "relatively; regarding",
+   "tr": "nispeten; ilgili olarak"
+  },
+  {
+   "el": "το σχολείο",
+   "forms": [
+    "σχολεία",
+    "σχολείου"
+   ],
+   "pos": "noun",
+   "en": "school",
+   "tr": "okul"
+  },
+  {
+   "el": "σωστά",
+   "pos": "adv",
+   "en": "correctly; right",
+   "tr": "doğru; doğru şekilde"
+  },
+  {
+   "el": "σωστός",
+   "forms": [
+    "σωστές",
+    "σωστή",
+    "σωστό"
+   ],
+   "pos": "adj",
+   "en": "correct; right",
+   "tr": "doğru"
+  },
+  {
+   "el": "σύμφωνα",
+   "pos": "adv",
+   "en": "according (to); in accordance",
+   "tr": "-e göre; uyarınca"
+  },
+  {
+   "el": "το σύννεφο",
+   "pos": "noun",
+   "en": "cloud",
+   "tr": "bulut"
+  },
+  {
+   "el": "σύντομα",
+   "pos": "adv",
+   "en": "soon; briefly",
+   "tr": "yakında; kısaca"
+  },
+  {
+   "el": "το σύστημα",
+   "pos": "noun",
+   "en": "system",
+   "tr": "sistem; düzen"
+  },
+  {
+   "el": "το σώμα",
+   "pos": "noun",
+   "en": "body; corps",
+   "tr": "vücut; beden; kurul"
+  },
+  {
+   "el": "η τάξη",
+   "forms": [
+    "τάξης"
+   ],
+   "pos": "noun",
+   "en": "class; classroom; order",
+   "tr": "sınıf; düzen"
+  },
+  {
+   "el": "τέλεια",
+   "pos": "adv",
+   "en": "perfectly; great",
+   "tr": "mükemmel; harika"
+  },
+  {
+   "el": "τέλειος",
+   "pos": "adj",
+   "en": "perfect; excellent",
+   "tr": "mükemmel; kusursuz"
+  },
+  {
+   "el": "το τέλος",
+   "pos": "noun",
+   "en": "end; fee, duty",
+   "tr": "son; harç, vergi"
+  },
+  {
+   "el": "τέσσερις",
+   "forms": [
+    "τέσσερα",
+    "τεσσάρων"
+   ],
+   "pos": "numeral",
+   "en": "four",
+   "tr": "dört"
+  },
+  {
+   "el": "το τέταρτο",
+   "pos": "noun",
+   "en": "quarter; quarter of an hour",
+   "tr": "çeyrek; on beş dakika"
+  },
+  {
+   "el": "τέτοιος",
+   "forms": [
+    "τέτοια",
+    "τέτοιες",
+    "τέτοιο",
+    "τέτοιους",
+    "τέτοιον"
+   ],
+   "pos": "pronoun",
+   "en": "such; of this kind",
+   "tr": "böyle; öyle; bu tür"
+  },
+  {
+   "el": "τίποτα",
+   "pos": "pronoun",
+   "en": "nothing; anything",
+   "tr": "hiçbir şey; bir şey"
+  },
+  {
+   "el": "ο τίτλος",
+   "forms": [
+    "τίτλο"
+   ],
+   "pos": "noun",
+   "en": "title; heading",
+   "tr": "başlık; unvan"
+  },
+  {
+   "el": "η ταινία",
+   "pos": "noun",
+   "en": "film, movie; tape, strip",
+   "tr": "film; şerit, bant"
+  },
+  {
+   "el": "ταιριάζω",
+   "forms": [
+    "ταιριάζει"
+   ],
+   "pos": "verb",
+   "en": "to match; to suit; to go with",
+   "tr": "uymak; yakışmak; eşleştirmek"
+  },
+  {
+   "el": "η ταλαιπωρία",
+   "pos": "noun",
+   "en": "hassle; hardship; inconvenience",
+   "tr": "sıkıntı; eziyet; zahmet"
+  },
+  {
+   "el": "ταλαιπωρούμαι",
+   "pos": "verb",
+   "en": "you have a hard time, are put to trouble",
+   "tr": "eziyet çekiyorsun, zorlanıyorsun",
+   "forms": [
+    "ταλαιπωρείσαι",
+    "ταλαιπωρείστε",
+    "ταλαιπωρείται",
+    "ταλαιπωρούμαστε",
+    "ταλαιπωρούνται"
+   ]
+  },
+  {
+   "el": "ταλαιπωρώ",
+   "pos": "verb",
+   "en": "to trouble; to put through hardship",
+   "tr": "eziyet etmek; sıkıntı vermek"
+  },
+  {
+   "el": "το ταξί",
+   "pos": "noun",
+   "en": "taxi",
+   "tr": "taksi"
+  },
+  {
+   "el": "ταξιδεύω",
+   "forms": [
+    "ταξίδεψε",
+    "ταξιδέψετε",
+    "ταξιδεύουν"
+   ],
+   "pos": "verb",
+   "en": "to travel",
+   "tr": "seyahat etmek; yolculuk yapmak"
+  },
+  {
+   "el": "ο ταξιτζής",
+   "pos": "noun",
+   "en": "taxi driver",
+   "tr": "taksi şoförü"
+  },
+  {
+   "el": "η ταυτότητα",
+   "forms": [
+    "ταυτότητά"
+   ],
+   "pos": "noun",
+   "en": "identity; ID card",
+   "tr": "kimlik; kimlik kartı"
+  },
+  {
+   "el": "τελείως",
+   "pos": "adv",
+   "en": "completely; totally",
+   "tr": "tamamen; büsbütün"
+  },
+  {
+   "el": "τελειώνω",
+   "forms": [
+    "τελείωσε",
+    "τελειώνει",
+    "τελειώσει"
+   ],
+   "pos": "verb",
+   "en": "to finish; to end; to run out",
+   "tr": "bitirmek; bitmek; tükenmek"
+  },
+  {
+   "el": "τελευταίος",
+   "forms": [
+    "τελευταία",
+    "τελευταίο"
+   ],
+   "pos": "adj",
+   "en": "last; latest",
+   "tr": "son; sonuncu"
+  },
+  {
+   "el": "τελικά",
+   "pos": "adv",
+   "en": "in the end; finally",
+   "tr": "sonunda; nihayetinde"
+  },
+  {
+   "el": "τεμπέλης",
+   "pos": "adj",
+   "en": "lazy",
+   "tr": "tembel"
+  },
+  {
+   "el": "η Τετάρτη",
+   "pos": "noun",
+   "en": "Wednesday",
+   "tr": "çarşamba"
+  },
+  {
+   "el": "το Τζιν",
+   "pos": "noun",
+   "en": "jeans; gin",
+   "tr": "kot pantolon; cin"
+  },
+  {
+   "el": "ο τηλεφωνητής",
+   "forms": [
+    "τηλεφωνητή"
+   ],
+   "pos": "noun",
+   "en": "answering machine; telephone operator",
+   "tr": "telesekreter; santral memuru"
+  },
+  {
+   "el": "το τηλεφώνημα",
+   "pos": "noun",
+   "en": "phone call",
+   "tr": "telefon görüşmesi; arama"
+  },
+  {
+   "el": "η τηλεόραση",
+   "pos": "noun",
+   "en": "television",
+   "tr": "televizyon"
+  },
+  {
+   "el": "τι",
+   "pos": "pronoun",
+   "en": "what",
+   "tr": "ne"
+  },
+  {
+   "el": "το",
+   "pos": "article",
+   "en": "the; it",
+   "tr": "belirli artikel; onu"
+  },
+  {
+   "el": "τουλάχιστον",
+   "pos": "adv",
+   "en": "at least",
+   "tr": "en azından"
+  },
+  {
+   "el": "ο τουρίστας",
+   "forms": [
+    "τουρίστες"
+   ],
+   "pos": "noun",
+   "en": "tourist",
+   "tr": "turist"
+  },
+  {
+   "el": "το τρένο",
+   "pos": "noun",
+   "en": "train",
+   "tr": "tren"
+  },
+  {
+   "el": "τρέχω",
+   "forms": [
+    "τρέχει"
+   ],
+   "pos": "verb",
+   "en": "to run; to speed; to flow",
+   "tr": "koşmak; hız yapmak; akmak"
+  },
+  {
+   "el": "η Τρίτη",
+   "pos": "noun",
+   "en": "Tuesday",
+   "tr": "salı"
+  },
+  {
+   "el": "τρίτος",
+   "forms": [
+    "τρίτο"
+   ],
+   "pos": "adj",
+   "en": "third",
+   "tr": "üçüncü"
+  },
+  {
+   "el": "το τραγούδι",
+   "pos": "noun",
+   "en": "song",
+   "tr": "şarkı"
+  },
+  {
+   "el": "το τραπέζι",
+   "pos": "noun",
+   "en": "table",
+   "tr": "masa; sofra"
+  },
+  {
+   "el": "τρεις",
+   "forms": [
+    "τρία",
+    "τριών"
+   ],
+   "pos": "numeral",
+   "en": "three",
+   "tr": "üç"
+  },
+  {
+   "el": "τριάντα",
+   "pos": "numeral",
+   "en": "thirty",
+   "tr": "otuz"
+  },
+  {
+   "el": "τρώω",
+   "forms": [
+    "έτρωγαν",
+    "έφαγα",
+    "τρως",
+    "τρώγαμε",
+    "τρώει",
+    "τρώμε",
+    "τρώνε",
+    "τρώτε",
+    "φάγαμε",
+    "φάει",
+    "φάμε",
+    "φάνε",
+    "φάω",
+    "φας"
+   ],
+   "pos": "verb",
+   "en": "to eat",
+   "tr": "yemek"
+  },
+  {
+   "el": "το τσάι",
+   "pos": "noun",
+   "en": "tea",
+   "tr": "çay"
+  },
+  {
+   "el": "η τσάντα",
+   "pos": "noun",
+   "en": "bag; handbag",
+   "tr": "çanta"
+  },
+  {
+   "el": "το τυρί",
+   "pos": "noun",
+   "en": "cheese",
+   "tr": "peynir"
+  },
+  {
+   "el": "η τυρόπιτα",
+   "pos": "noun",
+   "en": "cheese pie",
+   "tr": "peynirli börek"
+  },
+  {
+   "el": "τόσο",
+   "pos": "adv",
+   "en": "so; so much",
+   "tr": "o kadar; bu kadar"
+  },
+  {
+   "el": "τόσος",
+   "forms": [
+    "τόσα",
+    "τόσες",
+    "τόση",
+    "τόσους"
+   ],
+   "pos": "pronoun",
+   "en": "so much; so many",
+   "tr": "bu kadar; o kadar çok"
+  },
+  {
+   "el": "τότε",
+   "pos": "adv",
+   "en": "then; at that time",
+   "tr": "o zaman; öyleyse"
+  },
+  {
+   "el": "ο τύπος",
+   "forms": [
+    "τύπο"
+   ],
+   "pos": "noun",
+   "en": "type; guy; the press",
+   "tr": "tip; tür; basın"
+  },
+  {
+   "el": "τώρα",
+   "pos": "adv",
+   "en": "now",
+   "tr": "şimdi"
+  },
+  {
+   "el": "υπάρχει",
+   "pos": "verb",
+   "en": "there is; exists",
+   "tr": "var"
+  },
+  {
+   "el": "υπάρχω",
+   "forms": [
+    "υπάρχουν",
+    "υπήρχαν",
+    "υπήρχε"
+   ],
+   "pos": "verb",
+   "en": "to exist; there is",
+   "tr": "var olmak; bulunmak"
+  },
+  {
+   "el": "υπέρ",
+   "pos": "preposition",
+   "en": "in favour of; for",
+   "tr": "lehinde; yanlısı"
+  },
+  {
+   "el": "υπέροχος",
+   "forms": [
+    "υπέροχα",
+    "υπέροχη",
+    "υπέροχο"
+   ],
+   "pos": "adj",
+   "en": "wonderful; superb",
+   "tr": "harika; muhteşem"
+  },
+  {
+   "el": "ο υπερσυντέλικος",
+   "pos": "noun",
+   "en": "pluperfect; past perfect",
+   "tr": "miş'li geçmişin hikayesi"
+  },
+  {
+   "el": "υπεύθυνος",
+   "forms": [
+    "υπεύθυνη"
+   ],
+   "pos": "adj",
+   "en": "responsible; in charge",
+   "tr": "sorumlu"
+  },
+  {
+   "el": "το υπνοδωμάτιο",
+   "forms": [
+    "υπνοδωμάτια"
+   ],
+   "pos": "noun",
+   "en": "bedroom",
+   "tr": "yatak odası"
+  },
+  {
+   "el": "ο φάκελος",
+   "forms": [
+    "φάκελο"
+   ],
+   "pos": "noun",
+   "en": "envelope; file; folder",
+   "tr": "zarf; dosya; klasör"
+  },
+  {
+   "el": "φέρνω",
+   "forms": [
+    "έφερα",
+    "έφεραν",
+    "έφερε",
+    "φέρε",
+    "φέρετε",
+    "φέρνει",
+    "φέρνουν",
+    "φέρτε",
+    "φέρω"
+   ],
+   "pos": "verb",
+   "en": "to bring",
+   "tr": "getirmek"
+  },
+  {
+   "el": "φέτος",
+   "pos": "adv",
+   "en": "this year",
+   "tr": "bu yıl"
+  },
+  {
+   "el": "η φίλη",
+   "forms": [
+    "φίλες"
+   ],
+   "pos": "noun",
+   "en": "female friend; girlfriend",
+   "tr": "kız arkadaş; arkadaş"
+  },
+  {
+   "el": "ο φίλος",
+   "forms": [
+    "φίλο",
+    "φίλοι",
+    "φίλους"
+   ],
+   "pos": "noun",
+   "en": "friend; boyfriend",
+   "tr": "arkadaş; dost; erkek arkadaş"
+  },
+  {
+   "el": "το φαγητό",
+   "forms": [
+    "φαγητά"
+   ],
+   "pos": "noun",
+   "en": "food; meal",
+   "tr": "yemek"
+  },
+  {
+   "el": "το φαρμακείο",
+   "pos": "noun",
+   "en": "pharmacy; chemist's",
+   "tr": "eczane"
+  },
+  {
+   "el": "φετινός",
+   "pos": "adj",
+   "en": "this year's",
+   "tr": "bu yılki",
+   "forms": [
+    "φετινό"
+   ]
+  },
+  {
+   "el": "φεύγω",
+   "forms": [
+    "έφυγα",
+    "έφυγαν",
+    "έφυγε",
+    "φεύγει",
+    "φεύγοντας",
+    "φύγαμε",
+    "φύγει",
+    "φύγετε",
+    "φύγουμε",
+    "φύγω"
+   ],
+   "pos": "verb",
+   "en": "to leave; to go away",
+   "tr": "gitmek; ayrılmak"
+  },
+  {
+   "el": "το φιλί",
+   "forms": [
+    "φιλιά"
+   ],
+   "pos": "noun",
+   "en": "kiss",
+   "tr": "öpücük"
+  },
+  {
+   "el": "φιλιέμαι",
+   "pos": "verb",
+   "en": "they kiss each other",
+   "tr": "öpüşüyorlar",
+   "forms": [
+    "φιλιούνται"
+   ]
+  },
+  {
+   "el": "η φοιτήτρια",
+   "pos": "noun",
+   "en": "university student (female)",
+   "tr": "üniversite öğrencisi (kız)"
+  },
+  {
+   "el": "ο φοιτητής",
+   "forms": [
+    "φοιτητές",
+    "φοιτητή"
+   ],
+   "pos": "noun",
+   "en": "university student",
+   "tr": "üniversite öğrencisi"
+  },
+  {
+   "el": "φοιτητικός",
+   "forms": [
+    "φοιτητική"
+   ],
+   "pos": "adj",
+   "en": "student (adj.)",
+   "tr": "öğrenciye ait; öğrenci"
+  },
+  {
+   "el": "η φορά",
+   "forms": [
+    "φορές"
+   ],
+   "pos": "noun",
+   "en": "time (occasion); direction",
+   "tr": "kez; defa; yön"
+  },
+  {
+   "el": "φοράω",
+   "forms": [
+    "φοράει",
+    "φοράμε",
+    "φορέσω",
+    "φόρεσα"
+   ],
+   "pos": "verb",
+   "en": "to wear; to put on",
+   "tr": "giymek; takmak"
+  },
+  {
+   "el": "το φορτηγό",
+   "pos": "noun",
+   "en": "truck; lorry",
+   "tr": "kamyon"
+  },
+  {
+   "el": "ο φούρνος",
+   "forms": [
+    "φούρνο"
+   ],
+   "pos": "noun",
+   "en": "oven; bakery",
+   "tr": "fırın"
+  },
+  {
+   "el": "η Φούστα",
+   "pos": "noun",
+   "en": "skirt",
+   "tr": "etek"
+  },
+  {
+   "el": "η φράση",
+   "forms": [
+    "φράσεις"
+   ],
+   "pos": "noun",
+   "en": "phrase; sentence",
+   "tr": "cümle; ifade"
+  },
+  {
+   "el": "φρέσκος",
+   "forms": [
+    "φρέσκο"
+   ],
+   "pos": "adj",
+   "en": "fresh; recent",
+   "tr": "taze"
+  },
+  {
+   "el": "το φρούτο",
+   "forms": [
+    "φρούτα"
+   ],
+   "pos": "noun",
+   "en": "fruit",
+   "tr": "meyve"
+  },
+  {
+   "el": "φτάνω",
+   "forms": [
+    "έφτασα",
+    "έφτασαν",
+    "έφτασε",
+    "φτάνει",
+    "φτάνοντας",
+    "φτάνουν",
+    "φτάσαμε",
+    "φτάσει",
+    "φτάσεις",
+    "φτάσουμε",
+    "φτάσουν",
+    "φτάσω"
+   ],
+   "pos": "verb",
+   "en": "to arrive; to reach; to be enough",
+   "tr": "varmak; ulaşmak; yetmek"
+  },
+  {
+   "el": "Φτηνό",
+   "pos": "adj",
+   "en": "cheap; inexpensive",
+   "tr": "ucuz"
+  },
+  {
+   "el": "φτιάχνω",
+   "forms": [
+    "έφτιαξε",
+    "φτιάξει",
+    "φτιάξω",
+    "φτιάχνει"
+   ],
+   "pos": "verb",
+   "en": "to make; to prepare; to fix",
+   "tr": "yapmak; hazırlamak; onarmak"
+  },
+  {
+   "el": "φυσάω",
+   "pos": "verb",
+   "en": "it is windy, the wind blows",
+   "tr": "rüzgâr esiyor",
+   "forms": [
+    "φυσάει",
+    "Φυσάει",
+    "φυσήξει",
+    "φυσούσε"
+   ]
+  },
+  {
+   "el": "φυσικά",
+   "pos": "adv",
+   "en": "of course; naturally",
+   "tr": "tabii ki; doğal olarak"
+  },
+  {
+   "el": "η φυσικοθεραπεία",
+   "pos": "noun",
+   "en": "physiotherapy",
+   "tr": "fizyoterapi",
+   "forms": [
+    "φυσικοθεραπείας"
+   ]
+  },
+  {
+   "el": "ο/η φυσικοθεραπευτής",
+   "pos": "noun",
+   "en": "physiotherapists",
+   "tr": "fizyoterapistler",
+   "forms": [
+    "φυσικοθεραπευτές"
+   ]
+  },
+  {
+   "el": "φωνάζω",
+   "pos": "verb",
+   "en": "to shout; to call",
+   "tr": "bağırmak; çağırmak"
+  },
+  {
+   "el": "το φως",
+   "forms": [
+    "φώτα"
+   ],
+   "pos": "noun",
+   "en": "light",
+   "tr": "ışık"
+  },
+  {
+   "el": "Φωτεινό",
+   "pos": "adj",
+   "en": "bright; luminous",
+   "tr": "aydınlık; parlak"
+  },
+  {
+   "el": "φωτεινός",
+   "forms": [
+    "φωτεινή"
+   ],
+   "pos": "adj",
+   "en": "bright; luminous",
+   "tr": "aydınlık; parlak"
+  },
+  {
+   "el": "η φωτιά",
+   "forms": [
+    "φωτιές"
+   ],
+   "pos": "noun",
+   "en": "fire",
+   "tr": "ateş; yangın"
+  },
+  {
+   "el": "το φωτοβολταϊκό",
+   "pos": "noun",
+   "en": "solar panels (photovoltaics)",
+   "tr": "güneş panelleri",
+   "forms": [
+    "φωτοβολταϊκά"
+   ]
+  },
+  {
+   "el": "χάνω",
+   "forms": [
+    "έχασα",
+    "χάσαμε",
+    "χάσει",
+    "χάσετε",
+    "χάσω"
+   ],
+   "pos": "verb",
+   "en": "to lose; to miss",
+   "tr": "kaybetmek; kaçırmak"
+  },
+  {
+   "el": "η χάρη",
+   "pos": "noun",
+   "en": "favour; grace",
+   "tr": "iyilik; zarafet"
+  },
+  {
+   "el": "το χέρι",
+   "pos": "noun",
+   "en": "hand; arm",
+   "tr": "el; kol"
+  },
+  {
+   "el": "το χέρια",
+   "pos": "noun",
+   "en": "hands; arms",
+   "tr": "eller; kollar"
+  },
+  {
+   "el": "χίλιοι",
+   "forms": [
+    "χίλια"
+   ],
+   "pos": "numeral",
+   "en": "one thousand",
+   "tr": "bin"
+  },
+  {
+   "el": "χαίρομαι",
+   "pos": "verb",
+   "en": "to be glad; to enjoy",
+   "tr": "sevinmek; memnun olmak"
+  },
+  {
+   "el": "χαίρω",
+   "pos": "verb",
+   "en": "to be glad",
+   "tr": "memnun olmak"
+  },
+  {
+   "el": "χαμηλός",
+   "forms": [
+    "χαμηλές"
+   ],
+   "pos": "adj",
+   "en": "low",
+   "tr": "alçak; düşük"
+  },
+  {
+   "el": "η χαρά",
+   "pos": "noun",
+   "en": "joy; delight",
+   "tr": "sevinç; neşe"
+  },
+  {
+   "el": "το χαρτί",
+   "forms": [
+    "χαρτιά"
+   ],
+   "pos": "noun",
+   "en": "paper; document",
+   "tr": "kâğıt; belge"
+  },
+  {
+   "el": "χειμωνιάτικος",
+   "pos": "adj",
+   "en": "winter (adj.)",
+   "tr": "kışlık",
+   "forms": [
+    "χειμωνιάτικα"
+   ]
+  },
+  {
+   "el": "ο χειμώνας",
+   "forms": [
+    "χειμώνα"
+   ],
+   "pos": "noun",
+   "en": "winter",
+   "tr": "kış"
+  },
+  {
+   "el": "χειρότερος",
+   "pos": "adj",
+   "en": "worse; worst",
+   "tr": "daha kötü; en kötü"
+  },
+  {
+   "el": "χθες",
+   "pos": "adv",
+   "en": "yesterday",
+   "tr": "dün"
+  },
+  {
+   "el": "το χιλιόμετρο",
+   "forms": [
+    "χιλιόμετρα"
+   ],
+   "pos": "noun",
+   "en": "kilometre",
+   "tr": "kilometre"
+  },
+  {
+   "el": "χιονίζω",
+   "forms": [
+    "χιονίσει"
+   ],
+   "pos": "verb",
+   "en": "to snow",
+   "tr": "kar yağmak"
+  },
+  {
+   "el": "ο χιονοπόλεμος",
+   "forms": [
+    "χιονοπόλεμο"
+   ],
+   "pos": "noun",
+   "en": "snowball fight",
+   "tr": "kartopu savaşı"
+  },
+  {
+   "el": "το χιόνι",
+   "pos": "noun",
+   "en": "snow",
+   "tr": "kar"
+  },
+  {
+   "el": "η χρέωση",
+   "pos": "noun",
+   "en": "charge; fee; debit",
+   "tr": "ücret; borçlandırma"
+  },
+  {
+   "el": "το χρήμα",
+   "forms": [
+    "χρήματα"
+   ],
+   "pos": "noun",
+   "en": "money",
+   "tr": "para"
+  },
+  {
+   "el": "χρησιμοποιώ",
+   "forms": [
+    "χρησιμοποιεί"
+   ],
+   "pos": "verb",
+   "en": "use",
+   "tr": "kullanmak"
+  },
+  {
+   "el": "η χρονιά",
+   "pos": "noun",
+   "en": "year",
+   "tr": "yıl; sene"
+  },
+  {
+   "el": "το χρόνια",
+   "pos": "noun",
+   "en": "years",
+   "tr": "yıllar; seneler"
+  },
+  {
+   "el": "ο χρόνος",
+   "forms": [
+    "χρονών",
+    "χρόνο",
+    "χρόνου"
+   ],
+   "pos": "noun",
+   "en": "time; year; tense",
+   "tr": "zaman; yıl"
+  },
+  {
+   "el": "το Χρώμα",
+   "forms": [
+    "χρώματα"
+   ],
+   "pos": "noun",
+   "en": "colour; paint",
+   "tr": "renk; boya"
+  },
+  {
+   "el": "χτενίζομαι",
+   "pos": "verb",
+   "en": "comb one's hair; have one's hair done",
+   "tr": "saçını taramak; saçını yaptırmak"
+  },
+  {
+   "el": "χτυπάω",
+   "forms": [
+    "χτυπούσε",
+    "χτύπησε"
+   ],
+   "pos": "verb",
+   "en": "hit; knock; ring",
+   "tr": "vurmak; çalmak; çarpmak"
+  },
+  {
+   "el": "ο χωματόδρομος",
+   "pos": "noun",
+   "en": "dirt road",
+   "tr": "toprak yol",
+   "forms": [
+    "χωματόδρομο"
+   ]
+  },
+  {
+   "el": "το χωράφι",
+   "forms": [
+    "χωράφια"
+   ],
+   "pos": "noun",
+   "en": "field (farmland)",
+   "tr": "tarla"
+  },
+  {
+   "el": "χωράω",
+   "pos": "verb",
+   "en": "we fitted (there was room for us)",
+   "tr": "sığıyorduk",
+   "forms": [
+    "χωρούσαμε"
+   ]
+  },
+  {
+   "el": "χωρίζω",
+   "pos": "verb",
+   "en": "separate; divide; split up",
+   "tr": "ayırmak; bölmek; boşanmak"
+  },
+  {
+   "el": "χωρίς",
+   "pos": "preposition",
+   "en": "without",
+   "tr": "-sız; olmadan"
+  },
+  {
+   "el": "χωριάτικος",
+   "forms": [
+    "χωριάτικη"
+   ],
+   "pos": "adj",
+   "en": "village-style; rustic",
+   "tr": "köy usulü; köye ait"
+  },
+  {
+   "el": "χωριστά",
+   "pos": "adv",
+   "en": "separately",
+   "tr": "ayrı olarak, ayrıca"
+  },
+  {
+   "el": "το χόρτο",
+   "forms": [
+    "χόρτα"
+   ],
+   "pos": "noun",
+   "en": "grass; herb",
+   "tr": "ot; çimen"
+  },
+  {
+   "el": "η χώρα",
+   "forms": [
+    "χώρας"
+   ],
+   "pos": "noun",
+   "en": "country",
+   "tr": "ülke"
+  },
+  {
+   "el": "το ψάρι",
+   "forms": [
+    "ψάρια"
+   ],
+   "pos": "noun",
+   "en": "fish",
+   "tr": "balık"
+  },
+  {
+   "el": "ψάχνω",
+   "forms": [
+    "ψάχνει",
+    "ψάχνετε",
+    "ψάχνουμε"
+   ],
+   "pos": "verb",
+   "en": "look for; search",
+   "tr": "aramak"
+  },
+  {
+   "el": "το ψαράκι",
+   "pos": "noun",
+   "en": "fish (to eat; affectionate diminutive), a nice bit of fish",
+   "tr": "balık (yemek olarak; sevimli küçültme), balıkçık"
+  },
+  {
+   "el": "η ψαροταβέρνα",
+   "pos": "noun",
+   "en": "fish taverna, seafood restaurant",
+   "tr": "balık lokantası, balık tavernası"
+  },
+  {
+   "el": "ψηλά",
+   "pos": "adv",
+   "en": "high; up high",
+   "tr": "yüksekte; yukarıda"
+  },
+  {
+   "el": "το ψυγείο",
+   "pos": "noun",
+   "en": "fridge; refrigerator",
+   "tr": "buzdolabı"
+  },
+  {
+   "el": "το ψωμί",
+   "pos": "noun",
+   "en": "bread",
+   "tr": "ekmek"
+  },
+  {
+   "el": "ψωνίζω",
+   "pos": "verb",
+   "en": "shop; buy",
+   "tr": "alışveriş yapmak; satın almak"
+  },
+  {
+   "el": "ωραία",
+   "pos": "adv",
+   "en": "nicely; fine; great",
+   "tr": "güzel; tamam"
+  },
+  {
+   "el": "ωραίος",
+   "forms": [
+    "ωραίο"
+   ],
+   "pos": "adj",
+   "en": "nice; beautiful",
+   "tr": "güzel; hoş"
+  },
+  {
+   "el": "ως",
+   "pos": "preposition",
+   "en": "until; up to; as",
+   "tr": "-e kadar; olarak"
+  },
+  {
+   "el": "όλοι",
+   "pos": "pronoun",
+   "en": "everyone; all",
+   "tr": "herkes; hepsi"
+  },
+  {
+   "el": "όμορφος",
+   "forms": [
+    "όμορφη",
+    "όμορφο"
+   ],
+   "pos": "adj",
+   "en": "beautiful; handsome",
+   "tr": "güzel; yakışıklı"
+  },
+  {
+   "el": "όμως",
+   "pos": "conjunction",
+   "en": "but; however",
+   "tr": "ama; fakat; ancak"
+  },
+  {
+   "el": "όποιος",
+   "forms": [
+    "όποιον"
+   ],
+   "pos": "pronoun",
+   "en": "whoever; whichever",
+   "tr": "her kim; hangisi olursa"
+  },
+  {
+   "el": "όπου",
+   "pos": "adv",
+   "en": "where; wherever",
+   "tr": "-diği yer; her nerede"
+  },
+  {
+   "el": "όπως",
+   "pos": "conjunction",
+   "en": "as; like",
+   "tr": "gibi; -diği gibi"
+  },
+  {
+   "el": "όσα",
+   "pos": "pronoun",
+   "en": "all that; as many as",
+   "tr": "ne kadar … varsa; -dıklarının hepsi"
+  },
+  {
+   "el": "όσο",
+   "pos": "conjunction",
+   "en": "as long as; while; as much as",
+   "tr": "-diği sürece; -diği kadar"
+  },
+  {
+   "el": "όσος",
+   "forms": [
+    "όσες",
+    "όση",
+    "όσοι",
+    "όσους"
+   ],
+   "pos": "pronoun",
+   "en": "as much as; as many as; all who",
+   "tr": "-diği kadar; olanlar"
+  },
+  {
+   "el": "το όσπρια",
+   "pos": "noun",
+   "en": "pulses; legumes",
+   "tr": "baklagiller; bakliyat"
+  },
+  {
+   "el": "όταν",
+   "pos": "conjunction",
+   "en": "when; whenever",
+   "tr": "-dığında; -ince"
+  },
+  {
+   "el": "ότι",
+   "pos": "conjunction",
+   "en": "that",
+   "tr": "-dığı; ki"
+  },
+  {
+   "el": "όχι",
+   "pos": "particle",
+   "en": "no; not",
+   "tr": "hayır; değil"
+  },
+  {
+   "el": "ύστερα",
+   "pos": "adv",
+   "en": "then; afterwards",
+   "tr": "sonra"
+  },
+  {
+   "el": "το ύφασμα",
+   "pos": "noun",
+   "en": "fabric; cloth",
+   "tr": "kumaş"
+  },
+  {
+   "el": "το ύψος",
+   "pos": "noun",
+   "en": "height",
+   "tr": "yükseklik; boy"
+  },
+  {
+   "el": "η ώρα",
+   "forms": [
+    "ώρες"
+   ],
+   "pos": "noun",
+   "en": "hour; time",
+   "tr": "saat; zaman"
+  },
+  {
+   "el": "ώσπου",
+   "pos": "conjunction",
+   "en": "until",
+   "tr": "-ene kadar"
+  },
+  {
+   "el": "ο/η φυσικοθεραπευτής",
+   "pos": "noun",
+   "en": "physiotherapist",
+   "tr": "fizyoterapist",
+   "forms": [
+    "φυσικοθεραπευτής"
+   ]
+  }
+ ],
+ "names": {
+  "Έδεσσα": "place",
+  "Αλκυόνη": "place",
+  "Αμβούργο": "place",
+  "Αργυρώ": "person",
+  "Αργυρώς": "Αργυρώ",
+  "Βερολίνο": "place",
+  "Βλάχου": "person",
+  "Γιάννενα": "place",
+  "Δάφνη": "person",
+  "Εγλυκάδα": "place",
+  "Ζαρουχλέικα": "place",
+  "Ηγουμενίτσα": "place",
+  "Θάλεια": "person",
+  "Καντούνι": "place",
+  "Λάρνακα": "place",
+  "Λένα": "person",
+  "Λένας": "Λένα",
+  "Λεμεσός": "place",
+  "Λεμεσό": "Λεμεσός",
+  "Λευκωσία": "place",
+  "Μάρθα": "person",
+  "Μαρμαρίδα": "place",
+  "Μικρολίμανο": "place",
+  "Μπάλα": "place",
+  "Μυρτώ": "person",
+  "Μυρτώς": "Μυρτώ",
+  "Πάρνηθα": "place",
+  "Πάτμος": "place",
+  "Πάτμο": "Πάτμος",
+  "Προύσα": "place",
+  "Ράνια": "person",
+  "Σπιανάδα": "place",
+  "Τερψιθέα": "place",
+  "Τσιμισκής": "place",
+  "Τσιμισκή": "Τσιμισκής",
+  "Πασαλιμάνι": "place",
+  "Ρότερνταμ": "place",
+  "Φρούριο": "place"
+ }
+}

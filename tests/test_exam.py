@@ -56,7 +56,8 @@ def _attempt(conn, key, score, day: date, kind="daily", correct=None):
 
 def test_both_blueprints_load_and_add_up():
     bps = exams.load_blueprints()
-    assert set(bps) == {"a2ltr", "b1-keg"}
+    assert set(bps) == {"a2ltr", "b1-keg", "b2-keg"}
+    assert set(exams.tracked({})) == {"a2ltr", "b1-keg"}  # B2 only for a learner who aims at it
     a2, b1 = bps["a2ltr"], bps["b1-keg"]
     assert [u.id for u in a2.units] == ["history", "listening", "reading", "writing", "speaking"]
     assert all(u.points == 20 for u in a2.units) and a2.total_points == 100

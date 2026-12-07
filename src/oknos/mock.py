@@ -36,6 +36,7 @@ from oknos.packs import (
     MatchItem,
     SpeakItem,
     TableFillItem,
+    OddWordItem,
     TrueFalseItem,
     WriteItem,
 )
@@ -65,6 +66,8 @@ def parts_of(item) -> int:
     """How many scored questions an item holds (its sub-answers)."""
     if isinstance(item, TrueFalseItem):
         return len(item.statements)
+    if isinstance(item, OddWordItem):
+        return len(item.lines)
     if isinstance(item, MatchItem):
         return len(item.left)
     if isinstance(item, CategoriseItem):
@@ -512,6 +515,8 @@ def section_review(conn: sqlite3.Connection, catalog: Catalog, section_id: int) 
             rows = [(item.prompt.el or "", item.options[item.answer])]
         elif isinstance(item, TrueFalseItem):
             rows = [(s.el, "ΣΩΣΤΟ" if s.answer else "ΛΑΘΟΣ") for s in item.statements]
+        elif isinstance(item, OddWordItem):
+            rows = [(line.el, line.answer) for line in item.lines]
         elif isinstance(item, MatchItem):
             rows = [(left, item.right[i]) for left, i in zip(item.left, item.answer)]
         elif isinstance(item, CategoriseItem):

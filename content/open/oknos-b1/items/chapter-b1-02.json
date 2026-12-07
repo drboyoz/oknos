@@ -1,0 +1,1525 @@
+[
+ {
+  "id": "ch02-emfanisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η εμφάνιση",
+  "lemma": "εμφάνιση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "appearance, looks",
+  "tr": "dış görünüş",
+  "example": {
+   "el": "Στη δουλειά της η εμφάνιση είναι πολύ σημαντική.",
+   "en": "In her job, appearance is very important.",
+   "tr": "Onun işinde dış görünüş çok önemli."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-psilos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ψηλός",
+  "lemma": "ψηλός",
+  "pos": "adjective",
+  "en": "tall; high",
+  "tr": "uzun boylu; yüksek",
+  "example": {
+   "el": "Ο αδερφός μου είναι ψηλός σαν τον πατέρα μας.",
+   "en": "My brother is tall like our father.",
+   "tr": "Erkek kardeşim babamız gibi uzun boylu."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-kontos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "κοντός",
+  "lemma": "κοντός",
+  "pos": "adjective",
+  "en": "short",
+  "tr": "kısa; kısa boylu",
+  "example": {
+   "el": "Η μητέρα μου είναι κοντή, αλλά πολύ δυνατή.",
+   "en": "My mother is short but very strong.",
+   "tr": "Annem kısa boylu ama çok güçlü."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-adynatos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "αδύνατος",
+  "lemma": "αδύνατος",
+  "pos": "adjective",
+  "en": "thin; weak; (also) impossible",
+  "tr": "zayıf, ince; (ayrıca) imkânsız",
+  "example": {
+   "el": "Η γάτα του γείτονα είναι πολύ αδύνατη.",
+   "en": "The neighbour's cat is very thin.",
+   "tr": "Komşunun kedisi çok zayıf."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-xanthos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ξανθός",
+  "lemma": "ξανθός",
+  "pos": "adjective",
+  "en": "blond, fair (feminine ξανθή or ξανθιά)",
+  "tr": "sarışın; sarı (saç) (dişil: ξανθή ya da ξανθιά)",
+  "example": {
+   "el": "Το μωρό έχει ξανθά μαλλιά.",
+   "en": "The baby has fair hair.",
+   "tr": "Bebeğin sarı saçları var."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-mallia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "τα μαλλιά",
+  "lemma": "μαλλιά",
+  "pos": "noun",
+  "gender": "n",
+  "en": "hair (plural in Greek)",
+  "tr": "saç (Yunancada çoğul)",
+  "example": {
+   "el": "Η αδερφή μου έχει μακριά μαύρα μαλλιά.",
+   "en": "My sister has long black hair.",
+   "tr": "Kız kardeşimin uzun siyah saçları var."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-matia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "τα μάτια",
+  "lemma": "μάτια",
+  "pos": "noun",
+  "gender": "n",
+  "en": "eyes (singular το μάτι)",
+  "tr": "gözler (tekili το μάτι)",
+  "example": {
+   "el": "Έχεις τα μάτια του πατέρα σου.",
+   "en": "You have your father's eyes.",
+   "tr": "Gözlerin babanınkiler gibi."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-moustaki",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το μουστάκι",
+  "lemma": "μουστάκι",
+  "pos": "noun",
+  "gender": "n",
+  "en": "moustache",
+  "tr": "bıyık",
+  "example": {
+   "el": "Ο θείος μου έχει μεγάλο μουστάκι.",
+   "en": "My uncle has a big moustache.",
+   "tr": "Amcamın kocaman bir bıyığı var."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-chamogelo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το χαμόγελο",
+  "lemma": "χαμόγελο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "smile",
+  "tr": "gülümseme",
+  "example": {
+   "el": "Η νοσοκόμα μάς περιμένει με ένα χαμόγελο.",
+   "en": "The nurse is waiting for us with a smile.",
+   "tr": "Hemşire bizi güler yüzle bekliyor."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-charaktiras",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο χαρακτήρας",
+  "lemma": "χαρακτήρας",
+  "pos": "noun",
+  "gender": "m",
+  "en": "character, nature",
+  "tr": "karakter, huy",
+  "example": {
+   "el": "Τα δύο αδέρφια έχουν διαφορετικό χαρακτήρα.",
+   "en": "The two siblings have different characters.",
+   "tr": "İki kardeşin karakteri farklı."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-prosopikotita",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η προσωπικότητα",
+  "lemma": "προσωπικότητα",
+  "pos": "noun",
+  "gender": "f",
+  "en": "personality",
+  "tr": "kişilik",
+  "example": {
+   "el": "Η καινούρια διευθύντρια έχει δυνατή προσωπικότητα.",
+   "en": "The new director has a strong personality.",
+   "tr": "Yeni müdürün güçlü bir kişiliği var."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-evgenikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ευγενικός",
+  "lemma": "ευγενικός",
+  "pos": "adjective",
+  "en": "polite; kind",
+  "tr": "kibar, nazik",
+  "example": {
+   "el": "Ο υπάλληλος στην τράπεζα ήταν πολύ ευγενικός.",
+   "en": "The clerk at the bank was very polite.",
+   "tr": "Bankadaki görevli çok kibardı."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-aisiodoxos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "αισιόδοξος",
+  "lemma": "αισιόδοξος",
+  "pos": "adjective",
+  "en": "optimistic",
+  "tr": "iyimser",
+  "example": {
+   "el": "Είμαι αισιόδοξη για τις εξετάσεις.",
+   "en": "I'm optimistic about the exams.",
+   "tr": "Sınavlar konusunda iyimserim."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-afstiros",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "αυστηρός",
+  "lemma": "αυστηρός",
+  "pos": "adjective",
+  "en": "strict, severe",
+  "tr": "sert, katı",
+  "example": {
+   "el": "Ο καθηγητής μας είναι αυστηρός αλλά δίκαιος.",
+   "en": "Our teacher is strict but fair.",
+   "tr": "Hocamız sert ama adil."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-isychos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ήσυχος",
+  "lemma": "ήσυχος",
+  "pos": "adjective",
+  "en": "quiet, calm",
+  "tr": "sakin, sessiz",
+  "example": {
+   "el": "Ο καινούριος γείτονας είναι ήσυχος άνθρωπος.",
+   "en": "The new neighbour is a quiet person.",
+   "tr": "Yeni komşu sakin bir insan."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-moiazo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "μοιάζω",
+  "lemma": "μοιάζω",
+  "pos": "verb",
+  "en": "to look like, take after (σε / με); to seem",
+  "tr": "benzemek (σε / με); gibi görünmek",
+  "example": {
+   "el": "Ο γιος μου μοιάζει με τον αδερφό μου.",
+   "en": "My son looks like my brother.",
+   "tr": "Oğlum erkek kardeşime benziyor."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-pappous",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο παππούς",
+  "lemma": "παππούς",
+  "pos": "noun",
+  "gender": "m",
+  "en": "grandfather (plural οι παππούδες, also «grandparents»)",
+  "tr": "dede (çoğulu οι παππούδες, «dede ile nine» de olur)",
+  "example": {
+   "el": "Ο παππούς μου διαβάζει εφημερίδα κάθε πρωί.",
+   "en": "My grandfather reads the paper every morning.",
+   "tr": "Dedem her sabah gazete okur."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-engoni",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η εγγονή",
+  "lemma": "εγγονή",
+  "pos": "noun",
+  "gender": "f",
+  "en": "granddaughter (grandson: ο εγγονός)",
+  "tr": "kız torun (erkek torun: ο εγγονός)",
+  "example": {
+   "el": "Η κυρία Θάλεια παίζει στο πάρκο με την εγγονή της.",
+   "en": "Mrs Thaleia plays in the park with her granddaughter.",
+   "tr": "Thalia Hanım parkta torunuyla oynuyor."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-xaderfos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο ξάδερφος",
+  "lemma": "ξάδερφος",
+  "pos": "noun",
+  "gender": "m",
+  "en": "cousin (male; female: η ξαδέρφη)",
+  "tr": "kuzen (erkek; kadın: η ξαδέρφη)",
+  "example": {
+   "el": "Ο ξάδερφός μου μένει στον Βόλο.",
+   "en": "My cousin lives in Volos.",
+   "tr": "Kuzenim Volos'ta oturuyor."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-geitonas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο γείτονας",
+  "lemma": "γείτονας",
+  "pos": "noun",
+  "gender": "m",
+  "en": "neighbour (woman: η γειτόνισσα)",
+  "tr": "komşu (kadın: η γειτόνισσα)",
+  "example": {
+   "el": "Ο γείτονας μάς φέρνει συχνά σύκα.",
+   "en": "The neighbour often brings us figs.",
+   "tr": "Komşu bize sık sık incir getirir."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-psaras",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο ψαράς",
+  "lemma": "ψαράς",
+  "pos": "noun",
+  "gender": "m",
+  "en": "fisherman; fishmonger (plural οι ψαράδες)",
+  "tr": "balıkçı (çoğulu οι ψαράδες)",
+  "example": {
+   "el": "Αγοράζουμε ψάρια από έναν ψαρά στο λιμάνι.",
+   "en": "We buy fish from a fisherman at the harbour.",
+   "tr": "Limandaki bir balıkçıdan balık alıyoruz."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-kafetzis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο καφετζής",
+  "lemma": "καφετζής",
+  "pos": "noun",
+  "gender": "m",
+  "en": "coffee-house owner, coffee maker (plural οι καφετζήδες)",
+  "tr": "kahveci (çoğulu οι καφετζήδες)",
+  "example": {
+   "el": "Ο καφετζής του χωριού ανοίγει στις έξι.",
+   "en": "The village coffee-house owner opens at six.",
+   "tr": "Köyün kahvecisi altıda açıyor."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-zografos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο/η ζωγράφος",
+  "lemma": "ζωγράφος",
+  "pos": "noun",
+  "en": "painter (artist)",
+  "tr": "ressam",
+  "example": {
+   "el": "Η ξαδέρφη μου είναι ζωγράφος και ζωγραφίζει πορτρέτα.",
+   "en": "My cousin is a painter and paints portraits.",
+   "tr": "Kuzenim ressam, portre yapıyor."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-pinakas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο πίνακας",
+  "lemma": "πίνακας",
+  "pos": "noun",
+  "gender": "m",
+  "en": "painting; board; table (chart)",
+  "tr": "tablo (resim); yazı tahtası; çizelge",
+  "example": {
+   "el": "Στο σαλόνι έχουμε έναν πίνακα με θάλασσα.",
+   "en": "In the living room we have a painting of the sea.",
+   "tr": "Salonda deniz manzaralı bir tablomuz var."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-portreto",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το πορτρέτο",
+  "lemma": "πορτρέτο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "portrait",
+  "tr": "portre",
+  "example": {
+   "el": "Στο γραφείο υπάρχει ένα παλιό πορτρέτο.",
+   "en": "There is an old portrait in the office.",
+   "tr": "Ofiste eski bir portre var."
+  },
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-q-grandfather",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Πώς είναι στη ζωή ο παππούς του Νίκου;",
+   "en": "What is Nikos's grandfather like in real life?",
+   "tr": "Nikos'un dedesi gerçek hayatta nasıl biri?"
+  },
+  "options": [
+   "Είναι πολύ αυστηρός.",
+   "Είναι αισιόδοξος άνθρωπος.",
+   "Είναι κοντός και αδύνατος."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "Nikos says he is strict only in the painting: «Στη ζωή είναι ένας πολύ αισιόδοξος άνθρωπος». It is the grandmother who is short and thin.",
+   "tr": "Nikos dedesinin yalnızca tabloda sert olduğunu söylüyor: «Στη ζωή είναι ένας πολύ αισιόδοξος άνθρωπος». Kısa boylu ve zayıf olan ninesi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Σημειώνω ΣΩΣΤΟ ή ΛΑΘΟΣ.",
+   "en": "Mark TRUE or FALSE.",
+   "tr": "DOĞRU ya da YANLIŞ işaretle."
+  },
+  "statements": [
+   {
+    "el": "Η Στέλλα και η μητέρα της είναι ευγενικές.",
+    "en": "Stella and her mother are both polite.",
+    "tr": "Stella da annesi de kibar.",
+    "answer": true
+   },
+   {
+    "el": "Η Στέλλα είναι κοντή και μελαχρινή.",
+    "en": "Stella is short and dark-haired.",
+    "tr": "Stella kısa boylu ve esmer.",
+    "answer": false
+   },
+   {
+    "el": "Η Μυρτώ είναι η εγγονή του Σήφη.",
+    "en": "Myrto is Sifis's granddaughter.",
+    "tr": "Mirto, Sifis'in torunu.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "Both are «πολύ ευγενικές». Stella is the tall one with blond hair; her mother is «κοντή και μελαχρινή». Myrto is «η εγγονή του Σήφη».",
+   "tr": "İkisi de «πολύ ευγενικές». Stella uzun boylu ve sarışın; «κοντή και μελαχρινή» olan annesi. Mirto «η εγγονή του Σήφη»."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-try-article",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή πρόταση.",
+   "en": "Choose the correct sentence.",
+   "tr": "Doğru cümleyi seç."
+  },
+  "prompt": {
+   "el": "Ποια πρόταση είναι σωστή;",
+   "en": "Which sentence is correct?",
+   "tr": "Hangi cümle doğru?"
+  },
+  "options": [
+   "Στέλλα είναι φοιτήτρια.",
+   "Η Στέλλα είναι φοιτήτρια.",
+   "Η Στέλλα είναι τη φοιτήτρια."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "A name as subject takes the article (η Στέλλα); a role after είναι has none and stays in the nominative.",
+   "tr": "Özne olan ad artikel alır (η Στέλλα); είναι'den sonraki meslek ya da rol artikelsizdir ve yalın kalır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-try-genitive",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "case.genitive"
+  ],
+  "text": "Η Στέλλα είναι η κόρη {1} Ειρήνης. Η Μυρτώ είναι η εγγονή {2}. Τα πορτρέτα {3} είναι πολύ ωραία.",
+  "answer": {
+   "1": [
+    "της"
+   ],
+   "2": [
+    "του Σήφη"
+   ],
+   "3": [
+    "των παππούδων"
+   ]
+  },
+  "options": {
+   "1": [
+    "της",
+    "του",
+    "την"
+   ],
+   "2": [
+    "του Σήφη",
+    "ο Σήφης",
+    "τον Σήφη"
+   ],
+   "3": [
+    "των παππούδων",
+    "των παππούδες",
+    "τους παππούδες"
+   ]
+  },
+  "translation": {
+   "en": "Stella is Irini's daughter. Myrto is Sifis's granddaughter. The grandparents' portraits are very beautiful.",
+   "tr": "Stella, İrini'nin kızı. Mirto, Sifis'in torunu. Dede ile ninenin portreleri çok güzel."
+  },
+  "explain": {
+   "en": "All three say «of whom», so they are genitive: της Ειρήνης (feminine), του Σήφη (the name drops -ς), των παππούδων (plural in -ων).",
+   "tr": "Üçü de «kimin?» sorusunun cevabı, yani -in hâli: της Ειρήνης (dişil), του Σήφη (ad -ς'yi atar), των παππούδων (çoğul -ων)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-try-plural",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "case.nominative",
+   "case.accusative",
+   "noun.plural"
+  ],
+  "text": "Στο λιμάνι δουλεύουν πολλοί {1}. Οι δύο {2} της πλατείας ανοίγουν στις έξι. Ο κύριος Μιχάλης μάς φέρνει δύο {3}.",
+  "answer": {
+   "1": [
+    "ψαράδες"
+   ],
+   "2": [
+    "καφετζήδες"
+   ],
+   "3": [
+    "καφέδες"
+   ]
+  },
+  "options": {
+   "1": [
+    "ψαράδες",
+    "ψαράς",
+    "ψαρές"
+   ],
+   "2": [
+    "καφετζήδες",
+    "καφετζής",
+    "καφετζές"
+   ],
+   "3": [
+    "καφέδες",
+    "καφέδων",
+    "καφές"
+   ]
+  },
+  "translation": {
+   "en": "Many fishermen work at the harbour. The two coffee-house owners on the square open at six. Mr Michalis brings us two coffees.",
+   "tr": "Limanda çok balıkçı çalışıyor. Meydandaki iki kahveci altıda açıyor. Mihalis Bey bize iki kahve getiriyor."
+  },
+  "explain": {
+   "en": "These three nouns add -δ- in the plural: ψαράδες, καφετζήδες, καφέδες. Καφέδων is the genitive plural, not the object.",
+   "tr": "Bu üç isim çoğulda -δ- alır: ψαράδες, καφετζήδες, καφέδες. Καφέδων çoğul -in hâlidir, nesne olmaz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-try-adjective",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "adjective.agreement"
+  ],
+  "text": "Η γιαγιά μου έχει {1} μάτια. Οι παππούδες μου είναι πολύ {2}. Η θεία μου είναι μια {3} γυναίκα.",
+  "answer": {
+   "1": [
+    "πράσινα"
+   ],
+   "2": [
+    "ήσυχοι"
+   ],
+   "3": [
+    "ευγενική"
+   ]
+  },
+  "options": {
+   "1": [
+    "πράσινα",
+    "πράσινες",
+    "πράσινοι"
+   ],
+   "2": [
+    "ήσυχοι",
+    "ήσυχες",
+    "ήσυχα"
+   ],
+   "3": [
+    "ευγενική",
+    "ευγενικό",
+    "ευγενικός"
+   ]
+  },
+  "translation": {
+   "en": "My grandmother has green eyes. My grandparents are very quiet. My aunt is a polite woman.",
+   "tr": "Ninemin yeşil gözleri var. Dedemle ninem çok sakin. Teyzem kibar bir kadın."
+  },
+  "explain": {
+   "en": "The adjective follows the noun's gender and number: τα μάτια (neuter plural), οι παππούδες (masculine plural, despite -δες), η γυναίκα (feminine).",
+   "tr": "Sıfat ismin cinsiyetine ve sayısına uyar: τα μάτια (nötr çoğul), οι παππούδες (-δες ile bitse de eril çoğul), η γυναίκα (dişil)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-try-age-time",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "case.genitive",
+   "case.accusative"
+  ],
+  "text": "Ο ανιψιός μου είναι {1} χρονών. {2} πηγαίνει στους παππούδες του.",
+  "answer": {
+   "1": [
+    "τριών"
+   ],
+   "2": [
+    "Κάθε Κυριακή"
+   ]
+  },
+  "options": {
+   "1": [
+    "τριών",
+    "τρεις",
+    "τρίτο"
+   ],
+   "2": [
+    "Κάθε Κυριακή",
+    "Κάθε Κυριακής",
+    "Κάθε την Κυριακή"
+   ]
+  },
+  "translation": {
+   "en": "My nephew is three years old. Every Sunday he goes to his grandparents'.",
+   "tr": "Yeğenim üç yaşında. Her pazar dedesiyle ninesine gider."
+  },
+  "explain": {
+   "en": "Age with 3 takes the genitive: τριών χρονών. «Every Sunday» is a plain accusative after κάθε, with no article.",
+   "tr": "3 ile yaş -in hâli alır: τριών χρονών. «Her pazar», κάθε'den sonra artikelsiz -i hâlidir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-read-match-people",
+  "type": "match",
+  "skill": "reading",
+  "exam_task": "b1keg.reading.match",
+  "level": "B1",
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω κάθε άνθρωπο με τη σωστή πρόταση.",
+   "en": "Match each person with the right sentence.",
+   "tr": "Her kişiyi doğru cümleyle eşleştir."
+  },
+  "left": [
+   "Ο Θανάσης: Από τις πέντε το πρωί είναι στη θάλασσα με τη βάρκα του. Δεν μιλάει πολύ.",
+   "Η Φωτεινή: Είναι δασκάλα. Στην τάξη της θέλει ησυχία και δεν της αρέσουν τα αστεία.",
+   "Ο Παύλος: Έχει προβλήματα στη δουλειά, αλλά λέει πάντα: «Αύριο είναι μια καινούρια μέρα!»",
+   "Η Δέσποινα: Λέει πάντα «καλημέρα» και «ευχαριστώ» και βοηθάει τους γείτονες με τα ψώνια.",
+   "Ο Λευτέρης: Είναι ένα μέτρο και ενενήντα πέντε και παίζει μπάσκετ."
+  ],
+  "right": [
+   "Έχει αισιόδοξο χαρακτήρα.",
+   "Είναι πολύ ψηλός.",
+   "Είναι ψαράς και ήσυχος άνθρωπος.",
+   "Έχει ευγενικό χαρακτήρα.",
+   "Έχει αυστηρό χαρακτήρα."
+  ],
+  "answer": [
+   2,
+   4,
+   0,
+   3,
+   1
+  ],
+  "explain": {
+   "en": "Boat and few words: a quiet fisherman. Wants silence, no jokes: strict. «Tomorrow is a new day» despite problems: optimistic. Greetings, thanks and help: polite and kind. 1.95 m: very tall.",
+   "tr": "Kayık ve az konuşmak: sakin balıkçı. Sessizlik ister, şaka sevmez: sert. Sorunlara rağmen «yarın yeni bir gün» der: iyimser. Selam, teşekkür ve yardım: kibar. 1,95: çok uzun."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-read-match-titles",
+  "type": "match",
+  "skill": "reading",
+  "exam_task": "b1keg.reading.match",
+  "level": "B1",
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω κάθε περιγραφή με τον τίτλο του πίνακα.",
+   "en": "Match each description with the painting's title.",
+   "tr": "Her betimlemeyi tablonun adıyla eşleştir."
+  },
+  "left": [
+   "Τρεις άντρες με τις βάρκες τους, νωρίς το πρωί, στη θάλασσα.",
+   "Ένας κύριος με άσπρη ποδιά φέρνει δύο καφέδες σε ένα τραπέζι.",
+   "Η Άννα και η Ζωή, οι δύο κόρες της κυρίας Λένας, μοιάζουν πολύ.",
+   "Μια ηλικιωμένη γυναίκα με γκρίζα μαλλιά. Ο εγγονός της ζωγραφίζει το πορτρέτο της.",
+   "Μια μικρή μαθήτρια στην τάξη. Η δασκάλα της είναι η μητέρα της."
+  ],
+  "right": [
+   "Η κόρη της δασκάλας",
+   "Οι ψαράδες του λιμανιού",
+   "Η γιαγιά του ζωγράφου",
+   "Δύο αδερφές",
+   "Ο καφετζής της πλατείας"
+  ],
+  "answer": [
+   1,
+   4,
+   3,
+   2,
+   0
+  ],
+  "explain": {
+   "en": "Boats at sea: the fishermen. An apron and coffees: the coffee-house owner. Two daughters of one mother: sisters. Her grandson is painting her: the painter's grandmother. Her mother is the teacher: the teacher's daughter.",
+   "tr": "Denizde kayıklar: balıkçılar. Önlük ve kahveler: kahveci. Aynı annenin iki kızı: kız kardeşler. Portresini torunu yapıyor: ressamın ninesi. Annesi öğretmen: öğretmenin kızı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-form-articles",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω το άρθρο.",
+   "en": "Fill in the article.",
+   "tr": "Artikeli yaz."
+  },
+  "grammar": [
+   "syntax.article",
+   "case.accusative",
+   "case.genitive"
+  ],
+  "text": "Βλέπω {1} παππού μου κάθε Σάββατο. Μιλάω με {2} γιαγιά μου. Εδώ είναι το σπίτι {3} γειτόνων. Έχω {4} ξάδερφο στα Χανιά.",
+  "answer": {
+   "1": [
+    "τον"
+   ],
+   "2": [
+    "τη"
+   ],
+   "3": [
+    "των"
+   ],
+   "4": [
+    "έναν"
+   ]
+  },
+  "options": {
+   "1": [
+    "τον",
+    "ο",
+    "του"
+   ],
+   "2": [
+    "τη",
+    "της",
+    "η"
+   ],
+   "3": [
+    "των",
+    "τους",
+    "της"
+   ],
+   "4": [
+    "έναν",
+    "ένας",
+    "ενός"
+   ]
+  },
+  "translation": {
+   "en": "I see my grandfather every Saturday. I talk with my grandmother. Here is the neighbours' house. I have a cousin in Chania.",
+   "tr": "Dedemi her cumartesi görüyorum. Ninemle konuşuyorum. İşte komşuların evi. Hanya'da bir kuzenim var."
+  },
+  "explain": {
+   "en": "Object: τον, έναν. After με: accusative τη. «The neighbours' house»: genitive plural των.",
+   "tr": "Nesne: τον, έναν. με'den sonra -i hâli: τη. «Komşuların evi»: çoğul -in hâli των."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-form-gen-plural",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τη γενική πληθυντικού.",
+   "en": "Fill in the genitive plural.",
+   "tr": "Çoğul -in hâlini yaz."
+  },
+  "grammar": [
+   "case.genitive",
+   "noun.declension"
+  ],
+  "text": "Η καθηγήτρια ξέρει τα ονόματα των {1}. Τα μουσεία των μεγάλων {2} είναι ωραία. Τα χρώματα των {3} είναι ζωντανά.",
+  "answer": {
+   "1": [
+    "φοιτητών"
+   ],
+   "2": [
+    "πόλεων"
+   ],
+   "3": [
+    "πορτρέτων"
+   ]
+  },
+  "options": {
+   "1": [
+    "φοιτητών",
+    "φοιτητές",
+    "φοιτήτων"
+   ],
+   "2": [
+    "πόλεων",
+    "πόλεις",
+    "πόλων"
+   ],
+   "3": [
+    "πορτρέτων",
+    "πορτρέτα",
+    "πορτρετών"
+   ]
+  },
+  "translation": {
+   "en": "The lecturer knows the students' names. The museums of big cities are nice. The colours of the portraits are lively.",
+   "tr": "Hoca öğrencilerin adlarını biliyor. Büyük şehirlerin müzeleri güzel. Portrelerin renkleri canlı."
+  },
+  "explain": {
+   "en": "Every genitive plural ends in -ων, but the stress and stem differ: φοιτητών, πόλεων, πορτρέτων.",
+   "tr": "Her çoğul -in hâli -ων ile biter ama vurgu ve gövde değişir: φοιτητών, πόλεων, πορτρέτων."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-cat-plurals",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Πώς τελειώνει ο πληθυντικός κάθε λέξης;",
+   "en": "How does the plural of each word end?",
+   "tr": "Her kelimenin çoğulu nasıl biter?"
+  },
+  "categories": [
+   "-άδες",
+   "-ηδες / -ήδες",
+   "-ούδες",
+   "-ες (χωρίς -δ-)"
+  ],
+  "items": [
+   "ο ψαράς",
+   "ο καφετζής",
+   "ο παππούς",
+   "ο γείτονας",
+   "ο μανάβης",
+   "ο μπαμπάς",
+   "ο φοιτητής",
+   "ο πίνακας"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   3,
+   1,
+   0,
+   3,
+   3
+  ],
+  "explain": {
+   "en": "ψαράδες, μπαμπάδες; καφετζήδες, μανάβηδες; παππούδες. Γείτονες, φοιτητές and πίνακες add no extra syllable with -δ-.",
+   "tr": "ψαράδες, μπαμπάδες; καφετζήδες, μανάβηδες; παππούδες. Γείτονες, φοιτητές ve πίνακες araya -δ- almaz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-gap-photo",
+  "type": "gap_bank",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τα κενά. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps. Two words are not needed.",
+   "tr": "Boşlukları doldur. İki kelime fazla."
+  },
+  "text": "Στη φωτογραφία είναι η οικογένειά μου. Η μητέρα μου έχει μακριά ξανθά {1} και πράσινα {2}. Ο πατέρας μου είναι πολύ {3}: ένα μέτρο και ενενήντα. Η αδερφή μου {4} στη γιαγιά, και στο πρόσωπο και στον χαρακτήρα. Δίπλα της είναι ο {5} μου με το άσπρο {6}.",
+  "bank": [
+   "μαλλιά",
+   "μάτια",
+   "ψηλός",
+   "μοιάζει",
+   "παππούς",
+   "μουστάκι",
+   "κοντός",
+   "πίνακας"
+  ],
+  "answer": {
+   "1": "μαλλιά",
+   "2": "μάτια",
+   "3": "ψηλός",
+   "4": "μοιάζει",
+   "5": "παππούς",
+   "6": "μουστάκι"
+  },
+  "translation": {
+   "en": "In the photo is my family. My mother has long blond hair and green eyes. My father is very tall: one metre ninety. My sister takes after our grandmother, both in her face and in her character. Next to her is my grandfather with the white moustache.",
+   "tr": "Fotoğrafta ailem var. Annemin uzun sarı saçları ve yeşil gözleri var. Babam çok uzun boylu: bir doksan. Kız kardeşim hem yüz hem karakter olarak nineme benziyor. Yanında beyaz bıyıklı dedem duruyor."
+  },
+  "explain": {
+   "en": "Long and blond: hair. Green: eyes. 1.90: ψηλός, not κοντός. «στη γιαγιά» goes with μοιάζει.",
+   "tr": "Uzun ve sarı: saç. Yeşil: göz. 1,90: ψηλός, κοντός değil. «στη γιαγιά», μοιάζει ile kullanılır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch02-write-portrait",
+  "type": "write",
+  "skill": "writing",
+  "level": "B1",
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Γράφω ένα κείμενο (80–100 λέξεις).",
+   "en": "Write a text (80–100 words).",
+   "tr": "Bir metin yaz (80–100 kelime)."
+  },
+  "prompt": {
+   "el": "Περιγράψτε έναν άνθρωπο από την οικογένειά σας: ποιος είναι, πόσων χρονών είναι, πώς είναι η εμφάνιση και ο χαρακτήρας του και σε ποιον μοιάζει.",
+   "en": "Describe someone in your family: who they are, how old they are, what they look like, what they are like and who they take after.",
+   "tr": "Ailenden birini anlat: kim olduğunu, kaç yaşında olduğunu, görünüşünü, karakterini ve kime benzediğini."
+  },
+  "words": [
+   80,
+   100
+  ],
+  "must_include": [
+   {
+    "en": "who the person is and their age",
+    "tr": "kişinin kim olduğu ve yaşı"
+   },
+   {
+    "en": "appearance and character",
+    "tr": "dış görünüş ve karakter"
+   },
+   {
+    "en": "who they take after",
+    "tr": "kime benzediği"
+   }
+  ],
+  "explain": {
+   "en": "Use the article with names, no article with the job after είναι, the genitive for family links and age, and make every adjective agree.",
+   "tr": "Adlarla artikel kullan, είναι'den sonra mesleği artikelsiz yaz, akrabalık ve yaş için -in hâlini kullan, sıfatları uyumlu yap."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft",
+   "model_answer": "Η θεία μου, η Νεσρίν, είναι η αδερφή της μητέρας μου. Είναι σαράντα τριών χρονών. Είναι νοσοκόμα και μένει στη Σμύρνη. Είναι ψηλή και αδύνατη, με κοντά καστανά μαλλιά και μεγάλα μαύρα μάτια. Έχει πάντα ένα ωραίο χαμόγελο. Στη δουλειά είναι λίγο αυστηρή, αλλά με την οικογένειά της είναι ευγενική και αισιόδοξη. Στην εμφάνιση μοιάζει στον παππού μου, στον χαρακτήρα όμως μοιάζει με τη γιαγιά μου. Κάθε Κυριακή τρώμε όλοι μαζί στο σπίτι των παππούδων μου και η Νεσρίν λέει πάντα αστεία."
+  }
+ },
+ {
+  "id": "ch02-speak-photo",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B1",
+  "topics": [
+   "unit:b1-02",
+   "stage:b1-02"
+  ],
+  "rubric": {
+   "el": "Περιγράφω μια φωτογραφία.",
+   "en": "Describe a photo.",
+   "tr": "Bir fotoğrafı anlat."
+  },
+  "prompt": {
+   "el": "Σκεφτείτε μια οικογενειακή φωτογραφία. Ποιοι είναι εκεί; Πώς είναι; Ποιος μοιάζει σε ποιον;",
+   "en": "Think of a family photo. Who is in it? What are they like? Who looks like whom?",
+   "tr": "Bir aile fotoğrafı düşün. Fotoğrafta kimler var? Nasıl insanlar? Kim kime benziyor?"
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Στη φωτογραφία είναι οι γονείς μου και ο αδερφός μου. Ο πατέρας μου είναι κοντός και έχει γκρίζα μαλλιά. Η μητέρα μου είναι μια πολύ αισιόδοξη γυναίκα. Ο αδερφός μου είναι ψηλός και μοιάζει στον παππού μας.",
+   "en": "In the photo are my parents and my brother. My father is short and has grey hair. My mother is a very optimistic woman. My brother is tall and takes after our grandfather.",
+   "tr": "Fotoğrafta annem, babam ve erkek kardeşim var. Babam kısa boylu, saçları kır. Annem çok iyimser bir kadın. Kardeşim uzun boylu ve dedemize benziyor."
+  },
+  "useful": [
+   "Στη φωτογραφία είναι…",
+   "Δεξιά / Αριστερά είναι…",
+   "Έχει … μαλλιά και … μάτια.",
+   "Μοιάζει στον / στη…"
+  ],
+  "explain": {
+   "en": "Say who each person is, give one detail of looks and one of character, then compare two of them with μοιάζω.",
+   "tr": "Herkesin kim olduğunu söyle, görünüşten ve karakterden birer ayrıntı ver, sonra μοιάζω ile iki kişiyi karşılaştır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-02",
+   "by": "opus-draft"
+  }
+ }
+]

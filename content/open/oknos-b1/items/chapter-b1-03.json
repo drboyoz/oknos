@@ -1,0 +1,1582 @@
+[
+ {
+  "id": "ch03-psonia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "τα ψώνια",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "ψώνια",
+  "en": "shopping; things bought",
+  "tr": "alışveriş; alınanlar",
+  "example": {
+   "el": "Κάθε Σάββατο κάνω τα ψώνια της εβδομάδας.",
+   "en": "Every Saturday I do the week's shopping.",
+   "tr": "Her cumartesi haftalık alışverişi yaparım."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-ekptosi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η έκπτωση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "έκπτωση",
+  "en": "discount; (plural) sales",
+  "tr": "indirim; (çoğul) indirim dönemi",
+  "example": {
+   "el": "Τα μποτάκια έχουν έκπτωση είκοσι τοις εκατό.",
+   "en": "The ankle boots have twenty per cent off.",
+   "tr": "Botlarda yüzde yirmi indirim var."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-prosfora",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η προσφορά",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "προσφορά",
+  "en": "special offer",
+  "tr": "kampanya, özel teklif",
+  "example": {
+   "el": "Σήμερα οι κάλτσες είναι σε προσφορά.",
+   "en": "Socks are on offer today.",
+   "tr": "Bugün çoraplar kampanyada."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-timi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η τιμή",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "τιμή",
+  "en": "price; also honour",
+  "tr": "fiyat; ayrıca onur",
+  "example": {
+   "el": "Η τιμή είναι στην ετικέτα.",
+   "en": "The price is on the label.",
+   "tr": "Fiyat etikette yazıyor."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-akrivos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ακριβός",
+  "pos": "adjective",
+  "lemma": "ακριβός",
+  "en": "expensive; dear",
+  "tr": "pahalı; değerli",
+  "example": {
+   "el": "Αυτή η τσάντα είναι πολύ ακριβή για μένα.",
+   "en": "This bag is too expensive for me.",
+   "tr": "Bu çanta benim için çok pahalı."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-ftinos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "φτηνός",
+  "pos": "adjective",
+  "lemma": "φτηνός",
+  "en": "cheap, inexpensive",
+  "tr": "ucuz",
+  "example": {
+   "el": "Βρίσκω φτηνά ρούχα στη λαϊκή.",
+   "en": "I find cheap clothes at the street market.",
+   "tr": "Semt pazarında ucuz giysi buluyorum."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-apodeixi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η απόδειξη",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "απόδειξη",
+  "en": "receipt; proof",
+  "tr": "fiş, makbuz; kanıt",
+  "example": {
+   "el": "Βάζω την απόδειξη στο πορτοφόλι μου.",
+   "en": "I put the receipt in my wallet.",
+   "tr": "Fişi cüzdanıma koyuyorum."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-tameio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το ταμείο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "ταμείο",
+  "en": "till, checkout",
+  "tr": "kasa",
+  "example": {
+   "el": "Πληρώνετε στο ταμείο, δίπλα στην πόρτα.",
+   "en": "You pay at the till, next to the door.",
+   "tr": "Ödemeyi kapının yanındaki kasada yapıyorsunuz."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-katanalotis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο καταναλωτής",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "καταναλωτής",
+  "en": "consumer",
+  "tr": "tüketici",
+  "example": {
+   "el": "Ο καταναλωτής συγκρίνει τιμές στο κινητό.",
+   "en": "The consumer compares prices on the phone.",
+   "tr": "Tüketici fiyatları telefondan karşılaştırır."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-spatali",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η σπατάλη",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "σπατάλη",
+  "en": "waste (of money, food, time)",
+  "tr": "israf",
+  "example": {
+   "el": "Τρία μαύρα πουκάμισα; Αυτό είναι σπατάλη!",
+   "en": "Three black shirts? That's a waste!",
+   "tr": "Üç siyah gömlek mi? Bu israf!"
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-palto",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το παλτό",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "παλτό",
+  "en": "coat, overcoat",
+  "tr": "palto",
+  "example": {
+   "el": "Τον χειμώνα φοράω το μαύρο παλτό μου.",
+   "en": "In winter I wear my black coat.",
+   "tr": "Kışın siyah paltomu giyerim."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-forema",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το φόρεμα",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "φόρεμα",
+  "en": "dress",
+  "tr": "elbise",
+  "example": {
+   "el": "Στον γάμο φοράω ένα μακρύ μπλε φόρεμα.",
+   "en": "At the wedding I'm wearing a long blue dress.",
+   "tr": "Düğünde uzun, mavi bir elbise giyiyorum."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-papoutsia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "τα παπούτσια",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "παπούτσι",
+  "en": "shoes",
+  "tr": "ayakkabılar",
+  "example": {
+   "el": "Αυτά τα παπούτσια είναι ωραία, αλλά με χτυπάνε.",
+   "en": "These shoes are nice, but they rub.",
+   "tr": "Bu ayakkabılar güzel ama ayağımı vuruyor."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-noumero",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το νούμερο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "νούμερο",
+  "en": "size (clothes, shoes); number",
+  "tr": "beden, ayakkabı numarası; numara",
+  "example": {
+   "el": "Στα παπούτσια φοράω νούμερο σαράντα.",
+   "en": "I take size forty in shoes.",
+   "tr": "Ayakkabı numaram kırk."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-dokimazo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "δοκιμάζω",
+  "pos": "verb",
+  "lemma": "δοκιμάζω",
+  "en": "to try (on); to taste",
+  "tr": "denemek; tatmak",
+  "example": {
+   "el": "Δοκιμάζω πάντα ένα παντελόνι στο μαγαζί, όχι στο σπίτι.",
+   "en": "I always try trousers on in the shop, not at home.",
+   "tr": "Pantolonu hep mağazada denerim, evde değil."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-dokimastirio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το δοκιμαστήριο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "δοκιμαστήριο",
+  "en": "fitting room",
+  "tr": "deneme kabini",
+  "example": {
+   "el": "Έξω από το δοκιμαστήριο περιμένουν τρεις πελάτες.",
+   "en": "Three customers are waiting outside the fitting room.",
+   "tr": "Deneme kabininin önünde üç müşteri bekliyor."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-allazo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "αλλάζω",
+  "pos": "verb",
+  "lemma": "αλλάζω",
+  "en": "to change, to exchange",
+  "tr": "değiştirmek; değişmek",
+  "example": {
+   "el": "Αλλάζω τη ζώνη, γιατί είναι μικρή.",
+   "en": "I'm exchanging the belt because it is too small.",
+   "tr": "Kemer küçük olduğu için değiştiriyorum."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-fardys",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "φαρδύς",
+  "pos": "adjective",
+  "lemma": "φαρδύς",
+  "en": "wide; loose-fitting",
+  "tr": "geniş; bol",
+  "example": {
+   "el": "Στο σπίτι φοράω μια φαρδιά μπλούζα.",
+   "en": "At home I wear a loose top.",
+   "tr": "Evde bol bir bluz giyerim."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-stenos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "στενός",
+  "pos": "adjective",
+  "lemma": "στενός",
+  "en": "tight; narrow",
+  "tr": "dar",
+  "example": {
+   "el": "Το τζιν είναι στενό στη μέση.",
+   "en": "The jeans are tight at the waist.",
+   "tr": "Kot pantolon belden dar."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-makrys",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "μακρύς",
+  "pos": "adjective",
+  "lemma": "μακρύς",
+  "en": "long",
+  "tr": "uzun",
+  "example": {
+   "el": "Η Δήμητρα έχει μακριά μαλλιά.",
+   "en": "Dimitra has long hair.",
+   "tr": "Dimitra'nın saçları uzun."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-vyssinis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "βυσσινής",
+  "pos": "adjective",
+  "lemma": "βυσσινής",
+  "en": "burgundy, dark cherry red",
+  "tr": "vişne rengi, vişneçürüğü",
+  "example": {
+   "el": "Έχουμε έναν βυσσινή καναπέ στο σαλόνι.",
+   "en": "We have a burgundy sofa in the living room.",
+   "tr": "Salonda vişne rengi bir kanepemiz var."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-thalassis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "θαλασσής",
+  "pos": "adjective",
+  "lemma": "θαλασσής",
+  "en": "sea blue",
+  "tr": "deniz mavisi",
+  "example": {
+   "el": "Οι κουρτίνες μας είναι θαλασσιές.",
+   "en": "Our curtains are sea blue.",
+   "tr": "Perdelerimiz deniz mavisi."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-tsigkounis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "τσιγκούνης",
+  "pos": "adjective",
+  "lemma": "τσιγκούνης",
+  "en": "stingy; miser",
+  "tr": "cimri",
+  "example": {
+   "el": "Ο θείος μου είναι τσιγκούνης: δεν κερνάει ποτέ καφέ.",
+   "en": "My uncle is stingy: he never buys anyone a coffee.",
+   "tr": "Amcam cimridir: kimseye kahve ısmarlamaz."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-paraponiaris",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "παραπονιάρης",
+  "pos": "adjective",
+  "lemma": "παραπονιάρης",
+  "en": "always complaining, whiny",
+  "tr": "sürekli sızlanan, şikâyetçi",
+  "example": {
+   "el": "Ο μικρός είναι παραπονιάρης όταν πεινάει.",
+   "en": "The little one gets whiny when he is hungry.",
+   "tr": "Ufaklık acıkınca sızlanıp durur."
+  },
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-q-why-back",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Γιατί η Σελίν γυρίζει στο μαγαζί την επόμενη μέρα;",
+   "en": "Why does Selin go back to the shop the next day?",
+   "tr": "Selin ertesi gün mağazaya neden geri dönüyor?"
+  },
+  "options": [
+   "Επειδή το παλτό είναι στενό.",
+   "Επειδή το χρώμα δεν της αρέσει.",
+   "Επειδή το παλτό είναι πολύ μακρύ."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "She says «Μου είναι στενό: με πουλόβερ δεν μου κάνει». The colour suited her, and it was Fotis's coat that was too long.",
+   "tr": "Selin «Μου είναι στενό: με πουλόβερ δεν μου κάνει» diyor. Renk ona yakışmıştı; çok uzun olan, Fotis'in denediği paltoydu."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Ο Φώτης δοκιμάζει ένα παλτό στο δεύτερο μαγαζί.",
+    "en": "Fotis tries on a coat in the second shop.",
+    "tr": "Fotis ikinci mağazada bir palto deniyor.",
+    "answer": true
+   },
+   {
+    "el": "Το παλτό της προσφοράς στο κινητό φτάνει σε δύο μέρες.",
+    "en": "The coat from the offer on the phone arrives in two days.",
+    "tr": "Telefondaki kampanyanın paltosu iki günde geliyor.",
+    "answer": false
+   },
+   {
+    "el": "Στο μαγαζί το θαλασσί παλτό είναι πιο φτηνό από το βυσσινί.",
+    "en": "In the shop, the sea-blue coat is cheaper than the burgundy one.",
+    "tr": "Mağazada deniz mavisi palto, vişne rengi olandan daha ucuz.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "Fotis says «Το δοκιμάζω». Delivery of the online offer takes «δέκα μέρες», not two. The sea-blue coat costs eighty euros and the burgundy one ninety.",
+   "tr": "Fotis «Το δοκιμάζω» diyor. İnternet kampanyasında teslimat iki gün değil, «δέκα μέρες» sürüyor. Deniz mavisi palto seksen, vişne rengi olan doksan avro."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-try-adj",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "adjective.agreement"
+  ],
+  "text": "Η Μαρία δεν πληρώνει ποτέ τον καφέ: είναι πολύ {1}. Αυτά τα μανίκια είναι πολύ {2}.",
+  "answer": {
+   "1": [
+    "τσιγκούνα"
+   ],
+   "2": [
+    "μακριά"
+   ]
+  },
+  "options": {
+   "1": [
+    "τσιγκούνα",
+    "τσιγκούνης",
+    "τσιγκούνικο"
+   ],
+   "2": [
+    "μακριά",
+    "μακριές",
+    "μακρύ"
+   ]
+  },
+  "translation": {
+   "en": "Maria never pays for the coffee: she is very stingy. These sleeves are very long.",
+   "tr": "Maria kahveyi hiç ödemez: çok cimri. Bu kollar çok uzun."
+  },
+  "explain": {
+   "en": "1: Maria is a woman: the feminine ends in -α, τσιγκούνα. 2: τα μανίκια is neuter plural: μακριά.",
+   "tr": "1: Maria kadın: dişil biçim -α ile biter, τσιγκούνα. 2: τα μανίκια nötr çoğul: μακριά."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-try-colour",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "adjective.colour"
+  ],
+  "text": "Σήμερα φοράω τη {1} φούστα και τα {2} παπούτσια.",
+  "answer": {
+   "1": [
+    "θαλασσιά"
+   ],
+   "2": [
+    "καφέ"
+   ]
+  },
+  "options": {
+   "1": [
+    "θαλασσιά",
+    "θαλασσής",
+    "θαλασσιές"
+   ],
+   "2": [
+    "καφέ",
+    "καφές",
+    "καφέδες"
+   ]
+  },
+  "translation": {
+   "en": "Today I'm wearing the sea-blue skirt and the brown shoes.",
+   "tr": "Bugün deniz mavisi eteği ve kahverengi ayakkabıları giyiyorum."
+  },
+  "explain": {
+   "en": "1: τη φούστα is feminine singular: θαλασσιά. 2: the colour καφέ never changes; ο καφές, οι καφέδες is the drink.",
+   "tr": "1: τη φούστα dişil tekil: θαλασσιά. 2: renk adı καφέ hiç değişmez; ο καφές, οι καφέδες içilen kahvedir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-try-compare",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "adjective.comparison",
+   "clause.correlative"
+  ],
+  "text": "Το ένα παλτό κάνει ενενήντα ευρώ και το άλλο ογδόντα. Το δεύτερο είναι {1}. Όσο πιο ακριβό είναι ένα ρούχο, {2} πιο πολύ το προσέχω.",
+  "answer": {
+   "1": [
+    "φτηνότερο"
+   ],
+   "2": [
+    "τόσο"
+   ]
+  },
+  "options": {
+   "1": [
+    "φτηνότερο",
+    "πιο φτηνότερο",
+    "ακριβότερο"
+   ],
+   "2": [
+    "τόσο",
+    "όσο",
+    "από"
+   ]
+  },
+  "translation": {
+   "en": "One coat costs ninety euros and the other eighty. The second is cheaper. The more expensive a piece of clothing is, the more careful I am with it.",
+   "tr": "Paltonun biri doksan, öteki seksen avro. İkincisi daha ucuz. Bir giysi ne kadar pahalıysa ona o kadar dikkat ederim."
+  },
+  "explain": {
+   "en": "1: eighty is less than ninety: φτηνότερο; πιο and -ότερο are never used together. 2: the pair is όσο… τόσο.",
+   "tr": "1: seksen doksandan az: φτηνότερο; πιο ile -ότερο birlikte kullanılmaz. 2: kalıp όσο… τόσο."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-try-aresei",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.aresei",
+   "case.genitive"
+  ],
+  "text": "Εμένα {1} αρέσουν αυτά τα παπούτσια. Ελένη, σου {2} πολύ αυτή η φούστα. Στη Σελίν δεν {3} κάνει το παλτό.",
+  "answer": {
+   "1": [
+    "μου"
+   ],
+   "2": [
+    "πάει"
+   ],
+   "3": [
+    "της"
+   ]
+  },
+  "options": {
+   "1": [
+    "μου",
+    "με",
+    "εγώ"
+   ],
+   "2": [
+    "πάει",
+    "πάνε",
+    "πας"
+   ],
+   "3": [
+    "της",
+    "την",
+    "του"
+   ]
+  },
+  "translation": {
+   "en": "I like these shoes. Eleni, this skirt really suits you. The coat doesn't fit Selin.",
+   "tr": "Bu ayakkabılar hoşuma gidiyor. Eleni, bu etek sana çok yakışıyor. Palto Selin'e olmuyor."
+  },
+  "explain": {
+   "en": "1: the person who likes is μου. 2: one thing, η φούστα: πάει. 3: στη Σελίν is repeated by the feminine της.",
+   "tr": "1: beğenen kişi μου ile gösterilir. 2: tek şey, η φούστα: πάει. 3: στη Σελίν, dişil της ile tekrar edilir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-try-reason",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "clause.causal",
+   "clause.concessive"
+  ],
+  "text": "Δεν παίρνω το παλτό, {1} είναι ακριβό. {2} την έκπτωση, κάνει διακόσια ευρώ. {3} είναι πολύ ωραίο, το αφήνω στο μαγαζί.",
+  "answer": {
+   "1": [
+    "επειδή"
+   ],
+   "2": [
+    "Παρά"
+   ],
+   "3": [
+    "Αν και"
+   ]
+  },
+  "options": {
+   "1": [
+    "επειδή",
+    "γι' αυτό",
+    "παρά"
+   ],
+   "2": [
+    "Παρά",
+    "Αν και",
+    "Επειδή"
+   ],
+   "3": [
+    "Αν και",
+    "Παρά",
+    "Γι' αυτό"
+   ]
+  },
+  "translation": {
+   "en": "I'm not taking the coat, because it is expensive. Despite the discount, it costs two hundred euros. Although it is very nice, I'm leaving it in the shop.",
+   "tr": "Paltoyu almıyorum çünkü pahalı. İndirime rağmen iki yüz avro. Çok güzel olmasına rağmen onu mağazada bırakıyorum."
+  },
+  "explain": {
+   "en": "1: a reason follows: επειδή. 2: before a noun (την έκπτωση) only Παρά fits. 3: before a clause with a verb, and against expectation: Αν και.",
+   "tr": "1: arkadan sebep geliyor: επειδή. 2: ismin (την έκπτωση) önüne yalnızca Παρά gelir. 3: fiilli cümle ve beklentiye aykırı durum: Αν και."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-read-shops",
+  "type": "table_fill",
+  "skill": "reading",
+  "exam_task": "b1keg.reading.compare",
+  "level": "B1",
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Διαβάζω τα τρία κείμενα και συμπληρώνω τον πίνακα.",
+   "en": "Read the three texts and complete the table.",
+   "tr": "Üç metni oku ve tabloyu doldur."
+  },
+  "stimulus": {
+   "text": "«Βοριάς» (στο κέντρο): Όλα τα χειμωνιάτικα παλτά έχουν έκπτωση τριάντα τοις εκατό. Το πιο φτηνό παλτό μας κάνει τώρα εβδομήντα ευρώ. Είμαστε ανοιχτά κάθε μέρα μέχρι τις εννιά το βράδυ. Για αλλαγή έχετε δεκαπέντε μέρες, με την απόδειξη.\n\n«Χιόνι» (στη γειτονιά): Εδώ η έκπτωση είναι μεγαλύτερη: πενήντα τοις εκατό σε όλα τα παλτά. Το πιο φτηνό κάνει τώρα πενήντα ευρώ, από εκατό. Όμως έχουμε μόνο μεγάλα νούμερα. Για αλλαγή έχετε μόνο πέντε μέρες.\n\n«Αλκυόνη» (στο διαδίκτυο): Στην ιστοσελίδα μας τα παλτά έχουν έκπτωση είκοσι τοις εκατό. Με την έκπτωση, οι τιμές ξεκινούν από σαράντα πέντε ευρώ. Η αποστολή κοστίζει έξι ευρώ και το παλτό φτάνει σε τρεις μέρες. Για αλλαγή έχετε τριάντα μέρες."
+  },
+  "columns": [
+   "«Βοριάς»",
+   "«Χιόνι»",
+   "«Αλκυόνη»"
+  ],
+  "rows": [
+   "Έκπτωση (%)",
+   "Το πιο φτηνό παλτό, χωρίς αποστολή (€)",
+   "Μέρες για αλλαγή"
+  ],
+  "answer": [
+   [
+    [
+     "30",
+     "30%",
+     "30 %",
+     "τριάντα",
+     "τριάντα τοις εκατό"
+    ],
+    [
+     "50",
+     "50%",
+     "50 %",
+     "πενήντα",
+     "πενήντα τοις εκατό"
+    ],
+    [
+     "20",
+     "20%",
+     "20 %",
+     "είκοσι",
+     "είκοσι τοις εκατό"
+    ]
+   ],
+   [
+    [
+     "70",
+     "70 €",
+     "70€",
+     "70 ευρώ",
+     "εβδομήντα",
+     "εβδομήντα ευρώ"
+    ],
+    [
+     "50",
+     "50 €",
+     "50€",
+     "50 ευρώ",
+     "πενήντα",
+     "πενήντα ευρώ"
+    ],
+    [
+     "45",
+     "45 €",
+     "45€",
+     "45 ευρώ",
+     "σαράντα πέντε",
+     "σαράντα πέντε ευρώ"
+    ]
+   ],
+   [
+    [
+     "15",
+     "15 μέρες",
+     "δεκαπέντε",
+     "δεκαπέντε μέρες"
+    ],
+    [
+     "5",
+     "5 μέρες",
+     "πέντε",
+     "πέντε μέρες"
+    ],
+    [
+     "30",
+     "30 μέρες",
+     "τριάντα",
+     "τριάντα μέρες"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "Watch the extra numbers: nine o'clock is the closing time, a hundred euros is the old price at «Χιόνι», six euros is delivery and three days is how long delivery takes.",
+   "tr": "Fazladan sayılara dikkat: dokuz kapanış saati, yüz avro «Χιόνι» mağazasındaki eski fiyat, altı avro kargo ücreti, üç gün ise teslimat süresi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-read-shoppers",
+  "type": "table_fill",
+  "skill": "reading",
+  "exam_task": "b1keg.reading.compare",
+  "level": "B1",
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Διαβάζω τα δύο κείμενα και συμπληρώνω τον πίνακα.",
+   "en": "Read the two texts and complete the table.",
+   "tr": "İki metni oku ve tabloyu doldur."
+  },
+  "stimulus": {
+   "text": "Ο Μανόλης: Δεν μ' αρέσουν τα μεγάλα μαγαζιά, γιατί έχουν πολύ κόσμο. Γι' αυτό αγοράζω τα ρούχα μου στη λαϊκή της γειτονιάς. Πρώτα κοιτάζω την τιμή και μετά όλα τα άλλα. Οι φίλοι μου λένε ότι είμαι τσιγκούνης, αλλά εγώ λέω ότι είμαι σωστός καταναλωτής. Αν και έχω καλό μισθό, για ρούχα δίνω μόνο είκοσι ευρώ τον μήνα. Μου κάνει μια χαρά ένα παντελόνι των δέκα ευρώ.\n\nΗ Δέσποινα: Εγώ αγοράζω σχεδόν όλα τα ρούχα μου στο διαδίκτυο, επειδή δεν έχω χρόνο για μαγαζιά. Πρώτα κοιτάζω το χρώμα: μου αρέσουν τα έντονα χρώματα και πιο πολύ το βυσσινί. Παρόλο που ο μισθός μου δεν είναι μεγάλος, ξοδεύω εκατό ευρώ τον μήνα για ρούχα. Μερικά φορέματα δεν μου κάνουν, αλλά τα κρατάω, γιατί η αποστολή πίσω δεν είναι δωρεάν."
+  },
+  "columns": [
+   "Ο Μανόλης",
+   "Η Δέσποινα"
+  ],
+  "rows": [
+   "Πού αγοράζει ρούχα",
+   "Τι κοιτάζει πρώτα",
+   "Ευρώ για ρούχα τον μήνα"
+  ],
+  "answer": [
+   [
+    [
+     "λαϊκή",
+     "στη λαϊκή",
+     "στην λαϊκή",
+     "η λαϊκή",
+     "στη λαϊκή της γειτονιάς"
+    ],
+    [
+     "διαδίκτυο",
+     "στο διαδίκτυο",
+     "το διαδίκτυο",
+     "ίντερνετ",
+     "στο ίντερνετ"
+    ]
+   ],
+   [
+    [
+     "τιμή",
+     "την τιμή",
+     "η τιμή"
+    ],
+    [
+     "χρώμα",
+     "το χρώμα"
+    ]
+   ],
+   [
+    [
+     "20",
+     "20 €",
+     "20€",
+     "20 ευρώ",
+     "είκοσι",
+     "είκοσι ευρώ"
+    ],
+    [
+     "100",
+     "100 €",
+     "100€",
+     "100 ευρώ",
+     "εκατό",
+     "εκατό ευρώ"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "Manolis: «στη λαϊκή», «Πρώτα κοιτάζω την τιμή», «είκοσι ευρώ τον μήνα» (the ten euros is the price of one pair of trousers). Despoina: «στο διαδίκτυο», «Πρώτα κοιτάζω το χρώμα», «εκατό ευρώ τον μήνα».",
+   "tr": "Manolis: «στη λαϊκή», «Πρώτα κοιτάζω την τιμή», «είκοσι ευρώ τον μήνα» (on avro tek bir pantolonun fiyatı). Despoina: «στο διαδίκτυο», «Πρώτα κοιτάζω το χρώμα», «εκατό ευρώ τον μήνα»."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-cat-colours",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Ποια χρώματα αλλάζουν τύπο και ποια όχι;",
+   "en": "Which colour words change their form and which do not?",
+   "tr": "Hangi renk adları biçim değiştirir, hangileri değiştirmez?"
+  },
+  "categories": [
+   "Αλλάζει",
+   "Δεν αλλάζει"
+  ],
+  "items": [
+   "μπλε",
+   "άσπρος",
+   "μωβ",
+   "βυσσινής",
+   "καφέ",
+   "κόκκινος"
+  ],
+  "answer": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  "explain": {
+   "en": "μπλε, μωβ and καφέ are borrowed words with one form. άσπρος and κόκκινος are ordinary adjectives, and βυσσινής has -ής, -ιά, -ί forms.",
+   "tr": "μπλε, μωβ ve καφέ yabancı kökenlidir, tek biçimleri vardır. άσπρος ve κόκκινος normal sıfattır; βυσσινής ise -ής, -ιά, -ί biçimlerini alır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-match-reason",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω τα μέρη των προτάσεων.",
+   "en": "Match the sentence halves.",
+   "tr": "Cümle yarılarını eşleştir."
+  },
+  "left": [
+   "Το παλτό είναι στενό,",
+   "Δεν αγοράζω τα παπούτσια,",
+   "Αν και κάνει κρύο,",
+   "Παρά την έκπτωση,",
+   "Όσο πιο φτηνό είναι κάτι,"
+  ],
+  "right": [
+   "δεν φοράει παλτό.",
+   "τόσο πιο πολύ αρέσει στον Φώτη.",
+   "γι' αυτό το αλλάζω.",
+   "η τιμή είναι ακόμα ψηλή.",
+   "επειδή δεν μου κάνουν."
+  ],
+  "answer": [
+   2,
+   4,
+   0,
+   3,
+   1
+  ],
+  "explain": {
+   "en": "γι' αυτό gives the result; επειδή δεν μου κάνουν (plural, the shoes) gives the reason; Αν και and Παρά bring something unexpected; όσο is answered by τόσο.",
+   "tr": "γι' αυτό sonucu verir; επειδή δεν μου κάνουν (çoğul, ayakkabılar) sebebi verir; Αν και ile Παρά beklenmeyen bir durum getirir; όσο, τόσο ile tamamlanır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-form-irregular",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "adjective.comparison"
+  ],
+  "text": "Αυτό το ύφασμα είναι καλό, αλλά το άλλο είναι ακόμα {1}. Ο καφές εδώ είναι κακός, αλλά ο καφές απέναντι είναι ακόμα {2}.",
+  "answer": {
+   "1": [
+    "καλύτερο"
+   ],
+   "2": [
+    "χειρότερος"
+   ]
+  },
+  "options": {
+   "1": [
+    "καλύτερο",
+    "πιο καλύτερο",
+    "καλότερο"
+   ],
+   "2": [
+    "χειρότερος",
+    "χειρότερο",
+    "κακότερος"
+   ]
+  },
+  "translation": {
+   "en": "This fabric is good, but the other one is even better. The coffee here is bad, but the coffee across the street is even worse.",
+   "tr": "Bu kumaş iyi ama öteki daha da iyi. Buradaki kahve kötü ama karşıdaki kahve daha da kötü."
+  },
+  "explain": {
+   "en": "καλός → καλύτερος and κακός → χειρότερος are irregular. ο καφές is masculine, so χειρότερος.",
+   "tr": "καλός → καλύτερος ve κακός → χειρότερος düzensizdir. ο καφές eril olduğu için χειρότερος."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-form-ys",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "adjective.agreement"
+  ],
+  "text": "Τα παντελόνια είναι πολύ {1}. Η φούστα είναι πολύ {2}. Το πρωί πίνω έναν {3} καφέ.",
+  "answer": {
+   "1": [
+    "φαρδιά"
+   ],
+   "2": [
+    "μακριά"
+   ],
+   "3": [
+    "βαρύ"
+   ]
+  },
+  "options": {
+   "1": [
+    "φαρδιά",
+    "φαρδιές",
+    "φαρδύ"
+   ],
+   "2": [
+    "μακριά",
+    "μακρύ",
+    "μακριές"
+   ],
+   "3": [
+    "βαρύ",
+    "βαρύς",
+    "βαριά"
+   ]
+  },
+  "translation": {
+   "en": "The trousers are very loose. The skirt is very long. In the morning I drink a strong coffee.",
+   "tr": "Pantolonlar çok bol. Etek çok uzun. Sabahları sert bir kahve içerim."
+  },
+  "explain": {
+   "en": "1: τα παντελόνια is neuter plural: φαρδιά. 2: η φούστα is feminine singular: μακριά. 3: έναν καφέ is masculine accusative: βαρύ, without -ς. A βαρύς καφές is a strong coffee.",
+   "tr": "1: τα παντελόνια nötr çoğul: φαρδιά. 2: η φούστα dişil tekil: μακριά. 3: έναν καφέ eril -i hâli: -ς olmadan βαρύ. βαρύς καφές «sert kahve» demektir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-mcq-exchange",
+  "type": "mcq",
+  "skill": "vocab",
+  "level": "B1",
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Το νέο σας παλτό είναι στενό και θέλετε άλλο νούμερο. Τι λέτε στην πωλήτρια;",
+   "en": "Your new coat is tight and you want another size. What do you say to the shop assistant?",
+   "tr": "Yeni paltonuz dar ve başka beden istiyorsunuz. Satış görevlisine ne dersiniz?"
+  },
+  "options": [
+   "Θα ήθελα να το αλλάξω.",
+   "Μου κάνει, το παίρνω.",
+   "Μου αρέσουν πολύ οι εκπτώσεις."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "Θα ήθελα να το αλλάξω = I'd like to exchange it. «Μου κάνει» would mean that the size is right.",
+   "tr": "Θα ήθελα να το αλλάξω = onu değiştirmek istiyordum. «Μου κάνει» bedenin uyduğu anlamına gelir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch03-form-aresei-na",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-03",
+   "stage:b1-03"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.aresei"
+  ],
+  "text": "Μας {1} να ψωνίζουμε μαζί. Στους φίλους μου τους {2} οι εκπτώσεις. Αυτά τα παπούτσια δεν μου {3}: είναι μικρά.",
+  "answer": {
+   "1": [
+    "αρέσει"
+   ],
+   "2": [
+    "αρέσουν"
+   ],
+   "3": [
+    "κάνουν"
+   ]
+  },
+  "options": {
+   "1": [
+    "αρέσει",
+    "αρέσουν",
+    "αρέσουμε"
+   ],
+   "2": [
+    "αρέσουν",
+    "αρέσει",
+    "αρέσετε"
+   ],
+   "3": [
+    "κάνουν",
+    "κάνει",
+    "κάνω"
+   ]
+  },
+  "translation": {
+   "en": "We like shopping together. My friends like the sales. These shoes don't fit me: they are small.",
+   "tr": "Birlikte alışveriş yapmak hoşumuza gidiyor. İndirimler arkadaşlarımın hoşuna gidiyor. Bu ayakkabılar bana olmuyor: küçük."
+  },
+  "explain": {
+   "en": "1: before να the verb stays singular. 2: οι εκπτώσεις is plural: αρέσουν. 3: τα παπούτσια is plural: κάνουν.",
+   "tr": "1: να'lı bir eylemde fiil tekil kalır. 2: οι εκπτώσεις çoğul: αρέσουν. 3: τα παπούτσια çoğul: κάνουν."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-03",
+   "by": "opus-draft"
+  }
+ }
+]

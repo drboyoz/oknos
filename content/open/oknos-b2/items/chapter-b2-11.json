@@ -1,0 +1,1397 @@
+[
+ {
+  "id": "ch11-filia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η φιλία",
+  "lemma": "φιλία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "friendship",
+  "tr": "arkadaşlık; dostluk",
+  "example": {
+   "el": "Η φιλία μας κρατάει από το δημοτικό σχολείο.",
+   "en": "Our friendship goes back to primary school.",
+   "tr": "Arkadaşlığımız ilkokuldan beri sürüyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-syntrofia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η συντροφιά",
+  "lemma": "συντροφιά",
+  "pos": "noun",
+  "gender": "f",
+  "en": "company; companionship; group of friends",
+  "tr": "eşlik; arkadaşlık; arkadaş grubu",
+  "example": {
+   "el": "Ο παππούς μου έχει για συντροφιά έναν γάτο.",
+   "en": "My grandfather has a cat for company.",
+   "tr": "Dedemin can yoldaşı bir kedi."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-synomilia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η συνομιλία",
+  "lemma": "συνομιλία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "conversation; chat",
+  "tr": "konuşma; sohbet",
+  "example": {
+   "el": "Η συνομιλία μας κράτησε μέχρι αργά το βράδυ.",
+   "en": "Our conversation lasted until late at night.",
+   "tr": "Sohbetimiz gece geç saate kadar sürdü."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-anartisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ανάρτηση",
+  "lemma": "ανάρτηση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "online post; posting",
+  "tr": "paylaşım, gönderi",
+  "example": {
+   "el": "Η ανάρτηση του δήμου για τη γιορτή είχε πολλά σχόλια.",
+   "en": "The municipality's post about the festival got many comments.",
+   "tr": "Belediyenin şenlikle ilgili paylaşımına çok yorum geldi."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-anonymia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ανωνυμία",
+  "lemma": "ανωνυμία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "anonymity",
+  "tr": "anonimlik",
+  "example": {
+   "el": "Η ανωνυμία δεν σου δίνει το δικαίωμα να βρίζεις.",
+   "en": "Anonymity doesn't give you the right to insult people.",
+   "tr": "Anonimlik sana küfretme hakkı vermez."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-diaprosopikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "διαπροσωπικός",
+  "lemma": "διαπροσωπικός",
+  "pos": "adjective",
+  "en": "interpersonal",
+  "tr": "kişiler arası",
+  "example": {
+   "el": "Οι διαπροσωπικές σχέσεις στη δουλειά θέλουν προσοχή.",
+   "en": "Interpersonal relationships at work need care.",
+   "tr": "İş yerinde kişiler arası ilişkiler dikkat ister."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-ekmystirevomai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "εκμυστηρεύομαι",
+  "lemma": "εκμυστηρεύομαι",
+  "pos": "verb",
+  "en": "to confide (something to someone)",
+  "tr": "(birine) sır vermek, içini açmak",
+  "example": {
+   "el": "Στην αδελφή μου εκμυστηρεύομαι τα πάντα.",
+   "en": "I confide everything to my sister.",
+   "tr": "Kız kardeşime her şeyimi açarım."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-eilikrinis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ειλικρινής",
+  "lemma": "ειλικρινής",
+  "pos": "adjective",
+  "en": "sincere; honest",
+  "tr": "içten, dürüst",
+  "example": {
+   "el": "Θέλω να είσαι ειλικρινής μαζί μου.",
+   "en": "I want you to be honest with me.",
+   "tr": "Bana karşı dürüst olmanı istiyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-tonos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο τόνος",
+  "lemma": "τόνος",
+  "pos": "noun",
+  "gender": "m",
+  "en": "tone (of voice); also: stress mark",
+  "tr": "ton (ses tonu); ayrıca vurgu işareti",
+  "example": {
+   "el": "Δεν μου άρεσε ο τόνος της φωνής του.",
+   "en": "I didn't like his tone of voice.",
+   "tr": "Ses tonunu beğenmedim."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-parexigisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η παρεξήγηση",
+  "lemma": "παρεξήγηση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "misunderstanding",
+  "tr": "yanlış anlama",
+  "example": {
+   "el": "Έγινε μια παρεξήγηση: νόμιζα ότι η συνάντηση ήταν την Τρίτη.",
+   "en": "There was a misunderstanding: I thought the meeting was on Tuesday.",
+   "tr": "Bir yanlış anlama oldu: toplantı salı günü sanıyordum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-parexigo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "παρεξηγώ",
+  "lemma": "παρεξηγώ",
+  "pos": "verb",
+  "en": "to misunderstand; to take the wrong way",
+  "tr": "yanlış anlamak",
+  "example": {
+   "el": "Με παρεξήγησες: δεν είπα ότι φταις εσύ.",
+   "en": "You took me the wrong way: I didn't say it was your fault.",
+   "tr": "Beni yanlış anladın: suç sende demedim."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-malono",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "μαλώνω",
+  "lemma": "μαλώνω",
+  "pos": "verb",
+  "en": "to quarrel; to scold",
+  "tr": "kavga etmek; azarlamak",
+  "example": {
+   "el": "Τα αδέλφια μου μαλώνουν για ασήμαντα πράγματα.",
+   "en": "My brothers and sisters quarrel over trifles.",
+   "tr": "Kardeşlerim önemsiz şeyler yüzünden kavga ediyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-symfilionomai",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "συμφιλιώνομαι",
+  "lemma": "συμφιλιώνομαι",
+  "pos": "verb",
+  "en": "to make up; to be reconciled",
+  "tr": "barışmak",
+  "example": {
+   "el": "Μετά από έναν μήνα συμφιλιώθηκαν.",
+   "en": "After a month they made it up.",
+   "tr": "Bir ay sonra barıştılar."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-ethelontismos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο εθελοντισμός",
+  "lemma": "εθελοντισμός",
+  "pos": "noun",
+  "gender": "m",
+  "en": "volunteering",
+  "tr": "gönüllülük",
+  "example": {
+   "el": "Μέσα από τον εθελοντισμό γνώρισα ανθρώπους από όλη την πόλη.",
+   "en": "Through volunteering I met people from all over the city.",
+   "tr": "Gönüllülük sayesinde şehrin her yanından insan tanıdım."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-ethelontria",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η εθελόντρια",
+  "lemma": "εθελόντρια",
+  "pos": "noun",
+  "gender": "f",
+  "en": "volunteer (female)",
+  "tr": "kadın gönüllü",
+  "example": {
+   "el": "Η Μαρία είναι εθελόντρια στη βιβλιοθήκη της γειτονιάς.",
+   "en": "Maria is a volunteer at the neighbourhood library.",
+   "tr": "Maria mahalle kütüphanesinde gönüllü."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-omada-ethelonton",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ομάδα εθελοντών",
+  "lemma": "ομάδα εθελοντών",
+  "pos": "phrase",
+  "en": "group of volunteers",
+  "tr": "gönüllü ekibi",
+  "example": {
+   "el": "Μια ομάδα εθελοντών φύτεψε δέντρα στο πάρκο.",
+   "en": "A group of volunteers planted trees in the park.",
+   "tr": "Bir gönüllü ekibi parka ağaç dikti."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη φράση.",
+   "en": "Learn the phrase.",
+   "tr": "İfadeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-katharismos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο καθαρισμός",
+  "lemma": "καθαρισμός",
+  "pos": "noun",
+  "gender": "m",
+  "en": "cleaning; clean-up",
+  "tr": "temizlik, temizleme",
+  "example": {
+   "el": "Ο καθαρισμός του πάρκου κράτησε τρεις ώρες.",
+   "en": "The park clean-up took three hours.",
+   "tr": "Park temizliği üç saat sürdü."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-aftoektimisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η αυτοεκτίμηση",
+  "lemma": "αυτοεκτίμηση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "self-esteem",
+  "tr": "öz saygı",
+  "example": {
+   "el": "Ένας καλός δάσκαλος ενισχύει την αυτοεκτίμηση των παιδιών.",
+   "en": "A good teacher builds up children's self-esteem.",
+   "tr": "İyi bir öğretmen çocukların öz saygısını güçlendirir."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-efcharistisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ευχαρίστηση",
+  "lemma": "ευχαρίστηση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "pleasure; satisfaction",
+  "tr": "zevk; memnuniyet",
+  "example": {
+   "el": "Διαβάζω με ευχαρίστηση τα μηνύματα των παλιών μου φίλων.",
+   "en": "I enjoy reading messages from my old friends.",
+   "tr": "Eski arkadaşlarımın mesajlarını zevkle okurum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-omoiotita",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ομοιότητα",
+  "lemma": "ομοιότητα",
+  "pos": "noun",
+  "gender": "f",
+  "en": "similarity; resemblance",
+  "tr": "benzerlik",
+  "example": {
+   "el": "Η ομοιότητα ανάμεσα στις δύο αδελφές είναι μεγάλη.",
+   "en": "The resemblance between the two sisters is strong.",
+   "tr": "İki kız kardeş arasındaki benzerlik büyük."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-sygkritika",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "συγκριτικά",
+  "lemma": "συγκριτικά",
+  "pos": "adverb",
+  "en": "comparatively",
+  "tr": "nispeten; kıyasla",
+  "example": {
+   "el": "Φέτος μαζέψαμε συγκριτικά λίγα σκουπίδια.",
+   "en": "This year we collected comparatively little rubbish.",
+   "tr": "Bu yıl nispeten az çöp topladık."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-polyagapimenos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "πολυαγαπημένος",
+  "lemma": "πολυαγαπημένος",
+  "pos": "adjective",
+  "en": "much loved; dearest",
+  "tr": "çok sevilen, pek sevgili",
+  "example": {
+   "el": "Η γιαγιά ήταν το πολυαγαπημένο πρόσωπο της οικογένειας.",
+   "en": "Grandma was the person the whole family loved dearly.",
+   "tr": "Büyükanne ailenin çok sevilen insanıydı."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-olokainourgios",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ολοκαίνουργιος",
+  "lemma": "ολοκαίνουργιος",
+  "pos": "adjective",
+  "en": "brand-new",
+  "tr": "yepyeni",
+  "example": {
+   "el": "Ήρθε στη δουλειά με ένα ολοκαίνουργιο ποδήλατο.",
+   "en": "He came to work on a brand-new bicycle.",
+   "tr": "İşe yepyeni bir bisikletle geldi."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-q-why",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "stimulus": {
+   "text": "Δανάη: Πέτρο, θα φέρεις κι εσύ γάντια;\nΠέτρος: Ό,τι θες.\n(Την άλλη μέρα)\nΠέτρος: Χθες, όταν σου έγραψα, ήμουν στο νοσοκομείο με τον πατέρα μου. Δεν ήθελα να ανησυχήσεις. Και όσο πιο αγχωμένος είμαι, τόσο λιγότερο γράφω."
+  },
+  "prompt": {
+   "el": "Γιατί ο Πέτρος έγραψε τόσο λίγα;",
+   "en": "Why did Petros write so little?",
+   "tr": "Petros neden bu kadar kısa yazdı?"
+  },
+  "options": [
+   "Ήταν στο νοσοκομείο με τον πατέρα του.",
+   "Ήταν θυμωμένος με τη Δανάη.",
+   "Δεν ήθελε να πάει στην παραλία."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "He says it himself: «ήμουν στο νοσοκομείο με τον πατέρα μου», and the more stressed he is, the less he writes. Danai only thought he was annoyed, and he did come, with the gloves.",
+   "tr": "Kendisi söylüyor: «ήμουν στο νοσοκομείο με τον πατέρα μου»; gerginken de daha az yazıyor. Kızgın olduğunu yalnızca Danai sandı; üstelik eldivenlerle geldi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "stimulus": {
+   "text": "Βαρβάρα: Λένε ότι με τα μηνύματα μαλώνεις πολύ πιο εύκολα παρά από κοντά.\nΔανάη: Εγώ τα προβλήματά μου τα εκμυστηρεύομαι πιο εύκολα με μήνυμα απ' ό,τι από κοντά.\nΠέτρος: Εγώ το αντίθετο: τα σοβαρά τα συζητάω καλύτερα όταν σε βλέπω.\nΔανάη: Από τον Σεπτέμβριο έχουμε βρεθεί ελάχιστα, ενώ παλιά βλεπόμασταν συχνότατα."
+  },
+  "statements": [
+   {
+    "el": "Η Δανάη μιλάει για τα προβλήματά της πιο εύκολα με μήνυμα.",
+    "en": "Danai talks about her problems more easily by message.",
+    "tr": "Danai dertlerini mesajla daha kolay anlatıyor.",
+    "answer": true
+   },
+   {
+    "el": "Ο Πέτρος προτιμά να συζητάει τα σοβαρά θέματα με μηνύματα.",
+    "en": "Petros prefers to discuss serious matters by message.",
+    "tr": "Petros ciddi konuları mesajla konuşmayı tercih ediyor.",
+    "answer": false
+   },
+   {
+    "el": "Τους τελευταίους μήνες οι δύο φίλοι βρίσκονταν πολύ συχνά.",
+    "en": "In recent months the two friends have been meeting very often.",
+    "tr": "Son aylarda iki arkadaş çok sık buluşuyordu.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "Danai: «πιο εύκολα με μήνυμα απ' ό,τι από κοντά» (true). Petros says «το αντίθετο» (false). «Έχουμε βρεθεί ελάχιστα» means they have hardly met (false); «συχνότατα» refers to the old days.",
+   "tr": "Danai: «πιο εύκολα με μήνυμα απ' ό,τι από κοντά» (doğru). Petros «το αντίθετο» diyor (yanlış). «Έχουμε βρεθεί ελάχιστα» çok az görüştük demek (yanlış); «συχνότατα» eski günler için."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-try-comparison",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "adjective.comparison"
+  ],
+  "text": "Ήταν η {1} μέρα της εβδομάδας μου: μάλωσα με μια φίλη μου. Ο αδελφός μου, που είναι {2} από μένα, μου είπε ότι εκείνη είναι {3} απ' ό,τι νομίζω.",
+  "answer": {
+   "1": [
+    "χειρότερη"
+   ],
+   "2": [
+    "μεγαλύτερος"
+   ],
+   "3": [
+    "ειλικρινέστερη"
+   ]
+  },
+  "options": {
+   "1": [
+    "χειρότερη",
+    "πιο χειρότερη",
+    "χειρότερος"
+   ],
+   "2": [
+    "μεγαλύτερος",
+    "μεγαλότερος",
+    "πιο μεγαλύτερος"
+   ],
+   "3": [
+    "ειλικρινέστερη",
+    "ειλικρινότερη",
+    "πιο ειλικρινέστερη"
+   ]
+  },
+  "translation": {
+   "en": "It was the worst day of my week: I fell out with a friend. My brother, who is older than me, told me that she is more sincere than I think.",
+   "tr": "Haftamın en kötü günüydü: bir arkadaşımla kavga ettim. Benden büyük olan erkek kardeşim, onun sandığımdan daha içten olduğunu söyledi."
+  },
+  "explain": {
+   "en": "1: feminine (η μέρα) and no πιο before χειρότερος. 2: μεγάλος is irregular: μεγαλύτερος. 3: -ής adjectives take -έστερος: ειλικρινέστερη, without πιο.",
+   "tr": "1: dişil (η μέρα) ve χειρότερος önüne πιο gelmez. 2: μεγάλος düzensiz: μεγαλύτερος. 3: -ής ile biten sıfatlar -έστερος alır: ειλικρινέστερη, πιο olmadan."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-try-constructions",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.comparison"
+  ],
+  "text": "Ο Λευτέρης είναι πιο ήρεμος από {1}. Η παραλία είναι πιο καθαρή {2} περιμέναμε. Προτιμώ να σου τηλεφωνήσω {3} να σου γράψω.",
+  "answer": {
+   "1": [
+    "μένα"
+   ],
+   "2": [
+    "απ' ό,τι"
+   ],
+   "3": [
+    "παρά"
+   ]
+  },
+  "options": {
+   "1": [
+    "μένα",
+    "εγώ",
+    "μου"
+   ],
+   "2": [
+    "απ' ό,τι",
+    "απ' ότι",
+    "από"
+   ],
+   "3": [
+    "παρά",
+    "όσο",
+    "από ό,τι"
+   ]
+  },
+  "translation": {
+   "en": "Lefteris is calmer than me. The beach is cleaner than we expected. I'd rather phone you than write to you.",
+   "tr": "Lefteris benden daha sakin. Plaj beklediğimizden daha temiz. Sana yazmaktansa seni aramayı tercih ederim."
+  },
+  "explain": {
+   "en": "1: after από comes the strong pronoun μένα. 2: a verb follows, so απ' ό,τι, written with a comma. 3: two actions after προτιμώ: παρά να.",
+   "tr": "1: από sonrasında uzun zamir gelir: μένα. 2: arkadan fiil geliyor, o yüzden virgüllü απ' ό,τι. 3: προτιμώ ile iki eylem: παρά να."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-try-adverbs",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "adverb.comparison"
+  ],
+  "text": "Χθες ήμουν χάλια, αλλά σήμερα νιώθω πολύ {1}. Φέτος βρισκόμαστε {2} απ' ό,τι πέρσι. Ο Πέτρος τώρα γράφει {3} και τηλεφωνεί περισσότερο.",
+  "answer": {
+   "1": [
+    "καλύτερα"
+   ],
+   "2": [
+    "συχνότερα"
+   ],
+   "3": [
+    "λιγότερο"
+   ]
+  },
+  "options": {
+   "1": [
+    "καλύτερα",
+    "καλότερα",
+    "πιο καλύτερα"
+   ],
+   "2": [
+    "συχνότερα",
+    "συχνότεροι",
+    "πιο συχνότερα"
+   ],
+   "3": [
+    "λιγότερο",
+    "λιγότερος",
+    "πιο λιγότερο"
+   ]
+  },
+  "translation": {
+   "en": "Yesterday I felt awful, but today I feel much better. This year we meet more often than last year. Petros now writes less and phones more.",
+   "tr": "Dün berbattım ama bugün kendimi çok daha iyi hissediyorum. Bu yıl geçen yıla göre daha sık buluşuyoruz. Petros artık daha az yazıyor, daha çok arıyor."
+  },
+  "explain": {
+   "en": "1: καλά → καλύτερα. 2: it says how often, so an adverb: συχνότερα. 3: λίγο → λιγότερο, ending in -ο. None of them takes πιο.",
+   "tr": "1: καλά → καλύτερα. 2: ne sıklıkta olduğunu söylüyor, yani zarf: συχνότερα. 3: λίγο → λιγότερο, -ο ile biter. Hiçbiri πιο almaz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-try-prefixes",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω τα δύο μέρη κάθε πρότασης.",
+   "en": "Match the two halves of each sentence.",
+   "tr": "Her cümlenin iki parçasını eşleştir."
+  },
+  "left": [
+   "Το ποδήλατο που αγόρασα χθες είναι",
+   "Μετά από τόσες ώρες στον ήλιο, η μύτη του είναι",
+   "Χωρίς ρεύμα το υπόγειο είναι",
+   "Χωρίς παρέα ο παππούς ένιωθε"
+  ],
+  "right": [
+   "θεοσκότεινο.",
+   "ολομόναχος.",
+   "ολοκαίνουργιο.",
+   "κατακόκκινη."
+  ],
+  "answer": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "A bike bought yesterday is brand-new; a nose after hours in the sun is bright red; a basement without electricity is pitch-dark; with no company, grandpa felt all alone. The gender helps too: η μύτη → κατακόκκινη.",
+   "tr": "Dün alınan bisiklet yepyeni; saatlerce güneşte kalan burun kıpkırmızı; elektriksiz bodrum zifirî karanlık; kimsesi olmayan dede yapayalnız. Cins de yardım eder: η μύτη → κατακόκκινη."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-try-address",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Μιλάτε στον φίλο σας, τον Πέτρο. Ποια φράση είναι σωστή;",
+   "en": "You are speaking to your friend Petros. Which sentence is right?",
+   "tr": "Arkadaşın Petros'a sesleniyorsun. Hangi cümle doğru?"
+  },
+  "options": [
+   "Πέτρο, φίλε μου, τι έχεις;",
+   "Πέτρο, φίλος μου, τι έχεις;",
+   "Ο Πέτρος, φίλε μου, τι έχεις;"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "Address takes the vocative without an article: Πέτρο, φίλε μου.",
+   "tr": "Seslenirken artikelsiz seslenme hâli kullanılır: Πέτρο, φίλε μου."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-person-match",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω κάθε φράση με το νόημά της.",
+   "en": "Match each sentence with what it means.",
+   "tr": "Her cümleyi anlamıyla eşleştir."
+  },
+  "left": [
+   "Λένε ότι θα βρέξει.",
+   "Πώς είμαστε σήμερα;",
+   "Τι θα πάρει ο κύριος;",
+   "Ποτέ δεν ξέρεις."
+  ],
+  "right": [
+   "Ένας σερβιτόρος μιλάει σε έναν πελάτη.",
+   "Κανείς δεν μπορεί να είναι σίγουρος.",
+   "Το λέει ο κόσμος γενικά.",
+   "Ρωτάω πώς είσαι εσύ."
+  ],
+  "answer": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "Λένε has no particular subject (people say); είμαστε here means «you»; ο κύριος + third person is polite address to a customer; ξέρεις is the general «you».",
+   "tr": "Λένε belli bir özne göstermez (diyorlar); είμαστε burada «sen» demek; ο κύριος + üçüncü kişi müşteriye kibar hitap; ξέρεις genel «insan» anlamında."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-gap-volunteers",
+  "type": "gap_bank",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldur. İki kelime fazla."
+  },
+  "text": "Η Μυρτώ ήταν καινούργια στην Αθήνα και δεν είχε παρέα. Μια μέρα είδε στο διαδίκτυο μια {1}: ζητούσαν βοήθεια για τον καθαρισμό ενός πάρκου. Έτσι γνώρισε τον {2}. Στην αρχή ένιωθε άβολα, αλλά οι άλλοι της έκαναν {3} και της μιλούσαν. Σήμερα λέει ότι από τότε έχει περισσότερη {4}, γιατί πιστεύει πια στον εαυτό της. Μόνο μία φορά είχε μια {5} με την ομάδα: διάβασε λάθος ένα μήνυμα και θύμωσε χωρίς λόγο. Στο διαδίκτυο, λέει, πολλοί γράφουν άσχημα πράγματα, επειδή η {6} τούς κάνει να νιώθουν ασφαλείς.",
+  "bank": [
+   "ανάρτηση",
+   "εθελοντισμό",
+   "συντροφιά",
+   "αυτοεκτίμηση",
+   "παρεξήγηση",
+   "ανωνυμία",
+   "ομοιότητα",
+   "τόνο"
+  ],
+  "answer": {
+   "1": "ανάρτηση",
+   "2": "εθελοντισμό",
+   "3": "συντροφιά",
+   "4": "αυτοεκτίμηση",
+   "5": "παρεξήγηση",
+   "6": "ανωνυμία"
+  },
+  "translation": {
+   "en": "Myrto was new in Athens and had no friends. One day she saw a post online: people were asking for help cleaning a park. That is how she discovered volunteering. At first she felt awkward, but the others kept her company and talked to her. Today she says she has had more self-esteem since then, because now she believes in herself. Only once did she have a misunderstanding with the group: she misread a message and got angry for no reason. Online, she says, many people write nasty things because anonymity makes them feel safe.",
+   "tr": "Myrto Atina'da yeniydi ve arkadaşı yoktu. Bir gün internette bir paylaşım gördü: bir parkın temizliği için yardım isteniyordu. Gönüllülükle böyle tanıştı. Başta kendini rahatsız hissediyordu ama diğerleri ona eşlik edip onunla konuştu. Bugün o zamandan beri öz saygısının arttığını, çünkü artık kendine inandığını söylüyor. Ekiple yalnızca bir kez yanlış anlaşılma yaşadı: bir mesajı yanlış okuyup boş yere kızdı. İnternette, diyor, birçok kişi çirkin şeyler yazıyor, çünkü anonimlik kendilerini güvende hissettiriyor."
+  },
+  "explain": {
+   "en": "One sees «μια ανάρτηση» online; τον needs a masculine noun, and of εθελοντισμό and τόνο only volunteering makes sense; κάνω συντροφιά means to keep someone company; believing in yourself is αυτοεκτίμηση; misreading a message makes a παρεξήγηση; hiding your name is ανωνυμία.",
+   "tr": "İnternette «μια ανάρτηση» görülür; τον eril bir ad ister, εθελοντισμό ile τόνο arasından anlamca yalnızca gönüllülük uyar; κάνω συντροφιά eşlik etmek demek; kendine inanmak αυτοεκτίμηση; yanlış okunan mesaj παρεξήγηση doğurur; adını gizlemek ανωνυμία."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-cat-degrees",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "rubric": {
+   "el": "Βάζω κάθε πρόταση στη σωστή ομάδα.",
+   "en": "Put each sentence in the right group.",
+   "tr": "Her cümleyi doğru gruba yerleştir."
+  },
+  "categories": [
+   "σύγκριση δύο πλευρών",
+   "«ο πιο …» μέσα σε μια ομάδα",
+   "«πάρα πολύ», χωρίς σύγκριση"
+  ],
+  "items": [
+   "Το μήνυμά του ήταν συντομότερο από το δικό μου.",
+   "Είναι η πιο ήσυχη παραλία της περιοχής.",
+   "Περάσαμε μια ωραιότατη μέρα.",
+   "Η Βαρβάρα είναι πανέξυπνη.",
+   "Ο Πέτρος είναι ο πιο παλιός φίλος της.",
+   "Από κοντά μιλάμε πιο ήρεμα απ' ό,τι στο κινητό."
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   2,
+   1,
+   0
+  ],
+  "explain": {
+   "en": "από / απ' ό,τι marks a comparison between two sides; article + comparative picks one out of a group; -ότατος and the prefix παν- just mean «very».",
+   "tr": "από / απ' ό,τι iki tarafı karşılaştırır; artikel + üstünlük biçimi bir gruptan birini seçer; -ότατος ve παν- öneki yalnızca «çok» demektir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-form-proportion",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.comparison"
+  ],
+  "text": "{1} περισσότερες ώρες περνάς στο κινητό, {2} λιγότερο χρόνο έχεις για τους φίλους σου. Αυτό μου το λέει η αδελφή μου, που είναι τρία χρόνια {3}.",
+  "answer": {
+   "1": [
+    "Όσο"
+   ],
+   "2": [
+    "τόσο"
+   ],
+   "3": [
+    "μεγαλύτερή μου"
+   ]
+  },
+  "options": {
+   "1": [
+    "Όσο",
+    "Τόσο",
+    "Από"
+   ],
+   "2": [
+    "τόσο",
+    "όσο",
+    "παρά"
+   ],
+   "3": [
+    "μεγαλύτερή μου",
+    "μεγαλύτερη από εγώ",
+    "πιο μεγαλύτερή μου"
+   ]
+  },
+  "translation": {
+   "en": "The more hours you spend on your phone, the less time you have for your friends. My sister, who is three years older than me, tells me this.",
+   "tr": "Telefonda ne kadar çok saat geçirirsen arkadaşlarına o kadar az vaktin kalır. Bunu bana benden üç yaş büyük ablam söylüyor."
+  },
+  "explain": {
+   "en": "Proportion is όσο … τόσο. «Older than me» is μεγαλύτερή μου (with a second accent), or μεγαλύτερη από μένα.",
+   "tr": "Orantı όσο … τόσο ile kurulur. «Benden büyük» μεγαλύτερή μου (iki vurgu işaretiyle) ya da μεγαλύτερη από μένα."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-mcq-partly-agree",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Ένας φίλος λέει: «Οι φιλίες στο διαδίκτυο δεν είναι αληθινές.» Θέλετε να συμφωνήσετε μόνο εν μέρει. Τι λέτε;",
+   "en": "A friend says: «Online friendships aren't real.» You want to agree only in part. What do you say?",
+   "tr": "Bir arkadaşın «İnternet arkadaşlıkları gerçek değil» diyor. Yalnızca kısmen katılmak istiyorsun. Ne dersin?"
+  },
+  "options": [
+   "Συμφωνώ μεν ότι χρειάζεται και επαφή από κοντά, αλλά ξέρω δυνατές φιλίες που άρχισαν στο διαδίκτυο.",
+   "Διαφωνώ απόλυτα, δεν έχεις δίκιο σε τίποτα.",
+   "Συμφωνώ απόλυτα, δεν έχω να προσθέσω κάτι."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "«Συμφωνώ μεν …, αλλά …» accepts one point and adds an objection. The others agree or disagree completely.",
+   "tr": "«Συμφωνώ μεν …, αλλά …» bir noktayı kabul edip itiraz ekler. Diğerleri tümden katılıyor ya da karşı çıkıyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-mcq-thanks",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Βοηθήσατε μια γειτόνισσα και σας λέει: «Σ' ευχαριστώ πολύ!» Τι απαντάτε;",
+   "en": "You helped a neighbour and she says: «Thank you very much!» What do you reply?",
+   "tr": "Bir komşuna yardım ettin, «Çok teşekkür ederim!» diyor. Ne cevap verirsin?"
+  },
+  "options": [
+   "Να 'σαι καλά! Δεν έκανα τίποτα σπουδαίο.",
+   "Με συγχωρείτε, δεν το ήθελα.",
+   "Περαστικά σας!"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "«Να 'σαι καλά» is a warm reply to thanks. The second is an apology; «περαστικά» is said to someone who is ill.",
+   "tr": "«Να 'σαι καλά» teşekküre sıcak bir cevaptır. İkincisi özür; «περαστικά» hastaya «geçmiş olsun» demektir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-speak-opinion",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "exam_task": "b2keg.speaking.discussion",
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "rubric": {
+   "el": "Λέω τη γνώμη μου με επιχειρήματα.",
+   "en": "Give your opinion with arguments.",
+   "tr": "Görüşünü gerekçeleriyle söyle."
+  },
+  "prompt": {
+   "el": "Τι είναι σημαντικότερο για μια φιλία, τα συχνά μηνύματα ή οι συναντήσεις από κοντά; Θέλουμε τη γνώμη σας, δύο λόγους, ένα παράδειγμα και ένα συμπέρασμα.",
+   "en": "What matters more for a friendship, frequent messages or meeting face to face? We want your view, two reasons, an example and a conclusion.",
+   "tr": "Bir arkadaşlık için hangisi daha önemli: sık mesajlaşmak mı, yüz yüze buluşmak mı? Görüşünü, iki gerekçe, bir örnek ve bir sonuç bekliyoruz."
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Κατά τη γνώμη μου, οι συναντήσεις από κοντά είναι σημαντικότερες από τα μηνύματα. Πρώτον, βλέπεις το πρόσωπο του άλλου και τον καταλαβαίνεις καλύτερα. Δεύτερον, οι παρεξηγήσεις λύνονται πολύ πιο γρήγορα. Για παράδειγμα, κάποτε μάλωσα με μια φίλη εξαιτίας ενός μηνύματος και τα βρήκαμε μόνο όταν συναντηθήκαμε. Επομένως, τα μηνύματα βοηθούν, αλλά δεν φτάνουν.",
+   "en": "In my opinion, meeting face to face matters more than messages. First, you see the other person's face and understand them better. Second, misunderstandings are cleared up much faster. For example, I once fell out with a friend because of a message, and we only made it up when we met. So messages help, but they are not enough.",
+   "tr": "Bence yüz yüze buluşmak mesajlardan daha önemli. Birincisi, karşındakinin yüzünü görür, onu daha iyi anlarsın. İkincisi, yanlış anlamalar çok daha çabuk çözülür. Örneğin bir keresinde bir mesaj yüzünden bir arkadaşımla kavga ettim ve ancak buluşunca barıştık. Yani mesajlar yardımcı olur ama yetmez."
+  },
+  "useful": [
+   "Κατά τη γνώμη μου…",
+   "Πρώτον… Δεύτερον…",
+   "Για παράδειγμα…",
+   "σημαντικότερο από…",
+   "Επομένως…"
+  ],
+  "explain": {
+   "en": "Follow the order view, two reasons, example, conclusion, and use at least two comparisons.",
+   "tr": "Görüş, iki gerekçe, örnek, sonuç sırasını izle ve en az iki karşılaştırma kullan."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch11-speak-debate",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "exam_task": "b2keg.speaking.discussion",
+  "topics": [
+   "unit:b2-11",
+   "stage:b2-11"
+  ],
+  "rubric": {
+   "el": "Απαντώ στον συνομιλητή μου και προτείνω μια λύση.",
+   "en": "Answer your partner and propose a solution.",
+   "tr": "Karşındakine cevap ver ve bir çözüm öner."
+  },
+  "prompt": {
+   "el": "Ο ρόλος σας: θέλετε η ομάδα εθελοντών να οργανώνεται μόνο στο διαδίκτυο. Ο συνομιλητής σας λέει: «Πρέπει να βρισκόμαστε κάθε εβδομάδα. Από κοντά καταλαβαινόμαστε καλύτερα.» Πρέπει να συμφωνήσετε εν μέρει, να πείτε το δικό σας επιχείρημα και να προτείνετε μια λύση.",
+   "en": "Your role: you want the volunteer group to be organised only online. Your partner says: «We should meet every week. Face to face we understand each other better.» You have to agree in part, give your own argument and propose a solution.",
+   "tr": "Rolün: gönüllü ekibinin yalnızca internetten örgütlenmesini istiyorsun. Karşındaki «Her hafta buluşmalıyız. Yüz yüze daha iyi anlaşıyoruz» diyor. Kısmen katılmalı, kendi gerekçeni söylemeli ve bir çözüm önermelisin."
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Συμφωνώ μεν ότι από κοντά καταλαβαινόμαστε καλύτερα, αλλά δεν έχουν όλοι τόσο χρόνο όσο εσύ. Αν οργανωνόμασταν στο διαδίκτυο, θα μπορούσαν να συμμετέχουν περισσότεροι. Τι λες να κάνουμε κάτι ενδιάμεσο; Συζητάμε τα πρακτικά θέματα στην ομαδική συνομιλία και βρισκόμαστε από κοντά μία φορά τον μήνα. Σου φαίνεται καλή ιδέα;",
+   "en": "I agree that we understand each other better face to face, but not everyone has as much time as you. If we organised online, more people could take part. How about something in between? We discuss the practical things in the group chat and meet in person once a month. Does that sound like a good idea?",
+   "tr": "Yüz yüze daha iyi anlaştığımıza katılıyorum ama herkesin senin kadar vakti yok. İnternetten örgütlensek daha çok kişi katılabilirdi. Ortasını bulmaya ne dersin? Pratik işleri grup sohbetinde konuşuruz, ayda bir de yüz yüze buluşuruz. Sence iyi fikir mi?"
+  },
+  "useful": [
+   "Συμφωνώ μεν…, αλλά…",
+   "Από την άλλη…",
+   "Αν…, θα…",
+   "Τι λες να…;",
+   "Σου φαίνεται καλή ιδέα;"
+  ],
+  "explain": {
+   "en": "First respond to what your partner said, then add your argument, then suggest a compromise and ask for agreement.",
+   "tr": "Önce karşındakinin dediğine cevap ver, sonra gerekçeni ekle, ardından orta yol önerip onayını sor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-11",
+   "by": "opus-draft"
+  }
+ }
+]

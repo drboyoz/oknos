@@ -1,0 +1,1046 @@
+{
+  "id": "oknos-b1.b1-11",
+  "curriculum": "oknos-b1",
+  "stage": "b1-11",
+  "level": "B1",
+  "title": {
+    "tr": "Yağmurda bir kaza: acil servis, banka ve resmî şikâyet",
+    "en": "A fall in the rain: emergency care, the bank and a formal complaint"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde bir kazayı anlatmayı, sağlık ekibinin ve doktorun talimatlarını anlamayı öğreneceksin. Neyin gerekli, mümkün ya da yasak olduğunu söyleyecek ve bankaya resmî bir şikâyet yazacaksın.\n\nAnahtar nokta: emir verirken zamirin yeri değişir. Olumlu emirde zamir fiilden **sonra** gelir (*πείτε μου*), olumsuzda **önce** gelir (*μη μου πείτε*).",
+          "en": "In this chapter you describe an accident and follow what paramedics and a doctor tell you. You say what is necessary, possible or forbidden, and you write a formal complaint to a bank.\n\nThe key point: in commands the pronoun moves. It comes **after** a positive command (*πείτε μου*) and **before** the verb in a negative one (*μη μου πείτε*)."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Sen ya da bir yakının hiç küçük bir kaza geçirdi mi? Kim ne yapmanı söyledi? Bankada ya da bir devlet dairesinde bir sorun yaşadığında şikâyetini yazıyla mı yaparsın, telefonla mı?",
+          "en": "Have you, or someone close to you, ever had a small accident? Who told you what to do? When something goes wrong at a bank or a public office, do you complain in writing or by phone?"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Kostas'ın zor haftası",
+        "en": "Kostas's difficult week"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Kostas, Girit'teki [[Ηράκλειο]] şehrinde yemek kuryesi. Yağmurlu bir akşam motosikletiyle virajda ([[στροφή]]) kayıyor. Başka bir kurye, Sifis, yanında duruyor; sonra sağlık görevlisi Rena geliyor. Sifis *εσύ* ile, Rena *εσείς* ile konuşuyor: emirlerin iki biçimine dikkat et. [[πελάτισσα]] kadın müşteri, [[τα δάχτυλα]] parmaklar, [[ακίνητο]] hareketsiz, [[Μπορεί να έσπασε;]] «Kırılmış olabilir mi?» demek.",
+          "en": "Kostas delivers food in [[Ηράκλειο]] (Heraklion), Crete. One rainy evening his scooter skids on a bend ([[στροφή]]). Another rider, Sifis, stops, and then a paramedic, Rena, arrives. Sifis says *εσύ*, Rena says *εσείς*: watch the two forms of the commands. [[πελάτισσα]] is a woman customer, [[τα δάχτυλα]] the fingers, [[ακίνητο]] still, and [[Μπορεί να έσπασε;]] means «Could it be broken?»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Cuma akşamı, yağmurlu bir cadde.",
+            "en": "Friday evening, a rainy avenue."
+          },
+          "lines": [
+            {
+              "who": "Σήφης",
+              "el": "Κώστα! Μη σηκωθείς! Πού πονάς;",
+              "tr": "Kostas! Kalkma! Neren ağrıyor?",
+              "en": "Kostas! Don't get up! Where does it hurt?"
+            },
+            {
+              "who": "Κώστας",
+              "el": "Στο χέρι. Γλίστρησα στη στροφή με το μηχανάκι.",
+              "tr": "Elim. Motosikletle virajda kaydım.",
+              "en": "My hand. I skidded on the bend on the scooter."
+            },
+            {
+              "who": "Σήφης",
+              "el": "Μην ανησυχείς, κάλεσα ασθενοφόρο. Έρχεται.",
+              "tr": "Merak etme, ambulans çağırdım. Geliyor.",
+              "en": "Don't worry, I've called an ambulance. It's coming."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Η παραγγελία! Η πελάτισσα περιμένει το φαγητό της.",
+              "tr": "Sipariş! Müşteri yemeğini bekliyor.",
+              "en": "The order! The customer is waiting for her food."
+            },
+            {
+              "who": "Σήφης",
+              "el": "Άσε τώρα την παραγγελία! Δώσ' μου το κινητό σου και θα της τηλεφωνήσω εγώ.",
+              "tr": "Bırak şimdi siparişi! Telefonunu ver, onu ben ararım.",
+              "en": "Never mind the order now! Give me your phone and I'll ring her."
+            },
+            {
+              "who": "Διασώστρια",
+              "el": "Καλησπέρα σας, είμαι η Ρένα. Μην κουνηθείτε, παρακαλώ. Χτυπήσατε το κεφάλι σας;",
+              "tr": "İyi akşamlar, ben Rena. Lütfen kıpırdamayın. Başınızı çarptınız mı?",
+              "en": "Good evening, I'm Rena. Please don't move. Did you hit your head?"
+            },
+            {
+              "who": "Κώστας",
+              "el": "Μάλλον όχι. Φορούσα κράνος. Να το βγάλω;",
+              "tr": "Galiba hayır. Kask takıyordum. Çıkarayım mı?",
+              "en": "I don't think so. I was wearing a helmet. Shall I take it off?"
+            },
+            {
+              "who": "Διασώστρια",
+              "el": "Όχι ακόμα. Αφήστε το, θα το βγάλουμε εμείς. Πείτε μου, τι μέρα είναι σήμερα;",
+              "tr": "Henüz değil. Bırakın, biz çıkaracağız. Söyleyin bana, bugün günlerden ne?",
+              "en": "Not yet. Leave it, we'll take it off. Tell me, what day is it today?"
+            },
+            {
+              "who": "Κώστας",
+              "el": "Παρασκευή, δεκατρείς Νοεμβρίου.",
+              "tr": "Cuma, 13 Kasım.",
+              "en": "Friday, the thirteenth of November."
+            },
+            {
+              "who": "Διασώστρια",
+              "el": "Ωραία. Τώρα κουνήστε σιγά τα δάχτυλά σας. Πονάει ο καρπός;",
+              "tr": "Güzel. Şimdi parmaklarınızı yavaşça oynatın. Bileğiniz ağrıyor mu?",
+              "en": "Good. Now move your fingers slowly. Does your wrist hurt?"
+            },
+            {
+              "who": "Κώστας",
+              "el": "Πολύ! Μπορεί να έσπασε;",
+              "tr": "Çok! Kırılmış olabilir mi?",
+              "en": "A lot! Could it be broken?"
+            },
+            {
+              "who": "Διασώστρια",
+              "el": "Μπορεί. Πρέπει να σας πάμε στο νοσοκομείο για ακτινογραφία. Μέχρι να φτάσουμε, κρατάτε το χέρι σας ακίνητο.",
+              "tr": "Olabilir. Röntgen için sizi hastaneye götürmemiz gerekiyor. Varana kadar elinizi hareketsiz tutun.",
+              "en": "It could be. We have to take you to hospital for an X-ray. Keep your hand still until we get there."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Και το μηχανάκι μου;",
+              "tr": "Peki motosikletim?",
+              "en": "And my scooter?"
+            },
+            {
+              "who": "Σήφης",
+              "el": "Θα περιμένω εγώ την τροχαία. Πήγαινε, και μη σκέφτεσαι τη δουλειά!",
+              "tr": "Trafik polisini ben beklerim. Sen git, işi de düşünme!",
+              "en": "I'll wait for the traffic police. Off you go, and don't think about work!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Hastanede doktor talimat veriyor. [[κάταγμα]] kırık, [[γύψος]] alçı, [[βεβαίωση]] (doktor) raporu, [[πάγος]] buz, [[αν πρηστούν]] «şişerlerse», [[τα επείγοντα]] acil servis, [[σας έσωσε τη ζωή]] «hayatınızı kurtardı».",
+          "en": "At the hospital the doctor gives instructions. [[κάταγμα]] is a fracture, [[γύψος]] a plaster cast, [[βεβαίωση]] a doctor's note, [[πάγος]] ice, [[αν πρηστούν]] «if they swell», [[τα επείγοντα]] A&E, and [[σας έσωσε τη ζωή]] «it saved your life»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "İki saat sonra, hastanede.",
+            "en": "Two hours later, at the hospital."
+          },
+          "lines": [
+            {
+              "who": "Γιατρός",
+              "el": "Λοιπόν, κύριε Μαρκάκη, είδα την ακτινογραφία. Έχετε ένα μικρό κάταγμα στον καρπό.",
+              "tr": "Evet Bay Markakis, röntgene baktım. Bileğinizde küçük bir kırık var.",
+              "en": "Well, Mr Markakis, I've seen the X-ray. You have a small fracture in your wrist."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Πρέπει να μείνω στο νοσοκομείο;",
+              "tr": "Hastanede kalmam gerekiyor mu?",
+              "en": "Do I have to stay in hospital?"
+            },
+            {
+              "who": "Γιατρός",
+              "el": "Όχι, μπορείτε να πάτε στο σπίτι σας. Ακούστε με όμως καλά. Αυτή την εβδομάδα να ξεκουράζεστε, και για έναν μήνα δεν πρέπει να οδηγείτε.",
+              "tr": "Hayır, evinize gidebilirsiniz. Ama beni iyi dinleyin. Bu hafta dinlenin, bir ay boyunca da araç kullanmamalısınız.",
+              "en": "No, you can go home. But listen to me carefully. Rest this week, and you mustn't drive for a month."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Έναν μήνα; Μα εγώ δουλεύω με το μηχανάκι!",
+              "tr": "Bir ay mı? Ama ben motosikletle çalışıyorum!",
+              "en": "A month? But I work on the scooter!"
+            },
+            {
+              "who": "Γιατρός",
+              "el": "Το ξέρω. Μην ανησυχείτε, θα σας δώσω βεβαίωση για τη δουλειά. Τις δύο πρώτες μέρες βάζετε πάγο τρεις φορές την ημέρα και κρατάτε το χέρι ψηλά. Μη βρέξετε τον γύψο και μη σηκώνετε βαριά πράγματα.",
+              "tr": "Biliyorum. Merak etmeyin, işiniz için rapor vereceğim. İlk iki gün günde üç kez buz koyun ve elinizi yukarıda tutun. Alçıyı ıslatmayın, ağır şeyler de kaldırmayın.",
+              "en": "I know. Don't worry, I'll give you a note for work. For the first two days put ice on it three times a day and keep your hand raised. Don't get the cast wet and don't lift heavy things."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Κι αν πονάω τη νύχτα;",
+              "tr": "Ya gece ağrım olursa?",
+              "en": "And if it hurts at night?"
+            },
+            {
+              "who": "Γιατρός",
+              "el": "Φάτε κάτι και πάρτε ένα παυσίπονο, αλλά μην παίρνετε πάνω από τρία την ημέρα. Αν πρηστούν τα δάχτυλά σας, μην περιμένετε: ελάτε στα επείγοντα.",
+              "tr": "Bir şeyler yiyip bir ağrı kesici alın ama günde üçten fazla almayın. Parmaklarınız şişerse beklemeyin: acile gelin.",
+              "en": "Eat something and take a painkiller, but don't take more than three a day. If your fingers swell, don't wait: come to A&E."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Έπρεπε να πηγαίνω πιο αργά με τέτοια βροχή…",
+              "tr": "Böyle bir yağmurda daha yavaş gitmeliydim…",
+              "en": "I should have been going more slowly in rain like that…"
+            },
+            {
+              "who": "Γιατρός",
+              "el": "Ναι. Αλλά φορούσατε κράνος και καλά κάνατε. Μπορεί να σας έσωσε τη ζωή. Ορίστε οι οδηγίες: διαβάστε τες στο σπίτι.",
+              "tr": "Evet. Ama kask takıyordunuz, iyi de ettiniz. Hayatınızı kurtarmış olabilir. İşte talimatlar: evde okuyun.",
+              "en": "Yes. But you were wearing a helmet, and you did well. It may have saved your life. Here are the instructions: read them at home."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Ertesi hafta Kostas evdeyken banka kartı ikinci kez bloke oluyor. [[Εξυπηρέτηση πελατών]] müşteri hizmetleri, [[το εξωτερικό]] yurt dışı, [[έκλεψε]] çaldı, [[το σύστημα]] sistem, [[ακολουθήστε τα βήματα]] adımları izleyin, [[η εφαρμογή]] uygulama, [[πατήστε]] basın, [[Ακύρωση]] iptal, [[εργάσιμες μέρες]] iş günü, [[μην τα σβήσετε]] silmeyin, [[ειδοποίησε]] haber verdi, [[γραπτό]] yazılı, [[υποκατάστημα]] şube. Kartını kaybedersen şu kalıbı bütün olarak kullan: [[Έχω χάσει την κάρτα μου]] (kuralı 12. aşamada).",
+          "en": "The following week, while Kostas is at home, his bank card is blocked for the second time. [[Εξυπηρέτηση πελατών]] is customer service, [[το εξωτερικό]] abroad, [[έκλεψε]] stole, [[το σύστημα]] the system, [[ακολουθήστε τα βήματα]] follow the steps, [[η εφαρμογή]] the app, [[πατήστε]] press, [[Ακύρωση]] cancel, [[εργάσιμες μέρες]] working days, [[μην τα σβήσετε]] don't delete them, [[ειδοποίησε]] notified, [[γραπτό]] written, [[υποκατάστημα]] a branch. If you lose your card, use this phrase whole: [[Έχω χάσει την κάρτα μου]] (the rule comes in stage 12)."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Cuma sabahı Kostas bankayı arıyor.",
+            "en": "On Friday morning Kostas phones the bank."
+          },
+          "lines": [
+            {
+              "who": "Υπάλληλος",
+              "el": "Εξυπηρέτηση πελατών, καλημέρα σας. Σας ακούω.",
+              "tr": "Müşteri hizmetleri, günaydın. Sizi dinliyorum.",
+              "en": "Customer service, good morning. Go ahead, please."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Καλημέρα σας. Η κάρτα μου μπλοκαρίστηκε πάλι. Είναι η δεύτερη φορά αυτή την εβδομάδα! Χθες δεν μπόρεσα να πληρώσω στο σούπερ μάρκετ.",
+              "tr": "Günaydın. Kartım yine bloke oldu. Bu hafta ikinci kez! Dün süpermarkette ödeme yapamadım.",
+              "en": "Good morning. My card has been blocked again. It's the second time this week! Yesterday I couldn't pay at the supermarket."
+            },
+            {
+              "who": "Υπάλληλος",
+              "el": "Λυπάμαι για την ταλαιπωρία. Πείτε μου το όνομά σας και τους τέσσερις τελευταίους αριθμούς της κάρτας. Τον κωδικό σας όμως μη μου τον πείτε! Δεν πρέπει να τον λέτε σε κανέναν.",
+              "tr": "Yaşadığınız sıkıntı için üzgünüm. Adınızı ve kartın son dört rakamını söyleyin. Ama şifrenizi bana söylemeyin! Onu kimseye söylememelisiniz.",
+              "en": "I'm sorry for the trouble. Tell me your name and the last four digits of the card. But don't tell me your PIN! You mustn't tell it to anyone."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Κώστας Μαρκάκης. Τέσσερα, οχτώ, ένα, τρία.",
+              "tr": "Kostas Markakis. Dört, sekiz, bir, üç.",
+              "en": "Kostas Markakis. Four, eight, one, three."
+            },
+            {
+              "who": "Υπάλληλος",
+              "el": "Ευχαριστώ. Βλέπω δύο συναλλαγές από το εξωτερικό. Τις κάνατε εσείς;",
+              "tr": "Teşekkürler. Yurt dışından iki işlem görüyorum. Siz mi yaptınız?",
+              "en": "Thank you. I can see two transactions from abroad. Did you make them?"
+            },
+            {
+              "who": "Κώστας",
+              "el": "Όχι! Εγώ είμαι εδώ, στο Ηράκλειο, με γύψο στο χέρι. Μπορεί να έκλεψε κάποιος τον αριθμό της κάρτας μου;",
+              "tr": "Hayır! Ben buradayım, Heraklion'da, elim alçıda. Biri kart numaramı çalmış olabilir mi?",
+              "en": "No! I'm here in Heraklion, with my arm in a cast. Could someone have stolen my card number?"
+            },
+            {
+              "who": "Υπάλληλος",
+              "el": "Μπορεί. Γι' αυτό την μπλόκαρε το σύστημα. Τώρα ακολουθήστε τα βήματα: ανοίξτε την εφαρμογή της τράπεζας, βρείτε την κάρτα και πατήστε «Ακύρωση». Μετά ζητήστε καινούργια.",
+              "tr": "Olabilir. Sistem bu yüzden bloke etti. Şimdi adımları izleyin: bankanın uygulamasını açın, kartı bulun ve «İptal»e basın. Sonra yenisini isteyin.",
+              "en": "It's possible. That's why the system blocked it. Now follow the steps: open the bank's app, find the card and press «Cancel». Then ask for a new one."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Μισό λεπτό, το κάνω με το αριστερό χέρι… Εντάξει, έγινε. Πότε θα έρθει η καινούργια;",
+              "tr": "Bir saniye, sol elimle yapıyorum… Tamam, oldu. Yenisi ne zaman gelir?",
+              "en": "Just a moment, I'm doing it with my left hand… OK, done. When will the new one arrive?"
+            },
+            {
+              "who": "Υπάλληλος",
+              "el": "Σε πέντε εργάσιμες μέρες. Και κρατήστε τα μηνύματα της τράπεζας, μην τα σβήσετε.",
+              "tr": "Beş iş günü içinde. Bankanın mesajlarını da saklayın, silmeyin.",
+              "en": "In five working days. And keep the bank's messages; don't delete them."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Την πρώτη φορά, τη Δευτέρα, κανείς δεν με ειδοποίησε. Θέλω να κάνω γραπτό παράπονο.",
+              "tr": "İlk seferinde, pazartesi günü, kimse bana haber vermedi. Yazılı şikâyette bulunmak istiyorum.",
+              "en": "The first time, on Monday, nobody notified me. I want to make a written complaint."
+            },
+            {
+              "who": "Υπάλληλος",
+              "el": "Φυσικά. Στείλτε μας ένα email ή πηγαίνετε σε ένα υποκατάστημα. Γράψτε πότε έγινε και τι πρόβλημα είχατε.",
+              "tr": "Tabii. Bize e-posta gönderin ya da bir şubeye gidin. Ne zaman olduğunu ve ne sorun yaşadığınızı yazın.",
+              "en": "Of course. Send us an email or go to a branch. Write when it happened and what problem you had."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Kostas'ın şikâyet mektubu, satır satır. [[Θέμα]] konu, [[Αξιότιμοι κύριοι]] «Sayın yetkililer», [[Ονομάζομαι]] «adım …», [[εδώ και πέντε χρόνια]] beş yıldır, [[ούτε]] … [[ούτε]] «ne … ne», [[το ταμείο]] kasa, [[εξαιτίας του ατυχήματος]] kaza yüzünden (kalıp; kuralı 12. aşamada), [[απαραίτητη]] çok gerekli, [[προστατεύετε]] korursunuz, [[Με εκτίμηση]] «Saygılarımla».",
+          "en": "Kostas's letter of complaint, line by line. [[Θέμα]] subject, [[Αξιότιμοι κύριοι]] «Dear Sirs», [[Ονομάζομαι]] «my name is», [[εδώ και πέντε χρόνια]] for five years now, [[ούτε]] … [[ούτε]] «neither … nor», [[το ταμείο]] the till, [[εξαιτίας του ατυχήματος]] because of the accident (a set phrase; the rule comes in stage 12), [[απαραίτητη]] essential, [[προστατεύετε]] you protect, [[Με εκτίμηση]] «Yours faithfully»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Bankaya yazılan resmî şikâyet.",
+            "en": "The formal complaint to the bank."
+          },
+          "lines": [
+            {
+              "who": "Κώστας",
+              "el": "Θέμα: Παράπονο για το μπλοκάρισμα της κάρτας μου",
+              "tr": "Konu: Kartımın bloke edilmesiyle ilgili şikâyet",
+              "en": "Subject: Complaint about the blocking of my card"
+            },
+            {
+              "who": "Κώστας",
+              "el": "Αξιότιμοι κύριοι,",
+              "tr": "Sayın yetkililer,",
+              "en": "Dear Sirs,"
+            },
+            {
+              "who": "Κώστας",
+              "el": "Ονομάζομαι Κώστας Μαρκάκης και είμαι πελάτης της τράπεζάς σας εδώ και πέντε χρόνια. Σας γράφω για να διαμαρτυρηθώ, επειδή η κάρτα μου μπλοκαρίστηκε δύο φορές μέσα σε μία εβδομάδα.",
+              "tr": "Adım Kostas Markakis, beş yıldır bankanızın müşterisiyim. Kartım bir hafta içinde iki kez bloke olduğu için şikâyetimi bildirmek üzere yazıyorum.",
+              "en": "My name is Kostas Markakis and I have been a customer of your bank for five years. I am writing to complain because my card was blocked twice within one week."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Την πρώτη φορά, στις δεκαέξι Νοεμβρίου, ήμουν στο φαρμακείο και δεν μπόρεσα να πληρώσω τα φάρμακά μου. Κανείς δεν με ειδοποίησε, ούτε με μήνυμα ούτε με τηλέφωνο. Τη δεύτερη φορά, στις δεκαεννέα Νοεμβρίου, έπρεπε να αφήσω τα ψώνια μου στο ταμείο.",
+              "tr": "İlk seferinde, 16 Kasım'da, eczanedeydim ve ilaçlarımın parasını ödeyemedim. Kimse bana ne mesajla ne telefonla haber verdi. İkinci seferinde, 19 Kasım'da, aldıklarımı kasada bırakmak zorunda kaldım.",
+              "en": "The first time, on 16 November, I was at the pharmacy and could not pay for my medicines. Nobody notified me, either by message or by phone. The second time, on 19 November, I had to leave my shopping at the till."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Εξαιτίας του ατυχήματος δεν μπορώ να δουλέψω και δύσκολα βγαίνω από το σπίτι. Γι' αυτό η κάρτα μου είναι απαραίτητη.",
+              "tr": "Kaza yüzünden çalışamıyorum ve evden zor çıkıyorum. Bu yüzden kartım benim için çok gerekli.",
+              "en": "Because of the accident I cannot work and I find it hard to leave the house. That is why my card is essential."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Καταλαβαίνω ότι πρέπει να προστατεύετε τους λογαριασμούς των πελατών. Ωστόσο ο πελάτης πρέπει να ξέρει τι συμβαίνει.",
+              "tr": "Müşterilerin hesaplarını korumanız gerektiğini anlıyorum. Ancak müşteri de ne olup bittiğini bilmeli.",
+              "en": "I understand that you have to protect customers' accounts. However, the customer has to know what is happening."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Σας παρακαλώ να μου εξηγήσετε γιατί δεν πήρα μήνυμα και να με ειδοποιείτε κάθε φορά στο κινητό. Περιμένω να μου απαντήσετε σύντομα.",
+              "tr": "Neden mesaj almadığımı açıklamanızı ve bundan sonra her seferinde cep telefonuma haber vermenizi rica ederim. Yakında yanıt vermenizi bekliyorum.",
+              "en": "Please explain to me why I received no message, and notify me on my mobile every time. I look forward to your early reply."
+            },
+            {
+              "who": "Κώστας",
+              "el": "Με εκτίμηση, Κώστας Μαρκάκης",
+              "tr": "Saygılarımla, Kostas Markakis",
+              "en": "Yours faithfully, Kostas Markakis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metne göre:",
+          "en": "According to the text:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch11-q-why-hospital",
+            "oknos-b1/ch11-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Gerekli ve mümkün: πρέπει να, μπορεί να",
+        "en": "Necessary and possible: πρέπει να, μπορεί να"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "*Πρέπει να* «-meli, gerekiyor», *μπορεί να* ise «-ebilir, belki» demek. İkisi de bu anlamda **değişmez**; kişiyi *να*'dan sonraki fiil gösterir: *πρέπει να μείνω, πρέπει να μείνετε*.\nGeçmişte iki ayrı şey var. **Zorunluluk** için *πρέπει* geçmişe gider: *έπρεπε να περιμένουμε*. **Tahmin** için *πρέπει / μπορεί* aynı kalır, *να*'dan sonraki fiil geçmişe gider: *μπορεί να άργησε* «gecikmiş olabilir».\nKendi **yeteneğini** söylerken fiil çekilir: *μπορώ, μπορείς, μπορούμε*.",
+          "en": "*Πρέπει να* means «must, have to»; *μπορεί να* means «may, might». In these meanings neither **changes**: the verb after *να* shows the person: *πρέπει να μείνω, πρέπει να μείνετε*.\nThe past works in two ways. For **obligation**, *πρέπει* goes into the past: *έπρεπε να περιμένουμε* «we had to wait». For a **guess**, *πρέπει / μπορεί* stays and the verb after *να* goes into the past: *μπορεί να άργησε* «he may have been late».\nFor your own **ability**, the verb does change: *μπορώ, μπορείς, μπορούμε*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "ne anlatıyor?",
+              "en": "what it says"
+            },
+            {
+              "tr": "Yunanca",
+              "en": "Greek"
+            },
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "şimdi gerekli",
+                "en": "necessary now"
+              },
+              "πρέπει να μείνετε",
+              {
+                "tr": "kalmalısınız",
+                "en": "you must stay"
+              }
+            ],
+            [
+              {
+                "tr": "geçmişte gerekli",
+                "en": "necessary then"
+              },
+              "έπρεπε να περιμένουμε",
+              {
+                "tr": "beklememiz gerekti",
+                "en": "we had to wait"
+              }
+            ],
+            [
+              {
+                "tr": "ileride gerekli",
+                "en": "necessary later"
+              },
+              "θα πρέπει να ξανάρθετε",
+              {
+                "tr": "yine gelmeniz gerekecek",
+                "en": "you will have to come again"
+              }
+            ],
+            [
+              {
+                "tr": "olasılık",
+                "en": "possibility"
+              },
+              "μπορεί να αργήσει",
+              {
+                "tr": "gecikebilir",
+                "en": "he may be late"
+              }
+            ],
+            [
+              {
+                "tr": "geçmişle ilgili olasılık",
+                "en": "possibility about the past"
+              },
+              "μπορεί να άργησε",
+              {
+                "tr": "gecikmiş olabilir",
+                "en": "he may have been late"
+              }
+            ],
+            [
+              {
+                "tr": "geçmişle ilgili güçlü tahmin",
+                "en": "strong guess about the past"
+              },
+              "πρέπει να έπεσε",
+              {
+                "tr": "düşmüş olmalı",
+                "en": "he must have fallen"
+              }
+            ],
+            [
+              {
+                "tr": "yetenek",
+                "en": "ability"
+              },
+              "μπορώ να περπατήσω",
+              {
+                "tr": "yürüyebiliyorum",
+                "en": "I can walk"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "*Έπρεπε να* çoğu zaman «yapmalıydım ama yapmadım» anlamı da taşır: *Έπρεπε να προσέχω.* Bir kerelik iş için *να τηλεφωνήσω*, sürekli ya da tekrarlanan iş için *να τηλεφωνώ* (10. aşama).",
+            "en": "*Έπρεπε να* often means «I should have, but didn't»: *Έπρεπε να προσέχω.* Use *να τηλεφωνήσω* for one action and *να τηλεφωνώ* for an ongoing or repeated one (stage 10)."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Πρέπει να μείνετε στο σπίτι τρεις μέρες.",
+              "tr": "Üç gün evde kalmalısınız.",
+              "en": "You must stay at home for three days."
+            },
+            {
+              "el": "Χθες έπρεπε να περιμένουμε μία ώρα στα επείγοντα.",
+              "tr": "Dün acilde bir saat beklememiz gerekti.",
+              "en": "Yesterday we had to wait an hour at A&E."
+            },
+            {
+              "el": "Ο Σήφης δεν ήρθε ακόμα. Μπορεί να άργησε να φύγει από τη δουλειά.",
+              "tr": "Sifis daha gelmedi. İşten geç çıkmış olabilir.",
+              "en": "Sifis isn't here yet. He may have left work late."
+            },
+            {
+              "el": "Ο δρόμος είναι γεμάτος νερά. Πρέπει να έβρεξε πολύ.",
+              "tr": "Yol su içinde. Çok yağmur yağmış olmalı.",
+              "en": "The road is full of water. It must have rained a lot."
+            },
+            {
+              "el": "Έπρεπε να τηλεφωνήσω στην τράπεζα, αλλά το ξέχασα.",
+              "tr": "Bankayı aramalıydım ama unuttum.",
+              "en": "I should have phoned the bank, but I forgot."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "İki «değil»: δεν ve μη(ν)",
+        "en": "Two kinds of «not»: δεν and μη(ν)"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**Δεν** olanı, olmuş ya da olacak şeyi olumsuz yapar: şimdiki zaman, geçmiş ve *θα*. **Μη(ν)** ise *να, ας, για να* sonrasında ve yasaklarda kullanılır. Yani zamana değil, fiilin önündeki kelimeye bak.\nHangi fiili olumsuz yaptığın anlamı değiştirir: *δεν μπορεί να έρθει* «gelemez», *μπορεί να μην έρθει* «gelmeyebilir».\n*Χωρίς να* zaten «-meden» demek, ayrıca *μην* almaz: *χωρίς να ξέρω*.",
+          "en": "**Δεν** negates what is, was or will be: the present, the past and *θα*. **Μη(ν)** is used after *να, ας, για να* and in prohibitions. So look at the word before the verb, not at the tense.\nWhich verb you negate changes the meaning: *δεν μπορεί να έρθει* «he can't come», *μπορεί να μην έρθει* «he may not come».\n*Χωρίς να* already means «without», so it takes no *μην*: *χωρίς να ξέρω* «without knowing»."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "olumlu",
+              "en": "positive"
+            },
+            {
+              "tr": "olumsuz",
+              "en": "negative"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "şimdiki zaman",
+                "en": "present"
+              },
+              "πονάει",
+              "δεν πονάει"
+            ],
+            [
+              {
+                "tr": "geçmiş",
+                "en": "past"
+              },
+              "πόνεσε",
+              "δεν πόνεσε"
+            ],
+            [
+              {
+                "tr": "gelecek",
+                "en": "future"
+              },
+              "θα πονέσει",
+              "δεν θα πονέσει"
+            ],
+            [
+              "να",
+              "να κουνηθείτε",
+              "να μην κουνηθείτε"
+            ],
+            [
+              "ας",
+              "ας πάμε",
+              "ας μην πάμε"
+            ],
+            [
+              "για να",
+              "για να βραχώ",
+              "για να μη βραχώ"
+            ]
+          ],
+          "note": {
+            "tr": "*Μην* sondaki ν'yi ünlüden ve κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ'den önce korur: *μην ανοίξεις, μην πας*. Öteki ünsüzlerden önce çoğunlukla *μη* yazılır: *μη βγεις, μη μου πεις*.",
+            "en": "*Μην* keeps its ν before a vowel and before κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ: *μην ανοίξεις, μην πας*. Before other consonants it is usually written *μη*: *μη βγεις, μη μου πεις*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Το πόδι μου δεν πονάει πια.",
+              "tr": "Bacağım artık ağrımıyor.",
+              "en": "My leg doesn't hurt any more."
+            },
+            {
+              "el": "Κύριε, καλύτερα να μην κουνηθείτε.",
+              "tr": "Beyefendi, kıpırdamasanız daha iyi.",
+              "en": "Sir, you'd better not move."
+            },
+            {
+              "el": "Εγώ δεν μπορώ να έρθω. Ο Σήφης μπορεί να μην έρθει.",
+              "tr": "Ben gelemiyorum. Sifis de gelmeyebilir.",
+              "en": "I can't come. Sifis may not come."
+            },
+            {
+              "el": "Μπήκε στον δρόμο χωρίς να κοιτάξει.",
+              "tr": "Bakmadan yola çıktı.",
+              "en": "He stepped into the road without looking."
+            },
+            {
+              "el": "Δεν είπα τον κωδικό μου σε κανέναν.",
+              "tr": "Şifremi kimseye söylemedim.",
+              "en": "I didn't tell anyone my PIN.",
+              "note": {
+                "tr": "*Κανέναν* olsa da fiil yine *δεν* alır.",
+                "en": "Even with *κανέναν* the verb still takes *δεν*."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Bir kerelik emir ve zamirler: πάρτε, διάβασέ το",
+        "en": "One-off commands and pronouns: πάρτε, διάβασέ το"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bir kez yapılacak, tamamlanacak iş için *θα*'dan sonra gelen gövdeyi kullan: *θα γράψω* → *γράψε* (sen), *γράψτε* (siz). Tekil biçimde vurgu geriye gider: *διάβασε, άνοιξε*.\nOlumlu emirde zamir fiilden **sonra** gelir ve onunla tek kelime gibi okunur. Vurgu sondan üçüncü hecedeyse ikinci bir vurgu işareti eklenir: *διάβασέ το, τηλεφώνησέ μου*.\nİki zamirde önce kime, sonra neyi: *δώσε μού το*. Konuşmada *δώσ' το μου* da çok duyulur.",
+          "en": "For something to be done once, start from the form after *θα*: *θα γράψω* → *γράψε* (εσύ), *γράψτε* (εσείς). In the singular the stress moves back: *διάβασε, άνοιξε*.\nIn a positive command the pronoun comes **after** the verb and is said with it as one word. If the verb is stressed on the third syllable from the end, it gets a second accent: *διάβασέ το, τηλεφώνησέ μου*.\nWith two pronouns, «to whom» comes before «what»: *δώσε μού το*. In speech you also hear *δώσ' το μου* very often."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Emir biçimleri",
+            "en": "The forms"
+          },
+          "head": [
+            {
+              "tr": "fiil",
+              "en": "verb"
+            },
+            "εσύ",
+            "εσείς"
+          ],
+          "rows": [
+            [
+              "γράφω",
+              "γράψε",
+              "γράψτε"
+            ],
+            [
+              "παίρνω",
+              "πάρε",
+              "πάρτε"
+            ],
+            [
+              "ανοίγω",
+              "άνοιξε",
+              "ανοίξτε"
+            ],
+            [
+              "λέω",
+              "πες",
+              "πείτε"
+            ],
+            [
+              "βλέπω",
+              "δες",
+              "δείτε"
+            ],
+            [
+              "έρχομαι",
+              "έλα",
+              "ελάτε"
+            ]
+          ],
+          "note": {
+            "tr": "*Βρίσκω* da kısadır: *βρες, βρείτε*. *Εσείς* biçimi kibar hitapta tek kişiye de söylenir.",
+            "en": "*Βρίσκω* is short too: *βρες, βρείτε*. The *εσείς* form is also the polite one for a single person."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Zamirle",
+            "en": "With pronouns"
+          },
+          "head": [
+            {
+              "tr": "emir + zamir",
+              "en": "command + pronoun"
+            },
+            {
+              "tr": "yazılışı",
+              "en": "as written"
+            }
+          ],
+          "rows": [
+            [
+              "πες + μου",
+              "πες μου"
+            ],
+            [
+              "πείτε + μου",
+              "πείτε μου"
+            ],
+            [
+              "διάβασε + το",
+              "διάβασέ το"
+            ],
+            [
+              "διαβάστε + τες",
+              "διαβάστε τες"
+            ],
+            [
+              "δώσε + μου + το",
+              "δώσε μού το"
+            ]
+          ],
+          "note": {
+            "tr": "Emirden sonra dişil çoğul çoğu zaman *τες* olur: *διαβάστε τες*.",
+            "en": "After a command the feminine plural is often *τες*: *διαβάστε τες*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Πάρτε ένα παυσίπονο τώρα.",
+              "tr": "Şimdi bir ağrı kesici alın.",
+              "en": "Take a painkiller now."
+            },
+            {
+              "el": "Πείτε μου πού πονάτε.",
+              "tr": "Neresinin ağrıdığını söyleyin bana.",
+              "en": "Tell me where it hurts."
+            },
+            {
+              "el": "Αυτές είναι οι οδηγίες. Διάβασέ τες.",
+              "tr": "Bunlar talimatlar. Oku onları.",
+              "en": "These are the instructions. Read them."
+            },
+            {
+              "el": "Δώσ' μου το κινητό σου.",
+              "tr": "Telefonunu bana ver.",
+              "en": "Give me your phone."
+            },
+            {
+              "el": "Τηλεφώνησέ μου το βράδυ.",
+              "tr": "Akşam beni ara.",
+              "en": "Phone me this evening.",
+              "note": {
+                "tr": "Türkçede «beni», Yunancada *μου*: *τηλεφωνώ* kişiyi *μου, σου, της* ile alır.",
+                "en": "*Τηλεφωνώ* takes the person as *μου, σου, της*, not *με, σε, τη*."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Sürekli emir: πίνετε, κρατάτε, βάζε",
+        "en": "Continuous commands: πίνετε, κρατάτε, βάζε"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Sürecek ya da tekrarlanacak iş için emir **şimdiki zaman gövdesinden** kurulur: *πίνε νερό* (hep, her gün). Doktor da böyle konuşuyor: *βάζετε πάγο τρεις φορές την ημέρα*.\n*-άω* fiillerinde tekil *-α* ile biter: *κράτα, μίλα*. *Εσείς* biçimi şimdiki zamanla aynıdır.\n*-ομαι* fiillerinde genellikle *να* kullanılır: *να ξεκουράζεστε*.",
+          "en": "For something ongoing or repeated, the command is built on the **present stem**: *πίνε νερό* (all the time, every day). The doctor talks like this: *βάζετε πάγο τρεις φορές την ημέρα*.\nIn *-άω* verbs the singular ends in *-α*: *κράτα, μίλα*. The *εσείς* form is the same as the present.\nVerbs in *-ομαι* normally use *να*: *να ξεκουράζεστε*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "fiil",
+              "en": "verb"
+            },
+            "εσύ",
+            "εσείς"
+          ],
+          "rows": [
+            [
+              "πίνω",
+              "πίνε",
+              "πίνετε"
+            ],
+            [
+              "κρατάω",
+              "κράτα",
+              "κρατάτε"
+            ],
+            [
+              "διαβάζω",
+              "διάβαζε",
+              "διαβάζετε"
+            ],
+            [
+              "πηγαίνω",
+              "πήγαινε",
+              "πηγαίνετε"
+            ],
+            [
+              "ξεκουράζομαι",
+              "να ξεκουράζεσαι",
+              "να ξεκουράζεστε"
+            ]
+          ],
+          "note": {
+            "tr": "*Ξεκουράζου* gibi biçimleri de görebilirsin ama seyrektir; sen *να ξεκουράζεσαι* de. *Πήγαινε, πρόσεχε, κράτα* tek seferlik uyarıda da çok kullanılır.",
+            "en": "You may meet forms like *ξεκουράζου*, but they are rare: say *να ξεκουράζεσαι*. *Πήγαινε, πρόσεχε, κράτα* are also common for a single, immediate action."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Bir kez mi, hep mi?",
+            "en": "Once, or again and again?"
+          },
+          "head": [
+            {
+              "tr": "bir kez",
+              "en": "once"
+            },
+            {
+              "tr": "sürekli, her seferinde",
+              "en": "ongoing, every time"
+            }
+          ],
+          "rows": [
+            [
+              "Πιες το νερό σου.",
+              "Πίνε πολύ νερό."
+            ],
+            [
+              "Βάλε πάγο τώρα.",
+              "Βάζε πάγο κάθε βράδυ."
+            ],
+            [
+              "Κρατήστε αυτό το χαρτί.",
+              "Κρατάτε τις αποδείξεις."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Αυτή την εβδομάδα πίνετε πολύ νερό.",
+              "tr": "Bu hafta bol su için.",
+              "en": "Drink plenty of water this week."
+            },
+            {
+              "el": "Κρατάτε πάντα την απόδειξη.",
+              "tr": "Fişi her zaman saklayın.",
+              "en": "Always keep the receipt."
+            },
+            {
+              "el": "Να ξεκουράζεστε κάθε μεσημέρι.",
+              "tr": "Her gün öğlen dinlenin.",
+              "en": "Rest at midday every day."
+            },
+            {
+              "el": "Πρόσεχε στον δρόμο όταν βρέχει!",
+              "tr": "Yağmur yağarken yolda dikkat et!",
+              "en": "Be careful on the road when it rains!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Yapma! μη(ν) ile olumsuz emir",
+        "en": "Don't! Negative commands with μη(ν)"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Yunancada olumsuz bir emir kipi biçimi yoktur. *Μη(ν)* + *να*'dan sonra gelen biçim kullanılır: *γράψε* → *μη γράψεις*, *γράψτε* → *μη γράψετε* («μη γράψτε» değil).\nBelirli bir işi yasaklarken ya da bir şeyin olmaması için uyarırken yalın gövde gelir: *μη βρέξετε τον γύψο, μην ξεχάσετε*. Genel bir kural ya da alışkanlık için şimdiki zaman gövdesi gelir: *μη σηκώνετε βαριά πράγματα*.\nZamir bu sefer fiilden **önce** gelir: *μην το πεις, μη μου τον πείτε*.",
+          "en": "Greek has no negative imperative form. Use *μη(ν)* + the form that follows *να*: *γράψε* → *μη γράψεις*, *γράψτε* → *μη γράψετε* (not «μη γράψτε»).\nTo forbid one particular action, or to warn against something happening, use the simple stem: *μη βρέξετε τον γύψο, μην ξεχάσετε*. For a general rule or a habit use the present stem: *μη σηκώνετε βαριά πράγματα*.\nNow the pronoun goes **before** the verb: *μην το πεις, μη μου τον πείτε*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "yap",
+              "en": "do"
+            },
+            {
+              "tr": "yapma",
+              "en": "don't"
+            }
+          ],
+          "rows": [
+            [
+              "γράψε",
+              "μη γράψεις"
+            ],
+            [
+              "γράψτε",
+              "μη γράψετε"
+            ],
+            [
+              "πάρε",
+              "μην πάρεις"
+            ],
+            [
+              "έλα",
+              "μην έρθεις"
+            ],
+            [
+              "πήγαινε",
+              "μην πας"
+            ],
+            [
+              "πες μου",
+              "μη μου πεις"
+            ],
+            [
+              "δώσ' του το",
+              "μην του το δώσεις"
+            ],
+            [
+              "τρέχετε",
+              "μην τρέχετε"
+            ]
+          ],
+          "note": {
+            "tr": "*Έλα* ve *πήγαινε*'nin olumsuzu başka biçimden kurulur: *μην έρθεις, μην πας*.",
+            "en": "The negatives of *έλα* and *πήγαινε* use a different form: *μην έρθεις, μην πας*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Μην κουνηθείς! Έρχεται το ασθενοφόρο.",
+              "tr": "Kıpırdama! Ambulans geliyor.",
+              "en": "Don't move! The ambulance is coming."
+            },
+            {
+              "el": "Μην ξεχάσετε τη βεβαίωση του γιατρού.",
+              "tr": "Doktor raporunu unutmayın.",
+              "en": "Don't forget the doctor's note."
+            },
+            {
+              "el": "Τον κωδικό; Μην τον γράψετε πάνω στην κάρτα.",
+              "tr": "Şifre mi? Onu kartın üstüne yazmayın.",
+              "en": "The PIN? Don't write it on the card."
+            },
+            {
+              "el": "Μη μιλάτε στο κινητό όταν οδηγείτε.",
+              "tr": "Araç kullanırken cep telefonuyla konuşmayın.",
+              "en": "Don't talk on your mobile while driving.",
+              "note": {
+                "tr": "Genel kural: şimdiki zaman gövdesi.",
+                "en": "A general rule: the present stem."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b1/ch11-atychima",
+            "oknos-b1/ch11-asthenoforo",
+            "oknos-b1/ch11-nosokomeio",
+            "oknos-b1/ch11-diasostis",
+            "oknos-b1/ch11-aktinografia",
+            "oknos-b1/ch11-karpos",
+            "oknos-b1/ch11-pafsipono",
+            "oknos-b1/ch11-kounieme",
+            "oknos-b1/ch11-glistrao",
+            "oknos-b1/ch11-dianomeas",
+            "oknos-b1/ch11-michanaki",
+            "oknos-b1/ch11-kranos",
+            "oknos-b1/ch11-trochaia",
+            "oknos-b1/ch11-prostimo",
+            "oknos-b1/ch11-apagorevetai",
+            "oknos-b1/ch11-epitrepetai",
+            "oknos-b1/ch11-odigia",
+            "oknos-b1/ch11-asfaleia",
+            "oknos-b1/ch11-trapeza",
+            "oknos-b1/ch11-karta",
+            "oknos-b1/ch11-kodikos",
+            "oknos-b1/ch11-synallagi",
+            "oknos-b1/ch11-blokaro",
+            "oknos-b1/ch11-eforia",
+            "oknos-b1/ch11-diamartyromai"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Gel, gelin: έλα, ελάτε.** Türkçedeki kibar «-in / -iniz» (*gelin, buyurunuz*) Yunancada *εσείς* biçimidir: *ελάτε, περάστε*. «-meli» *πρέπει να*, «-ebilir» *μπορεί να* demek; ama kişi eki *πρέπει* kelimesine değil, arkasındaki fiile gelir. «Düşmüş olmalı» da aynı mantıkla: *πρέπει να έπεσε*. Fark olumsuzda: Türkçede «-me» fiilin içine girer, Yunancada *μη(ν)* ayrı bir kelimedir ve fiil biçimi de değişir.",
+          "en": "**Must have, may have.** English «he must have fallen» and «he may have fallen» are *πρέπει να έπεσε* and *μπορεί να έπεσε*: the past sits on the second verb. «He had to» is different: *έπρεπε να*. And where English says «please come in» to anyone, Greek chooses between *πέρνα* (to a friend) and *περάστε* (politely, or to several people)."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Sık yapılan hatalar.** «πρέπω να φύγω» değil, *πρέπει να φύγω*. «μη γράψε» değil, *μη γράψεις*; «μην πάρτε» değil, *μην πάρετε*. «τηλεφώνησέ με» değil, *τηλεφώνησέ μου*. «διάβασε το» yazarken ikinci vurguyu unutma: *διάβασέ το*.",
+          "en": "**Typical mistakes.** Not «πρέπω να φύγω» but *πρέπει να φύγω*. Not «μη γράψε» but *μη γράψεις*; not «μην πάρτε» but *μην πάρετε*. Not «τηλεφώνησέ με» but *τηλεφώνησέ μου*. And don't forget the second accent: *διάβασέ το*, not «διάβασε το»."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda: resmî mektup (yaklaşık 150 kelime).** Sıra: *Θέμα* → *Αξιότιμοι κύριοι* → kim olduğun → neden yazdığın (*Σας γράφω για να…*) → ne oldu, ne zaman → bunun sana etkisi (*επειδή, γι' αυτό*) → ne istediğin (*Σας παρακαλώ να…*) → *Με εκτίμηση* ve adın. Baştan sona *σας* kullan; *δώσ' μου* gibi kısaltma ve sert emir kullanma.",
+          "en": "**In the exam: a formal letter (about 150 words).** The order: *Θέμα* → *Αξιότιμοι κύριοι* → who you are → why you are writing (*Σας γράφω για να…*) → what happened and when → how it affects you (*επειδή, γι' αυτό*) → what you ask for (*Σας παρακαλώ να…*) → *Με εκτίμηση* and your name. Use *σας* throughout, and no short forms like *δώσ' μου* or blunt commands.",
+          "exam_task": "b1keg.writing.formal"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi sıra sende:",
+          "en": "Now it's your turn:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch11-try-modal",
+            "oknos-b1/ch11-try-negation",
+            "oknos-b1/ch11-try-pronoun",
+            "oknos-b1/ch11-try-continuous",
+            "oknos-b1/ch11-try-negative"
+          ]
+        }
+      ]
+    }
+  ]
+}

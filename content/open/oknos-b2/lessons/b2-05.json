@@ -1,0 +1,744 @@
+{
+  "id": "oknos-b2.b2-05",
+  "curriculum": "oknos-b2",
+  "stage": "b2-05",
+  "level": "B2",
+  "title": {
+    "tr": "Yolculuktaki kuşlar: bileşik kelimeler, zıt anlamlılar ve sürülerle uyum",
+    "en": "Birds on the move: compounds, opposites and agreement with flocks"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde hayvanları, yaşadıkları yerleri ve yolculuklarını anlatacaksın, bilmediğin bir kelimenin anlamını soracak ve doğa karşısında şaşkınlığını dile getireceksin.\n\nAnahtar nokta: uzun ya da yeni bir Yunanca kelime çoğu zaman tanıdık parçalardan oluşur. **άσπρος + μαύρος** (beyaz + siyah) *ασπρόμαυρος* olur, **α-** zıt anlam verir, **ξε-** ise yapılan işi geri alır.",
+          "en": "In this chapter you will describe animals, where they live and the journeys they make, ask what an unfamiliar word means, and show surprise at facts about nature.\n\nThe key point: a long or new Greek word is often built from parts you know. **άσπρος + μαύρος** (white + black) gives *ασπρόμαυρος*, **α-** makes an opposite, and **ξε-** undoes an action."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Okumadan önce yüksek sesle cevap ver. Manyas Kuş Cenneti'ni ya da bildiğin başka bir gölü düşünebilirsin.\n*Ποια πουλιά βλέπεις συχνά από το παράθυρό σου;*\n*Ξέρεις πουλιά που φεύγουν τον χειμώνα;*\n*Πού νομίζεις ότι πηγαίνουν;*",
+          "en": "Before you read, answer aloud. Think of a lake or a park you know.\n*Ποια πουλιά βλέπεις συχνά από το παράθυρό σου;*\n*Ξέρεις πουλιά που φεύγουν τον χειμώνα;*\n*Πού νομίζεις ότι πηγαίνουν;*"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Kerkini Gölü'nde bir sabah",
+        "en": "A morning at Lake Kerkini"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Dinle, sonra oku. [[κολόνα]] direk, [[νεροβούβαλος]] manda, [[πορφυρός ερωδιός]] erguvani balıkçıl, [[ρεύματα]] akımlar, [[Βόσπορος]] İstanbul Boğazı demek.",
+          "en": "Listen, then read. [[κολόνα]] is a pole, [[νεροβούβαλος]] a water buffalo, [[πορφυρός ερωδιός]] a purple heron, [[ρεύματα]] currents, [[Βόσπορος]] the Bosphorus."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Bir nisan sabahı. Serez'den gelen öğrenciler otobüsten iniyor; onları korucu Stelios bekliyor.",
+            "en": "An April morning. The pupils from Serres get off the bus; the ranger, Stelios, is waiting for them."
+          },
+          "lines": [
+            {
+              "who": "Στέλιος",
+              "el": "Καλημέρα, παιδιά! Πρώτα θα ξεφορτώσουμε από το αυτοκίνητό μου τα κουτιά με τα κιάλια. Μελίνα, μπορείς να ξεκλειδώσεις την πίσω πόρτα;",
+              "tr": "Günaydın çocuklar! Önce dürbün kutularını arabamdan indireceğiz. Melina, arka kapının kilidini açar mısın?",
+              "en": "Good morning, everyone! First we'll unload the boxes of binoculars from my car. Melina, can you unlock the back door?"
+            },
+            {
+              "who": "Μελίνα",
+              "el": "Αμέσως. Κύριε Στέλιο, τι είναι εκείνο το άσπρο σύννεφο πάνω από το νερό;",
+              "tr": "Hemen. Stelios Bey, suyun üstündeki şu beyaz bulut ne?",
+              "en": "Right away. Mr Stelios, what's that white cloud over the water?"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Δεν είναι σύννεφο. Είναι ένα σμήνος από πελεκάνους. Το σμήνος πετάει χαμηλά, γιατί ψάχνει για ψάρια.",
+              "tr": "Bulut değil. Bir pelikan sürüsü. Sürü balık aradığı için alçaktan uçuyor.",
+              "en": "It isn't a cloud. It's a flock of pelicans. The flock is flying low because it's looking for fish."
+            },
+            {
+              "who": "Σταύρος",
+              "el": "Μελίνα, τι σημαίνει «σμήνος»;",
+              "tr": "Melina, «σμήνος» ne demek?",
+              "en": "Melina, what does «σμήνος» mean?"
+            },
+            {
+              "who": "Μελίνα",
+              "el": "Πολλά πουλιά ή έντομα που πετάνε μαζί. Για τα πρόβατα λέμε «κοπάδι» και για τους λύκους «αγέλη».",
+              "tr": "Birlikte uçan çok sayıda kuş ya da böcek. Koyunlar için «κοπάδι», kurtlar için «αγέλη» deriz.",
+              "en": "Lots of birds or insects flying together. For sheep we say «κοπάδι», and for wolves «αγέλη»."
+            },
+            {
+              "who": "Σταύρος",
+              "el": "Κι εκείνα τα μαύρα ζώα στη λίμνη;",
+              "tr": "Peki göldeki şu siyah hayvanlar?",
+              "en": "And those black animals in the lake?"
+            },
+            {
+              "who": "Μελίνα",
+              "el": "Ένα κοπάδι από νεροβούβαλους. «Νερό» και «βούβαλος», επειδή αγαπούν το νερό.",
+              "tr": "Bir manda sürüsü. Kelime «su» ile «manda»dan oluşuyor, çünkü suyu severler.",
+              "en": "A herd of water buffalo. «Water» plus «buffalo», because they love the water."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Τώρα κοιτάξτε αριστερά, πάνω στην κολόνα. Τι βλέπετε;",
+              "tr": "Şimdi sola, direğin üstüne bakın. Ne görüyorsunuz?",
+              "en": "Now look left, on top of the pole. What can you see?"
+            },
+            {
+              "who": "Σταύρος",
+              "el": "Ένα μεγάλο ασπρόμαυρο πουλί με κόκκινο ράμφος και κόκκινα πόδια. Στέκεται εντελώς ακίνητο.",
+              "tr": "Kırmızı gagalı, kırmızı bacaklı, siyah beyaz büyük bir kuş. Hiç kıpırdamadan duruyor.",
+              "en": "A big black-and-white bird with a red beak and red legs. It's standing completely still."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Είναι πελαργός. Ο πελαργός και ο πορφυρός ερωδιός περνούν τον χειμώνα στην Αφρική. Είναι αποδημητικά πουλιά, και κάθε άνοιξη φτάνουν εδώ ολόκληρα σμήνη.",
+              "tr": "Bu bir leylek. Leylek de erguvani balıkçıl da kışı Afrika'da geçirir. Bunlar göçmen kuşlar; her bahar buraya koca sürüler gelir.",
+              "en": "It's a stork. The stork and the purple heron spend the winter in Africa. They're migratory birds, and every spring whole flocks arrive here."
+            },
+            {
+              "who": "Μελίνα",
+              "el": "Αλήθεια; Από τόσο μακριά;",
+              "tr": "Sahi mi? O kadar uzaktan mı?",
+              "en": "Really? From that far?"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Μερικοί πελαργοί ταξιδεύουν ως και δέκα χιλιάδες χιλιόμετρα. Πετούν με τη βοήθεια των ζεστών ρευμάτων αέρα. Πάνω από τη θάλασσα τέτοια ρεύματα σχεδόν δεν υπάρχουν, γι' αυτό περνούν από τον Βόσπορο.",
+              "tr": "Bazı leylekler on bin kilometreye kadar yol alır. Sıcak hava akımlarının yardımıyla uçarlar. Denizin üstünde böyle akımlar neredeyse hiç olmadığı için İstanbul Boğazı'ndan geçerler.",
+              "en": "Some storks travel as far as ten thousand kilometres. They fly with the help of warm air currents. Over the sea there are hardly any currents like that, so they cross at the Bosphorus."
+            },
+            {
+              "who": "Σταύρος",
+              "el": "Δεν το ήξερα! Και βρίσκουν την ίδια φωλιά;",
+              "tr": "Bunu bilmiyordum! Peki aynı yuvayı buluyorlar mı?",
+              "en": "I didn't know that! And do they find the same nest?"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Πολύ συχνά. Συνήθως φτάνει πρώτα το αρσενικό και διορθώνει τη φωλιά. Όταν έρχεται και το θηλυκό, χαιρετιούνται με τα ράμφη: τα ανοιγοκλείνουν τόσο γρήγορα που ο ήχος ακούγεται σε όλη τη γειτονιά.",
+              "tr": "Çoğu zaman evet. Genellikle önce erkek gelip yuvayı onarır. Dişi de gelince gagalarıyla selamlaşırlar: gagalarını o kadar hızlı açıp kapatırlar ki sesi bütün mahalleden duyulur.",
+              "en": "Very often. Usually the male arrives first and repairs the nest. When the female arrives too, they greet each other with their beaks: they snap them open and shut so fast that you can hear the sound all over the neighbourhood."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Moladan sonra gözetleme kulesinin yanında. [[ήπιοι]] ılıman, [[χωματερή]] çöplük, [[παγωνιά]] don, [[αργυροπελεκάνος]] tepeli pelikan, [[όχθη]] kıyı demek. *Είδος προς εξαφάνιση* (nesli tehlikede olan tür) ve *όλο και περισσότερα* (giderek daha çok) şimdilik kalıp ifade; kuralları B2 · 6 ve B2 · 11 bölümlerinde.",
+          "en": "After the break, next to the observation tower. [[ήπιοι]] means mild, [[χωματερή]] a rubbish dump, [[παγωνιά]] a hard frost, [[αργυροπελεκάνος]] a Dalmatian pelican, [[όχθη]] a shore. *Είδος προς εξαφάνιση* (endangered species) and *όλο και περισσότερα* (more and more) are set phrases for now; the grammar behind them comes in B2 · 6 and B2 · 11."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Öğrencilerin soruları bitmiyor.",
+            "en": "The pupils still have plenty of questions."
+          },
+          "lines": [
+            {
+              "who": "Μελίνα",
+              "el": "Είναι αλήθεια ότι μερικοί πελαργοί δεν φεύγουν πια τον χειμώνα;",
+              "tr": "Bazı leyleklerin artık kışın gitmediği doğru mu?",
+              "en": "Is it true that some storks don't leave in winter any more?"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Ναι, και παλιά αυτό ήταν πολύ ασυνήθιστο. Τώρα οι χειμώνες είναι συχνά ήπιοι και στις χωματερές υπάρχει εύκολη τροφή. Μερικά πουλιά σαν να ξέμαθαν να ταξιδεύουν.",
+              "tr": "Evet, eskiden bu çok alışılmadık bir şeydi. Şimdi kışlar çoğu zaman ılıman ve çöplüklerde kolay yiyecek var. Bazı kuşlar sanki yolculuk etmeyi unuttu.",
+              "en": "Yes, and that used to be very unusual. Now the winters are often mild and there's easy food at the rubbish dumps. It's as if some birds have forgotten how to travel."
+            },
+            {
+              "who": "Σταύρος",
+              "el": "Αυτό δεν είναι καλό; Γλιτώνουν ένα δύσκολο ταξίδι.",
+              "tr": "Bu iyi bir şey değil mi? Zor bir yolculuktan kurtuluyorlar.",
+              "en": "Isn't that a good thing? They're spared a hard journey."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Το ταξίδι δεν είναι ακίνδυνο, αυτό είναι σίγουρο. Όμως με μια δυνατή παγωνιά η επιβίωσή τους εδώ γίνεται αβέβαιη.",
+              "tr": "Yolculuk tehlikesiz değil, orası kesin. Ama sert bir don olursa buradaki hayatta kalışları belirsizleşir.",
+              "en": "The journey isn't without danger, that's for sure. But in a hard frost their survival here becomes uncertain."
+            },
+            {
+              "who": "Μελίνα",
+              "el": "Και οι κυνηγοί;",
+              "tr": "Peki ya avcılar?",
+              "en": "And what about hunters?"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Το κυνήγι των πελαργών και των πελεκάνων απαγορεύεται. Ο αργυροπελεκάνος, για παράδειγμα, ήταν είδος προς εξαφάνιση. Σήμερα βλέπουμε εδώ όλο και περισσότερα ζευγάρια.",
+              "tr": "Leylek ve pelikan avlamak yasak. Örneğin tepeli pelikanın nesli tehlikedeydi. Bugün burada giderek daha çok çift görüyoruz.",
+              "en": "Hunting storks and pelicans is forbidden. The Dalmatian pelican, for example, was an endangered species. Today we see more and more pairs here."
+            },
+            {
+              "who": "Μελίνα",
+              "el": "Εγώ και ο Σταύρος θα γράψουμε την εργασία μας για τον πελεκάνο!",
+              "tr": "Stavros'la ben ödevimizi pelikan üzerine yazacağız!",
+              "en": "Stavros and I are going to write our project on the pelican!"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Τότε ελάτε ξανά στα τέλη Αυγούστου. Εκείνες τις μέρες μαζεύονται πολλοί πελαργοί πριν από το μεγάλο ταξίδι.",
+              "tr": "O zaman ağustos sonunda yine gelin. O günlerde büyük yolculuktan önce pek çok leylek bir araya toplanır.",
+              "en": "Then come back at the end of August. Around then lots of storks gather before the long journey."
+            },
+            {
+              "who": "Σταύρος",
+              "el": "Μελίνα, πώς το λέμε όταν ένα πουλί βγαίνει κυρίως τη νύχτα;",
+              "tr": "Melina, daha çok geceleri ortaya çıkan kuşa ne deriz?",
+              "en": "Melina, what do we call a bird that comes out mainly at night?"
+            },
+            {
+              "who": "Μελίνα",
+              "el": "Νυχτοπούλι. Το λέμε και για ανθρώπους που κοιμούνται πολύ αργά, σαν εσένα!",
+              "tr": "«Νυχτοπούλι», yani gece kuşu. Senin gibi çok geç yatanlar için de deriz!",
+              "en": "A «νυχτοπούλι», a night bird. We also say it about people who go to bed very late, like you!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Bir kelimeyi sormak, açıklamak, resim betimlemek ve şaşırmak için işine yarayacak cümleler:",
+          "en": "Useful sentences for asking about a word, explaining it, describing a picture and showing surprise:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Τι σημαίνει «ερωδιός»;",
+              "tr": "«ερωδιός» ne demek?",
+              "en": "What does «ερωδιός» mean?"
+            },
+            {
+              "el": "Είναι ένα πουλί με μακριά πόδια, που ψαρεύει στα ρηχά νερά.",
+              "tr": "Sığ sularda balık avlayan, uzun bacaklı bir kuş.",
+              "en": "It's a bird with long legs that fishes in shallow water."
+            },
+            {
+              "el": "Πώς το λέμε όταν ένα ζώο τρώει μόνο κρέας;",
+              "tr": "Yalnızca et yiyen hayvana ne deriz?",
+              "en": "What do we call an animal that eats only meat?"
+            },
+            {
+              "el": "Στη φωτογραφία, στο βάθος, βλέπουμε ένα κοπάδι από νεροβούβαλους.",
+              "tr": "Fotoğrafta, arka planda bir manda sürüsü görüyoruz.",
+              "en": "In the photo, in the background, we can see a herd of water buffalo."
+            },
+            {
+              "el": "Αλήθεια; Δεν το ήξερα!",
+              "tr": "Sahi mi? Bunu bilmiyordum!",
+              "en": "Really? I didn't know that!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metne göre:",
+          "en": "According to the text:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch05-q-vosporos",
+            "oknos-b2/ch05-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Bileşik kelimeler: araya -ο- girer",
+        "en": "Compound words: the linking -ο-"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Yunanca iki kelimeyi birleştirip tek kelime yapmayı sever. İlk kelimenin sonunu at, araya **-ο-** koy, ikinci kelimeyi ekle: *νύχτ(α) + ο + πουλί → νυχτοπούλι*. Bileşik kelime tek vurgu işareti alır ve **son parçası gibi** çekilir.\n\nİki sıfat çoğu zaman karışım anlatır (*ασπρόμαυρος*), iki fiil gidip gelen bir hareket (*ανοιγοκλείνω*), *σιγο-* ise işin yavaşça, alçak sesle yapıldığını gösterir (*σιγοτραγουδώ*).",
+          "en": "Greek likes to join two words into one. Drop the ending of the first, add **-ο-**, then the second word: *νύχτ(α) + ο + πουλί → νυχτοπούλι*. The compound has one accent mark and takes the endings of **its last part**.\n\nTwo adjectives often give a mix (*ασπρόμαυρος*), two verbs a back-and-forth action (*ανοιγοκλείνω*), and *σιγο-* shows that something is done softly or slowly (*σιγοτραγουδώ*)."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "1. kelime",
+              "en": "word 1"
+            },
+            {
+              "tr": "2. kelime",
+              "en": "word 2"
+            },
+            {
+              "tr": "bileşik",
+              "en": "compound"
+            }
+          ],
+          "rows": [
+            [
+              "η νύχτα",
+              "το πουλί",
+              "το νυχτοπούλι"
+            ],
+            [
+              "άσπρος",
+              "μαύρος",
+              "ασπρόμαυρος"
+            ],
+            [
+              "υγρός",
+              "ο τόπος",
+              "ο υγρότοπος"
+            ],
+            [
+              "ανοίγω",
+              "κλείνω",
+              "ανοιγοκλείνω"
+            ],
+            [
+              "σιγά",
+              "τραγουδώ",
+              "σιγοτραγουδώ"
+            ]
+          ],
+          "note": {
+            "tr": "Vurgunun yeri değişebilir. Fiillerde şimdiki zaman ikinci fiilin vurgusunu korur, geçmişte ise vurgu geriye gider: *ανοιγοκλείνω → ανοιγόκλεισα*.",
+            "en": "The stress may move. A compound verb keeps the stress of the second verb in the present, but it moves back in the past: *ανοιγοκλείνω → ανοιγόκλεισα*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ο πελαργός έχει ασπρόμαυρα φτερά.",
+              "tr": "Leyleğin siyah beyaz kanatları vardır.",
+              "en": "The stork has black-and-white wings."
+            },
+            {
+              "el": "Η Μελίνα σιγοτραγουδούσε στο λεωφορείο.",
+              "tr": "Melina otobüste alçak sesle şarkı mırıldanıyordu.",
+              "en": "Melina was humming on the bus."
+            },
+            {
+              "el": "Το μωρό ανοιγόκλεισε τα μάτια του και ξανακοιμήθηκε.",
+              "tr": "Bebek gözlerini kırpıştırdı ve tekrar uykuya daldı.",
+              "en": "The baby blinked and went back to sleep."
+            },
+            {
+              "el": "Ένας τόπος με πολύ νερό λέγεται υγρότοπος, όπως η λίμνη Κερκίνη.",
+              "tr": "Suyu bol bir yere sulak alan denir; Kerkini Gölü gibi.",
+              "en": "A place with a lot of water is called a wetland, like Lake Kerkini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "α(ν)- ile zıt anlamlılar",
+        "en": "Opposites with α(ν)-"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Başa gelen **α-** kelimeye zıt anlam verir: Türkçedeki *-sız* ya da *olmayan* gibi. Ünlüyle başlayan kelimelerde genellikle **αν-** olur: *ικανός → ανίκανος*.\n\nVurgu sık sık geriye kayar: *γνωστός → άγνωστος*. Yeni sıfat her sıfat gibi çekilir: *ακίνδυνος, ακίνδυνη, ακίνδυνο*.",
+          "en": "The prefix **α-** makes an opposite, like English *un-*, *in-* or *-less*. Before a vowel it is usually **αν-**: *ικανός → ανίκανος*.\n\nThe stress often moves back: *γνωστός → άγνωστος*. The new adjective has the usual endings: *ακίνδυνος, ακίνδυνη, ακίνδυνο*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "temel kelime",
+              "en": "base word"
+            },
+            {
+              "tr": "zıttı",
+              "en": "opposite"
+            },
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "ο κίνδυνος",
+              "ακίνδυνος",
+              {
+                "tr": "tehlikesiz",
+                "en": "harmless"
+              }
+            ],
+            [
+              "βέβαιος",
+              "αβέβαιος",
+              {
+                "tr": "belirsiz",
+                "en": "uncertain"
+              }
+            ],
+            [
+              "γνωστός",
+              "άγνωστος",
+              {
+                "tr": "bilinmeyen",
+                "en": "unknown"
+              }
+            ],
+            [
+              "ικανός",
+              "ανίκανος",
+              {
+                "tr": "yapamayan, beceriksiz",
+                "en": "unable, incompetent"
+              }
+            ],
+            [
+              "ήσυχος",
+              "ανήσυχος",
+              {
+                "tr": "tedirgin, endişeli",
+                "en": "restless, worried"
+              }
+            ],
+            [
+              "συνηθίζω",
+              "ασυνήθιστος",
+              {
+                "tr": "alışılmadık",
+                "en": "unusual"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "Birkaç kelimede ünlüden önce de yalnızca *α-* gelir: *ορατός → αόρατος* (görünmez), *ύπνος → άυπνος* (uykusuz). Her kelimeye *α-* eklenemez; yeni biçimi uydurma, gördükçe öğren.",
+            "en": "A few words keep plain *α-* even before a vowel: *ορατός → αόρατος* (invisible), *ύπνος → άυπνος* (sleepless). Not every word takes *α-*, so learn the forms as you meet them rather than inventing them."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Το νερόφιδο είναι ακίνδυνο για τον άνθρωπο.",
+              "tr": "Su yılanı insan için tehlikesizdir.",
+              "en": "The water snake is harmless to people."
+            },
+            {
+              "el": "Είναι ασυνήθιστο να βλέπεις πελαργό τον Ιανουάριο.",
+              "tr": "Ocak ayında leylek görmek alışılmadık bir şeydir.",
+              "en": "It's unusual to see a stork in January."
+            },
+            {
+              "el": "Για χρόνια η επιβίωση του αργυροπελεκάνου ήταν αβέβαιη.",
+              "tr": "Tepeli pelikanın hayatta kalması yıllarca belirsizdi.",
+              "en": "For years the Dalmatian pelican's survival was uncertain."
+            },
+            {
+              "el": "Με σπασμένο φτερό, το πουλί είναι ανίκανο να πετάξει.",
+              "tr": "Kanadı kırık olan kuş uçamaz.",
+              "en": "With a broken wing, the bird is unable to fly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "ξε-: yapılanı geri almak",
+        "en": "ξε-: undoing an action"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bazı fiillerin başına **ξε-** gelince işin tersi anlatılır: *κλειδώνω* (kilitlemek) → *ξεκλειδώνω* (kilidi açmak). Yeni fiil temel fiil gibi çekilir.\n\nGeçmiş zamanda ayrıca *ε-* gelmez; gerekirse vurguyu *ξε-* taşır: *έδεσα*, ama **ξέδεσα**.",
+          "en": "With some verbs, **ξε-** gives the reverse action: *κλειδώνω* (lock) → *ξεκλειδώνω* (unlock). The new verb is conjugated like the base verb.\n\nIn the past there is no extra *ε-*; where needed, *ξε-* carries the stress: *έδεσα*, but **ξέδεσα**."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "temel fiil",
+              "en": "base verb"
+            },
+            {
+              "tr": "ξε- fiili",
+              "en": "ξε- verb"
+            },
+            "αόριστος",
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "κλειδώνω",
+              "ξεκλειδώνω",
+              "ξεκλείδωσα",
+              {
+                "tr": "kilidi açmak",
+                "en": "unlock"
+              }
+            ],
+            [
+              "δένω",
+              "ξεδένω",
+              "ξέδεσα",
+              {
+                "tr": "çözmek",
+                "en": "untie"
+              }
+            ],
+            [
+              "φορτώνω",
+              "ξεφορτώνω",
+              "ξεφόρτωσα",
+              {
+                "tr": "yükü indirmek",
+                "en": "unload"
+              }
+            ],
+            [
+              "μαθαίνω",
+              "ξεμαθαίνω",
+              "ξέμαθα",
+              {
+                "tr": "öğrendiğini unutmak",
+                "en": "forget how to, unlearn"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "Her fiil *ξε-* almaz: *ανοίγω* fiilinin zıttı *κλείνω*. Her *ξε-* de ters anlam vermez: *ξεκινάω* «yola çıkmak» demek. *ξανα-* ise «yeniden» anlamındadır: *ξαναδένω* = yeniden bağlamak.",
+            "en": "Not every verb takes *ξε-*: the opposite of *ανοίγω* is *κλείνω*. And not every *ξε-* means reversal: *ξεκινάω* means «set off». *ξανα-* means «again»: *ξαναδένω* = tie again."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ο φύλακας ξεκλείδωσε την αποθήκη και έβγαλε τα κιάλια.",
+              "tr": "Korucu deponun kilidini açıp dürbünleri çıkardı.",
+              "en": "The ranger unlocked the storeroom and got out the binoculars."
+            },
+            {
+              "el": "Ξεδέσαμε τη βάρκα και βγήκαμε στη λίμνη.",
+              "tr": "Kayığı çözüp göle açıldık.",
+              "en": "We untied the boat and went out onto the lake."
+            },
+            {
+              "el": "Θα ξεφορτώσουμε τα σακίδια δίπλα στον πύργο.",
+              "tr": "Sırt çantalarını kulenin yanında indireceğiz.",
+              "en": "We'll unload the rucksacks next to the tower."
+            },
+            {
+              "el": "Πέντε χρόνια δεν οδήγησα καθόλου και σχεδόν ξέμαθα να οδηγώ.",
+              "tr": "Beş yıl hiç araba kullanmadım ve neredeyse unuttum.",
+              "en": "I didn't drive at all for five years and almost forgot how to."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Özne ile fiil uyumu: sürüler ve «και»",
+        "en": "Agreement: flocks and subjects joined by και"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "**Topluluk adı tekilse fiil de tekildir.** *Σμήνος, κοπάδι, αγέλη, κόσμος* çok varlığı anlatır ama dilbilgisinde tekildir: *το σμήνος πετάει*.\n\n**και ile bağlanan özneler çoğul fiil ister**, her biri tekil olsa da: *ο πελαργός και ο ερωδιός μεταναστεύουν*. İçlerinde *εγώ* varsa fiil «biz» olur; *εγώ* yok ama *εσύ* varsa «siz» olur.",
+          "en": "**A singular collective noun takes a singular verb.** *Σμήνος, κοπάδι, αγέλη, κόσμος* stand for many, but they are singular: *το σμήνος πετάει*.\n\n**Subjects joined by και take a plural verb**, even if each one is singular: *ο πελαργός και ο ερωδιός μεταναστεύουν*. If *εγώ* is among them, the verb is «we»; if there is no *εγώ* but there is *εσύ*, it is plural «you»."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "özne",
+              "en": "subject"
+            },
+            {
+              "tr": "fiil",
+              "en": "verb"
+            },
+            {
+              "tr": "kişi",
+              "en": "person"
+            }
+          ],
+          "rows": [
+            [
+              "το σμήνος",
+              "πετάει",
+              {
+                "tr": "3. tekil",
+                "en": "3rd singular"
+              }
+            ],
+            [
+              "ο κόσμος",
+              "μαζεύτηκε",
+              {
+                "tr": "3. tekil",
+                "en": "3rd singular"
+              }
+            ],
+            [
+              "ο πελαργός και ο ερωδιός",
+              "μεταναστεύουν",
+              {
+                "tr": "3. çoğul",
+                "en": "3rd plural"
+              }
+            ],
+            [
+              "εγώ και ο Σταύρος",
+              "θα γράψουμε",
+              {
+                "tr": "1. çoğul",
+                "en": "1st plural"
+              }
+            ],
+            [
+              "εσύ και η Μελίνα",
+              "θα δείτε",
+              {
+                "tr": "2. çoğul",
+                "en": "2nd plural"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "Sıfat da uyar: *ο κόσμος ήταν ενθουσιασμένος* (tekil). Bir erkek ve bir kadın için eril çoğul: *κουρασμένοι*. Farklı cinsiyetten iki nesne için çoğunlukla nötr çoğul: *η πόρτα και το παράθυρο είναι ανοιχτά*.",
+            "en": "Adjectives agree too: *ο κόσμος ήταν ενθουσιασμένος* (singular). A man and a woman together take the masculine plural: *κουρασμένοι*. Two things of different genders usually take the neuter plural: *η πόρτα και το παράθυρο είναι ανοιχτά*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Όλος ο κόσμος κοιτούσε το σμήνος με τα κιάλια.",
+              "tr": "Herkes sürüyü dürbünle izliyordu.",
+              "en": "Everyone was watching the flock through binoculars."
+            },
+            {
+              "el": "Το κοπάδι έμπαινε σιγά σιγά στο νερό.",
+              "tr": "Sürü yavaş yavaş suya giriyordu.",
+              "en": "The herd was slowly going into the water."
+            },
+            {
+              "el": "Η Μελίνα και ο Σταύρος ήταν κουρασμένοι αλλά ευχαριστημένοι.",
+              "tr": "Melina ile Stavros yorgun ama memnundu.",
+              "en": "Melina and Stavros were tired but happy."
+            },
+            {
+              "el": "Εσύ και ο αδελφός σου θα ενθουσιαστείτε με τη λίμνη.",
+              "tr": "Sen ve erkek kardeşin göle bayılacaksınız.",
+              "en": "You and your brother will love the lake."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b2/ch05-ptino",
+            "oknos-b2/ch05-apodimitikos",
+            "oknos-b2/ch05-pelargos",
+            "oknos-b2/ch05-pelekanos",
+            "oknos-b2/ch05-erodios",
+            "oknos-b2/ch05-spourgiti",
+            "oknos-b2/ch05-nychtopouli",
+            "oknos-b2/ch05-sminos",
+            "oknos-b2/ch05-kopadi",
+            "oknos-b2/ch05-ageli",
+            "oknos-b2/ch05-folia",
+            "oknos-b2/ch05-ftero",
+            "oknos-b2/ch05-ramfos",
+            "oknos-b2/ch05-trichoma",
+            "oknos-b2/ch05-liontari",
+            "oknos-b2/ch05-sarkofagos",
+            "oknos-b2/ch05-kynigos",
+            "oknos-b2/ch05-zoologikos",
+            "oknos-b2/ch05-ygrotopos",
+            "oknos-b2/ch05-epiviosi",
+            "oknos-b2/ch05-kialia",
+            "oknos-b2/ch05-akindynos",
+            "oknos-b2/ch05-asynithistos",
+            "oknos-b2/ch05-xefortono",
+            "oknos-b2/ch05-xemathaino"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**-sız sonda, α- başta.** *Tehlikesiz* = *ακίνδυνος*: Türkçe eki sona koyar, Yunanca başa.\n\n**ξε- için tek bir karşılık yok.** Türkçede çoğu zaman ayrı bir fiil çiftin olur: *bağlamak / çözmek* = *δένω / ξεδένω*, *yüklemek / boşaltmak* = *φορτώνω / ξεφορτώνω*.\n\n**Tek «sürü», üç kelime.** Kuş ve böcek için *σμήνος*, otlayan hayvanlar (ve balık) için *κοπάδι*, kurt ya da aslan (*λιοντάρι*) gibi hayvanlar için *αγέλη*.",
+          "en": "**ξε- works much like un-.** *Lock / unlock* = *κλειδώνω / ξεκλειδώνω*, *load / unload* = *φορτώνω / ξεφορτώνω*. But you cannot add it freely: *close* is *κλείνω*, not a form of *open*.\n\n**Three words for a group.** *Σμήνος* for birds and insects, *κοπάδι* for grazing animals (and fish), *αγέλη* for animals such as wolves or lions (*λιοντάρια*)."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Üç tipik hata.**\n1. Türkçede «Ali ve Ayşe geldi» denir; Yunancada fiil çoğul olmalı: *Ο Νίκος και η Ελένη ήρθαν*.\n2. *Ο κόσμος* tekildir: *ο κόσμος περιμένει*, *περιμένουν* değil.\n3. *ξε-* fiilinde ayrıca *ε-* yoktur: *ξέδεσα*, *εξέδεσα* değil.",
+          "en": "**Three typical mistakes.**\n1. *Ο κόσμος* means «people» but is singular: *ο κόσμος περιμένει*, not *περιμένουν*.\n2. With *εγώ* in the subject the verb is «we»: *εγώ και ο Πέτρος θα πάμε*, not *θα πάνε*.\n3. No extra *ε-* with *ξε-*: *ξέδεσα*, not *εξέδεσα*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda: dinlerken not alma.** Kayıttan önce başlıkları ve tabloyu oku; her boşlukta ne beklendiğini (sayı, yer, ay, hayvan) tahmin et. Notların bir ile üç kelime olsun; tam cümle yazma. Konuşmacı karşılaştırma yapıyorsa hangi bilginin hangi sütuna ait olduğuna dikkat et.",
+          "en": "**In the exam: taking notes while you listen.** Before the recording, read the headings and the table and guess what each gap needs (a number, a place, a month, an animal). Keep your notes to one to three words, not full sentences. When the speaker compares things, watch which column each fact belongs to.",
+          "exam_task": "b2keg.listening.notes"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch05-try-compound",
+            "oknos-b2/ch05-try-privative",
+            "oknos-b2/ch05-try-xe",
+            "oknos-b2/ch05-try-agreement",
+            "oknos-b2/ch05-try-define"
+          ]
+        }
+      ]
+    }
+  ]
+}

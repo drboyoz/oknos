@@ -35,7 +35,7 @@ UNIT_MIN = 6
 COACH_MIN = 2
 MAJOR_TASK_SHARE = 0.25
 Z = 1.2816  # 80% two-sided
-LEVEL_RANK = {"A1": 0, "A2": 1, "B1": 2}
+LEVEL_RANK = {"A1": 0, "A2": 1, "B1": 2, "B2": 3}
 
 
 def wilson(successes: float, n: int, z: float = Z) -> tuple[float, float]:
@@ -204,7 +204,7 @@ def for_blueprint(conn: sqlite3.Connection, catalog: Catalog, bp: exams.Blueprin
 
 def all_readiness(conn: sqlite3.Connection, catalog: Catalog) -> dict[str, dict]:
     firsts = first_attempts(conn)
-    return {bp.id: for_blueprint(conn, catalog, bp, firsts) for bp in exams.load_blueprints().values()}
+    return {bp.id: for_blueprint(conn, catalog, bp, firsts) for bp in exams.tracked().values()}
 
 
 # ---------- coverage ----------
@@ -249,4 +249,4 @@ def coverage(conn: sqlite3.Connection, catalog: Catalog, bp: exams.Blueprint, ui
 
 
 def all_coverage(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str = "en") -> dict[str, dict]:
-    return {bp.id: coverage(conn, catalog, bp, ui_lang) for bp in exams.load_blueprints().values()}
+    return {bp.id: coverage(conn, catalog, bp, ui_lang) for bp in exams.tracked().values()}

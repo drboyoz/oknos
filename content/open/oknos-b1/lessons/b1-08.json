@@ -1,0 +1,939 @@
+{
+  "id": "oknos-b1.b1-08",
+  "curriculum": "oknos-b1",
+  "stage": "b1-08",
+  "level": "B1",
+  "title": {
+    "tr": "Olimpos mu, Halkidiki mi? Hava durumu ve hafta sonu planları",
+    "en": "Olympus or Halkidiki? The weather and weekend plans"
+  },
+  "minutes": 19,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde havayı anlatmayı, hava tahminini anlamayı ve hafta sonu için plan yapmayı öğreneceksin. «Yağmur yağarsa ne yapacağız?» gibi koşullu cümleler kuracak, «biri, bir şey» ve «hiç kimse, hiçbir şey» demeyi çalışacaksın.\n\nAnahtar nokta: gelecekteki tek bir olay için fiilin **gövdesi değişir**: *βρέχει* → *θα **βρέξει***. Aynı biçim *αν* kelimesinden sonra da gelir: *αν βρέξει*.",
+          "en": "In this chapter you describe the weather, follow a forecast and make plans for the weekend. You also set conditions («what will we do if it rains?») and talk about someone, something, nobody and nothing.\n\nThe key point: for a single future event the verb **changes its stem**: *βρέχει* → *θα **βρέξει***. The same form follows *αν* «if»: *αν βρέξει*."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Hava yüzünden hiç planın bozuldu mu? Bu hafta sonu hava güzel olursa ne yapmak istersin, yağmur yağarsa ne yaparsın?",
+          "en": "Has the weather ever spoiled a plan of yours? What would you like to do this weekend if it is fine, and what will you do if it rains?"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Selanik'te sıcak bir hafta",
+        "en": "A hot week in Thessaloniki"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Temmuz ayı, Selanik. Mirto, Stelios, Fotini ve Edirneli Emre hafta sonu [[Όλυμπος]] Dağı'na çıkmak istiyor. Salı akşamı [[Άνω Πόλη]] semtinde (Yukarı Şehir) buluşuyorlar. [[Ας πάμε]] «hadi gidelim» demek; kalıp olarak öğren (10. aşama). [[μπορεί να]] «-abilir, belki» ve [[πρέπει να]] «-meli, lazım» da şimdilik kalıp; kuralları 11. aşamada. [[σκάλες]] «merdivenler», [[σιγά σιγά]] «yavaş yavaş», [[σύννεφα]] «bulutlar», [[κεραυνός]] «yıldırım», [[δίπλωμα]] burada «ehliyet». [[δεν θα πάθουμε τίποτα]] «bize bir şey olmaz», [[Κάποιος θα βρεθεί]] «birini buluruz».",
+          "en": "July in Thessaloniki. Myrto, Stelios, Fotini and Emre, who comes from Edirne, want to go up Mount Olympus ([[Όλυμπος]]) at the weekend. On Tuesday evening they meet in [[Άνω Πόλη]] (the Upper Town). [[Ας πάμε]] means «let's go»: learn it as a set phrase (stage 10). [[μπορεί να]] «may, might» and [[πρέπει να]] «must, have to» are set phrases for now too; their rules come in stage 11. [[σκάλες]] are «stairs», [[σιγά σιγά]] «slowly, taking it easy», [[σύννεφα]] «clouds», [[κεραυνός]] «thunderbolt», and [[δίπλωμα]] here is a «driving licence». [[δεν θα πάθουμε τίποτα]] means «nothing will happen to us», [[Κάποιος θα βρεθεί]] «someone will turn up»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Salı akşamı, bir balkonda. Dört arkadaş plan yapıyor.",
+            "en": "Tuesday evening on a balcony. The four friends are making plans."
+          },
+          "lines": [
+            {
+              "who": "Μυρτώ",
+              "el": "Λοιπόν, παιδιά, τι θα κάνουμε το Σαββατοκύριακο; Θα μείνουμε πάλι στην πόλη με αυτόν τον καύσωνα;",
+              "tr": "Eee, arkadaşlar, hafta sonu ne yapacağız? Bu sıcak dalgasında yine şehirde mi kalacağız?",
+              "en": "So, everyone, what are we doing at the weekend? Are we staying in town again in this heatwave?"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Όχι βέβαια! Ας πάμε στον Όλυμπο. Θα κάνουμε πεζοπορία, θα κοιμηθούμε στο καταφύγιο και την Κυριακή θα ανέβουμε στην κορυφή.",
+              "tr": "Tabii ki hayır! Hadi Olimpos'a gidelim. Doğa yürüyüşü yaparız, dağ evinde uyuruz, pazar günü de zirveye çıkarız.",
+              "en": "Of course not! Let's go to Olympus. We'll go hiking, sleep at the mountain refuge and on Sunday we'll go up to the summit."
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Στην κορυφή; Εγώ χθες ανέβηκα τις σκάλες στην Άνω Πόλη και κουράστηκα!",
+              "tr": "Zirveye mi? Ben dün Yukarı Şehir'in merdivenlerini çıktım, yoruldum!",
+              "en": "The summit? Yesterday I climbed the steps in the Upper Town and I got tired!"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Δεν θα κουραστείς. Θα πάμε σιγά σιγά και εκεί πάνω θα βρούμε δροσιά.",
+              "tr": "Yorulmazsın. Yavaş yavaş gideriz, yukarıda serinlik de buluruz.",
+              "en": "You won't get tired. We'll take it slowly, and up there we'll find some cool air."
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Και χιονίζει εκεί πάνω;",
+              "tr": "Peki orada kar yağıyor mu?",
+              "en": "And does it snow up there?"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Τον χειμώνα ναι, τον Ιούλιο όχι!",
+              "tr": "Kışın evet, temmuzda hayır!",
+              "en": "In winter, yes. In July, no!"
+            },
+            {
+              "who": "Μυρτώ",
+              "el": "Εμένα μ' αρέσει η ιδέα. Φωτεινή, τι λέει η πρόγνωση;",
+              "tr": "Fikir benim hoşuma gitti. Fotini, hava tahmini ne diyor?",
+              "en": "I like the idea. Fotini, what does the forecast say?"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Το Σάββατο θα είναι μια ηλιόλουστη μέρα. Την Κυριακή όμως μπορεί να βρέξει το απόγευμα.",
+              "tr": "Cumartesi güneşli bir gün olacak. Ama pazar öğleden sonra yağmur yağabilir.",
+              "en": "Saturday will be a sunny day. But on Sunday it may rain in the afternoon."
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Και αν μας πιάσει καταιγίδα; Τι θα κάνουμε;",
+              "tr": "Ya fırtınaya yakalanırsak? Ne yapacağız?",
+              "en": "And what if a storm catches us? What will we do?"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Αν δούμε μαύρα σύννεφα, θα γυρίσουμε στο καταφύγιο. Άμα βρέξει λίγο, δεν θα πάθουμε τίποτα.",
+              "tr": "Kara bulutlar görürsek dağ evine döneriz. Biraz yağmur yağarsa bize bir şey olmaz.",
+              "en": "If we see black clouds, we'll go back to the refuge. If it rains a little, nothing will happen to us."
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Λίγη βροχή δεν με πειράζει. Αλλά αν ακούσω κεραυνό, δεν θα πάω πουθενά.",
+              "tr": "Biraz yağmur beni rahatsız etmez. Ama yıldırım sesi duyarsam hiçbir yere gitmem.",
+              "en": "A bit of rain doesn't bother me. But if I hear thunder, I'm not going anywhere."
+            },
+            {
+              "who": "Μυρτώ",
+              "el": "Σωστά. Και πώς θα πάμε μέχρι εκεί; Έχει κανείς αυτοκίνητο;",
+              "tr": "Haklısın. Peki oraya nasıl gideceğiz? Arabası olan var mı?",
+              "en": "Right. And how will we get there? Does anyone have a car?"
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Εγώ έχω μόνο δίπλωμα.",
+              "tr": "Bende sadece ehliyet var.",
+              "en": "All I have is a driving licence."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Κάποιος θα βρεθεί! Θα ρωτήσω τον γείτονά μου, τον Χάρη.",
+              "tr": "Birini buluruz! Komşum Haris'e sorarım.",
+              "en": "Someone will turn up! I'll ask my neighbour, Haris."
+            },
+            {
+              "who": "Μυρτώ",
+              "el": "Ωραία. Εγώ θα τηλεφωνήσω στο καταφύγιο και θα κλείσω τέσσερα κρεβάτια. Αν αλλάξει κάτι, θα σας στείλω μήνυμα.",
+              "tr": "Güzel. Ben dağ evini arayıp dört yatak ayırtırım. Bir şey değişirse size mesaj atarım.",
+              "en": "Good. I'll phone the refuge and book four beds. If anything changes, I'll send you a message."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Cuma öğleden sonra radyoda hava durumu. [[ορεινά]] «dağlık kesimler», [[ισχυρές]] «şiddetli».",
+          "en": "Friday afternoon: the forecast on the radio. [[ορεινά]] are «mountain areas», [[ισχυρές]] means «strong, heavy»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Radyoda hafta sonu hava tahmini.",
+            "en": "The weekend forecast on the radio."
+          },
+          "lines": [
+            {
+              "who": "Εκφωνητής",
+              "el": "Και τώρα ο καιρός για το Σαββατοκύριακο. Αύριο ο καύσωνας θα συνεχιστεί. Στη Θεσσαλονίκη η θερμοκρασία θα φτάσει τους τριάντα εννέα βαθμούς, με πολλή υγρασία.",
+              "tr": "Şimdi de hafta sonu hava durumu. Yarın sıcak hava dalgası devam edecek. Selanik'te sıcaklık otuz dokuz dereceye ulaşacak, nem de yüksek olacak.",
+              "en": "And now the weekend weather. Tomorrow the heatwave will continue. In Thessaloniki the temperature will reach thirty-nine degrees, with high humidity."
+            },
+            {
+              "who": "Εκφωνητής",
+              "el": "Από το μεσημέρι θα εμφανιστούν νεφώσεις στα ορεινά. Στον Όλυμπο θα έχουμε ισχυρές καταιγίδες και δυνατούς ανέμους. Στη Χαλκιδική δεν θα βρέξει καθόλου.",
+              "tr": "Öğleden itibaren dağlık kesimlerde bulutlanma görülecek. Olimpos'ta şiddetli sağanak ve kuvvetli rüzgâr bekleniyor. Halkidiki'ye ise hiç yağmur yağmayacak.",
+              "en": "From midday clouds will appear over the mountains. On Olympus there will be heavy thunderstorms and strong winds. In Halkidiki it will not rain at all."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Cuma akşamı plan değişiyor. [[Ο καιρός θα χαλάσει]] «hava bozacak», [[για να πω την αλήθεια]] «doğrusunu söylemek gerekirse», [[Κρίμα]] «yazık», [[Τι λέτε να]] … ; «… ne dersiniz?» hazır bir öneri kalıbıdır. [[ψαράκι]] «balık» (sevimli söyleyiş), [[να κολλήσουμε στην κίνηση]] «trafiğe takılmak», [[Βάλε ξυπνητήρι]] «çalar saat kur», [[μαγιό]] «mayo», [[αντηλιακό]] «güneş kremi».",
+          "en": "On Friday evening the plan changes. [[Ο καιρός θα χαλάσει]] means «the weather will turn bad», [[για να πω την αλήθεια]] «to tell the truth», [[Κρίμα]] «what a pity», and [[Τι λέτε να]] … ; «how about …?» is a fixed formula for suggestions. [[ψαράκι]] is an affectionate «bit of fish», [[να κολλήσουμε στην κίνηση]] «to get stuck in traffic», [[Βάλε ξυπνητήρι]] «set an alarm», [[μαγιό]] «swimsuit», [[αντηλιακό]] «sunscreen»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Cuma akşamı. Tahmin yine değişti.",
+            "en": "Friday evening. The forecast has changed again."
+          },
+          "lines": [
+            {
+              "who": "Φωτεινή",
+              "el": "Ακούσατε την πρόγνωση; Ο καιρός θα χαλάσει από αύριο το μεσημέρι!",
+              "tr": "Hava tahminini duydunuz mu? Yarın öğleden itibaren hava bozacak!",
+              "en": "Did you hear the forecast? The weather is going to turn bad from midday tomorrow!"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Την Τρίτη έλεγε βροχή την Κυριακή. Χθες δεν έλεγε τίποτα. Και σήμερα λέει καταιγίδα από αύριο!",
+              "tr": "Salı günü pazara yağmur diyordu. Dün bir şey demiyordu. Bugün de yarından itibaren fırtına diyor!",
+              "en": "On Tuesday it said rain on Sunday. Yesterday it said nothing. And today it says a storm from tomorrow!"
+            },
+            {
+              "who": "Μυρτώ",
+              "el": "Τηλεφώνησα στο καταφύγιο. Μου είπαν ότι με αυτόν τον καιρό δεν ανεβαίνει κανείς.",
+              "tr": "Dağ evini aradım. Bu havada kimsenin çıkmadığını söylediler.",
+              "en": "I phoned the refuge. They told me nobody goes up in this weather."
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Για να πω την αλήθεια, χάρηκα. Φοβήθηκα λίγο, όταν άκουσα για τις καταιγίδες.",
+              "tr": "Doğrusunu söylemek gerekirse sevindim. Fırtınaları duyunca biraz korktum.",
+              "en": "To tell the truth, I'm glad. I got a bit scared when I heard about the storms."
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Κρίμα… Θα αναβάλουμε την πεζοπορία, λοιπόν. Αλλά κάπου πρέπει να πάμε!",
+              "tr": "Yazık… Yürüyüşü erteleriz o zaman. Ama bir yere gitmemiz lazım!",
+              "en": "What a pity… We'll put off the hike, then. But we have to go somewhere!"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Τι λέτε να πάμε στη Χαλκιδική; Μια μέρα στην παραλία.",
+              "tr": "Halkidiki'ye gitmeye ne dersiniz? Plajda bir gün.",
+              "en": "How about going to Halkidiki? A day on the beach."
+            },
+            {
+              "who": "Μυρτώ",
+              "el": "Ναι! Θα κολυμπήσουμε, θα φάμε ψαράκι και θα ξεκουραστούμε.",
+              "tr": "Evet! Yüzeriz, balık yeriz, dinleniriz.",
+              "en": "Yes! We'll swim, eat some fish and have a rest."
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Με τι θα πάμε; Βρήκε κανείς αυτοκίνητο;",
+              "tr": "Neyle gideceğiz? Araba bulan oldu mu?",
+              "en": "How will we get there? Has anyone found a car?"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Μίλησα με τον Χάρη. Θα μας πάει αυτός, αν φύγουμε νωρίς. Δεν θέλει να κολλήσουμε στην κίνηση.",
+              "tr": "Haris'le konuştum. Erken çıkarsak bizi o götürecek. Trafiğe takılmamızı istemiyor.",
+              "en": "I spoke to Haris. He'll take us, if we leave early. He doesn't want us to get stuck in traffic."
+            },
+            {
+              "who": "Μυρτώ",
+              "el": "Τι ώρα θα συναντηθούμε;",
+              "tr": "Saat kaçta buluşacağız?",
+              "en": "What time shall we meet?"
+            },
+            {
+              "who": "Στέλιος",
+              "el": "Στις εφτά, έξω από το σπίτι μου.",
+              "tr": "Yedide, evimin önünde.",
+              "en": "At seven, outside my house."
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Στις εφτά; Το Σάββατο δεν σηκώνομαι ποτέ πριν από τις δέκα!",
+              "tr": "Yedide mi? Ben cumartesi ondan önce asla kalkmam!",
+              "en": "At seven? On Saturdays I never get up before ten!"
+            },
+            {
+              "who": "Φωτεινή",
+              "el": "Αν δεν σηκωθείς, θα σε ξυπνήσουμε εμείς. Βάλε ξυπνητήρι!",
+              "tr": "Kalkmazsan seni biz uyandırırız. Çalar saat kur!",
+              "en": "If you don't get up, we'll wake you. Set an alarm!"
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Καλά, καλά, θα σηκωθώ. Να φέρω κάτι;",
+              "tr": "Tamam, tamam, kalkarım. Bir şey getireyim mi?",
+              "en": "All right, all right, I'll get up. Shall I bring anything?"
+            },
+            {
+              "who": "Μυρτώ",
+              "el": "Τίποτα. Μόνο μαγιό και αντηλιακό.",
+              "tr": "Hiçbir şey. Sadece mayo ve güneş kremi.",
+              "en": "Nothing. Just a swimsuit and sunscreen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metne göre:",
+          "en": "According to the text:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch08-q-why",
+            "oknos-b1/ch08-q-tf"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Yalın gelecek zaman: θα βρέξει, θα πάμε",
+        "en": "The simple future: θα βρέξει, θα πάμε"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Gelecekte **bir kez** olacak, bütün olarak düşündüğün bir iş için *θα* + 5. aşamada *να*'dan sonra öğrendiğin gövde + şimdiki zaman ekleri kullanılır: *να γράψω* → *θα γράψω*. Bu gövdeyi geçmiş zamandan da bulabilirsin: *έγραψα* → *γράψ-*; yalnız geçmişin başındaki *ε-* düşer.\n*Θα* hiç değişmez. Olumsuzda *δεν* öne gelir: *δεν θα έρθω*. Zayıf zamirler *θα* ile fiilin arasına girer: *θα το κλείσουμε, θα σου το στείλω*.\n*Είμαι, έχω, κάνω* gövdelerini değiştirmez: *θα είμαι, θα έχει, θα κάνει ζέστη*. Sürekli ya da tekrarlanan gelecek (*θα γράφω*) 9. aşamada.",
+          "en": "For something that will happen **once**, seen as a whole, use *θα* + the stem you used after *να* in stage 5 + present endings: *να γράψω* → *θα γράψω*. You can also find the stem in the past: *έγραψα* → *γράψ-*, without the past's initial *ε-*.\n*Θα* never changes. To negate, put *δεν* first: *δεν θα έρθω*. Weak pronouns go between *θα* and the verb: *θα το κλείσουμε, θα σου το στείλω*.\n*Είμαι, έχω, κάνω* keep their stem: *θα είμαι, θα έχει, θα κάνει ζέστη*. The future for ongoing or repeated actions (*θα γράφω*) comes in stage 9."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Gövde genellikle nasıl değişir?",
+            "en": "How the stem usually changes"
+          },
+          "head": [
+            {
+              "tr": "değişim",
+              "en": "change"
+            },
+            {
+              "tr": "şimdi",
+              "en": "present"
+            },
+            {
+              "tr": "gelecek",
+              "en": "future"
+            }
+          ],
+          "rows": [
+            [
+              "-ψ-",
+              "γράφω, δουλεύω",
+              "θα γράψω, θα δουλέψω"
+            ],
+            [
+              "-ξ-",
+              "ανοίγω, αλλάζω",
+              "θα ανοίξω, θα αλλάξω"
+            ],
+            [
+              "-σ-",
+              "κλείνω, διαβάζω",
+              "θα κλείσω, θα διαβάσω"
+            ],
+            [
+              "-ησ-",
+              "τηλεφωνώ, κολυμπάω",
+              "θα τηλεφωνήσω, θα κολυμπήσω"
+            ],
+            [
+              "-ηξ-",
+              "φυσάει",
+              "θα φυσήξει"
+            ]
+          ],
+          "note": {
+            "tr": "Sık kullanılan düzensizler: *λέω → θα πω, βλέπω → θα δω, τρώω → θα φάω, πίνω → θα πιω, έρχομαι → θα έρθω, βρίσκω → θα βρω, παίρνω → θα πάρω, φεύγω → θα φύγω, μένω → θα μείνω, στέλνω → θα στείλω, ανεβαίνω → θα ανέβω, πάω → θα πάω*. *Αναβάλλω* gelecekte tek λ ile yazılır: *θα αναβάλω*.",
+            "en": "Common irregulars: *λέω → θα πω, βλέπω → θα δω, τρώω → θα φάω, πίνω → θα πιω, έρχομαι → θα έρθω, βρίσκω → θα βρω, παίρνω → θα πάρω, φεύγω → θα φύγω, μένω → θα μείνω, στέλνω → θα στείλω, ανεβαίνω → θα ανέβω, πάω → θα πάω*. *Αναβάλλω* loses one λ in the future: *θα αναβάλω*."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Kişiler: bir düzenli, iki kısa fiil",
+            "en": "The persons: one regular and two short verbs"
+          },
+          "head": [
+            "",
+            "γυρίζω",
+            "βλέπω",
+            "τρώω"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "θα γυρίσω",
+              "θα δω",
+              "θα φάω"
+            ],
+            [
+              "εσύ",
+              "θα γυρίσεις",
+              "θα δεις",
+              "θα φας"
+            ],
+            [
+              "αυτός, αυτή",
+              "θα γυρίσει",
+              "θα δει",
+              "θα φάει"
+            ],
+            [
+              "εμείς",
+              "θα γυρίσουμε",
+              "θα δούμε",
+              "θα φάμε"
+            ],
+            [
+              "εσείς",
+              "θα γυρίσετε",
+              "θα δείτε",
+              "θα φάτε"
+            ],
+            [
+              "αυτοί, αυτές",
+              "θα γυρίσουν",
+              "θα δουν",
+              "θα φάνε"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Αύριο θα βρέξει στα βουνά.",
+              "tr": "Yarın dağlarda yağmur yağacak.",
+              "en": "Tomorrow it will rain in the mountains."
+            },
+            {
+              "el": "Δεν θα κλείσουμε δωμάτιο. Θα γυρίσουμε το βράδυ.",
+              "tr": "Oda ayırtmayacağız. Akşam döneceğiz.",
+              "en": "We won't book a room. We'll come back in the evening."
+            },
+            {
+              "el": "Η πρόγνωση; Θα σου τη στείλω σε πέντε λεπτά.",
+              "tr": "Hava tahmini mi? Beş dakikaya sana gönderirim.",
+              "en": "The forecast? I'll send it to you in five minutes.",
+              "note": {
+                "tr": "*θα* + kime (*σου*) + neyi (*τη*) + fiil.",
+                "en": "*θα* + to whom (*σου*) + what (*τη*) + verb."
+              }
+            },
+            {
+              "el": "Την Κυριακή θα κάνει ζέστη και θα έχει πολλή υγρασία.",
+              "tr": "Pazar günü hava sıcak ve çok nemli olacak.",
+              "en": "On Sunday it will be hot and very humid.",
+              "note": {
+                "tr": "*Κάνω* ve *έχω* değişmez.",
+                "en": "*Κάνω* and *έχω* keep their one form."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "-ομαι fiillerinde geçmiş ve gelecek: κουράστηκα, θα κουραστώ",
+        "en": "Past and future of -ομαι verbs: κουράστηκα, θα κουραστώ"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "4. aşamada *-ομαι, -άμαι, -ιέμαι* fiillerinin şimdiki zamanını gördün. Geçmişte ve gelecekte bu fiillerin gövdesi değişir; çoğunda **-θ-** ya da **-τ-** belirir: *κοιμάμαι → κοιμήθηκα → θα κοιμηθώ*.\nGeçmiş ekleri **-ηκα, -ηκες, -ηκε…**, gelecek ekleri **-ώ, -είς, -εί…** Gelecekte vurgu hep ektedir. Geçmişte vurgu sondan üçüncü hecededir, o yüzden «biz» ve «siz» biçimlerinde kayar: *κοιμήθηκα* ama *κοιμηθήκαμε*.\nEdilgen görünen bu fiillerin anlamı çoğu zaman edilgen değildir: *χάρηκα* «sevindim».",
+          "en": "In stage 4 you met the present of verbs in *-ομαι, -άμαι, -ιέμαι*. In the past and the future their stem changes, and most of them show a **-θ-** or a **-τ-**: *κοιμάμαι → κοιμήθηκα → θα κοιμηθώ*.\nThe past endings are **-ηκα, -ηκες, -ηκε…**, the future ones **-ώ, -είς, -εί…** In the future the stress is always on the ending. In the past it sits on the third syllable from the end, so it moves in the «we» and plural «you» forms: *κοιμήθηκα* but *κοιμηθήκαμε*.\nThe meaning is often not passive at all: *χάρηκα* «I was glad»."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Geçmiş: κοιμήθηκα",
+            "en": "Past: κοιμήθηκα"
+          },
+          "head": [
+            "",
+            {
+              "tr": "geçmiş",
+              "en": "past"
+            }
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "κοιμήθηκα"
+            ],
+            [
+              "εσύ",
+              "κοιμήθηκες"
+            ],
+            [
+              "αυτός, αυτή",
+              "κοιμήθηκε"
+            ],
+            [
+              "εμείς",
+              "κοιμηθήκαμε"
+            ],
+            [
+              "εσείς",
+              "κοιμηθήκατε"
+            ],
+            [
+              "αυτοί, αυτές",
+              "κοιμήθηκαν"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Gelecek: θα κοιμηθώ",
+            "en": "Future: θα κοιμηθώ"
+          },
+          "head": [
+            "",
+            {
+              "tr": "gelecek",
+              "en": "future"
+            }
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "θα κοιμηθώ"
+            ],
+            [
+              "εσύ",
+              "θα κοιμηθείς"
+            ],
+            [
+              "αυτός, αυτή",
+              "θα κοιμηθεί"
+            ],
+            [
+              "εμείς",
+              "θα κοιμηθούμε"
+            ],
+            [
+              "εσείς",
+              "θα κοιμηθείτε"
+            ],
+            [
+              "αυτοί, αυτές",
+              "θα κοιμηθούν"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Hangi fiil hangi gövdeyi alır? («ben» biçimi)",
+            "en": "Which verb takes which stem? (the «I» form)"
+          },
+          "head": [
+            {
+              "tr": "şimdi",
+              "en": "present"
+            },
+            {
+              "tr": "geçmiş",
+              "en": "past"
+            },
+            {
+              "tr": "gelecek",
+              "en": "future"
+            }
+          ],
+          "rows": [
+            [
+              "συναντιέμαι",
+              "συναντήθηκα",
+              "θα συναντηθώ"
+            ],
+            [
+              "σηκώνομαι",
+              "σηκώθηκα",
+              "θα σηκωθώ"
+            ],
+            [
+              "κουράζομαι",
+              "κουράστηκα",
+              "θα κουραστώ"
+            ],
+            [
+              "εμφανίζομαι",
+              "εμφανίστηκα",
+              "θα εμφανιστώ"
+            ],
+            [
+              "σκέφτομαι",
+              "σκέφτηκα",
+              "θα σκεφτώ"
+            ],
+            [
+              "φοβάμαι",
+              "φοβήθηκα",
+              "θα φοβηθώ"
+            ],
+            [
+              "χαίρομαι",
+              "χάρηκα",
+              "θα χαρώ"
+            ],
+            [
+              "βρέχομαι",
+              "βράχηκα",
+              "θα βραχώ"
+            ]
+          ],
+          "note": {
+            "tr": "Son ikisini ezberle: içlerinde θ ya da τ yok. *Έρχομαι* ve *γίνομαι* geçmişte ve gelecekte etken ekler alır: *ήρθα, θα έρθω*; *έγινα, θα γίνω*.",
+            "en": "Learn the last two by heart: they have no θ or τ. *Έρχομαι* and *γίνομαι* take active endings in the past and future: *ήρθα, θα έρθω*; *έγινα, θα γίνω*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Χθες περπατήσαμε πολύ και κουραστήκαμε.",
+              "tr": "Dün çok yürüdük ve yorulduk.",
+              "en": "Yesterday we walked a lot and got tired.",
+              "note": {
+                "tr": "«Biz» biçiminde vurgu kayar.",
+                "en": "The stress moves in the «we» form."
+              }
+            },
+            {
+              "el": "Απόψε θα κοιμηθώ νωρίς, γιατί αύριο θα σηκωθώ στις έξι.",
+              "tr": "Bu akşam erken yatacağım, çünkü yarın altıda kalkacağım.",
+              "en": "Tonight I'll go to sleep early, because tomorrow I'll get up at six."
+            },
+            {
+              "el": "Χάρηκα πολύ με το μήνυμά σου.",
+              "tr": "Mesajına çok sevindim.",
+              "en": "I was very glad to get your message."
+            },
+            {
+              "el": "Πάρε ομπρέλα, γιατί θα βραχείς!",
+              "tr": "Şemsiye al, yoksa ıslanacaksın!",
+              "en": "Take an umbrella, or you'll get wet!"
+            },
+            {
+              "el": "Πού θα συναντηθούμε το Σάββατο;",
+              "tr": "Cumartesi nerede buluşacağız?",
+              "en": "Where shall we meet on Saturday?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Gerçek koşul: αν βρέξει, θα μείνουμε",
+        "en": "Real conditions: αν βρέξει, θα μείνουμε"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Olabilecek bir koşul *αν* ile, günlük konuşmada *άμα* ile kurulur. Gelecekteki **tek bir olay** için *αν*'dan sonra gelecek gövdesi gelir, ama **θα da να da kullanılmaz**: *αν βρέξει*.\n**Genel** bir durum, alışkanlık ya da şu anki hâl için şimdiki zaman gelir: *αν θέλεις, αν έχεις χρόνο*.\nSonuç cümlesinde *θα*, emir, *να* ya da şimdiki zaman olabilir. Koşulun olumsuzu *δεν* iledir: *αν δεν έρθεις*. Emir biçimlerini (*πες, έλα, πάρε*) şimdilik kalıp olarak kullan; kuralı 11. aşamada.",
+          "en": "A condition that may well come true starts with *αν*, or with *άμα* in everyday speech. For **one future event** the future stem follows *αν*, but **without θα and without να**: *αν βρέξει*.\nFor a **general** truth, a habit or a present state use the present: *αν θέλεις, αν έχεις χρόνο*.\nThe result can have *θα*, an imperative, *να* or a present. The condition is negated with *δεν*: *αν δεν έρθεις*. Use the imperatives (*πες, έλα, πάρε*) as set forms for now; their rule comes in stage 11."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "koşul",
+              "en": "condition"
+            },
+            {
+              "tr": "sonuç",
+              "en": "result"
+            },
+            {
+              "tr": "ne için?",
+              "en": "what for?"
+            }
+          ],
+          "rows": [
+            [
+              "Αν βρέξει,",
+              "θα μείνουμε εδώ.",
+              {
+                "tr": "olası bir olay",
+                "en": "a likely event"
+              }
+            ],
+            [
+              "Αν δεις τον Χάρη,",
+              "πες του.",
+              {
+                "tr": "talimat",
+                "en": "an instruction"
+              }
+            ],
+            [
+              "Αν αργήσεις,",
+              "να πάρεις ταξί.",
+              {
+                "tr": "öğüt",
+                "en": "advice"
+              }
+            ],
+            [
+              "Αν έχεις χρόνο,",
+              "έλα μαζί μας.",
+              {
+                "tr": "şu anki durum",
+                "en": "a present state"
+              }
+            ],
+            [
+              "Αν κάνει ζέστη,",
+              "δεν κοιμάμαι καλά.",
+              {
+                "tr": "genel durum",
+                "en": "a general truth"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "*Αν* cümlesi sona da gelebilir: *Θα μείνουμε εδώ, αν βρέξει.* Başta olduğunda araya virgül konur.",
+            "en": "The *αν* clause can also come second: *Θα μείνουμε εδώ, αν βρέξει.* When it comes first, a comma follows it."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Άμα φυσήξει πολύ, δεν θα κολυμπήσουμε.",
+              "tr": "Çok rüzgâr çıkarsa yüzmeyeceğiz.",
+              "en": "If it gets very windy, we won't swim."
+            },
+            {
+              "el": "Αν δεν σταματήσει η βροχή, θα αναβάλουμε την εκδρομή.",
+              "tr": "Yağmur dinmezse geziyi erteleyeceğiz.",
+              "en": "If the rain doesn't stop, we'll put off the trip."
+            },
+            {
+              "el": "Αν έχει συννεφιά, πάρε και μια ζακέτα.",
+              "tr": "Hava bulutluysa bir de hırka al.",
+              "en": "If it's cloudy, take a cardigan too."
+            },
+            {
+              "el": "Θα χαρώ πολύ, αν έρθεις μαζί μας.",
+              "tr": "Bizimle gelirsen çok sevinirim.",
+              "en": "I'll be very glad if you come with us."
+            },
+            {
+              "el": "Αν χιονίζει, δεν παίρνω το αυτοκίνητο.",
+              "tr": "Kar yağıyorsa arabayı almam.",
+              "en": "If it's snowing, I don't take the car.",
+              "note": {
+                "tr": "Alışkanlık: iki tarafta da şimdiki zaman.",
+                "en": "A habit: present on both sides."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Biri, bir şey; hiç kimse, hiçbir şey",
+        "en": "Someone and something; nobody and nothing"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "*Κάποιος* (biri), *κάτι* (bir şey), *κάπου* (bir yerde) ve *κάποτε* (bir ara, bir zamanlar) bilinmeyen ya da söylenmeyen kişi, şey, yer ve zaman içindir.\nOlumsuz cümlede bunların yerine *κανείς / κανένας, τίποτα, πουθενά, ποτέ* gelir ve **δεν kalır**: *Δεν ήρθε κανείς.* Miktar için *καθόλου*: *Δεν έβρεξε καθόλου.*\nSoruda aynı kelimeler «herhangi» anlamındadır: *Έχει κανείς αυτοκίνητο;* «Arabası olan var mı?» Tek başına cevapta ise olumsuzdur: *— Τι είδες; — Τίποτα.*",
+          "en": "*Κάποιος* (someone), *κάτι* (something), *κάπου* (somewhere) and *κάποτε* (at some time, once) are for a person, thing, place or time that is unknown or not named.\nIn a negative sentence use *κανείς / κανένας, τίποτα, πουθενά, ποτέ* instead, and **keep δεν**: *Δεν ήρθε κανείς.* For amount use *καθόλου*: *Δεν έβρεξε καθόλου.*\nIn a question the same words mean «any»: *Έχει κανείς αυτοκίνητο;* «Does anyone have a car?» Alone in an answer they are negative: *— Τι είδες; — Τίποτα.*"
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "olumlu cümle",
+              "en": "statement"
+            },
+            {
+              "tr": "soru",
+              "en": "question"
+            },
+            {
+              "tr": "olumsuz",
+              "en": "negative"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "kişi",
+                "en": "person"
+              },
+              "κάποιος",
+              "κανείς;",
+              "δεν … κανείς"
+            ],
+            [
+              {
+                "tr": "şey",
+                "en": "thing"
+              },
+              "κάτι",
+              "τίποτα;",
+              "δεν … τίποτα"
+            ],
+            [
+              {
+                "tr": "yer",
+                "en": "place"
+              },
+              "κάπου",
+              "πουθενά;",
+              "δεν … πουθενά"
+            ],
+            [
+              {
+                "tr": "zaman",
+                "en": "time"
+              },
+              "κάποτε",
+              "ποτέ;",
+              "δεν … ποτέ"
+            ],
+            [
+              {
+                "tr": "miktar",
+                "en": "amount"
+              },
+              "λίγο",
+              "καθόλου;",
+              "δεν … καθόλου"
+            ]
+          ],
+          "note": {
+            "tr": "Soruda *κάτι, κάποιος, κάπου* da kullanılabilir: *Θέλεις κάτι;* *Κάποιος* ve *κανένας* cinsiyete ve ismin hâline uyar: *είδα κάποιον, δεν είδα κανέναν, καμία μέρα, κανένα σύννεφο*. *Κανένας*'ın çoğulu yoktur. Vurguya dikkat: *πότε;* «ne zaman?», *ποτέ* «hiç, asla».",
+            "en": "Questions can also take *κάτι, κάποιος, κάπου*: *Θέλεις κάτι;* *Κάποιος* and *κανένας* agree in gender and case: *είδα κάποιον, δεν είδα κανέναν, καμία μέρα, κανένα σύννεφο*. *Κανένας* has no plural. Watch the accent: *πότε;* «when?», *ποτέ* «ever, never»."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "— Έμαθες τίποτα από τον Χάρη; — Όχι, τίποτα.",
+              "tr": "— Haris'ten bir haber aldın mı? — Hayır, hiç.",
+              "en": "— Have you heard anything from Haris? — No, nothing."
+            },
+            {
+              "el": "Με αυτή τη ζέστη κανείς δεν βγαίνει έξω το μεσημέρι.",
+              "tr": "Bu sıcakta öğlen kimse dışarı çıkmıyor.",
+              "en": "In this heat nobody goes out at midday.",
+              "note": {
+                "tr": "*Κανείς* fiilden önce gelse de *δεν* kalır.",
+                "en": "*Δεν* stays even when *κανείς* comes before the verb."
+              }
+            },
+            {
+              "el": "Δεν φυσάει καθόλου και δεν βρίσκεις πουθενά δροσιά.",
+              "tr": "Hiç rüzgâr yok, hiçbir yerde serinlik bulamıyorsun.",
+              "en": "There's no wind at all and you can't find cool air anywhere."
+            },
+            {
+              "el": "Κάποια μέρα θα ανέβω στην κορυφή του Ολύμπου.",
+              "tr": "Bir gün Olimpos'un zirvesine çıkacağım.",
+              "en": "One day I'll climb to the summit of Olympus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b1/ch08-kairos",
+            "oknos-b1/ch08-prognosi",
+            "oknos-b1/ch08-thermokrasia",
+            "oknos-b1/ch08-vathmos",
+            "oknos-b1/ch08-kafsonas",
+            "oknos-b1/ch08-ygrasia",
+            "oknos-b1/ch08-drosia",
+            "oknos-b1/ch08-iliolostos",
+            "oknos-b1/ch08-synnefia",
+            "oknos-b1/ch08-nefoseis",
+            "oknos-b1/ch08-vrochi",
+            "oknos-b1/ch08-vrechei",
+            "oknos-b1/ch08-chionizei",
+            "oknos-b1/ch08-kataigida",
+            "oknos-b1/ch08-anemos",
+            "oknos-b1/ch08-savvatokyriako",
+            "oknos-b1/ch08-ekdromi",
+            "oknos-b1/ch08-pezoporia",
+            "oknos-b1/ch08-koryfi",
+            "oknos-b1/ch08-katafygio",
+            "oknos-b1/ch08-anavallo",
+            "oknos-b1/ch08-kapou",
+            "oknos-b1/ch08-pouthena"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Türkçe sana yardım eder.** *Αν έρθεις* = «gelirsen»: Türkçedeki *-se/-sa* ekinin işini *αν* yapar. Olumsuz sözcükler de tanıdık: «Kimse gelmedi» cümlesinde fiil olumsuzdur, Yunancada da öyle: *Δεν ήρθε κανείς.* Ama dikkat: Türkçedeki «hiç» Yunancada ikiye ayrılır. «Hiç gitmedim» → *δεν πήγα **ποτέ*** (zaman); «hiç param yok» → *δεν έχω **καθόλου** λεφτά* (miktar).",
+          "en": "**Where English differs.** After *αν* English uses the present («if you come»), while Greek uses the future stem without *θα*: *αν έρθεις*. English also avoids two negatives («nobody came», «I didn't see anything»); Greek needs *δεν* together with the negative word: *Δεν ήρθε κανείς. Δεν είδα τίποτα.*"
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Sık yapılan hatalar.** «Αν θα βρέξει» değil, *αν βρέξει*. «Κανείς ήρθε» değil, *κανείς δεν ήρθε*. «Θα πάρω το» değil, *θα το πάρω*. «Θα λέξω, θα βλέψω» değil, *θα πω, θα δω*. «Θα κοιμήθω» değil, *θα κοιμηθώ*.",
+          "en": "**Typical mistakes.** Not «αν θα βρέξει» but *αν βρέξει*. Not «κανείς ήρθε» but *κανείς δεν ήρθε*. Not «θα πάρω το» but *θα το πάρω*. Not «θα λέξω, θα βλέψω» but *θα πω, θα δω*. Not «θα κοιμήθω» but *θα κοιμηθώ*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda: doğru mu, yanlış mı?** Hava tahmini ya da hafta sonu etkinlik ilanı gibi bir metin okur, cümleleri ΣΩΣΤΟ ya da ΛΑΘΟΣ diye işaretlersin. Önce cümleleri oku, sonra metinde yeri, günü ve saati bul. Şu küçük kelimelere dikkat et: *μπορεί να* (belki), *καθόλου, μόνο, παντού* (her yerde), *αν*. «Μπορεί να βρέξει» ile «θα βρέξει» aynı şey değildir.",
+          "en": "**In the exam: true or false.** You read a text such as a forecast or a list of weekend events and mark each statement ΣΩΣΤΟ (true) or ΛΑΘΟΣ (false). Read the statements first, then find the place, day and time in the text. Watch the small words: *μπορεί να* (maybe), *καθόλου, μόνο, παντού* (everywhere), *αν*. «Μπορεί να βρέξει» is not the same as «θα βρέξει».",
+          "exam_task": "b1keg.reading.tf"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch08-try-future",
+            "oknos-b1/ch08-try-medio",
+            "oknos-b1/ch08-try-cond",
+            "oknos-b1/ch08-try-negative",
+            "oknos-b1/ch08-try-never"
+          ]
+        }
+      ]
+    }
+  ]
+}

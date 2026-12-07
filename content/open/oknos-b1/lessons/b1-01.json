@@ -1,0 +1,1148 @@
+{
+  "id": "oknos-b1.b1-01",
+  "curriculum": "oknos-b1",
+  "stage": "b1-01",
+  "level": "B1",
+  "title": {
+    "tr": "Limasol'da ilk gün: telefonda, sesli mesajda ve kahve molasında tanışmak",
+    "en": "A first day in Limassol: introductions on the phone, by voicemail and over coffee"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde yeni bir işteki ilk günü takip ediyorsun. Telefonda birini istemeyi, sesli mesaj bırakmayı ve yeni iş arkadaşlarınla tanışmayı öğreneceksin. Telefonda duyduğun ad, numara ve saati not almayı da çalışacaksın.\n\nAnahtar nokta: Yunancada **kime nasıl hitap ettiğin** her kelimede görünür. *Εσείς* ile fiil çoğuldur ama sıfat karşındaki tek kişiye uyar: *Είστε κουρασμένη;* Kısa zamirler de fiilin hemen önüne yapışır: *σας τη στέλνω*.",
+          "en": "This chapter takes you through a first day at a new job: asking for someone on the phone, leaving a voicemail and meeting new colleagues. You also practise noting down names, numbers and times from a phone message.\n\nThe key point: in Greek, **how you address someone** shows in every word. With εσείς the verb is plural, but the adjective fits the one person you are talking to: *Είστε κουρασμένη;* Short pronouns sit right before the verb: *σας τη στέλνω*."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Yeni bir işe ya da okula başladığın ilk günü düşün. Kimi aradın, kimlerle tanıştın? Yunanca bir telefon görüşmesinde seni en çok ne zorluyor: isimler mi, numaralar mı, konuşmanın hızı mı?",
+          "en": "Think of your first day at a new job or school. Who did you call, and whom did you meet? In a phone call in Greek, what is hardest for you: names, numbers or the speed?"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "İlk gün, Limasol",
+        "en": "First day, Limassol"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Defne Bursalı bir fizyoterapist. Bugün Limasol'daki ([[Λεμεσός]]) bir rehabilitasyon kliniğinde işe başlıyor. Önce kliniğin personel bölümünü ([[Τμήμα Προσωπικού]]) arıyor. Telefon kalıplarını şimdilik bütün olarak öğren: [[Εκ μέρους ποιου;]] (Kim arıyor?), [[Να του πω να σας πάρει;]] (Sizi aramasını söyleyeyim mi?), [[σας συνδέω]] (sizi bağlıyorum), [[Μπορείτε να το επαναλάβετε;]] (Tekrar eder misiniz?), [[Θα σας πάρω αργότερα]] (Sizi sonra ararım), [[Χάρηκα για τη γνωριμία]] (Tanıştığımıza memnun oldum). *Να* ile kurulan biçimlerin kuralı 5. aşamada. [[ξεκινάω]] «başlamak» demek.",
+          "en": "Defne is a physiotherapist from Bursa. Today she starts work at a rehabilitation clinic in Limassol ([[Λεμεσός]]). First she phones the clinic's [[Τμήμα Προσωπικού]] (personnel department). Learn the phone formulas whole for now: [[Εκ μέρους ποιου;]] (Who's calling?), [[Να του πω να σας πάρει;]] (Shall I ask him to call you?), [[σας συνδέω]] (I'm putting you through), [[Μπορείτε να το επαναλάβετε;]] (Could you repeat that?), [[Θα σας πάρω αργότερα]] (I'll call you later), [[Χάρηκα για τη γνωριμία]] (Nice to meet you). The rule for forms with να comes in stage 5. [[ξεκινάω]] means «to start»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "İlk iş gününün sabahı. Defne kliniği arıyor.",
+            "en": "The morning of her first day. Defne phones the clinic."
+          },
+          "lines": [
+            {
+              "who": "Γραμματέας",
+              "el": "Κλινική «Ακτή», καλημέρα σας.",
+              "tr": "«Akti» Kliniği, günaydın.",
+              "en": "Akti Clinic, good morning."
+            },
+            {
+              "who": "Ντεφνέ",
+              "el": "Καλημέρα σας. Θα ήθελα τον κύριο Ιωάννου, από το Τμήμα Προσωπικού.",
+              "tr": "Günaydın. Personel Bölümü'nden Bay Ioannou ile görüşmek istiyorum.",
+              "en": "Good morning. I'd like to speak to Mr Ioannou, from the Personnel Department."
+            },
+            {
+              "who": "Γραμματέας",
+              "el": "Εκ μέρους ποιου;",
+              "tr": "Kim arıyor?",
+              "en": "Who's calling?"
+            },
+            {
+              "who": "Ντεφνέ",
+              "el": "Ντεφνέ Γιλμάζ, η νέα φυσικοθεραπεύτρια. Ξεκινάω σήμερα.",
+              "tr": "Defne Yılmaz, yeni fizyoterapist. Bugün başlıyorum.",
+              "en": "Defne Yılmaz, the new physiotherapist. I start today."
+            },
+            {
+              "who": "Γραμματέας",
+              "el": "Ο κύριος Ιωάννου μιλάει στο άλλο τηλέφωνο. Να του πω να σας πάρει;",
+              "tr": "Bay Ioannou diğer hatta konuşuyor. Sizi aramasını söyleyeyim mi?",
+              "en": "Mr Ioannou is on the other line. Shall I ask him to call you back?"
+            },
+            {
+              "who": "Ντεφνέ",
+              "el": "Όχι, ευχαριστώ, περιμένω.",
+              "tr": "Hayır, teşekkürler, bekliyorum.",
+              "en": "No, thank you, I'll hold."
+            },
+            {
+              "who": "Γραμματέας",
+              "el": "Ένα λεπτό… Τώρα είναι ελεύθερος. Σας συνδέω.",
+              "tr": "Bir dakika… Şimdi müsait. Sizi bağlıyorum.",
+              "en": "One moment… He's free now. I'm putting you through."
+            },
+            {
+              "who": "Σάββας",
+              "el": "Ιωάννου, παρακαλώ. Καλώς ήρθατε, κυρία Γιλμάζ! Είστε κουρασμένη από το ταξίδι;",
+              "tr": "Ioannou, buyurun. Hoş geldiniz, Yılmaz Hanım! Yolculuktan yorgun musunuz?",
+              "en": "Ioannou speaking. Welcome, Mrs Yılmaz! Are you tired after the journey?"
+            },
+            {
+              "who": "Ντεφνέ",
+              "el": "Λίγο, αλλά είμαι καλά, ευχαριστώ. Τηλεφωνώ για τη σύμβασή μου. Χθες ήμουν στο γραφείο σας, αλλά δεν σας βρήκα.",
+              "tr": "Biraz, ama iyiyim, teşekkürler. Sözleşmem için arıyorum. Dün ofisinizdeydim ama sizi bulamadım.",
+              "en": "A little, but I'm fine, thanks. I'm calling about my contract. I was at your office yesterday, but you weren't there."
+            },
+            {
+              "who": "Σάββας",
+              "el": "Ναι, χθες ήμουν στη Λευκωσία. Η σύμβαση είναι έτοιμη: σας τη στέλνω σήμερα με email. Έχω το email σας, αλλά ο αριθμός του κινητού σας είναι λάθος. Μου τον λέτε;",
+              "tr": "Evet, dün Lefkoşa'daydım. Sözleşme hazır: bugün size e-postayla gönderiyorum. E-postanız bende var ama cep telefonu numaranız yanlış. Bana söyler misiniz?",
+              "en": "Yes, yesterday I was in Nicosia. The contract is ready: I'm sending it to you by email today. I have your email, but your mobile number is wrong. Could you give it to me?"
+            },
+            {
+              "who": "Ντεφνέ",
+              "el": "Βέβαια. Ενενήντα εννιά, τριάντα τέσσερα, εβδομήντα ένα, είκοσι τρία.",
+              "tr": "Tabii. Doksan dokuz, otuz dört, yetmiş bir, yirmi üç.",
+              "en": "Of course. Ninety-nine, thirty-four, seventy-one, twenty-three."
+            },
+            {
+              "who": "Σάββας",
+              "el": "Συγγνώμη, δεν σας άκουσα καλά. Μπορείτε να το επαναλάβετε;",
+              "tr": "Pardon, sizi iyi duyamadım. Tekrar eder misiniz?",
+              "en": "Sorry, I didn't hear you well. Could you repeat that?"
+            },
+            {
+              "who": "Ντεφνέ",
+              "el": "Ενενήντα εννιά… τριάντα τέσσερα… εβδομήντα ένα… είκοσι τρία.",
+              "tr": "Doksan dokuz… otuz dört… yetmiş bir… yirmi üç.",
+              "en": "Ninety-nine… thirty-four… seventy-one… twenty-three."
+            },
+            {
+              "who": "Σάββας",
+              "el": "Τέλεια, το έγραψα. Α, και σας περιμένει η κυρία Χρυσάνθη για καφέ στις δέκα και μισή, στον δεύτερο όροφο. Θα γνωρίσετε όλη την ομάδα.",
+              "tr": "Harika, yazdım. Ha, bir de Hrisanthi Hanım sizi saat on buçukta ikinci katta kahveye bekliyor. Bütün ekiple tanışacaksınız.",
+              "en": "Great, I've written it down. Oh, and Mrs Chrysanthi is expecting you for coffee at half past ten, on the second floor. You'll meet the whole team."
+            },
+            {
+              "who": "Ντεφνέ",
+              "el": "Ωραία! Θα διαβάσω τη σύμβαση και θα σας πάρω αργότερα.",
+              "tr": "Güzel! Sözleşmeyi okuyup sizi sonra ararım.",
+              "en": "Lovely! I'll read the contract and call you later."
+            },
+            {
+              "who": "Σάββας",
+              "el": "Εντάξει. Χάρηκα για τη γνωριμία, κυρία Γιλμάζ. Καλή αρχή!",
+              "tr": "Tamam. Tanıştığımıza memnun oldum, Yılmaz Hanım. İşiniz hayırlı olsun!",
+              "en": "All right. Nice to meet you, Mrs Yılmaz. Good luck with the new job!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Sonra Defne, izinde olan meslektaşı Marios'u arıyor; onun hastalarını devralıyor. Marios açmıyor, telesekreter çıkıyor. [[Αφήστε μου μήνυμα]] «bana mesaj bırakın» demek (emir kipi 11. aşamada). [[θεραπεία]] «tedavi», [[Καλή συνέχεια]] kelimesi kelimesine «iyi devam», yani «iyi çalışmalar».",
+          "en": "Then Defne calls Marios, a colleague on leave whose patients she is taking over. He doesn't answer, and she gets his voicemail. [[Αφήστε μου μήνυμα]] means «leave me a message» (the imperative comes in stage 11). [[θεραπεία]] is «treatment», and [[Καλή συνέχεια]] is literally «good continuation», i.e. «have a good day»."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Defne, Marios Konstantinou'nun cep telefonunu arıyor ve sesli mesaj bırakıyor.",
+            "en": "Defne calls Marios Konstantinou's mobile and leaves a voicemail."
+          },
+          "lines": [
+            {
+              "who": "Τηλεφωνητής",
+              "el": "Γεια σας, εδώ Μάριος Κωνσταντίνου. Αυτές τις μέρες είμαι σε άδεια. Αφήστε μου μήνυμα και θα σας πάρω εγώ.",
+              "tr": "Merhaba, ben Marios Konstantinou. Bu günlerde izindeyim. Bana mesaj bırakın, ben sizi ararım.",
+              "en": "Hello, this is Marios Konstantinou. I'm on leave at the moment. Leave me a message and I'll call you back."
+            },
+            {
+              "who": "Ντεφνέ",
+              "el": "Καλημέρα σας, κύριε Κωνσταντίνου. Είμαι η Ντεφνέ Γιλμάζ, η νέα φυσικοθεραπεύτρια της κλινικής. Από σήμερα έχω τους ασθενείς σας. Τηλεφωνώ για τον κύριο Αντωνίου, από το δωμάτιο διακόσια τρία. Έχω δύο ερωτήσεις για τη θεραπεία του.",
+              "tr": "Günaydın, Bay Konstantinou. Ben Defne Yılmaz, kliniğin yeni fizyoterapisti. Bugünden itibaren hastalarınız bende. 203 numaralı odadaki Bay Antoniou için arıyorum. Tedavisiyle ilgili iki sorum var.",
+              "en": "Good morning, Mr Konstantinou. This is Defne Yılmaz, the clinic's new physiotherapist. From today I have your patients. I'm calling about Mr Antoniou, in room two hundred and three. I have two questions about his treatment."
+            },
+            {
+              "who": "Ντεφνέ",
+              "el": "Μπορείτε να με πάρετε σήμερα, μετά τις τρεις; Το κινητό μου είναι ενενήντα εννιά, τριάντα τέσσερα, εβδομήντα ένα, είκοσι τρία. Ευχαριστώ πολύ, καλή συνέχεια!",
+              "tr": "Bugün saat üçten sonra beni arayabilir misiniz? Cep numaram doksan dokuz, otuz dört, yetmiş bir, yirmi üç. Çok teşekkürler, iyi çalışmalar!",
+              "en": "Could you call me today, after three? My mobile is ninety-nine, thirty-four, seventy-one, twenty-three. Thank you very much, have a good day!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Saat on buçuk, ikinci kat. Fizyoterapi bölümünün sorumlusu Hrisanthi, Defne'yi ekiple tanıştırıyor. [[να σας συστήσω]] «sizi tanıştırayım» demek, kalıp olarak öğren. [[Δεν πειράζει]] «önemli değil», [[ευχαρίστως]] «memnuniyetle», [[σκέτος]] «sade, şekersiz». [[Να μιλάμε στον ενικό;]] kelimesi kelimesine «tekilde konuşalım mı?», yani «senli benli konuşalım mı?» Andri bir [[εργοθεραπεύτρια]] (ergoterapist). *τ' όνομα* ve *μ' αρέσει* gibi kısalmalar aşağıda.",
+          "en": "Half past ten, second floor. Chrysanthi, head of the physiotherapy department, introduces Defne to the team. [[να σας συστήσω]] means «let me introduce to you»: learn it as a set phrase. [[Δεν πειράζει]] is «never mind», [[ευχαρίστως]] «gladly», [[σκέτος]] «plain, no sugar». [[Να μιλάμε στον ενικό;]] is literally «shall we speak in the singular?», i.e. «shall we say εσύ?». Andri is an [[εργοθεραπεύτρια]] (occupational therapist). Short forms such as τ' όνομα and μ' αρέσει are explained below."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Kahve molası. Hrisanthi, Defne'yi Petros ve Andri ile tanıştırıyor.",
+            "en": "Coffee break. Chrysanthi introduces Defne to Petros and Andri."
+          },
+          "lines": [
+            {
+              "who": "Χρυσάνθη",
+              "el": "Λοιπόν, να σας συστήσω τη νέα μας συνάδελφο, την κυρία Ντεφνέ Γιλμάζ. Είναι φυσικοθεραπεύτρια, από την Προύσα.",
+              "tr": "Evet, size yeni meslektaşımızı tanıştırayım: Defne Yılmaz Hanım. Fizyoterapist, Bursalı.",
+              "en": "Right, let me introduce our new colleague, Mrs Defne Yılmaz. She's a physiotherapist, from Bursa."
+            },
+            {
+              "who": "Πέτρος",
+              "el": "Χαίρω πολύ! Πέτρος, φυσικοθεραπευτής κι εγώ. Είστε πρώτη φορά στην Κύπρο;",
+              "tr": "Memnun oldum! Ben Petros, ben de fizyoterapistim. Kıbrıs'a ilk kez mi geliyorsunuz?",
+              "en": "Pleased to meet you! Petros, a physiotherapist too. Is this your first time in Cyprus?"
+            },
+            {
+              "who": "Ντεφνέ",
+              "el": "Χαίρω πολύ. Όχι, πριν από τρία χρόνια ήμουν στη Λευκωσία για ένα σεμινάριο. Τη Λεμεσό όμως δεν την ξέρω καθόλου.",
+              "tr": "Memnun oldum. Hayır, üç yıl önce bir seminer için Lefkoşa'daydım. Ama Limasol'u hiç bilmiyorum.",
+              "en": "Pleased to meet you. No, three years ago I was in Nicosia for a seminar. But I don't know Limassol at all."
+            },
+            {
+              "who": "Άντρη",
+              "el": "Εγώ είμαι η Άντρη, εργοθεραπεύτρια: άλλο επάγγελμα, αλλά δουλεύουμε μαζί. Ντεφνέ… Τι σημαίνει τ' όνομά σας;",
+              "tr": "Ben de Andri, ergoterapistim: başka bir meslek ama birlikte çalışıyoruz. Defne… Adınız ne demek?",
+              "en": "I'm Andri, an occupational therapist: a different profession, but we work together. Defne… What does your name mean?"
+            },
+            {
+              "who": "Ντεφνέ",
+              "el": "Σημαίνει «δάφνη», όπως το ελληνικό όνομα Δάφνη.",
+              "tr": "Defne ağacı, yani «δάφνη» demek; Yunancadaki Dafni adı gibi.",
+              "en": "It means «laurel», like the Greek name Daphne."
+            },
+            {
+              "who": "Άντρη",
+              "el": "Τι ωραία! Και η οικογένειά σας είναι εδώ;",
+              "tr": "Ne güzel! Aileniz de burada mı?",
+              "en": "How lovely! And is your family here?"
+            },
+            {
+              "who": "Ντεφνέ",
+              "el": "Όχι ακόμα. Ο σύζυγός μου και τα τρία παιδιά μας έρχονται στις είκοσι μία Μαρτίου. Τώρα μένω σε έναν συγγενή, τον θείο του άντρα μου.",
+              "tr": "Henüz değil. Eşim ve üç çocuğumuz 21 Mart'ta geliyor. Şimdilik bir akrabamızda, eşimin amcasında kalıyorum.",
+              "en": "Not yet. My husband and our three children are coming on 21 March. For now I'm staying with a relative, my husband's uncle."
+            },
+            {
+              "who": "Άντρη",
+              "el": "Τρία παιδιά! Μπράβο σας. Πώς πάει η πρώτη μέρα;",
+              "tr": "Üç çocuk! Maşallah. İlk gün nasıl gidiyor?",
+              "en": "Three children! Good for you. How's the first day going?"
+            },
+            {
+              "who": "Ντεφνέ",
+              "el": "Καλά! Ο κύριος Ιωάννου μου 'πε ότι η σύμβαση είναι έτοιμη, αλλά δεν τη διάβασα ακόμα.",
+              "tr": "İyi! Bay Ioannou sözleşmenin hazır olduğunu söyledi ama daha okumadım.",
+              "en": "Fine! Mr Ioannou told me the contract is ready, but I haven't read it yet."
+            },
+            {
+              "who": "Χρυσάνθη",
+              "el": "Δεν πειράζει, έχετε χρόνο. Και… να μιλάμε στον ενικό; Εδώ είμαστε όλοι συνάδελφοι.",
+              "tr": "Önemli değil, zamanınız var. Hem… senli benli konuşalım mı? Burada hepimiz meslektaşız.",
+              "en": "Never mind, you have time. And… shall we say εσύ to each other? We're all colleagues here."
+            },
+            {
+              "who": "Ντεφνέ",
+              "el": "Ευχαρίστως!",
+              "tr": "Memnuniyetle!",
+              "en": "Gladly!"
+            },
+            {
+              "who": "Πέτρος",
+              "el": "Ωραία! Ντεφνέ, εσένα πώς σ' αρέσει ο καφές;",
+              "tr": "Güzel! Defne, sen kahveyi nasıl seversin?",
+              "en": "Great! Defne, how do you like your coffee?"
+            },
+            {
+              "who": "Ντεφνέ",
+              "el": "Σκέτος. Εσένα;",
+              "tr": "Sade. Ya sen?",
+              "en": "Plain, no sugar. And you?"
+            },
+            {
+              "who": "Πέτρος",
+              "el": "Εμένα μ' αρέσει γλυκός, πολύ γλυκός!",
+              "tr": "Ben şekerli severim, hem de çok şekerli!",
+              "en": "I like it sweet, very sweet!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Diyaloglara göre:",
+          "en": "According to the dialogues:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch01-q-call-why",
+            "oknos-b1/ch01-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Tekrar: είμαι ve şimdiki zaman fiilleri",
+        "en": "Review: είμαι and present-tense verbs"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Telefonda Defne iki zamanı yan yana kullanıyor: *Χθες **ήμουν** στο γραφείο σας* ve *είμαι καλά*. *Είμαι* fiilinin tek bir geçmiş zamanı var: **ήμουν**. Hem «dün oradaydım» hem «eskiden oradaydım» anlamında kullanılır. Geçmiş biçimler **ή-** ile başlar, asla *ει-* ile değil.\nŞimdiki zamanda fiiller üç gruba ayrılır: vurgusuz **-ω** (*δουλεύω*), vurgulu **-άω** (*ξεκινάω*) ve vurgulu **-ώ**, «sen» biçimi **-είς** (*τηλεφωνώ*). Grubu en iyi «sen» biçimi gösterir: *ξεκινάς* ama *τηλεφωνείς*. *Λέω, τρώω, πάω* kısa fiillerdir: *λες, τρως, πας*.",
+          "en": "On the phone Defne uses two tenses side by side: *Χθες **ήμουν** στο γραφείο σας* and *είμαι καλά*. *Είμαι* has only one past, **ήμουν**, which covers both «I was» and «I used to be». The past forms begin with **ή-**, never with *ει-*.\nPresent-tense verbs fall into three groups: unstressed **-ω** (*δουλεύω*), stressed **-άω** (*ξεκινάω*) and stressed **-ώ** with a «you» form in **-είς** (*τηλεφωνώ*). The «you» form tells you the group: *ξεκινάς* but *τηλεφωνείς*. The short verbs *λέω, τρώω, πάω* go *λες, τρως, πας*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "είμαι",
+            "ήμουν",
+            "δουλεύω",
+            "ξεκινάω",
+            "τηλεφωνώ",
+            "λέω"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "είμαι",
+              "ήμουν",
+              "δουλεύω",
+              "ξεκινάω",
+              "τηλεφωνώ",
+              "λέω"
+            ],
+            [
+              "εσύ",
+              "είσαι",
+              "ήσουν",
+              "δουλεύεις",
+              "ξεκινάς",
+              "τηλεφωνείς",
+              "λες"
+            ],
+            [
+              "αυτός, αυτή, αυτό",
+              "είναι",
+              "ήταν",
+              "δουλεύει",
+              "ξεκινάει",
+              "τηλεφωνεί",
+              "λέει"
+            ],
+            [
+              "εμείς",
+              "είμαστε",
+              "ήμασταν",
+              "δουλεύουμε",
+              "ξεκινάμε",
+              "τηλεφωνούμε",
+              "λέμε"
+            ],
+            [
+              "εσείς",
+              "είστε",
+              "ήσασταν",
+              "δουλεύετε",
+              "ξεκινάτε",
+              "τηλεφωνείτε",
+              "λέτε"
+            ],
+            [
+              "αυτοί, αυτές, αυτά",
+              "είναι",
+              "ήταν",
+              "δουλεύουν",
+              "ξεκινάνε",
+              "τηλεφωνούν",
+              "λένε"
+            ]
+          ],
+          "note": {
+            "tr": "*Είστε* yerine *είσαστε*, *ήμασταν* yerine *ήμαστε* de duyarsın. *Είναι* ve *ήταν* hem tekil hem çoğuldur. *Τρώω* ve *πάω*, *λέω* gibi çekilir: *τρως, τρώει, τρώνε*; *πας, πάει, πάνε*.",
+            "en": "You also hear *είσαστε* for *είστε* and *ήμαστε* for *ήμασταν*. *Είναι* and *ήταν* are both singular and plural. *Τρώω* and *πάω* go like *λέω*: *τρως, τρώει, τρώνε*; *πας, πάει, πάνε*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Χθες ήμουν στη Λευκωσία. Σήμερα είμαι στη Λεμεσό.",
+              "tr": "Dün Lefkoşa'daydım. Bugün Limasol'dayım.",
+              "en": "Yesterday I was in Nicosia. Today I'm in Limassol."
+            },
+            {
+              "el": "Ο Πέτρος ξεκινάει στις οχτώ και τρώει στις δύο.",
+              "tr": "Petros sekizde başlıyor, ikide yemek yiyor.",
+              "en": "Petros starts at eight and eats at two."
+            },
+            {
+              "el": "— Τηλεφωνείς στη μαμά σου κάθε μέρα; — Ναι, και μου λέει όλα τα νέα!",
+              "tr": "— Annene her gün telefon eder misin? — Evet, bana bütün haberleri anlatıyor!",
+              "en": "— Do you phone your mum every day? — Yes, and she tells me all the news!",
+              "note": {
+                "tr": "*τηλεφωνείς*: -ώ grubu, «sen» biçimi -είς; *λέει*: kısa fiil.",
+                "en": "*τηλεφωνείς*: the -ώ group, «you» form in -είς; *λέει*: a short verb."
+              }
+            },
+            {
+              "el": "Πέρσι ήμασταν στην Προύσα. Φέτος είμαστε εδώ.",
+              "tr": "Geçen yıl Bursa'daydık. Bu yıl buradayız.",
+              "en": "Last year we were in Bursa. This year we're here."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Sen mi, siz mi? Resmî hitap ve tekil sıfat",
+        "en": "εσύ or εσείς? Polite address with a singular adjective"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Telefonda Savvas, Defne'ye *εσείς* ile konuşuyor: *Είστε κουρασμένη;* Fiil çoğul (*είστε*), ama sıfat **tekil ve dişil** (*κουρασμένη*), çünkü karşısında tek bir kadın var. Türkçedeki *siz* gibi: fiil çoğul, kişi tek.\nResmî hitapta her şey *εσείς* olur: fiil (*ξέρετε*), zamir (*σας*), iyelik (*το κινητό σας*). *Κύριε* ya da *κυρία* dediğin herkese *εσείς* ile konuşursun. Kahvede Hrisanthi *Να μιλάμε στον ενικό;* diye soruyor: senli benli konuşmayı genellikle yaşça ya da görevce büyük olan önerir.",
+          "en": "On the phone Savvas speaks to Defne with *εσείς*: *Είστε κουρασμένη;* The verb is plural (*είστε*), but the adjective is **singular and feminine** (*κουρασμένη*), because he is talking to one woman. French works the same way: *vous êtes fatiguée*.\nIn polite address everything is *εσείς*: the verb (*ξέρετε*), the pronoun (*σας*), the possessive (*το κινητό σας*). Anyone you call *κύριε* or *κυρία* gets *εσείς*. Over coffee Chrysanthi asks *Να μιλάμε στον ενικό;*: it is usually the older or more senior person who offers to switch to *εσύ*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "samimi: εσύ",
+              "en": "informal: εσύ"
+            },
+            {
+              "tr": "resmî: εσείς",
+              "en": "polite: εσείς"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "merhaba",
+                "en": "hello"
+              },
+              "Γεια σου.",
+              "Γεια σας."
+            ],
+            [
+              {
+                "tr": "nasılsın / nasılsınız?",
+                "en": "how are you?"
+              },
+              "Τι κάνεις;",
+              "Τι κάνετε;"
+            ],
+            [
+              {
+                "tr": "biliyor musun / musunuz?",
+                "en": "do you know?"
+              },
+              "Ξέρεις;",
+              "Ξέρετε;"
+            ],
+            [
+              {
+                "tr": "yorgun musun / musunuz? (bir kadına)",
+                "en": "are you tired? (to a woman)"
+              },
+              "Είσαι κουρασμένη;",
+              "Είστε κουρασμένη;"
+            ],
+            [
+              {
+                "tr": "yorgun musun / musunuz? (bir erkeğe)",
+                "en": "are you tired? (to a man)"
+              },
+              "Είσαι κουρασμένος;",
+              "Είστε κουρασμένος;"
+            ],
+            [
+              {
+                "tr": "cep telefonun / cep telefonunuz",
+                "en": "your mobile"
+              },
+              "το κινητό σου",
+              "το κινητό σας"
+            ],
+            [
+              {
+                "tr": "seni / sizi sonra ararım",
+                "en": "I'll call you later"
+              },
+              "Θα σε πάρω αργότερα.",
+              "Θα σας πάρω αργότερα."
+            ]
+          ],
+          "note": {
+            "tr": "Çoğul sıfat (*κουρασμένοι, κουρασμένες*) yalnızca gerçekten birkaç kişiye. Hitapta *ο κύριος Παπαδόπουλος* → *κύριε Παπαδόπουλε* olur; *-ου* ile biten soyadları (*Ιωάννου*) ve yabancı soyadları (*Γιλμάζ*) değişmez. *Κυρία* hiç değişmez.",
+            "en": "The plural adjective (*κουρασμένοι, κουρασμένες*) is only for several people. In address *ο κύριος Παπαδόπουλος* becomes *κύριε Παπαδόπουλε*; surnames in *-ου* (*Ιωάννου*) and foreign ones (*Γιλμάζ*) do not change. *Κυρία* never changes."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Κυρία Γιλμάζ, είστε έτοιμη;",
+              "tr": "Yılmaz Hanım, hazır mısınız?",
+              "en": "Mrs Yılmaz, are you ready?",
+              "note": {
+                "tr": "Tek kadın, resmî: *είστε* + *έτοιμη*.",
+                "en": "One woman, polite: *είστε* + *έτοιμη*."
+              }
+            },
+            {
+              "el": "Κύριε Ιωάννου, είστε σίγουρος;",
+              "tr": "Bay Ioannou, emin misiniz?",
+              "en": "Mr Ioannou, are you sure?",
+              "note": {
+                "tr": "Tek erkek, resmî: *είστε* + *σίγουρος*.",
+                "en": "One man, polite: *είστε* + *σίγουρος*."
+              }
+            },
+            {
+              "el": "Πέτρο, είσαι έτοιμος;",
+              "tr": "Petros, hazır mısın?",
+              "en": "Petros, are you ready?"
+            },
+            {
+              "el": "Παιδιά, είστε έτοιμοι;",
+              "tr": "Arkadaşlar, hazır mısınız?",
+              "en": "Guys, are you ready?",
+              "note": {
+                "tr": "Gerçek çoğul: birkaç kişi, sıfat da çoğul.",
+                "en": "A real plural: several people, so the adjective is plural too."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Zayıf ve güçlü zamirler: σας τη στέλνω, εσένα;",
+        "en": "Weak and strong pronouns: σας τη στέλνω, εσένα;"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Türkçede *seni, ona* gibi zamirler cümlede oldukça serbesttir. Yunancada nesne zamirinin iki biçimi var. **Zayıf** biçim (*με, σε, τον, της, σας…*) vurgusuzdur ve fiile yapışır: **fiilin hemen önüne** gelir; *δεν, θα, να* varsa onlardan **sonra**: *δεν σας βρήκα, θα σας πάρω, να με πάρετε*.\nİki zayıf zamir yan yana gelirse önce **kime** (*μου, σας*), sonra **neyi** (*το, τη, τον*): *σας τη στέλνω, μου τον λέτε*.\n**Güçlü** biçim (*εμένα, εσένα, αυτόν, εσάς*) vurgu ya da karşıtlık içindir: *Εσένα πώς σ' αρέσει; — Εμένα γλυκός.* Tek kelimelik cevapta ve edattan sonra da güçlü biçim gelir: *για σένα, με αυτόν*. Bilinen bir nesneyi cümlenin başına koyarsan, fiilden önce zayıf zamirle tekrar edersin: *Τη Λεμεσό δεν την ξέρω.*",
+          "en": "Greek object pronouns have two sets of forms. The **weak** ones (*με, σε, τον, της, σας…*) carry no stress and stick to the verb: they go **right before the verb**, and **after** *δεν, θα, να*: *δεν σας βρήκα, θα σας πάρω, να με πάρετε*. English puts the pronoun after the verb («I found you»); Greek never does with an ordinary verb form.\nWhen two weak pronouns meet, **to whom** (*μου, σας*) comes first, then **what** (*το, τη, τον*): *σας τη στέλνω* «I'm sending it to you», *μου τον λέτε;* «will you tell it to me?».\nThe **strong** forms (*εμένα, εσένα, αυτόν, εσάς*) are for emphasis or contrast: *Εσένα πώς σ' αρέσει; — Εμένα γλυκός.* They are also used alone in a short answer and after a preposition: *για σένα, με αυτόν*. If you put a known object at the start of the sentence, a weak pronoun repeats it before the verb: *Τη Λεμεσό δεν την ξέρω.*"
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "güçlü",
+              "en": "strong"
+            },
+            {
+              "tr": "zayıf: kimi, neyi",
+              "en": "weak: direct object"
+            },
+            {
+              "tr": "zayıf: kime",
+              "en": "weak: indirect object"
+            }
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "εμένα",
+              "με",
+              "μου"
+            ],
+            [
+              "εσύ",
+              "εσένα",
+              "σε",
+              "σου"
+            ],
+            [
+              "αυτός",
+              "αυτόν",
+              "τον",
+              "του"
+            ],
+            [
+              "αυτή",
+              "αυτή(ν)",
+              "τη(ν)",
+              "της"
+            ],
+            [
+              "αυτό",
+              "αυτό",
+              "το",
+              "του"
+            ],
+            [
+              "εμείς",
+              "εμάς",
+              "μας",
+              "μας"
+            ],
+            [
+              "εσείς",
+              "εσάς",
+              "σας",
+              "σας"
+            ],
+            [
+              "αυτοί",
+              "αυτούς",
+              "τους",
+              "τους"
+            ],
+            [
+              "αυτές",
+              "αυτές",
+              "τις",
+              "τους"
+            ],
+            [
+              "αυτά",
+              "αυτά",
+              "τα",
+              "τους"
+            ]
+          ],
+          "note": {
+            "tr": "Sıra hep aynı: (δεν) (θα) + kime + neyi + fiil: *σας το στέλνω, δεν θα σας το στείλω*. *Να* da zamirden önce gelir: *να με πάρετε*. Olumlu emirde zamir fiilden sonra gelir (*πείτε μου*); emir kipi 11. aşamada.",
+            "en": "The order never changes: (δεν) (θα) + to whom + what + verb: *σας το στέλνω, δεν θα σας το στείλω*. *Να* also comes before the pronoun: *να με πάρετε*. With a positive imperative the pronoun follows the verb (*πείτε μου*); the imperative comes in stage 11."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Χθες δεν σας βρήκα στο γραφείο.",
+              "tr": "Dün sizi ofiste bulamadım.",
+              "en": "Yesterday I didn't find you at the office.",
+              "note": {
+                "tr": "*δεν* + *σας* + fiil.",
+                "en": "*δεν* + *σας* + verb."
+              }
+            },
+            {
+              "el": "Θα σας πάρω αργότερα.",
+              "tr": "Sizi sonra ararım.",
+              "en": "I'll call you later.",
+              "note": {
+                "tr": "*θα* + *σας* + fiil.",
+                "en": "*θα* + *σας* + verb."
+              }
+            },
+            {
+              "el": "Η σύμβαση; Σας τη στέλνω σήμερα.",
+              "tr": "Sözleşme mi? Bugün size gönderiyorum.",
+              "en": "The contract? I'm sending it to you today.",
+              "note": {
+                "tr": "Önce kime (*σας*), sonra neyi (*τη*).",
+                "en": "First to whom (*σας*), then what (*τη*)."
+              }
+            },
+            {
+              "el": "Τη Λεμεσό δεν την ξέρω καθόλου.",
+              "tr": "Limasol'u hiç bilmiyorum.",
+              "en": "I don't know Limassol at all.",
+              "note": {
+                "tr": "Başa alınan nesne fiilden önce *την* ile tekrar edilir.",
+                "en": "The object put first is repeated by *την* before the verb."
+              }
+            },
+            {
+              "el": "— Ποιον θέλετε; — Εσάς, κύριε Ιωάννου!",
+              "tr": "— Kimi istiyorsunuz? — Sizi, Bay Ioannou!",
+              "en": "— Who do you want? — You, Mr Ioannou!",
+              "note": {
+                "tr": "Tek başına cevapta güçlü biçim.",
+                "en": "Alone in an answer: the strong form."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Cinsiyete uyan sayılar: τρεις mi, τρία mı?",
+        "en": "Numbers that agree: τρεις or τρία?"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Türkçede «üç» her isimle aynı kalır. Yunancada 1, 3 ve 4 ile sonu bunlarla biten sayılar ismin cinsiyetine uyar: *τρεις μέρες* ama *τρία παιδιά*. 200'den 900'e kadar yüzler ve *χίλιοι* da sıfat gibi çekilir: *διακόσιοι ασθενείς, διακόσιες σελίδες, διακόσια ευρώ*. Sayıdan sonra isim **çoğuldur**, Türkçedeki gibi tekil değil: *τρεις μέρες*.\nTelefon ve oda numaraları nötr okunur: *τριάντα τέσσερα, δωμάτιο διακόσια τρία*. Kat ve sıra için sıra sayısı kullanılır, o da ismine uyar: *στον δεύτερο όροφο*.\nTarihte yalnızca ayın biri sıra sayısıdır: *την πρώτη Μαρτίου*. Diğer günler normal sayıyla ve dişil artikelle söylenir (akılda *ημέρα* var), ay adı da -in hâline girer: *στις είκοσι μία Μαρτίου*.",
+          "en": "In English «three» never changes. In Greek 1, 3 and 4, and numbers ending in them, agree with the noun's gender: *τρεις μέρες* but *τρία παιδιά*. The hundreds from 200 to 900 and *χίλιοι* take adjective endings: *διακόσιοι ασθενείς, διακόσιες σελίδες, διακόσια ευρώ*.\nPhone and room numbers are read in the neuter: *τριάντα τέσσερα, δωμάτιο διακόσια τρία*. Floors and order use ordinals, which agree with their noun: *στον δεύτερο όροφο*.\nIn dates only the 1st is an ordinal: *την πρώτη Μαρτίου*. Every other day is a plain number with a feminine article (*ημέρα* is understood), and the month goes in the genitive: *στις είκοσι μία Μαρτίου*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            {
+              "tr": "eril",
+              "en": "masculine"
+            },
+            {
+              "tr": "dişil",
+              "en": "feminine"
+            },
+            {
+              "tr": "nötr",
+              "en": "neuter"
+            }
+          ],
+          "rows": [
+            [
+              "1",
+              "ένας ασθενής",
+              "μία μέρα",
+              "ένα παιδί"
+            ],
+            [
+              "3",
+              "τρεις συνάδελφοι",
+              "τρεις μέρες",
+              "τρία παιδιά"
+            ],
+            [
+              "4",
+              "τέσσερις αριθμοί",
+              "τέσσερις ώρες",
+              "τέσσερα μηνύματα"
+            ],
+            [
+              "21",
+              "είκοσι ένας ασθενείς",
+              "είκοσι μία μέρες",
+              "είκοσι ένα παιδιά"
+            ],
+            [
+              "200",
+              "διακόσιοι ασθενείς",
+              "διακόσιες σελίδες",
+              "διακόσια ευρώ"
+            ]
+          ],
+          "note": {
+            "tr": "Tarih: *η πρώτη Μαΐου* (1 Mayıs), ama *η πέντε Μαΐου*, *στις τρεις Μαΐου*, *στις δεκατέσσερις Δεκεμβρίου*. *Εκατό* tek başına değişmez; başka bir sayıdan önce *εκατόν* olur: *εκατόν δεκατρία*.",
+            "en": "Dates: *η πρώτη Μαΐου* (1 May), but *η πέντε Μαΐου*, *στις τρεις Μαΐου*, *στις δεκατέσσερις Δεκεμβρίου*. *Εκατό* alone never changes; before another number it becomes *εκατόν*: *εκατόν δεκατρία*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Στο τμήμα μας είμαστε τέσσερις φυσικοθεραπευτές και τρεις εργοθεραπεύτριες.",
+              "tr": "Bölümümüzde dört fizyoterapist ve üç ergoterapist var.",
+              "en": "In our department there are four physiotherapists and three occupational therapists."
+            },
+            {
+              "el": "Ο κύριος Αντωνίου είναι στο δωμάτιο διακόσια τρία, στον δεύτερο όροφο.",
+              "tr": "Bay Antoniou ikinci kattaki 203 numaralı odada.",
+              "en": "Mr Antoniou is in room two hundred and three, on the second floor.",
+              "note": {
+                "tr": "Oda numarası nötr; *δεύτερο* ise *όροφο* ile uyumlu.",
+                "en": "The room number is neuter; *δεύτερο* agrees with *όροφο*."
+              }
+            },
+            {
+              "el": "Ο σύζυγός μου έρχεται στις είκοσι μία Μαρτίου.",
+              "tr": "Eşim 21 Mart'ta geliyor.",
+              "en": "My husband is coming on 21 March.",
+              "note": {
+                "tr": "Gün dişil (*μία*), ay -in hâlinde (*Μαρτίου*).",
+                "en": "The day is feminine (*μία*); the month is genitive (*Μαρτίου*)."
+              }
+            },
+            {
+              "el": "Η σύμβαση ξεκινάει την πρώτη Δεκεμβρίου.",
+              "tr": "Sözleşme 1 Aralık'ta başlıyor.",
+              "en": "The contract starts on 1 December.",
+              "note": {
+                "tr": "Yalnızca ayın biri sıra sayısıyla.",
+                "en": "Only the 1st takes the ordinal."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Konuşmada düşen sesler: μ' αρέσει, μου 'πε, τ' όνομα",
+        "en": "Vowels that drop in speech: μ' αρέσει, μου 'πε, τ' όνομα"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Hızlı konuşmada iki ünlü yan yana gelince biri düşer; yazıda yerine kesme işareti (') konur. Sonraki kelime **α, ο, ου** ile başlıyorsa kısa kelime kendi ünlüsünü kaybeder: *μ' αρέσει, τ' όνομα, θ' αγοράσω*. Sonraki kelime **ε, ει, η** ile başlıyorsa kısa kelime olduğu gibi kalır, fiil ilk ünlüsünü kaybeder: *μου 'πε, θα 'μαι, το 'ξερα*. *Με* ve *σε* her ünlüden önce kısalır: *σ' αγαπώ*.\n*Παιδιά, ποιος, καρδιά* gibi kelimelerde de vurgusuz ι sonraki ünlüyle birleşir: *παιδιά* iki hecedir, *ποιος* tek hece. Resmî yazıda (e-posta, sözleşme) tam biçimleri kullan; kısa biçimler konuşma ve mesaj içindir.",
+          "en": "In fast speech, when two vowels meet, one drops; writing marks it with an apostrophe ('). If the next word starts with **α, ο, ου**, the short word loses its own vowel: *μ' αρέσει, τ' όνομα, θ' αγοράσω*. If the next word starts with **ε, ει, η**, the short word stays whole and the verb loses its first vowel: *μου 'πε, θα 'μαι, το 'ξερα*. *Με* and *σε* shorten before any vowel: *σ' αγαπώ*.\nIn words such as *παιδιά, ποιος, καρδιά* an unstressed ι also merges with the next vowel: *παιδιά* has two syllables, *ποιος* one. In formal writing (an email, a contract) use the full forms; the short ones belong to speech and messages."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "tam biçim",
+              "en": "full form"
+            },
+            {
+              "tr": "konuşmada",
+              "en": "in speech"
+            },
+            {
+              "tr": "ne düşer?",
+              "en": "what drops?"
+            }
+          ],
+          "rows": [
+            [
+              "με ακούς",
+              "μ' ακούς",
+              {
+                "tr": "kısa kelimenin ünlüsü",
+                "en": "the short word's vowel"
+              }
+            ],
+            [
+              "σε αγαπώ",
+              "σ' αγαπώ",
+              {
+                "tr": "kısa kelimenin ünlüsü",
+                "en": "the short word's vowel"
+              }
+            ],
+            [
+              "το όνομα",
+              "τ' όνομα",
+              {
+                "tr": "kısa kelimenin ünlüsü",
+                "en": "the short word's vowel"
+              }
+            ],
+            [
+              "μου αρέσει",
+              "μ' αρέσει",
+              {
+                "tr": "kısa kelimenin ünlüsü",
+                "en": "the short word's vowel"
+              }
+            ],
+            [
+              "θα αγοράσω",
+              "θ' αγοράσω",
+              {
+                "tr": "kısa kelimenin ünlüsü",
+                "en": "the short word's vowel"
+              }
+            ],
+            [
+              "μου είπε",
+              "μου 'πε",
+              {
+                "tr": "fiilin ilk ünlüsü",
+                "en": "the verb's first vowel"
+              }
+            ],
+            [
+              "θα είμαι",
+              "θα 'μαι",
+              {
+                "tr": "fiilin ilk ünlüsü",
+                "en": "the verb's first vowel"
+              }
+            ],
+            [
+              "το ήξερα",
+              "το 'ξερα",
+              {
+                "tr": "fiilin ilk ünlüsü",
+                "en": "the verb's first vowel"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "*Τα* yalnızca α'dan önce kısalır: *τ' αγόρια* ama *τα όνειρα*. Kısaltma hiçbir zaman zorunlu değildir: tam biçim her zaman doğrudur.",
+            "en": "*Τα* shortens only before α: *τ' αγόρια* but *τα όνειρα*. Shortening is never required: the full form is always correct."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Ο κύριος Ιωάννου μου 'πε ότι η σύμβαση είναι έτοιμη.",
+              "tr": "Bay Ioannou bana sözleşmenin hazır olduğunu söyledi.",
+              "en": "Mr Ioannou told me the contract is ready.",
+              "note": {
+                "tr": "*μου είπε* → *μου 'πε*: fiil kısalır.",
+                "en": "*μου είπε* → *μου 'πε*: the verb shortens."
+              }
+            },
+            {
+              "el": "Τι σημαίνει τ' όνομά σας;",
+              "tr": "Adınız ne demek?",
+              "en": "What does your name mean?",
+              "note": {
+                "tr": "*το όνομα* → *τ' όνομα*: artikel kısalır.",
+                "en": "*το όνομα* → *τ' όνομα*: the article shortens."
+              }
+            },
+            {
+              "el": "Εμένα μ' αρέσει γλυκός.",
+              "tr": "Ben şekerli severim.",
+              "en": "I like it sweet."
+            },
+            {
+              "el": "Αύριο θα 'μαι στο γραφείο μετά τις τρεις.",
+              "tr": "Yarın saat üçten sonra ofiste olacağım.",
+              "en": "Tomorrow I'll be at the office after three.",
+              "note": {
+                "tr": "*θα είμαι* → *θα 'μαι*; «θ' είμαι» yazılmaz.",
+                "en": "*θα είμαι* → *θα 'μαι*; never «θ' είμαι»."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Aynı ses, farklı yazım: -ει, -η, -οι, -ετε, -εται",
+        "en": "Same sound, different spelling: -ει, -η, -οι, -ετε, -εται"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Not alırken duyduğunu yazarsın, ama Yunancada aynı ses birkaç türlü yazılabilir. Türkçede kelime duyulduğu gibi yazılır; Yunancada hangi harfin yazılacağını kelimenin dilbilgisi belirler. Önce sor: **fiil mi, isim mi?** /i/ sesi fiilde *-ει, -εις* (*τηλεφωνεί, ξέρεις*), dişil tekil isimde *-η* (*η σύμβαση*), eril çoğulda *-οι* (*οι συνάδελφοι*), nötr isimde *-ι* (*το παιδί*). /e/ sesi etken fiilin «siz» biçiminde *-ετε* (*γράφετε*), *-ομαι* fiillerinde ve *είναι* fiilinde *-αι* (*γράφεται, έρχεται*).",
+          "en": "When you take notes you write what you hear, but in Greek one sound has several spellings, and the grammar of the word decides which. First ask: **verb or noun?** The /i/ sound is *-ει, -εις* on a verb (*τηλεφωνεί, ξέρεις*), *-η* on a feminine singular noun (*η σύμβαση*), *-οι* on a masculine plural (*οι συνάδελφοι*) and *-ι* on a neuter noun (*το παιδί*). The /e/ sound is *-ετε* in the active «you» plural (*γράφετε*), but *-αι* in verbs in *-ομαι* and in *είναι* (*γράφεται, έρχεται*)."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "duyduğun",
+              "en": "you hear"
+            },
+            {
+              "tr": "yazılış",
+              "en": "spelling"
+            },
+            {
+              "tr": "ne zaman?",
+              "en": "when?"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              "/i/",
+              "-ει, -εις",
+              {
+                "tr": "fiil: o, sen",
+                "en": "verb: he/she, you"
+              },
+              "τηλεφωνεί, ξέρεις"
+            ],
+            [
+              "/i/",
+              "-η",
+              {
+                "tr": "dişil tekil isim, sıfat",
+                "en": "feminine singular noun, adjective"
+              },
+              "η σύμβαση, έτοιμη"
+            ],
+            [
+              "/i/",
+              "-οι",
+              {
+                "tr": "eril çoğul",
+                "en": "masculine plural"
+              },
+              "οι συνάδελφοι"
+            ],
+            [
+              "/i/",
+              "-ι",
+              {
+                "tr": "nötr isim",
+                "en": "neuter noun"
+              },
+              "το παιδί"
+            ],
+            [
+              "/e/",
+              "-ετε",
+              {
+                "tr": "etken fiil: siz",
+                "en": "active verb: you (plural)"
+              },
+              "γράφετε, ξέρετε"
+            ],
+            [
+              "/e/",
+              "-αι",
+              {
+                "tr": "-ομαι fiilleri, είναι",
+                "en": "verbs in -ομαι, είναι"
+              },
+              "γράφεται, έρχεται, είναι"
+            ],
+            [
+              "/o/",
+              "-ω",
+              {
+                "tr": "fiil: ben",
+                "en": "verb: I"
+              },
+              "τηλεφωνώ, λέω"
+            ],
+            [
+              "/o/",
+              "-ο, -ος",
+              {
+                "tr": "isim, sıfat",
+                "en": "noun, adjective"
+              },
+              "το τηλέφωνο, ο αριθμός"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "— Πώς γράφεται το επίθετό σας; — Γιλμάζ. Το γράφετε με γιώτα, όχι με ήτα.",
+              "tr": "— Soyadınız nasıl yazılıyor? — Yılmaz. Yota ile yazıyorsunuz, ita ile değil.",
+              "en": "— How is your surname spelled? — Yılmaz. You write it with iota, not eta.",
+              "note": {
+                "tr": "*γράφεται* «yazılır» (-αι), *γράφετε* «yazıyorsunuz» (-ε).",
+                "en": "*γράφεται* «it is written» (-αι); *γράφετε* «you write» (-ε)."
+              }
+            },
+            {
+              "el": "Η σύμβαση είναι έτοιμη και οι συνάδελφοι περιμένουν.",
+              "tr": "Sözleşme hazır ve meslektaşlar bekliyor.",
+              "en": "The contract is ready and the colleagues are waiting.",
+              "note": {
+                "tr": "*σύμβαση, έτοιμη*: dişil -η; *συνάδελφοι*: eril çoğul -οι; *είναι*: -αι.",
+                "en": "*σύμβαση, έτοιμη*: feminine -η; *συνάδελφοι*: masculine plural -οι; *είναι*: -αι."
+              }
+            },
+            {
+              "el": "— Ξέρεις τον αριθμό; — Όχι, αλλά τον ξέρει ο Πέτρος.",
+              "tr": "— Numarayı biliyor musun? — Hayır, ama Petros biliyor.",
+              "en": "— Do you know the number? — No, but Petros knows it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b1/ch01-tilefono",
+            "oknos-b1/ch01-tilefono-v",
+            "oknos-b1/ch01-minima",
+            "oknos-b1/ch01-kinito",
+            "oknos-b1/ch01-oikogeneia",
+            "oknos-b1/ch01-syggenis",
+            "oknos-b1/ch01-syzygos",
+            "oknos-b1/ch01-gnorimia",
+            "oknos-b1/ch01-gnorizo",
+            "oknos-b1/ch01-epaggelma",
+            "oknos-b1/ch01-onoma",
+            "oknos-b1/ch01-epitheto",
+            "oknos-b1/ch01-dieythynsi",
+            "oknos-b1/ch01-arithmos",
+            "oknos-b1/ch01-synadelfos",
+            "oknos-b1/ch01-kliniki",
+            "oknos-b1/ch01-fysikotherapeftria",
+            "oknos-b1/ch01-asthenis",
+            "oknos-b1/ch01-symvasi",
+            "oknos-b1/ch01-tmima",
+            "oknos-b1/ch01-orofos",
+            "oknos-b1/ch01-adeia",
+            "oknos-b1/ch01-epanalamvano",
+            "oknos-b1/ch01-systino"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Siz, Yunancada da siz.** *Sen/siz* ayrımı Türkçedeki gibidir: tanımadığın birine, yaşlıya, memura *εσείς* dersin. Fark sıfatta: Türkçede «yorgun» hiç değişmez; Yunancada sıfat karşındaki **tek kişiye** uyar: bir kadına *Είστε κουρασμένη;*, bir erkeğe *Είστε κουρασμένος;*. Çoğul sıfat (*κουρασμένοι*) yalnızca birkaç kişiye. Bir de: Yunancada telefonla aramak için «almak» fiili, *παίρνω* kullanılır: *Θα σας πάρω αργότερα* «Sizi sonra ararım».",
+          "en": "**Two kinds of «you».** English has one *you*; Greek, like French, has two. With polite *εσείς* the verb is plural, but the adjective agrees with the one real person, just like French *vous êtes fatiguée*: *Είστε κουρασμένη;* to a woman, *Είστε κουρασμένος;* to a man. The plural *κουρασμένοι* is only for several people. And to «call» someone is *παίρνω*, «take»: *Θα σας πάρω αργότερα*."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Zamir fiilin önünde, sıra «kime + neyi».** Türkçede nesne zamiri ayrı bir kelimedir; Yunancada zayıf zamir fiile yapışır. Yanlış: «ξέρω τον», «δεν διάβασα τη», «το σας στέλνω». Doğrusu: *τον ξέρω*, *δεν τη διάβασα*, *σας το στέλνω*. Sayılarda da dikkat: «τρία φυσικοθεραπεύτριες» değil, *τρεις φυσικοθεραπεύτριες*; «διακόσιες ευρώ» değil, *διακόσια ευρώ*.",
+          "en": "**The pronoun goes before the verb, «to whom» before «what».** Wrong: «ξέρω τον», «δεν διάβασα τη», «το σας στέλνω». Right: *τον ξέρω*, *δεν τη διάβασα*, *σας το στέλνω*. Watch the numbers too: not «τρία φυσικοθεραπεύτριες» but *τρεις φυσικοθεραπεύτριες*; not «διακόσιες ευρώ» but *διακόσια ευρώ*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda: dinleyip not almak.** Bir telefon mesajını ya da kısa bir konuşmayı iki kez dinlersin ve bir tabloya ad, numara, saat ve tarih yazarsın. Telefon numaraları çoğu zaman ikişer ikişer okunur (*ενενήντα εννιά, τριάντα τέσσερα*). Konuşan biri bilgiyi düzeltebilir (*όχι στις δέκα, αλλά στις εννιά και μισή*): son söylenen doğrudur. Tarihte *στις* ve ayın -in hâlini bekle (*στις δεκατέσσερις Δεκεμβρίου*). İlk dinleyişte sayıları rakamla yaz, ikincide kontrol et.",
+          "en": "**In the exam: listening and taking notes.** You hear a phone message or a short talk twice and fill in names, numbers, times and dates in a table. Phone numbers are often read in pairs (*ενενήντα εννιά, τριάντα τέσσερα*). A speaker may correct a detail (*όχι στις δέκα, αλλά στις εννιά και μισή*): the last thing said is the answer. Dates come with *στις* and the month in the genitive (*στις δεκατέσσερις Δεκεμβρίου*). On the first listening jot numbers down as digits; check them on the second.",
+          "exam_task": "b1keg.listening.notes"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b1/ch01-try-polite",
+            "oknos-b1/ch01-try-pronoun",
+            "oknos-b1/ch01-try-two-pronouns",
+            "oknos-b1/ch01-try-numbers",
+            "oknos-b1/ch01-try-elision"
+          ]
+        }
+      ]
+    }
+  ]
+}

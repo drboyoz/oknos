@@ -1,0 +1,1518 @@
+[
+ {
+  "id": "ch05-diamerisma",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το διαμέρισμα",
+  "lemma": "διαμέρισμα",
+  "pos": "noun",
+  "gender": "n",
+  "en": "flat; apartment",
+  "tr": "daire",
+  "example": {
+   "el": "Ψάχνω ένα διαμέρισμα με μεγάλο μπαλκόνι.",
+   "en": "I'm looking for a flat with a big balcony.",
+   "tr": "Büyük balkonlu bir daire arıyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-polykatoikia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η πολυκατοικία",
+  "lemma": "πολυκατοικία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "block of flats; apartment building",
+  "tr": "apartman",
+  "example": {
+   "el": "Στην πολυκατοικία μας μένουν δέκα οικογένειες.",
+   "en": "Ten families live in our building.",
+   "tr": "Apartmanımızda on aile oturuyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-monokatoikia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η μονοκατοικία",
+  "lemma": "μονοκατοικία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "detached house",
+  "tr": "müstakil ev",
+  "example": {
+   "el": "Οι δικοί μου μένουν σε μια μονοκατοικία με κήπο.",
+   "en": "My family live in a detached house with a garden.",
+   "tr": "Bizimkiler bahçeli müstakil bir evde oturuyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-enoikio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "το ενοίκιο",
+  "lemma": "ενοίκιο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "rent (also το νοίκι in speech)",
+  "tr": "kira (konuşmada το νοίκι de denir)",
+  "example": {
+   "el": "Πληρώνω το ενοίκιο στην αρχή του μήνα.",
+   "en": "I pay the rent at the beginning of the month.",
+   "tr": "Kirayı ayın başında ödüyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-noikiazo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "νοικιάζω",
+  "lemma": "νοικιάζω",
+  "pos": "verb",
+  "en": "to rent; to let",
+  "tr": "kiralamak; kiraya vermek",
+  "example": {
+   "el": "Το καλοκαίρι θέλουμε να νοικιάσουμε ένα σπίτι κοντά στη θάλασσα.",
+   "en": "In summer we want to rent a house near the sea.",
+   "tr": "Yazın deniz kenarında bir ev kiralamak istiyoruz."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-idioktitis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο ιδιοκτήτης",
+  "lemma": "ιδιοκτήτης",
+  "pos": "noun",
+  "gender": "m",
+  "en": "owner; landlord (a woman: η ιδιοκτήτρια)",
+  "tr": "mal sahibi, ev sahibi (kadın için η ιδιοκτήτρια)",
+  "example": {
+   "el": "Ο ιδιοκτήτης μένει στον πρώτο όροφο.",
+   "en": "The landlord lives on the first floor.",
+   "tr": "Ev sahibi birinci katta oturuyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-koinochrista",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "τα κοινόχρηστα",
+  "lemma": "κοινόχρηστα",
+  "pos": "noun",
+  "gender": "n",
+  "en": "shared building charges",
+  "tr": "aidat, ortak giderler",
+  "example": {
+   "el": "Αυτόν τον μήνα τα κοινόχρηστα είναι πολλά.",
+   "en": "The building charges are high this month.",
+   "tr": "Bu ay aidat yüksek."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-logariasmos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο λογαριασμός",
+  "lemma": "λογαριασμός",
+  "pos": "noun",
+  "gender": "m",
+  "en": "bill; account",
+  "tr": "fatura; hesap",
+  "example": {
+   "el": "Ήρθε ο λογαριασμός του ρεύματος.",
+   "en": "The electricity bill has arrived.",
+   "tr": "Elektrik faturası geldi."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-engyisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η εγγύηση",
+  "lemma": "εγγύηση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "deposit; guarantee",
+  "tr": "depozito; garanti",
+  "example": {
+   "el": "Για το σπίτι δώσαμε δύο ενοίκια εγγύηση.",
+   "en": "We paid two months' rent as a deposit on the house.",
+   "tr": "Ev için iki kira depozito verdik."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-epipla",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "τα έπιπλα",
+  "lemma": "έπιπλο",
+  "pos": "noun",
+  "gender": "n",
+  "en": "furniture (one piece: το έπιπλο)",
+  "tr": "mobilya, eşyalar (tekili το έπιπλο)",
+  "example": {
+   "el": "Τα έπιπλα στο σαλόνι είναι καινούρια.",
+   "en": "The furniture in the living room is new.",
+   "tr": "Salondaki mobilyalar yeni."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-epiplomenos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "επιπλωμένος",
+  "lemma": "επιπλωμένος",
+  "pos": "adjective",
+  "en": "furnished",
+  "tr": "eşyalı, mobilyalı",
+  "example": {
+   "el": "Η φοιτήτρια ψάχνει ένα επιπλωμένο δωμάτιο.",
+   "en": "The student is looking for a furnished room.",
+   "tr": "Öğrenci eşyalı bir oda arıyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-thermansi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η θέρμανση",
+  "lemma": "θέρμανση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "heating",
+  "tr": "ısıtma, kalorifer",
+  "example": {
+   "el": "Τον χειμώνα η θέρμανση κοστίζει πολύ.",
+   "en": "In winter heating costs a lot.",
+   "tr": "Kışın ısınma çok pahalıya geliyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-thermosifonas",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο θερμοσίφωνας",
+  "lemma": "θερμοσίφωνας",
+  "pos": "noun",
+  "gender": "m",
+  "en": "water heater",
+  "tr": "termosifon",
+  "example": {
+   "el": "Ανάβω τον θερμοσίφωνα πριν κάνω μπάνιο.",
+   "en": "I switch on the water heater before I have a bath.",
+   "tr": "Banyo yapmadan önce termosifonu açıyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-chalao",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "χαλάω",
+  "lemma": "χαλάω",
+  "pos": "verb",
+  "en": "to break down; to break (something)",
+  "tr": "bozulmak; bozmak",
+  "example": {
+   "el": "Χθες χάλασε το ψυγείο μας.",
+   "en": "Our fridge broke down yesterday.",
+   "tr": "Dün buzdolabımız bozuldu."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-episkevi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η επισκευή",
+  "lemma": "επισκευή",
+  "pos": "noun",
+  "gender": "f",
+  "en": "repair",
+  "tr": "tamir, onarım",
+  "example": {
+   "el": "Η επισκευή του πλυντηρίου κόστισε σαράντα ευρώ.",
+   "en": "The washing machine repair cost forty euros.",
+   "tr": "Çamaşır makinesinin tamiri kırk avro tuttu."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-ydravlikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο/η υδραυλικός",
+  "lemma": "υδραυλικός",
+  "pos": "noun",
+  "en": "plumber",
+  "tr": "tesisatçı",
+  "example": {
+   "el": "Ο υδραυλικός θα περάσει το απόγευμα.",
+   "en": "The plumber will come by in the afternoon.",
+   "tr": "Tesisatçı öğleden sonra uğrayacak."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-metakomizo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "μετακομίζω",
+  "lemma": "μετακομίζω",
+  "pos": "verb",
+  "en": "to move house",
+  "tr": "taşınmak",
+  "example": {
+   "el": "Τον Ιούνιο θέλουμε να μετακομίσουμε σε μεγαλύτερο σπίτι.",
+   "en": "In June we want to move to a bigger house.",
+   "tr": "Haziranda daha büyük bir eve taşınmak istiyoruz."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-metakomisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η μετακόμιση",
+  "lemma": "μετακόμιση",
+  "pos": "noun",
+  "gender": "f",
+  "en": "house move; moving",
+  "tr": "taşınma",
+  "example": {
+   "el": "Θέλεις βοήθεια στη μετακόμιση;",
+   "en": "Would you like help with the move?",
+   "tr": "Taşınırken yardım ister misin?"
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-geitonia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η γειτονιά",
+  "lemma": "γειτονιά",
+  "pos": "noun",
+  "gender": "f",
+  "en": "neighbourhood",
+  "tr": "mahalle, semt",
+  "example": {
+   "el": "Στη γειτονιά μου υπάρχουν πολλά μικρά μαγαζιά.",
+   "en": "There are lots of small shops in my neighbourhood.",
+   "tr": "Mahallemde çok sayıda küçük dükkân var."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-thoryvos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο θόρυβος",
+  "lemma": "θόρυβος",
+  "pos": "noun",
+  "gender": "m",
+  "en": "noise",
+  "tr": "gürültü",
+  "example": {
+   "el": "Ο θόρυβος από τον δρόμο δεν με αφήνει να διαβάσω.",
+   "en": "The noise from the street won't let me study.",
+   "tr": "Sokaktan gelen gürültü ders çalışmama izin vermiyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-sygkatoikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "ο/η συγκάτοικος",
+  "lemma": "συγκάτοικος",
+  "pos": "noun",
+  "en": "flatmate; roommate",
+  "tr": "ev arkadaşı",
+  "example": {
+   "el": "Η συγκάτοικός μου μαγειρεύει πολύ ωραία.",
+   "en": "My flatmate cooks very well.",
+   "tr": "Ev arkadaşım çok güzel yemek yapıyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-angelia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B1",
+  "el": "η αγγελία",
+  "lemma": "αγγελία",
+  "pos": "noun",
+  "gender": "f",
+  "en": "advert; classified ad",
+  "tr": "ilan",
+  "example": {
+   "el": "Είδα μια αγγελία για ένα φτηνό δωμάτιο.",
+   "en": "I saw an advert for a cheap room.",
+   "tr": "Ucuz bir oda için bir ilan gördüm."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-q-why-wait",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "prompt": {
+   "el": "Γιατί η Ελένη δεν απαντάει αμέσως στον κύριο Μανώλη;",
+   "en": "Why doesn't Eleni give Mr Manolis an answer straight away?",
+   "tr": "Eleni neden Manolis Bey'e hemen cevap vermiyor?"
+  },
+  "options": [
+   "Γιατί θέλει να δει και ένα άλλο σπίτι.",
+   "Γιατί θέλει να ρωτήσει τους δικούς της.",
+   "Γιατί δεν έχει δικό της καναπέ."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "She says: «Θέλω να δω και ένα άλλο σπίτι, για να μην αποφασίσω βιαστικά.» She has not told her family anything, and she does have a sofa of her own.",
+   "tr": "Eleni şöyle diyor: «Θέλω να δω και ένα άλλο σπίτι, για να μην αποφασίσω βιαστικά.» Ailesine henüz bir şey söylemedi; kendi kanepesi de var."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "statements": [
+   {
+    "el": "Ο καναπές στο διαμέρισμα είναι του κυρίου Μανώλη.",
+    "en": "The sofa in the flat is Mr Manolis's.",
+    "tr": "Dairedeki kanepe Manolis Bey'in.",
+    "answer": false
+   },
+   {
+    "el": "Η Ελένη θα είναι μόνη της στο καινούριο σπίτι.",
+    "en": "Eleni will be on her own in the new place.",
+    "tr": "Eleni yeni evde tek başına olacak.",
+    "answer": true
+   },
+   {
+    "el": "Την επισκευή του θερμοσίφωνα θα την πληρώσει η Ελένη.",
+    "en": "Eleni will pay for the water heater repair.",
+    "tr": "Termosifonun tamirini Eleni ödeyecek.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "The sofa belongs to the old tenant. Eleni says «Ναι, μόνη μου». At the end Mr Manolis says «την επισκευή θα την πληρώσω εγώ».",
+   "tr": "Kanepe eski kiracının. Eleni «Ναι, μόνη μου» diyor. Sonunda Manolis Bey «την επισκευή θα την πληρώσω εγώ» diyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-try-dikos",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "pron.possessive"
+  ],
+  "text": "— Κυρία Φωτεινή, αυτά τα έπιπλα είναι {1}; — Όχι όλα. Το κρεβάτι δεν είναι {2}, είναι της κόρης μου.",
+  "answer": {
+   "1": [
+    "δικά σας"
+   ],
+   "2": [
+    "δικό μου"
+   ]
+  },
+  "options": {
+   "1": [
+    "δικά σας",
+    "δικός σας",
+    "δική σας"
+   ],
+   "2": [
+    "δικό μου",
+    "δικός μου",
+    "μου"
+   ]
+  },
+  "translation": {
+   "en": "— Mrs Fotini, is this furniture yours? — Not all of it. The bed isn't mine, it's my daughter's.",
+   "tr": "— Fotini Hanım, bu eşyalar sizin mi? — Hepsi değil. Yatak benim değil, kızımın."
+  },
+  "explain": {
+   "en": "1: δικός agrees with τα έπιπλα (neuter plural): δικά σας. 2: το κρεβάτι is neuter: δικό μου. The short μου cannot stand alone after είναι.",
+   "tr": "1: δικός sahip olunan şeye uyar: τα έπιπλα nötr çoğul, δικά σας. 2: το κρεβάτι nötr: δικό μου. Kısa μου, είναι fiilinden sonra tek başına duramaz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-try-monos",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "pron.monos"
+  ],
+  "text": "Η Ελένη μένει τώρα {1}. Είναι {2} δασκάλα στην πολυκατοικία: οι άλλοι γείτονες κάνουν άλλες δουλειές.",
+  "answer": {
+   "1": [
+    "μόνη της"
+   ],
+   "2": [
+    "η μόνη"
+   ]
+  },
+  "options": {
+   "1": [
+    "μόνη της",
+    "μόνος της",
+    "μόνη μου"
+   ],
+   "2": [
+    "η μόνη",
+    "μόνη της",
+    "ο μόνος"
+   ]
+  },
+  "translation": {
+   "en": "Eleni now lives on her own. She is the only teacher in the building: the other neighbours do other jobs.",
+   "tr": "Eleni artık tek başına oturuyor. Apartmandaki tek öğretmen o: diğer komşular başka işler yapıyor."
+  },
+  "explain": {
+   "en": "1: a woman, third person: μόνη της. 2: «the only» needs the article, in the feminine: η μόνη δασκάλα.",
+   "tr": "1: kadın, üçüncü kişi: μόνη της. 2: «tek» anlamı artikel ister, dişil: η μόνη δασκάλα."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-try-stems",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "verb.aspect",
+   "verb.subjunctive"
+  ],
+  "text": "Θέλω να {1} το διαμέρισμα, αλλά δεν μπορώ να {2} την πολυκατοικία. Χθες {3} με τον ιδιοκτήτη, όμως ξέχασα τη διεύθυνση.",
+  "answer": {
+   "1": [
+    "δω"
+   ],
+   "2": [
+    "βρω"
+   ],
+   "3": [
+    "μίλησα"
+   ]
+  },
+  "options": {
+   "1": [
+    "δω",
+    "είδα",
+    "βλέψω"
+   ],
+   "2": [
+    "βρω",
+    "βρήκα",
+    "βρήκω"
+   ],
+   "3": [
+    "μίλησα",
+    "μιλήσω",
+    "μιλήσα"
+   ]
+  },
+  "translation": {
+   "en": "I want to see the flat, but I can't find the building. I spoke to the landlord yesterday, but I forgot the address.",
+   "tr": "Daireyi görmek istiyorum ama apartmanı bulamıyorum. Dün ev sahibiyle konuştum ama adresi unuttum."
+  },
+  "explain": {
+   "en": "1: βλέπω → να δω. 2: βρίσκω → να βρω (the past βρήκα cannot follow να here). 3: χθες needs the past, stressed third from the end: μίλησα.",
+   "tr": "1: βλέπω → να δω. 2: βρίσκω → να βρω (burada να sonrasında geçmiş βρήκα gelmez). 3: χθες geçmiş zaman ister, vurgu sondan üçüncü hecede: μίλησα."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-try-gia-na",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "clause.purpose",
+   "verb.subjunctive"
+  ],
+  "text": "Η Ελένη πηγαίνει στην Εγλυκάδα {1} το σπίτι. Φεύγει νωρίς {2} στο ραντεβού. Δεν θέλει να το νοικιάσει χωρίς να {3}.",
+  "answer": {
+   "1": [
+    "για να δει"
+   ],
+   "2": [
+    "για να μην αργήσει"
+   ],
+   "3": [
+    "το δει"
+   ]
+  },
+  "options": {
+   "1": [
+    "για να δει",
+    "για δει",
+    "για να είδε"
+   ],
+   "2": [
+    "για να μην αργήσει",
+    "για να δεν αργήσει",
+    "για μην αργήσει"
+   ],
+   "3": [
+    "το δει",
+    "δει το",
+    "το είδε"
+   ]
+  },
+  "translation": {
+   "en": "Eleni goes to Eglykada to see the house. She leaves early so as not to be late for the appointment. She doesn't want to rent it without seeing it.",
+   "tr": "Eleni evi görmek için Eglikada'ya gidiyor. Randevuya geç kalmamak için erken çıkıyor. Görmeden kiralamak istemiyor."
+  },
+  "explain": {
+   "en": "1: purpose is για να + the second stem: για να δει. 2: the negative after να is μην. 3: the pronoun goes between να and the verb: να το δει.",
+   "tr": "1: amaç için για να + ikinci kök: για να δει. 2: να sonrasında olumsuzluk μην ile. 3: zamir να ile fiilin arasına girer: να το δει."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-try-adverb",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "grammar": [
+   "syntax.comparison"
+  ],
+  "text": "Στην Εγλυκάδα η Ελένη κοιμάται {1} απ' ό,τι στο κέντρο. Το πρωί όμως ξυπνάει πιο {2} απ' ό,τι πριν, γιατί το σχολείο είναι μακριά.",
+  "answer": {
+   "1": [
+    "καλύτερα"
+   ],
+   "2": [
+    "νωρίς"
+   ]
+  },
+  "options": {
+   "1": [
+    "καλύτερα",
+    "πιο καλύτερα",
+    "καλύτερη"
+   ],
+   "2": [
+    "νωρίς",
+    "νωρίτερα",
+    "νωρίτερη"
+   ]
+  },
+  "translation": {
+   "en": "In Eglykada Eleni sleeps better than in the centre. But in the morning she wakes up earlier than before, because the school is far away.",
+   "tr": "Eleni Eglikada'da merkezde olduğundan daha iyi uyuyor. Ama sabahları eskisinden daha erken kalkıyor, çünkü okul uzakta."
+  },
+  "explain": {
+   "en": "1: how she sleeps needs an adverb: καλύτερα, with no πιο (καλύτερη is the adjective). 2: after πιο comes the plain adverb: πιο νωρίς. Πιο νωρίτερα doubles the comparison, and νωρίτερη is an adjective.",
+   "tr": "1: nasıl uyuduğunu zarf söyler: καλύτερα, πιο olmadan (καλύτερη sıfattır). 2: πιο sonrasında yalın zarf gelir: πιο νωρίς. Πιο νωρίτερα çift karşılaştırma olur, νωρίτερη ise sıfattır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-form-possessive",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldur."
+  },
+  "ask": {
+   "en": "The owner is the person or people named just before.",
+   "tr": "Sahip, hemen önce adı geçen kişi ya da kişilerdir."
+  },
+  "grammar": [
+   "pron.possessive"
+  ],
+  "text": "Η κυρία Φωτεινή αγαπάει τη γειτονιά {1}. Ο κύριος Μανώλης νοικιάζει {2}. Οι νέοι γείτονες είναι πολύ ευγενικοί, και τα παιδιά {3} παίζουν ήσυχα στην αυλή.",
+  "answer": {
+   "1": [
+    "της"
+   ],
+   "2": [
+    "το διαμέρισμά του"
+   ],
+   "3": [
+    "τους"
+   ]
+  },
+  "options": {
+   "1": [
+    "της",
+    "του",
+    "τους"
+   ],
+   "2": [
+    "το διαμέρισμά του",
+    "το διαμέρισμα του",
+    "του διαμέρισμα"
+   ],
+   "3": [
+    "τους",
+    "του",
+    "της"
+   ]
+  },
+  "translation": {
+   "en": "Mrs Fotini loves her neighbourhood. Mr Manolis is letting his flat. The new neighbours are very polite, and their children play quietly in the yard.",
+   "tr": "Fotini Hanım mahallesini seviyor. Manolis Bey dairesini kiraya veriyor. Yeni komşular çok kibar, çocukları da avluda sessizce oynuyor."
+  },
+  "explain": {
+   "en": "The possessive follows the owner: a woman → της, several people → τους. Διαμέρισμα is stressed third from the end, so it takes a second accent: το διαμέρισμά του.",
+   "tr": "İyelik sözcüğü sahibe göre seçilir: kadın → της, birden çok kişi → τους. Διαμέρισμα sondan üçüncü hecede vurgulu olduğu için ikinci vurgu alır: το διαμέρισμά του."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-cat-stems",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B1",
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "rubric": {
+   "el": "Χωρίζω τα ρήματα.",
+   "en": "Sort the verbs.",
+   "tr": "Fiilleri grupla."
+  },
+  "ask": {
+   "en": "Which ending does each verb take after να?",
+   "tr": "Her fiil να sonrasında hangi eki alır?"
+  },
+  "categories": [
+   "να …σω",
+   "να …ξω",
+   "να …ψω"
+  ],
+  "items": [
+   "πληρώνω",
+   "ανοίγω",
+   "γράφω",
+   "μετακομίζω",
+   "φτιάχνω",
+   "δουλεύω",
+   "νοικιάζω",
+   "αλλάζω"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   0,
+   1,
+   2,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "να πληρώσω, να ανοίξω, να γράψω, να μετακομίσω, να φτιάξω, να δουλέψω, να νοικιάσω, να αλλάξω. Αλλάζω takes ξ although most -ζω verbs take σ.",
+   "tr": "να πληρώσω, να ανοίξω, να γράψω, να μετακομίσω, να φτιάξω, να δουλέψω, να νοικιάσω, να αλλάξω. -ζω fiillerinin çoğu σ alır ama αλλάζω ξ alır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-match-purpose",
+  "type": "match",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω τα μέρη των προτάσεων.",
+   "en": "Match the sentence halves.",
+   "tr": "Cümle yarılarını eşleştir."
+  },
+  "left": [
+   "Φωνάζω τον υδραυλικό",
+   "Κλείνω τα παράθυρα",
+   "Νοικιάζω ένα φορτηγό",
+   "Βάζω μια αγγελία",
+   "Ανάβω τον θερμοσίφωνα"
+  ],
+  "right": [
+   "για να βρω συγκάτοικο.",
+   "για να κάνω ένα ζεστό μπάνιο.",
+   "για να φτιάξει τον θερμοσίφωνα.",
+   "για να πάω τα έπιπλα στο καινούριο σπίτι.",
+   "για να μην μπει ο θόρυβος."
+  ],
+  "answer": [
+   2,
+   4,
+   3,
+   0,
+   1
+  ],
+  "explain": {
+   "en": "Each purpose fits one action: the plumber fixes the heater (φτιάξει: he does it, not you); closed windows keep the noise out (μην μπει, from μπαίνω); a van takes the furniture to the new place; an advert finds a flatmate; the water heater gives you a hot bath.",
+   "tr": "Her amaç tek bir eyleme uyar: tesisatçı termosifonu tamir eder (φτιάξει: işi o yapar, sen değil); kapalı pencere gürültüyü içeri sokmaz (μην μπει, μπαίνω fiilinden); kamyonet eşyaları yeni eve götürür; ilanla ev arkadaşı bulunur; termosifon sıcak banyo için açılır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-gap-message",
+  "type": "gap_bank",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τα κενά με τις λέξεις από τον πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldur. İki kelime fazla."
+  },
+  "text": "Γεια σου, Άρη! Βρήκα επιτέλους σπίτι. Είναι ένα {1} στον δεύτερο όροφο μιας {2} στην Εγλυκάδα. Το {3} είναι τριακόσια πενήντα ευρώ τον μήνα και τα {4} είκοσι πέντε. Το Σάββατο έχω {5}. Μπορείς να με βοηθήσεις; Εσύ έχεις μεγάλο αυτοκίνητο και τα {6} δεν μπαίνουν στο λεωφορείο!",
+  "bank": [
+   "διαμέρισμα",
+   "πολυκατοικίας",
+   "ενοίκιο",
+   "κοινόχρηστα",
+   "μετακόμιση",
+   "έπιπλα",
+   "γείτονας",
+   "υδραυλικό"
+  ],
+  "answer": {
+   "1": "διαμέρισμα",
+   "2": "πολυκατοικίας",
+   "3": "ενοίκιο",
+   "4": "κοινόχρηστα",
+   "5": "μετακόμιση",
+   "6": "έπιπλα"
+  },
+  "translation": {
+   "en": "Hi Aris! I've found a place at last. It's a flat on the second floor of a block of flats in Eglykada. The rent is three hundred and fifty euros a month and the building charges are twenty-five. On Saturday I'm moving. Can you help me? You have a big car, and the furniture won't fit on the bus!",
+   "tr": "Merhaba Aris! Sonunda ev buldum. Eglikada'da bir apartmanın ikinci katında bir daire. Kira ayda üç yüz elli avro, aidat yirmi beş. Cumartesi taşınıyorum. Bana yardım edebilir misin? Senin büyük araban var, eşyalar da otobüse sığmaz!"
+  },
+  "explain": {
+   "en": "μιας needs a feminine genitive: πολυκατοικίας. Money paid monthly is το ενοίκιο; the plural with τα is κοινόχρηστα; what doesn't fit on a bus is τα έπιπλα. Γείτονας and υδραυλικό do not fit any gap.",
+   "tr": "μιας dişil -in hâli ister: πολυκατοικίας. Aylık ödenen το ενοίκιο; τα ile çoğul olan κοινόχρηστα; otobüse sığmayan τα έπιπλα. Γείτονας ve υδραυλικό hiçbir boşluğa uymaz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-mcq-bills",
+  "type": "mcq",
+  "skill": "speaking",
+  "level": "B1",
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seç."
+  },
+  "ask": {
+   "en": "You are viewing a flat and want to know whether the electricity is included in the rent.",
+   "tr": "Bir daire geziyorsun ve elektriğin kiraya dahil olup olmadığını öğrenmek istiyorsun."
+  },
+  "prompt": {
+   "el": "Τι ρωτάτε τον ιδιοκτήτη;",
+   "en": "What do you ask the landlord?",
+   "tr": "Ev sahibine ne sorarsın?"
+  },
+  "options": [
+   "Το ενοίκιο είναι μαζί με το ρεύμα;",
+   "Μπορώ να νοικιάσω το ρεύμα;",
+   "Πότε θα έρθει ο υδραυλικός;"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "«Το ενοίκιο είναι μαζί με το ρεύμα;» asks whether the electricity is included (μαζί με, as in the advert: μαζί με τα κοινόχρηστα). The second option asks to rent the electricity; the third asks about the plumber.",
+   "tr": "«Το ενοίκιο είναι μαζί με το ρεύμα;» elektriğin kiraya dahil olup olmadığını sorar (ilandaki μαζί με τα κοινόχρηστα gibi). İkinci seçenek elektriği kiralamayı, üçüncüsü tesisatçıyı sorar."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-read-two-flats",
+  "type": "table_fill",
+  "skill": "reading",
+  "level": "B1",
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "rubric": {
+   "el": "Διαβάζω για τα δύο σπίτια και γράφω τις απαντήσεις στον πίνακα.",
+   "en": "Read about the two flats and write the answers in the table.",
+   "tr": "İki ev hakkında oku ve cevapları tabloya yaz."
+  },
+  "stimulus": {
+   "text": "Το πρώτο διαμέρισμα είναι στην Τερψιθέα, στον τρίτο όροφο μιας καινούριας πολυκατοικίας. Δεν έχει έπιπλα, αλλά έχει μεγάλο μπαλκόνι. Το ενοίκιο είναι τετρακόσια ευρώ τον μήνα. Με το λεωφορείο φτάνετε στο κέντρο σε είκοσι λεπτά.\n\nΤο δεύτερο διαμέρισμα είναι στα Ζαρουχλέικα, στον πρώτο όροφο. Είναι πιο μικρό και πιο παλιό, αλλά έχει έπιπλα. Το ενοίκιο είναι τριακόσια δέκα ευρώ τον μήνα. Το κέντρο είναι πιο μακριά: με το λεωφορείο χρειάζεστε τριάντα πέντε λεπτά."
+  },
+  "columns": [
+   "Τερψιθέα",
+   "Ζαρουχλέικα"
+  ],
+  "rows": [
+   "Ενοίκιο τον μήνα (€)",
+   "Όροφος",
+   "Λεπτά μέχρι το κέντρο"
+  ],
+  "answer": [
+   [
+    [
+     "400",
+     "400 €",
+     "400€",
+     "400 ευρώ",
+     "τετρακόσια",
+     "τετρακόσια ευρώ"
+    ],
+    [
+     "310",
+     "310 €",
+     "310€",
+     "310 ευρώ",
+     "τριακόσια δέκα",
+     "τριακόσια δέκα ευρώ"
+    ]
+   ],
+   [
+    [
+     "3",
+     "3ος",
+     "τρίτος",
+     "τρίτο",
+     "στον τρίτο",
+     "στον τρίτο όροφο"
+    ],
+    [
+     "1",
+     "1ος",
+     "πρώτος",
+     "πρώτο",
+     "στον πρώτο",
+     "στον πρώτο όροφο"
+    ]
+   ],
+   [
+    [
+     "20",
+     "20 λεπτά",
+     "είκοσι",
+     "είκοσι λεπτά"
+    ],
+    [
+     "35",
+     "35 λεπτά",
+     "τριάντα πέντε",
+     "τριάντα πέντε λεπτά"
+    ]
+   ]
+  ],
+  "explain": {
+   "en": "Τερψιθέα: «τετρακόσια ευρώ», «στον τρίτο όροφο», «είκοσι λεπτά». Ζαρουχλέικα: «τριακόσια δέκα ευρώ», «στον πρώτο όροφο», «τριάντα πέντε λεπτά».",
+   "tr": "Τερψιθέα: «τετρακόσια ευρώ», «στον τρίτο όροφο», «είκοσι λεπτά». Ζαρουχλέικα: «τριακόσια δέκα ευρώ», «στον πρώτο όροφο», «τριάντα πέντε λεπτά»."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch05-write-notice",
+  "type": "write",
+  "skill": "writing",
+  "exam_task": "b1keg.writing.friendly",
+  "level": "B1",
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "rubric": {
+   "el": "Γράψτε μια αγγελία (περίπου 150 λέξεις).",
+   "en": "Write a notice (about 150 words).",
+   "tr": "Bir ilan yazın (yaklaşık 150 kelime)."
+  },
+  "prompt": {
+   "el": "Ψάχνετε συγκάτοικο για το σπίτι σας. Γράψτε μια αγγελία. Περιγράψτε το σπίτι, το δωμάτιο και τη γειτονιά, πείτε πόσο είναι το ενοίκιο και οι λογαριασμοί, τι άνθρωπο ψάχνετε και πώς μπορεί να σας βρει.",
+   "en": "You are looking for a flatmate for your home. Write a notice. Describe the home, the room and the neighbourhood, say how much the rent and bills are, what kind of person you are looking for and how they can reach you.",
+   "tr": "Eviniz için bir ev arkadaşı arıyorsunuz. Bir ilan yazın. Evi, odayı ve semti anlatın; kira ve faturaların ne kadar olduğunu, nasıl birini aradığınızı ve size nasıl ulaşabileceğini yazın."
+  },
+  "words": [
+   130,
+   170
+  ],
+  "must_include": [
+   {
+    "en": "the home, the room and the neighbourhood",
+    "tr": "ev, oda ve semt"
+   },
+   {
+    "en": "the rent and the bills",
+    "tr": "kira ve faturalar"
+   },
+   {
+    "en": "the kind of person you want",
+    "tr": "aradığınız kişinin özellikleri"
+   },
+   {
+    "en": "how to contact you",
+    "tr": "size nasıl ulaşılacağı"
+   }
+  ],
+  "explain": {
+   "en": "A good notice has a short headline, gives the facts in order (where, what, how much, who) and ends with how to get in touch. Use για να and a comparison where they fit.",
+   "tr": "İyi bir ilanın kısa bir başlığı olur, bilgileri sırayla verir (nerede, ne, ne kadar, kim) ve iletişim bilgisiyle biter. Uygun yerlerde για να ve karşılaştırma kullan."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft",
+   "model_answer": "Ζητείται συγκάτοικος!\n\nΓεια σας! Με λένε Στέλλα και ψάχνω συγκάτοικο για το διαμέρισμά μου στην Πάτρα, κοντά στο λιμάνι. Είναι στον τρίτο όροφο μιας ήσυχης πολυκατοικίας. Έχει δύο υπνοδωμάτια, σαλόνι, κουζίνα και μπάνιο. Το δωμάτιο για τον νέο συγκάτοικο είναι μεγάλο και επιπλωμένο: έχει κρεβάτι, ντουλάπα και γραφείο.\n\nΗ γειτονιά έχει πολλά μαγαζιά και η στάση του λεωφορείου είναι απέναντι, γι' αυτό φτάνετε εύκολα παντού.\n\nΤο ενοίκιο για το δωμάτιο είναι διακόσια σαράντα ευρώ τον μήνα. Τα κοινόχρηστα και το ρεύμα τα πληρώνουμε μισά μισά.\n\nΨάχνω ένα ήσυχο και καθαρό άτομο, που θέλει να μείνει τουλάχιστον έναν χρόνο. Είμαι νοσοκόμα και συχνά δουλεύω τη νύχτα, γι' αυτό το πρωί θέλω ησυχία.\n\nΓια να δείτε το δωμάτιο, μπορείτε να μου τηλεφωνήσετε μετά τις επτά το βράδυ ή να μου στείλετε μήνυμα στο κινητό.\n\nΣας περιμένω!\nΣτέλλα"
+  }
+ },
+ {
+  "id": "ch05-write-friend",
+  "type": "write",
+  "skill": "writing",
+  "exam_task": "b1keg.writing.friendly",
+  "level": "B1",
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα φιλικό γράμμα (περίπου 150 λέξεις).",
+   "en": "Write a friendly letter (about 150 words).",
+   "tr": "Arkadaşça bir mektup yazın (yaklaşık 150 kelime)."
+  },
+  "prompt": {
+   "el": "Μετακομίσατε σε καινούριο σπίτι. Γράψτε ένα γράμμα σε μια φίλη σας. Περιγράψτε το σπίτι, συγκρίνετε τη νέα γειτονιά με την παλιά, πείτε ένα πρόβλημα και καλέστε τη να έρθει.",
+   "en": "You have moved to a new home. Write a letter to a female friend. Describe the home, compare the new neighbourhood with the old one, mention one problem and invite her to come.",
+   "tr": "Yeni bir eve taşındınız. Kadın bir arkadaşınıza mektup yazın. Evi anlatın, yeni semti eskisiyle karşılaştırın, bir sorundan söz edin ve onu davet edin."
+  },
+  "words": [
+   130,
+   170
+  ],
+  "must_include": [
+   {
+    "en": "a description of the new home",
+    "tr": "yeni evin anlatımı"
+   },
+   {
+    "en": "a comparison of the two neighbourhoods",
+    "tr": "iki semtin karşılaştırması"
+   },
+   {
+    "en": "one problem",
+    "tr": "bir sorun"
+   },
+   {
+    "en": "an invitation",
+    "tr": "bir davet"
+   }
+  ],
+  "explain": {
+   "en": "Open with a greeting, give each point its own short paragraph, and close with a sign-off. Compare with πιο … από or καλύτερα απ' ό,τι.",
+   "tr": "Selamla başla, her maddeye kısa bir paragraf ayır ve vedayla bitir. πιο … από ya da καλύτερα απ' ό,τι ile karşılaştır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft",
+   "model_answer": "Γεια σου, Ειρήνη!\n\nΤι κάνεις; Εγώ έχω νέα: μετακόμισα! Τώρα μένω μόνη μου σε ένα μικρό διαμέρισμα στην Εγλυκάδα. Είναι στον δεύτερο όροφο και έχει σαλόνι, κουζίνα, ένα υπνοδωμάτιο και ένα ωραίο μπαλκόνι. Τα περισσότερα έπιπλα είναι του ιδιοκτήτη, αλλά ο καναπές είναι δικός μου.\n\nΜου αρέσει πολύ η νέα γειτονιά. Εδώ κοιμάμαι καλύτερα απ' ό,τι στο κέντρο, γιατί δεν έχει θόρυβο. Το ενοίκιο είναι και πιο φτηνό. Το μόνο πρόβλημα είναι ότι χρειάζομαι μισή ώρα για να φτάσω στο σχολείο. Α, και πριν από λίγες μέρες χάλασε ο θερμοσίφωνας, αλλά ο ιδιοκτήτης πλήρωσε την επισκευή.\n\nΘέλεις να έρθεις το άλλο Σάββατο για να δεις το σπίτι; Μπορούμε να φάμε στο μπαλκόνι και μετά να πάμε μια βόλτα. Μπορείς να μείνεις και το βράδυ: ο καναπές μου είναι πολύ άνετος!\n\nΠεριμένω νέα σου.\nΦιλιά,\nΕλένη"
+  }
+ },
+ {
+  "id": "ch05-speak-repair",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B1",
+  "topics": [
+   "unit:b1-05",
+   "stage:b1-05"
+  ],
+  "rubric": {
+   "el": "Μιλήστε στον ιδιοκτήτη.",
+   "en": "Speak to the landlord.",
+   "tr": "Ev sahibiyle konuşun."
+  },
+  "prompt": {
+   "el": "Κάτι χάλασε στο σπίτι σας. Τηλεφωνήστε στον ιδιοκτήτη. Πείτε ποιο είναι το πρόβλημα, ζητήστε επισκευή, πείτε πότε είστε στο σπίτι και ρωτήστε ποιος θα πληρώσει.",
+   "en": "Something has broken in your home. Phone the landlord. Say what the problem is, ask for a repair, say when you are at home and ask who will pay.",
+   "tr": "Evinizde bir şey bozuldu. Ev sahibini arayın. Sorunun ne olduğunu söyleyin, tamir isteyin, ne zaman evde olduğunuzu söyleyin ve parayı kimin ödeyeceğini sorun."
+  },
+  "seconds": 60,
+  "model": {
+   "el": "Καλησπέρα σας, κύριε Μανώλη. Χάλασε η θέρμανση και κάνει πολύ κρύο στο σπίτι. Μπορείτε να φωνάξετε κάποιον για να τη φτιάξει; Χρειάζεται να έρθει σήμερα ή αύριο. Είμαι στο σπίτι μετά τις τρεις. Ποιος θα πληρώσει την επισκευή; Νομίζω ότι πρέπει να την πληρώσετε εσείς, γιατί η θέρμανση είναι πολύ παλιά.",
+   "en": "Good evening, Mr Manolis. The heating has broken down and it's very cold in the flat. Could you call someone to fix it? They need to come today or tomorrow. I'm at home after three. Who is going to pay for the repair? I think you should pay, because the heating system is very old.",
+   "tr": "İyi akşamlar, Manolis Bey. Kalorifer bozuldu, evde çok soğuk var. Tamir etmesi için birini çağırabilir misiniz? Bugün ya da yarın gelmesi gerekiyor. Saat üçten sonra evdeyim. Tamiri kim ödeyecek? Bence siz ödemelisiniz, çünkü kalorifer çok eski."
+  },
+  "useful": [
+   "Χάλασε…",
+   "Μπορείτε να φωνάξετε…;",
+   "Χρειάζεται να έρθει…",
+   "Ποιος θα πληρώσει…;"
+  ],
+  "explain": {
+   "en": "Cover all four points. Stay polite with εσείς even when you disagree.",
+   "tr": "Dört maddeyi de söyle. Karşı çıkarken bile εσείς ile kibar kal."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b1-05",
+   "by": "opus-draft"
+  }
+ }
+]

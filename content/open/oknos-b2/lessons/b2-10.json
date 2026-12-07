@@ -1,0 +1,945 @@
+{
+  "id": "oknos-b2.b2-10",
+  "curriculum": "oknos-b2",
+  "stage": "b2-10",
+  "level": "B2",
+  "title": {
+    "tr": "Sanata adanmış hayatlar: insanları betimlemek ve metni düzenlemek",
+    "en": "Lives in art: describing people and organising a text"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde bir sanatçı portresi okuyacak, sanatçının neden resme başladığını anlatacak, insanları canlı karakter kelimeleriyle betimleyecek ve birini bir sergiye davet edeceksin.\n\nAnahtar nokta: iyi bir metnin yol işaretleri vardır. *Καταρχάς, στη συνέχεια, συνεπώς, τέλος* okura bir fikrin öncekine nasıl bağlandığını gösterir.",
+          "en": "In this chapter you will read an artist's profile, explain why the artist started painting, describe people with vivid character words and invite someone to an exhibition.\n\nThe key point: a good text has signposts. *Καταρχάς, στη συνέχεια, συνεπώς, τέλος* show the reader how each idea connects to the one before."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Okumadan önce düşün ve yüksek sesle cevap ver:\n*Ποιον καλλιτέχνη θαυμάζεις και γιατί;*\n*Θα άλλαζες δουλειά στα πενήντα σου;*\n*Πότε πήγες τελευταία φορά σε μια έκθεση;*",
+          "en": "Before you read, think and answer aloud:\n*Ποιον καλλιτέχνη θαυμάζεις και γιατί;*\n*Θα άλλαζες δουλειά στα πενήντα σου;*\n*Πότε πήγες τελευταία φορά σε μια έκθεση;*"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Fırçalı balıkçı",
+        "en": "The fisherman with a brush"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bir kültür sitesinde Midillili bir ressamın portresi yayımlanmış. Dinle, sonra oku. [[ψαροχώρι]] balıkçı köyü, [[εργαστήρι]] atölye, [[σχεδιάζω]] eskiz çizmek, [[καπετάνιος]] kaptan, [[γοργόνα]] denizkızı, [[ρυτίδα]] kırışık, [[σχολή]] burada «sanat akımı, ekol» demek. *Ο πιο γνωστός* (en tanınmış) şimdilik bildiğin kalıp; karşılaştırmanın tamamı B2 · 11 bölümünde.",
+          "en": "A cultural website has published the profile of a painter from Lesvos. Listen, then read. [[ψαροχώρι]] is a fishing village, [[εργαστήρι]] a studio, [[σχεδιάζω]] to sketch, [[καπετάνιος]] a captain, [[γοργόνα]] a mermaid, [[ρυτίδα]] a wrinkle, and [[σχολή]] here means a school of art. *Ο πιο γνωστός* (the best known) is the pattern you already know; the full system of comparison comes in B2 · 11."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Makalenin başlığı: «Denizden tuvale».",
+            "en": "The headline of the article: «From the sea to the canvas»."
+          },
+          "lines": [
+            {
+              "who": "Άρθρο",
+              "el": "Καταρχάς, λίγα λόγια για τον άνθρωπο. Ο Στρατής Καρανικόλας γεννήθηκε σε ένα ψαροχώρι της Λέσβου και μέχρι τα πενήντα του ήταν ψαράς. Σήμερα είναι ένας βραβευμένος καλλιτέχνης, ίσως ο πιο γνωστός ζωγράφος του νησιού.",
+              "tr": "Önce adamın kendisi hakkında birkaç söz. Stratis Karanikolas Midilli'de bir balıkçı köyünde doğdu ve elli yaşına kadar balıkçıydı. Bugün ödüllü bir sanatçı, belki de adanın en tanınmış ressamı.",
+              "en": "To begin with, a few words about the man. Stratis Karanikolas was born in a fishing village on Lesvos and was a fisherman until he was fifty. Today he is an award-winning artist, perhaps the best-known painter on the island."
+            },
+            {
+              "who": "Άρθρο",
+              "el": "Η μέρα του αρχίζει στις πέντε. Υπναράς δεν ήταν ποτέ. Πίνει έναν βαρύ καφέ, κατεβαίνει στο λιμάνι και σχεδιάζει τους παλιούς του συναδέλφους την ώρα που καθαρίζουν τα δίχτυα. Στη συνέχεια γυρίζει στο εργαστήρι του και δουλεύει ως το μεσημέρι.",
+              "tr": "Günü saat beşte başlıyor. Hiçbir zaman uykucu olmadı. Sert bir kahve içiyor, limana iniyor ve ağlarını temizleyen eski meslektaşlarının eskizlerini çiziyor. Ardından atölyesine dönüp öğlene kadar çalışıyor.",
+              "en": "His day starts at five. He has never been a sleepyhead. He drinks a strong coffee, goes down to the harbour and sketches his old workmates while they clean the nets. Then he goes back to his studio and works until midday."
+            },
+            {
+              "who": "Άρθρο",
+              "el": "Πώς άρχισαν όλα; Πριν από δεκατέσσερα χρόνια ένα πρόβλημα στη μέση τον ανάγκασε να αφήσει τη βάρκα. Για μήνες καθόταν στο σπίτι. Τότε βρήκε τις μπογιές της κόρης του και ζωγράφισε έναν γέρο καπετάνιο πάνω σε ένα παλιό ξύλο. «Το κίνητρό μου δεν ήταν να γίνω καλλιτέχνης», εξηγεί. «Ήθελα να μη χαθούν αυτά τα πρόσωπα».",
+              "tr": "Her şey nasıl başladı? On dört yıl önce bel rahatsızlığı onu kayığı bırakmaya zorladı. Aylarca evde oturdu. Sonra kızının boyalarını buldu ve eski bir tahtanın üzerine yaşlı bir kaptanın resmini yaptı. «Beni buna iten şey sanatçı olmak değildi» diye açıklıyor. «Bu yüzler kaybolmasın istiyordum.»",
+              "en": "How did it all begin? Fourteen years ago a back problem forced him to give up his boat. For months he sat at home. Then he found his daughter's paints and painted an old captain on a piece of old wood. «My motive was not to become an artist,» he explains. «I didn't want these faces to be lost.»"
+            },
+            {
+              "who": "Άρθρο",
+              "el": "Στο χωριό τον ξέρουν ως μεγάλο παραμυθά. Όσο ζωγραφίζει κάποιον, του λέει ιστορίες για γοργόνες και τεράστια ψάρια. Αντίθετα, όταν δουλεύει μόνος, δεν λέει λέξη. Επιπλέον, είναι πολύ ακριβής: κάθε ρυτίδα μπαίνει στη θέση της.",
+              "tr": "Köyde onu büyük bir masalcı olarak tanırlar. Birinin resmini yaparken ona denizkızları ve dev balıklar üzerine hikâyeler anlatır. Buna karşılık yalnız çalışırken ağzını açmaz. Üstelik çok titizdir: her kırışık yerli yerine oturur.",
+              "en": "In the village he is known as a great storyteller. While he paints someone, he tells them tales of mermaids and enormous fish. When he works alone, by contrast, he doesn't say a word. What is more, he is very precise: every wrinkle goes in its place."
+            },
+            {
+              "who": "Άρθρο",
+              "el": "Τα έργα του έχουν βαθιά χρώματα και δίνουν μια συνεχή αίσθηση κίνησης. Δεν σπούδασε ποτέ ζωγραφική. Συνεπώς, δεν ακολουθεί σχολές ούτε κανόνες. Το παράξενο είναι ότι αυτό ακριβώς αρέσει στο κοινό.",
+              "tr": "Eserlerinde derin renkler var ve sürekli bir hareket duygusu veriyorlar. Hiç resim eğitimi almadı. Dolayısıyla ne akımlara ne de kurallara bağlı kalıyor. İşin tuhafı, izleyicinin hoşuna giden de tam olarak bu.",
+              "en": "His works have deep colours and give a constant sense of movement. He never studied painting. Consequently, he follows neither schools nor rules. The strange thing is that this is exactly what the public likes."
+            },
+            {
+              "who": "Άρθρο",
+              "el": "Τέλος, μια καλή είδηση: η έκθεσή του «Οι άνθρωποι του λιμανιού» ανοίγει αυτό το Σάββατο στη Μυτιλήνη. Το ταλέντο του άργησε να φανεί, αλλά το πάθος του δεν κρύβεται.",
+              "tr": "Son olarak iyi bir haber: «Limanın İnsanları» adlı sergisi bu cumartesi Midilli şehrinde açılıyor. Yeteneği geç ortaya çıktı, ama tutkusu gizlenecek gibi değil.",
+              "en": "Finally, some good news: his exhibition «The People of the Harbour» opens this Saturday in Mytilene. His talent was slow to show itself, but there is no hiding his passion."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Makaleyi iki arkadaş okumuş. [[μαντίλι]] başörtüsü, [[ανακούφιση]] rahatlama, [[θάρρος]] cesaret, [[ασταμάτητα]] durmadan demek; [[υποτίθεται]] ότι… «güya, sözde…» anlamına gelir. *Μακάρι να μπορούσα, αλλά…* (keşke gelebilseydim ama…) nazik bir ret kalıbı; *μακάρι* konusu B2 · 12 bölümünde.",
+          "en": "Two friends have read the article. [[μαντίλι]] is a headscarf, [[ανακούφιση]] relief, [[θάρρος]] courage, [[ασταμάτητα]] non-stop; [[υποτίθεται]] ότι… means «is supposed to…». *Μακάρι να μπορούσα, αλλά…* (I wish I could, but…) is a set phrase for refusing politely; *μακάρι* comes in B2 · 12."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Atina'da bir kafede Hara, telefonundaki makaleyi Emre'ye gösteriyor. Hara'nın teyzesi Midilli'de yaşıyor.",
+            "en": "In a café in Athens, Chara shows Emre the article on her phone. Chara has an aunt who lives in Mytilene."
+          },
+          "lines": [
+            {
+              "who": "Χαρά",
+              "el": "Διάβασες για τον ψαρά που έγινε ζωγράφος;",
+              "tr": "Ressam olan balıkçıyla ilgili yazıyı okudun mu?",
+              "en": "Did you read about the fisherman who became a painter?"
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Το διάβασα. Με εντυπωσίασε το ότι άρχισε στα πενήντα. Τι θάρρος!",
+              "tr": "Okudum. Elli yaşında başlamış olması beni etkiledi. Ne cesaret!",
+              "en": "I did. What impressed me is that he started at fifty. What courage!"
+            },
+            {
+              "who": "Χαρά",
+              "el": "Εμένα με άγγιξε το πορτρέτο της γριάς με το μαύρο μαντίλι. Κοιτάζει προς τα πάνω, σαν να ρωτάει τον ουρανό τι καιρό θα κάνει.",
+              "tr": "Beni ise siyah başörtülü yaşlı kadının portresi duygulandırdı. Sanki gökyüzüne havanın nasıl olacağını soruyormuş gibi yukarı bakıyor.",
+              "en": "What touched me was the portrait of the old woman in the black headscarf. She is looking upwards, as if asking the sky what the weather will do."
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Έτσι ακριβώς κοιτούσε και η γιαγιά μου στο Αϊβαλί. Τη θυμήθηκα αμέσως.",
+              "tr": "Ayvalık'taki büyükannem de tam böyle bakardı. Hemen aklıma geldi.",
+              "en": "That is exactly how my grandmother in Ayvalık used to look. I thought of her at once."
+            },
+            {
+              "who": "Χαρά",
+              "el": "Άκου… έχω δύο προσκλήσεις για τα εγκαίνια το Σάββατο. Δεν ξέρω αν σε ενδιαφέρει, αλλά… μήπως θα ήθελες να έρθεις;",
+              "tr": "Bak… cumartesi günkü açılış için iki davetiyem var. İlgini çeker mi bilmem ama… gelmek ister miydin acaba?",
+              "en": "Listen… I have two invitations to the opening on Saturday. I don't know if you're interested, but… would you perhaps like to come?"
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Μακάρι να μπορούσα, αλλά το Σάββατο δουλεύω ως τις τρεις.",
+              "tr": "Keşke gelebilsem, ama cumartesi üçe kadar çalışıyorum.",
+              "en": "I wish I could, but on Saturday I'm working until three."
+            },
+            {
+              "who": "Χαρά",
+              "el": "Υπάρχει πτήση στις πέντε και τα εγκαίνια αρχίζουν στις οκτώ. Προλαβαίνουμε άνετα!",
+              "tr": "Saat beşte uçak var, açılış da sekizde başlıyor. Rahat rahat yetişiriz!",
+              "en": "There's a flight at five and the opening starts at eight. We have plenty of time!"
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Δεν ξέρω… Στα εγκαίνια όλοι μιλάνε ασταμάτητα, κι εγώ κουράζομαι με τους πολυλογάδες.",
+              "tr": "Bilmiyorum… Açılışlarda herkes durmadan konuşur, ben de gevezelerden yorulurum.",
+              "en": "I don't know… At openings everyone talks non-stop, and chatterboxes tire me out."
+            },
+            {
+              "who": "Χαρά",
+              "el": "Έλα τώρα! Θα μας φιλοξενήσει η θεία μου η Μυρσίνη, η πιο μεγάλη φωνακλού του νησιού. Δεν θα προλάβεις να βαρεθείς.",
+              "tr": "Hadi ama! Bizi adanın en yaygaracı kadını, teyzem Mirsini ağırlayacak. Sıkılmaya vaktin olmayacak.",
+              "en": "Oh, come on! We'll be staying with my aunt Myrsini, the biggest loudmouth on the island. You won't have time to get bored."
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Συγγνώμη που σε διακόπτω, αλλά αυτό υποτίθεται ότι θα με πείσει;",
+              "tr": "Kusura bakma, sözünü kesiyorum ama… güya bu mu beni ikna edecek?",
+              "en": "Sorry to interrupt, but is that supposed to convince me?"
+            },
+            {
+              "who": "Χαρά",
+              "el": "Μια στιγμή, δεν έχω τελειώσει. Ο ανιψιός του ζωγράφου συνέθεσε μουσική ειδικά για τη βραδιά. Πρέπει οπωσδήποτε να την ακούσεις!",
+              "tr": "Bir saniye, daha bitirmedim. Ressamın yeğeni bu akşam için özel bir müzik bestelemiş. Mutlaka dinlemelisin!",
+              "en": "Just a moment, I haven't finished. The painter's nephew has composed music especially for the evening. You absolutely have to hear it!"
+            },
+            {
+              "who": "Εμρέ",
+              "el": "Καλά, με έπεισες. Θα έρθω με μεγάλη χαρά. Ευχαριστώ για την πρόσκληση!",
+              "tr": "Peki, ikna ettin. Seve seve gelirim. Davet için teşekkürler!",
+              "en": "All right, you've convinced me. I'd be delighted to come. Thanks for inviting me!"
+            },
+            {
+              "who": "Χαρά",
+              "el": "Τι ανακούφιση! Μόνη μου δεν θα πήγαινα.",
+              "tr": "Oh, içim rahatladı! Tek başıma gitmezdim.",
+              "en": "What a relief! I wouldn't have gone on my own."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Davet etmek, kabul etmek, reddetmek ve sohbette sözü yönetmek için:",
+          "en": "For inviting, accepting, refusing and managing the conversation:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Μήπως θα ήθελες να πάμε μαζί στην έκθεση;",
+              "tr": "Sergiye birlikte gitmek ister miydin acaba?",
+              "en": "Would you perhaps like to go to the exhibition together?",
+              "note": {
+                "tr": "çekingen davet",
+                "en": "a hesitant invitation"
+              }
+            },
+            {
+              "el": "Πρέπει οπωσδήποτε να έρθεις, δεν δέχομαι «όχι»!",
+              "tr": "Mutlaka gelmelisin, «hayır» kabul etmiyorum!",
+              "en": "You simply must come, I won't take no for an answer!",
+              "note": {
+                "tr": "ısrarlı davet",
+                "en": "an insistent invitation"
+              }
+            },
+            {
+              "el": "Με μεγάλη μου χαρά!",
+              "tr": "Seve seve!",
+              "en": "With great pleasure!",
+              "note": {
+                "tr": "kabul",
+                "en": "accepting"
+              }
+            },
+            {
+              "el": "Μακάρι να μπορούσα, αλλά έχω ήδη κανονίσει κάτι.",
+              "tr": "Keşke gelebilsem, ama başka bir planım var.",
+              "en": "I wish I could, but I've already arranged something.",
+              "note": {
+                "tr": "nazik ret",
+                "en": "refusing politely"
+              }
+            },
+            {
+              "el": "Αλήθεια; Και μετά τι έγινε;",
+              "tr": "Sahi mi? Sonra ne oldu?",
+              "en": "Really? And then what happened?",
+              "note": {
+                "tr": "dinlediğini göstermek",
+                "en": "showing you are listening"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metne göre:",
+          "en": "According to the text:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch10-q-motive",
+            "oknos-b2/ch10-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "-ύς, -ιά, -ύ sıfatları: βαθύς, βαθιά, βαθύ",
+        "en": "Adjectives in -ύς, -ιά, -ύ: βαθύς, βαθιά, βαθύ"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metinde *έναν **βαρύ** καφέ* ve ***βαθιά** χρώματα* gördün. Bu sıfatlarda erilin ve nötrün temel biçimleri **υ** ile yazılır (*βαθύς, βαθύ*). Dişilde, çoğulda ve tamlayan hâlinde (*του, της, των*) ise **ι** gelir: *βαθιά, βαθιοί, βαθιού*. Bu *ι* ayrı bir hece değildir: *βα-θιά*.\n\nAynı gruptan: *βαρύς* (ağır), *μακρύς* (uzun), *φαρδύς* (geniş, bol), *πλατύς* (enli), *ελαφρύς* (hafif). Zarf nötr çoğulla aynıdır: *κοιμάται βαθιά*.",
+          "en": "In the text you saw *έναν **βαρύ** καφέ* and ***βαθιά** χρώματα*. In these adjectives the basic masculine and neuter forms are spelled with **υ** (*βαθύς, βαθύ*). The feminine, the plural and the genitive have **ι**: *βαθιά, βαθιοί, βαθιού*. This *ι* is not a syllable of its own: *βα-θιά*.\n\nThe same group: *βαρύς* (heavy), *μακρύς* (long), *φαρδύς* (wide, loose), *πλατύς* (broad), *ελαφρύς* (light). The adverb is the same as the neuter plural: *κοιμάται βαθιά*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "ο",
+            "η",
+            "το"
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın",
+                "en": "nominative"
+              },
+              "βαθύς",
+              "βαθιά",
+              "βαθύ"
+            ],
+            [
+              {
+                "tr": "tamlayan",
+                "en": "genitive"
+              },
+              "βαθιού",
+              "βαθιάς",
+              "βαθιού"
+            ],
+            [
+              {
+                "tr": "belirtme",
+                "en": "accusative"
+              },
+              "βαθύ",
+              "βαθιά",
+              "βαθύ"
+            ],
+            [
+              {
+                "tr": "çoğul yalın",
+                "en": "plural nom."
+              },
+              "βαθιοί",
+              "βαθιές",
+              "βαθιά"
+            ],
+            [
+              {
+                "tr": "çoğul tamlayan",
+                "en": "plural gen."
+              },
+              "βαθιών",
+              "βαθιών",
+              "βαθιών"
+            ],
+            [
+              {
+                "tr": "çoğul belirtme",
+                "en": "plural acc."
+              },
+              "βαθιούς",
+              "βαθιές",
+              "βαθιά"
+            ]
+          ],
+          "note": {
+            "tr": "Resmî dilde birkaç sıfatın dişili *-εία* olur ve kalıplarda yaşar: *ευθεία γραμμή* (düz çizgi), *με την ευρεία έννοια* (geniş anlamda).",
+            "en": "In formal Greek a few adjectives have a feminine in *-εία*, which lives on in fixed phrases: *ευθεία γραμμή* (a straight line), *με την ευρεία έννοια* (in the broad sense)."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Τα νερά στο λιμάνι είναι βαθιά.",
+              "tr": "Limandaki sular derin.",
+              "en": "The water in the harbour is deep."
+            },
+            {
+              "el": "Μου αρέσουν οι βαθιές σκιές στα πορτρέτα του.",
+              "tr": "Portrelerindeki koyu gölgeleri seviyorum.",
+              "en": "I like the deep shadows in his portraits."
+            },
+            {
+              "el": "Ο ήχος της βαριάς πόρτας ξύπνησε όλο το σπίτι.",
+              "tr": "Ağır kapının sesi bütün evi uyandırdı.",
+              "en": "The sound of the heavy door woke the whole house."
+            },
+            {
+              "el": "Έχει μακριά μαλλιά και φοράει φαρδιές μπλούζες.",
+              "tr": "Uzun saçlı ve bol bluzlar giyiyor.",
+              "en": "She has long hair and wears loose tops."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "-ής, -ές sıfatları: δημοφιλής, ακριβής, συνεχής",
+        "en": "Adjectives in -ής, -ές: δημοφιλής, ακριβής, συνεχής"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu sıfatlar yazı dilinden gelir ama çok sık kullanılır. **Eril ve dişil aynıdır**: *ο δημοφιλής ζωγράφος, η δημοφιλής ζωγράφος*. Yalnız nötr farklıdır: *το δημοφιλές έργο*.\n\nÇok işine yarayacaklar: *ακριβής* (kesin, dakik), *συνεχής* (sürekli), *ασφαλής* (güvenli), *σαφής* (açık, net), *ειλικρινής* (dürüst), *διεθνής* (uluslararası). Zarfları **-ώς** ile biter: *ακριβώς, συνεχώς, σαφώς*.",
+          "en": "These adjectives come from the learned language but are very common. **Masculine and feminine are the same**: *ο δημοφιλής ζωγράφος, η δημοφιλής ζωγράφος*. Only the neuter differs: *το δημοφιλές έργο*.\n\nVery useful ones: *ακριβής* (exact, punctual), *συνεχής* (constant), *ασφαλής* (safe), *σαφής* (clear), *ειλικρινής* (sincere), *διεθνής* (international). Their adverbs end in **-ώς**: *ακριβώς, συνεχώς, σαφώς*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "ο / η",
+            "το",
+            "οι",
+            "τα"
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın",
+                "en": "nominative"
+              },
+              "δημοφιλής",
+              "δημοφιλές",
+              "δημοφιλείς",
+              "δημοφιλή"
+            ],
+            [
+              {
+                "tr": "tamlayan",
+                "en": "genitive"
+              },
+              "δημοφιλούς",
+              "δημοφιλούς",
+              "δημοφιλών",
+              "δημοφιλών"
+            ],
+            [
+              {
+                "tr": "belirtme",
+                "en": "accusative"
+              },
+              "δημοφιλή",
+              "δημοφιλές",
+              "δημοφιλείς",
+              "δημοφιλή"
+            ]
+          ],
+          "note": {
+            "tr": "Birkaç sıfatta vurgu gövdededir ve nötr tekilde bir hece geri gider: *ο συνήθης* (alışılmış), *το σύνηθες*.",
+            "en": "A few of these are stressed on the stem, and the stress moves back in the neuter singular: *ο συνήθης* (usual), *το σύνηθες*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Το πορτρέτο του καφετζή είναι το πιο δημοφιλές έργο της έκθεσης.",
+              "tr": "Kahvecinin portresi serginin en popüler eseri.",
+              "en": "The portrait of the coffee-house keeper is the most popular work in the exhibition."
+            },
+            {
+              "el": "Δεν έχουμε ακριβή στοιχεία για τα πρώτα του έργα.",
+              "tr": "İlk eserleri hakkında kesin bilgimiz yok.",
+              "en": "We have no exact information about his first works."
+            },
+            {
+              "el": "Τα έργα των δημοφιλών ζωγράφων πουλιούνται γρήγορα.",
+              "tr": "Popüler ressamların eserleri çabuk satılıyor.",
+              "en": "The works of popular painters sell quickly."
+            },
+            {
+              "el": "Η Μυρσίνη είναι ειλικρινής: λέει ακριβώς αυτό που σκέφτεται.",
+              "tr": "Mirsini dürüsttür: aklından geçeni aynen söyler.",
+              "en": "Myrsini is sincere: she says exactly what she thinks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Karakter kelimeleri: -άς, -ού, -άδικο",
+        "en": "Character words: -άς, -ού, -άδικο"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Huy ve alışkanlık anlatan bazı gündelik kelimelerin üç biçimi vardır: erkek için **-άς**, kadın için **-ού**, çocuk, hayvan ya da nesne için **-άδικο**. Hem sıfat hem isim gibi kullanılırlar. Tonları samimi, çoğu zaman şakacı ya da hafif eleştireldir; resmî yazıya uymazlar.\n\nDikkat: B2 · 1 bölümündeki *ψαράδικο* bir dükkândı. Buradaki *φωνακλάδικο* ise birini betimler: *ένα φωνακλάδικο παιδί*.",
+          "en": "Some everyday words for character and habits have three forms: **-άς** for a man, **-ού** for a woman, **-άδικο** for a child, an animal or a thing. They work both as adjectives and as nouns. Their tone is informal, often joking or slightly critical, so they do not suit formal writing.\n\nCareful: *ψαράδικο* in B2 · 1 was a shop. *Φωνακλάδικο* here describes someone: *ένα φωνακλάδικο παιδί*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "ο",
+            "η",
+            "το"
+          ],
+          "rows": [
+            [
+              {
+                "tr": "yalın",
+                "en": "nominative"
+              },
+              "φωνακλάς",
+              "φωνακλού",
+              "φωνακλάδικο"
+            ],
+            [
+              {
+                "tr": "tamlayan",
+                "en": "genitive"
+              },
+              "φωνακλά",
+              "φωνακλούς",
+              "φωνακλάδικου"
+            ],
+            [
+              {
+                "tr": "belirtme",
+                "en": "accusative"
+              },
+              "φωνακλά",
+              "φωνακλού",
+              "φωνακλάδικο"
+            ],
+            [
+              {
+                "tr": "çoğul yalın, belirtme",
+                "en": "plural nom., acc."
+              },
+              "φωνακλάδες",
+              "φωνακλούδες",
+              "φωνακλάδικα"
+            ],
+            [
+              {
+                "tr": "çoğul tamlayan",
+                "en": "plural gen."
+              },
+              "φωνακλάδων",
+              "φωνακλούδων",
+              "φωνακλάδικων"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Aynı aileden",
+            "en": "From the same family"
+          },
+          "head": [
+            "ο",
+            "η",
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              "πολυλογάς",
+              "πολυλογού",
+              {
+                "tr": "geveze",
+                "en": "chatterbox"
+              }
+            ],
+            [
+              "παραμυθάς",
+              "παραμυθού",
+              {
+                "tr": "masalcı, palavracı",
+                "en": "storyteller, fibber"
+              }
+            ],
+            [
+              "υπναράς",
+              "υπναρού",
+              {
+                "tr": "uykucu",
+                "en": "sleepyhead"
+              }
+            ],
+            [
+              "καβγατζής",
+              "καβγατζού",
+              {
+                "tr": "kavgacı",
+                "en": "quarrelsome person"
+              }
+            ],
+            [
+              "μερακλής",
+              "μερακλού",
+              {
+                "tr": "işini zevkle, özenle yapan",
+                "en": "one who does things with loving care"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "*-τζής* ve *-λής* ile bitenler *-ήδες* ve *-ίδικο* alır: *οι καβγατζήδες, το καβγατζίδικο*.",
+            "en": "Words in *-τζής* and *-λής* take *-ήδες* and *-ίδικο*: *οι καβγατζήδες, το καβγατζίδικο*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Η θεία μου είναι μεγάλη φωνακλού, αλλά έχει χρυσή καρδιά.",
+              "tr": "Teyzem çok yaygaracıdır ama altın gibi kalbi vardır.",
+              "en": "My aunt is a real loudmouth, but she has a heart of gold."
+            },
+            {
+              "el": "Στο καφενείο κάθονται δύο πολυλογάδες που δεν αφήνουν κανέναν να μιλήσει.",
+              "tr": "Kahvede kimseyi konuşturmayan iki geveze oturuyor.",
+              "en": "Two chatterboxes sit in the coffee house and let nobody else speak."
+            },
+            {
+              "el": "Το εγγονάκι του Στρατή είναι πολύ φωνακλάδικο.",
+              "tr": "Stratis'in küçük torunu çok yaygaracı.",
+              "en": "Stratis's little grandchild is very noisy."
+            },
+            {
+              "el": "Ο Στρατής είναι μερακλής: φτιάχνει μόνος του και τις κορνίζες.",
+              "tr": "Stratis işini özene bezene yapar: çerçeveleri bile kendisi yapar.",
+              "en": "Stratis takes loving care over his work: he even makes the frames himself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Artikel her şeyi isim yapar",
+        "en": "The article turns words into nouns"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Yunancada artikel bir sıfatı, bir zarfı, hatta bütün bir cümleciği isme çevirir. *Οι νέοι* gençler, *το αύριο* yarın, yani gelecek demektir. Metindeki ***Το παράξενο** είναι ότι…* cümlesi «işin tuhafı…» anlamına gelir. *Πράγμα* eklemene gerek yoktur.\n\nZarf isim olunca hiç çekilmez. Artikel ile isim arasına da girebilir ve yine değişmez: *το πάνω μέρος, ο πάνω όροφος, τα γύρω χωριά*. Yön için **προς τα** + zarf kullanılır: *προς τα πάνω*.",
+          "en": "In Greek the article can turn an adjective, an adverb or even a whole clause into a noun. *Οι νέοι* are young people, *το αύριο* is tomorrow, the future. ***Το παράξενο** είναι ότι…* in the text means «the strange thing is…». There is no need to add *πράγμα*.\n\nAn adverb used as a noun never changes its form. It can also stand between the article and a noun, still unchanged: *το πάνω μέρος, ο πάνω όροφος, τα γύρω χωριά*. For direction use **προς τα** + adverb: *προς τα πάνω*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "neyden",
+              "en": "made from"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            },
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "sıfat (kişiler)",
+                "en": "adjective (people)"
+              },
+              "οι νέοι",
+              {
+                "tr": "gençler",
+                "en": "young people"
+              }
+            ],
+            [
+              {
+                "tr": "sıfat (fikir)",
+                "en": "adjective (idea)"
+              },
+              "το ωραίο",
+              {
+                "tr": "güzel olan, güzel yanı",
+                "en": "the beautiful thing"
+              }
+            ],
+            [
+              {
+                "tr": "zarf",
+                "en": "adverb"
+              },
+              "το αύριο",
+              {
+                "tr": "yarın, gelecek",
+                "en": "tomorrow, the future"
+              }
+            ],
+            [
+              {
+                "tr": "artikel + zarf + isim",
+                "en": "article + adverb + noun"
+              },
+              "το πάνω μέρος",
+              {
+                "tr": "üst kısım",
+                "en": "the upper part"
+              }
+            ],
+            [
+              {
+                "tr": "yön",
+                "en": "direction"
+              },
+              "προς τα πάνω",
+              {
+                "tr": "yukarı doğru",
+                "en": "upwards"
+              }
+            ],
+            [
+              {
+                "tr": "cümlecik",
+                "en": "clause"
+              },
+              "το ότι ήρθες",
+              {
+                "tr": "gelmen, gelmiş olman",
+                "en": "the fact that you came"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "*Οι νέοι* «gençler», *τα νέα* ise «haberler» demektir.",
+            "en": "*Οι νέοι* are «young people», but *τα νέα* is «the news»."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Το ωραίο με τα έργα του είναι ότι δείχνουν απλούς ανθρώπους.",
+              "tr": "Eserlerinin güzel yanı, sıradan insanları göstermeleri.",
+              "en": "The lovely thing about his works is that they show ordinary people."
+            },
+            {
+              "el": "Οι νέοι του χωριού τον θαυμάζουν.",
+              "tr": "Köyün gençleri ona hayran.",
+              "en": "The young people of the village admire him."
+            },
+            {
+              "el": "Ο Στρατής ζει για το σήμερα, όχι για το αύριο.",
+              "tr": "Stratis bugün için yaşıyor, yarın için değil.",
+              "en": "Stratis lives for today, not for tomorrow."
+            },
+            {
+              "el": "Το εργαστήρι είναι στον πάνω όροφο: ανεβαίνεις και προχωράς προς τα δεξιά.",
+              "tr": "Atölye üst katta: yukarı çıkıp sağa doğru ilerliyorsun.",
+              "en": "The studio is on the upper floor: you go up and walk on to the right."
+            },
+            {
+              "el": "Με το να ζωγραφίζει τους γείτονες, κρατάει ζωντανή τη μνήμη του χωριού.",
+              "tr": "Komşularını resmederek köyün hafızasını canlı tutuyor.",
+              "en": "By painting the neighbours, he keeps the village's memory alive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Metnin yol işaretleri",
+        "en": "Signposts in a text"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Makaleye yeniden bak: *Καταρχάς… Στη συνέχεια… Αντίθετα… Επιπλέον… Συνεπώς… Τέλος*. Bu **söylem belirleyicileri** cümleleri birbirine bağlar ve okura yolu gösterir. Çoğunlukla cümlenin başında gelir ve ardından virgül konur.\n\nBir sonuca varırken önce kanıtı ver, sonra *συνεπώς* de. Sohbette aynı işi daha rahat bir ifade olan *γι' αυτό* yapar.",
+          "en": "Look at the article again: *Καταρχάς… Στη συνέχεια… Αντίθετα… Επιπλέον… Συνεπώς… Τέλος*. These **discourse markers** link sentences and show the reader the way. They usually open the sentence and are followed by a comma.\n\nTo draw a conclusion, give the evidence first and then say *συνεπώς*. In conversation the more relaxed *γι' αυτό* does the same job."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "görevi",
+              "en": "job"
+            },
+            {
+              "tr": "ifade",
+              "en": "marker"
+            },
+            {
+              "tr": "anlamı",
+              "en": "meaning"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "başlamak",
+                "en": "to start"
+              },
+              "καταρχάς",
+              {
+                "tr": "ilk olarak",
+                "en": "to begin with"
+              }
+            ],
+            [
+              {
+                "tr": "sırayı sürdürmek",
+                "en": "to go on"
+              },
+              "στη συνέχεια",
+              {
+                "tr": "ardından",
+                "en": "next"
+              }
+            ],
+            [
+              {
+                "tr": "eklemek",
+                "en": "to add"
+              },
+              "επιπλέον",
+              {
+                "tr": "üstelik",
+                "en": "moreover"
+              }
+            ],
+            [
+              {
+                "tr": "karşıtlık",
+                "en": "to contrast"
+              },
+              "αντίθετα",
+              {
+                "tr": "buna karşılık",
+                "en": "by contrast"
+              }
+            ],
+            [
+              {
+                "tr": "sonuç çıkarmak",
+                "en": "to draw a result"
+              },
+              "συνεπώς",
+              {
+                "tr": "dolayısıyla",
+                "en": "consequently"
+              }
+            ],
+            [
+              {
+                "tr": "bitirmek",
+                "en": "to finish"
+              },
+              "τέλος",
+              {
+                "tr": "son olarak",
+                "en": "finally"
+              }
+            ]
+          ],
+          "note": {
+            "tr": "*Τέλος* listedeki son maddeyi tanıtır. *Τελικά* ise «sonunda, neticede» demektir: *Τελικά, ο Εμρέ δέχτηκε.*",
+            "en": "*Τέλος* introduces the last item of a list. *Τελικά* means «in the end»: *Τελικά, ο Εμρέ δέχτηκε.*"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Καταρχάς, τα έργα του μιλούν για ανθρώπους που όλοι ξέρουμε.",
+              "tr": "İlk olarak, eserleri hepimizin tanıdığı insanları anlatıyor.",
+              "en": "To begin with, his works speak of people we all know."
+            },
+            {
+              "el": "Επιπλέον, οι τιμές είναι προσιτές.",
+              "tr": "Üstelik fiyatlar da uygun.",
+              "en": "Moreover, the prices are affordable."
+            },
+            {
+              "el": "Αντίθετα, στις μεγάλες γκαλερί λίγοι μπορούν να αγοράσουν κάτι.",
+              "tr": "Buna karşılık büyük galerilerde çok az kişi bir şey satın alabiliyor.",
+              "en": "In the big galleries, by contrast, few people can afford to buy anything."
+            },
+            {
+              "el": "Συνεπώς, δεν είναι περίεργο που η έκθεση έχει τόσο κόσμο.",
+              "tr": "Dolayısıyla serginin bu kadar kalabalık olmasına şaşmamalı.",
+              "en": "Consequently, it is no surprise that the exhibition draws such crowds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b2/ch09-kallitechnis",
+            "oknos-b2/ch10-zografos",
+            "oknos-b2/ch10-ergo",
+            "oknos-b2/ch02-portreto",
+            "oknos-b2/ch10-ekthesi",
+            "oknos-b2/ch10-egkainia",
+            "oknos-b2/ch10-prosklisi",
+            "oknos-b2/ch10-syntheto",
+            "oknos-b2/ch10-vravevmenos",
+            "oknos-b2/ch10-talento",
+            "oknos-b2/ch10-pathos",
+            "oknos-b2/ch10-thavmasmos",
+            "oknos-b2/ch10-kinitro",
+            "oknos-b2/ch10-dimofilis",
+            "oknos-b2/ch10-akrivis",
+            "oknos-b2/ch10-synechis",
+            "oknos-b2/ch10-vathys",
+            "oknos-b2/ch10-fonaklas",
+            "oknos-b2/ch10-polylogas",
+            "oknos-b2/ch10-paramythas",
+            "oknos-b2/ch10-ypnaras",
+            "oknos-b2/ch10-dichty",
+            "oknos-b2/ch10-katarchas",
+            "oknos-b2/ch10-synepos"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Tanıdık kelimeler.** *Καβγατζής* Türkçe *kavgacı*, *μερακλής* de *meraklı* kelimesinden gelir. Ama *μερακλής* «her şeyi bilmek isteyen» değildir; «kahve meraklısı» derkenki anlama yakındır: işinden ve keyfinden anlayan, her şeyi özenle yapan kişi.\n\n**Artikel = «olan».** Türkçede «kırmızı olanı», «zenginler», «gelmen» dediğin yerde Yunanca çoğu zaman artikel kullanır: *την κόκκινη, οι πλούσιοι, το ότι ήρθες*. Artikeli atlama.",
+          "en": "**The article does the work of «one» and «people».** Where English says *the red one* or *the rich*, Greek needs only the article and the adjective: *την κόκκινη, οι πλούσιοι*. Where English uses an *-ing* form as a noun, Greek can say *το να* + verb: *το να ζωγραφίζεις* (painting).\n\n**Borrowed from Turkish.** *Καβγατζής* comes from *kavgacı* and *μερακλής* from *meraklı*."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Dört tipik hata.**\n1. *Ακριβής* (kesin, dakik) ile *ακριβός* (pahalı) farklıdır.\n2. Dişil de *-ής* alır: *η δημοφιλής τραγουδίστρια*, *η δημοφιλή* değil.\n3. Vurgu sondadır: *δημοφιλής, συνεχής*.\n4. Dişil karakter kelimesi *-ού* ile biter: *η φωνακλού*.",
+          "en": "**Four typical mistakes.**\n1. *Ακριβής* (exact, punctual) is not *ακριβός* (expensive).\n2. The feminine keeps *-ής*: *η δημοφιλής τραγουδίστρια*, not *η δημοφιλή*.\n3. The stress is at the end: *δημοφιλής, συνεχής*.\n4. The feminine character word ends in *-ού*: *η φωνακλού*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda.** Okuma bölümünde bir metnin özetini kelime ya da ifadelerle tamamlarsın (7 boşluk). Önce özetin tamamını oku. Her boşlukta iki şeyi kontrol et: anlam metne uyuyor mu, biçim cümleye uyuyor mu (cins, sayı, hâl)? Bağlayıcı eksikse yönü bul: ekleme mi, karşıtlık mı, sonuç mu? Her seçeneği bir kez kullan ve kullandığının üstünü çiz.",
+          "en": "**In the exam.** In the reading paper you complete a summary of a text with words or phrases (7 gaps). Read the whole summary first. For each gap check two things: does the meaning match the text, and does the form fit the sentence (gender, number, case)? If a connector is missing, find its direction: addition, contrast or result? Use each option once and cross it out.",
+          "exam_task": "b2keg.reading.summary"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch10-try-ys",
+            "oknos-b2/ch10-try-is",
+            "oknos-b2/ch10-try-as",
+            "oknos-b2/ch10-try-article",
+            "oknos-b2/ch10-try-markers"
+          ]
+        }
+      ]
+    }
+  ]
+}

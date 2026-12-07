@@ -1,0 +1,1538 @@
+[
+ {
+  "id": "ch09-toichografia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η τοιχογραφία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "τοιχογραφία",
+  "en": "mural; wall painting",
+  "tr": "duvar resmi",
+  "example": {
+   "el": "Η τοιχογραφία πιάνει όλη την πλευρά του κτιρίου.",
+   "en": "The mural covers the whole side of the building.",
+   "tr": "Duvar resmi binanın bütün yan cephesini kaplıyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-gkrafiti",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το γκράφιτι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "γκράφιτι",
+  "en": "graffiti",
+  "tr": "grafiti",
+  "example": {
+   "el": "Το πρωί βρήκαμε ένα γκράφιτι στην πόρτα του γκαράζ.",
+   "en": "In the morning we found graffiti on the garage door.",
+   "tr": "Sabah garaj kapısında bir grafiti bulduk."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-moutzoura",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η μουτζούρα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "μουτζούρα",
+  "en": "scribble; smudge",
+  "tr": "karalama; leke",
+  "example": {
+   "el": "Αυτό δεν είναι σχέδιο, είναι μια μουτζούρα.",
+   "en": "That is not a drawing, it is a scribble.",
+   "tr": "Bu çizim değil, karalama."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-sprei",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το σπρέι",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "σπρέι",
+  "en": "spray; spray can",
+  "tr": "sprey",
+  "example": {
+   "el": "Χρειάζομαι ένα κόκκινο σπρέι για το πανό.",
+   "en": "I need a red spray can for the banner.",
+   "tr": "Pankart için kırmızı bir sprey boya lazım."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-bogia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η μπογιά",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "μπογιά",
+  "en": "paint; dye",
+  "tr": "boya",
+  "example": {
+   "el": "Η μπογιά στο παγκάκι δεν έχει στεγνώσει ακόμα.",
+   "en": "The paint on the bench has not dried yet.",
+   "tr": "Banktaki boya daha kurumadı."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-pinelo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το πινέλο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "πινέλο",
+  "en": "paintbrush",
+  "tr": "boya fırçası; resim fırçası",
+  "example": {
+   "el": "Πλύνε το πινέλο πριν αλλάξεις χρώμα.",
+   "en": "Wash the brush before you change colour.",
+   "tr": "Renk değiştirmeden önce fırçayı yıka."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-kallitechnis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο καλλιτέχνης",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "καλλιτέχνης",
+  "en": "artist (a woman: η καλλιτέχνιδα)",
+  "tr": "sanatçı (kadın için: η καλλιτέχνιδα)",
+  "example": {
+   "el": "Ο καλλιτέχνης μίλησε στους μαθητές για τη δουλειά του.",
+   "en": "The artist spoke to the pupils about his work.",
+   "tr": "Sanatçı öğrencilere işini anlattı."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-dimiourgima",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το δημιούργημα",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "δημιούργημα",
+  "en": "creation; work",
+  "tr": "eser; yaratı",
+  "example": {
+   "el": "Κάθε παιδί παρουσίασε το δημιούργημά του.",
+   "en": "Each child presented their creation.",
+   "tr": "Her çocuk kendi eserini tanıttı."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-apeikonizo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "απεικονίζω",
+  "pos": "verb",
+  "lemma": "απεικονίζω",
+  "en": "to depict; to portray",
+  "tr": "tasvir etmek; resmetmek",
+  "example": {
+   "el": "Ο πίνακας απεικονίζει ένα λιμάνι τον χειμώνα.",
+   "en": "The painting depicts a harbour in winter.",
+   "tr": "Tablo kışın bir limanı tasvir ediyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-empnefsi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η έμπνευση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "έμπνευση",
+  "en": "inspiration",
+  "tr": "ilham; esin",
+  "example": {
+   "el": "Βρίσκω έμπνευση όταν περπατάω δίπλα στη θάλασσα.",
+   "en": "I find inspiration when I walk by the sea.",
+   "tr": "Deniz kenarında yürürken ilham buluyorum."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-prototypia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η πρωτοτυπία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "πρωτοτυπία",
+  "en": "originality",
+  "tr": "özgünlük",
+  "example": {
+   "el": "Η επιτροπή βράβευσε την πρωτοτυπία της ιδέας.",
+   "en": "The committee gave a prize for the originality of the idea.",
+   "tr": "Jüri fikrin özgünlüğünü ödüllendirdi."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-aisthitiki",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η αισθητική",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "αισθητική",
+  "en": "aesthetics; the look and style of something",
+  "tr": "estetik",
+  "example": {
+   "el": "Οι νέες πινακίδες δεν ταιριάζουν με την αισθητική της παλιάς πόλης.",
+   "en": "The new signs do not match the look of the old town.",
+   "tr": "Yeni tabelalar eski şehrin estetiğine uymuyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-kritiki",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η κριτική",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "κριτική",
+  "en": "criticism; critique; review",
+  "tr": "eleştiri",
+  "example": {
+   "el": "Η έκθεση πήρε καλές κριτικές στις εφημερίδες.",
+   "en": "The exhibition got good reviews in the newspapers.",
+   "tr": "Sergi gazetelerde iyi eleştiriler aldı."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-koino",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το κοινό",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "κοινό",
+  "en": "the public; audience",
+  "tr": "halk; izleyici kitlesi",
+  "example": {
+   "el": "Το κοινό χειροκρότησε τους μουσικούς.",
+   "en": "The audience applauded the musicians.",
+   "tr": "İzleyiciler müzisyenleri alkışladı."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-ektheto",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "εκθέτω",
+  "pos": "verb",
+  "lemma": "εκθέτω",
+  "en": "to exhibit; to expose; to set out",
+  "tr": "sergilemek; maruz bırakmak; ortaya koymak",
+  "example": {
+   "el": "Φέτος η γειτόνισσά μου εκθέτει τα κεραμικά της στο δημαρχείο.",
+   "en": "This year my neighbour is exhibiting her ceramics at the town hall.",
+   "tr": "Bu yıl komşum seramiklerini belediye binasında sergiliyor."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-gkaleri",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η γκαλερί",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "γκαλερί",
+  "en": "art gallery",
+  "tr": "sanat galerisi",
+  "example": {
+   "el": "Άνοιξε μια καινούρια γκαλερί δίπλα στο λιμάνι.",
+   "en": "A new gallery has opened next to the port.",
+   "tr": "Limanın yanında yeni bir galeri açıldı."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-kinima",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το κίνημα",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "κίνημα",
+  "en": "movement (social or artistic); coup",
+  "tr": "akım; (toplumsal) hareket; darbe",
+  "example": {
+   "el": "Το κίνημα για περισσότερο πράσινο ξεκίνησε από μαθητές.",
+   "en": "The movement for more green space was started by pupils.",
+   "tr": "Daha fazla yeşil alan hareketini öğrenciler başlattı."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-perastikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο περαστικός",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "περαστικός",
+  "en": "passer-by (a woman: η περαστική)",
+  "tr": "yoldan geçen kimse (kadın için: η περαστική)",
+  "example": {
+   "el": "Ένας περαστικός μάς έδειξε τον δρόμο για το μουσείο.",
+   "en": "A passer-by showed us the way to the museum.",
+   "tr": "Yoldan geçen biri bize müzenin yolunu gösterdi."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-anonymos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ανώνυμος",
+  "pos": "adjective",
+  "lemma": "ανώνυμος",
+  "en": "anonymous",
+  "tr": "isimsiz; adı bilinmeyen",
+  "example": {
+   "el": "Λάβαμε ένα ανώνυμο γράμμα.",
+   "en": "We received an anonymous letter.",
+   "tr": "İsimsiz bir mektup aldık."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-paranomos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "παράνομος",
+  "pos": "adjective",
+  "lemma": "παράνομος",
+  "en": "illegal",
+  "tr": "yasa dışı",
+  "example": {
+   "el": "Το παρκάρισμα πάνω στο πεζοδρόμιο είναι παράνομο.",
+   "en": "Parking on the pavement is illegal.",
+   "tr": "Kaldırıma park etmek yasa dışıdır."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-adeia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η άδεια",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "άδεια",
+  "en": "permission; permit; leave",
+  "tr": "izin; ruhsat",
+  "example": {
+   "el": "Χρειάζεστε άδεια για να βάλετε τραπέζια στην πλατεία.",
+   "en": "You need a permit to put tables in the square.",
+   "tr": "Meydana masa koymak için izne ihtiyacınız var."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-epitrepo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "επιτρέπω",
+  "pos": "verb",
+  "lemma": "επιτρέπω",
+  "en": "to allow; to permit (επιτρέπεται: it is allowed)",
+  "tr": "izin vermek (επιτρέπεται: serbesttir)",
+  "example": {
+   "el": "Επιτρέπεται να φέρουμε τον σκύλο μας στο πάρκο;",
+   "en": "Are we allowed to bring our dog into the park?",
+   "tr": "Köpeğimizi parka getirmemize izin var mı?"
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-apagorevo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "απαγορεύω",
+  "pos": "verb",
+  "lemma": "απαγορεύω",
+  "en": "to forbid; to ban (απαγορεύεται: it is forbidden)",
+  "tr": "yasaklamak (απαγορεύεται: yasaktır)",
+  "example": {
+   "el": "Ο διευθυντής απαγόρευσε τα κινητά στην τάξη.",
+   "en": "The head teacher banned mobile phones in class.",
+   "tr": "Müdür sınıfta cep telefonlarını yasakladı."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-symvoulio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το συμβούλιο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "συμβούλιο",
+  "en": "council; board",
+  "tr": "meclis; kurul",
+  "example": {
+   "el": "Το δημοτικό συμβούλιο θα αποφασίσει την Πέμπτη.",
+   "en": "The municipal council will decide on Thursday.",
+   "tr": "Belediye meclisi perşembe günü karar verecek."
+  },
+  "rubric": {
+   "el": "Μαθαίνω τη λέξη.",
+   "en": "Learn the word.",
+   "tr": "Kelimeyi öğren."
+  },
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-q-proposal",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "rubric": {
+   "el": "Διαλέξτε τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seçin."
+  },
+  "prompt": {
+   "el": "Τι προτείνει η κυρία Χαραλάμπους;",
+   "en": "What does Ms Charalambous propose?",
+   "tr": "Haralambus Hanım ne öneriyor?"
+  },
+  "options": [
+   "Να σβηστεί αμέσως η τοιχογραφία, επειδή είναι παράνομη.",
+   "Να μείνει η τοιχογραφία έναν χρόνο και μετά να αποφασίσουν.",
+   "Να μεταφερθεί το έργο σε μια γκαλερί."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "She says «η τοιχογραφία θα μείνει για έναν χρόνο και μετά… θα αποφασίσουμε».",
+   "tr": "«η τοιχογραφία θα μείνει για έναν χρόνο και μετά… θα αποφασίσουμε» diyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "rubric": {
+   "el": "Σημειώστε ΣΩΣΤΟ ή ΛΑΘΟΣ σύμφωνα με το κείμενο.",
+   "en": "Mark TRUE or FALSE according to the text.",
+   "tr": "Metne göre DOĞRU ya da YANLIŞ işaretleyin."
+  },
+  "statements": [
+   {
+    "el": "Κάποιος από την οικογένεια του καλλιτέχνη δούλευε στο εργοστάσιο.",
+    "en": "Someone from the artist's family worked at the factory.",
+    "tr": "Sanatçının ailesinden biri fabrikada çalışmıştı.",
+    "answer": true
+   },
+   {
+    "el": "Η Μυρτώ πιστεύει ότι η τοιχογραφία και η μουτζούρα είναι το ίδιο πράγμα.",
+    "en": "Myrto believes that a mural and a scribble are the same thing.",
+    "tr": "Mirto duvar resmiyle karalamanın aynı şey olduğunu düşünüyor.",
+    "answer": false
+   },
+   {
+    "el": "Το εργοστάσιο ανήκει στον κύριο Παντελή.",
+    "en": "The factory belongs to Mr Pandelis.",
+    "tr": "Fabrika Pandelis Bey'e ait.",
+    "answer": false
+   }
+  ],
+  "explain": {
+   "en": "The artist writes that their grandmother was one of the factory women. Myrto says «άλλο η τοιχογραφία και άλλο η μουτζούρα». The factory «ανήκει στον δήμο».",
+   "tr": "Sanatçı büyükannesinin fabrika kadınlarından biri olduğunu yazıyor. Mirto «άλλο η τοιχογραφία και άλλο η μουτζούρα» diyor. Fabrika «ανήκει στον δήμο»."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-try-active",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τα κενά.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldurun."
+  },
+  "grammar": [
+   "verb.participle.active"
+  ],
+  "text": "Η Μυρτώ πέρασε όλο το απόγευμα {1} την τοιχογραφία. Ο Παντελής, {2} να μαλώσει με τους γείτονες, δεν είπε τίποτα. {3} στον δρόμο, πολλοί σηκώνουν το κεφάλι και κοιτάζουν τον τοίχο.",
+  "answer": {
+   "1": [
+    "φωτογραφίζοντας"
+   ],
+   "2": [
+    "μη θέλοντας"
+   ],
+   "3": [
+    "Περπατώντας"
+   ]
+  },
+  "options": {
+   "1": [
+    "φωτογραφίζοντας",
+    "φωτογραφίζωντας",
+    "φωτογραφισμένη"
+   ],
+   "2": [
+    "μη θέλοντας",
+    "δεν θέλοντας",
+    "μη θέλοντα"
+   ],
+   "3": [
+    "Περπατώντας",
+    "Περπατόντας",
+    "Περπατημένοι"
+   ]
+  },
+  "translation": {
+   "en": "Myrto spent the whole afternoon photographing the mural. Pandelis, not wanting to quarrel with the neighbours, said nothing. Walking along the street, many people raise their heads and look at the wall.",
+   "tr": "Mirto bütün öğleden sonrayı duvar resminin fotoğrafını çekerek geçirdi. Komşularla kavga etmek istemeyen Pandelis hiçbir şey demedi. Sokakta yürürken birçok kişi başını kaldırıp duvara bakıyor."
+  },
+  "explain": {
+   "en": "1: φωτογραφίζω is stressed on the stem, so -οντας with omicron. 2: the participle is negated with μη, never δεν, and it never changes. 3: περπατάω is stressed on the end, so -ώντας with omega.",
+   "tr": "1: φωτογραφίζω fiilinde vurgu gövdede, bu yüzden omikron ile -οντας. 2: ortaç δεν ile değil μη ile olumsuz yapılır ve hiç değişmez. 3: περπατάω fiilinde vurgu sonda, bu yüzden omega ile -ώντας."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-try-clitic",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τα κενά.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldurun."
+  },
+  "grammar": [
+   "verb.participle.active",
+   "syntax.clitic_order"
+  ],
+  "text": "Η Μυρτώ βρήκε μια παλιά φωτογραφία. {1}, κατάλαβε ποια είναι η γυναίκα της τοιχογραφίας. {2}, χτύπησε το κινητό της.",
+  "answer": {
+   "1": [
+    "Κοιτάζοντάς τη"
+   ],
+   "2": [
+    "Ενώ ζωγράφιζε"
+   ]
+  },
+  "options": {
+   "1": [
+    "Κοιτάζοντάς τη",
+    "Τη κοιτάζοντας",
+    "Κοιτάζοντας τη"
+   ],
+   "2": [
+    "Ενώ ζωγράφιζε",
+    "Ζωγραφίζοντας",
+    "Ζωγραφισμένη"
+   ]
+  },
+  "translation": {
+   "en": "Myrto found an old photograph. Looking at it, she understood who the woman in the mural is. While she was painting, her phone rang.",
+   "tr": "Mirto eski bir fotoğraf buldu. Ona bakınca duvar resmindeki kadının kim olduğunu anladı. O resim yaparken cep telefonu çaldı."
+  },
+  "explain": {
+   "en": "1: the pronoun (τη = the photograph) follows the participle, and κοιτάζοντας takes a second accent. 2: the phone rang, but Myrto was painting: the subjects differ, so a clause with ενώ is needed.",
+   "tr": "1: zamir (τη = fotoğraf) ortacın arkasına gelir ve κοιτάζοντας ikinci bir vurgu alır. 2: çalan telefon, resim yapan ise Mirto: özneler farklı olduğu için ενώ ile cümle gerekir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-try-passive",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τα κενά.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldurun."
+  },
+  "grammar": [
+   "verb.participle.passive"
+  ],
+  "text": "Στον τοίχο είναι {1} μια γυναίκα. Τα συνθήματα που ήταν {2} με σπρέι σβήστηκαν. Το κάπνισμα εδώ είναι {3}.",
+  "answer": {
+   "1": [
+    "ζωγραφισμένη"
+   ],
+   "2": [
+    "γραμμένα"
+   ],
+   "3": [
+    "απαγορευμένο"
+   ]
+  },
+  "options": {
+   "1": [
+    "ζωγραφισμένη",
+    "ζωγραφισμένο",
+    "ζωγραφίζοντας"
+   ],
+   "2": [
+    "γραμμένα",
+    "γραμμένοι",
+    "γραφμένα"
+   ],
+   "3": [
+    "απαγορευμένο",
+    "απαγορευμένη",
+    "απαγορεύοντας"
+   ]
+  },
+  "translation": {
+   "en": "A woman is painted on the wall. The slogans that were written in spray paint were erased. Smoking is forbidden here.",
+   "tr": "Duvara bir kadın resmedilmiş. Spreyle yazılmış sloganlar silindi. Burada sigara içmek yasaktır."
+  },
+  "explain": {
+   "en": "The -μένος participle agrees with its noun: γυναίκα (feminine), συνθήματα (neuter plural), κάπνισμα (neuter). φτ becomes μμ: γράφτηκε → γραμμένος.",
+   "tr": "-μένος ortacı isimle uyuşur: γυναίκα (dişil), συνθήματα (nötr çoğul), κάπνισμα (nötr). φτ, μμ olur: γράφτηκε → γραμμένος."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-try-tikos",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τα κενά.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldurun."
+  },
+  "grammar": [
+   "verb.participle.passive",
+   "clause.relative"
+  ],
+  "text": "Μετά από τόσες ώρες πάνω στη σκάλα, ο ζωγράφος ήταν πολύ {1}. Η δουλειά σε ψηλό τοίχο είναι πραγματικά {2}. «Τα προστατευόμενα κτίρια» σημαίνει «τα κτίρια που {3}».",
+  "answer": {
+   "1": [
+    "κουρασμένος"
+   ],
+   "2": [
+    "κουραστική"
+   ],
+   "3": [
+    "προστατεύονται"
+   ]
+  },
+  "options": {
+   "1": [
+    "κουρασμένος",
+    "κουραστικός",
+    "κουράζοντας"
+   ],
+   "2": [
+    "κουραστική",
+    "κουρασμένη",
+    "κουραστικό"
+   ],
+   "3": [
+    "προστατεύονται",
+    "προστατεύουν",
+    "έχουν προστατεύσει"
+   ]
+  },
+  "translation": {
+   "en": "After so many hours up the ladder, the painter was very tired. Working on a high wall is really tiring. «Τα προστατευόμενα κτίρια» means «the buildings that are protected».",
+   "tr": "Merdivende bunca saatten sonra ressam çok yorgundu. Yüksek bir duvarda çalışmak gerçekten yorucu. «Τα προστατευόμενα κτίρια», «korunan binalar» demektir."
+  },
+  "explain": {
+   "en": "The painter feels it (κουρασμένος); the work causes it (κουραστική, feminine like η δουλειά). The buildings do not protect anything, they are protected: passive προστατεύονται.",
+   "tr": "Yorgunluğu ressam yaşıyor (κουρασμένος); yoran ise iş (κουραστική, η δουλειά gibi dişil). Binalar bir şeyi korumuyor, korunuyor: edilgen προστατεύονται."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-try-relative",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τα κενά.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldurun."
+  },
+  "grammar": [
+   "clause.relative"
+  ],
+  "text": "Η φοιτήτρια με {1} μιλήσαμε σπουδάζει ζωγραφική. Το εργοστάσιο, {2} δούλευε η γιαγιά μου, είναι κλειστό. {3} θέλει να ψηφίσει πρέπει να είναι κάτοικος του δήμου.",
+  "answer": {
+   "1": [
+    "την οποία"
+   ],
+   "2": [
+    "όπου"
+   ],
+   "3": [
+    "Όποιος"
+   ]
+  },
+  "options": {
+   "1": [
+    "την οποία",
+    "τον οποίο",
+    "που"
+   ],
+   "2": [
+    "όπου",
+    "το οποίο",
+    "όποιο"
+   ],
+   "3": [
+    "Όποιος",
+    "Ο οποίος",
+    "Όποιον"
+   ]
+  },
+  "translation": {
+   "en": "The student we spoke to studies painting. The factory where my grandmother worked is closed. Whoever wants to vote must be a resident of the municipality.",
+   "tr": "Konuştuğumuz öğrenci resim okuyor. Büyükannemin çalıştığı fabrika kapalı. Oy vermek isteyen herkes belediye sakini olmalı."
+  },
+  "explain": {
+   "en": "1: after με use ο οποίος, feminine accusative; a bare που cannot follow a preposition. 2: a place where something happened: όπου. 3: no noun before it, and it is the subject: Όποιος.",
+   "tr": "1: με edatından sonra ο οποίος, dişil belirtme hâli; edattan sonra yalın που olmaz. 2: bir şeyin olduğu yer: όπου. 3: önünde isim yok ve özne: Όποιος."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-exam-gap-notice",
+  "type": "gap_bank",
+  "skill": "reading",
+  "level": "B2",
+  "exam_task": "b2keg.reading.gap_phrases",
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τα κενά με τις φράσεις του πίνακα. Τρεις φράσεις περισσεύουν.",
+   "en": "Fill the gaps with phrases from the box. Three phrases are not needed.",
+   "tr": "Boşlukları kutudaki ifadelerle doldurun. Üç ifade fazladır."
+  },
+  "text": "Ο Δήμος ενημερώνει τους κατοίκους ότι η ζωγραφική σε δημόσιους τοίχους {1} μόνο με γραπτή άδεια. Οι ενδιαφερόμενοι καλούνται να καταθέσουν αίτηση, {2} ένα σχέδιο του έργου. Οι αιτήσεις εξετάζονται από μια επιτροπή, {3} συμμετέχουν και κάτοικοι της γειτονιάς. {4}, απαγορεύεται κάθε παρέμβαση σε προστατευόμενα κτίρια. {5} ζωγραφίζει χωρίς άδεια πληρώνει πρόστιμο και τα έξοδα του καθαρισμού. Ο Δήμος, {6} να στηρίξει τους νέους καλλιτέχνες, θα προσφέρει κάθε χρόνο τρεις τοίχους.",
+  "bank": [
+   "θα επιτρέπεται στο εξής",
+   "συνοδεύοντάς την με",
+   "στην οποία",
+   "Σε κάθε περίπτωση",
+   "Όποιος πολίτης",
+   "θέλοντας παράλληλα",
+   "στους οποίους",
+   "Παρόλο που",
+   "απαγορευμένη από"
+  ],
+  "answer": {
+   "1": "θα επιτρέπεται στο εξής",
+   "2": "συνοδεύοντάς την με",
+   "3": "στην οποία",
+   "4": "Σε κάθε περίπτωση",
+   "5": "Όποιος πολίτης",
+   "6": "θέλοντας παράλληλα"
+  },
+  "translation": {
+   "en": "The Municipality informs residents that from now on painting on public walls will be allowed only with written permission. Those interested are asked to submit an application, accompanying it with a sketch of the work. Applications are examined by a committee in which neighbourhood residents also take part. In any case, any intervention on listed buildings is forbidden. Any citizen who paints without permission pays a fine and the cost of cleaning. The Municipality, wishing at the same time to support young artists, will offer three walls every year.",
+   "tr": "Belediye, kamuya ait duvarlara resim yapılmasına bundan böyle yalnızca yazılı izinle müsaade edileceğini sakinlere duyurur. İlgilenenlerin, başvurularına eserin bir taslağını ekleyerek başvuru yapmaları rica olunur. Başvurular, mahalle sakinlerinin de katıldığı bir kurulca incelenir. Her durumda, koruma altındaki binalara her türlü müdahale yasaktır. İzinsiz resim yapan her vatandaş para cezası ve temizlik masrafını öder. Belediye, aynı zamanda genç sanatçıları desteklemek isteyerek her yıl üç duvar sunacaktır."
+  },
+  "explain": {
+   "en": "1 needs a verb for η ζωγραφική. 2: the pronoun την (= η αίτηση) follows the participle, with a second accent on συνοδεύοντάς. 3: επιτροπή is feminine, so στην οποία, not στους οποίους. 4 introduces a rule that holds whatever happens. 5: the subject of ζωγραφίζει. 6: θέλοντας goes with να στηρίξει.",
+   "tr": "1'de η ζωγραφική için bir fiil gerekir. 2: την zamiri (= η αίτηση) ortacın arkasına gelir, συνοδεύοντάς ikinci bir vurgu alır. 3: επιτροπή dişil, bu yüzden στους οποίους değil στην οποία. 4 her koşulda geçerli bir kuralı başlatır. 5: ζωγραφίζει fiilinin öznesi. 6: θέλοντας, να στηρίξει ile birlikte gider."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-exam-gap-movement",
+  "type": "gap_bank",
+  "skill": "reading",
+  "level": "B2",
+  "exam_task": "b2keg.reading.gap_phrases",
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τα κενά με τις φράσεις του πίνακα. Τρεις φράσεις περισσεύουν.",
+   "en": "Fill the gaps with phrases from the box. Three phrases are not needed.",
+   "tr": "Boşlukları kutudaki ifadelerle doldurun. Üç ifade fazladır."
+  },
+  "text": "Η τέχνη του δρόμου είναι ένα κίνημα {1} νέοι χωρίς άδεια και χωρίς χρήματα. Στην αρχή πολλοί τη θεωρούσαν απλή μουτζούρα. {2}, σήμερα αρκετοί δήμοι καλούν καλλιτέχνες να ζωγραφίσουν άδειους τοίχους. {3}, γειτονιές που ήταν ξεχασμένες αποκτούν νέα ζωή. Υπάρχουν όμως και αντιδράσεις. Ορισμένοι κάτοικοι, {4}, ζητούν να τους ρωτούν πριν αρχίσει ένα έργο. Άλλοι πάλι πιστεύουν ότι ένα έργο του δρόμου, {5}, χάνει τον χαρακτήρα του. {6}, ο διάλογος ανάμεσα στους καλλιτέχνες και το κοινό είναι απαραίτητος.",
+  "bank": [
+   "στο οποίο πρωταγωνιστούν",
+   "Παρ' όλα αυτά",
+   "Με αυτόν τον τρόπο",
+   "μη θέλοντας εκπλήξεις",
+   "όταν μεταφέρεται σε γκαλερί",
+   "Για όλους αυτούς τους λόγους",
+   "στην οποία",
+   "Αν και",
+   "τους οποίους"
+  ],
+  "answer": {
+   "1": "στο οποίο πρωταγωνιστούν",
+   "2": "Παρ' όλα αυτά",
+   "3": "Με αυτόν τον τρόπο",
+   "4": "μη θέλοντας εκπλήξεις",
+   "5": "όταν μεταφέρεται σε γκαλερί",
+   "6": "Για όλους αυτούς τους λόγους"
+  },
+  "translation": {
+   "en": "Street art is a movement in which young people with no permits and no money play the leading part. At first many considered it mere scribbling. Nevertheless, today quite a few municipalities invite artists to paint blank walls. In this way, neighbourhoods that had been forgotten gain new life. There are objections too, however. Some residents, not wanting surprises, ask to be consulted before a work begins. Others again believe that a street work, when it is moved into a gallery, loses its character. For all these reasons, dialogue between artists and the public is essential.",
+   "tr": "Sokak sanatı, başrolünü izinsiz ve parasız gençlerin oynadığı bir akımdır. Başlangıçta birçok kişi onu basit bir karalama sayıyordu. Buna rağmen bugün pek çok belediye boş duvarları boyamaları için sanatçıları davet ediyor. Böylece unutulmuş mahalleler yeni bir hayat kazanıyor. Ancak tepkiler de var. Bazı sakinler sürpriz istemedikleri için bir eser başlamadan önce kendilerine sorulmasını talep ediyor. Bazıları ise bir sokak eserinin galeriye taşınınca karakterini yitirdiğini düşünüyor. Bütün bu nedenlerle sanatçılarla halk arasında diyalog şarttır."
+  },
+  "explain": {
+   "en": "1: κίνημα is neuter, so στο οποίο. 2 contrasts the early view with today. 3 shows how neighbourhoods gain life. 4 gives the residents' reason. 5 says when a street work loses its character. 6 draws the conclusion.",
+   "tr": "1: κίνημα nötr, bu yüzden στο οποίο. 2 ilk görüşle bugünü karşılaştırır. 3 mahallelerin nasıl canlandığını gösterir. 4 sakinlerin gerekçesini verir. 5 sokak eserinin ne zaman karakterini yitirdiğini söyler. 6 sonuca bağlar."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-match-clause",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίστε τις φράσεις με την ίδια σημασία.",
+   "en": "Match the phrases with the same meaning.",
+   "tr": "Aynı anlamdaki ifadeleri eşleştirin."
+  },
+  "left": [
+   "ο προστατευόμενος τοίχος",
+   "οι ενδιαφερόμενοι",
+   "η απαγορευμένη είσοδος",
+   "τα απειλούμενα κτίρια",
+   "ο καλεσμένος της εκπομπής"
+  ],
+  "right": [
+   "αυτοί που ενδιαφέρονται",
+   "η είσοδος που έχει απαγορευτεί",
+   "αυτός που έχει καλεστεί στην εκπομπή",
+   "ο τοίχος που προστατεύεται",
+   "τα κτίρια που απειλούνται"
+  ],
+  "answer": [
+   3,
+   0,
+   1,
+   4,
+   2
+  ],
+  "explain": {
+   "en": "-όμενος / -ούμενος matches a present passive (προστατεύεται, ενδιαφέρονται, απειλούνται); -μένος matches a finished action with έχει + passive form (έχει απαγορευτεί, έχει καλεστεί).",
+   "tr": "-όμενος / -ούμενος edilgen şimdiki zamana (προστατεύεται, ενδιαφέρονται, απειλούνται), -μένος ise έχει + edilgen biçimle anlatılan bitmiş eyleme (έχει απαγορευτεί, έχει καλεστεί) karşılık gelir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-cat-allowed",
+  "type": "categorise",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "rubric": {
+   "el": "Επιτρέπεται ή απαγορεύεται; Βάλτε κάθε πρόταση στη σωστή ομάδα.",
+   "en": "Allowed or forbidden? Put each sentence in the right group.",
+   "tr": "Serbest mi, yasak mı? Her cümleyi doğru gruba koyun."
+  },
+  "categories": [
+   "Επιτρέπεται",
+   "Απαγορεύεται"
+  ],
+  "items": [
+   "Μπορείτε να φωτογραφίσετε την τοιχογραφία.",
+   "Μην αγγίζετε τα έργα.",
+   "Δεν επιτρέπεται να γράφετε πάνω στα προστατευόμενα κτίρια.",
+   "Είστε ελεύθεροι να πείτε τη γνώμη σας.",
+   "Τα σπρέι είναι απαγορευμένα μέσα στην γκαλερί.",
+   "Με άδεια του δήμου, μπορείτε να ζωγραφίσετε αυτόν τον τοίχο."
+  ],
+  "answer": [
+   0,
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  "explain": {
+   "en": "Μπορείτε να… and είστε ελεύθεροι να… give permission; μην…, δεν επιτρέπεται and είναι απαγορευμένα prohibit.",
+   "tr": "Μπορείτε να… ve είστε ελεύθεροι να… izin verir; μην…, δεν επιτρέπεται ve είναι απαγορευμένα yasaklar."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-gap-words",
+  "type": "gap_bank",
+  "skill": "vocab",
+  "level": "B2",
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τα κενά με τις λέξεις του πίνακα. Δύο λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Two words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldurun. İki kelime fazladır."
+  },
+  "text": "Αγαπητή Ελένη, επιτέλους πήραμε την {1} από τον δήμο και την άλλη εβδομάδα θα βάψουμε τον τοίχο του σχολείου! Αγόρασα ήδη δέκα κιλά {2} και έξι {3} σε διάφορα χρώματα. Για τις λεπτομέρειες θα χρησιμοποιήσω ένα λεπτό {4}. Την {5} μού την έδωσε η θάλασσα. Τα σχέδια των παιδιών τα εκθέτει τώρα μια μικρή {6} στο κέντρο.",
+  "bank": [
+   "άδεια",
+   "μπογιά",
+   "πινέλο",
+   "σπρέι",
+   "έμπνευση",
+   "γκαλερί",
+   "κριτική",
+   "αισθητική"
+  ],
+  "answer": {
+   "1": "άδεια",
+   "2": "μπογιά",
+   "3": "σπρέι",
+   "4": "πινέλο",
+   "5": "έμπνευση",
+   "6": "γκαλερί"
+  },
+  "translation": {
+   "en": "Dear Eleni, we finally got permission from the municipality, and next week we are going to paint the school wall! I have already bought ten kilos of paint and six spray cans in different colours. For the details I will use a thin brush. The inspiration came to me from the sea. The children's drawings are now on show in a small gallery in the centre.",
+   "tr": "Sevgili Eleni, sonunda belediyeden izni aldık, gelecek hafta okulun duvarını boyayacağız! On kilo boya ve farklı renklerde altı sprey aldım bile. Ayrıntılar için ince bir fırça kullanacağım. İlhamı bana deniz verdi. Çocukların çizimlerini şimdi merkezdeki küçük bir galeri sergiliyor."
+  },
+  "explain": {
+   "en": "You get άδεια from the municipality and buy μπογιά by the kilo. σπρέι never changes, so «έξι σπρέι» works; you paint details with a thin πινέλο. A γκαλερί exhibits (εκθέτει) drawings.",
+   "tr": "Belediyeden άδεια alınır, μπογιά kiloyla alınır. σπρέι hiç değişmez, bu yüzden «έξι σπρέι» olur; ayrıntılar ince bir πινέλο ile yapılır. Çizimleri bir γκαλερί sergiler (εκθέτει)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-mcq-polite",
+  "type": "mcq",
+  "skill": "speaking",
+  "level": "B2",
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "rubric": {
+   "el": "Διαλέξτε τη σωστή απάντηση.",
+   "en": "Choose the right answer.",
+   "tr": "Doğru cevabı seçin."
+  },
+  "ask": {
+   "en": "A friend shows you their mural. You want to say politely that the colours do not work for you. What do you say?",
+   "tr": "Bir arkadaşın sana yaptığı duvar resmini gösteriyor. Renkleri beğenmediğini kibarca söylemek istiyorsun. Ne dersin?"
+  },
+  "prompt": {
+   "el": "Τι λέτε;",
+   "en": "What do you say?",
+   "tr": "Ne dersiniz?"
+  },
+  "options": [
+   "Τα χρώματα είναι χάλια, καλύτερα να το σβήσεις.",
+   "Η ιδέα μου αρέσει πολύ, αλλά ίσως θα ταίριαζαν πιο ήρεμα χρώματα.",
+   "Τα χρώματα απαγορεύονται σε αυτόν τον τοίχο."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "Polite criticism starts with something positive and softens the point with ίσως and a conditional.",
+   "tr": "Kibar eleştiri olumlu bir şeyle başlar ve ίσως ile şart kipi kullanarak yumuşatılır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-form-whose",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τα κενά.",
+   "en": "Fill in the gaps.",
+   "tr": "Boşlukları doldurun."
+  },
+  "grammar": [
+   "clause.relative"
+  ],
+  "text": "Η γυναίκα, το πρόσωπο {1} βλέπουμε στον τοίχο, δούλευε στο εργοστάσιο. Οι κάτοικοι {2} ρωτήσαμε θέλουν να μείνει το έργο. Για το επόμενο έργο ο δήμος ψάχνει έναν ζωγράφο που {3} τουρκικά.",
+  "answer": {
+   "1": [
+    "της οποίας"
+   ],
+   "2": [
+    "τους οποίους"
+   ],
+   "3": [
+    "να μιλάει"
+   ]
+  },
+  "options": {
+   "1": [
+    "της οποίας",
+    "του οποίου",
+    "την οποία"
+   ],
+   "2": [
+    "τους οποίους",
+    "οι οποίοι",
+    "των οποίων"
+   ],
+   "3": [
+    "να μιλάει",
+    "μιλώντας",
+    "ότι μιλάει"
+   ]
+  },
+  "translation": {
+   "en": "The woman whose face we see on the wall worked at the factory. The residents we asked want the work to stay. For the next work the municipality is looking for a painter who speaks Turkish.",
+   "tr": "Duvarda yüzünü gördüğümüz kadın fabrikada çalışıyordu. Sorduğumuz sakinler eserin kalmasını istiyor. Belediye bir sonraki eser için Türkçe bilen bir ressam arıyor."
+  },
+  "explain": {
+   "en": "1: the owner is η γυναίκα, so της οποίας (not agreeing with το πρόσωπο). 2: we asked them: accusative. 3: a painter not yet found: που να.",
+   "tr": "1: sahip η γυναίκα, bu yüzden της οποίας (το πρόσωπο ile uyuşmaz). 2: onlara biz sorduk: belirtme hâli. 3: henüz bulunmamış bir ressam: που να."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-speak-mural",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "rubric": {
+   "el": "Περιγράψτε και πείτε τη γνώμη σας.",
+   "en": "Describe and give your opinion.",
+   "tr": "Betimleyin ve görüşünüzü söyleyin."
+  },
+  "prompt": {
+   "el": "Περιγράψτε μια τοιχογραφία που έχετε δει ή που φαντάζεστε. Τι απεικονίζει; Σας αρέσει; Πρέπει να μείνει εκεί; Γιατί;",
+   "en": "Describe a mural you have seen or one you imagine. What does it show? Do you like it? Should it stay there? Why?",
+   "tr": "Gördüğünüz ya da hayal ettiğiniz bir duvar resmini betimleyin. Neyi gösteriyor? Beğeniyor musunuz? Orada kalmalı mı? Neden?"
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Κοντά στο σπίτι μου υπάρχει μια τοιχογραφία που απεικονίζει έναν ψαρά καθισμένο δίπλα στη βάρκα του. Περνώντας από εκεί, πάντα σταματάω για λίγο. Μου κάνει εντύπωση ότι τα μάτια του είναι τόσο ζωντανά. Κατά τη γνώμη μου πρέπει να μείνει, γιατί θυμίζει την ιστορία της γειτονιάς. Από τη μία καταλαβαίνω αυτούς που λένε ότι χρειάζεται άδεια, από την άλλη ο τοίχος παλιότερα ήταν γεμάτος μουτζούρες.",
+   "en": "Near my home there is a mural that shows a fisherman sitting beside his boat. When I pass by, I always stop for a moment. What strikes me is that his eyes are so alive. In my opinion it should stay, because it recalls the history of the neighbourhood. On the one hand I understand those who say a permit is needed, on the other the wall used to be covered in scribbles.",
+   "tr": "Evimin yakınında, kayığının yanında oturan bir balıkçıyı gösteren bir duvar resmi var. Oradan geçerken hep biraz duruyorum. Gözlerinin bu kadar canlı olması dikkatimi çekiyor. Bence kalmalı, çünkü mahallenin tarihini hatırlatıyor. Bir yandan izin gerektiğini söyleyenleri anlıyorum, öte yandan duvar eskiden karalamayla doluydu."
+  },
+  "useful": [
+   "Η τοιχογραφία απεικονίζει…",
+   "Μου κάνει εντύπωση ότι…",
+   "Κατά τη γνώμη μου…",
+   "Από τη μία… από την άλλη…"
+  ],
+  "explain": {
+   "en": "Describe first, then give your opinion with a reason; try to use one participle and one relative clause.",
+   "tr": "Önce betimle, sonra görüşünü bir gerekçeyle söyle; en az bir ortaç ve bir ilgi cümlesi kullanmaya çalış."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch09-write-opinion",
+  "type": "write",
+  "skill": "writing",
+  "level": "B2",
+  "topics": [
+   "unit:b2-09",
+   "stage:b2-09"
+  ],
+  "rubric": {
+   "el": "Γράψτε ένα μήνυμα (100–120 λέξεις).",
+   "en": "Write a message (100–120 words).",
+   "tr": "Bir mesaj yazın (100–120 kelime)."
+  },
+  "prompt": {
+   "el": "Ένας ραδιοφωνικός σταθμός ζητάει τη γνώμη των ακροατών: πρέπει να μείνει η τοιχογραφία στο παλιό εργοστάσιο; Γράψτε ένα μήνυμα στον σταθμό. Πείτε τη γνώμη σας, δώστε δύο λόγους, απαντήστε σε ένα αντίθετο επιχείρημα και προτείνετε μια λύση.",
+   "en": "A radio station asks listeners for their view: should the mural on the old factory stay? Write a message to the station. Give your opinion and two reasons, answer one opposing argument and propose a solution.",
+   "tr": "Bir radyo istasyonu dinleyicilerin görüşünü soruyor: eski fabrikadaki duvar resmi kalmalı mı? İstasyona bir mesaj yazın. Görüşünüzü ve iki gerekçe belirtin, karşı bir savı yanıtlayın ve bir çözüm önerin."
+  },
+  "words": [
+   100,
+   120
+  ],
+  "must_include": [
+   {
+    "en": "your opinion and two reasons",
+    "tr": "görüşünüz ve iki gerekçe"
+   },
+   {
+    "en": "an answer to an opposing argument",
+    "tr": "karşı bir sava yanıt"
+   },
+   {
+    "en": "a proposed solution",
+    "tr": "bir çözüm önerisi"
+   },
+   {
+    "en": "at least one participle and one relative clause",
+    "tr": "en az bir ortaç ve bir ilgi cümlesi"
+   }
+  ],
+  "explain": {
+   "en": "Open with your position (Κατά τη γνώμη μου…), give the reasons (πρώτον επειδή…, επίσης…), concede and answer (αν και…, ωστόσο…) and end with a proposal (Προτείνω να…).",
+   "tr": "Görüşünle başla (Κατά τη γνώμη μου…), gerekçeleri ver (πρώτον επειδή…, επίσης…), karşı savı kabul edip yanıtla (αν και…, ωστόσο…) ve bir öneriyle bitir (Προτείνω να…)."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-09",
+   "by": "opus-draft"
+  }
+ }
+]

@@ -1,0 +1,798 @@
+{
+  "id": "oknos-b2.b2-01",
+  "curriculum": "oknos-b2",
+  "stage": "b2-01",
+  "level": "B2",
+  "title": {
+    "tr": "Buraya nasıl geldik? Aile hikâyeleri, αόριστος ve παρατατικός",
+    "en": "How did we get here? Family stories, the aorist and the imperfect"
+  },
+  "minutes": 20,
+  "version": 1,
+  "sections": [
+    {
+      "kind": "intro",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bu bölümde bir ailenin yeni bir yere nasıl yerleştiğini anlatacaksın, kendini ve başkalarını kökenleriyle tanıtacaksın, insanları mesleklerine ve geldikleri yere göre adlandıracaksın.\n\nAnahtar nokta: bir hikâyede **olaylar** αόριστος ile ilerler (*ήρθα, γνωρίστηκαν*), **arka plan ve alışkanlıklar** ise παρατατικός ile anlatılır (*έμενε, ζούσαμε*).",
+          "en": "In this chapter you will tell how a family settled in a new place, introduce yourself and others with their background, and name people by their trade and origin.\n\nThe key point: in a story, **events** move forward in the aorist (*ήρθα, γνωρίστηκαν*), while **background and habits** are told in the imperfect (*έμενε, ζούσαμε*)."
+        }
+      ]
+    },
+    {
+      "kind": "warmup",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Okumadan önce kendi aileni düşün ve yüksek sesle cevap ver:\n*Πού γεννήθηκαν οι παππούδες σου;*\n*Τι δουλειά έκαναν;*\n*Έμενε πάντα η οικογένειά σου στην ίδια πόλη;*",
+          "en": "Before you read, think about your own family and answer aloud:\n*Πού γεννήθηκαν οι παππούδες σου;*\n*Τι δουλειά έκαναν;*\n*Έμενε πάντα η οικογένειά σου στην ίδια πόλη;*"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "title": {
+        "tr": "Mahallede sözlü tarih akşamı",
+        "en": "An oral-history evening in the neighbourhood"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Selanik'te bir kültür merkezi. Dinle, sonra oku. [[κλαρίνο]] klarnet, [[πανηγύρι]] köy şenliği, [[υφάσματα]] kumaşlar demek. *Καλώς ήρθατε* (hoş geldiniz) ve *κατά τη διάρκεια της βραδιάς* (gece boyunca) şimdilik kalıp; *κατά* konusu B2 · 6 bölümünde.",
+          "en": "A cultural centre in Thessaloniki. Listen, then read. [[κλαρίνο]] is a clarinet, [[πανηγύρι]] a village festival, [[υφάσματα]] fabrics. *Καλώς ήρθατε* (welcome) and *κατά τη διάρκεια της βραδιάς* (during the evening) are set phrases for now; *κατά* comes in B2 · 6."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Sunucu Despina akşamı açıyor. Ekranda eski aile fotoğrafları var; ilk konuk Roman müzisyen Manolis.",
+            "en": "Despina, the host, opens the evening. Old family photos are on the screen; the first guest is Manolis, a Roma musician."
+          },
+          "lines": [
+            {
+              "who": "Δέσποινα",
+              "el": "Καλησπέρα σας και καλώς ήρθατε! Απόψε τρεις γείτονές μας θα μας πουν πώς έφτασαν οι οικογένειές τους εδώ. Κατά τη διάρκεια της βραδιάς θα δούμε και παλιές φωτογραφίες. Αρχίζουμε με τον Μανώλη.",
+              "tr": "İyi akşamlar, hoş geldiniz! Bu akşam üç komşumuz ailelerinin buraya nasıl geldiğini anlatacak. Gece boyunca eski fotoğraflar da göreceğiz. Manolis'le başlıyoruz.",
+              "en": "Good evening and welcome! Tonight three of our neighbours will tell us how their families got here. During the evening we will also see some old photos. We start with Manolis."
+            },
+            {
+              "who": "Μανώλης",
+              "el": "Χαίρομαι που είμαι εδώ. Είμαι μουσικός, Ρομά, και γεννήθηκα σ' αυτή τη συνοικία. Πολλοί νομίζουν ότι όλοι οι Ρομά ζουν νομαδική ζωή, όμως η οικογένειά μου εγκαταστάθηκε εδώ πριν από εβδομήντα χρόνια.",
+              "tr": "Burada olduğuma sevindim. Müzisyenim, Romanım ve bu mahallede doğdum. Birçok kişi bütün Romanların göçebe yaşadığını sanıyor, oysa benim ailem yetmiş yıl önce buraya yerleşti.",
+              "en": "I'm glad to be here. I'm a musician, I'm Roma, and I was born in this neighbourhood. Many people think all Roma live a nomadic life, but my family settled here seventy years ago."
+            },
+            {
+              "who": "Δέσποινα",
+              "el": "Στην πρώτη φωτογραφία βλέπουμε έναν νέο άντρα με ένα κλαρίνο. Ποιος είναι;",
+              "tr": "İlk fotoğrafta klarnetli genç bir adam görüyoruz. Kim bu?",
+              "en": "In the first photo we see a young man with a clarinet. Who is it?"
+            },
+            {
+              "who": "Μανώλης",
+              "el": "Ο παππούς μου. Λεγόταν κι αυτός Μανώλης. Κάθε καλοκαίρι γύριζε τα χωριά και έπαιζε στα πανηγύρια, ενώ τον χειμώνα πουλούσε υφάσματα στη λαϊκή.",
+              "tr": "Dedem. Onun adı da Manolis'ti. Her yaz köy köy dolaşıp şenliklerde çalardı, kışın ise semt pazarında kumaş satardı.",
+              "en": "My grandfather. He was called Manolis too. Every summer he would go round the villages and play at festivals, while in winter he sold fabrics at the street market."
+            },
+            {
+              "who": "Δέσποινα",
+              "el": "Και τη γιαγιά σου πού τη γνώρισε;",
+              "tr": "Peki büyükanneni nerede tanımış?",
+              "en": "And where did he meet your grandmother?"
+            },
+            {
+              "who": "Μανώλης",
+              "el": "Σε έναν γάμο στις Σέρρες. Εκείνη έμενε εκεί όταν γνωρίστηκαν. Εκείνος πήγε μόνο για μια βραδιά, να παίξει στον γάμο, αλλά μετά ξαναπήγαινε κάθε Κυριακή!",
+              "tr": "Serez'de bir düğünde. Tanıştıklarında büyükannem orada oturuyordu. Dedem yalnızca bir akşamlığına, düğünde çalmaya gitti ama sonra her pazar yine gider oldu!",
+              "en": "At a wedding in Serres. She was living there when they met. He went for just one evening, to play at the wedding, but after that he went back every Sunday!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Sırada Gürcistan'dan gelen hemşire Nino ve Limasollu öğrenci Andreas var. [[Τιφλίδα]] Tiflis, [[με προδίδει]] beni ele veriyor, [[ποντιακά]] Pontus Rumcası, [[στεριά]] kara demek. *Έχω ζήσει … χρόνια* (… yıldır yaşıyorum) şimdilik kalıp; bu zaman B2 · 7 bölümünde.",
+          "en": "Next come Nino, a nurse from Georgia, and Andreas, a student from Limassol. [[Τιφλίδα]] is Tbilisi, [[με προδίδει]] gives me away, [[ποντιακά]] Pontic Greek, [[στεριά]] dry land. *Έχω ζήσει … χρόνια* (I have lived … years) is a set phrase for now; this tense comes in B2 · 7."
+        },
+        {
+          "type": "dialogue",
+          "setting": {
+            "tr": "Despina diğer iki konuğa dönüyor.",
+            "en": "Despina turns to the other two guests."
+          },
+          "lines": [
+            {
+              "who": "Δέσποινα",
+              "el": "Νίνο, εσείς πότε ήρθατε στην Ελλάδα;",
+              "tr": "Nino, siz Yunanistan'a ne zaman geldiniz?",
+              "en": "Nino, when did you come to Greece?"
+            },
+            {
+              "who": "Νίνο",
+              "el": "Πριν από είκοσι χρόνια, από τη Γεωργία. Είμαι νοσοκόμα. Έχω ζήσει τόσα χρόνια στη Θεσσαλονίκη, αλλά η προφορά μου με προδίδει ακόμα!",
+              "tr": "Yirmi yıl önce, Gürcistan'dan. Hemşireyim. Bunca yıldır Selanik'te yaşıyorum ama aksanım beni hâlâ ele veriyor!",
+              "en": "Twenty years ago, from Georgia. I'm a nurse. I've lived in Thessaloniki all these years, but my accent still gives me away!"
+            },
+            {
+              "who": "Δέσποινα",
+              "el": "Γιατί αποφασίσατε να μεταναστεύσετε;",
+              "tr": "Neden göç etmeye karar verdiniz?",
+              "en": "Why did you decide to emigrate?"
+            },
+            {
+              "who": "Νίνο",
+              "el": "Δούλευα σε ένα νοσοκομείο στην Τιφλίδα, αλλά ο μισθός δεν έφτανε. Υπέγραψα συμβόλαιο με μια οικογένεια εδώ, για να φροντίζω μια ηλικιωμένη κυρία. Η κόρη μου παρέμεινε στη Γεωργία με τη μητέρα μου.",
+              "tr": "Tiflis'te bir hastanede çalışıyordum ama maaş yetmiyordu. Burada yaşlı bir hanıma bakmak üzere bir aileyle sözleşme imzaladım. Kızım Gürcistan'da annemin yanında kaldı.",
+              "en": "I was working at a hospital in Tbilisi, but the pay wasn't enough. I signed a contract with a family here, to look after an elderly lady. My daughter stayed on in Georgia with my mother."
+            },
+            {
+              "who": "Δέσποινα",
+              "el": "Πώς ήταν τα πρώτα χρόνια;",
+              "tr": "İlk yıllar nasıldı?",
+              "en": "What were the first years like?"
+            },
+            {
+              "who": "Νίνο",
+              "el": "Δύσκολα. Βρέθηκα σε μια πόλη χωρίς κανέναν γνωστό. Κάθε Κυριακή τηλεφωνούσα στην κόρη μου και μετά έκλαιγα. Ευτυχώς, μια γειτόνισσα με καλωσόρισε σαν δικό της άνθρωπο.",
+              "tr": "Zordu. Kendimi hiç tanıdığım olmayan bir şehirde buldum. Her pazar kızımı arar, sonra ağlardım. Neyse ki bir komşu kadın beni kendi yakınıymışım gibi karşıladı.",
+              "en": "Hard. I found myself in a city where I knew nobody. Every Sunday I would phone my daughter and then cry. Luckily, a neighbour welcomed me as one of her own."
+            },
+            {
+              "who": "Δέσποινα",
+              "el": "Και αυτό το ζευγάρι στη φωτογραφία;",
+              "tr": "Fotoğraftaki bu çift kim?",
+              "en": "And this couple in the photo?"
+            },
+            {
+              "who": "Νίνο",
+              "el": "Οι παππούδες μου. Ο παππούς είχε φούρνο. Η γιαγιά καταγόταν από τον Πόντο και στο σπίτι μιλούσε ποντιακά, μια ελληνική διάλεκτο.",
+              "tr": "Büyükannemle dedem. Dedemin fırını vardı. Büyükannem Pontus kökenliydi ve evde Pontus Rumcası, yani bir Yunan lehçesi konuşurdu.",
+              "en": "My grandparents. My grandfather had a bakery. My grandmother's family came from Pontus, and at home she spoke Pontic, a Greek dialect."
+            },
+            {
+              "who": "Δέσποινα",
+              "el": "Ανδρέα, εσύ είσαι ο μικρός της παρέας.",
+              "tr": "Andreas, grubun en küçüğü sensin.",
+              "en": "Andreas, you're the youngest of the group."
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Ναι. Είμαι από τη Λεμεσό και σπουδάζω ιστορία εδώ. Στην αρχή δεν με καταλάβαιναν όλοι, γιατί μιλούσα όπως στο σπίτι μου, κυπριακά.",
+              "tr": "Evet. Limasolluyum, burada tarih okuyorum. Başta herkes beni anlamıyordu, çünkü evdeki gibi, Kıbrıs Rumcası konuşuyordum.",
+              "en": "Yes. I'm from Limassol and I study history here. At first not everyone understood me, because I spoke the way I do at home, in Cypriot Greek."
+            },
+            {
+              "who": "Δέσποινα",
+              "el": "Τι δουλειά έκανε ο δικός σου παππούς;",
+              "tr": "Senin deden ne iş yapardı?",
+              "en": "What work did your grandfather do?"
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Ήταν βαρκάρης. Τα μεγάλα πλοία δεν έμπαιναν στο λιμάνι της Λεμεσού, κι έτσι εκείνος έβγαζε τους ταξιδιώτες στη στεριά με τη βάρκα του. Στο λιμάνι γνώρισε και τη γιαγιά μου, την κόρη του καφετζή.",
+              "tr": "Kayıkçıydı. Büyük gemiler Limasol limanına giremiyordu, o da yolcuları kayığıyla karaya çıkarırdı. Büyükannemle de limanda tanıştı; kahvecinin kızıydı.",
+              "en": "He was a boatman. Big ships couldn't enter the port of Limassol, so he would bring the travellers ashore in his boat. At the port he also met my grandmother, the coffee-house keeper's daughter."
+            },
+            {
+              "who": "Δέσποινα",
+              "el": "Τι συνέβη με τη βάρκα;",
+              "tr": "Kayığa ne oldu?",
+              "en": "What happened to the boat?"
+            },
+            {
+              "who": "Ανδρέας",
+              "el": "Όταν έγινε το καινούριο λιμάνι, ο παππούς την πούλησε. Η μητέρα μου όμως κατέγραψε τις ιστορίες του σε ένα τετράδιο.",
+              "tr": "Yeni liman yapılınca dedem onu sattı. Ama annem onun hikâyelerini bir deftere kaydetti.",
+              "en": "When the new port was built, my grandfather sold it. But my mother wrote his stories down in a notebook."
+            },
+            {
+              "who": "Δέσποινα",
+              "el": "Τρεις διαφορετικές καταγωγές, μία γειτονιά. Σας ευχαριστούμε πολύ, χαρήκαμε για τη γνωριμία!",
+              "tr": "Üç ayrı köken, tek mahalle. Çok teşekkür ederiz, tanıştığımıza memnun olduk!",
+              "en": "Three different origins, one neighbourhood. Thank you very much, it was a pleasure to meet you!"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "tr": "Tanıştırmak, fotoğraf betimlemek ve bir metnin konusunu tahmin etmek için işine yarayacak cümleler:",
+          "en": "Useful sentences for introducing people, describing a photo and guessing what a text will be about:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Να σας συστήσω τη Νίνο. Κατάγεται από τη Γεωργία.",
+              "tr": "Size Nino'yu tanıştırayım. Gürcistan kökenli.",
+              "en": "Let me introduce Nino. She comes from Georgia."
+            },
+            {
+              "el": "Χάρηκα για τη γνωριμία.",
+              "tr": "Tanıştığımıza memnun oldum.",
+              "en": "It was nice to meet you."
+            },
+            {
+              "el": "Στη φωτογραφία, αριστερά, βλέπουμε έναν άντρα που κρατάει ένα κλαρίνο.",
+              "tr": "Fotoğrafta, solda, elinde klarnet tutan bir adam görüyoruz.",
+              "en": "In the photo, on the left, we see a man holding a clarinet."
+            },
+            {
+              "el": "Από τη φωτογραφία μαντεύω ότι το κείμενο μιλάει για μουσικούς.",
+              "tr": "Fotoğraftan, metnin müzisyenlerden söz ettiğini tahmin ediyorum.",
+              "en": "From the photo I guess that the text is about musicians."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "comprehension",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metne göre:",
+          "en": "According to the text:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch01-q-nino",
+            "oknos-b2/ch01-q-true-false"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Αόριστος: bitmiş olay, etken ve edilgen",
+        "en": "The aorist: a finished event, active and passive"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "[[Αόριστος]] bitmiş, tek bir olayı anlatır; çoğu zaman Türkçedeki *-di* gibidir. Etken fiillerde ekler **-α, -ες, -ε, -αμε, -ατε, -αν**. Edilgen biçimli fiillerde (*-ομαι, -ιέμαι, -άμαι*) çoğunlukla **-θηκα / -τηκα** gelir. Vurgu sondan üçüncü hecede durur; bu yüzden *γεννήθηκα* ama **γεννηθήκαμε**.\n\nSık fiillerin bir kısmı düzensizdir, tek tek öğrenilir: *έρχομαι → ήρθα*, *βρίσκομαι → βρέθηκα*, *φεύγω → έφυγα*, *γίνομαι → έγινα*.",
+          "en": "The [[αόριστος]] (aorist) tells a single, finished event, often like the English past simple. Active verbs end in **-α, -ες, -ε, -αμε, -ατε, -αν**. Verbs with passive forms (*-ομαι, -ιέμαι, -άμαι*) mostly take **-θηκα / -τηκα**. The stress stays on the third syllable from the end, so *γεννήθηκα* but **γεννηθήκαμε**.\n\nSome very common verbs are irregular and are learned one by one: *έρχομαι → ήρθα*, *βρίσκομαι → βρέθηκα*, *φεύγω → έφυγα*, *γίνομαι → έγινα*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "έρχομαι",
+            "βρίσκομαι",
+            "γεννιέμαι",
+            "εγκαθίσταμαι"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "ήρθα",
+              "βρέθηκα",
+              "γεννήθηκα",
+              "εγκαταστάθηκα"
+            ],
+            [
+              "εσύ",
+              "ήρθες",
+              "βρέθηκες",
+              "γεννήθηκες",
+              "εγκαταστάθηκες"
+            ],
+            [
+              "αυτός, αυτή",
+              "ήρθε",
+              "βρέθηκε",
+              "γεννήθηκε",
+              "εγκαταστάθηκε"
+            ],
+            [
+              "εμείς",
+              "ήρθαμε",
+              "βρεθήκαμε",
+              "γεννηθήκαμε",
+              "εγκατασταθήκαμε"
+            ],
+            [
+              "εσείς",
+              "ήρθατε",
+              "βρεθήκατε",
+              "γεννηθήκατε",
+              "εγκατασταθήκατε"
+            ],
+            [
+              "αυτοί, αυτές",
+              "ήρθαν",
+              "βρέθηκαν",
+              "γεννήθηκαν",
+              "εγκαταστάθηκαν"
+            ]
+          ],
+          "note": {
+            "tr": "Edilgen αόριστος başa *ε-* almaz: *γράφτηκα*, *εγράφτηκα* değil.",
+            "en": "The passive aorist never takes the prefix *ε-*: *γράφτηκα*, not *εγράφτηκα*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Η μητέρα μου γεννήθηκε σε χωριό, αλλά μεγάλωσε στην πόλη.",
+              "tr": "Annem köyde doğdu ama şehirde büyüdü.",
+              "en": "My mother was born in a village but grew up in the city."
+            },
+            {
+              "el": "Ήρθαμε στον Βόλο με δύο βαλίτσες.",
+              "tr": "Volos'a iki bavulla geldik.",
+              "en": "We came to Volos with two suitcases."
+            },
+            {
+              "el": "Στην αρχή βρεθήκαμε σε ένα μικρό υπόγειο.",
+              "tr": "Başlangıçta kendimizi küçük bir bodrum katında bulduk.",
+              "en": "At first we found ourselves in a small basement flat."
+            },
+            {
+              "el": "Οι θείοι μου εγκαταστάθηκαν στην Καβάλα και άνοιξαν ένα ψαράδικο.",
+              "tr": "Amcamla yengem Kavala'ya yerleşip bir balıkçı dükkânı açtılar.",
+              "en": "My uncle and aunt settled in Kavala and opened a fish shop."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Bileşik fiiller: ε- fiilin içine girer",
+        "en": "Compound verbs: the ε- goes inside the verb"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Bazı fiiller bir ön ek ile bir fiilden oluşur: *υπο + γράφω*, *κατα + γράφω*, *παρα + μένω*. Geçmiş zamanda kısa fiillerin başına gelen **ε-** (*έγραψα*'daki gibi), bunlarda başa değil, **ön ekten sonraya** gelir: **υπ-έ-γραψα**. Ön ekin son ünlüsü düşer.\n\nBu **ε-** yalnızca vurgu taşıdığı zaman görünür: *υπέγραψα*, ama *υπογράψαμε*.",
+          "en": "Some verbs are a prefix plus a verb: *υπο + γράφω*, *κατα + γράφω*, *παρα + μένω*. In the past, the **ε-** (the augment, as in *έγραψα*) goes **after the prefix**, not at the front: **υπ-έ-γραψα**. The last vowel of the prefix drops.\n\nThe **ε-** appears only when it carries the stress: *υπέγραψα*, but *υπογράψαμε*."
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "şimdiki zaman",
+              "en": "present"
+            },
+            "εγώ",
+            "εμείς"
+          ],
+          "rows": [
+            [
+              "υπογράφω",
+              "υπέγραψα",
+              "υπογράψαμε"
+            ],
+            [
+              "καταγράφω",
+              "κατέγραψα",
+              "καταγράψαμε"
+            ],
+            [
+              "παραμένω",
+              "παρέμεινα",
+              "παραμείναμε"
+            ],
+            [
+              "επιλέγω",
+              "επέλεξα",
+              "επιλέξαμε"
+            ]
+          ],
+          "note": {
+            "tr": "*Συμβαίνει* (olur, meydana gelir) çoğunlukla 3. kişide kullanılır; geçmişi *συνέβη*: *συμ-* ön eki *ε-*'den önce *συν-* olur. Günlük bazı fiiller bu kurala uymaz, vurgu ön ekte kalır: *καταλαβαίνω → κατάλαβα*.",
+            "en": "*Συμβαίνει* (it happens) is used mostly in the 3rd person; its past is *συνέβη*: the prefix *συμ-* becomes *συν-* before the *ε-*. Some everyday verbs stress the prefix instead: *καταλαβαίνω → κατάλαβα*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Υπέγραψα το συμβόλαιο την ίδια μέρα.",
+              "tr": "Sözleşmeyi aynı gün imzaladım.",
+              "en": "I signed the contract the same day."
+            },
+            {
+              "el": "Ο αδελφός μου παρέμεινε στο εξωτερικό.",
+              "tr": "Erkek kardeşim yurt dışında kaldı.",
+              "en": "My brother stayed abroad."
+            },
+            {
+              "el": "Το κέντρο κατέγραψε τις ιστορίες τριάντα μεταναστών.",
+              "tr": "Merkez otuz göçmenin hikâyesini kayda geçirdi.",
+              "en": "The centre recorded the stories of thirty immigrants."
+            },
+            {
+              "el": "Τι συνέβη μετά;",
+              "tr": "Sonra ne oldu?",
+              "en": "What happened next?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Παρατατικός: alışkanlık ve arka plan",
+        "en": "The imperfect: habits and background"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "[[Παρατατικός]] geçmişte **süren** ya da **tekrarlanan** şeyi anlatır. Hem *-iyordu* hem de *-erdi* anlamını karşılar: *δούλευα* = çalışıyordum / çalışırdım. Sık görülen eşlikçileri: *κάθε καλοκαίρι, συνήθως, παλιά*.\n\nŞimdiki zaman gövdesinden kurulur. Edilgen biçimde ekler **-όμουν, -όσουν, -όταν, -όμασταν, -όσασταν, -ονταν** olur.",
+          "en": "The [[παρατατικός]] (imperfect) tells what was **going on** or **kept happening** in the past. It covers both *was doing* and *used to do*: *δούλευα* = I was working / I used to work. It often comes with *κάθε καλοκαίρι, συνήθως, παλιά*.\n\nIt is built on the present stem. Passive forms end in **-όμουν, -όσουν, -όταν, -όμασταν, -όσασταν, -ονταν**."
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "δουλεύω",
+            "ζω",
+            "λέγομαι"
+          ],
+          "rows": [
+            [
+              "εγώ",
+              "δούλευα",
+              "ζούσα",
+              "λεγόμουν"
+            ],
+            [
+              "εσύ",
+              "δούλευες",
+              "ζούσες",
+              "λεγόσουν"
+            ],
+            [
+              "αυτός, αυτή",
+              "δούλευε",
+              "ζούσε",
+              "λεγόταν"
+            ],
+            [
+              "εμείς",
+              "δουλεύαμε",
+              "ζούσαμε",
+              "λεγόμασταν"
+            ],
+            [
+              "εσείς",
+              "δουλεύατε",
+              "ζούσατε",
+              "λεγόσασταν"
+            ],
+            [
+              "αυτοί, αυτές",
+              "δούλευαν",
+              "ζούσαν",
+              "λέγονταν"
+            ]
+          ],
+          "note": {
+            "tr": "Kısa fiiller vurgu gerektirince *ε-* alır: *έγραφα*, ama *γράφαμε*. Edilgen biçim hiç almaz.",
+            "en": "Short verbs take *ε-* when the stress needs it: *έγραφα*, but *γράφαμε*. Passive forms never take it."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Όταν ήμουν μικρή, ζούσαμε σε ένα σπίτι με αυλή, μαζί με άλλες τρεις οικογένειες.",
+              "tr": "Küçükken üç aileyle birlikte avlulu bir evde yaşardık.",
+              "en": "When I was little, we lived in a house with a courtyard, together with three other families."
+            },
+            {
+              "el": "Το καφενείο του θείου μου λεγόταν «Ο Γλάρος».",
+              "tr": "Amcamın kahvesinin adı «Martı»ydı.",
+              "en": "My uncle's coffee house was called «The Seagull»."
+            },
+            {
+              "el": "Κάθε καλοκαίρι πηγαίναμε στην Κύπρο.",
+              "tr": "Her yaz Kıbrıs'a giderdik.",
+              "en": "Every summer we used to go to Cyprus."
+            },
+            {
+              "el": "Οι γείτονες μιλούσαν τρεις γλώσσες και βοηθούσαν ο ένας τον άλλο.",
+              "tr": "Komşular üç dil konuşur ve birbirlerine yardım ederdi.",
+              "en": "The neighbours spoke three languages and helped one another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Hikâyede seçim: sahne mi, olay mı?",
+        "en": "Choosing in a story: scene or event?"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Metindeki cümleye bak: **Εκείνη έμενε εκεί όταν γνωρίστηκαν.** Oturmak zaten sürüyordu (*έμενε*, sahne); tanışma o sahnenin içinde bir kez oldu (*γνωρίστηκαν*, olay).\n\nSeçimi eylemin uzunluğu değil, senin ona **nasıl baktığın** belirler. Uzun süren bir şeyi, başı sonu belli tek bir blok olarak veriyorsan αόριστος kullanırsın: *Έμεινα εκεί δέκα χρόνια.*",
+          "en": "Look at the sentence from the text: **Εκείνη έμενε εκεί όταν γνωρίστηκαν.** The living was already going on (*έμενε*, the scene); the meeting happened once inside it (*γνωρίστηκαν*, the event).\n\nWhat decides is not how long the action lasted but how you **look at it**. A long action seen as one closed block takes the aorist: *Έμεινα εκεί δέκα χρόνια.*"
+        },
+        {
+          "type": "table",
+          "head": [
+            {
+              "tr": "anlatmak istediğin",
+              "en": "what you mean"
+            },
+            {
+              "tr": "zaman",
+              "en": "tense"
+            },
+            {
+              "tr": "örnek",
+              "en": "example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "tr": "sahne, arka plan",
+                "en": "scene, background"
+              },
+              "παρατατικός",
+              "Έμενε στις Σέρρες."
+            ],
+            [
+              {
+                "tr": "bir kez olan olay",
+                "en": "a single event"
+              },
+              "αόριστος",
+              "Γνωρίστηκαν σε έναν γάμο."
+            ],
+            [
+              {
+                "tr": "alışkanlık, tekrar",
+                "en": "habit, repetition"
+              },
+              "παρατατικός",
+              "Τηλεφωνούσα κάθε Κυριακή."
+            ],
+            [
+              {
+                "tr": "başı sonu belli süre",
+                "en": "a closed period"
+              },
+              "αόριστος",
+              "Δούλεψα εκεί τρία χρόνια."
+            ],
+            [
+              {
+                "tr": "aynı anda süren iki eylem",
+                "en": "two actions side by side"
+              },
+              "παρατατικός",
+              "Εκείνος έπαιζε κι εκείνη χόρευε."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Διάβαζα ένα παλιό γράμμα όταν χτύπησε το τηλέφωνο.",
+              "tr": "Eski bir mektup okuyordum ki telefon çaldı.",
+              "en": "I was reading an old letter when the phone rang."
+            },
+            {
+              "el": "Έμεινε στην Αθήνα έναν χρόνο και μετά έφυγε για τη Θεσσαλονίκη.",
+              "tr": "Atina'da bir yıl kaldı, sonra Selanik'e gitti.",
+              "en": "He stayed in Athens for a year and then left for Thessaloniki."
+            },
+            {
+              "el": "Ενώ η μητέρα μου δούλευε, η γιαγιά μαγείρευε για όλους.",
+              "tr": "Annem çalışırken büyükannem herkese yemek pişirirdi.",
+              "en": "While my mother was working, my grandmother would cook for everyone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "grammar",
+      "title": {
+        "tr": "Meslek, dükkân ve köken adları",
+        "en": "Names for trades, shops and origins"
+      },
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Yunancada birçok ad belli eklerle kurulur. **-άς, -τζής, -άρης** bir işi yapan kişiyi gösterir; çoğullarında **-δ-** vardır: *οι ψαράδες, οι καφετζήδες, οι βαρκάρηδες*. **-άδικο / -ίδικο** ise dükkândır ve hep nötrdür (*το*).\n\nBir yerden olanlar çoğu zaman **-αίος** ya da **-ανός** alır. Bu adlar büyük harfle yazılır (*ο Αθηναίος*), sıfatları ise küçük harfle (*αθηναϊκός*).",
+          "en": "Greek builds many nouns with fixed endings. **-άς, -τζής, -άρης** name the person who does a job; their plurals have **-δ-**: *οι ψαράδες, οι καφετζήδες, οι βαρκάρηδες*. **-άδικο / -ίδικο** is the shop, always neuter (*το*).\n\nPeople from a place often take **-αίος** or **-ανός**. These nouns have a capital letter (*ο Αθηναίος*), their adjectives do not (*αθηναϊκός*)."
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Kişiden dükkâna",
+            "en": "From the person to the shop"
+          },
+          "head": [
+            {
+              "tr": "kişi",
+              "en": "person"
+            },
+            {
+              "tr": "çoğul",
+              "en": "plural"
+            },
+            {
+              "tr": "dükkân",
+              "en": "shop"
+            }
+          ],
+          "rows": [
+            [
+              "ο ψαράς",
+              "οι ψαράδες",
+              "το ψαράδικο"
+            ],
+            [
+              "ο παπουτσής",
+              "οι παπουτσήδες",
+              "το παπουτσάδικο"
+            ],
+            [
+              "ο σουβλατζής",
+              "οι σουβλατζήδες",
+              "το σουβλατζίδικο"
+            ],
+            [
+              "ο καφετζής",
+              "οι καφετζήδες",
+              "το καφενείο"
+            ]
+          ],
+          "note": {
+            "tr": "*Καφετζής* sözcüğünün dişili *η καφετζού*; ama günlük dilde bu çoğu zaman «kahve falına bakan kadın» demektir.",
+            "en": "The feminine of *καφετζής* is *η καφετζού*, but in everyday speech this usually means a woman who reads fortunes in coffee cups."
+          }
+        },
+        {
+          "type": "table",
+          "caption": {
+            "tr": "Köken: eril ve dişil",
+            "en": "Origin: masculine and feminine"
+          },
+          "head": [
+            {
+              "tr": "eril",
+              "en": "masculine"
+            },
+            {
+              "tr": "dişil",
+              "en": "feminine"
+            }
+          ],
+          "rows": [
+            [
+              "ο Αθηναίος",
+              "η Αθηναία"
+            ],
+            [
+              "ο Ευρωπαίος",
+              "η Ευρωπαία"
+            ],
+            [
+              "ο Αφρικανός",
+              "η Αφρικανή"
+            ],
+            [
+              "ο Αμερικανός",
+              "η Αμερικανίδα"
+            ]
+          ],
+          "note": {
+            "tr": "*Αμερικανίδα* kurala uymaz, ayrıca öğren. Başka kalıplar da var: *ο Θεσσαλονικιός, η Θεσσαλονικιά*; *ο Κύπριος, η Κύπρια*.",
+            "en": "*Αμερικανίδα* breaks the pattern, so learn it separately. There are other patterns too: *ο Θεσσαλονικιός, η Θεσσαλονικιά*; *ο Κύπριος, η Κύπρια*."
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "el": "Παίρνουμε φρέσκα ψάρια από το ψαράδικο της γωνίας.",
+              "tr": "Taze balığı köşedeki balıkçıdan alıyoruz.",
+              "en": "We get fresh fish from the fish shop on the corner."
+            },
+            {
+              "el": "Ο καφετζής ήξερε τα νέα όλης της συνοικίας.",
+              "tr": "Kahveci bütün mahallenin haberlerini bilirdi.",
+              "en": "The coffee-house keeper knew the news of the whole neighbourhood."
+            },
+            {
+              "el": "Η γειτόνισσά μου, μια Αθηναία, παντρεύτηκε έναν Αμερικανό.",
+              "tr": "Atinalı komşum bir Amerikalıyla evlendi.",
+              "en": "My neighbour, an Athenian woman, married an American."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "words",
+      "blocks": [
+        {
+          "type": "words",
+          "items": [
+            "oknos-b2/ch01-katagogi",
+            "oknos-b2/ch01-katagomai",
+            "oknos-b2/ch01-metanastefsi",
+            "oknos-b2/ch01-metanastis",
+            "oknos-b2/ch01-metanastevo",
+            "oknos-b2/ch01-egkathistamai",
+            "oknos-b2/ch01-parameno",
+            "oknos-b2/ch01-exoteriko",
+            "oknos-b2/ch01-ypodochi",
+            "oknos-b2/ch01-kalosorizo",
+            "oknos-b2/ch01-gnorimia",
+            "oknos-b2/ch01-genia",
+            "oknos-b2/ch01-synoikia",
+            "oknos-b2/ch01-laos",
+            "oknos-b2/ch01-fyli",
+            "oknos-b2/ch01-nomadikos",
+            "oknos-b2/ch01-politismos",
+            "oknos-b2/ch01-dialektos",
+            "oknos-b2/ch01-profora",
+            "oknos-b2/ch01-evropaios",
+            "oknos-b2/ch01-athinaios",
+            "oknos-b2/ch01-kafetzis",
+            "oknos-b2/ch01-varkaris",
+            "oknos-b2/ch01-psaradiko"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "tips",
+      "blocks": [
+        {
+          "type": "tip",
+          "kind": "tr_bridge",
+          "tr": "**Tanıdık bir ek.** *-τζής* Türkçedeki *-cı* ekinden gelir: *καφετζής* = kahveci, *ταξιτζής* = taksici.\n\n**Zamanlarda dikkat.** *-di* çoğunlukla αόριστος, *-iyordu* παρατατικός olur. Ama *-erdi* ile anlattığın eski alışkanlıklar da παρατατικός ister: «Yazın köye giderdik» = *Το καλοκαίρι πηγαίναμε στο χωριό.* Türkçede «Çocukken orada oturduk» desen bile, bir arka plan anlatıyorsan *μέναμε* de.",
+          "en": "**A habit is imperfect.** Where English says *used to* or *would* (*we would go to the village*), Greek uses the imperfect: *πηγαίναμε στο χωριό*. Careful with the plain English past too: *I lived there as a child* is *Ως παιδί έμενα εκεί*.\n\n**A borrowed ending.** *-τζής* comes from the Turkish trade ending *-cı*: *καφετζής*, *ταξιτζής*."
+        },
+        {
+          "type": "tip",
+          "kind": "mistake",
+          "tr": "**Üç tipik hata.**\n1. Vurgu taşımayan *ε-* düşer: *γράψαμε*, *εγράψαμε* değil.\n2. Bileşik fiilde *ε-* içeridedir ve ön ekin ünlüsü düşer: *υπέγραψα*, *υποέγραψα* değil.\n3. Alışkanlıkta αόριστος kullanma: *Κάθε καλοκαίρι πηγαίναμε*, *πήγαμε* değil.",
+          "en": "**Three typical mistakes.**\n1. An unstressed *ε-* drops: *γράψαμε*, not *εγράψαμε*.\n2. In a compound verb the *ε-* is inside and the prefix loses its vowel: *υπέγραψα*, not *υποέγραψα*.\n3. Do not use the aorist for a habit: *Κάθε καλοκαίρι πηγαίναμε*, not *πήγαμε*."
+        },
+        {
+          "type": "tip",
+          "kind": "exam",
+          "tr": "**Sınavda.** Konuşma bölümü kısa kişisel sorularla başlar: nerelisin, ailen nereden, çocukken ne yapardın. Tek kelimeyle cevap verme; iki üç cümle kur: bir bilgi, bir alışkanlık, bir olay.\nİşine yarar: *Λέγομαι…*, *Κατάγομαι από…*, *Γεννήθηκα στ…*, *Όταν ήμουν παιδί,…*",
+          "en": "**In the exam.** The speaking test opens with short personal questions: where you are from, where your family comes from, what you did as a child. Do not answer with one word; give two or three sentences: a fact, a habit, an event.\nUseful: *Λέγομαι…*, *Κατάγομαι από…*, *Γεννήθηκα στ…*, *Όταν ήμουν παιδί,…*",
+          "exam_task": "b2keg.speaking.interview"
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "blocks": [
+        {
+          "type": "prose",
+          "tr": "Şimdi öğrendiklerini dene:",
+          "en": "Now try what you have learned:"
+        },
+        {
+          "type": "check",
+          "items": [
+            "oknos-b2/ch01-try-aorist",
+            "oknos-b2/ch01-try-compound",
+            "oknos-b2/ch01-try-imperfect",
+            "oknos-b2/ch01-try-aspect",
+            "oknos-b2/ch01-try-shops"
+          ]
+        }
+      ]
+    }
+  ]
+}

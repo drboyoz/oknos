@@ -52,7 +52,7 @@ SECURE_DAYS = 6
 MASTERY = 0.8
 CHECK_PASS = 0.8
 CHECK_SIZE = 20
-LEVEL_RANK = {"A1": 0, "A2": 1, "B1": 2}
+LEVEL_RANK = {"A1": 0, "A2": 1, "B1": 2, "B2": 3}
 
 
 class Strict(BaseModel):
@@ -117,7 +117,7 @@ class Stage(Strict):
     id: str = Field(pattern=r"^[a-z0-9][a-z0-9_-]*$")
     title: Words
     theme: Words | None = None
-    level: Literal["A1", "A2", "B1"]
+    level: Literal["A1", "A2", "B1", "B2"]
     unit: str | None = None          # the book unit it follows, if any
     review_of: list[str] = []        # a review stage: the stages it consolidates
     include: list[Rule] = []
@@ -125,7 +125,7 @@ class Stage(Strict):
 
 
 class Pool(Strict):
-    level: Literal["A1", "A2", "B1"]
+    level: Literal["A1", "A2", "B1", "B2"]
     from_stage: str
 
 
@@ -143,6 +143,9 @@ class Curriculum(Strict):
     # a curriculum file with such an id is ignored, and the learner's reads, checks and chapter
     # flags under it move here (src/oknos/moves.py)
     formerly: list[str] = []
+    # the curriculum this one continues (oknos-b1 after the Oknos book): never the default course,
+    # it is chosen when the one before is finished, or in Settings
+    after: str | None = None
 
     @model_validator(mode="after")
     def _consistent(self) -> "Curriculum":
@@ -216,7 +219,7 @@ def active(catalog: Catalog) -> Curriculum | None:
         return moved
     loaded = {p.id: p for p in catalog.packs}
     # a learner's own (private) book comes before the open Oknos book that every clone has
-    book = sorted((c for c in found.values() if c.for_pack and c.for_pack in loaded),
+    book = sorted((c for c in found.values() if c.for_pack and c.for_pack in loaded and not c.after),
                   key=lambda c: loaded[c.for_pack].manifest.visibility == "open")
     if book:
         return book[0]
@@ -451,7 +454,18 @@ def summary(conn: sqlite3.Connection, catalog: Catalog) -> dict | None:
     cur = p.stages[p.current]
     return {"curriculum": p.curriculum.id, "title": p.curriculum.title.model_dump(), "current": cur,
             "stages_done": p.current, "stages_total": len(p.stages), "stages": p.stages,
-            "secure_days": SECURE_DAYS, "mastery": MASTERY}
+            "secure_days": SECURE_DAYS, "mastery": MASTERY, "next_course": next_course(p, catalog)}
+
+
+def next_course(p: "Progress", catalog: Catalog) -> dict | None:
+    """The course that continues this one (oknos-b1 after the Oknos book), if its pack is here;
+    `ready` once every stage of this one is done, when the Book screen offers it first."""
+    loaded = {pk.id for pk in catalog.packs}
+    nxt = next((c for c in available(catalog).values()
+                if c.after == p.curriculum.id and (not c.for_pack or c.for_pack in loaded)), None)
+    if nxt is None:
+        return None
+    return {"id": nxt.id, "title": nxt.title.model_dump(), "ready": all(s["mastered"] for s in p.stages)}
 
 
 def next_action(p: "Progress | None", today_state: str, due_reviews: int) -> dict:

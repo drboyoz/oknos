@@ -1,0 +1,1379 @@
+[
+ {
+  "id": "ch13-epicheirisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η επιχείρηση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "επιχείρηση",
+  "en": "business, enterprise",
+  "tr": "işletme, şirket",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Η επιχείρηση έχει τώρα πέντε υπαλλήλους.",
+   "en": "The business now has five employees.",
+   "tr": "İşletmenin şimdi beş çalışanı var."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-idryo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ιδρύω",
+  "pos": "verb",
+  "lemma": "ιδρύω",
+  "en": "to found, to establish",
+  "tr": "kurmak",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Δύο φίλες ίδρυσαν την εταιρεία πέρσι.",
+   "en": "Two friends founded the company last year.",
+   "tr": "Şirketi geçen yıl iki arkadaş kurdu."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-epicheirimatikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "επιχειρηματικός",
+  "pos": "adjective",
+  "lemma": "επιχειρηματικός",
+  "en": "business (as in business plan); entrepreneurial",
+  "tr": "ticari, iş (iş planı gibi); girişimci",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Η τράπεζα ζήτησε να δει το επιχειρηματικό σχέδιο.",
+   "en": "The bank asked to see the business plan.",
+   "tr": "Banka iş planını görmek istedi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-protovoulia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η πρωτοβουλία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "πρωτοβουλία",
+  "en": "initiative",
+  "tr": "inisiyatif, girişim",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Πήρε την πρωτοβουλία και τηλεφώνησε στους πελάτες.",
+   "en": "She took the initiative and phoned the customers.",
+   "tr": "İnisiyatif alıp müşterileri aradı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-kainotomia",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η καινοτομία",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "καινοτομία",
+  "en": "innovation",
+  "tr": "yenilik, inovasyon",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Η καινοτομία δεν χρειάζεται πάντα ακριβή τεχνολογία.",
+   "en": "Innovation does not always need expensive technology.",
+   "tr": "Yenilik her zaman pahalı teknoloji gerektirmez."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-risko",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το ρίσκο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "ρίσκο",
+  "en": "risk",
+  "tr": "risk",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Κάθε νέα δουλειά έχει κάποιο ρίσκο.",
+   "en": "Every new job carries some risk.",
+   "tr": "Her yeni işin bir riski vardır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-ependysi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η επένδυση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "επένδυση",
+  "en": "investment",
+  "tr": "yatırım",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Το καινούριο μηχάνημα ήταν μια έξυπνη επένδυση.",
+   "en": "The new machine was a smart investment.",
+   "tr": "Yeni makine akıllıca bir yatırımdı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-ependyo",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "επενδύω",
+  "pos": "verb",
+  "lemma": "επενδύω",
+  "en": "to invest",
+  "tr": "yatırım yapmak",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Θέλω να επενδύσω τις οικονομίες μου σε κάτι δικό μου.",
+   "en": "I want to invest my savings in something of my own.",
+   "tr": "Birikimimi kendime ait bir işe yatırmak istiyorum."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-chrimatodoto",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "χρηματοδοτώ",
+  "pos": "verb",
+  "lemma": "χρηματοδοτώ",
+  "en": "to fund, to finance",
+  "tr": "finanse etmek",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Ο δήμος χρηματοδοτεί το πρόγραμμα για νέους.",
+   "en": "The municipality funds the programme for young people.",
+   "tr": "Belediye gençlere yönelik programı finanse ediyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-kerdos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το κέρδος",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "κέρδος",
+  "en": "profit; gain",
+  "tr": "kâr; kazanç",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Φέτος το κέρδος ήταν μικρό, αλλά σταθερό.",
+   "en": "This year the profit was small but steady.",
+   "tr": "Bu yıl kâr küçük ama istikrarlıydı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-zitisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ζήτηση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ζήτηση",
+  "en": "demand",
+  "tr": "talep",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Το καλοκαίρι η ζήτηση για παγωτό μεγαλώνει.",
+   "en": "In summer the demand for ice cream grows.",
+   "tr": "Yazın dondurmaya talep artar."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-polisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η πώληση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "πώληση",
+  "en": "sale; selling",
+  "tr": "satış",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Οι πωλήσεις ανέβηκαν πριν από τις γιορτές.",
+   "en": "Sales rose before the holidays.",
+   "tr": "Satışlar yılbaşı tatilinden önce arttı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-proothisi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η προώθηση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "προώθηση",
+  "en": "promotion (of a product)",
+  "tr": "tanıtım (ürün tanıtımı)",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Για την προώθηση του προϊόντος φτιάξαμε ένα μικρό βίντεο.",
+   "en": "To promote the product we made a short video.",
+   "tr": "Ürünün tanıtımı için kısa bir video hazırladık."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-antagonistikos",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ανταγωνιστικός",
+  "pos": "adjective",
+  "lemma": "ανταγωνιστικός",
+  "en": "competitive",
+  "tr": "rekabetçi",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Προσφέρουμε πολύ ανταγωνιστικές τιμές.",
+   "en": "We offer very competitive prices.",
+   "tr": "Çok rekabetçi fiyatlar sunuyoruz."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-promitheftis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο προμηθευτής",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "προμηθευτής",
+  "en": "supplier (feminine: η προμηθεύτρια)",
+  "tr": "tedarikçi (dişil: η προμηθεύτρια)",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Ο προμηθευτής θα φέρει τα κουτιά την Πέμπτη.",
+   "en": "The supplier will bring the boxes on Thursday.",
+   "tr": "Tedarikçi kutuları perşembe günü getirecek."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-synergatis",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "ο συνεργάτης",
+  "pos": "noun",
+  "gender": "m",
+  "lemma": "συνεργάτης",
+  "en": "partner, associate, collaborator (feminine: η συνεργάτιδα)",
+  "tr": "ortak, çalışma arkadaşı (dişil: η συνεργάτιδα)",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Ο συνεργάτης μου ασχολείται με τα οικονομικά.",
+   "en": "My partner handles the finances.",
+   "tr": "Ortağım mali işlerle ilgileniyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-deigma",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το δείγμα",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "δείγμα",
+  "en": "sample",
+  "tr": "numune, örnek",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Στο περίπτερο μοίραζαν δωρεάν δείγματα.",
+   "en": "At the stand they were handing out free samples.",
+   "tr": "Stantta ücretsiz numune dağıtıyorlardı."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-synedrio",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "το συνέδριο",
+  "pos": "noun",
+  "gender": "n",
+  "lemma": "συνέδριο",
+  "en": "conference",
+  "tr": "kongre, konferans",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Το συνέδριο για τους νέους επιχειρηματίες κρατάει δύο μέρες.",
+   "en": "The conference for young entrepreneurs lasts two days.",
+   "tr": "Genç girişimciler konferansı iki gün sürüyor."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-diktyosi",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η δικτύωση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "δικτύωση",
+  "en": "networking",
+  "tr": "ağ kurma, çevre edinme",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Η δικτύωση με βοήθησε να βρω την πρώτη μου δουλειά.",
+   "en": "Networking helped me find my first job.",
+   "tr": "Çevre edinmek ilk işimi bulmama yardım etti."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-eidikotita",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η ειδικότητα",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "ειδικότητα",
+  "en": "specialism, specialty",
+  "tr": "uzmanlık alanı, branş",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Ποια είναι η ειδικότητά σας;",
+   "en": "What is your specialism?",
+   "tr": "Uzmanlık alanınız nedir?"
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-praktiki",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "η πρακτική άσκηση",
+  "pos": "noun",
+  "gender": "f",
+  "lemma": "πρακτική άσκηση",
+  "en": "internship, work placement",
+  "tr": "staj",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Έκανα πρακτική άσκηση σε ένα ξενοδοχείο.",
+   "en": "I did an internship at a hotel.",
+   "tr": "Bir otelde staj yaptım."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-episynapto",
+  "type": "vocab",
+  "skill": "vocab",
+  "level": "B2",
+  "el": "επισυνάπτω",
+  "pos": "verb",
+  "lemma": "επισυνάπτω",
+  "en": "to attach (to a letter or email)",
+  "tr": "eklemek (mektuba, e-postaya)",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "example": {
+   "el": "Ξέχασα να επισυνάψω το αρχείο στο μήνυμα.",
+   "en": "I forgot to attach the file to the message.",
+   "tr": "Dosyayı mesaja eklemeyi unuttum."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-q-spoiled",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "rubric": {
+   "el": "Διαβάζω και διαλέγω τη σωστή απάντηση.",
+   "en": "Read and choose the right answer.",
+   "tr": "Oku ve doğru cevabı seç."
+  },
+  "stimulus": {
+   "text": "Στέλιος: «Η πρώτη παραγωγή χάλασε, γιατί δεν περιμέναμε μέχρι να στεγνώσουν τα σαπούνια. Ο προμηθευτής μας αργούσε συνέχεια, ώσπου βρήκαμε άλλον.»"
+  },
+  "prompt": {
+   "el": "Γιατί χάλασε η πρώτη παραγωγή;",
+   "en": "Why was the first batch ruined?",
+   "tr": "İlk parti neden bozuldu?"
+  },
+  "options": [
+   "Γιατί ο προμηθευτής έφερε χαλασμένο λάδι.",
+   "Γιατί δεν άφησαν τα σαπούνια να στεγνώσουν.",
+   "Γιατί άργησαν να βρουν προμηθευτή."
+  ],
+  "answer": 1,
+  "explain": {
+   "en": "«Δεν περιμέναμε μέχρι να στεγνώσουν τα σαπούνια» is the reason. The supplier was late, but that is a separate problem.",
+   "tr": "Sebep «δεν περιμέναμε μέχρι να στεγνώσουν τα σαπούνια». Tedarikçinin gecikmesi ayrı bir sorun."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-q-true-false",
+  "type": "true_false",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "rubric": {
+   "el": "Σωστό ή λάθος;",
+   "en": "True or false?",
+   "tr": "Doğru mu, yanlış mı?"
+  },
+  "stimulus": {
+   "text": "Πριν ξοδέψουν χρήματα, η Μαρίνα και ο Στέλιος ρώτησαν φίλους και γείτονες, για να δουν αν υπάρχει ζήτηση. Αφότου πήγαν σε ένα συνέδριο στη Λεμεσό, οι πωλήσεις τους έχουν διπλασιαστεί. Ο Στέλιος είπε στον Ανδρέα να μιλήσει με φοιτητές προτού ξοδέψει χρήματα."
+  },
+  "statements": [
+   {
+    "el": "Πρώτα ξόδεψαν χρήματα και μετά ρώτησαν για τη ζήτηση.",
+    "en": "First they spent money and then they asked about demand.",
+    "tr": "Önce para harcadılar, sonra talebi sordular.",
+    "answer": false
+   },
+   {
+    "el": "Οι πωλήσεις διπλασιάστηκαν μετά το συνέδριο.",
+    "en": "Sales doubled after the conference.",
+    "tr": "Satışlar konferanstan sonra ikiye katlandı.",
+    "answer": true
+   },
+   {
+    "el": "Σύμφωνα με τον Στέλιο, ο Ανδρέας πρέπει πρώτα να μιλήσει με φοιτητές.",
+    "en": "According to Stelios, Andreas should talk to students first.",
+    "tr": "Stelios'a göre Andreas önce öğrencilerle konuşmalı.",
+    "answer": true
+   }
+  ],
+  "explain": {
+   "en": "«Πριν ξοδέψουν» puts the asking first. «Αφότου πήγαν» means from the conference on. «Προτού ξοδέψει» again puts the talking before the spending.",
+   "tr": "«Πριν ξοδέψουν» sormanın önce geldiğini gösterir. «Αφότου πήγαν» konferanstan itibaren demektir. «Προτού ξοδέψει» de konuşmayı harcamadan önceye koyar."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-try-imperative",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω την προστακτική.",
+   "en": "Fill in the imperative.",
+   "tr": "Emir kipiyle doldur."
+  },
+  "grammar": [
+   "verb.imperative"
+  ],
+  "text": "Η Μαρίνα λέει στον Ανδρέα: «Σε παρακαλώ, {1} το παράθυρο. Μετά {2} μου το λάδι από την αποθήκη. Και {3} μου αν τελειώνουν τα κουτιά.»",
+  "answer": {
+   "1": [
+    "άνοιξε"
+   ],
+   "2": [
+    "φέρε"
+   ],
+   "3": [
+    "πες"
+   ]
+  },
+  "options": {
+   "1": [
+    "άνοιξε",
+    "ανοίξτε",
+    "ανοίξεις"
+   ],
+   "2": [
+    "φέρε",
+    "φέρτε",
+    "φέρεις"
+   ],
+   "3": [
+    "πες",
+    "πείτε",
+    "πεις"
+   ]
+  },
+  "translation": {
+   "en": "Marina says to Andreas: “Please open the window. Then bring me the oil from the storeroom. And tell me if we're running out of boxes.”",
+   "tr": "Marina Andreas'a diyor ki: “Lütfen pencereyi aç. Sonra depodan yağı getir. Kutular bitiyorsa da bana söyle.”"
+  },
+  "explain": {
+   "en": "«Σε παρακαλώ» shows she is speaking to one person as εσύ: άνοιξε, φέρε, πες. The forms in -εις are subjunctives and need να or μη(ν).",
+   "tr": "«Σε παρακαλώ» tek kişiye «sen» diye hitap edildiğini gösterir: άνοιξε, φέρε, πες. -εις ile bitenler υποτακτική biçimleridir, önlerine να ya da μη(ν) ister."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-try-passive-imperative",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω την προστακτική.",
+   "en": "Fill in the imperative.",
+   "tr": "Emir kipiyle doldur."
+  },
+  "grammar": [
+   "verb.imperative",
+   "verb.passive"
+  ],
+  "text": "Ανδρέα, η συνέντευξη είναι σε μία ώρα. {1} γρήγορα! Κυρίες και κύριοι, η παρουσίαση αρχίζει: {2}, παρακαλώ. Μαρίνα, {3} να πάρεις τα δείγματα μαζί σου.",
+  "answer": {
+   "1": [
+    "Ετοιμάσου"
+   ],
+   "2": [
+    "καθίστε"
+   ],
+   "3": [
+    "θυμήσου"
+   ]
+  },
+  "options": {
+   "1": [
+    "Ετοιμάσου",
+    "Ετοίμασε",
+    "Ετοιμαστείτε"
+   ],
+   "2": [
+    "καθίστε",
+    "κάθισε",
+    "καθίσετε"
+   ],
+   "3": [
+    "θυμήσου",
+    "θυμηθείτε",
+    "θυμηθείς"
+   ]
+  },
+  "translation": {
+   "en": "Andreas, the interview is in an hour. Get ready quickly! Ladies and gentlemen, the presentation is starting: please sit down. Marina, remember to take the samples with you.",
+   "tr": "Andreas, görüşme bir saat sonra. Çabuk hazırlan! Bayanlar baylar, sunum başlıyor: lütfen oturun. Marina, numuneleri yanına almayı unutma."
+  },
+  "explain": {
+   "en": "1: one person getting himself ready: ετοιμάσου (ετοίμασε needs an object). 2: many people: καθίστε. 3: one person: θυμήσου.",
+   "tr": "1: tek kişi kendini hazırlıyor: ετοιμάσου (ετοίμασε nesne ister). 2: çok kişi: καθίστε. 3: tek kişi: θυμήσου."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-try-clitic",
+  "type": "mcq",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τη σωστή πρόταση.",
+   "en": "Choose the correct sentence.",
+   "tr": "Doğru cümleyi seç."
+  },
+  "prompt": {
+   "el": "Ο φίλος σου θέλει να υπογράψει το συμβόλαιο χωρίς να το διαβάσει. Τι του λες;",
+   "en": "Your friend wants to sign the contract without reading it. What do you say?",
+   "tr": "Arkadaşın sözleşmeyi okumadan imzalamak istiyor. Ona ne dersin?"
+  },
+  "options": [
+   "Πρώτα διάβασέ το!",
+   "Πρώτα το διάβασε!",
+   "Πρώτα διαβάσεις το!"
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "The pronoun follows a positive imperative, and διάβασε takes a second accent: διάβασέ το. «Το διάβασε» means “he read it”.",
+   "tr": "Zamir olumlu emirden sonra gelir ve διάβασε ikinci bir vurgu alır: διάβασέ το. «Το διάβασε» ise «onu okudu» demektir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-try-time",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τον σωστό χρονικό σύνδεσμο.",
+   "en": "Choose the right time conjunction.",
+   "tr": "Doğru zaman bağlacını seç."
+  },
+  "grammar": [
+   "clause.temporal"
+  ],
+  "text": "{1} φτάσω στο σπίτι, θα σου τηλεφωνήσω αμέσως. Διάβασε καλά το συμβόλαιο {2} το υπογράψεις. Δουλέψαμε όλη τη νύχτα, {3} ετοιμάσαμε την παραγγελία.",
+  "answer": {
+   "1": [
+    "Μόλις"
+   ],
+   "2": [
+    "πριν"
+   ],
+   "3": [
+    "ώσπου"
+   ]
+  },
+  "options": {
+   "1": [
+    "Μόλις",
+    "Καθώς",
+    "Αφότου"
+   ],
+   "2": [
+    "πριν",
+    "αφότου",
+    "καθώς"
+   ],
+   "3": [
+    "ώσπου",
+    "μέχρι να",
+    "προτού"
+   ]
+  },
+  "translation": {
+   "en": "As soon as I get home, I'll phone you at once. Read the contract carefully before you sign it. We worked all night, until we got the order ready.",
+   "tr": "Eve varır varmaz seni hemen arayacağım. Sözleşmeyi imzalamadan önce iyice oku. Siparişi hazırlayana kadar bütün gece çalıştık."
+  },
+  "explain": {
+   "en": "1: one future event right before another: μόλις (καθώς needs an ongoing action, αφότου looks back). 2: reading comes first: πριν. 3: ώσπου + aorist for the moment it finally happened; μέχρι να needs the subjunctive and προτού does too.",
+   "tr": "1: gelecekte hemen ardından olacak bir şey: μόλις (καθώς süren eylem ister, αφότου geçmişe bakar). 2: okuma önce gelir: πριν. 3: sonunda olduğu an için ώσπου + αόριστος; μέχρι να ve προτού υποτακτική ister."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-try-reported",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω τον πλάγιο λόγο.",
+   "en": "Complete the reported speech.",
+   "tr": "Dolaylı anlatımı tamamla."
+  },
+  "grammar": [
+   "syntax.reported_speech"
+  ],
+  "text": "Η Μαρίνα: «Θα σου τηλεφωνήσω.» → Η Μαρίνα είπε ότι {1}. Ο Στέλιος: «Έχεις εμπειρία;» → Ο Στέλιος με ρώτησε {2} είχα εμπειρία. Η Μαρίνα: «Μην αργήσεις.» → Η Μαρίνα μου είπε {3}.",
+  "answer": {
+   "1": [
+    "θα μου τηλεφωνούσε"
+   ],
+   "2": [
+    "αν"
+   ],
+   "3": [
+    "να μην αργήσω"
+   ]
+  },
+  "options": {
+   "1": [
+    "θα μου τηλεφωνούσε",
+    "θα σου τηλεφωνήσω",
+    "να μου τηλεφωνούσε"
+   ],
+   "2": [
+    "αν",
+    "ότι",
+    "να"
+   ],
+   "3": [
+    "να μην αργήσω",
+    "ότι μην αργήσω",
+    "να δεν αργήσω"
+   ]
+  },
+  "translation": {
+   "en": "Marina said she would phone me. Stelios asked me whether I had experience. Marina told me not to be late.",
+   "tr": "Marina beni arayacağını söyledi. Stelios deneyimim olup olmadığını sordu. Marina gecikmememi söyledi."
+  },
+  "explain": {
+   "en": "1: after είπε the future moves back to θα + imperfect, and σου becomes μου. 2: a yes/no question takes αν. 3: a negative order becomes να μην + subjunctive.",
+   "tr": "1: είπε'den sonra gelecek zaman θα + παρατατικός olur, σου da μου'ya döner. 2: evet-hayır sorusu αν alır. 3: olumsuz emir να μην + υποτακτική olur."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-prac-clitics",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "rubric": {
+   "el": "Συμπληρώνω με το σωστό ρήμα και τη σωστή αντωνυμία.",
+   "en": "Fill in the right verb and pronoun.",
+   "tr": "Doğru fiil ve zamirle doldur."
+  },
+  "grammar": [
+   "verb.imperative",
+   "syntax.clitic_order"
+  ],
+  "text": "Το βιογραφικό είναι έτοιμο: {1} σήμερα, Ανδρέα. Κύριε Νικολάου, δεν ξέρω την τιμή: {2} μου, σας παρακαλώ. Η επιστολή σου έχει λάθη: μην {3} ακόμα.",
+  "answer": {
+   "1": [
+    "στείλ' το"
+   ],
+   "2": [
+    "πείτε"
+   ],
+   "3": [
+    "τη στείλεις"
+   ]
+  },
+  "options": {
+   "1": [
+    "στείλ' το",
+    "το στείλε",
+    "στείλεις το"
+   ],
+   "2": [
+    "πείτε",
+    "πες",
+    "πείτε σε"
+   ],
+   "3": [
+    "τη στείλεις",
+    "στείλε τη",
+    "στείλ' τη"
+   ]
+  },
+  "translation": {
+   "en": "The CV is ready: send it today, Andreas. Mr Nikolaou, I don't know the price: please tell me. Your letter has mistakes: don't send it yet.",
+   "tr": "Özgeçmiş hazır: bugün gönder, Andreas. Bay Nikolau, fiyatı bilmiyorum: lütfen bana söyleyin. Mektubunda hatalar var: henüz gönderme."
+  },
+  "explain": {
+   "en": "Positive imperative: the pronoun comes after (στείλ' το, πείτε μου). «Σας παρακαλώ» needs the polite plural. After μην the pronoun comes before the subjunctive: μην τη στείλεις.",
+   "tr": "Olumlu emirde zamir sonra gelir (στείλ' το, πείτε μου). «Σας παρακαλώ» nazik çoğul ister. μην'den sonra zamir υποτακτική fiilden önce gelir: μην τη στείλεις."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-prac-time-verbs",
+  "type": "form",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "rubric": {
+   "el": "Διαλέγω τον σωστό τύπο του ρήματος.",
+   "en": "Choose the right verb form.",
+   "tr": "Fiilin doğru biçimini seç."
+  },
+  "grammar": [
+   "clause.temporal",
+   "verb.aspect"
+  ],
+  "text": "Μόλις {1} την απάντηση, θα σας ενημερώσω. Πριν {2} τη δική της επιχείρηση, η Ελένη δούλευε σε τράπεζα. Καθώς {3} τα κουτιά, χτύπησε το τηλέφωνο.",
+  "answer": {
+   "1": [
+    "πάρω"
+   ],
+   "2": [
+    "ιδρύσει"
+   ],
+   "3": [
+    "ετοίμαζα"
+   ]
+  },
+  "options": {
+   "1": [
+    "πάρω",
+    "θα πάρω",
+    "πήρα"
+   ],
+   "2": [
+    "ιδρύσει",
+    "ίδρυσε",
+    "θα ιδρύσει"
+   ],
+   "3": [
+    "ετοίμαζα",
+    "ετοιμάσω",
+    "θα ετοιμάσω"
+   ]
+  },
+  "translation": {
+   "en": "As soon as I get the answer, I'll let you know. Before founding her own business, Eleni worked at a bank. As I was getting the boxes ready, the phone rang.",
+   "tr": "Cevabı alır almaz size haber vereceğim. Eleni kendi işletmesini kurmadan önce bir bankada çalışıyordu. Kutuları hazırlarken telefon çaldı."
+  },
+  "explain": {
+   "en": "1: future time after μόλις: subjunctive without θα. 2: πριν takes the subjunctive even in the past. 3: καθώς takes the imperfect for the background action.",
+   "tr": "1: μόλις'ten sonra gelecek: θα'sız υποτακτική. 2: πριν geçmişte de υποτακτική ister. 3: καθώς arka plandaki eylem için παρατατικός alır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-prac-match",
+  "type": "match",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "rubric": {
+   "el": "Αντιστοιχίζω τον ευθύ με τον πλάγιο λόγο.",
+   "en": "Match the direct speech with the reported speech.",
+   "tr": "Doğrudan sözü dolaylı anlatımla eşleştir."
+  },
+  "left": [
+   "«Στείλε το βιογραφικό σου.»",
+   "«Πότε θα αρχίσεις;»",
+   "«Έχεις δίπλωμα οδήγησης;»",
+   "«Έχουμε βρει συνεργάτη.»",
+   "«Θα ανοίξουμε δεύτερο κατάστημα.»"
+  ],
+  "right": [
+   "Με ρώτησαν αν είχα δίπλωμα οδήγησης.",
+   "Είπαν ότι θα άνοιγαν δεύτερο κατάστημα.",
+   "Μου είπαν να στείλω το βιογραφικό μου.",
+   "Είπαν ότι είχαν βρει συνεργάτη.",
+   "Με ρώτησαν πότε θα άρχιζα."
+  ],
+  "answer": [
+   2,
+   4,
+   0,
+   3,
+   1
+  ],
+  "explain": {
+   "en": "An order becomes να; a question with πότε keeps πότε; a yes/no question takes αν; the perfect becomes the pluperfect; the future becomes θα + imperfect.",
+   "tr": "Emir να olur; πότε'li soru πότε'yi korur; evet-hayır sorusu αν alır; έχουμε βρει → είχαν βρει; gelecek zaman θα + παρατατικός olur."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-prac-categorise",
+  "type": "categorise",
+  "skill": "grammar",
+  "level": "B2",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "rubric": {
+   "el": "Τι μεταφέρει κάθε πρόταση;",
+   "en": "What does each sentence report?",
+   "tr": "Her cümle ne aktarıyor?"
+  },
+  "categories": [
+   "πληροφορία",
+   "συμβουλή ή εντολή",
+   "ερώτηση"
+  ],
+  "items": [
+   "Είπε ότι η ζήτηση μεγάλωνε.",
+   "Μου είπε να βρω συνεργάτη.",
+   "Με ρώτησε πού σπούδαζα.",
+   "Εξήγησε πως το λάδι ήταν κυπριακό.",
+   "Μας είπε να μη βιαστούμε.",
+   "Ήθελε να μάθει αν υπήρχε κέρδος."
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   0,
+   1,
+   2
+  ],
+  "explain": {
+   "en": "ότι / πως carry information, να carries advice or an order, and a question word or αν after ρωτάω / θέλω να μάθω carries a question.",
+   "tr": "ότι / πως bilgi, να öğüt ya da emir aktarır; ρωτάω / θέλω να μάθω'dan sonraki soru sözcüğü ya da αν soru aktarır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-prac-intent",
+  "type": "mcq",
+  "skill": "reading",
+  "level": "B2",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "rubric": {
+   "el": "Διαβάζω το μήνυμα και διαλέγω τη σωστή απάντηση.",
+   "en": "Read the message and choose the right answer.",
+   "tr": "Mesajı oku ve doğru cevabı seç."
+  },
+  "stimulus": {
+   "text": "Σας έγραψα τη Δευτέρα και ξανά χθες. Δεν μπορώ να περιμένω άλλο. Στείλτε μου την παραγγελία σήμερα, σας παρακαλώ πολύ!"
+  },
+  "prompt": {
+   "el": "Τι κάνει ο πελάτης;",
+   "en": "What is the customer doing?",
+   "tr": "Müşteri ne yapıyor?"
+  },
+  "options": [
+   "Ζητάει κάτι με επιμονή.",
+   "Δίνει μια φιλική συμβουλή.",
+   "Προσπαθεί να αποτρέψει μια αγορά."
+  ],
+  "answer": 0,
+  "explain": {
+   "en": "Writing twice, «δεν μπορώ να περιμένω άλλο» and «σας παρακαλώ πολύ» make this an insistent request.",
+   "tr": "İki kez yazması, «δεν μπορώ να περιμένω άλλο» ve «σας παρακαλώ πολύ» bunun ısrarlı bir rica olduğunu gösterir."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-exam-gap-candles",
+  "type": "gap_bank",
+  "skill": "grammar",
+  "level": "B2",
+  "exam_task": "b2keg.use.gap_fill",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Πέντε λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Five words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldurun. Beş kelime fazladır."
+  },
+  "text": "Αγαπημένη μου Άννα,\nσυγγνώμη που άργησα να σου γράψω. Από τον Μάρτιο, {1} άνοιξα το μικρό μου εργαστήριο, δεν έχω ούτε ένα ελεύθερο απόγευμα! Θυμάσαι πόσο φοβόμουν το {2}; Ο πατέρας μου μού έλεγε συνέχεια να μην αφήσω τη θέση μου στην τράπεζα. Τελικά όμως δέχτηκε να βάλει κι εκείνος λίγα χρήματα στη δουλειά μου, και αυτή η {3} με έσωσε τους πρώτους μήνες. Τώρα φτιάχνω κεριά με φυσικά αρώματα σε έναν μικρό χώρο δίπλα στην παλιά αγορά. Στην αρχή δεν τα αγόραζε σχεδόν κανείς, {4} μια γνωστή δημοσιογράφος έγραψε για αυτά. Από εκείνη τη μέρα η {5} μεγάλωσε τόσο που δεν προλαβαίνω τις παραγγελίες. Χθες με πήραν τηλέφωνο από ένα ξενοδοχείο και με ρώτησαν {6} μπορώ να τους ετοιμάσω διακόσια κεριά ως το Πάσχα. Είπα ναι, χωρίς να το σκεφτώ! Γι' αυτό σε χρειάζομαι. {7} τελειώσεις τις εξετάσεις σου, έλα να με βοηθήσεις. Θα σε πληρώσω, σου το υπόσχομαι. Πες μου τι λες.\nΣε φιλώ,\nΔάφνη",
+  "bank": [
+   "ζήτηση",
+   "ότι",
+   "αφότου",
+   "συνεργάτης",
+   "Μόλις",
+   "κέρδος",
+   "ρίσκο",
+   "δεν",
+   "επένδυση",
+   "τους",
+   "ώσπου",
+   "αν"
+  ],
+  "answer": {
+   "1": "αφότου",
+   "2": "ρίσκο",
+   "3": "επένδυση",
+   "4": "ώσπου",
+   "5": "ζήτηση",
+   "6": "αν",
+   "7": "Μόλις"
+  },
+  "translation": {
+   "en": "My dear Anna, sorry it took me so long to write. Since March, ever since I opened my little workshop, I haven't had a single free afternoon! Remember how afraid I was of the risk? My father kept telling me not to leave my job at the bank. In the end, though, he agreed to put some money into my work too, and that investment saved me in the first months. Now I make candles with natural scents in a small space next to the old market. At first hardly anyone bought them, until a well-known journalist wrote about them. From that day demand grew so much that I can't keep up with the orders. Yesterday a hotel phoned me and asked whether I could make them two hundred candles by Easter. I said yes without thinking! That's why I need you. As soon as you finish your exams, come and help me. I'll pay you, I promise. Tell me what you think. Love, Dafni",
+   "tr": "Sevgili Anna'm, geç yazdığım için kusura bakma. Mart'tan beri, küçük atölyemi açtığımdan beri tek bir boş öğleden sonram olmadı! Riskten ne kadar korktuğumu hatırlıyor musun? Babam bankadaki işimi bırakmamamı söyleyip duruyordu. Ama sonunda o da işime biraz para koymayı kabul etti ve bu yatırım ilk aylarda beni kurtardı. Şimdi eski çarşının yanında küçük bir yerde doğal kokulu mumlar yapıyorum. Başta neredeyse kimse almıyordu, ta ki tanınmış bir gazeteci onlar hakkında yazana kadar. O günden sonra talep öyle arttı ki siparişlere yetişemiyorum. Dün bir otelden aradılar ve Paskalya'ya kadar onlara iki yüz mum hazırlayıp hazırlayamayacağımı sordular. Düşünmeden evet dedim! O yüzden sana ihtiyacım var. Sınavların biter bitmez gel bana yardım et. Paranı vereceğim, söz. Ne dersin, söyle. Öpüyorum, Dafni"
+  },
+  "explain": {
+   "en": "1: αφότου, from the moment the workshop opened. 2: το ρίσκο, which explains the father's warning. 3: αυτή η needs a feminine noun: επένδυση (the money). 4: ώσπου + aorist, until the article appeared. 5: η ζήτηση grew, hence the orders. 6: a yes/no question after ρώτησαν: αν. 7: Μόλις + subjunctive, as soon as.",
+   "tr": "1: αφότου, atölyenin açıldığı andan beri. 2: το ρίσκο; babanın uyarısını açıklar. 3: αυτή η dişil isim ister: επένδυση (konan para). 4: ώσπου + αόριστος, yazı çıkana kadar. 5: η ζήτηση arttı, siparişler ondan. 6: ρώτησαν'dan sonra evet-hayır sorusu: αν. 7: Μόλις + υποτακτική, biter bitmez."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-exam-gap-bakery",
+  "type": "gap_bank",
+  "skill": "grammar",
+  "level": "B2",
+  "exam_task": "b2keg.use.gap_fill",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "rubric": {
+   "el": "Συμπληρώστε τα κενά με τις λέξεις από τον πίνακα. Πέντε λέξεις περισσεύουν.",
+   "en": "Fill the gaps with words from the box. Five words are not needed.",
+   "tr": "Boşlukları kutudaki kelimelerle doldurun. Beş kelime fazladır."
+  },
+  "text": "Ο θείος μου ο Παύλος ήταν πενήντα χρονών όταν αποφάσισε να αλλάξει ζωή. Είχε δουλέψει είκοσι πέντε χρόνια σε μια ασφαλιστική εταιρεία και όλοι πιστεύαμε ότι θα έμενε εκεί ως τη σύνταξη. Μια Δευτέρα πρωί όμως, {1} να πιει τον πρώτο του καφέ, μας ανακοίνωσε ότι {2} φούρνο. Η θεία μου νόμισε ότι αστειευόταν και τον ρώτησε {3} θα έβρισκε τα χρήματα. Εκείνος της απάντησε ήρεμα να μην {4}. Είχε ήδη βρει έναν {5}, τον Σάββα, έναν παλιό συμμαθητή του που ήξερε από ψωμί. Δούλεψαν σκληρά όλο τον χειμώνα. Έβαφαν τοίχους, έψαχναν προμηθευτές και δοκίμαζαν συνταγές {6} να πετύχουν το ψωμί που ήθελαν. Το πρώτο πρωί, καθώς ο θείος άνοιγε την πόρτα, είδε μια ουρά από γείτονες στο πεζοδρόμιο. Τότε γύρισε σ' εμένα και μου είπε: «{7} εδώ και βοήθησέ με, γιατί θα έχουμε πολλή δουλειά!»",
+  "bank": [
+   "πού",
+   "μόλις",
+   "συνεργάτη",
+   "ανοίξει",
+   "Έλα",
+   "ανησυχεί",
+   "συνεργάτης",
+   "πριν",
+   "ότι",
+   "θα άνοιγε",
+   "ανησυχήστε",
+   "μέχρι"
+  ],
+  "answer": {
+   "1": "πριν",
+   "2": "θα άνοιγε",
+   "3": "πού",
+   "4": "ανησυχεί",
+   "5": "συνεργάτη",
+   "6": "μέχρι",
+   "7": "Έλα"
+  },
+  "translation": {
+   "en": "My uncle Pavlos was fifty when he decided to change his life. He had worked for twenty-five years at an insurance company and we all thought he would stay there until retirement. One Monday morning, though, before even drinking his first coffee, he announced to us that he would open a bakery. My aunt thought he was joking and asked him where he would find the money. He calmly told her not to worry. He had already found a partner, Savvas, an old classmate who knew about bread. They worked hard all winter. They painted walls, looked for suppliers and tried recipes until they got the bread they wanted. On the first morning, as my uncle was opening the door, he saw a queue of neighbours on the pavement. Then he turned to me and said: “Come here and help me, because we're going to have a lot of work!”",
+   "tr": "Pavlos amcam hayatını değiştirmeye karar verdiğinde elli yaşındaydı. Bir sigorta şirketinde yirmi beş yıl çalışmıştı, hepimiz emekliliğe kadar orada kalacağını sanıyorduk. Ama bir pazartesi sabahı, daha ilk kahvesini içmeden, bir fırın açacağını bize duyurdu. Yengem şaka yaptığını sandı ve parayı nereden bulacağını sordu. O da sakince endişelenmemesini söyledi. Çoktan bir ortak bulmuştu: ekmekten anlayan eski sınıf arkadaşı Savvas. Bütün kış sıkı çalıştılar. Duvar boyadılar, tedarikçi aradılar ve istedikleri ekmeği tutturana kadar tarifler denediler. İlk sabah amcam kapıyı açarken kaldırımda komşulardan oluşan bir kuyruk gördü. Sonra bana döndü ve «Gel buraya, bana yardım et, çünkü çok işimiz olacak!» dedi."
+  },
+  "explain": {
+   "en": "1: πριν (να) + subjunctive. 2: a future reported after a past verb: θα άνοιγε. 3: ρώτησε + question word πού. 4: να μην + subjunctive: ανησυχεί. 5: έναν needs the accusative: συνεργάτη. 6: μέχρι να. 7: the imperative of έρχομαι: Έλα, like βοήθησέ με.",
+   "tr": "1: πριν (να) + υποτακτική. 2: geçmiş fiilden sonra aktarılan gelecek: θα άνοιγε. 3: ρώτησε + soru sözcüğü πού. 4: να μην + υποτακτική: ανησυχεί. 5: έναν belirtme hâli ister: συνεργάτη. 6: μέχρι να. 7: έρχομαι fiilinin emri: Έλα, βοήθησέ με gibi."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ },
+ {
+  "id": "ch13-write-letter",
+  "type": "write",
+  "skill": "writing",
+  "level": "B2",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "rubric": {
+   "el": "Γράψτε μια συνοδευτική επιστολή (80–120 λέξεις).",
+   "en": "Write a cover letter (80–120 words).",
+   "tr": "Bir ön yazı yazın (80–120 kelime)."
+  },
+  "prompt": {
+   "el": "Στην έκθεση γνωρίσατε τη Μαρίνα και τον Στέλιο. Γράψτε τους για να κάνετε αίτηση για την πρακτική άσκηση. Πείτε πού γνωριστήκατε, τι σπουδάζετε, γιατί σας ενδιαφέρει η θέση και ζητήστε μια συγκεκριμένη πληροφορία.",
+   "en": "At the fair you met Marina and Stelios. Write to them to apply for the internship. Say where you met, what you study, why the position interests you, and ask for one specific piece of information.",
+   "tr": "Fuarda Marina ve Stelios ile tanıştınız. Staja başvurmak için onlara yazın. Nerede tanıştığınızı, ne okuduğunuzu, pozisyonla neden ilgilendiğinizi söyleyin ve belirli bir bilgi isteyin."
+  },
+  "words": [
+   80,
+   120
+  ],
+  "must_include": [
+   {
+    "en": "where you met",
+    "tr": "nerede tanıştığınız"
+   },
+   {
+    "en": "your studies and why the position interests you",
+    "tr": "eğitiminiz ve pozisyonla neden ilgilendiğiniz"
+   },
+   {
+    "en": "a polite request for specific information",
+    "tr": "belirli bir bilgi için kibar bir rica"
+   },
+   {
+    "en": "a mention of the attached CV and a formal closing",
+    "tr": "ekteki özgeçmişten söz etme ve resmî bir bitiş"
+   }
+  ],
+  "explain": {
+   "en": "A good letter is short and polite: it uses «Θα μπορούσατε να…;» for the question, «Σας επισυνάπτω το βιογραφικό μου» and closes with «Με εκτίμηση».",
+   "tr": "İyi bir ön yazı kısa ve kibardır: soru için «Θα μπορούσατε να…;», ek için «Σας επισυνάπτω το βιογραφικό μου», bitiş için «Με εκτίμηση» kullanır."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft",
+   "model_answer": "Αγαπητή Μαρίνα, αγαπητέ Στέλιο,\nγνωριστήκαμε στην έκθεση της Λευκωσίας, όπου μου μιλήσατε για την πρακτική άσκηση. Σπουδάζω διοίκηση επιχειρήσεων και είμαι στο τελευταίο έτος. Αφού άκουσα την ιστορία σας, κατάλαβα ότι θέλω να μάθω από κοντά πώς λειτουργεί μια νέα επιχείρηση. Με ενδιαφέρουν ιδιαίτερα οι πωλήσεις και η προώθηση. Έχω δουλέψει δύο καλοκαίρια σε κατάστημα, όπου έμαθα να εξυπηρετώ πελάτες. Θα μπορούσα να αρχίσω την 1η Ιουλίου. Θα μπορούσατε να μου πείτε πόσες ώρες την εβδομάδα θα χρειαστεί να εργάζομαι;\nΣας επισυνάπτω το βιογραφικό μου και σας ευχαριστώ για τον χρόνο σας.\nΜε εκτίμηση,\nΑνδρέας Γεωργίου"
+  }
+ },
+ {
+  "id": "ch13-speak-advice",
+  "type": "speak",
+  "skill": "speaking",
+  "level": "B2",
+  "topics": [
+   "unit:b2-13",
+   "stage:b2-13"
+  ],
+  "rubric": {
+   "el": "Δώστε συμβουλές σε έναν φίλο.",
+   "en": "Give a friend some advice.",
+   "tr": "Bir arkadaşınıza öğüt verin."
+  },
+  "prompt": {
+   "el": "Ένας φίλος σας θέλει να αφήσει τη δουλειά του και να ανοίξει μια δική του επιχείρηση. Τι του λέτε να κάνει και τι να μην κάνει;",
+   "en": "A friend of yours wants to leave his job and open his own business. What do you tell him to do and not to do?",
+   "tr": "Bir arkadaşınız işinden ayrılıp kendi işini kurmak istiyor. Ona ne yapmasını ve ne yapmamasını söylersiniz?"
+  },
+  "seconds": 90,
+  "model": {
+   "el": "Μην αφήσεις αμέσως τη δουλειά σου. Πρώτα γράψε την ιδέα σου και ρώτησε μερικούς ανθρώπους αν θα αγόραζαν το προϊόν σου. Αφού δεις ότι υπάρχει ζήτηση, βρες έναν συνεργάτη. Πριν επενδύσεις χρήματα, σκέψου καλά το ρίσκο. Και μόλις ξεκινήσεις, πήγαινε σε συνέδρια, γιατί η δικτύωση βοηθάει πολύ.",
+   "en": "Don't leave your job straight away. First write down your idea and ask a few people whether they would buy your product. Once you see there is demand, find a partner. Before you invest money, think carefully about the risk. And as soon as you start, go to conferences, because networking helps a lot.",
+   "tr": "İşinden hemen ayrılma. Önce fikrini yaz ve birkaç kişiye ürününü satın alıp almayacaklarını sor. Talep olduğunu görünce bir ortak bul. Para yatırmadan önce riski iyi düşün. İşe başlar başlamaz da konferanslara git, çünkü çevre edinmek çok işe yarar."
+  },
+  "useful": [
+   "Μην…",
+   "Πρώτα…",
+   "Αφού…, …",
+   "Πριν…, σκέψου…",
+   "Μόλις…"
+  ],
+  "explain": {
+   "en": "Mix positive imperatives (βρες, σκέψου) with μην + subjunctive, and link the steps with time conjunctions.",
+   "tr": "Olumlu emirleri (βρες, σκέψου) μην + υποτακτική ile karıştırın ve adımları zaman bağlaçlarıyla bağlayın."
+  },
+  "source": {
+   "doc": "chapter",
+   "stage": "b2-13",
+   "by": "opus-draft"
+  }
+ }
+]

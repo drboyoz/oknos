@@ -41,7 +41,7 @@ def _pack(learner, pack_id, items, mock_only=False):
 # ---------- blueprints ----------
 
 def test_level_blueprints_load_apart_from_the_exams():
-    assert set(exams.load_blueprints()) == {"a2ltr", "b1-keg"}
+    assert set(exams.load_blueprints()) == {"a2ltr", "b1-keg", "b2-keg"}
     lv = exams.level_blueprints()
     assert list(lv) == ["level-a1", "level-a2", "level-b1"]
     assert [b.after_stage for b in lv.values()] == ["lesson-12", "lesson-24", "b1-bridge"]

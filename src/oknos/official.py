@@ -88,7 +88,7 @@ def overview(catalog: Catalog, defined: list[dict], runs: list[dict]) -> list[di
     from oknos import exams
 
     out = []
-    for bp in exams.load_blueprints().values():
+    for bp in exams.tracked().values():
         src = SOURCES.get(bp.id, {"publisher": None, "url": None, "convert": False, "session_mb": None})
         packs = packs_for(catalog, bp.id)
         pack_dirs = {p.path.name for p in packs}

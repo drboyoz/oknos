@@ -30,7 +30,7 @@ from datetime import date, timedelta
 from oknos import db, exams, session
 from oknos.packs import OPEN_TASKS, Catalog, servable
 
-LEVEL_RANK = {"A1": 0, "A2": 1, "B1": 2}
+LEVEL_RANK = {"A1": 0, "A2": 1, "B1": 2, "B2": 3}
 EXAM_WEEKS = 8           # rule 3: an exam this close wants a mock
 OFFICIAL_WEEKS = 6       # keep the official papers for the last six weeks
 MOCK_GAP_DAYS = 21       # a full mock in the last three weeks is enough
