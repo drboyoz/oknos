@@ -94,3 +94,20 @@ def test_b2_is_tracked_only_by_a_learner_who_aims_at_it():
     assert "b2-keg" not in exams.tracked({"target_exam": "b1-keg", "curriculum": "oknos-b1"})
     assert "b2-keg" in exams.tracked({"target_exam": "b2-keg"})
     assert "b2-keg" in exams.tracked({"curriculum": "oknos-b2"})
+
+
+def test_the_demo_learner_can_answer_every_task_type(full_catalog):
+    """scripts/demo_learner.py answers with tests/test_scheduler.py's _answer: a type it does not know
+    breaks the public demo's build (2026-12-08, odd_word)."""
+    from test_scheduler import _answer
+
+    seen = set()
+    for key, (_, item) in full_catalog.items.items():
+        if item.type in seen or item.type in ("vocab", "form"):
+            continue
+        seen.add(item.type)
+        for right in (True, False):
+            response = _answer({"type": item.type}, item, right)
+            if item.type not in ("write", "speak"):
+                assert checking.check(item, {}, response).correct is right, (key, right)
+    assert seen >= packs.SUPPORTED_TYPES - {"vocab", "form"}

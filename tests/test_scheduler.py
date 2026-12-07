@@ -66,6 +66,11 @@ def _answer(card, item, right: bool):
         if not right:
             cells[0] = "λάθος"
         return {"answers": cells}
+    if t == "odd_word":
+        picks = [item.right_index(i) for i in range(len(item.lines))]
+        if not right:
+            picks[0] = 0 if picks[0] else 1  # another word of the first line
+        return {"answers": picks}
     if t == "write":
         return {"text": "Αγαπητέ κύριε, το ασανσέρ δεν λειτουργεί."} if right else {"skipped": True}
     if t == "speak":
