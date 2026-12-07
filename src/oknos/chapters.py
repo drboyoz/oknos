@@ -27,6 +27,89 @@ MINUTES = {"A1": (6, 16), "A2": (8, 18), "B1": (10, 22), "B2": (12, 26)}  # the 
 INLINE_GREEK = re.compile(r"\[\[([^\]]+)\]\]")
 
 
+# ---------- inline markup, as the reader draws it (web/app.js inlineParts: keep the two in step) ----------
+
+def inline_parts(text: str) -> list:
+    """**bold**, *italic* and [[Greek]], nested one in another (`*θέλω να **έρθετε***`): a list of
+    ("text", str), ("el", str), ("b", parts) and ("i", parts). A mark that never closes stays text."""
+    parts, _ = _inline(text, 0, None)
+    return parts
+
+
+def _inline(s: str, i: int, closer: str | None) -> tuple[list | None, int]:
+    out: list = []
+    text = ""
+
+    def flush():
+        nonlocal text
+        if text:
+            out.append(("text", text))
+            text = ""
+
+    while i < len(s):
+        if s.startswith("[[", i):
+            j = s.find("]]", i + 2)
+            if j > i + 2:
+                flush()
+                out.append(("el", s[i + 2:j]))
+                i = j + 2
+                continue
+        if s.startswith("**", i):
+            if closer == "**" and _closes(s, i):
+                flush()
+                return out, i + 2
+            inner, k = _inline(s, i + 2, "**") if _opens(s, i, 2) else (None, i)
+            if inner:
+                flush()
+                out.append(("b", inner))
+                i = k
+                continue
+        if s[i] == "*":
+            if closer == "*" and _closes(s, i):
+                flush()
+                return out, i + 1
+            inner, k = _inline(s, i + 1, "*") if _opens(s, i, 1) else (None, i)
+            if inner:
+                flush()
+                out.append(("i", inner))
+                i = k
+                continue
+        text += s[i]
+        i += 1
+    if closer:
+        return None, i
+    flush()
+    return out, i
+
+
+def _opens(s: str, i: int, n: int) -> bool:
+    """A mark opens only before a non-space (CommonMark's flanking rule): `** χρώματα*` closes, never opens."""
+    return i + n < len(s) and not s[i + n].isspace()
+
+
+def _closes(s: str, i: int) -> bool:
+    return i > 0 and not s[i - 1].isspace()
+
+
+def markup_left(text: str) -> list[str]:
+    """The pieces of text the reader would show with a raw *, [[ or ]] in them."""
+    out = []
+    for kind, v in inline_parts(text):
+        if kind == "text" and ("*" in v or "[[" in v or "]]" in v):
+            out.append(v)
+        elif kind in ("b", "i"):
+            out += [t for k, t in _flatten(v) if k == "text" and ("*" in t or "[[" in t or "]]" in t)]
+    return out
+
+
+def _flatten(parts: list):
+    for kind, v in parts:
+        if kind in ("b", "i"):
+            yield from _flatten(v)
+        else:
+            yield kind, v
+
+
 class Strict(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
@@ -192,6 +275,27 @@ class Chapter(Strict):
         for _, _, b in self.blocks():
             if isinstance(b, (Prose, Tip)):
                 out += INLINE_GREEK.findall(b.tr) + INLINE_GREEK.findall(b.en)
+        return out
+
+    def markup_problems(self) -> list[str]:
+        """Explanation text the reader would show with raw markup: a * or [[ that opens and never closes,
+        or any markup in a text the reader shows plain (a dialogue's setting or translations, a section title)."""
+        inline, plain = [], []
+        for _, s, b in self.blocks():
+            if isinstance(b, (Prose, Tip)):
+                inline += [b.tr, b.en]
+            elif isinstance(b, Table):
+                bis = [c for row in [b.head, *b.rows] for c in row if isinstance(c, Bi)] + [x for x in (b.caption, b.note) if x]
+                inline += [t for x in bis for t in (x.tr, x.en)]
+            elif isinstance(b, Examples):
+                inline += [t for e in b.items if e.note for t in (e.note.tr, e.note.en)]
+                plain += [t for e in b.items for t in (e.tr, e.en)]
+            elif isinstance(b, Dialogue):
+                inline += [t for x in [b.setting] if x for t in (x.tr, x.en)]
+                plain += [t for ln in b.lines for t in (ln.tr, ln.en)]
+        plain += [t for s in self.sections if s.title for t in (s.title.tr, s.title.en)]
+        out = [f"'{left.strip()[:40]}' in: {text[:60]}…" for text in inline for left in markup_left(text)]
+        out += [f"markup is not drawn here: {text[:60]}…" for text in plain if "*" in text or "[[" in text]
         return out
 
     def table_cells(self) -> list[str]:

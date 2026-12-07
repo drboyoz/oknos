@@ -97,3 +97,51 @@ def test_every_script_parses():
     for f in sorted(paths.WEB_DIR.glob("*.js")):
         done = subprocess.run([node, "--input-type=module", "--check"], input=f.read_bytes(), capture_output=True)
         assert done.returncode == 0, f"{f.name}: {done.stderr.decode('utf-8', 'replace')[-400:]}"
+
+
+def test_a_screen_skips_its_empty_parts():
+    """replaceChildren prints a null as the text "null" (the Book screen on Oknos B2, 2026-12-08, where there is
+    no next course): every screen is drawn through fill(), which skips null, undefined and false as h() does."""
+    js = _js()
+    assert "function fill(el, ...children)" in js
+    assert not re.search(r"(?<![\w.])app\.replaceChildren\(", js)
+
+
+def test_the_reader_and_validate_read_chapter_markup_alike():
+    """Bold inside italic (`*θέλω να **έρθετε***`) left raw asterisks in 31 explanations of the book, B1 and B2
+    (2026-12-08). The reader's inlineParts and chapters.inline_parts must give the same parts for every inline
+    text of the open chapters, and none may leave raw markup."""
+    import json
+    import shutil
+    import subprocess
+
+    import pytest
+
+    from oknos import chapters
+
+    texts = ["*θέλω να **έρθετε*** «x»", "***βαθιά** χρώματα* gördün", "**a *b***", "a * b", "[[καλά]] *i [[σπίτι]]*"]
+    for pack in sorted((paths.CONTENT_DIR / "open").iterdir()):
+        for f in chapters.chapter_files(pack):
+            ch = chapters.parse(chapters.read_raw(f))
+            assert ch.markup_problems() == [], f.name
+            for _, _, b in ch.blocks():
+                if isinstance(b, (chapters.Prose, chapters.Tip)):
+                    texts += [b.tr, b.en]
+    node = shutil.which("node")
+    if not node:
+        pytest.skip("Node is not installed")
+    js = _js()
+    start = js.index("function inlineParts(")
+    body = js[start:js.index("\nfunction ", start + 1)]
+    script = ("const inlineParts = new Function(" + json.dumps(body + "\nreturn inlineParts;") + ")();\n"
+              "let d = ''; process.stdin.on('data', c => d += c).on('end', () =>"
+              " process.stdout.write(JSON.stringify(JSON.parse(d).map(t => inlineParts(t)))));")
+    done = subprocess.run([node, "-e", script], input=json.dumps(texts).encode("utf-8"), capture_output=True)
+    assert done.returncode == 0, done.stderr.decode("utf-8", "replace")[-400:]
+
+    def plain(parts):
+        return [[k, plain(v) if k in ("b", "i") else v] for k, v in parts]
+
+    got = json.loads(done.stdout.decode("utf-8"))
+    for text, parts in zip(texts, got):
+        assert parts == plain(chapters.inline_parts(text)), text

@@ -29,6 +29,12 @@ function h(tag, attrs = {}, ...children) {
   return el;
 }
 
+function fill(el, ...children) {
+  // replaceChildren with h()'s rule: null, undefined and false are skipped. The DOM itself would print
+  // them as text, and a screen's optional part (the Book screen's next-course card on Oknos B2) showed "null".
+  el.replaceChildren(...children.flat().filter(c => c !== null && c !== undefined && c !== false));
+}
+
 function t(key, vars = {}) {
   const s = state.strings[key] ?? key;
   return s.replace(/\{(\w+)\}/g, (_, k) => (k in vars ? vars[k] : `{${k}}`));
@@ -62,7 +68,7 @@ async function loadStrings(lang) {
 }
 
 function showError() {
-  app.replaceChildren(h("div", { class: "center-note" }, h("p", {}, t("error"))));
+  fill(app, h("div", { class: "center-note" }, h("p", {}, t("error"))));
 }
 
 // Where the current card is drawn: the page, or a block inside a chapter (phase 5c).
@@ -864,7 +870,7 @@ async function renderHome() {
   const lesson = lessonTile(state.home.curriculum, words);
   const coach = coachTile(state.home.coach);
   const side = [examTile(state.home), datesTile(state.home.coach)].filter(Boolean);
-  app.replaceChildren(
+  fill(app, 
     ...appBar("home"),
     h("div", { class: "home-a" },
       h("div", { class: `cols${lesson ? "" : " one"}` }, hero, lesson),
@@ -925,12 +931,12 @@ function themeSwitch() {
 
 async function startSession(kind, items = [], extra = {}) {
   resetScreens();
-  app.replaceChildren(h("div", { class: "center-note" }, t("loading")));
+  fill(app, h("div", { class: "center-note" }, t("loading")));
   try {
     const s = await api("/api/session", { kind, items, ui_lang: state.lang, has_voice: canSpeak(), ...extra });
     if (!s.cards.length) {
       const back = kind === "choose" ? "practise" : "home";
-      app.replaceChildren(...appBar(back), h("section", { class: "empty-state" }, donkey("resting", 72),
+      fill(app, ...appBar(back), h("section", { class: "empty-state" }, donkey("resting", 72),
         h("p", {}, t(kind === "choose" ? "nothing_choose" : "nothing")),
         h("p", {}, navLink(back, t(kind === "choose" ? "nothing_back_practise" : "nothing_back_home"), null, "secondary"))));
       return;
@@ -941,7 +947,7 @@ async function startSession(kind, items = [], extra = {}) {
 }
 
 async function startCheck(stageId) {
-  app.replaceChildren(h("div", { class: "center-note" }, t("loading")));
+  fill(app, h("div", { class: "center-note" }, t("loading")));
   try {
     const s = await api(`/api/curriculum/stages/${encodeURIComponent(stageId)}/check`, {});
     state.session = { ...s, index: 0 };
@@ -1179,7 +1185,7 @@ function renderLearn(card) {
     example ? h("div", { class: "learn-example" }, h("p", { class: "muted small" }, t("learn_example")), example) : null,
     h("div", { class: "actions" }, go));
   body.prepend(flagButton(card.item_key));  // a wrong meaning, picture or voice can be flagged before the test too
-  app.replaceChildren(...sessionFrame(body, t("segment_learn")));
+  fill(app, ...sessionFrame(body, t("segment_learn")));
   setTimeout(() => speak(L.say || L.el, 0.85), 200);
   go.focus();
 }
@@ -1195,12 +1201,12 @@ function renderCard() {
   queueMicrotask(screenChanged);
   const body = (RENDERERS[card.type] || RENDERERS.mcq)(card);
   if (state.mock) {
-    app.replaceChildren(...mockFrame(body));
+    fill(app, ...mockFrame(body));
     mockRestore(card, body);
     return;
   }
   body.prepend(flagButton());
-  app.replaceChildren(...sessionFrame(body));
+  fill(app, ...sessionFrame(body));
   if (s.index === 0 && (state.home?.stats?.answers_total ?? 0) < 10) {
     app.append(h("p", { class: "hint muted small" }, t("keys_hint")));
   }
@@ -1999,7 +2005,7 @@ function renderSummary(sum) {
   const rope = sum.done && total ? h("div", { class: "today-rope" },
     h("span", { class: "small muted" }, t("summary_rope")), ropeBar(sum.done, total),
     h("span", { class: "small muted" }, t("summary_rope_line", { done: sum.done, total }))) : null;
-  app.replaceChildren(
+  fill(app, 
     ...appBar(null),
     h("section", { class: "summary done-day" },
       h("div", { class: "done-head" }, donkey("resting", 76), h("div", {}, h("h1", {}, t("summary_title")), head)),
@@ -2053,7 +2059,7 @@ async function renderWriting() {
   const waiting = res.submissions.filter(s => s.status !== "marked").length;
   const markNow = waiting && !state.demo ? h("p", {}, h("button", { class: "secondary small-btn", type: "button",
     onclick: () => window.oknos.openAction?.("mark", null) }, icon("coach"), t("wr_mark_now", { n: waiting }))) : null;
-  app.replaceChildren(...appBar(null),
+  fill(app, ...appBar(null),
     h("section", { class: "summary writing" }, h("h1", {}, t("your_writing")), markNow,
       rows.length ? h("ul", { class: "sub-list" }, rows) : h("p", { class: "muted" }, t("no_writing"))));
 }
@@ -2102,7 +2108,7 @@ async function renderSubmission(id) {
     blocks.push(h("div", { class: "actions" }, h("button", { class: "secondary", type: "button",
       onclick: () => startSession("practice", fb.exercises) }, t("practise_these", { n: fb.exercises.length }))));
   }
-  app.replaceChildren(...appBar(null), crumb("writing", t("your_writing")), h("section", { class: "summary writing" }, ...blocks));
+  fill(app, ...appBar(null), crumb("writing", t("your_writing")), h("section", { class: "summary writing" }, ...blocks));
 }
 
 
@@ -2242,7 +2248,7 @@ async function renderBook() {
     return h("details", { class: "bk-group" }, h("summary", {}, head), h("div", { class: "bk-grid" }, tiles));
   });
 
-  app.replaceChildren(...appBar("book"),
+  fill(app, ...appBar("book"),
     h("section", { class: "bk-head" },
       h("div", { class: "bk-head-text" }, h("p", { class: "eyebrow" }, t("bk_eyebrow")), h("h1", {}, tr(cur.title)),
         h("p", { class: "muted" }, t("book_line", { n: cur.stages.filter(s => s.chapter).length, total: cur.stages.length })),
@@ -2307,7 +2313,7 @@ async function renderStage(id) {
   if (st.can_check && st.state !== "done") {
     actions.push(h("button", { class: "secondary", type: "button", onclick: () => startCheck(st.id) }, t("stage_check")));
   }
-  app.replaceChildren(...appBar("book"), crumb("book", t("nav_book")),
+  fill(app, ...appBar("book"), crumb("book", t("nav_book")),
     h("section", { class: "summary" },
       h("h1", {}, stageName(st)), st.theme ? h("p", { class: "muted" }, tr(st.theme)) : null,
       h("p", {}, h("span", { class: `chip map-${st.state}` }, t(`map_${st.state}`)), " ",
@@ -2399,7 +2405,7 @@ async function renderPractise() {
   }
 
   paint();
-  app.replaceChildren(...appBar("practise"),
+  fill(app, ...appBar("practise"),
     h("section", { class: "pr-head" }, h("p", { class: "eyebrow" }, t("pr_eyebrow")), h("h1", {}, t("pr_title")), h("p", { class: "muted" }, t("pr_sub"))),
     h("div", { class: "pr-layout" }, tiles, aside));
 }
@@ -2471,7 +2477,7 @@ async function renderWords() {
   const upcoming = h("label", { class: "small muted convert" }, h("input", { type: "checkbox", onchange: (e) => { f.upcoming = e.target.checked; paint(); } }), t("w_upcoming"));
   const counter = (n, label, frac) => h("div", { class: "wd-counter" }, ropeRing(frac, "", 40), h("span", {}, h("strong", {}, n.toLocaleString(state.lang === "tr" ? "tr-TR" : "en-GB")), h("br"), h("span", { class: "small muted" }, label)));
   const total = Math.max(1, open.length);
-  app.replaceChildren(...appBar("words"),
+  fill(app, ...appBar("words"),
     h("section", { class: "wd-head" },
       h("div", {}, h("p", { class: "eyebrow" }, t("nav_words")), h("h1", {}, t("wd_title", { n: data.words.length.toLocaleString(state.lang === "tr" ? "tr-TR" : "en-GB"), p: withPic }))),
       h("div", { class: "wd-counters" }, counter(learned, t("wd_learned"), learned / total), counter(learning, t("wd_learning"), learning / total),
@@ -2526,7 +2532,7 @@ async function renderVerbs() {
   const laterCount = data.verbs.filter(v => v.first_stage < stages.length && v.first_stage > current).length;
   const laterFold = later.length ? h("details", { class: "verb-later" },
     h("summary", {}, t("v_group_later", { n: laterCount })), later) : null;
-  app.replaceChildren(...appBar("verbs"),
+  fill(app, ...appBar("verbs"),
     h("section", { class: "summary verbs-page" }, h("h1", {}, t("nav_verbs")), h("p", { class: "muted small" }, t("v_line")),
       reached, laterFold));
 }
@@ -2534,17 +2540,43 @@ async function renderVerbs() {
 // ---------- the chapter reader: read first, then practise (phase 5c) ----------
 
 function inlineText(text, tag = "p") {
-  // **bold**, *italic*, [[Greek]] (tappable and spoken). Nothing else is markup.
-  const el = h(tag, {});
-  const re = /(\*\*[^*]+\*\*|\*[^*]+\*|\[\[[^\]]+\]\])/g;
-  for (const part of String(text).split(re)) {
-    if (!part) continue;
-    if (part.startsWith("**") && part.endsWith("**")) el.append(h("strong", {}, part.slice(2, -2)));
-    else if (part.startsWith("[[") && part.endsWith("]]")) el.append(greekText(part.slice(2, -2), { cls: "el inline-el" }));
-    else if (part.startsWith("*") && part.endsWith("*") && part.length > 2) el.append(h("em", {}, part.slice(1, -1)));
-    else el.append(document.createTextNode(part));
+  // **bold**, *italic*, [[Greek]] (tappable and spoken), one inside another: *θέλω να **έρθετε***.
+  // Nothing else is markup. The same parser is src/oknos/chapters.py inline_parts, which `validate` runs.
+  const draw = parts => parts.map(([kind, v]) => kind === "b" ? h("strong", {}, draw(v))
+    : kind === "i" ? h("em", {}, draw(v))
+    : kind === "el" ? greekText(v, { cls: "el inline-el" }) : document.createTextNode(v));
+  return h(tag, {}, draw(inlineParts(String(text))));
+}
+
+function inlineParts(s, i = 0, closer = null) {
+  // [[kind, value]] with kind text, el, b or i; with a closer, [parts, end] or null when it never closes.
+  // A mark opens only before a non-space and closes only after one (CommonMark's flanking rule).
+  const out = [];
+  let text = "";
+  const flush = () => { if (text) { out.push(["text", text]); text = ""; } };
+  const opens = (j, n) => j + n < s.length && !/\s/.test(s[j + n]);
+  const closes = j => j > 0 && !/\s/.test(s[j - 1]);
+  while (i < s.length) {
+    if (s.startsWith("[[", i)) {
+      const j = s.indexOf("]]", i + 2);
+      if (j > i + 2) { flush(); out.push(["el", s.slice(i + 2, j)]); i = j + 2; continue; }
+    }
+    if (s.startsWith("**", i)) {
+      if (closer === "**" && closes(i)) { flush(); return [out, i + 2]; }
+      const got = opens(i, 2) ? inlineParts(s, i + 2, "**") : null;
+      if (got && got[0].length) { flush(); out.push(["b", got[0]]); i = got[1]; continue; }
+    }
+    if (s[i] === "*") {
+      if (closer === "*" && closes(i)) { flush(); return [out, i + 1]; }
+      const got = opens(i, 1) ? inlineParts(s, i + 1, "*") : null;
+      if (got && got[0].length) { flush(); out.push(["i", got[0]]); i = got[1]; continue; }
+    }
+    text += s[i];
+    i += 1;
   }
-  return el;
+  if (closer) return null;
+  flush();
+  return out;
 }
 
 function paragraphs(text) {
@@ -2581,8 +2613,8 @@ const CHAPTER_BLOCKS = {
     const play = h("button", { class: "secondary small-btn play-all", type: "button", onclick: () => speakAll(b.lines.map(l => ({ text: l.el, role: l.role }))) }, `▶ ${t("ch_play_all")}`);
     play.hidden = !canSpeak();
     return h("div", { class: "ch-dialogue" },
-      scenePicture(b.picture, b.picture_alt ? tr(b.picture_alt) : (b.setting ? tr(b.setting) : "")),
-      b.setting ? h("p", { class: "setting" }, tr(b.setting)) : null,
+      scenePicture(b.picture, b.picture_alt ? tr(b.picture_alt) : (b.setting ? tr(b.setting).replace(/\[\[|\]\]|\*/g, "") : "")),
+      b.setting ? Object.assign(inlineText(tr(b.setting)), { className: "setting" }) : null,
       h("div", { class: "ch-tools" }, play, toggle),
       lines);
   },
@@ -2645,7 +2677,7 @@ async function renderChapter(stageId) {
   let ch;
   const podsP = podcastsByStage();
   try { ch = await api(`/api/chapters/${encodeURIComponent(stageId)}`); } catch {
-    app.replaceChildren(...appBar("book"), h("div", { class: "center-note" }, t("ch_none")));
+    fill(app, ...appBar("book"), h("div", { class: "center-note" }, t("ch_none")));
     return;
   }
   state.chapter = { stage: stageId, title: tr(ch.title) };
@@ -2681,7 +2713,7 @@ async function renderChapter(stageId) {
       ch.next_chapter ? navLink("lesson", `${tr(ch.next_chapter.title)} →`, ch.next_chapter.id, "pager-next") : h("span", {})));
   const pods = await podsP;
   const podLine = pods[stageId] ? h("p", { class: "ch-pod" }, podListenLink(pods[stageId])) : null;
-  app.replaceChildren(
+  fill(app, 
     ...appBar("book", { focus: true }),
     h("div", { class: "reader-progress", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": 100 }, bar),
     crumb("book", t("nav_book")),
@@ -2709,11 +2741,11 @@ async function renderChapter(stageId) {
 
 async function startChapterPractice(stageId) {
   resetScreens();
-  app.replaceChildren(h("div", { class: "center-note" }, t("loading")));
+  fill(app, h("div", { class: "center-note" }, t("loading")));
   try {
     const s = await api(`/api/chapters/${encodeURIComponent(stageId)}/practice`, { has_voice: canSpeak() });
     if (!s.cards.length) {
-      app.replaceChildren(...appBar(null), h("div", { class: "center-note" }, t("nothing")));
+      fill(app, ...appBar(null), h("div", { class: "center-note" }, t("nothing")));
       return;
     }
     state.session = { ...s, index: 0 };
@@ -3179,7 +3211,7 @@ async function renderExam() {
   const target = data.exams.find(e => e.id === step?.exam) || data.exams.find(e => e.id === homeExam);
   const sub = [target ? tr(target.title) : null,
     pos ? t("ex2_at", { name: tr(pos.title) }) : null].filter(Boolean).join(" · ");
-  app.replaceChildren(...[...appBar("exam"),
+  fill(app, ...[...appBar("exam"),
     h("section", { class: "ex-head" },
       h("div", {}, h("p", { class: "eyebrow" }, t("nav_exam")), h("h1", {}, t("ex2_title")), h("p", { class: "muted" }, sub)),
       exSwitch),
@@ -3467,7 +3499,7 @@ async function renderProgress() {
   const ready = pgReadiness(p);
   if (ready) panels.push(pgPanel(t("pg_readiness"), "wide pg-ready", ready));
 
-  app.replaceChildren(...appBar("progress"),
+  fill(app, ...appBar("progress"),
     h("section", { class: "pg-head" },
       h("div", {}, h("p", { class: "eyebrow" }, t("pg_eyebrow")), h("h1", {}, t("pg_title")),
         h("p", { class: "muted" }, p.first ? t("pg_sub_first") : t("pg_sub"))),
@@ -3535,7 +3567,7 @@ async function renderMockRun(runId) {
     ? t(run.verdict_note === "unscored_parts_decide" ? "mock_total_undecided" : "mock_total_partial",
         { points: num(run.total), out_of: num(run.total_out_of) })
     : t(run.would_pass ? "mock_total_pass" : "mock_total_fail", { points: num(run.total), out_of: num(run.total_out_of) });
-  app.replaceChildren(...appBar("exam"), crumb("exam", t("nav_exam")),
+  fill(app, ...appBar("exam"), crumb("exam", t("nav_exam")),
     h("section", { class: "summary" }, h("h1", {}, tr(run.title) || `${exam?.short || run.blueprint} · ${t("mock")}`),
       h("p", { class: "muted" }, t(run.status === "running" ? "mock_run_line" : "mock_run_done")),
       h("ol", { class: "mock-sections" }, rows),
@@ -3558,7 +3590,7 @@ function mockIntro(run, s, exam) {
       enterMockSection(view);
     } catch { showError(); }
   } }, t("mock_begin", { minutes: s.minutes }));
-  app.replaceChildren(topbarBack(() => renderMockRun(run.run_id)),
+  fill(app, topbarBack(() => renderMockRun(run.run_id)),
     h("section", { class: "summary" }, h("h1", {}, unitName(s.unit)),
       h("p", { class: "line" }, t("mock_intro", { minutes: s.minutes, items: s.items, points: num(s.points) })),
       // an older official paper may split the unit's points its own way (the section's task_points)
@@ -3698,7 +3730,7 @@ function mockSectionResult(view) {
   if (r.unanswered) lines.push(h("p", { class: "muted" }, t("r_mock_unanswered", { n: r.unanswered })));
   if (r.not_recorded) lines.push(h("p", { class: "muted" }, t("mock_not_recorded", { n: r.not_recorded })));
   const back = h("button", { class: "primary", type: "button", onclick: () => renderMockRun(view.run_id) }, t("mock_back_to_run"));
-  app.replaceChildren(h("header", { class: "topbar" }, wordmark()),
+  fill(app, h("header", { class: "topbar" }, wordmark()),
     h("section", { class: "summary" }, h("h1", {}, `${unitName(view.unit)}: ${t("mock_section_done")}`), ...lines,
       h("p", { class: "muted small" }, t("mock_review_hint")), h("div", { class: "actions" }, back)));
   back.focus();
@@ -3998,7 +4030,7 @@ async function renderPodcast(id) {
   const all = data.episodes || [];
   state.podHere = cur?.current?.id || null;
   if (!all.length) {
-    return app.replaceChildren(...appBar("podcast"), crumb("home", t("nav_home")),
+    return fill(app, ...appBar("podcast"), crumb("home", t("nav_home")),
       h("section", { class: "empty-state" }, donkey("resting", 72), h("p", {}, t("pod_none")),
         h("p", { class: "small muted" }, t("pod_none_how")), h("p", {}, navLink("home", t("nothing_back_home"), null, "secondary"))));
   }
@@ -4020,7 +4052,7 @@ async function renderPodcast(id) {
   const after = ep ? h("div", { class: "tile-actions pod-after" },
     epStage?.chapter ? navLink("lesson", [icon("book"), t("pod_read_chapter")], epStage.id, "secondary-link") : null,
     next ? navLink("podcast", [icon("headphones"), t("pod_next", { lesson: stageName(next[0]) })], next[1].id, "secondary-link") : null) : null;
-  app.replaceChildren(...[...appBar("podcast"), crumb(ep ? "podcast" : "home", ep ? t("pod_title") : t("nav_home")), head, player, after,
+  fill(app, ...[...appBar("podcast"), crumb(ep ? "podcast" : "home", ep ? t("pod_title") : t("nav_home")), head, player, after,
     ep ? h("h2", { class: "films-more" }, t("pod_all")) : null, ...sections].filter(Boolean));
   podSyncButtons();
 }
@@ -4141,7 +4173,7 @@ async function renderFilms(arg) {
   try { data = await api("/api/films"); } catch { return showError(); }
   const all = data.films || [];
   if (!all.some(f => f.available)) {
-    return app.replaceChildren(...appBar(null), h("section", { class: "empty-state" }, donkey("resting", 72),
+    return fill(app, ...appBar(null), h("section", { class: "empty-state" }, donkey("resting", 72),
       h("p", {}, t("films_missing")), h("p", {}, navLink("home", t("nothing_back_home"), null, "secondary"))));
   }
   const film = all.find(f => f.n === Number(arg) && f.available) || null;
@@ -4151,7 +4183,7 @@ async function renderFilms(arg) {
       h("p", { class: "muted" }, film ? `${t(`film_${film.n}`)} · ${t(`film_${film.n}_line`)}` : t("films_lede"))));
   const player = film ? h("section", { class: "film-player" }, filmFrame(film, "page", data.voice),
     data.voice ? h("p", { class: "small muted film-tip" }, t("films_tip_sound")) : null) : null;
-  app.replaceChildren(...[...appBar(null), crumb(film ? "films" : "home", film ? t("films_title") : t("nav_home")),
+  fill(app, ...[...appBar(null), crumb(film ? "films" : "home", film ? t("films_title") : t("nav_home")),
     head, player,
     film ? h("h2", { class: "films-more" }, t("films_all")) : null,
     h("div", { class: "film-grid" }, all.map((f, i) => filmCard(f, film && f.n === film.n, i + 1, all.length)))].filter(Boolean));
@@ -4393,7 +4425,7 @@ async function renderSettings(tab) {
   tab = SETTINGS_TABS.includes(tab) ? tab : "study";
   let data;
   // The first call looks for the agents on this computer (a second or two): say so if it takes a while.
-  const slow = setTimeout(() => app.replaceChildren(...appBar("settings"), h("div", { class: "center-note" }, t("loading"))), 300);
+  const slow = setTimeout(() => fill(app, ...appBar("settings"), h("div", { class: "center-note" }, t("loading"))), 300);
   try { data = await api("/api/settings"); } catch { return showError(); } finally { clearTimeout(slow); }
   if (!data.status && ["computer", "keys"].includes(tab)) tab = "study";
   const tabs = SETTINGS_TABS.filter(x => !["computer", "keys"].includes(x) || data.status);  // neither in the demo
@@ -4406,7 +4438,7 @@ async function renderSettings(tab) {
   const flash = h("p", { class: "set-flash", role: "status" });
   const ui = { data, flash, editable: data.editable, refresh: () => renderSettings(tab) };
   const body = await SETTINGS_BODY[tab](ui);
-  app.replaceChildren(...appBar("settings"),
+  fill(app, ...appBar("settings"),
     h("section", { class: "set-page" },
       h("header", { class: "set-head" }, h("h1", {}, t("set_title")), h("p", { class: "lede" }, t("set_lede"))),
       data.demo ? h("p", { class: "set-note" }, t("set_demo")) : null,

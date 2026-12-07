@@ -30,6 +30,8 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ### Fixed
 
+- **No more "null" on the Book screen of Oknos B2.** A screen's optional part that was absent (B2 has no next course) was printed as the text "null"; every screen is now drawn through `fill()`, which skips empty parts as `h()` does.
+- **The chapter reader draws bold inside italic** (`*θέλω να **έρθετε***`, `***βαθιά** χρώματα*`): such lines showed raw asterisks in 31 explanations of the book, B1 and B2. The reader and `oknos validate` share one parser (`chapters.inline_parts`), and validate now reports markup the reader would show raw. A dialogue's setting takes the same inline markup (`[[ο μανάβης]]` in lesson 11 showed its brackets).
 - **The Book screen switches courses both ways.** Its card only offered the next course, so from Oknos B2 there was no way back to B1 or the Oknos book there. A small course picker at the top now lists the whole chain (the Oknos book, Oknos B1, Oknos B2) with the active one marked; the next-course card stays, first once a course is finished. Switching keeps every answer and chapter read.
 - **Exams and `runs.model: opus` ask for Opus 5.5 by its full name.** Left to Claude Code's default or the `opus` alias, they ran on Opus 5. A Claude Code too old to know Opus 5.5 (it needs 2.1.280) gets the alias instead of an error, and `oknos health` says to run `claude update`.
 - **The chat on Claude Code uses Sonnet 5.5**, asked for by its full name (`claude-sonnet-5-5`, the alias `sonnet` as the fallback): the alias alone still meant Sonnet 5, as the runs had found.

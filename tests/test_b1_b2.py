@@ -142,3 +142,12 @@ def test_the_demo_learner_can_answer_every_task_type(full_catalog):
             if item.type not in ("write", "speak"):
                 assert checking.check(item, {}, response).correct is right, (key, right)
     assert seen >= packs.SUPPORTED_TYPES - {"vocab", "form"}
+
+
+def test_validate_reports_markup_the_reader_cannot_draw():
+    from oknos import chapters
+
+    assert chapters.markup_left("*θέλω να **έρθετε*** «gelmenizi istiyorum»") == []
+    assert chapters.markup_left("Metindeki ***Το παράξενο** είναι ότι…* cümlesi") == []
+    assert chapters.markup_left("bir *açık kalan işaret") == ["bir *açık kalan işaret"]
+    assert chapters.markup_left("[[καλά") == ["[[καλά"]

@@ -631,6 +631,8 @@ def load_pack(pack_dir: Path, expected_visibility: str | None = None) -> tuple[P
         if missing:
             problems.append(f"{rel}: the picture '{missing[0]}' is not in {name}/pictures/; the chapter was skipped")
             continue
+        # markup the reader would show raw (an italic that never closes): shown, but reported
+        problems += [f"{rel}: the reader would show raw markup, {p}" for p in chapter.markup_problems()]
         pack.chapters[chapter.stage] = chapter
     return pack, problems, later
 
