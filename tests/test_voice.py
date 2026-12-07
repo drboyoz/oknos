@@ -211,6 +211,27 @@ def test_build_leaves_shipped_clips_to_google_and_remakes_them_for_other_voices(
     assert azure.calls == shipped  # Athina everywhere, not Kore for the open words only
 
 
+def test_a_spent_first_voice_is_asked_once_and_the_rest_fill_only_the_voiceless(catalog, monkeypatch):
+    """2026-12-07: ElevenLabs out of credits said so in its own words, which no status code marked as
+    spent; the prep's voice build asked it about ~3,000 texts for 30 minutes and made nothing."""
+    pairs = voice.texts(catalog)[:4]
+    for t, r in pairs[:2]:
+        _ship(t, r)
+
+    class Broke(Fake):
+        def make(self, text, role, keys):
+            self.calls.append((text, role))
+            raise voice.Spent("the ElevenLabs plan's credits for this month are used up")
+
+    eleven, azure = Broke("elevenlabs"), Fake("azure")
+    eleven.family, azure.family = "eleven", "microsoft"
+    monkeypatch.setattr(voice, "providers", lambda: {"elevenlabs": eleven, "azure": azure})
+    monkeypatch.setattr(voice, "read_profile", lambda: {"voice": {"providers": ["elevenlabs", "azure"]}})
+    result = voice.build(catalog, limit=4, pause=0)
+    assert len(eleven.calls) == 1 and "elevenlabs" in result["skipped"]
+    assert azure.calls == pairs[2:]  # the shipped clips keep Google's voice
+
+
 def test_the_shipped_manifest_is_well_formed():
     """The manifest, the licence and the files on disk agree, and no clip is silent.
 

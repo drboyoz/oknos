@@ -192,6 +192,11 @@ class Refused(Exception):
     """The provider could not make this text now (an error, throttling, no key); try the next one."""
 
 
+class Spent(Refused):
+    """A refusal that will repeat for every text until the quota resets: the plan's credits or the
+    day's requests are used up. Raised in the provider's own words, so the status code is gone."""
+
+
 _SPENT_WORDS = ("quota", "credit", "insufficient", "exceeded", "billing", "payment")
 
 
@@ -445,7 +450,7 @@ class Gemini(Provider):
                     left = 100 - requests_today("gemini")
                     if left > 0:
                         _add_usage(f"gemini_requests_{quota_day()}", left)
-                    raise Refused("Gemini's daily limit is reached (Tier 1: 100 requests a day per model); it resets "
+                    raise Spent("Gemini's daily limit is reached (Tier 1: 100 requests a day per model); it resets "
                                   "at midnight Pacific time") from None
                 if wait is None or not str(e)[:3] in ("429", "500", "502", "503", "504"):
                     raise
@@ -512,7 +517,7 @@ class ElevenLabs(Provider):
                 break
             except Refused as e:
                 if "quota_exceeded" in str(e):
-                    raise Refused("the ElevenLabs plan's credits for this month are used up (they reset on the "
+                    raise Spent("the ElevenLabs plan's credits for this month are used up (they reset on the "
                                   "plan's renewal day)") from None
                 if wait is None or str(e)[:3] not in ("429", "500", "502", "503", "504"):
                     raise
@@ -709,7 +714,7 @@ def make(text: str, role: str = "f", *, chain: list[Provider] | None = None, key
             if data[:4] == b"RIFF":  # Gemini's PCM: the app's clips are mp3
                 data = to_mp3(data)
         except Refused as e:
-            if _spent(str(e)):
+            if isinstance(e, Spent) or _spent(str(e)):
                 p._out = str(e)  # no credits left, or the key is refused: not asked again in this run
             continue
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -837,7 +842,17 @@ def build(catalog, *, limit: int | None = None, wait: bool = False, redo: str | 
     for i, providers_now in enumerate(passes):
         if not left:
             break
-        if i:
+        if family and all(p._out for p in family):
+            # The first family is out of credits: the rest of the list fills in only the texts with no
+            # voice at all, never a shipped clip remade in a third voice (2026-12-07: a prep spent its
+            # 30 minutes asking a spent ElevenLabs about ~3,000 texts, most of them shipped).
+            ship = shipped()
+            left = [(t, r) for t, r in left if key(t, r) not in ship]
+            if not left:
+                break
+            if providers_now is family:
+                continue
+        elif i:
             time.sleep(pause)
         still = []
         for text, role in left:
