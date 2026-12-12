@@ -906,9 +906,20 @@ def home_stats(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str) -> dict
 CHOICES = ("all", "words", "verbs", "reading", "listening", "tasks", "writing", "speaking", "review")
 
 
+def _practice_scope(prog, stage, level):
+    """Use the course's lesson placement, even for cards tagged with a different CEFR level."""
+    if not stage and not level:
+        return lambda key, item: True
+    if not prog:
+        return lambda key, item: not stage and item.level == level
+    indices = {i for i, st in enumerate(prog.curriculum.stages)
+               if (not stage or st.id == stage) and (not level or st.level == level)}
+    return lambda key, item: prog.assigned.get(key) in indices
+
+
 def chosen(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, what: str, minutes: int = 10,
            stage: str | None = None, lemma: str | None = None, topic: str | None = None,
-           rng: random.Random | None = None, has_voice: bool = False) -> dict:
+           rng: random.Random | None = None, has_voice: bool = False, level: str | None = None) -> dict:
     """A practice session of what the learner picked, from the stages they have reached.
 
     Due items come first, then ones not seen yet, then the longest unseen. Sized to `minutes`."""
@@ -919,8 +930,7 @@ def chosen(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, what: str, 
     rng = rng or random.Random()
     allowed, stage_rank = gate(conn, catalog)
     prog = curriculum.progress(conn, catalog)
-    stage_ids = [s.id for s in prog.curriculum.stages] if prog else []
-    stage_idx = stage_ids.index(stage) if stage in stage_ids else None
+    in_scope = _practice_scope(prog, stage, level)
     states = scheduler.all_states(conn)
     last = _last_attempts(conn)
     today = db.today().isoformat()
@@ -948,7 +958,7 @@ def chosen(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, what: str, 
             return False
         if topic and topic not in item.topics:
             return False
-        if stage_idx is not None and prog.assigned.get(k) != stage_idx:
+        if not in_scope(k, item):
             return False
         return True
 
@@ -962,7 +972,7 @@ def chosen(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, what: str, 
         # never ends empty, 2026-12-12). The soonest-due first; answers count as in any session.
         pool = [(k, p, i) for k, p, i in servable(catalog, ui_lang)
                 if k in states and allowed(k, i) and k not in reserved and not isinstance(i, OPEN_TASKS)
-                and (stage_idx is None or prog.assigned.get(k) == stage_idx)]
+                and in_scope(k, i)]
         fallback = "familiar" if pool else None
     pool.sort(key=lambda e: (0 if e[0] in states and states[e[0]].due_at <= today else 1 if e[0] not in last else 2,
                              stage_rank(e[0]), last.get(e[0], ("", None))[0], rng.random()))
@@ -1005,7 +1015,8 @@ def _round_pool(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, record
 
 
 def round_preview(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, has_voice: bool = False,
-                  keys: list[str] | None = None, rng: random.Random | None = None) -> dict:
+                  keys: list[str] | None = None, rng: random.Random | None = None,
+                  stage: str | None = None, level: str | None = None) -> dict:
     """Practise's quick round (2026-12-12): up to ROUND_SIZE questions to answer at once, read-only.
 
     Nothing is written: no session exists until the first answer (`open_round`). Seen items only: what
@@ -1015,6 +1026,11 @@ def round_preview(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, has_
     own cards and carry no answer key (the learn card of a new word shows its meaning, ungraded)."""
     rng = rng or random.Random()
     pool, rank = _round_pool(conn, catalog, ui_lang)
+    if stage or level:
+        from oknos import curriculum
+
+        in_scope = _practice_scope(curriculum.progress(conn, catalog, record=False), stage, level)
+        pool = [(k, p, i) for k, p, i in pool if in_scope(k, i)]
     states = scheduler.all_states(conn)
     last = _last_attempts(conn)
     today = db.today().isoformat()
@@ -1086,7 +1102,8 @@ def status_of(state: scheduler.State | None) -> str:
     return "learning"
 
 
-def choice_counts(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, stage: str | None = None) -> dict:
+def choice_counts(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str,
+                  stage: str | None = None, level: str | None = None) -> dict:
     """For the Practise screen: per choice, how many cards are due, how many are new, and the mistakes.
 
     The same classes as `chosen`, from the stages reached (and one stage, when given)."""
@@ -1094,18 +1111,18 @@ def choice_counts(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, stag
 
     allowed, _ = gate(conn, catalog)
     prog = curriculum.progress(conn, catalog)
-    stage_ids = [s.id for s in prog.curriculum.stages] if prog else []
-    stage_idx = stage_ids.index(stage) if stage in stage_ids else None
+    in_scope = _practice_scope(prog, stage, level)
     states = scheduler.all_states(conn)
     last = _last_attempts(conn)
     today = db.today().isoformat()
     reserved = reserved_for_mocks(conn)
     out = {c: {"due": 0, "new": 0, "total": 0} for c in ("words", "verbs", "reading", "listening", "writing", "speaking")}
-    mistakes = due_all = seen = mixed = 0
+    mistakes = due_all = seen = mixed = review_total = 0
+    by_stage, by_level = {}, {}
     for k, _, item in servable(catalog, ui_lang):
         if not allowed(k, item) or k in reserved:
             continue
-        if stage_idx is not None and (not prog or prog.assigned.get(k) != stage_idx):
+        if not in_scope(k, item):
             continue
         if isinstance(item, VocabItem):
             kind = "words"
@@ -1119,9 +1136,16 @@ def choice_counts(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, stag
             kind = "speaking"
         else:
             kind = None
+        idx = prog.assigned.get(k) if prog else None
+        if idx is not None:
+            sid = prog.curriculum.stages[idx].id
+            by_stage[sid] = by_stage.get(sid, 0) + 1
+        elif not prog:
+            by_level[item.level] = by_level.get(item.level, 0) + 1
         st = states.get(k)
         due = st is not None and st.due_at <= today
         wrong = st is not None and last.get(k, ("", 1))[1] == 0
+        review_total += due or wrong
         due_all += due
         mistakes += wrong
         if not isinstance(item, OPEN_TASKS):
@@ -1132,11 +1156,14 @@ def choice_counts(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, stag
             c["total"] += 1
             c["due"] += due
             c["new"] += st is None
-    if stage_idx is None:  # an official paper's questions after its mock: reviews only
-        for k, _, item in mock_reviews(conn, catalog, ui_lang):
-            st = states.get(k)
-            due_all += st is not None and st.due_at <= today
-            mistakes += st is not None and last.get(k, ("", 1))[1] == 0
+    for k, _, item in mock_reviews(conn, catalog, ui_lang):
+        if in_scope(k, item) and k in states:
+            due = states[k].due_at <= today
+            wrong = last.get(k, ("", 1))[1] == 0
+            due_all += due
+            mistakes += wrong
+            review_total += due or wrong
+    out["scope"] = {"stages": by_stage, "levels": by_level, "review_total": review_total or seen}
     # seen: what a review falls back to when nothing is due or missed; all: the pool of "a bit of everything"
     out["review"] = {"due": due_all, "mistakes": mistakes, "seen": seen}
     out["all"] = {"total": mixed}

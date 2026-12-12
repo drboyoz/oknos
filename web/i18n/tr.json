@@ -1413,5 +1413,17 @@
   "pg_all_time_short": "{days} gün · {answers} cevap",
   "pg_area_detail": "Son 30 günde {n} cevap, %{pct} doğru.",
   "pg_area_few": "Son 30 günde {n} cevap: bir şey söylemek için az.",
-  "pg_area_practise": "Çalış: {area}"
+  "pg_area_practise": "Çalış: {area}",
+  "study_level": "Seviye",
+  "study_lessons": "Ders seç",
+  "pr_questions": "Soru sayısı · {n}",
+  "pr_quick_extra": "Bildiğin kelime ve çekimleri hatırla.",
+  "pr_quick_learn": "Her yeni kelimeyi denemeden önce gör.",
+  "pr_quick_review": "Önce zamanı gelen tekrarları ve son hatalarını çalış.",
+  "wd_extra": "Ek çalışma",
+  "pod_lessons": "Dersler",
+  "pod_review_help": "Günlük ve haftalık kayıtlarda çalıştığın konuları tekrar edebilirsin. En yeni kayıt en üstte.",
+  "pod_covered_lessons": "Bu tekrardaki dersler",
+  "pod_this_lesson": "Bu derse özel tekrarların ({n})",
+  "wd_open_scope": "Açık kelimeler"
 }

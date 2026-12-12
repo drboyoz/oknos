@@ -47,6 +47,19 @@ def test_review_with_mistakes_is_not_a_fallback(learner, client, catalog):
     assert s["fallback"] is None and {c["item_key"] for c in s["cards"]} >= set(wrong) - {None}
 
 
+def test_scope_limits_counts_round_and_chosen(learner, client):
+    cur = client.get("/api/curriculum").json()
+    current = cur["current"]
+    for field, value in [("level", current["level"]), ("stage", current["id"])]:
+        for option, available in [(value, True), ("missing", False)]:
+            scope = {field: option}
+            counts = client.get("/api/practise", params=scope).json()
+            assert bool(counts["words"]["total"]) == available
+            assert bool(client.get("/api/practise/round", params=scope).json()["cards"]) == available
+            chosen = client.post("/api/session", json={"kind": "choose", "what": "words", **scope}).json()
+            assert bool(chosen["cards"]) == available
+
+
 def test_practice_is_also_spelled_practice():
     js = APP_JS.read_text(encoding="utf-8")
     assert 'practice: "practise"' in js.split("const SCREEN_ALIASES", 1)[1].split("\n", 1)[0]

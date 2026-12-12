@@ -112,3 +112,35 @@ def test_the_listens_table_holds_one_row_per_episode(learner):
     finally:
         conn.close()
     assert podcast.ID.match("x.y")
+
+
+def test_podcast_tree_uses_playable_lessons_and_legacy_book_ids(open_book, client):
+    pid = "book.lesson-01.tr"
+    shipped = podcast.shipped_dir() / pid
+    shipped.mkdir(parents=True)
+    own = open_book / "podcasts" / pid
+    own.mkdir(parents=True)
+    meta = {"id": pid, "kind": "chapter", "stage": "lesson-01", "curriculum": "greek-helper-book",
+            "lang": "tr", "rendered": "2026-11-26", "seconds": 50, "lines": [{"say": "Γεια"}]}
+    for folder in (own, shipped):
+        (folder / "episode.json").write_text(json.dumps(meta), encoding="utf-8")
+    (shipped / "episode.mp3").write_bytes(b"ID3shipped")
+    (own / "script.json").write_text("{}", encoding="utf-8")
+    result = client.get("/api/podcasts").json()
+    assert list(result["lessons"]) == ["oknos-book"]
+    assert [s["id"] for s in result["lessons"]["oknos-book"]] == ["lesson-01"]
+    assert result["episodes"][0]["shipped"] and result["episodes"][0]["has_text"]
+    assert client.get(f"/podcasts/{pid}.mp3").content == b"ID3shipped"
+    (own / "episode.mp3").write_bytes(b"ID3own")
+    episode = client.get(f"/api/podcasts/{pid}").json()
+    assert episode["curriculum"] == "oknos-book" and episode["stale"] and not episode["shipped"]
+    assert client.get(f"/podcasts/{pid}.mp3").content == b"ID3own"
+    review = open_book / "podcasts" / "daily.tr"
+    review.mkdir()
+    (review / "episode.mp3").write_bytes(b"ID3daily")
+    (review / "episode.json").write_text(json.dumps({
+        "id": "daily.tr", "kind": "daily", "lang": "tr",
+        "covers": [{"curriculum_id": "greek-helper-book", "stage_id": "lesson-01"}],
+    }), encoding="utf-8")
+    daily = next(e for e in client.get("/api/podcasts").json()["episodes"] if e["kind"] == "daily")
+    assert daily["covers"] == [{"curriculum_id": "oknos-book", "stage_id": "lesson-01"}]

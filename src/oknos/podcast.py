@@ -170,7 +170,11 @@ def _home(pid: str) -> Path | None:
         own = episode_dir(pid)
     except PodcastError:
         return None
-    return next((d for d in (own, shipped_dir() / pid) if (d / "episode.mp3").is_file()), None)
+    for folder in (own, shipped_dir() / pid):
+        audio = folder / "episode.mp3"
+        if audio.is_file() and audio.stat().st_size and (folder / "episode.json").is_file():
+            return folder
+    return None
 
 
 def audio_file(pid: str) -> Path | None:
@@ -1081,6 +1085,12 @@ def episode(pid: str) -> dict | None:
         meta["stale"] = not same_script(meta.get("script"), pid, d)
     except FileNotFoundError:
         meta["stale"] = False
+    # Old renders and their timed text remain valid. Resolve the old book name in memory only.
+    if meta.get("curriculum") == "greek-helper-book":
+        meta["curriculum"] = "oknos-book"
+    for cover in meta.get("covers") or []:
+        if isinstance(cover, dict) and cover.get("curriculum_id") == "greek-helper-book":
+            cover["curriculum_id"] = "oknos-book"
     meta["shipped"] = d.parent == shipped_dir()
     return meta
 
@@ -1097,7 +1107,7 @@ def listing() -> list[dict]:
             out.append({k: meta.get(k) for k in ("id", "kind", "lang", "title", "curriculum", "stage",
                                                  "written", "date", "rendered", "seconds", "stale", "shipped")}
                        | {"covers": meta.get("covers") or []}
-                       | {"parts": len(meta.get("parts", []))})
+                       | {"parts": len(meta.get("parts", [])), "has_text": bool(meta.get("lines"))})
     out.sort(key=lambda m: m.get("rendered") or "", reverse=True)
     return out
 

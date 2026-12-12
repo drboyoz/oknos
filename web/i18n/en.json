@@ -1413,5 +1413,17 @@
   "pg_all_time_short": "{days} days · {answers} answers",
   "pg_area_detail": "{n} answers in the last 30 days, {pct}% right.",
   "pg_area_few": "{n} answers in the last 30 days: too few to say.",
-  "pg_area_practise": "Practise {area}"
+  "pg_area_practise": "Practise {area}",
+  "study_level": "Level",
+  "study_lessons": "Choose a lesson",
+  "pr_questions": "Questions · {n}",
+  "pr_quick_extra": "Refresh familiar words and forms.",
+  "pr_quick_learn": "See each new word before trying it.",
+  "pr_quick_review": "Start with due reviews and recent mistakes.",
+  "wd_extra": "Extra practice",
+  "pod_lessons": "Lessons",
+  "pod_review_help": "Daily and weekly reviews revisit what you practised. The newest recording comes first.",
+  "pod_covered_lessons": "Lessons in this review",
+  "pod_this_lesson": "Your reviews for this lesson ({n})",
+  "wd_open_scope": "Open words"
 }

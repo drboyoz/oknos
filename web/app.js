@@ -368,7 +368,7 @@ const SCREENS = {
   book: (arg) => renderBook(arg),
   stage: (id) => renderStage(id),
   lesson: (id) => renderChapter(id),
-  practise: (arg) => renderPractise(arg),  // ?practise: the quick round; ?practise=choose: choose a session
+  practise: () => renderPractise(),
   words: () => renderWords(),
   verbs: (lemma) => renderVerbs(lemma),  // ?verbs=<lemma>: that verb
   exam: () => renderExam(),
@@ -2347,12 +2347,15 @@ async function switchCourse(id, then = null) {
   return go("book", then, { replace: true });
 }
 
-async function podIndex() {
+async function podIndex(required = false) {
   // The chapter episodes by lesson: (course, stage) → the best episode (the learner's explanation language
   // first, then the newest), with the other editions. The server names an episode's course when its
   // script did not and only one course has that stage. Empty on any error.
   let data;
-  try { data = await api("/api/podcasts"); } catch { return { lesson: () => null, data: { episodes: [], listens: {} } }; }
+  try { data = await api("/api/podcasts"); } catch (e) {
+    if (required) throw e;
+    return { lesson: () => null, data: { episodes: [], listens: {} } };
+  }
   const best = new Map();
   for (const e of data.episodes || []) {  // newest first from the server
     if (e.kind !== "chapter" || !e.stage || !e.curriculum) continue;
@@ -2361,7 +2364,8 @@ async function podIndex() {
     if (!had) best.set(key, { ep: e, editions: [e] });
     else {
       had.editions.push(e);
-      if (had.ep.lang !== data.lang && e.lang === data.lang) had.ep = e;
+      if ((had.ep.lang !== data.lang && e.lang === data.lang)
+          || (had.ep.lang === e.lang && had.ep.stale && !e.stale)) had.ep = e;
     }
   }
   podState.episodes = data.episodes || [];
@@ -2541,152 +2545,169 @@ async function renderStage(id) {
       st.extra_words ? h("p", { class: "muted small" }, t("stage_extra", { n: st.extra_words })) : null));
 }
 
-const PR_KINDS = [  // the tiles: the choice, its icon and its tint; words show one of the lesson's pictures
-  ["words", "book", "accent"], ["verbs", "pen", "accent"], ["reading", "book", "accent"],
-  ["listening", "headphones", "accent"], ["writing", "pen", "bad"], ["speaking", "mic", "good"],
+// A compact entrance to the Book tree. Only the active course drives practice and word placement.
+function studyScope(cur, counts, levels, label, describe, change, initial = {}) {
+  const stages = (cur.stages || []).filter(st => counts[st.id]);
+  const cid = cur.curriculum;
+  const current = stages.find(st => st.id === cur.current?.id);
+  const choices = h("div", { class: "choice-row", role: "group", "aria-label": t("study_level") });
+  const title = h("span");
+  const summary = h("summary", {}, icon("book"), title, icon("down"));
+  const picker = h("details", { class: "study-picker" }, summary);
+  const root = h("div", { class: "study-scope" }, choices, stages.length ? picker : null);
+  const buttons = new Map();
+  let tree;
+  function select(scope, notify = true) {
+    const st = stages.find(s => s.id === scope.stage);
+    const level = st?.level || scope.level || "";
+    for (const [key, b] of buttons) b.setAttribute("aria-pressed", String(key === level));
+    title.textContent = st ? stageName(st) : t("study_lessons");
+    if (tree) {
+      for (const b of tree.querySelectorAll("[aria-current]")) b.removeAttribute("aria-current");
+      if (st) navReveal(tree, cid, st.id);
+      else if (level) {
+        tree.querySelector(".cn-course").open = true;
+        for (const group of tree.querySelectorAll(".cn-level")) {
+          if (group.dataset.key === "l:" + cid + ":" + level) group.open = true;
+        }
+      }
+    }
+    if (picker.open && (!root.closest(".wd-layout") || matchMedia("(max-width: 960px)").matches)) {
+      picker.open = false;
+      summary.focus();
+    }
+    if (notify) change(scope);
+  }
+  for (const level of ["", ...levels]) {
+    const b = h("button", { class: "choice", type: "button", onclick: () => select(level ? { level } : {}) }, level || label);
+    buttons.set(level, b);
+    choices.append(b);
+  }
+  if (stages.length) {
+    tree = courseNavigator({
+      cat: { active: current ? cid : null, courses: [{ id: cid, title: cur.title, active: true, levels, stages: stages.length }] },
+      loader: async () => ({ stages }), selected: initial.stage ? { cid, stage: initial.stage } : null,
+      label: t("study_lessons"), levelLine: (_, rows) => describe(rows.reduce((n, st) => n + counts[st.id], 0)),
+      rowLine: (_, st) => describe(counts[st.id]),
+      onSelect: (_, id) => select({ stage: id || current.id }),
+    });
+    picker.append(tree);
+  }
+  select(initial, false);
+  root.selectScope = scope => select(scope, false);
+  return root;
+}
+
+// Review an exact selection before opening a graded session. Native dialog handles Escape and focus return.
+function confirmPractice(title, items, start) {
+  const dialog = h("dialog", { class: "study-confirm", "aria-labelledby": "study-title" },
+    h("h2", { id: "study-title" }, title),
+    h("ul", {}, items.map(text => h("li", { lang: "el" }, text))),
+    h("div", { class: "cn-actions" },
+      h("button", { class: "secondary", onclick: () => dialog.close() }, t("cf_cancel")),
+      h("button", { class: "primary", onclick: () => { dialog.close(); start(); } }, t("pr_start"))));
+  dialog.addEventListener("close", () => dialog.remove());
+  app.append(dialog);
+  dialog.showModal();
+}
+
+const PR_KINDS = [
+  ["round", "cards"], ["review", "history"], ["words", "letters"], ["verbs", "verb"],
+  ["reading", "book"], ["listening", "headphones"], ["writing", "pen"], ["speaking", "mic"], ["all", "target"],
 ];
 const PR_SECONDS = { words: 20, verbs: 30, reading: 90, listening: 90, writing: 360, speaking: 120, all: 30, review: 25 };
 
-async function renderChooser() {
-  // Choose a session (?practise=choose): tiles that say how much is waiting, and a summary of the session you are
-  // about to start. Since 2026-12-12 the deliberate alternative to Practise's quick round.
-  closePopover();
-  let cur, counts;
-  try {
-    [cur, counts] = await Promise.all([api("/api/curriculum").catch(() => ({ curriculum: null })), api("/api/practise")]);
-  } catch { return showError(); }
-  const pick = { what: "words", stage: "", minutes: 10 };
-  const reached = (cur.stages || []).filter(st => st.state !== "locked");
-  const pics = cur.pictures || {};
-  const wordPic = (pics[cur.current?.id] || Object.values(pics).flat())[0];
-  const tiles = h("section", { class: "pr-tiles", "aria-label": t("pr_what") });
+async function renderPractise() {
+  resetScreens();
+  let cur, counts, round, what, minutes = 10, scope = {}, request = 0;
+  const load = (params) => Promise.all([
+    api("/api/practise?" + params),
+    api("/api/practise/round?has_voice=" + canSpeak() + "&" + params),
+  ]);
+  try { [cur, [counts, round]] = await Promise.all([api("/api/curriculum"), load("")]); }
+  catch { return showError(); }
+  const stages = counts.scope.stages;
+  const levels = cur.curriculum ? [...new Set(cur.stages.filter(s => stages[s.id]).map(s => s.level))]
+    : Object.keys(counts.scope.levels).sort();
+  const head = h("section", { class: "pr-head" },
+    cur.title ? h("p", { class: "eyebrow" }, courseShort(cur)) : null, h("h1", {}, t("pr_title")));
+  const layout = h("div", { class: "pr-layout" });
+  const tiles = h("div", { class: "pr-tiles", role: "group", "aria-label": t("pr_what") });
   const aside = h("aside", { class: "pr-aside", "aria-label": t("pr_session") });
-
-  const familiar = () => !counts.review.due && !counts.review.mistakes;  // nothing due or missed: seen items instead
-  const line = (what) => {
-    if (what === "all") return counts.all?.total === 0 ? t("pr_none_yet") : t("pr_all_line");
-    if (what === "review") return familiar()
-      ? (counts.review.seen ? t("pr_review_familiar", { n: counts.review.seen }) : t("pr_none_yet"))
-      : t("pr_review_line", { due: counts.review.due, mistakes: counts.review.mistakes });
-    const c = counts[what];
-    if (!c || !c.total) return t("pr_none_yet");
-    return c.new ? t("pr_count", { due: c.due, new: c.new }) : t("pr_count_due", { due: c.due });
-  };
-  // How many cards a choice can give at most: a time-based estimate never promises more than this.
-  const pool = (what) => what === "review" ? (familiar() ? counts.review.seen || 0 : (counts.review.seen ?? Infinity))
-    : what === "all" ? (counts.all?.total ?? Infinity) : counts[what]?.total || 0;
-  const empty = (what) => !pool(what);
-
-  function tile(what, iconName, tint, wide = false) {
-    const visual = what === "words" && wordPic
-      ? h("img", { src: wordPic.picture, alt: "", width: "72", height: "72", class: "pr-pic" })
-      : h("span", { class: `pr-icon ${tint}` }, icon(iconName));
-    return h("button", { type: "button", class: `pr-tile${wide ? " wide" : ""}`, "aria-pressed": String(pick.what === what), disabled: empty(what),
-      onclick: () => { pick.what = what; paint(); } },
-      visual, h("span", { class: "pr-tile-text" }, h("strong", {}, t(`pr_${what}`)), h("span", { class: "small muted" }, line(what))));
+  const picker = levels.length ? studyScope(cur, stages, levels, t("pr_so_far"), n => t("pr_more_n", { n }), refresh) : null;
+  const size = k => k === "round" ? round.count : k === "review" ? counts.scope.review_total : counts[k].total;
+  const name = k => t(k === "round" ? "pr_round_label" : "pr_" + k);
+  const familiar = () => !counts.review.due && !counts.review.mistakes;
+  function detail(k) {
+    if (k === "round") return t("pr_questions", { n: round.count });
+    if (k === "review" && !familiar()) return t("pr_review_line", counts.review);
+    const c = counts[k];
+    if (c.due && c.new) return t("pr_count", c);
+    return [t("pr_more_n", { n: size(k) }), c.due ? t("pr_count_due", c) : ""].filter(Boolean).join(" · ");
   }
-
+  function begin() {
+    if (what !== "round") return startSession("choose", [], { what, minutes, ...scope });
+    const box = h("section", { class: "pr-round", "aria-label": name("round"), tabindex: "-1" });
+    fill(app, ...appBar("practise"), navLink("practise", t("pr_choose"), "choose", "tile-link pr-switch"), box);
+    startRound(round, box, cur);
+    box.focus();
+  }
+  function plan() {
+    for (const b of tiles.children) b.setAttribute("aria-pressed", String(b.dataset.kind === what));
+    const quick = what === "round";
+    const n = quick ? round.count : Math.min(size(what), Math.round(minutes * 60 / PR_SECONDS[what]));
+    const st = cur.stages?.find(s => s.id === scope.stage);
+    const pictures = cur.pictures?.[st?.id || cur.current?.id] || [];
+    fill(aside,
+      h("p", { class: "eyebrow" }, st ? stageName(st) : scope.level || t("pr_so_far")),
+      h("h2", {}, name(what)),
+      what === "words" && (!scope.level || scope.level === cur.current?.level) && pictures.length ?
+        h("div", { class: "pr-sample" }, pictures.slice(0, 3).map(p => h("img", { src: p.picture, alt: p.el, width: 64, height: 64 }))) : null,
+      !quick ? h("div", { class: "segmented", role: "group", "aria-label": t("pr_length") }, [5, 10, 20].map(m =>
+        h("button", { type: "button", "data-min": m, "aria-pressed": String(minutes === m),
+          onclick: () => { minutes = m; plan(); aside.querySelector('[data-min="' + m + '"]').focus(); } }, t("minutes_n", { n: m })))) : null,
+      h("div", { class: "pr-estimate", role: "status" },
+        h("strong", {}, t(quick ? "pr_questions" : "pr_about", { n })),
+        h("p", { class: "small muted" }, t(quick ? "pr_quick_" + round.reason :
+          what === "review" && familiar() ? "pr_familiar_line" : "pr_line"))),
+      h("button", { class: "start", type: "button", onclick: begin }, t("pr_start")));
+  }
   function paint() {
-    tiles.replaceChildren(
-      ...PR_KINDS.map(([w, ic, tint]) => tile(w, ic, tint)),
-      tile("all", "target", "accent", true),
-      tile("review", "flag", "bad", true));
-    const c = pick.what === "review" ? { due: counts.review.due, new: 0 } : pick.what === "all" ? null : counts[pick.what];
-    const n = Math.max(1, Math.min(pool(pick.what), Math.round((pick.minutes * 60) / (PR_SECONDS[pick.what] || 30))));
-    const chip = (value, label) => h("button", { type: "button", class: "choice", "aria-pressed": String(pick.stage === value),
-      onclick: async () => { pick.stage = value; await refresh(); } }, label);
-    const recent = reached.slice(-2).reverse();
-    const others = reached.filter(st => !recent.includes(st));
-    aside.replaceChildren(
-      h("h2", {}, `${t(`pr_${pick.what}`)} · ${t("minutes_n", { n: pick.minutes })}`),
-      cur.curriculum ? h("div", { class: "pr-field" }, h("p", { class: "eyebrow" }, t("pr_from")),
-        h("div", { class: "choice-row" }, chip("", t("pr_so_far")), recent.map(st => chip(st.id, stageName(st)))),
-        others.length ? h("select", { class: "stage-select", "aria-label": t("pr_other_stage"), onchange: async (e) => { pick.stage = e.target.value; await refresh(); } },
-          h("option", { value: "" }, t("pr_other_stage")), others.map(st => h("option", { value: st.id, selected: pick.stage === st.id }, stageName(st)))) : null) : null,
-      h("div", { class: "pr-field" }, h("p", { class: "eyebrow" }, t("pr_length")),
-        h("div", { class: "segmented", role: "group", "aria-label": t("pr_length") }, [5, 10, 20].map(m =>
-          h("button", { type: "button", "aria-pressed": String(pick.minutes === m), onclick: () => { pick.minutes = m; paint(); } }, t("minutes_n", { n: m }))))),
-      h("div", { class: "pr-estimate" },
-        h("p", {}, t("pr_about", { n })),
-        pick.what === "review" && familiar() ? h("p", { class: "small muted" }, t("pr_familiar_line"))
-          : c ? h("ul", { class: "small muted" },
-            c.due ? h("li", {}, t("pr_due_first", { n: Math.min(c.due, n) })) : null,
-            c.new && c.due < n ? h("li", {}, t("pr_new_then")) : null) : h("p", { class: "small muted" }, t("pr_line"))),
-      h("button", { class: "start", type: "button", onclick: () => startSession("choose", [], { what: pick.what, stage: pick.stage || null, minutes: pick.minutes }) }, t("pr_start")));
+    const available = PR_KINDS.filter(([key]) => size(key));
+    if (!available.length) {
+      const st = cur.current;
+      fill(layout, h("section", { class: "empty-state" },
+        st?.chapter && !st.chapter.read ? h("p", {}, t("pr_empty_read")) : null,
+        st?.chapter ? navLink("lesson", [icon("book"), t("pr_read_chapter", { title: stageName(st) })], st.id, "primary") : null,
+        navLink("book", t("pr_go_book"), null, "secondary")));
+      return;
+    }
+    if (!what || !size(what)) what = available[0][0];
+    fill(tiles, available.map(([key, ic]) => h("button", { type: "button", class: "pr-tile", "data-kind": key,
+      onclick: () => {
+        what = key;
+        plan();
+        if (PHONE.matches) aside.scrollIntoView({ block: "nearest" });
+      } },
+      icon(ic), h("span", { class: "pr-tile-text" }, h("strong", {}, name(key)), h("span", { class: "small muted" }, detail(key))))));
+    plan();
+    fill(layout, tiles, aside);
   }
-
-  async function refresh() {
-    try { counts = await api(`/api/practise${pick.stage ? `?stage=${encodeURIComponent(pick.stage)}` : ""}`); } catch { /* keep the old counts */ }
-    if (empty(pick.what)) pick.what = firstChoice();
-    paint();
-  }
-
-  const firstChoice = () => ["words", "verbs", "review", "all", "reading", "listening", "writing", "speaking"].find(w => !empty(w)) || "all";
-  pick.what = firstChoice();
-  if (empty(pick.what)) {
-    // Nothing at all to practise yet: say why and where to go (the chapter that opens the first exercises).
-    const st = cur.current;
-    fill(app, ...appBar("practise"),
-      h("section", { class: "pr-head" }, h("p", { class: "eyebrow" }, t("pr_eyebrow")), h("h1", {}, t("pr_title"))),
-      h("section", { class: "empty-state" }, donkey("resting", 72),
-        h("p", {}, t(st ? "pr_empty_read" : "nothing")),
-        st ? h("p", { class: "empty-actions" },
-          st.chapter ? navLink("lesson", [icon("book"), " ", t("pr_read_chapter", { title: stageName(st) })], st.id, "primary") : null,
-          navLink("book", t("pr_go_book"), null, "secondary")) : null));
-    return;
+  async function refresh(next) {
+    scope = next;
+    const id = ++request;
+    fill(layout, h("p", { role: "status" }, t("loading")));
+    try {
+      const result = await load(new URLSearchParams(scope));
+      if (id !== request) return;
+      [counts, round] = result;
+      paint();
+    } catch {
+      if (id === request) fill(layout, h("button", { class: "secondary", onclick: () => refresh(next) }, t("cn_retry")));
+    }
   }
   paint();
-  fill(app, ...appBar("practise"),
-    h("section", { class: "pr-head pr-head-row" },
-      h("div", {}, h("p", { class: "eyebrow" }, t("pr_eyebrow")), h("h1", {}, t("pr_title")), h("p", { class: "muted" }, t("pr_sub"))),
-      navLink("practise", [icon("cards"), t("pr_back_round")], null, "tile-link pr-switch")),
-    h("div", { class: "pr-layout" }, tiles, aside));
-}
-
-// ---------- Practise: answer before configuring (2026-12-12, the redesign's §2) ----------
-// On arrival a quick round of up to five questions, from a read-only shortlist (GET /api/practise/round): no session
-// exists until the first answer, which opens it with the cards shown (POST /api/session, kind "round"). Feedback in
-// place, then the score and a retry of exactly the misses. "Choose a session" is the deliberate alternative.
-
-async function renderPractise(arg) {
-  resetScreens();
-  if (arg === "choose") return renderChooser();
-  let cur, counts, round;
-  try {
-    [cur, counts, round] = await Promise.all([
-      api("/api/curriculum").catch(() => ({ curriculum: null })),
-      api("/api/practise"),
-      api(`/api/practise/round?has_voice=${canSpeak() ? "true" : "false"}`)]);
-  } catch { return showError(); }
-  const box = h("section", { class: "pr-round", "aria-label": t("pr_round_label") });
-  fill(app, ...appBar("practise"),
-    h("section", { class: "pr-head pr-head-row" },
-      h("div", {}, h("p", { class: "eyebrow" }, t("nav_group_study")), h("h1", {}, t("nav_practise_short"))),
-      navLink("practise", [icon("cards"), t("pr_choose")], "choose", "tile-link pr-switch")),
-    h("div", { class: "pr-layout pr-round-layout" }, box, prMore(cur, counts)));
-  startRound(round, box, cur);
-}
-
-function prMore(cur, counts) {
-  // "More to practise": the kinds that have something, each a short session of its own; empty ones are left out.
-  const row = (ic, title, sub, onclick) => h("li", {}, h("button", { type: "button", class: "pr-more-row", onclick },
-    icon(ic), h("span", { class: "pr-more-text" }, h("strong", {}, title), h("span", { class: "small muted" }, sub)), icon("arrow")));
-  const choose = (what) => () => startSession("choose", [], { what, minutes: 5 });
-  const c = counts;
-  const rows = [
-    c.words?.total ? row("letters", t("pr_words"), c.words.due ? t("pr_count_due", { due: c.words.due }) : t("pr_more_n", { n: c.words.total }), choose("words")) : null,
-    c.verbs?.total ? row("verb", t("pr_verbs"), c.verbs.due ? t("pr_count_due", { due: c.verbs.due }) : t("pr_more_n", { n: c.verbs.total }), choose("verbs")) : null,
-    c.listening?.total ? row("headphones", t("pr_listening"), t("pr_more_n", { n: c.listening.total }), choose("listening")) : null,
-    c.reading?.total ? row("book", t("pr_reading"), t("pr_more_n", { n: c.reading.total }), choose("reading")) : null,
-    c.review?.mistakes ? row("history", t("pg_weak"), t("pr_more_mistakes", { n: c.review.mistakes }), choose("review")) : null,
-  ].filter(Boolean);
-  const st = cur.current;
-  return h("aside", { class: "pr-more", "aria-labelledby": "pr-more-title" },
-    h("h2", { id: "pr-more-title" }, t("pr_more")),
-    h("p", { class: "small muted" }, t("pr_more_line")),
-    rows.length ? h("ul", { class: "pr-more-list" }, rows) : h("p", { class: "small muted" }, t("pr_none_yet")),
-    h("div", { class: "pr-more-foot" },
-      st?.chapter ? navLink("lesson", [icon("book"), stageName(st)], st.id, "tile-link") : navLink("book", [icon("book"), t("pr_go_book")], null, "tile-link")));
+  fill(app, ...appBar("practise"), head, picker, layout);
 }
 
 function startRound(round, box, cur) {
@@ -2809,7 +2830,7 @@ async function roundEnd() {
   const graded = r.results.filter(x => x.correct !== null);
   const right = graded.filter(x => x.correct).length;
   const missed = r.results.filter(x => x.correct === false);
-  const again = h("button", { class: missed.length ? "secondary" : "primary", type: "button", onclick: () => go("practise", null, { replace: true }) }, t("pr_another"));
+  const again = h("button", { class: missed.length ? "secondary" : "primary", type: "button", onclick: () => go("practise", null, { replace: true }) }, t("pr_choose"));
   const retry = missed.length ? h("button", { class: "primary", type: "button", onclick: async () => {
     let round;
     try { round = await api(`/api/practise/round?keys=${encodeURIComponent(missed.map(x => x.card.item_key).join(","))}&has_voice=${canSpeak()}`); }
@@ -2823,19 +2844,24 @@ async function roundEnd() {
       h("p", { class: "pr-score" }, graded.length ? t("pr_score", { right, total: graded.length }) : t("pr_score_none")),
       h("p", { class: "small muted" }, missed.length ? t("pr_missed_line") : t("pr_all_right"))),
     missed.length ? h("ul", { class: "pr-missed" }, missed.map(roundMissedLine)) : null,
-    h("div", { class: "pr-end-actions" }, retry, again, navLink("practise", t("pr_choose"), "choose", "tile-link")));
+    h("div", { class: "pr-end-actions" }, retry, again));
   (retry || again).focus({ preventScroll: true });
 }
 
 async function renderWords() {
-  // My words (2026-12-12, the redesign's §4): one search, All / Learning / Learned / New, the rest under Filters;
-  // a row per word with its speaker; a row opens its details; "Practise 5" takes the first five shown, and
-  // "Select words" picks an exact set.
   resetScreens();
-  let data;
-  try { data = await api("/api/words"); } catch { return showError(); }
+  let data, course;
+  try { [data, course] = await Promise.all([api("/api/words"), api("/api/curriculum")]); }
+  catch { return showError(); }
   const cur = data.current ?? -1;
-  const f = { q: "", tab: "all", stage: "", pics: false, later: false, shown: 60 };
+  const placements = new Map((course.stages || []).map(st => [st.id, st]));
+  const totals = {};
+  for (const w of data.words) if (w.stage && !w.extra) totals[w.stage] = (totals[w.stage] || 0) + 1;
+  const stages = (course.stages || []).filter(st => totals[st.id]);
+  const levels = [...new Set(stages.map(st => st.level))];
+  const initial = data.words.find(w => w.stage_order === cur && w.open && !w.extra)?.stage
+    || (!data.words.some(w => w.open) && totals[course.current?.id] ? course.current.id : "");
+  const f = { q: "", tab: "all", stage: initial, level: "", pics: false, later: false, shown: 60 };
   const selected = new Set();
   let selecting = false, filtersOpen = false;
   const isLearned = (w) => w.status === "secure" || w.status === "known";
@@ -2844,10 +2870,28 @@ async function renderWords() {
   // (the latest first), then words of no lesson, and the later lessons last (when shown)
   const lessonRank = (o) => o === null || o === undefined ? 5000 : o === cur ? 0 : o < cur ? 1 + (cur - o) : 2000 + o;
   const STATUS_RANK = { learning: 0, new: 1, secure: 2, known: 3 };
-  const words = data.words.slice().sort((a, b) => lessonRank(a.stage_order) - lessonRank(b.stage_order)
-    || STATUS_RANK[a.status] - STATUS_RANK[b.status] || a.el.localeCompare(b.el, "el"));
+  // A level pool opens at a stage but the lesson doesn't teach those extra words.
+  const rank = w => w.extra ? 4000 : lessonRank(w.stage_order);
+  const words = data.words.slice().sort((a, b) => rank(a) - rank(b)
+    || (a.extra || !a.stage ? a.level.localeCompare(b.level) : 0)
+    || STATUS_RANK[a.status] - STATUS_RANK[b.status] || Number(!!b.picture) - Number(!!a.picture)
+    || a.el.localeCompare(b.el, "el"));
   const byKey = new Map(words.map(w => [w.key, w]));
-  const stageTitle = (id) => { const st = data.stages.find(x => x.id === id); return st ? tr(st.title) : id; };
+  const picker = stages.length ? studyScope(course, totals, levels, t("wd_open_scope"),
+    n => t(n === 1 ? "wd_count_one" : "wd_count", { n: intl(n) }), chooseScope, { stage: initial }) : null;
+  const inLesson = w => (!f.stage || (!w.extra && w.stage === f.stage))
+    && (!f.level || (w.extra ? w.level : placements.get(w.stage)?.level) === f.level);
+  function chooseScope(scope) {
+    f.stage = scope.stage || "";
+    f.level = scope.level || "";
+    f.shown = 60;
+    f.tab = "all";
+    paint();
+    if (matchMedia("(min-width: 961px)").matches) {
+      picker.querySelector("details").open = true;
+      if (list.getBoundingClientRect().top < 0) app.querySelector(".wd-tools").scrollIntoView();
+    }
+  }
 
   const list = h("ul", { class: "wd-list", "aria-label": t("nav_words") });
   const count = h("p", { class: "small muted wd-count", role: "status" });
@@ -2864,10 +2908,10 @@ async function renderWords() {
 
   const scoped = () => {  // every filter but the tab
     const q = foldText(f.q.trim());
-    return words.filter(w => (f.later || w.open) && (!f.pics || w.picture) && (!f.stage || w.stage === f.stage)
+    return words.filter(w => (f.stage || f.level || f.later || w.open) && (!f.pics || w.picture) && inLesson(w)
       && (!q || foldText(w.el).includes(q) || foldText(w.meaning).includes(q)));
   };
-  const nFilters = () => (f.stage ? 1 : 0) + (f.pics ? 1 : 0) + (f.later ? 1 : 0);
+  const nFilters = () => (f.pics ? 1 : 0) + (f.later && !f.stage && !f.level ? 1 : 0);
 
   function stateLabel(w) {
     if (!w.open) return h("span", { class: "wd-state" }, icon("lock"), t("w_locked"));
@@ -2889,7 +2933,7 @@ async function renderWords() {
     speaker.classList.add("wd-speak");
     speaker.setAttribute("aria-label", `${t("listen")}: ${w.el}`);
     return h("li", { class: `wd-item${w.open ? "" : " locked"}` },
-      h("div", { class: "wd-line" }, box,
+      h("div", { class: "wd-line" }, box ? h("label", { class: "wd-check-hit" }, box) : null,
         // an empty slot keeps the columns in line on a wide screen; a phone drops it
         w.picture ? h("img", { class: "wd-thumb", src: w.picture, alt: "", width: "44", height: "44", loading: "lazy" }) : h("span", { class: "wd-thumb empty", "aria-hidden": "true" }),
         opener, speaker),
@@ -2918,14 +2962,15 @@ async function renderWords() {
         ex ? h("div", { class: "example" }, speakButton(ex.el, true),
           h("div", {}, greekText(ex.el, { tag: "p", cls: "el" }), tr(ex) ? h("p", { class: "translation" }, tr(ex)) : null)) : null,
         h("p", { class: "small muted wd-detail-foot" },
-          d.stage ? navLink("lesson", [icon("book"), tr(d.stage.title)], d.stage.id, "tile-link") : null,
-          w.open ? h("button", { class: "secondary small-btn", type: "button", onclick: () => startSession("practice", [w.key]) }, t("wd_practise_one")) : null)));
+          !w.extra && d.stage ? navLink(placements.get(w.stage)?.chapter ? "lesson" : "stage",
+            [icon("book"), tr(d.stage.title)], d.stage.id, "tile-link") : null,
+          w.open ? h("button", { class: "secondary small-btn", type: "button", onclick: () => review([w.key]) }, t("wd_practise_one")) : null)));
   }
 
   function paintBar() {
     selBar.hidden = !selecting;
     if (!selecting) return;
-    const visible = new Set(scoped().filter(TABS[f.tab]).map(w => w.key));
+    const visible = new Set(scoped().filter(TABS[f.tab]).slice(0, f.shown).map(w => w.key));
     const hidden = [...selected].filter(k => !visible.has(k));
     fill(selBar, 
       h("span", {}, t("wd_selected", { n: selected.size })),
@@ -2934,11 +2979,13 @@ async function renderWords() {
     paintPractise();
   }
 
+  function review(keys) {
+    confirmPractice(t("wd_bar", { n: keys.length }), keys.map(k => byKey.get(k).el),
+      () => startSession("practice", keys));
+  }
+
   function showSelected() {
-    // the selection may sit under other filters: show exactly the selected words
-    f.q = ""; f.tab = "all"; f.stage = ""; f.pics = false; f.later = [...selected].some(k => !byKey.get(k)?.open);
-    app.querySelector(".wd-search input").value = "";
-    paint();
+    review([...selected]);
   }
 
   function paintPractise() {
@@ -2946,8 +2993,8 @@ async function renderWords() {
     const keys = selecting ? [...selected] : shownOpen.slice(0, 5).map(w => w.key);
     fill(practiseBtn, selecting ? t("wd_bar", { n: keys.length }) : t("wd_practise_n", { n: keys.length }), icon("arrow"));
     practiseBtn.disabled = !keys.length;
-    practiseBtn.hidden = !selecting && !keys.length;
-    practiseBtn.onclick = () => startSession("practice", keys);
+    practiseBtn.hidden = !keys.length;
+    practiseBtn.onclick = () => review(keys);
   }
 
   function paintFilters() {
@@ -2957,13 +3004,13 @@ async function renderWords() {
     const chip = (label, clear) => h("button", { type: "button", class: "choice wd-chip", "aria-label": t("wd_remove_filter", { f: label }),
       onclick: () => { clear(); paint(); } }, label, h("span", { "aria-hidden": "true" }, " ×"));
     fill(echo, ...(filtersOpen ? [] : [
-      f.stage ? chip(stageTitle(f.stage), () => { f.stage = ""; }) : null,
       f.pics ? chip(t("wd_pics"), () => { f.pics = false; }) : null,
-      f.later ? chip(t("wd_later"), () => { f.later = false; }) : null].filter(Boolean)));
+      f.later && !f.stage && !f.level ? chip(t("wd_later"), () => { f.later = false; }) : null].filter(Boolean)));
   }
 
   function paint(keepFocus = false) {
     syncPanel();
+    if (picker) picker.querySelector(".choice").textContent = t(f.later ? "w_every_stage" : "wd_open_scope");
     const inScope = scoped();
     const rows = inScope.filter(TABS[f.tab]);
     fill(tabs, ...Object.keys(TABS).map(k => h("button", { type: "button", "aria-pressed": String(f.tab === k),
@@ -2971,50 +3018,66 @@ async function renderWords() {
       t(`wd_tab_${k}`), h("span", { class: "wd-tab-n" }, intl(inScope.filter(TABS[k]).length)))));
     count.textContent = t(rows.length === 1 ? "wd_count_one" : "wd_count", { n: intl(rows.length) });
     const shown = rows.slice(0, f.shown);
-    if (rows.length) fill(list, ...shown.map(row));
+    if (rows.length) {
+      const nodes = [];
+      let previous;
+      for (const w of shown) {
+        const st = !w.extra && placements.get(w.stage);
+        const group = [st?.id, w.extra, st?.level || w.level].join("/");
+        if (group !== previous) {
+          const label = st ? [st.level, stageName(st)].join(" · ") : w.extra ? w.level + " · " + t("wd_extra") : w.level;
+          if (label) nodes.push(h("li", { class: "wd-group" }, h("h2", {}, label),
+            st ? navLink(st.chapter ? "lesson" : "stage", [icon("book"), t("nav_book")], st.id, "tile-link") : null));
+          previous = group;
+        }
+        nodes.push(row(w));
+      }
+      fill(list, nodes);
+    }
     else fill(list, h("li", { class: "wd-none" }, h("p", {}, t("wd_none")),
-      nFilters() || f.q || f.tab !== "all" ? h("button", { class: "secondary", type: "button", onclick: () => {
-        f.q = ""; f.tab = "all"; f.stage = ""; f.pics = false; f.later = false;
+      f.stage || f.level || nFilters() || f.q || f.tab !== "all" ? h("button", { class: "secondary", type: "button", onclick: () => {
+        f.q = ""; f.tab = "all"; f.stage = ""; f.level = ""; f.pics = false; f.later = false;
+        picker?.selectScope({});
         app.querySelector(".wd-search input").value = "";
         paint();
       } }, t("wd_clear_filters")) : null));
     more.hidden = rows.length <= f.shown;
+    selectBtn.hidden = !selecting && !rows.some(w => w.open);
     selectBtn.setAttribute("aria-pressed", String(selecting));
     selectBtn.textContent = selecting ? t("wd_select_done") : t("wd_select_words");
-    if (keepFocus) list.children[f.shown - 120]?.querySelector(".wd-open")?.focus({ preventScroll: true });  // the first new row
+    if (keepFocus) list.querySelectorAll(".wd-open")[f.shown - 120]?.focus({ preventScroll: true });  // the first new row
     paintFilters();
     paintBar();
     paintPractise();
   }
 
   filterPanel.append(
-    data.stages.length ? h("label", { class: "wd-field" }, h("span", { class: "small" }, t("pr_stage")),
-      h("select", { class: "stage-select", onchange: (e) => { f.stage = e.target.value; f.shown = 60; paint(); } },
-        h("option", { value: "" }, t("w_every_stage")), data.stages.map(st => h("option", { value: st.id }, tr(st.title))))) : null,
     h("label", { class: "wd-toggle" }, h("input", { type: "checkbox", onchange: (e) => { f.pics = e.target.checked; f.shown = 60; paint(); } }), t("wd_pics")),
     h("label", { class: "wd-toggle" }, h("input", { type: "checkbox", onchange: (e) => { f.later = e.target.checked; f.shown = 60; paint(); } }), t("w_upcoming")),
     h("button", { class: "secondary small-btn", type: "button", onclick: () => { filtersOpen = false; paintFilters(); filterBtn.focus(); } }, t("wd_filters_done")));
   filterPanel.addEventListener("keydown", (e) => { if (e.key === "Escape") { filtersOpen = false; paintFilters(); filterBtn.focus(); } });
   // the filter panel's controls follow the state when a chip clears one
   function syncPanel() {
-    const sel = filterPanel.querySelector("select");
-    if (sel) sel.value = f.stage;
-    const [pics, later] = filterPanel.querySelectorAll("input[type=checkbox]");
-    if (pics) { pics.checked = f.pics; later.checked = f.later; }
+    const [pics, later] = filterPanel.querySelectorAll("input");
+    pics.checked = f.pics;
+    later.checked = f.later;
+    later.parentElement.hidden = !!(f.level || f.stage) || !words.some(w => !w.open);
   }
   const search = h("label", { class: "wd-search" }, icon("search"),
     h("input", { type: "search", placeholder: t("wd_search"), "aria-label": t("wd_search"), oninput: (e) => { f.q = e.target.value; f.shown = 60; paint(); } }));
   fill(app, ...appBar("words"),
     h("section", { class: "pr-head pr-head-row" },
       h("div", {}, h("p", { class: "eyebrow" }, t("nav_group_record")), h("h1", {}, t("nav_words"))), selectBtn),
-    h("section", { class: "wd-tools", "aria-label": t("wd_find") },
-      h("div", { class: "wd-searchrow" }, search, filterBtn), filterPanel, echo, tabs,
-      h("div", { class: "wd-countrow" }, count, practiseBtn)),
-    selBar, list, more);
+    h("div", { class: picker ? "wd-layout" : "" }, picker,
+      h("div", { class: "wd-results" },
+        h("section", { class: "wd-tools", "aria-label": t("wd_find") },
+          h("div", { class: "wd-searchrow" }, search, filterBtn), filterPanel, echo, tabs,
+          h("div", { class: "wd-countrow" }, count, practiseBtn)),
+        selBar, list, more)));
+  if (picker && matchMedia("(min-width: 961px)").matches) picker.querySelector("details").open = true;
   paint();
 }
 
-const PERSONS = ["1sg", "2sg", "3sg", "1pl", "2pl", "3pl"];
 
 // Greek and the learner's language folded for searching: no accents, ς = σ, Turkish İ/I lower-cased as Turkish.
 const foldText = (x) => String(x || "").toLocaleLowerCase(state.lang === "tr" ? "tr-TR" : "en-GB")
@@ -3029,25 +3092,31 @@ async function renderVerbs(arg) {
   resetScreens();
   let data;
   try { data = await api("/api/verbs"); } catch { return showError(); }
-  const verbs = data.verbs, stages = data.stages || [];
-  const open = verbs.filter(v => v.open), later = verbs.filter(v => !v.open);
+  const stages = data.stages || [];
+  const verbs = data.verbs.filter(v => Object.values(v.paradigm).some(rows => rows.length));
+  const forms = v => Object.values(v.paradigm).flat();
+  const available = v => forms(v).filter(r => r.open);
+  const open = verbs.filter(v => available(v).length), later = verbs.filter(v => !available(v).length);
   const byLemma = new Map(verbs.map(v => [v.lemma, v]));
   // the verb to show: the one asked for, else one of the newest lesson reached, the one with most open forms
-  const openForms = (v) => v.forms.filter(f => f.open).length;
+  const openForms = (v) => available(v).length;
   let sel = byLemma.get(arg) || [...open].sort((a, b) => b.first_stage - a.first_stage || openForms(b) - openForms(a))[0] || null;
   const cap = (x) => x ? x.charAt(0).toLocaleUpperCase(LOCALE()) + x.slice(1) : x;
   let tense = null;
   const q = { text: "" };
   const list = h("div", { class: "vb-list", role: "list", "aria-label": t("vb_list") });
   const panel = h("section", { class: "vb-panel", "aria-live": "polite" });
+  const picker = h("details", { class: "vb-picker", open: !PHONE.matches || !sel },
+    h("summary", {}, icon("verb"), t("vb_list"), icon("down")));
   const stageLabel = (idx) => stages[idx] ? stageName(stages[idx]) : null;
 
   function lemmaButton(v) {
-    const n = v.forms.length;
-    const sub = [v.meaning, v.open ? t("v_known", { n: v.known, total: n }) : stageLabel(v.first_stage)].filter(Boolean).join(" · ");
+    const drills = available(v).filter(r => r.keys.length);
+    const known = drills.filter(r => r.status === "learned").length;
+    const sub = [v.meaning, drills.length ? t("v_known", { n: known, total: drills.length }) : stageLabel(v.first_stage)].filter(Boolean).join(" · ");
     return h("div", { role: "listitem" }, h("button", { type: "button", class: "vb-lemma", "aria-current": v === sel ? "true" : null,
       onclick: () => choose(v) },
-      v.open ? ropeRing(n ? v.known / n : 0, "", 36) : h("span", { class: "vb-lock" }, icon("lock")),
+      available(v).length ? ropeRing(known / (drills.length || 1), "", 36) : h("span", { class: "vb-lock" }, icon("lock")),
       h("span", { class: "vb-lemma-text" }, h("strong", { lang: "el" }, v.lemma), h("span", { class: "small muted" }, sub)),
       icon("arrow")));
   }
@@ -3056,7 +3125,7 @@ async function renderVerbs(arg) {
     if (!q.text) return true;
     const f = foldText(q.text);
     return foldText(v.lemma).includes(f) || foldText(v.meaning).includes(f)
-      || v.forms.some(x => x.open && foldText(x.form).includes(f));
+      || available(v).some(x => foldText(x.form).includes(f));
   }
 
   function paintList() {
@@ -3064,19 +3133,24 @@ async function renderVerbs(arg) {
     fill(list,
       ...shown.map(lemmaButton),
       !shown.length && !hidden.length ? h("p", { class: "small muted" }, t("vb_no_match")) : null,
-      hidden.length ? h("details", { class: "vb-later", open: q.text ? true : null },
+      hidden.length ? h("details", { class: "vb-later", open: !!q.text || hidden.includes(sel) || !open.length },
         h("summary", {}, t("v_group_later", { n: hidden.length })), hidden.map(lemmaButton)) : null);
   }
 
   function choose(v) {
     sel = v;
     tense = null;
-    history.replaceState({ name: "verbs", arg: v.lemma }, "", urlFor("verbs", v.lemma));
-    state.route = { name: "verbs", arg: v.lemma };
-    paintList();
+    setScreenArg("verbs", v.lemma);
+    for (const b of list.querySelectorAll(".vb-lemma")) {
+      if (b.querySelector("strong").textContent === v.lemma) b.setAttribute("aria-current", "true");
+      else b.removeAttribute("aria-current");
+    }
     paintPanel();
-    // on a phone the verb is below the list: take the learner there
-    if (PHONE.matches) panel.querySelector("h2")?.focus();
+    if (PHONE.matches) picker.open = false;
+    const heading = panel.querySelector("h2");
+    heading.focus({ preventScroll: true });
+    if (PHONE.matches) picker.scrollIntoView({ block: "start" });
+    else if (heading.getBoundingClientRect().top < 0) panel.scrollIntoView({ block: "start" });
   }
 
   function practiseKeys(rows) {
@@ -3099,11 +3173,16 @@ async function renderVerbs(arg) {
     const keys = practiseKeys(rows);
     const firstOpen = rows.map(r => r.opens).filter(Boolean).sort((a, b) => a.index - b.index)[0];
     const lessonOf = stages[v.first_stage];
-    const tabs = tenses.length > 1 ? h("div", { class: "segmented vb-tenses", role: "group", "aria-label": t("vb_tense") },
-      tenses.map(tn => h("button", { type: "button", "aria-pressed": String(tn === tense), onclick: () => { tense = tn; paintPanel(); panel.querySelector(".vb-tenses [aria-pressed=true]")?.focus(); } },
-        openTense(tn) ? null : icon("lock"), cap(tenseName(tn))))) : null;
+    const tabs = tenses.length > 1 ? h("label", { class: "vb-tenses" },
+      h("span", { class: "eyebrow" }, t("vb_tense")),
+      h("select", { onchange: e => {
+        tense = e.target.value;
+        paintPanel();
+        panel.querySelector("select").focus({ preventScroll: true });
+      } }, tenses.map(tn => h("option", { value: tn, selected: tn === tense },
+        [cap(tenseName(tn)), !openTense(tn) && t("w_locked")].filter(Boolean).join(" · "))))) : null;
     const same = rows.filter(r => r.person === "3sg" || r.person === "3pl");
-    const sameForm = same.length === 2 && foldText(same[0].form) === foldText(same[1].form) ? same[0].form : null;
+    const sameForm = same.length === 2 && same.every(r => r.open) && foldText(same[0].form) === foldText(same[1].form) ? same[0].form : null;
     const table = h("table", { class: "vb-table" },
       h("caption", { class: "sr-only" }, `${v.lemma} · ${tenseName(tense)}`),
       h("thead", {}, h("tr", {}, h("th", { scope: "col" }, t("vb_person")), h("th", { scope: "col" }, cap(tenseName(tense))),
@@ -3116,9 +3195,9 @@ async function renderVerbs(arg) {
           listen.classList.add("vb-speak");
           listen.setAttribute("aria-label", t("v_listen_form", { person: r.pronoun, form: r.form }));
           listen.title = listen.getAttribute("aria-label");
-        } else listen = h("span", { class: "vb-locked small muted" }, icon("lock"));
+        } else listen = h("span", { class: "vb-lock-icon small muted" }, icon("lock"));
         const mark = r.status === "learned" ? icon("check") : null;
-        return h("tr", { class: `vb-${r.status}` },
+        return h("tr", { class: `vb-row-${r.status}` },
           h("th", { scope: "row" }, h("span", { class: "vb-pronoun", lang: "el" }, r.pronoun),
             gloss ? h("span", { class: "small muted" }, gloss) : null),
           h("td", {}, r.open ? h("span", { class: "vb-form", lang: "el" }, r.form) : h("span", { class: "vb-form muted" }, "—"),
@@ -3126,21 +3205,25 @@ async function renderVerbs(arg) {
           h("td", { class: "vb-listen-col" }, listen));
       })));
     const locked = !rows.some(r => r.open);
-    const all = v.open && v.tenses.length > 1
-      ? h("button", { class: "link-button", type: "button", onclick: () => startSession("choose", [], { what: "verbs", lemma: v.lemma, minutes: 5 }) }, t("vb_all_forms"))
-      : null;
+    const practice = (group, title, cls) => {
+      const cards = practiseKeys(group);
+      const prompts = group.filter(r => r.keys.length).map(r => r.pronoun + " " + r.form);
+      return h("button", { class: cls, type: "button", onclick: () =>
+        confirmPractice(title, prompts, () => startSession("practice", cards)) }, title);
+    };
+    const source = locked ? firstOpen : lessonOf;
     fill(panel,
       h("div", { class: "vb-panel-head" },
-        h("div", {}, h("div", { class: "vb-title" }, h("h2", { lang: "el", tabindex: "-1" }, v.lemma), speakButton(v.lemma)),
-          h("p", { class: "small muted" }, [v.meaning, lessonOf ? stageName(lessonOf) : null].filter(Boolean).join(" · "))),
-        keys.length ? h("button", { class: "primary", type: "button", onclick: () => startSession("practice", keys) },
-          t("vb_practise_n", { n: keys.length }), icon("arrow")) : null),
-      tabs,
-      locked ? h("p", { class: "inset small" }, firstOpen ? t("vb_tense_locked", { lesson: stageName(firstOpen) }) : t("w_locked")) : null,
-      tableWrap(table),
+        h("div", { class: "vb-title" }, h("h2", { lang: "el", tabindex: "-1" }, v.lemma), speakButton(v.lemma)),
+        tabs),
+      v.meaning ? h("p", { class: "muted vb-note" }, v.meaning) : null,
+      locked ? h("p", { class: "inset small" }, firstOpen ? t("vb_tense_locked", { lesson: stageName(firstOpen) }) : t("w_locked")) : tableWrap(table),
+      keys.length ? practice(rows, t("vb_practise_n", { n: keys.length }), "primary") : null,
       sameForm ? h("p", { class: "small muted vb-note" }, h("span", { lang: "el", class: "el" }, sameForm), " ", t("vb_same_form")) : null,
       rows.some(r => r.status === "reference") ? h("p", { class: "small muted vb-note" }, t("vb_reference_line")) : null,
-      all);
+      tenses.filter(tn => practiseKeys(v.paradigm[tn]).length).length > 1 ?
+        practice(available(v), t("vb_all_forms"), "link-button") : null,
+      source ? navLink("book", [icon("book"), stageName(source)], source.id, "tile-link") : null);
   }
 
   function paintNone() {
@@ -3150,33 +3233,21 @@ async function renderVerbs(arg) {
     fill(panel, h("div", { class: "empty-state vb-none" }, donkey("resting", 64),
       h("p", {}, st ? t("vb_none", { lesson: stageName(st), lemma: first.lemma }) : t("vb_none_any")),
       h("p", { class: "empty-actions" },
-        st ? navLink("lesson", [icon("book"), " ", stageName(st)], st.id, "primary") : null,
-        h("button", { class: "secondary", type: "button", onclick: () => startSession("choose", [], { what: "words", minutes: 5 }) }, t("vb_words_meanwhile")))));
+        st ? navLink("book", [icon("book"), stageName(st)], st.id, "primary") : null,
+        navLink("practise", t("pr_choose"), null, "secondary"))));
   }
 
   const search = h("label", { class: "wd-search vb-search" }, icon("search"),
     h("input", { type: "search", placeholder: t("vb_search"), "aria-label": t("vb_search"), oninput: (e) => {
       q.text = e.target.value;
       paintList();
-      const first = open.find(matches);
-      if (q.text && first && !(sel && matches(sel))) choose(first);
-      else if (q.text && sel) paintPanel();
     } }));
+  picker.append(search, list);
   paintList();
   paintPanel();
-  requestAnimationFrame(() => {  // the chosen verb in view inside the list (never the page itself)
-    const el = list.querySelector('[aria-current="true"]');
-    if (!el) return;
-    const r = el.getBoundingClientRect(), lr = list.getBoundingClientRect();
-    list.scrollTop += r.top - lr.top - 8;
-    list.scrollLeft += r.left - lr.left - 8;
-  });
-  const cur = stages[data.current];
   fill(app, ...appBar("verbs"),
-    h("section", { class: "pr-head pr-head-row" },
-      h("div", {}, h("p", { class: "eyebrow" }, t("nav_group_record")), h("h1", {}, t("nav_verbs"))),
-      cur ? navLink("lesson", [icon("book"), stageName(cur)], cur.id, "tile-link pr-switch") : null),
-    h("div", { class: "vb-layout" }, h("div", { class: "vb-side" }, search, list), panel));
+    h("section", { class: "pr-head" }, h("h1", {}, t("nav_verbs"))),
+    h("div", { class: "vb-layout" }, verbs.length ? picker : null, panel));
 }
 
 // ---------- the chapter reader: read first, then practise (phase 5c) ----------
@@ -4914,7 +4985,8 @@ function podEpisodePanel(ep, { eyebrow, bookArg = null, editions = [], covers = 
     h("div", { class: "pod-panel-top" }, h("p", { class: "eyebrow accent" }, eyebrow), podStatusSpan(ep, "small")),
     h("h2", { tabindex: "-1" }, podTitle(ep)),
     h("p", { class: "small muted" }, [t("pod_minutes", { n: Math.max(1, Math.round((ep.seconds || 0) / 60)) }), t(`pod_lang_${ep.lang}`)].join(" · ")),
-    ep.stale ? h("p", { class: "small warn" }, t("pod_stale")) : null,
+    // Playback and captions both use episode.json. A later script edit is for the renderer.
+    note,
     podHeard(ep).earlier ? h("p", { class: "small muted" }, t("pod_new_version")) : null,
     pos,
     h("div", { class: "pod-controls" },
@@ -4923,9 +4995,8 @@ function podEpisodePanel(ep, { eyebrow, bookArg = null, editions = [], covers = 
         h("button", { type: "button", class: "secondary", "aria-label": t("pod_fwd10_label"), onclick: () => podSkip(ep, 10) }, t("pod_fwd10"))),
       rates),
     h("div", { class: "pod-marks" }, mark, said),
-    note,
     covers,
-    parts, text,
+    ep.parts ? parts : null, ep.has_text ? text : null,
     others.length ? h("details", { class: "pod-more" }, h("summary", {}, icon("down"), t("pod_editions", { n: others.length })),
       h("ul", { class: "pod-editions" }, others.map(e => h("li", {},
         navLink("podcast", `${podTitle(e)} · ${t(`pod_lang_${e.lang}`)}`, e.id, "tile-link"))))) : null,
@@ -4942,12 +5013,14 @@ function podReviewsFor(cid, stage) {
 }
 
 function podPersonalName(ep) {
-  return `${t(`pod_review_${ep.kind}`)} · ${fmtDate(ep.date || ep.rendered?.slice(0, 10))}`;
+  return [t(ep.kind === "chapter" ? "pod_kind_chapter" : "pod_review_" + ep.kind),
+    fmtDate(ep.date || ep.rendered), ep.seconds && t("pod_minutes", { n: Math.max(1, Math.round(ep.seconds / 60)) })]
+    .filter(Boolean).join(" · ");
 }
 
 function podCoverLinks(ep, names) {
   // A review's lessons, each opening that lesson's panel.
-  const covers = ep.covers || [];
+  const covers = (ep.covers || []).filter(c => names(c.curriculum_id, c.stage_id));
   if (!covers.length) return null;
   return h("p", { class: "pod-covers small" }, covers.map(c => navLink("podcast",
     names(c.curriculum_id, c.stage_id) || c.stage_id, lessonArg(c.curriculum_id, c.stage_id), "tile-link")));
@@ -4968,167 +5041,153 @@ async function renderPodcast(arg) {
   resetScreens();
   let cat, pi;
   try {
-    [cat, pi] = await Promise.all([api("/api/courses").catch(() => ({ active: null, courses: [] })), podIndex()]);
+    [cat, pi] = await Promise.all([api("/api/courses"), podIndex(true)]);
   } catch { return showError(); }
   const all = pi.data.episodes || [];
   podState.episodes = all;
   podState.listens = pi.data.listens || {};
   if (!all.length) {
-    return fill(app, ...appBar("podcast"), crumb("home", t("nav_home")),
-      h("section", { class: "empty-state" }, donkey("resting", 72), h("p", {}, t("pod_none")),
-        h("p", { class: "small muted" }, t("pod_none_how")), h("p", {}, navLink("home", t("nothing_back_home"), null, "secondary"))));
+    return fill(app, ...appBar("podcast"), h("h1", {}, t("pod_eyebrow")),
+      navLink("book", t("pr_go_book"), null, "secondary"));
   }
   // A place kept on this device before the database kept it seeds "in progress" (a zero proves nothing).
   for (const e of all) {
     const local = podStore(e.id);
     if (!podState.listens[e.id] && local && local.rendered === e.rendered && local.t > 5) podSaveListen(e, "progress", local.t);
   }
-  const cache = new Map();
-  const loader = (cid) => {
-    if (!cache.has(cid)) cache.set(cid, api(`/api/courses/${encodeURIComponent(cid)}`).catch(e => { cache.delete(cid); throw e; }));
-    return cache.get(cid);
+  // The Book's order, narrowed to real recordings. A review alone can be a lesson's audio.
+  const lessons = pi.data.lessons || {};
+  const courses = cat.courses.filter(c => lessons[c.id]?.length).map(c => ({
+    ...c, stages: lessons[c.id].length, levels: [...new Set(lessons[c.id].map(st => st.level))],
+  }));
+  const active = courses.find(c => c.active);
+  const titles = new Map(courses.flatMap(c => lessons[c.id].map(st => [lessonArg(c.id, st.id), stageName(st)])));
+  const names = (cid, sid) => titles.get(lessonArg(cid, sid));
+  const personal = all.filter(e => e.kind !== "chapter")
+    .sort((a, b) => (b.date || b.rendered || "").localeCompare(a.date || a.rendered || ""));
+  const other = all.filter(e => e.kind === "chapter" && !names(e.curriculum, e.stage));
+  const named = all.find(e => e.id === arg);
+  const archive = named ? (named.kind !== "chapter" ? "reviews" : other.includes(named) ? "other" : null)
+    : arg === "reviews/" && personal.length ? "reviews" : arg === "other/" && other.length ? "other"
+    : courses.length ? null : personal.length ? "reviews" : "other";
+  const head = h("section", { class: "bk-head cn-head pod-head" }, h("div", {}, h("h1", {}, t("pod_eyebrow"))));
+  const switcher = h("div", { class: "pod-sections", role: "group", "aria-label": t("pod_eyebrow") });
+  const tab = (section, label, n) => {
+    if (!n) return;
+    const link = navLink("podcast", [label, h("span", { class: "num" }, n)], section ? section + "/" : null, "choice");
+    if (section === archive) link.setAttribute("aria-current", "page");
+    switcher.append(link);
   };
-  const byId = new Map(cat.courses.map(c => [c.id, c]));
-  const stageTitles = new Map();  // "course/stage" -> its name, as each course loads
-  const names = (cid, sid) => stageTitles.get(lessonArg(cid, sid))
-    || (byId.has(cid) ? `${courseShort(byId.get(cid))} · ${sid}` : sid);
-  const remember = (data) => { for (const s of data.stages) stageTitles.set(lessonArg(data.curriculum, s.id), stageName(s)); return data; };
-
-  // What to show: a lesson (course, stage, maybe one edition), or one personal episode.
-  let want = null;
-  let picked = null;
-  const fromEpisode = (e) => (e.kind === "chapter" && e.curriculum && byId.has(e.curriculum) && e.stage
-    ? { cid: e.curriculum, stage: e.stage, ep: e.id } : null);
-  const named = arg && !arg.includes("/") ? all.find(e => e.id === arg) : null;
-  if (arg && arg.includes("/")) want = parseLessonArg(arg);
-  else if (named) { want = fromEpisode(named); if (!want) picked = named; }
-  else if (podDock.ep) want = fromEpisode(podDock.ep);
-  if (!want && !picked) want = { cid: cat.active || cat.courses[0]?.id, stage: null };
-  if (want && !byId.has(want.cid)) want = cat.active ? { cid: cat.active, stage: null } : null;
-  let first = null;
-  if (want) {
-    try { first = remember(await loader(want.cid)); } catch { return showError(); }
-    if (!want.stage || !first.stages.some(s => s.id === want.stage)) want.stage = first.current.id;
-  }
-  // the course of every personal review's lessons: loaded quietly, so their links read as lesson names
-  const coverCourses = new Set(all.flatMap(e => (e.covers || []).map(c => c.curriculum_id)).filter(c => byId.has(c)));
-  const namesReady = Promise.all([...coverCourses].map(c => loader(c).then(remember).catch(() => null)));
-
+  tab(null, t("pod_lessons"), titles.size);
+  tab("reviews", t("pod_personal"), personal.length);
+  tab("other", t("pod_other"), other.length);
   const panel = h("section", { class: "cn-panel pod-panel", "aria-live": "polite" });
-  const reviews = h("section", { class: "pod-reviews" });
-  const byDate = h("section", { class: "pod-bydate", hidden: true });
-  const left = h("div", { class: "cn-main" }, panel, reviews, byDate);
+  const rows = entries => h("ul", { class: "pod-review-list" },
+    entries.map(e => podReviewRow(e, names, () => go("podcast", e.id))));
+  const show = body => {
+    fill(app, ...appBar("podcast"), head, switcher.childElementCount > 1 ? switcher : null, body);
+    podSyncButtons();
+  };
 
-  const pickEpisode = (e) => {
-    want = null;
-    picked = e;
-    setScreenArg("podcast", e.id);
-    for (const r of nav.querySelectorAll(".cn-row[aria-current]")) r.removeAttribute("aria-current");
-    drawPersonal(e);
-    panel.querySelector("h2")?.focus({ preventScroll: false });
-  };
-  const drawPersonal = (e) => {
-    fill(panel, ...podEpisodePanel(e, { eyebrow: podPersonalName(e),
-      covers: (e.covers || []).length ? h("div", { class: "pod-covers-block" }, h("p", { class: "small muted" }, t("pod_covers")), podCoverLinks(e, names)) : null })
-      .filter(Boolean));
-    drawReviews(null);
-    // a review was asked for: the others are beside it, by date
-    byDate.hidden = false;
-    dateBtn.setAttribute("aria-expanded", "true");
-    drawByDate();
-  };
-  const drawLesson = (data, stageId, epId = null) => {
-    const course = byId.get(data.curriculum);
-    const st = data.stages.find(s => s.id === stageId);
-    const pod = pi.lesson(data.curriculum, stageId);
-    const ep = pod ? (pod.editions.find(e => e.id === epId) || pod.ep) : null;
-    const eyebrow = `${courseShort(course || { title: data.title, id: data.curriculum })} · ${stageName(st)}`;
-    const bookArg = lessonArg(data.curriculum, stageId);
-    if (ep) fill(panel, ...podEpisodePanel(ep, { eyebrow, bookArg, editions: pod.editions }).filter(Boolean));
-    else {
-      fill(panel,
-        h("p", { class: "eyebrow accent" }, eyebrow),
-        h("h2", { tabindex: "-1" }, st.chapter ? tr(st.chapter.title) : stageName(st)),
-        h("p", { class: "muted" }, t("pod_no_episode")),
-        h("div", { class: "pod-links" }, navLink("book", [icon("book"), t("pod_open_book"), icon("arrow")], bookArg, "tile-link")));
+  if (archive) {
+    const reviews = archive === "reviews";
+    const entries = reviews ? personal : other;
+    const title = reviews ? t("pod_personal") : t("pod_other");
+    if (named) {
+      fill(panel, ...podEpisodePanel(named, {
+        eyebrow: podPersonalName(named),
+        covers: named.covers?.length ? h("div", { class: "pod-covers-block" },
+          h("p", { class: "small muted" }, t("pod_covered_lessons")), podCoverLinks(named, names)) : null,
+      }).filter(Boolean));
+      return show(h("div", { class: "pod-single" },
+        navLink("podcast", ["← ", title], archive + "/", "tile-link"), panel));
     }
-    drawReviews({ cid: data.curriculum, stage: stageId });
-  };
-  const drawReviews = (lesson) => {
-    const list = lesson ? podReviewsFor(lesson.cid, lesson.stage) : [];
-    fill(reviews,
-      h("div", { class: "pod-sec-head" }, h("h2", { id: "pod-reviews-title" }, t("pod_personal")), dateBtn),
-      lesson ? h("p", { class: "small muted" }, t(list.length ? "pod_reviews_lede" : "pod_reviews_none")) : null,
-      list.length ? h("ul", { class: "pod-review-list" }, list.map(e => podReviewRow(e, names, pickEpisode))) : null);
-    podSyncButtons();
-  };
-  const dateBtn = h("button", { type: "button", class: "secondary small-btn", "aria-expanded": "false", "aria-controls": "pod-bydate",
-    onclick: () => {
-      byDate.hidden = !byDate.hidden;
-      dateBtn.setAttribute("aria-expanded", String(!byDate.hidden));
-      if (!byDate.hidden) { drawByDate(); byDate.querySelector("h2")?.focus({ preventScroll: false }); }
-    } }, icon("calendar"), t("pod_by_date"));
-  byDate.id = "pod-bydate";
-  const drawByDate = () => {
-    const personal = all.filter(e => e.kind !== "chapter")
-      .sort((a, b) => (b.date || b.rendered || "").localeCompare(a.date || a.rendered || ""));
-    const known = new Set(cat.courses.map(c => c.id));
-    const orphans = all.filter(e => e.kind === "chapter" && !(e.curriculum && known.has(e.curriculum) && e.stage));
-    fill(byDate,
-      h("h2", { id: "pod-bydate-title", tabindex: "-1" }, t("pod_by_date_title")),
-      personal.length ? h("ul", { class: "pod-review-list" }, personal.map(e => podReviewRow(e, names, pickEpisode)))
-        : h("p", { class: "small muted" }, t("pod_personal_none")),
-      orphans.length ? [h("h3", { class: "pod-sub" }, t("pod_other")),
-        h("ul", { class: "pod-review-list" }, orphans.map(e => podReviewRow(e, names, pickEpisode)))] : null);
-    podSyncButtons();
-  };
+    const list = h("section", { class: "pod-archive" }, h("h2", {}, title));
+    if (reviews) list.append(h("p", { class: "muted small" }, t("pod_review_help")));
+    const kinds = [...new Set(entries.map(e => e.kind))];
+    const group = h("div", { class: "choice-row", role: "group", "aria-label": title });
+    const body = h("div");
+    function filter(kind) {
+      for (const b of group.children) b.setAttribute("aria-pressed", String(b.dataset.kind === kind));
+      fill(body, rows(entries.filter(e => !kind || e.kind === kind)));
+      podSyncButtons();
+    }
+    if (kinds.length > 1) {
+      for (const k of ["", ...kinds]) group.append(h("button", { class: "choice", "data-kind": k,
+        onclick: () => filter(k) }, k ? t("pod_kind_" + k) : t("wd_tab_all")));
+      list.append(group);
+    }
+    list.append(body);
+    filter("");
+    return show(list);
+  }
 
-  const select = async (cid, stage, how) => {
-    const data = await loader(cid).then(remember).catch(() => null);
-    if (!data) return;
-    if (!stage) stage = data.current.id;
-    want = { cid, stage };
-    picked = null;
+  let current;
+  if (active) {
+    try {
+      const data = await api("/api/courses/" + encodeURIComponent(active.id));
+      if (names(active.id, data.current?.id)) current = data.current.id;
+    } catch { /* the recordings can still be browsed */ }
+  }
+  const fallback = active || courses[0];
+  const requested = named || (!arg && all.find(e => e.id === podDock.ep?.id && e.kind === "chapter"));
+  let want = requested ? { cid: requested.curriculum, stage: requested.stage } : parseLessonArg(arg);
+  if (want?.cid === "greek-helper-book") want.cid = "oknos-book";
+  if (!names(want?.cid, want?.stage)) want = { cid: fallback.id, stage: current || lessons[fallback.id][0].id };
+  const linked = h("section", { class: "pod-reviews" });
+  const reviewCount = n => t(n === 1 ? "pod_one_review" : "pod_n_reviews", { n });
+  const draw = (cid, stage, edition) => {
+    const pod = pi.lesson(cid, stage);
+    const reviews = podReviewsFor(cid, stage);
+    const eyebrow = courseShort(courses.find(c => c.id === cid)) + " · " + names(cid, stage);
+    const bookArg = lessonArg(cid, stage);
+    panel.hidden = !pod;
+    linked.hidden = !reviews.length;
+    if (reviews.length) {
+      fill(linked, h("p", { class: "eyebrow accent" }, eyebrow),
+        h("h2", { tabindex: "-1" }, t("pod_personal")), rows(reviews));
+    }
+    if (pod) {
+      const ep = pod.editions.find(e => e.id === edition) || pod.ep;
+      const note = reviews.length ? h("button", { class: "pod-jump", onclick: () => {
+        linked.querySelector("h2").focus({ preventScroll: true });
+        linked.scrollIntoView({ block: "start" });
+      } }, icon("history"), t("pod_this_lesson", { n: reviews.length }), icon("down")) : null;
+      fill(panel, ...podEpisodePanel(ep, { eyebrow, bookArg, editions: pod.editions, note }).filter(Boolean));
+    }
+    podSyncButtons();
+  };
+  const onSelect = async (cid, id, how) => {
+    const stage = id || current;
     setScreenArg("podcast", lessonArg(cid, stage));
-    drawLesson(data, stage);
+    draw(cid, stage);
     const row = await navReveal(nav, cid, stage);
-    if (how === "back" && row) row.scrollIntoView({ block: "nearest" });
-    if (PHONE.matches || how === "back") panel.querySelector("h2")?.focus({ preventScroll: !PHONE.matches });
+    if (how === "back") row?.scrollIntoView({ block: "nearest" });
+    const target = panel.hidden ? linked : panel;
+    target.querySelector("h2")?.focus({ preventScroll: true });
+    if (PHONE.matches || target.getBoundingClientRect().top < 0) target.scrollIntoView({ block: "start" });
   };
   const rowLine = (c, st) => {
-    const pod = pi.lesson(c.id, st.id);
+    const ep = pi.lesson(c.id, st.id)?.ep;
     const n = podReviewsFor(c.id, st.id).length;
-    return [pod ? podStatusSpan(pod.ep) : h("span", {}, t("pod_no_episode_short")),
-      n ? ` · ${t(n === 1 ? "pod_one_review" : "pod_n_reviews", { n })}` : ""];
+    return [ep && podStatusSpan(ep), n ? (ep ? " · " : "") + reviewCount(n) : ""];
   };
-  const rowLead = (c, st) => podStatusIcon(pi.lesson(c.id, st.id)?.ep || null);
   const levelLine = (c, stages) => {
-    const eps = stages.map(s => pi.lesson(c.id, s.id)).filter(Boolean);
-    return eps.length ? t("pod_listened_of", { n: eps.filter(p => podHeard(p.ep).status === "listened").length, total: eps.length })
-      : t("pod_no_episodes");
+    const eps = stages.map(s => pi.lesson(c.id, s.id)?.ep).filter(Boolean);
+    return eps.length ? t("pod_listened_of", { n: eps.filter(ep => podHeard(ep).status === "listened").length, total: eps.length })
+      : reviewCount(new Set(stages.flatMap(st => podReviewsFor(c.id, st.id))).size);
   };
-  const nav = courseNavigator({ cat, loader: (cid) => loader(cid).then(remember), selected: want, rowLine, rowLead, levelLine, onSelect: select });
-  if (want) drawLesson(first, want.stage, want.ep);
-  else drawPersonal(picked);
-  setScreenArg("podcast", arg ?? null);
-
-  const allBtn = h("button", { type: "button", class: "secondary cn-all", onclick: () => {
+  const nav = courseNavigator({
+    cat: { courses, active: current ? active.id : null }, selected: want, onSelect, rowLine, levelLine,
+    loader: cid => ({ stages: lessons[cid].map(st => ({ ...st, state: cid === active?.id && st.id === current ? "current" : "" })) }),
+    rowLead: (c, st) => podStatusIcon(pi.lesson(c.id, st.id)?.ep || null),
+  });
+  head.append(h("button", { type: "button", class: "secondary cn-all", onclick: () => {
     nav.scrollIntoView({ block: "start" });
     nav.querySelector("#cn-tree-title")?.focus({ preventScroll: true });
-  } }, icon("lines"), t("cn_all_courses"));
-  fill(app, ...appBar("podcast"),
-    h("section", { class: "bk-head cn-head" },
-      h("div", { class: "bk-head-text" }, h("p", { class: "eyebrow" }, t("nav_group_study")), h("h1", {}, t("pod_title"))),
-      allBtn),
-    h("div", { class: "cn-layout pod-layout" }, left, nav));
-  podSyncButtons();
-  namesReady.then(() => {
-    // the review links read as lesson names once their courses are in
-    for (const a of app.querySelectorAll(".pod-covers a")) {
-      const p = parseLessonArg(new URLSearchParams(a.search).get("podcast"));
-      if (p?.cid) a.textContent = names(p.cid, p.stage);
-    }
-  });
+  } }, icon("lines"), t("cn_all_courses")));
+  draw(want.cid, want.stage, named?.id);
+  show(h("div", { class: "cn-layout pod-layout" }, h("div", { class: "cn-main" }, panel, linked), nav));
 }
 
 // ---------- the films of the Oknos myth (docs/brand/animations/, served at /films/ by src/oknos/films.py) ----------

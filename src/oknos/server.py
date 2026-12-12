@@ -113,6 +113,7 @@ class SessionIn(BaseModel):
     cards: list[dict] = []  # round: the cards of GET /api/practise/round the learner was shown
     what: str | None = None    # choose: words, verbs, reading, listening, tasks, writing, speaking, review
     stage: str | None = None
+    level: str | None = None
     lemma: str | None = None
     topic: str | None = None
     exam: str | None = None    # exam: one unit's exam tasks at the exam's level (src/oknos/nextstep.py)
@@ -499,7 +500,7 @@ def create_app() -> FastAPI:
                 try:
                     return session.chosen(conn, app.state.catalog, lang, body.what or "words",
                                           max(2, min(60, body.minutes or 10)), body.stage, body.lemma, body.topic,
-                                          has_voice=body.has_voice)
+                                          has_voice=body.has_voice, level=body.level)
                 except ValueError as e:
                     raise HTTPException(422, str(e))
             if body.kind == "exam":
@@ -765,22 +766,24 @@ def create_app() -> FastAPI:
         return out | {"preview": True, "active": act is not None and act.id == cur.id, "course_title": cur.title.model_dump()}
 
     @app.get("/api/practise")
-    def get_practise(stage: str | None = None):
+    def get_practise(stage: str | None = None, level: str | None = None):
         """How many cards each practice choice has waiting (the Practise screen's tiles)."""
         conn = db.open_db()
         try:
-            return session.choice_counts(conn, app.state.catalog, _lang(read_profile()), stage)
+            return session.choice_counts(conn, app.state.catalog, _lang(read_profile()), stage, level)
         finally:
             conn.close()
 
     @app.get("/api/practise/round")
-    def get_round(keys: str | None = None, has_voice: bool = False):
+    def get_round(keys: str | None = None, has_voice: bool = False,
+                  stage: str | None = None, level: str | None = None):
         """Practise's quick round: up to five questions to answer at once. Read-only: the session is
         opened by the first answer (POST /api/session, kind "round"). keys=a,b: a retry of exactly those."""
         conn = db.open_db()
         try:
             return session.round_preview(conn, app.state.catalog, _lang(read_profile()), has_voice,
-                                         [k for k in keys.split(",") if k] if keys is not None else None)
+                                         [k for k in keys.split(",") if k] if keys is not None else None,
+                                         stage=stage, level=level)
         finally:
             conn.close()
 
@@ -1491,7 +1494,8 @@ def create_app() -> FastAPI:
         # A chapter episode whose script names no course belongs to the one course that has its stage;
         # with two such courses (b1-bridge) it stays unplaced rather than guessed.
         owners: dict[str, list[str]] = {}
-        for c in curriculum.usable(app.state.catalog).values():
+        courses = curriculum.usable(app.state.catalog)
+        for c in courses.values():
             for s in c.stages:
                 owners.setdefault(s.id, []).append(c.id)
         for m in episodes:
@@ -1500,6 +1504,17 @@ def create_app() -> FastAPI:
             # a review's lessons: only those a course here still has (a course gone, a lesson renamed: no link)
             m["covers"] = [c for c in m.get("covers") or [] if isinstance(c, dict)
                            and c.get("curriculum_id") in owners.get(c.get("stage_id"), [])]
+        # Include only lessons with a playable chapter or a linked recording. Keep course order
+        # and lesson titles from the catalogue, even for an inactive course.
+        playable = {(e.get("curriculum"), e.get("stage")) for e in episodes if e["kind"] == "chapter"}
+        playable.update((c["curriculum_id"], c["stage_id"]) for e in episodes if e["kind"] != "chapter"
+                        for c in e["covers"])
+        lessons = {}
+        for cid, course in courses.items():
+            rows = [{"id": s.id, "level": s.level, "title": s.title.model_dump()} for s in course.stages
+                    if (cid, s.id) in playable]
+            if rows:
+                lessons[cid] = rows
         stages: dict[str, str] = {}
         for m in reversed(episodes):  # oldest first: the newest episode in the learner's language wins
             if m.get("kind") == "chapter" and m.get("stage") and (m["lang"] == lang or m["stage"] not in stages):
@@ -1511,7 +1526,7 @@ def create_app() -> FastAPI:
             conn.close()
         # what was listened to, against each episode's current rendering (phone and computer agree)
         mine = {m["id"]: listens.status(heard[m["id"]], m.get("rendered")) for m in episodes if m["id"] in heard}
-        return {"episodes": episodes, "lang": lang, "by_stage": stages, "listens": mine}
+        return {"episodes": episodes, "lang": lang, "by_stage": stages, "listens": mine, "lessons": lessons}
 
     @app.post("/api/podcasts/{pid}/listen")
     def podcast_listen(pid: str, body: ListenIn):
