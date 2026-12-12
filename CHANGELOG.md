@@ -6,21 +6,24 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-12
+
+The redesign release. Every screen you study from now follows the course: the Book, Podcast, Words and Verbs screens show the same tree of courses, levels and lessons, and you can look into any course without switching to it. Practise asks what you want before it starts, Verbs has a speaker on every form and the book's full tables, Progress lets you explore a week day by day, and Podcast knows what you have listened to, on the phone and the computer alike, with your own reviews beside the lessons they rehearse. Practise, Words, Verbs and Podcast were redesigned and built by a designer model (Codex, gpt-6.3-astra) from the learner's own complaints, then tested screen by screen.
+
 ### Changed
 
-- **Practise, Verbs, Words and Progress redesign** (stream 2 of the 2026-12 UI redesign):
-  - **Choose before you practise.** Pick a level or lesson, then a quick round or a timed activity. Only available choices appear. Questions wait for Start. Quick rounds still let you retry just the misses.
-  - **Find words by lesson.** Browse the Book tree or a level, search Greek or meanings and hear individual words. Extra level vocabulary has its own heading. Check the exact words before starting practice.
-  - **Verb forms fit the phone.** Browse by level and lesson or search by verb or form. See the full learned count, choose a tense and hear each available form. The book’s verified teaching tables fill gaps in practice cards. Check the forms you want to practise before starting.
-  - **Progress, to explore.** This week or last week at the top: minutes, answers and the share right, then a button per day with its bar (minutes, answers or right %); a day shows what you did, "reading only", "no study" or nothing yet. Beside it, **Missed most** practises exactly the items it shows (each one can be tried or heard on its own; with none open, the current lesson). Then your current lesson and its next step, and the evidence folded into rows: reviews coming (with "Review now"), words and verbs, right answers by area (each opens its numbers and a practice for it), exam readiness, and all time. The six-month calendar and the week-by-week chart are under "Compare weeks", with a list of the weeks to pick one.
-  - **"Learned" is one number:** words learned are those secure or known (a review interval of six days or more) on Home, Words and Progress alike; before, Home and Progress counted every word answered once.
-- **The Book screen is one course navigator** (the UI redesign, §1). Every course (the Oknos book, Oknos B1, Oknos B2, the shorter open course) is on the Book screen as a tree of courses, levels and lessons that fold and unfold, the current level too, with "Collapse all" and "Back to current lesson". The lesson you pick sits beside the list (on a phone, above it) with its next step, goal, pictures and progress. Looking at another course changes nothing: its chapters open as a read-only preview, and only "Study this course" switches. `?book` and `?lesson=` links keep working.
-- **Podcast shows playable lessons and your own reviews.** Jump from an episode to its related reviews or open the full list and filter by daily or weekly recordings. On phones, each lesson link in a review has its own row clear of chat. Listening status still follows you across devices. The player shows the text that goes with the recording.
+- **The Book screen is one course navigator.** Every course (the Oknos book, Oknos B1, Oknos B2, the shorter open course) is on the Book screen as a tree of courses, levels and lessons that fold and unfold, the current level too, with "Collapse all" and "Back to current lesson". The lesson you pick sits beside the list (on a phone, above it) with its next step, goal, pictures and progress. Looking at another course changes nothing: its chapters open as a read-only preview, and only "Study this course" switches. `?book` and `?lesson=` links keep working.
+- **Practise: choose, then start.** Pick a level or a lesson, then a quick round or a timed activity (words, verbs, reading, listening, your mistakes); only choices that have something in them appear, and no question shows until you press Start. A quick round still gives feedback in place and ends with a retry of exactly the ones you missed; "Show answer" counts as needing another try, never as right. Practise never ends empty: with nothing due and nothing missed, "My mistakes and reviews" goes over what you have seen before, and with nothing at all to practise the screen says which chapter opens the first exercises.
+- **Words, by lesson.** Browse the course's tree or a level, or search Greek or meanings (accents and final sigma do not matter, so γιατρος finds ο/η γιατρός), and hear each word. The extra practice pool has its own heading and no longer swells a lesson's count. A word opens its details in place; before practising, you see the exact words and confirm.
+- **Verbs, redesigned.** Choose a verb from the course → level → lesson tree (each verb under the lesson that opens it) or search by verb, meaning or form; then one tense at a time, a row per person with the pronoun, the form, its state and a speaker, fitting the phone. The learned-forms count is shown in full. The forms the book teaches in a table show even where no practice card has them yet ("From the book"), kept only where the practice cards confirm them, so no form is ever made up. Practising shows the forms first and starts only on your yes.
+- **Progress, to explore.** This week or last week at the top: minutes, answers and the share right, then a button per day with its bar; a day shows what you did, "reading only", "no study" or nothing yet. Beside it, **Missed most** practises exactly the items it shows. Then your current lesson and its next step, and the evidence folded into rows: reviews coming, words and verbs, right answers by area, exam readiness, and all time. The six-month calendar and the week-by-week chart are under "Compare weeks".
+- **"Learned" is one number:** words learned are those secure or known (a review interval of six days or more) on Home, Words and Progress alike; before, Home and Progress counted every word answered once.
+- **Podcast uses the same course tree, and knows what you have listened to.** Only lessons with an episode or a review are listed. Each episode opens beside the tree with Play or Resume and its text. Every episode is Listened, In progress or Unplayed, with "Mark listened" and "Mark unplayed" (with Undo); this is kept in the app's database, so the phone and the computer agree. Playing an episode to its end marks it listened; jumping to the end does not. Listening never counts as practice.
+- **Your own reviews sit beside the lessons they cover.** A daily or weekly review shows under every lesson whose words it rehearses, the tree says how many a lesson has, and a "Your own reviews" tab lists them all, newest first, with Daily and Weekly filters and a link to each lesson (each on its own row on a phone). The link comes from the words the episode really uses: `oknos podcast material` names each word's lesson, the script lists the words it uses (`items`), and `oknos podcast covers <id> --write` turns them into `covers`; a scheduled prep does this itself. For older reviews, `oknos podcast covers all --backfill --write` links only what is certain.
 
 ### Fixed
 
 - **Podcast finds older recordings.** Episodes and review links using the old book ID now match their lessons. A local draft without audio leaves the shipped recording available. Courses without recordings stay out of Podcast.
-
 - **No more windows flashing during a scheduled prep.** On Windows, every ffmpeg call of a podcast or voice render opened a console window for a moment, because a scheduled run has no window of its own to lend it; ffmpeg and `claude --version` now start hidden.
 
 ## [0.7.0] - 2026-12-09
@@ -192,7 +195,8 @@ The first versioned release. It gathers what arrived after the repository went p
 - Exam mode (phase 5): the exam blueprints, readiness per unit against each exam's real pass rule, coverage, and timed mock exams.
 - Progression (phase 5b): a curriculum the learner moves through, and screens to see and choose what to practise.
 
-[Unreleased]: https://github.com/soulipaco/oknos/compare/v0.7.0...HEAD
+[Unreleased]: https://github.com/soulipaco/oknos/compare/v0.8.0...HEAD
+[0.8.0]: https://github.com/soulipaco/oknos/compare/v0.7.0...v0.8.0
 [0.7.0]: https://github.com/soulipaco/oknos/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/soulipaco/oknos/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/soulipaco/oknos/releases/tag/v0.5.0
