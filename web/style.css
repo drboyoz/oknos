@@ -1176,12 +1176,12 @@ main:has(.vb-layout) { max-width: 1040px; }
 .vb-lemma[aria-current="true"] { background: var(--accent-soft); }
 .vb-lemma:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 @media (hover: hover) { .vb-lemma:hover { background: var(--tint); } .vb-lemma[aria-current="true"]:hover { background: var(--accent-soft); } }
-.vb-lemma-text { display: grid; gap: 1px; min-width: 0; }
+.vb-lemma-text { display: grid; gap: 1px; min-width: 0; overflow-wrap: anywhere; }
 .vb-lemma-text strong { font-family: var(--font-greek); font-weight: 500; font-size: var(--t-lg); }
-.vb-lemma-text .small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.vb-lesson > summary { padding: var(--s2) var(--s1) var(--s2) var(--s6); }
+.vb-lesson[open] > summary { color: var(--accent); }
 .vb-lock { width: 36px; height: 36px; display: grid; place-items: center; color: var(--muted); }
 .vb-lock .icon { width: 16px; height: 16px; }
-.vb-later summary { min-height: 44px; display: flex; align-items: center; padding: 0 12px; cursor: pointer; font-weight: 600; font-size: var(--t-sm); }
 .vb-panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: 22px; display: grid; gap: 14px; min-width: 0; }
 .vb-panel-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; }
 .vb-panel-head p { margin: 2px 0 0; }
@@ -1215,7 +1215,7 @@ main:has(.vb-layout) { max-width: 1040px; }
 @media (max-width: 760px) {
   .vb-layout { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .vb-picker { position: static; }
-  .vb-list { max-height: min(45dvh, 360px); }
+  .vb-list { max-height: min(56dvh, 480px); }
   .vb-panel { padding: var(--s3); gap: var(--s2); }
   .vb-panel > .primary { justify-self: start; }
   .vb-panel-head { gap: var(--s2); align-items: center; }
@@ -1462,6 +1462,15 @@ a.film-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2p
 .pod-review-foot .pod-play { min-height: 44px; }
 .pod-covers { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; }
 .pod-covers a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 760px) {
+  .pod-archive .pod-covers { flex-basis: 100%; display: grid; grid-template-columns: minmax(0, 1fr); overflow-wrap: anywhere; }
+  /* Keep the whole link, including its tap target, clear of the floating chat button. */
+  body:has(.chat-launcher:not([hidden])) .pod-archive .pod-covers { padding-right: calc(var(--s8) + env(safe-area-inset-right, 0px)); }
+}
+@media (min-width: 641px) and (max-width: 760px) {
+  /* The launcher also shows its label at this width. */
+  body:has(.chat-launcher:not([hidden])) .pod-archive .pod-covers { padding-right: calc(2 * var(--s8)); }
+}
 .pod-covers-block p { margin: 0; }
 .pod-dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: var(--surface); border-top: 1px solid var(--line);
   box-shadow: var(--e-1);

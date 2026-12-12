@@ -2234,7 +2234,7 @@ function lessonRing(st, i, size = 40) {
   return ropeRing(frac, st.state === "done" ? "✓" : ringLabel(stageName(st), i + 1), size);
 }
 
-function courseNavigator({ cat, loader, selected, rowLine, levelLine, onSelect, label, rowLead = (c, st, i) => lessonRing(st, i) }) {
+function courseNavigator({ cat, loader, selected, rowLine, levelLine, onSelect, label, lessonBranch, rowLead = (c, st, i) => lessonRing(st, i) }) {
   // The tree. `loader(cid)` gives a course's summary (a promise); `rowLine(course, st)` the quiet line
   // under a lesson; `levelLine(course, stages)` the count beside a level; `onSelect(cid, stage, how)`.
   const stored = navOpenStore();
@@ -2267,6 +2267,7 @@ function courseNavigator({ cat, loader, selected, rowLine, levelLine, onSelect, 
         h("summary", {}, icon("down"), h("span", { class: "cn-level-name" }, levelName(g.level, single)), count),
         h("ol", { class: "cn-lessons" }, g.items.map(([st, i]) => {
           const here = !!selected && selected.cid === c.id && selected.stage === st.id;
+          if (lessonBranch) return h("li", {}, lessonBranch(st, here));
           const row = h("button", { type: "button", class: `cn-row ${st.state}`, "data-cid": c.id, "data-stage": st.id,
             "aria-current": here ? "true" : null, onclick: () => onSelect(c.id, st.id, "row") },
             rowLead(c, st, i),
@@ -2300,11 +2301,14 @@ function courseNavigator({ cat, loader, selected, rowLine, levelLine, onSelect, 
   });
 
   const collapse = h("button", { type: "button", class: "link-button cn-collapse", onclick: () => {
-    for (const d of nav.querySelectorAll("details")) { d.open = false; navOpenSave(d.dataset.key, false); }
+    for (const d of nav.querySelectorAll("details")) {
+      d.open = false;
+      if (d.dataset.key) navOpenSave(d.dataset.key, false);
+    }
   } }, t("cn_collapse_all"));
   const back = cat.active ? h("button", { type: "button", class: "secondary small-btn cn-back",
     onclick: () => onSelect(cat.active, null, "back") }, icon("target"), t("cn_back_current")) : null;
-  nav.append(h("div", { class: "cn-tree-head" }, h("h2", { id: "cn-tree-title", tabindex: "-1" }, label || t("bk_courses")), collapse),
+  fill(nav, h("div", { class: "cn-tree-head" }, h("h2", { id: "cn-tree-title", tabindex: "-1" }, label || t("bk_courses")), collapse),
     back, h("div", { class: "cn-courses" }, courses));
   return nav;
 }
@@ -3090,8 +3094,9 @@ async function renderVerbs(arg) {
   // a row per person with its state and a speaker; "practise these" sends the forms shown. The forms the book
   // teaches in a table come too (src/oknos/paradigms.py), even without a card of their own ("reference").
   resetScreens();
-  let data;
-  try { data = await api("/api/verbs"); } catch { return showError(); }
+  let data, course;
+  try { [data, course] = await Promise.all([api("/api/verbs"), api("/api/curriculum")]); }
+  catch { return showError(); }
   const stages = data.stages || [];
   const verbs = data.verbs.filter(v => Object.values(v.paradigm).some(rows => rows.length));
   const forms = v => Object.values(v.paradigm).flat();
@@ -3104,20 +3109,31 @@ async function renderVerbs(arg) {
   const cap = (x) => x ? x.charAt(0).toLocaleUpperCase(LOCALE()) + x.slice(1) : x;
   let tense = null;
   const q = { text: "" };
-  const list = h("div", { class: "vb-list", role: "list", "aria-label": t("vb_list") });
+  const list = h("div", { class: "vb-list" });
   const panel = h("section", { class: "vb-panel", "aria-live": "polite" });
   const picker = h("details", { class: "vb-picker", open: !PHONE.matches || !sel },
     h("summary", {}, icon("verb"), t("vb_list"), icon("down")));
-  const stageLabel = (idx) => stages[idx] ? stageName(stages[idx]) : null;
+  // List a verb once, where its first practice forms unlock. Later tenses stay with it.
+  const groups = new Map();
+  for (const v of verbs) {
+    const id = stages[v.first_stage]?.id;
+    if (!groups.has(id)) groups.set(id, []);
+    groups.get(id).push(v);
+  }
+  const lessons = (course?.stages || []).filter(st => groups.has(st.id));
+  const count = n => t(n === 1 ? "vb_count_one" : "vb_count", { n: intl(n) });
 
   function lemmaButton(v) {
     const drills = available(v).filter(r => r.keys.length);
     const known = drills.filter(r => r.status === "learned").length;
-    const sub = [v.meaning, drills.length ? t("v_known", { n: known, total: drills.length }) : stageLabel(v.first_stage)].filter(Boolean).join(" · ");
-    return h("div", { role: "listitem" }, h("button", { type: "button", class: "vb-lemma", "aria-current": v === sel ? "true" : null,
+    const progress = drills.length ? t("v_known", { n: known, total: drills.length })
+      : q.text && stages[v.first_stage] ? stageName(stages[v.first_stage]) : null;
+    return h("li", {}, h("button", { type: "button", class: "vb-lemma", "aria-current": v === sel ? "true" : null,
       onclick: () => choose(v) },
       available(v).length ? ropeRing(known / (drills.length || 1), "", 36) : h("span", { class: "vb-lock" }, icon("lock")),
-      h("span", { class: "vb-lemma-text" }, h("strong", { lang: "el" }, v.lemma), h("span", { class: "small muted" }, sub)),
+      h("span", { class: "vb-lemma-text" }, h("strong", { lang: "el" }, v.lemma),
+        v.meaning && h("span", { class: "small muted" }, v.meaning),
+        progress && h("span", { class: "small muted" }, progress)),
       icon("arrow")));
   }
 
@@ -3128,13 +3144,33 @@ async function renderVerbs(arg) {
       || available(v).some(x => foldText(x.form).includes(f));
   }
 
+  function verbList(items) {
+    return h("ul", { class: "cn-lessons", "aria-label": t("vb_list") }, items.map(lemmaButton));
+  }
+
   function paintList() {
-    const shown = open.filter(matches), hidden = later.filter(matches);
-    fill(list,
-      ...shown.map(lemmaButton),
-      !shown.length && !hidden.length ? h("p", { class: "small muted" }, t("vb_no_match")) : null,
-      hidden.length ? h("details", { class: "vb-later", open: !!q.text || hidden.includes(sel) || !open.length },
-        h("summary", {}, t("v_group_later", { n: hidden.length })), hidden.map(lemmaButton)) : null);
+    list.scrollTop = 0;
+    if (q.text) {
+      const results = [...open, ...later].filter(matches);
+      return fill(list, results.length ? verbList(results) : h("p", { class: "small muted" }, t("vb_no_match")));
+    }
+    const cid = course?.curriculum;
+    const levels = [...new Set(lessons.map(st => st.level))];
+    const stage = stages[sel?.first_stage]?.id || lessons[0]?.id;
+    const tree = lessons.length ? courseNavigator({
+      cat: { courses: [{ id: cid, title: course.title, active: true, levels, stages: lessons.length }] },
+      loader: () => ({ stages: lessons }), selected: { cid, stage }, label: t("study_lessons"),
+      levelLine: (_, rows) => count(rows.reduce((n, st) => n + groups.get(st.id).length, 0)),
+      lessonBranch: (st, here) => {
+        const items = groups.get(st.id);
+        return h("details", { class: "vb-lesson", open: here },
+          h("summary", {}, icon("down"), h("span", { class: "cn-level-name" }, stageName(st)),
+            h("span", { class: "small muted cn-count" }, count(items.length))),
+          verbList(items));
+      },
+    }) : null;
+    const other = groups.get(undefined);
+    fill(list, tree, other ? h("section", {}, h("h3", { class: "eyebrow" }, t("v_group_none")), verbList(other)) : null);
   }
 
   function choose(v) {
