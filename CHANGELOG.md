@@ -6,6 +6,10 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ## [Unreleased]
 
+### Fixed
+
+- **The demo learner's week looks real.** Its first tries at the exam-format tasks were all answered on the day it was made, at 40 seconds each, so the public demo and the README's pictures showed about 650 minutes this week against a plan of 120. They are now spread over its past study days, a short session each evening at 6 to 30 seconds an answer: about 20 minutes a day, 121 this week (`scripts/demo_learner.py`).
+
 ## [0.8.0] - 2026-12-12
 
 The redesign release. Every screen you study from now follows the course: the Book, Podcast, Words and Verbs screens show the same tree of courses, levels and lessons, and you can look into any course without switching to it. Practise asks what you want before it starts, Verbs has a speaker on every form and the book's full tables, Progress lets you explore a week day by day, and Podcast knows what you have listened to, on the phone and the computer alike, with your own reviews beside the lessons they rehearse. Practise, Words, Verbs and Podcast were redesigned and built by a designer model (Codex, gpt-6.3-astra) from the learner's own complaints, then tested screen by screen.

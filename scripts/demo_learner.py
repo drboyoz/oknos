@@ -72,20 +72,57 @@ def post(base: str, path: str, body: dict) -> dict:
 
 
 def answer_exam_items(base: str) -> None:
-    """The demo learner's first tries at the demo coach items, through the app, about half right."""
+    """The demo learner's first tries at the demo coach items, through the app, about half right.
+
+    They are spread over the simulated study days, a small session each evening, at a realistic pace
+    (6 to 30 seconds an answer, as scripts/simulate.py): answered all at once today, at 40 seconds each,
+    they made "this week" on Home and Progress about 650 minutes against a plan of 120 (fixed 2026-12-12).
+    """
     sys.path.insert(0, str(ROOT / "tests"))
-    from oknos import packs
+    from oknos import db, packs
     from test_scheduler import _answer  # the same right/wrong helper the tests and simulate.py use
     catalog = packs.load_all()
     keys = sorted(k for k in catalog.items if k.startswith("demo-coach/"))
-    rng = random.Random(7)
-    s = post(base, "/api/session", {"kind": "practice", "items": keys, "ui_lang": "en"})
-    for card in s["cards"]:
-        item = catalog.items[card["item_key"]][1]
-        post(base, "/api/attempt", {"session_id": s["session_id"], "item_key": card["item_key"], "card": card,
-                                    "response": _answer(card, item, rng.random() < 0.5), "latency_ms": 40000})
-    post(base, f"/api/session/{s['session_id']}/end", {})
-    log(f"answered {len(s['cards'])} exam-format items")
+    rng, pace = random.Random(7), random.Random(8)
+    conn = db.open_db()
+    days = study_days(conn) or [date.today()]
+    done = 0
+    for n, day in enumerate(days):
+        chunk = keys[n::len(days)]
+        if not chunk:
+            continue
+        s = post(base, "/api/session", {"kind": "practice", "items": chunk, "ui_lang": "en"})
+        for card in s["cards"]:
+            item = catalog.items[card["item_key"]][1]
+            post(base, "/api/attempt", {"session_id": s["session_id"], "item_key": card["item_key"], "card": card,
+                                        "response": _answer(card, item, rng.random() < 0.5), "latency_ms": 20000})
+        post(base, f"/api/session/{s['session_id']}/end", {})
+        move_session(conn, s["session_id"], day, pace)
+        done += len(s["cards"])
+    conn.close()
+    log(f"answered {done} exam-format items over {len(days)} days")
+
+
+def study_days(conn) -> list[date]:
+    """The days before today with simulated practice, oldest first."""
+    today = date.today().isoformat()
+    return [date.fromisoformat(r[0]) for r in conn.execute(
+        "SELECT DISTINCT substr(ts, 1, 10) FROM attempts WHERE substr(ts, 1, 10) < ? ORDER BY 1", (today,))]
+
+
+def move_session(conn, session_id: int, day: date, rng: random.Random) -> None:
+    """Move a session and its answers to that day's evening, each answer taking 6 to 30 seconds."""
+    from datetime import datetime, timedelta
+    at = datetime(day.year, day.month, day.day, 19, 0).astimezone()
+    stamp = lambda t: t.isoformat(timespec="seconds")  # noqa: E731, db.now()'s format
+    with conn:
+        conn.execute("UPDATE sessions SET started_at = ? WHERE id = ?", (stamp(at), session_id))
+        for (attempt_id,) in conn.execute("SELECT id FROM attempts WHERE session_id = ? ORDER BY id",
+                                          (session_id,)).fetchall():
+            ms = rng.randint(6000, 30000)
+            at += timedelta(milliseconds=ms)
+            conn.execute("UPDATE attempts SET ts = ?, latency_ms = ? WHERE id = ?", (stamp(at), ms, attempt_id))
+        conn.execute("UPDATE sessions SET ended_at = ? WHERE id = ?", (stamp(at), session_id))
 
 
 def start_app(folder: Path, port: int) -> subprocess.Popen:
