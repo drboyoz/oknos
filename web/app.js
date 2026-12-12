@@ -625,16 +625,23 @@ function ropeStrands({ segs }, upto, strokeW, gap, box) {
     + `<path mask="url(#${id})" d="${pick(false)}"/><path d="${pick(true)}"/></g>`;
 }
 
+function ropeUpto(frac, count) {
+  // How much of a rope is plaited: floored, so 99.x% never draws as whole (one rule for every learned share,
+  // 2026-12-12), and anything above nothing shows at least one twist.
+  if (!(frac > 0)) return 0;
+  return Math.min(count, Math.max(1, Math.floor(frac * count + 1e-9)));
+}
+
 function ropeBar(done, total, cls = "") {
   // Progress as a plaited rope: plaited as far as you have got, a faint dotted line after (the brand's "session bar").
   const frac = total ? Math.min(1, done / total) : 1;
   const width = 600, rope = ropeSegments("line", { width });
-  const upto = frac > 0 ? Math.max(1, Math.round(frac * rope.count)) : 0;
+  const upto = ropeUpto(frac, rope.count);
   const end = width * upto / rope.count;
   const rest = upto < rope.count
     ? `<path d="M${fmt(upto ? end + 8 : 0)} 0 H${width}" style="stroke:var(--line)" stroke-width="3.4" stroke-dasharray="1 9" stroke-linecap="round"/>`
     : "";
-  const pct = Math.round(frac * 100);
+  const pct = Math.floor(frac * 100 + 1e-9);
   return svgEl(`<svg class="rope-bar ${cls}" viewBox="-6 -10 ${width + 12} 20" preserveAspectRatio="xMinYMid meet" `
     + `role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}">`
     + rest + (upto ? ropeStrands(rope, upto, 4.6, 1.6, [-6, -10, width + 12, 20]) : "") + `</svg>`);
@@ -643,7 +650,7 @@ function ropeBar(done, total, cls = "") {
 function ropeRing(frac, label = "", size = 36) {
   // A stage's ring: it closes as the stage is learned. The label (the lesson's number) sits inside.
   const rope = ropeSegments("ring", { n: 5, a: 5, steps: 8 });
-  const upto = Math.round(Math.min(1, Math.max(0, frac)) * rope.count);
+  const upto = ropeUpto(Math.min(1, frac), rope.count);
   const dotted = `<circle cx="50" cy="50" r="32" fill="none" style="stroke:var(--line)" stroke-width="5" stroke-dasharray="1.5 9" stroke-linecap="round"/>`;
   const text = label === "" ? "" : `<text x="50" y="62" text-anchor="middle" font-size="34" font-weight="700" style="fill:var(--accent)">${label}</text>`;
   return svgEl(`<svg class="ring" width="${size}" height="${size}" viewBox="0 0 100 100" aria-hidden="true">`
@@ -2232,7 +2239,7 @@ function parseLessonArg(arg) {
 function lessonRing(st, i, size = 40) {
   // It fills by the words and forms learned (secure + known, as Words counts them); the check only at all
   // learned. A lesson passed (state "done", the gate to the next one) may still be short of that.
-  const frac = st.complete ? 1 : st.core ? st.share : 0;
+  const frac = st.complete ? 1 : st.core ? st.learned / st.core : 0;
   return ropeRing(frac, st.complete ? "✓" : ringLabel(stageName(st), i + 1), size);
 }
 
@@ -2433,7 +2440,7 @@ async function renderBook(arg) {
 
 function bookRowLine(st, active) {
   const ch = st.chapter;
-  if (st.state === "done") return st.complete ? t("cn_row_done") : t("bk_done", { pct: Math.floor(100 * st.share) });
+  if (st.state === "done") return st.complete ? t("cn_row_done") : t("bk_done", { pct: Math.floor(100 * st.learned / st.core) });
   if (st.state === "current") return active ? t("cn_row_current") : t("cn_row_next");
   if (st.state === "optional") return ch && !ch.read ? t("bk_optional_read", { minutes: ch.minutes }) : t("bk_optional");
   if (ch?.read) return t("bk_read_ahead_done");
