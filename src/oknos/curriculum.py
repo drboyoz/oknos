@@ -410,17 +410,22 @@ def progress(conn: sqlite3.Connection, catalog: Catalog, cur: Curriculum | None 
         if s.review_of:
             for r in s.review_of:
                 keys += per[cur.index(r)]["core"]
-        learned = sum(1 for k in keys if k in states and states[k].reps >= 1)
+        # Two counts (2026-12-12): `answered` (answered right at least once) is what mastery and the gate to the
+        # next lesson are built on; `learned` (secure + known, `session.status_of`, as Words and Progress count)
+        # is what rings, checkmarks and "N of M learned" show. A lesson can be passed and not yet all learned.
+        answered = sum(1 for k in keys if k in states and states[k].reps >= 1)
         secure = sum(1 for k in keys if k in states and states[k].interval_days >= SECURE_DAYS)
+        learned = secure
         tried = sum(1 for k in keys if k in seen)
+        answered_share = answered / len(keys) if keys else 1.0
         share = learned / len(keys) if keys else 1.0
-        mastered_now = bool(keys) and share >= MASTERY
+        mastered_now = bool(keys) and answered_share >= MASTERY
         done = s.id in passed or mastered_now or not keys
         if record and mastered_now and s.id not in passed and current is None:
             try:
                 with conn:
                     conn.execute("INSERT INTO stage_checks(curriculum, stage, session_id, started_at, finished_at, score, passed) "
-                                 "VALUES (?, ?, NULL, ?, ?, ?, 1)", (cur.id, s.id, db.now(), db.now(), round(share, 3)))
+                                 "VALUES (?, ?, NULL, ?, ?, ?, 1)", (cur.id, s.id, db.now(), db.now(), round(answered_share, 3)))
                 passed.add(s.id)
             except sqlite3.OperationalError:
                 pass
@@ -438,7 +443,8 @@ def progress(conn: sqlite3.Connection, catalog: Catalog, cur: Curriculum | None 
                        "words": sum(1 for k in per[i]["core"] if isinstance(catalog.items[k][1], VocabItem)),
                        "forms": sum(1 for k in per[i]["core"] if isinstance(catalog.items[k][1], FormItem)),
                        "tasks": per[i]["other"], "extra_from_pool": per[i]["pool"], "core": len(keys), "learned": learned, "secure": secure, "tried": tried,
-                       "share": round(share, 3), "passed_check": s.id in passed, "mastered": done,
+                       "share": round(share, 3), "answered": answered, "answered_share": round(answered_share, 3),
+                       "passed_check": s.id in passed, "mastered": done,
                        "can_do": [c.model_dump() for c in s.can_do]})
         if current is None and not done and not s.optional:
             current = i
@@ -450,6 +456,8 @@ def progress(conn: sqlite3.Connection, catalog: Catalog, cur: Curriculum | None 
             st["state"] = "done" if st["mastered"] else "optional" if st["order"] < current else "locked"
         else:
             st["state"] = "done" if st["order"] < current else "current" if st["order"] == current else "locked"
+        # the checkmark: every word and form learned; a lesson with none is complete once passed
+        st["complete"] = st["learned"] == st["core"] if st["core"] else st["state"] == "done"
     # a stage reached but not yet mastered stays "current"; earlier stages may be mastered ahead of time
     return Progress(curriculum=cur, current=current, stages=stages, assigned=assigned, pooled=pooled, taught=taught)
 

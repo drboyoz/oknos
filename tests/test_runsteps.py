@@ -27,7 +27,7 @@ def test_a_skill_gets_only_its_sections():
     assert len(out["recent_wrong"]) == 15
     full = {s["id"] for s in out["curriculum"]["stages"] if "can_do" in s}
     assert full == {"lesson-03", "lesson-04"}                       # the current stage and the one ahead, in full
-    assert out["curriculum"]["stages"][0] == {"id": "lesson-01", "level": "A1", "share": 0.5, "mastered": None,
+    assert out["curriculum"]["stages"][0] == {"id": "lesson-01", "level": "A1", "share": 0.5, "answered_share": None, "mastered": None,
                                               "passed_check": None, "read": True}
     assert report.for_skill(data, "write-chapter") is data          # a skill without a digest reads everything
 

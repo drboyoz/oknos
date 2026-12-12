@@ -6,6 +6,10 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ## [Unreleased]
 
+### Changed
+
+- **Lesson rings show what you have learned.** A lesson's ring, its checkmark and "N of M words and forms learned" now count the words and forms you have learned (secure or known, as Words counts them), not those answered right once; the check appears only when all of them are learned, so a ring may stay short of full after you have moved on. The next lesson still opens as before (80% answered right, or the lesson check), and a lesson you have reached never closes again. On the Book screen, a lesson passed but not fully learned reads "Done · N% learned".
+
 ### Fixed
 
 - **The demo learner's week looks real.** Its first tries at the exam-format tasks were all answered on the day it was made, at 40 seconds each, so the public demo and the README's pictures showed about 650 minutes this week against a plan of 120. They are now spread over its past study days, a short session each evening at 6 to 30 seconds an answer: about 20 minutes a day, 121 this week (`scripts/demo_learner.py`).

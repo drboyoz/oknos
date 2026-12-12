@@ -2230,8 +2230,10 @@ function parseLessonArg(arg) {
 }
 
 function lessonRing(st, i, size = 40) {
-  const frac = st.state === "done" ? 1 : st.core && st.state !== "locked" ? st.share : 0;
-  return ropeRing(frac, st.state === "done" ? "✓" : ringLabel(stageName(st), i + 1), size);
+  // It fills by the words and forms learned (secure + known, as Words counts them); the check only at all
+  // learned. A lesson passed (state "done", the gate to the next one) may still be short of that.
+  const frac = st.complete ? 1 : st.core ? st.share : 0;
+  return ropeRing(frac, st.complete ? "✓" : ringLabel(stageName(st), i + 1), size);
 }
 
 function courseNavigator({ cat, loader, selected, rowLine, levelLine, onSelect, label, lessonBranch, rowLead = (c, st, i) => lessonRing(st, i) }) {
@@ -2431,7 +2433,7 @@ async function renderBook(arg) {
 
 function bookRowLine(st, active) {
   const ch = st.chapter;
-  if (st.state === "done") return t("cn_row_done");
+  if (st.state === "done") return st.complete ? t("cn_row_done") : t("bk_done", { pct: Math.floor(100 * st.share) });
   if (st.state === "current") return active ? t("cn_row_current") : t("cn_row_next");
   if (st.state === "optional") return ch && !ch.read ? t("bk_optional_read", { minutes: ch.minutes }) : t("bk_optional");
   if (ch?.read) return t("bk_read_ahead_done");
@@ -4147,7 +4149,7 @@ function pgCourse(c) {
     const m = name.match(/^\D*?(\d+)\s*[·:.\-–]\s*(.+)$/);
     const b = h("button", { type: "button", class: `pg-ring ${st.state}`, title: `${name} · ${t("stage_secure", { n: st.learned, total: st.core })}`,
       onclick: () => go("stage", st.id) },
-      ropeRing(st.core ? st.learned / st.core : st.mastered ? 1 : 0, m ? m[1] : "", 46),
+      ropeRing(st.core ? st.learned / st.core : st.complete ? 1 : 0, m ? m[1] : "", 46),
       h("span", { class: "pg-ring-name" }, m ? m[2] : name));
     if (st.state === "current") b.setAttribute("aria-current", "step");
     return b;

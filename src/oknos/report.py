@@ -536,7 +536,7 @@ def _curriculum_short(cur: dict, ahead: set[str]) -> dict:
         if s.get("id") == current or s.get("id") in ahead:
             stages.append(s)
         else:
-            stages.append({k: s.get(k) for k in ("id", "level", "share", "mastered", "passed_check")}
+            stages.append({k: s.get(k) for k in ("id", "level", "share", "answered_share", "mastered", "passed_check")}
                           | {"read": (s.get("chapter") or {}).get("read")})
     short["stages"] = stages
     return short
