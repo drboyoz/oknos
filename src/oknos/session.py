@@ -1391,6 +1391,8 @@ def chapter_view(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, stage
     states = scheduler.all_states(conn)
     idx = prog.curriculum.index(stage_id)
     sections = []
+    from oknos.quest import dialogues
+    ids = iter(dialogues(ch))
     for sec in ch.sections:
         blocks = []
         for b in sec.blocks:
@@ -1408,6 +1410,7 @@ def chapter_view(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, stage
                                          "example": i.example.model_dump() if i.example else None})
             elif b.type == "dialogue":
                 from oknos import voice
+                out["block_id"] = next(ids)
                 for ln in out["lines"]:
                     ln["role"] = voice.role_of(ln["who"])  # each speaker's voice (phase 10)
                 if b.picture:
@@ -1464,7 +1467,10 @@ def chapter_practice(conn: sqlite3.Connection, catalog: Catalog, ui_lang: str, s
     ch = catalog.chapter(cur.id, stage_id) if cur else None
     if ch is None:
         raise ValueError("this stage has no chapter")
+    from oknos import quest
     curriculum.mark_read(conn, cur.id, stage_id, ch.version, finished=True)
+    with conn:
+        quest.remember(conn, catalog, [cur])
     out = chosen(conn, catalog, ui_lang, "all", minutes, stage=stage_id, has_voice=has_voice)
     words = ch.word_keys()
     order = {k: i for i, k in enumerate(words)}

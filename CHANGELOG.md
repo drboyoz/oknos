@@ -6,6 +6,10 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ## [Unreleased]
 
+### Added
+
+- **Quest mode** opens from Progress. Choose a course and an island to see its lessons, inspect the eight activities and find what remains for 100%. Finish the chapter, its dialogues, practice and the lesson podcast wherever available. Finished quests stay finished. The rope tracks longer-term recall separately. Play a whole dialogue in Quest or the chapter reader, or mark earlier listens yourself. The verb panel counts answers at each study level.
+
 ### Changed
 
 - **Podcast now lists recordings in Your own reviews.** Reviews covering your current lesson come first. Each recording shows the lessons it covers. Pick one to open its episode, or narrow the list to Daily or Weekly. On a phone, tap Choose review. Switch to Lessons for the course tree and Back to current lesson.

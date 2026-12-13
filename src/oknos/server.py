@@ -24,7 +24,7 @@ from oknos import keys as keys_mod
 from oknos import settings as settings_mod
 from oknos import voicechat as voicechat_mod
 from oknos import (coachfiles, curriculum, db, exams, films, health, hosts, levels, listens, lookup, mock, nextstep, official,
-                   packs, paths, plan, podcast, progress, readiness, scheduler, scheduling, session, voice)
+                   packs, paths, plan, podcast, progress, quest, readiness, scheduler, scheduling, session, voice)
 from oknos.checking import CheckError, check
 from oknos.packs import OPEN_TASKS, FormItem, SpeakItem, VocabItem, WriteItem
 
@@ -246,11 +246,18 @@ def _word_count(text: str) -> int:
     return len([w for w in text.split() if any(c.isalnum() for c in w)])
 
 
+class DialogueIn(BaseModel):
+    event: Literal["play", "self", "undo"]
+    block_id: str | None = None
+
+
 def create_app() -> FastAPI:
     paths.ensure_learner_dir()
     conn = db.open_db()
     catalog = packs.load_all()
     packs.sync_items(conn, catalog)
+    with conn:
+        quest.remember(conn, catalog)
     conn.close()
     _sync_coach_files()
 
@@ -263,6 +270,8 @@ def create_app() -> FastAPI:
         c = db.open_db()
         try:
             packs.sync_items(c, fresh)
+            with c:
+                quest.remember(c, fresh)
         finally:
             c.close()
         app.state.catalog = fresh
@@ -549,8 +558,8 @@ def create_app() -> FastAPI:
                 cur = conn.execute(
                     """
                     INSERT INTO attempts(session_id, item_key, ts, response_json, score, correct, latency_ms,
-                                         lookups, audio_plays, accent_note)
-                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                                         lookups, audio_plays, accent_note, study_level)
+                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                     """,
                     (
                         body.session_id,
@@ -563,6 +572,7 @@ def create_app() -> FastAPI:
                         max(0, body.lookups),
                         body.audio_plays,
                         result.accent_note,
+                        quest.study_level(conn, app.state.catalog),
                     ),
                 )
                 conn.execute(
@@ -578,6 +588,8 @@ def create_app() -> FastAPI:
                     state = scheduler.record(conn, body.item_key, item.type, result.correct, result.score,
                                              lookups=max(0, body.lookups), accent_note=bool(result.accent_note),
                                              quick=quick)
+                    if result.correct and state and state.reps == 1 and curriculum.core(item):
+                        quest.remember(conn, app.state.catalog, item_key=body.item_key)
         finally:
             conn.close()
         out: dict[str, Any] = {
@@ -707,6 +719,9 @@ def create_app() -> FastAPI:
             result = session.summary(conn, app.state.catalog, session_id, lang)
             if result is not None:
                 result["check"] = curriculum.finish_check(conn, session_id)
+                if result["check"] and result["check"]["passed"]:
+                    with conn:
+                        quest.remember(conn, app.state.catalog)
         finally:
             conn.close()
         if result is None:
@@ -735,6 +750,34 @@ def create_app() -> FastAPI:
         if cur is None:
             raise HTTPException(404, "no such course")
         return cur
+
+    @app.get("/api/quest/{cid}")
+    def quest_view(cid: str, lang: Literal["en", "tr"] | None = None):
+        from oknos.podcast_material import learner_lang
+
+        cur = _course_or_404(cid)
+        profile = read_profile()
+        conn = db.open_db()
+        try:
+            ui = lang or _lang(profile)
+            return quest.projection(conn, app.state.catalog, cur, ui, learner_lang(profile)) | {
+                "lang": ui, "demo": paths.DEMO}
+        finally:
+            conn.close()
+
+    @app.post("/api/quest/{cid}/{stage_id}/dialogues")
+    def dialogue_listen(cid: str, stage_id: str, body: DialogueIn):
+        cur = _course_or_404(cid)
+        if stage_id not in {st.id for st in cur.stages}:
+            raise HTTPException(404, "no such stage")
+        conn = db.open_db()
+        try:
+            quest.record_dialogue(conn, app.state.catalog, cur, stage_id, body.event, body.block_id)
+            return {"ok": True}
+        except ValueError as e:
+            raise HTTPException(422, str(e))
+        finally:
+            conn.close()
 
     @app.get("/api/courses")
     def get_courses():
@@ -842,7 +885,11 @@ def create_app() -> FastAPI:
             cur, ch = _chapter_or_404(conn, stage_id)
             if body.section is not None and not 0 <= body.section < len(ch.sections):
                 raise HTTPException(422, "no such section")
-            return curriculum.mark_read(conn, cur.id, stage_id, ch.version, body.section, body.finished)
+            result = curriculum.mark_read(conn, cur.id, stage_id, ch.version, body.section, body.finished)
+            if body.finished:
+                with conn:
+                    quest.remember(conn, app.state.catalog, [cur])
+            return result
         finally:
             conn.close()
 
@@ -954,6 +1001,9 @@ def create_app() -> FastAPI:
             prog = curriculum.progress(conn, app.state.catalog)
             try:
                 added = levels.count_done(conn, app.state.catalog, prog, level_id)
+                if added:
+                    with conn:
+                        quest.remember(conn, app.state.catalog, [prog.curriculum])
             except ValueError as e:
                 raise HTTPException(409, str(e))
             return {"level": level_id, "counted": added}
@@ -1490,20 +1540,8 @@ def create_app() -> FastAPI:
         from oknos.podcast_material import learner_lang
 
         lang = learner_lang(read_profile())
-        episodes = podcast.listing()
-        # A chapter episode whose script names no course belongs to the one course that has its stage;
-        # with two such courses (b1-bridge) it stays unplaced rather than guessed.
-        owners: dict[str, list[str]] = {}
         courses = curriculum.usable(app.state.catalog)
-        for c in courses.values():
-            for s in c.stages:
-                owners.setdefault(s.id, []).append(c.id)
-        for m in episodes:
-            if m.get("kind") == "chapter" and m.get("stage") and not m.get("curriculum") and len(owners.get(m["stage"], [])) == 1:
-                m["curriculum"] = owners[m["stage"]][0]
-            # a review's lessons: only those a course here still has (a course gone, a lesson renamed: no link)
-            m["covers"] = [c for c in m.get("covers") or [] if isinstance(c, dict)
-                           and c.get("curriculum_id") in owners.get(c.get("stage_id"), [])]
+        episodes = podcast.course_episodes(courses)
         # Include only lessons with a playable chapter or a linked recording. Keep course order
         # and lesson titles from the catalogue, even for an inactive course.
         playable = {(e.get("curriculum"), e.get("stage")) for e in episodes if e["kind"] == "chapter"}
@@ -1537,6 +1575,9 @@ def create_app() -> FastAPI:
         conn = db.open_db()
         try:
             row = listens.record(conn, pid, body.event, body.position, body.rendered or meta.get("rendered"), body.listened_at)
+            if row["status"] == "listened" and meta.get("kind") == "chapter" and body.event != "progress":
+                with conn:
+                    quest.remember(conn, app.state.catalog)
         except ValueError as e:
             raise HTTPException(422, str(e))
         finally:

@@ -1216,3 +1216,20 @@ def prune(keep: dict[str, int] | None = None) -> dict:
                 f.unlink()
                 removed += 1
     return {"episodes": gone, "clips": removed}
+
+
+def course_episodes(courses: dict) -> list[dict]:
+    episodes = listing()
+    # A chapter episode whose script names no course belongs to the one course that has its stage;
+    # with two such courses (b1-bridge) it stays unplaced rather than guessed.
+    owners: dict[str, list[str]] = {}
+    for c in courses.values():
+        for s in c.stages:
+            owners.setdefault(s.id, []).append(c.id)
+    for m in episodes:
+        if m.get("kind") == "chapter" and m.get("stage") and not m.get("curriculum") and len(owners.get(m["stage"], [])) == 1:
+            m["curriculum"] = owners[m["stage"]][0]
+        # a review's lessons: only those a course here still has (a course gone, a lesson renamed: no link)
+        m["covers"] = [c for c in m.get("covers") or [] if isinstance(c, dict)
+                       and c.get("curriculum_id") in owners.get(c.get("stage_id"), [])]
+    return episodes

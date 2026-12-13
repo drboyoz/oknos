@@ -1,0 +1,124 @@
+/* Oknos's look: "Defter" (the notebook), chosen 2026-12-02. docs/brand/README.md, "The design system", explains it.
+   Paper and ink like a well-set book: serif headings, hairlines instead of boxes, no shadow on the page, one accent
+   (Aegean) for the one thing to do, olive and terracotta only for right and wrong.
+   Everything below the components uses these tokens: a new screen needs no new colour, size, radius or shadow. */
+
+@font-face {
+  font-family: "Noto Serif";
+  src: url("../fonts/noto-serif.woff2") format("woff2");
+  font-weight: 400 700; font-style: normal; font-display: swap;
+  unicode-range: U+0020-017F, U+0192, U+02BB-02DC, U+0300-0342, U+0370-03FF, U+2010-2212;
+}
+
+/* ---------- tokens ---------- */
+:root {
+  /* colour: paper, ink, one accent, right and wrong */
+  --bg: #f6f2ea;              /* the page: paper */
+  --surface: #fffdf8;         /* a sheet on the paper (a card, a panel, an overlay) */
+  --paper: #efe9dd;           /* sunk: a box inside a sheet, a track */
+  --ink: #1e2a32;
+  --muted: #5d6970;           /* 5.1:1 on the page, 5.5:1 on a sheet */
+  --line: #e2dacb;            /* the hairline */
+  --line-strong: #cfc4ae;     /* a control's edge, a heading's rule */
+  --tint: rgba(30, 42, 50, .05);
+  --accent: #1f5f8b;          /* Aegean blue: the one thing to do, links, the screen you are on */
+  --accent-deep: #174a6d;
+  --accent-ink: #fffdf8;
+  --accent-soft: #e4edf3;
+  --good: #4f7227;            /* olive: right, learned */
+  --good-soft: #e8eedb;
+  --bad: #b0503a;             /* terracotta: wrong, and only wrong */
+  --bad-soft: #f5e2da;
+  --hero: linear-gradient(160deg, #22699a 0%, #174a6d 100%);   /* the home's today tile, and only it */
+  --hero-ink: #fffdf8;
+  --hero-muted: rgba(255, 253, 248, .86);
+  --scrim: rgba(8, 12, 16, .45);
+
+  /* type: 13 / 15 / 17 (body) / 21 / 28 / 40 / 56, a fourth apart; 12 for a tab's or a badge's caption.
+     Headings in the serif, weight 500; the interface in the system sans; Greek in the serif. */
+  --t-2xs: 12px; --t-xs: 13px; --t-sm: 15px; --t-md: 17px; --t-lg: 21px; --t-read: 21px; --t-xl: 28px; --t-2xl: 40px; --t-3xl: 56px;
+  --font-ui: "Segoe UI", system-ui, -apple-system, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-greek: "Noto Serif", Cambria, Georgia, "Times New Roman", serif;
+  --font-serif: var(--font-greek);
+
+  /* space, radius, elevation: 6 px for a control, 10 px for a sheet; a shadow only on what floats */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px;
+  --r-xs: 4px; --r-sm: 6px; --r-md: 10px; --r-lg: 10px; --r-xl: 10px; --r-pill: 6px;
+  --radius: var(--r-md);
+  --e-0: 0 1px 2px rgba(20, 30, 38, .22);
+  --e-1: none;
+  --e-2: 0 6px 20px rgba(20, 26, 30, .12), 0 24px 56px rgba(20, 26, 30, .16);
+  --shadow: none;
+  --icon-w: 1.5;
+  color-scheme: light dark;
+}
+
+/* Dark colours: from the system setting unless the learner chose light, or chosen (phase 5c).
+   The two blocks are the same list; keep them in step. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141a1e; --surface: #1a2126; --paper: #20282d; --ink: #ebe5da; --muted: #9ba4a9; --line: #2a3338; --line-strong: #3a454b;
+    --tint: rgba(235, 229, 218, .06);
+    --accent: #86b8dc; --accent-deep: #1c4c70; --accent-ink: #10171c; --accent-soft: #1f3040;
+    --good: #a7c879; --good-soft: #24301f; --bad: #e59b85; --bad-soft: #3b2622;
+    --hero: linear-gradient(160deg, #1d4f74 0%, #12324a 100%);
+    --scrim: rgba(0, 0, 0, .6);
+    --e-0: 0 1px 2px rgba(0, 0, 0, .5);
+    --e-2: 0 6px 20px rgba(0, 0, 0, .35), 0 24px 56px rgba(0, 0, 0, .45);
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141a1e; --surface: #1a2126; --paper: #20282d; --ink: #ebe5da; --muted: #9ba4a9; --line: #2a3338; --line-strong: #3a454b;
+  --tint: rgba(235, 229, 218, .06);
+  --accent: #86b8dc; --accent-deep: #1c4c70; --accent-ink: #10171c; --accent-soft: #1f3040;
+  --good: #a7c879; --good-soft: #24301f; --bad: #e59b85; --bad-soft: #3b2622;
+  --hero: linear-gradient(160deg, #1d4f74 0%, #12324a 100%);
+  --scrim: rgba(0, 0, 0, .6);
+  --e-0: 0 1px 2px rgba(0, 0, 0, .5);
+  --e-2: 0 6px 20px rgba(0, 0, 0, .35), 0 24px 56px rgba(0, 0, 0, .45);
+  color-scheme: dark;
+}
+:root[data-theme="light"] { color-scheme: light; }
+
+/* ---------- base ---------- */
+* { box-sizing: border-box; }
+/* The hidden attribute always hides, even on elements whose class sets a display (a keyboard, a grid). */
+[hidden] { display: none !important; }
+html, body { margin: 0; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-ui); font-size: var(--t-md); line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+main {
+  max-width: 640px; margin: 0 auto; padding: var(--s5) var(--s4) var(--s8);
+  min-height: 100vh; display: flex; flex-direction: column;
+}
+[lang="el"] { font-family: var(--font-greek); }
+h1, h2 { font-family: var(--font-serif); font-weight: 500; letter-spacing: -.005em; }
+h3 { font-weight: 600; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:disabled { cursor: default; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.icon { stroke-width: var(--icon-w); }
+.muted { color: var(--muted); }
+.small { font-size: var(--t-sm); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.panel {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); box-shadow: none; min-width: 0;
+}
+
+/* buttons: one primary, the rest quiet outlines */
+.primary, .secondary, .start {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s2);
+  min-height: 42px; padding: 9px 16px; border-radius: var(--r-sm);
+  font-weight: 600; font-size: var(--t-sm); line-height: 1.2; text-decoration: none; white-space: normal;
+  transition: background .15s ease, border-color .15s ease, filter .15s ease;
+}
+.primary .icon, .secondary .icon, .start .icon { width: 17px; height: 17px; }
+.primary, .start { border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink); }
+.primary:hover:not(:disabled), .start:hover:not(:disabled) { filter: brightness(1.08); }
+.secondary { border: 1px solid var(--line-strong); background: transparent; color: var(--ink); }
+.secondary:hover:not(:disabled) { border-color: var(--ink); background: var(--tint); }
+.primary:disabled, .secondary:disabled, .start:disabled { opacity: .45; cursor: not-allowed; }

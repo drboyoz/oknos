@@ -2631,7 +2631,7 @@ const PR_KINDS = [
 ];
 const PR_SECONDS = { words: 20, verbs: 30, reading: 90, listening: 90, writing: 360, speaking: 120, all: 30, review: 25 };
 
-async function renderPractise() {
+async function renderPractise(initialStage = null) {
   resetScreens();
   let cur, counts, round, what, minutes = 10, scope = {}, request = 0;
   const load = (params) => Promise.all([
@@ -2720,7 +2720,10 @@ async function renderPractise() {
       if (id === request) fill(layout, h("button", { class: "secondary", onclick: () => refresh(next) }, t("cn_retry")));
     }
   }
-  paint();
+  if (initialStage && stages[initialStage]) {
+    picker?.selectScope({ stage: initialStage });
+    await refresh({ stage: initialStage });
+  } else paint();
   fill(app, ...appBar("practise"), head, picker, layout);
 }
 
@@ -2862,7 +2865,7 @@ async function roundEnd() {
   (retry || again).focus({ preventScroll: true });
 }
 
-async function renderWords() {
+async function renderWords(initialStage = null) {
   resetScreens();
   let data, course;
   try { [data, course] = await Promise.all([api("/api/words"), api("/api/curriculum")]); }
@@ -2873,7 +2876,7 @@ async function renderWords() {
   for (const w of data.words) if (w.stage && !w.extra) totals[w.stage] = (totals[w.stage] || 0) + 1;
   const stages = (course.stages || []).filter(st => totals[st.id]);
   const levels = [...new Set(stages.map(st => st.level))];
-  const initial = data.words.find(w => w.stage_order === cur && w.open && !w.extra)?.stage
+  const initial = (totals[initialStage] && initialStage) || data.words.find(w => w.stage_order === cur && w.open && !w.extra)?.stage
     || (!data.words.some(w => w.open) && totals[course.current?.id] ? course.current.id : "");
   const f = { q: "", tab: "all", stage: initial, level: "", pics: false, later: false, shown: 60 };
   const selected = new Set();
@@ -3099,7 +3102,7 @@ const foldText = (x) => String(x || "").toLocaleLowerCase(state.lang === "tr" ? 
 
 const VB_STATE = { learned: "vb_st_learned", learning: "vb_st_learning", new: "vb_st_new", reference: "vb_st_reference", locked: "w_locked" };
 
-async function renderVerbs(arg) {
+async function renderVerbs(arg, initialTense = null) {
   // My verbs (2026-12-12, the redesign's §5): the verbs on one side, one verb on the other, one tense at a time,
   // a row per person with its state and a speaker; "practise these" sends the forms shown. The forms the book
   // teaches in a table come too (src/oknos/paradigms.py), even without a card of their own ("reference").
@@ -3117,7 +3120,7 @@ async function renderVerbs(arg) {
   const openForms = (v) => available(v).length;
   let sel = byLemma.get(arg) || [...open].sort((a, b) => b.first_stage - a.first_stage || openForms(b) - openForms(a))[0] || null;
   const cap = (x) => x ? x.charAt(0).toLocaleUpperCase(LOCALE()) + x.slice(1) : x;
-  let tense = null;
+  let tense = initialTense;
   const q = { text: "" };
   const list = h("div", { class: "vb-list" });
   const panel = h("section", { class: "vb-panel", "aria-live": "polite" });
@@ -3347,17 +3350,19 @@ async function speakAll(lines) {
   if (!canSpeak() || !lines.length) return;
   stopSpeaking();
   const run = speakRun;
+  let complete = true;
   for (const ln of lines) {
     if (run !== speakRun) return;
     const { text, role } = typeof ln === "string" ? { text: ln, role: "f" } : ln;
-    await say(text, 0.85, role, run);
+    if (!await say(text, 0.85, role, run)) complete = false;
   }
+  return complete && run === speakRun;
 }
 
 const CHAPTER_BLOCKS = {
   prose: (b) => h("div", { class: "ch-prose" }, paragraphs(tr(b))),
 
-  dialogue: (b) => {
+  dialogue: (b, ctx) => {
     const lines = b.lines.map(ln => h("div", { class: "ch-line", onclick: (e) => pickLine(e.currentTarget, ln) },
       h("span", { class: "who", lang: "el" }, ln.who),
       h("div", { class: "said" },
@@ -3369,7 +3374,13 @@ const CHAPTER_BLOCKS = {
       lines.forEach(l => { l.querySelector(".translation").hidden = !show; });
       toggle.textContent = show ? t("ch_hide_tr") : t("ch_show_tr");
     });
-    const play = h("button", { class: "secondary small-btn play-all", type: "button", onclick: () => speakAll(b.lines.map(l => ({ text: l.el, role: l.role }))) }, `▶ ${t("ch_play_all")}`);
+    const play = h("button", { class: "secondary small-btn play-all", type: "button", onclick: async () => {
+      const complete = await speakAll(b.lines.map(l => ({ text: l.el, role: l.role })));
+      if (complete && !ctx.preview) {
+        api(`/api/quest/${encodeURIComponent(ctx.cid)}/${encodeURIComponent(ctx.stage)}/dialogues`,
+          { event: "play", block_id: b.block_id }).catch(() => {});
+      }
+    } }, `▶ ${t("ch_play_all")}`);
     play.hidden = !canSpeak();
     return h("div", { class: "ch-dialogue" },
       scenePicture(b.picture, b.picture_alt ? tr(b.picture_alt) : (b.setting ? tr(b.setting).replace(/\[\[|\]\]|\*/g, "") : "")),
@@ -3455,7 +3466,7 @@ async function renderChapter(arg) {
   state.chapter = { stage: stageId, title: tr(ch.title) };
   const seen = new Set(ch.read?.sections || []);
   const bar = h("span", { style: `width:${Math.round((seen.size / ch.sections.length) * 100)}%` });
-  const ctx = { stage: stageId, preview };
+  const ctx = { cid, stage: stageId, preview };
   const sections = ch.sections.map((sec, i) => h("section", { class: `ch-sec kind-${sec.kind}`, id: `sec-${i}`, "data-i": i },
     h("div", { class: "ch-sec-head" }, h("h2", {}, sec.title ? tr(sec.title) : t(`ch_kind_${sec.kind}`)), preview ? null : sectionFlag(stageId, i)),
     sec.blocks.map(b => (CHAPTER_BLOCKS[b.type] || (() => null))(b, ctx))));
@@ -4419,7 +4430,8 @@ async function renderProgress() {
   paint();
   fill(app, ...appBar("progress"),
     h("section", { class: "pr-head pr-head-row pg-head2" },
-      h("div", {}, h("p", { class: "eyebrow" }, t("nav_group_record")), h("h1", {}, t("nav_progress"))), head),
+      h("div", {}, h("p", { class: "eyebrow" }, t("nav_group_record")), h("h1", {}, t("nav_progress")),
+        h("a", { class: "tile-link", href: "/quest/" }, t("quest_mode"), icon("arrow"))), head),
     p.first ? h("p", { class: "muted pg-first" }, t("pg_sub_first")) : null,
     strip,
     h("div", { class: "pg-top" }, weekBox,
@@ -5475,11 +5487,18 @@ function demoStrip() {
   // Every other screen has its own address: ?book, ?lesson=<stage>, ?stage=<id>, ?practise,
   // ?words, ?verbs, ?exam, ?writing, ?submission=<id>, ?mock=<run id> (the coach links to them).
   const r = parseRoute();
+  const arrival = location.hash.startsWith("#quest/") && location.hash.slice(7);
   let seen = false;
   try { seen = state.demo && localStorage.getItem("oknos-welcome-seen") === "1"; } catch { /* not seen */ }
   const welcome = params.has("welcome") || (r.name === "home" && homeAtBoot?.welcome_film && !seen);
   history.replaceState(r, "", location.search ? urlFor(r.name, r.arg) : location.pathname);
   state.route = r;
+  // Only a handoff from Quest supplies this one-shot fragment. Keep ordinary routes unchanged.
+  if (arrival) {
+    const { arrive } = await import("./quest/arrive.js");
+    await arrive(arrival, r, { renderPractise, renderWords, renderVerbs, startCheck, rerender });
+    return screenChanged();
+  }
   await rerender();
   // The first time a new learner opens the app: film 1, once, skippable (?welcome shows it again).
   if (welcome) showWelcome();

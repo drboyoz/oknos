@@ -347,6 +347,8 @@ def close_section(conn: sqlite3.Connection, catalog: Catalog, section_id: int, b
     unanswered = 0
     not_recorded = 0  # speaking parts said aloud without a recording: done, but nothing to mark
     submissions = []
+    from oknos import quest
+    study_level = quest.study_level(conn, catalog)
     with conn:
         for card in cards:
             key = card["item_key"]
@@ -361,10 +363,10 @@ def close_section(conn: sqlite3.Connection, catalog: Catalog, section_id: int, b
             if isinstance(item, OPEN_TASKS):
                 if saved:
                     cur = conn.execute(
-                        "INSERT INTO attempts(session_id, item_key, ts, response_json, score, correct, latency_ms) "
-                        "VALUES (?, ?, ?, ?, NULL, NULL, NULL)",
+                        "INSERT INTO attempts(session_id, item_key, ts, response_json, score, correct, latency_ms, study_level) "
+                        "VALUES (?, ?, ?, ?, NULL, NULL, NULL, ?)",
                         (sec["session_id"], key, db.now(), json.dumps({"card": card, "response": saved["response"]},
-                                                                       ensure_ascii=False)))
+                                                                       ensure_ascii=False), study_level))
                     sid = save_submission(conn, item, key, sec["session_id"], cur.lastrowid, saved["response"])
                     if sid:
                         submissions.append(sid)
@@ -381,11 +383,11 @@ def close_section(conn: sqlite3.Connection, catalog: Catalog, section_id: int, b
                 result = check(item, card, saved["response"])
                 right = (result.score or 0.0) * n_parts
                 conn.execute(
-                    "INSERT INTO attempts(session_id, item_key, ts, response_json, score, correct, latency_ms, accent_note) "
-                    "VALUES (?, ?, ?, ?, ?, ?, NULL, ?)",
+                    "INSERT INTO attempts(session_id, item_key, ts, response_json, score, correct, latency_ms, accent_note, study_level) "
+                    "VALUES (?, ?, ?, ?, ?, ?, NULL, ?, ?)",
                     (sec["session_id"], key, db.now(), json.dumps({"card": card, "response": saved["response"]},
                                                                    ensure_ascii=False),
-                     result.score, int(bool(result.correct)), result.accent_note))
+                     result.score, int(bool(result.correct)), result.accent_note, study_level))
                 scheduler.record(conn, key, item.type, result.correct, result.score,
                                  accent_note=bool(result.accent_note))
             else:
@@ -417,6 +419,8 @@ def close_section(conn: sqlite3.Connection, catalog: Catalog, section_id: int, b
                      (now, by, json.dumps(result, ensure_ascii=False), section_id))
         conn.execute("UPDATE sessions SET ended_at=?, items_done=(SELECT COUNT(*) FROM attempts WHERE session_id=?) "
                      "WHERE id=?", (now, sec["session_id"], sec["session_id"]))
+        if answers:
+            quest.remember(conn, catalog)
     _maybe_finish(conn, sec["run_id"])
     return result
 

@@ -155,7 +155,7 @@ def test_every_script_parses():
     node = shutil.which("node")
     if not node:
         pytest.skip("Node is not installed")
-    for f in sorted(paths.WEB_DIR.glob("*.js")):
+    for f in sorted(paths.WEB_DIR.rglob("*.js")):
         done = subprocess.run([node, "--input-type=module", "--check"], input=f.read_bytes(), capture_output=True)
         assert done.returncode == 0, f"{f.name}: {done.stderr.decode('utf-8', 'replace')[-400:]}"
 
@@ -218,3 +218,101 @@ def test_the_hover_look_of_what_a_learner_taps_in_a_task_is_for_a_real_pointer_o
     outside = re.sub(r"@media \(hover: hover\) \{(?:[^{}]|\{[^{}]*\})*\}", "", css)
     for sel in (".option:not(:disabled):hover", ".k:hover", ".odd-w:hover", ".chip-word:hover", ".w:hover", ".speak:hover"):
         assert sel in css and sel not in outside, sel
+
+
+def test_quest_is_a_separate_static_document_with_one_quiet_entry():
+    js = _js()
+    assert js.count('href: "/quest/"') == 1
+    progress = js[js.index("async function renderProgress("):js.index("function answersButton(")]
+    assert 'href: "/quest/"' in progress and 't("quest_mode")' in progress
+    shell = (paths.WEB_DIR / "index.html").read_text(encoding="utf-8")
+    assert "/quest/" not in shell
+    routes = js[js.index("const SCREENS ="):js.index("function navLink(")]
+    assert "quest" not in routes.lower()
+    assert all(f"{name}: " in routes for name in ("book", "lesson", "practise", "words", "verbs", "exam", "podcast"))
+    # Default choices are unchanged. Only a Quest fragment can supply a lesson or tense at boot.
+    assert 'location.hash.startsWith("#quest/")' in js and 'await import("./quest/arrive.js")' in js
+    assert "practise: () => renderPractise()" in routes and "words: () => renderWords()" in routes
+    assert "verbs: (lemma) => renderVerbs(lemma)" in routes
+    assert js.count("/api/quest/") == 1
+    assert "complete && !ctx.preview" in js and "return complete && run === speakRun" in js
+    assert "if (!await say(" in js
+
+
+def test_quest_localisation_maps_and_panels():
+    import json
+
+    root = paths.WEB_DIR / "quest"
+    html = (root / "index.html").read_text(encoding="utf-8")
+    assert '<dialog id="sheet">' in html and "app.js" not in html
+    assets = re.findall(r'(?:src|href)="([^"]+)"', html)
+    assert all((root / name).is_file() for name in assets)
+    scripts = "\n".join((root / name).read_text(encoding="utf-8") for name in assets if name.endswith(".js"))
+    assert "history.pushState" in scripts and "history.replaceState" in scripts and "popstate" in scripts
+    assert 'e.key==="Escape"' in scripts and "sheet.showModal()" in scripts and "target.focus(" in scripts
+    assert "if (playing!==run) return" in scripts and 'await record("play",block.id)' in scripts
+    assert "localService" in scripts and "data-heard" in scripts
+    assert '"/api/quest/"' in scripts and 'role="table"' in scripts
+    assert not any(token in scripts for token in ("Math.random", "localStorage.setItem", "localhost:"))
+    en, tr = (json.loads((root / f"{lang}.json").read_text(encoding="utf-8")) for lang in ("en", "tr"))
+    assert en.keys() == tr.keys()
+    for key in en:
+        assert en[key] and tr[key]
+        if isinstance(en[key], list):
+            course = json.loads((paths.REPO_ROOT / "curricula" / f"{key}.json").read_text(encoding="utf-8"))
+            assert len(en[key]) == len(tr[key]) == len(course["stages"])
+        else:
+            assert sorted(re.findall(r"{\d+}", en[key])) == sorted(re.findall(r"{\d+}", tr[key]))
+    assert set(re.findall(r'\bt\("([a-zA-Z]+)"[,)]', scripts)) <= en.keys()
+    for k in ("chapter", "dialogues", "practice", "podcast", "words", "verbs", "check", "review"):
+        assert k in en and "cell_" + k in en
+    for lang in ("en", "tr"):
+        ui = json.loads((paths.WEB_DIR / "i18n" / f"{lang}.json").read_text(encoding="utf-8"))
+        assert ui["quest_mode"] == (en if lang == "en" else tr)["mode"]
+
+
+def test_only_a_complete_uninterrupted_dialogue_records_a_play():
+    import shutil
+    import subprocess
+
+    import pytest
+
+    node = shutil.which("node")
+    if not node:
+        pytest.skip("Node is not installed")
+    js = _js()
+    reader = js[js.index("async function speakAll("):js.index("const CHAPTER_BLOCKS =")]
+    audio = (paths.WEB_DIR / "quest" / "audio.js").read_text(encoding="utf-8")
+    script = reader + audio + """
+    const assert = require("node:assert/strict");
+    let speakRun = 0;
+    const canSpeak = () => true;
+    const stopSpeaking = () => speakRun++;
+    const say = async text => {
+      if (text === "cut") stopSpeaking();
+      return text !== "fail";
+    };
+    const window = {}, enc = encodeURIComponent, icon = t => t, t = k => k;
+    const plays = [], record = (event, id) => plays.push([event,id]), message = () => {};
+    const button = {dataset:{play:0},setAttribute(){},removeAttribute(){}};
+    class Audio {
+      pause() {}
+      async play() {
+        if (this.src.endsWith("cut")) stopAudio();
+        else if (this.src.endsWith("fail")) this.onerror();
+        else this.onended();
+      }
+    }
+    const selected = {dialogs:[]};
+    (async () => {
+      for (const lines of [["fail","ok"],["ok","fail"],["cut","ok"],["ok","cut"],["ok","ok"]]) {
+        selected.dialogs = [{id:"block",lines:lines.map(el => ({el}))}];
+        const done = lines.every(x => x === "ok");
+        assert.equal(!!await speakAll(lines),done);
+        await playDialogue(button);
+        assert.deepEqual(plays,done?[["play","block"]]:[]);
+      }
+    })().catch(e => { console.error(e); process.exitCode = 1; });
+    """
+    done = subprocess.run([node], input=script.encode("utf-8"), capture_output=True)
+    assert done.returncode == 0, done.stderr.decode("utf-8", "replace")
