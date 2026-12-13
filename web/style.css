@@ -1429,13 +1429,51 @@ a.film-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2p
 .pod-links a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; }
 .pod-head { align-items: center; margin-bottom: var(--s4); }
 .pod-head h1 { margin: 0; }
+.pod-head .cn-all { display: none; }
+.pod-layout .cn-tree { grid-area: 1 / 2; }
+.pod-layout .cn-main { grid-area: 1 / 1; }
+.pod-nav-controls, .pod-sections { display: flex; gap: var(--s2); flex-wrap: wrap; }
+.pod-nav-controls { margin: var(--s1) 0 var(--s3); }
+.pod-nav-controls:not(:has(.cn-back, .pod-sections, :focus)) { margin: 0; }
+.pod-skip:not(:focus) { position: absolute; width: 1px; height: 1px; padding: 0; clip-path: inset(50%); }
+.pod-skip:focus { min-height: 44px; flex-basis: 100%; }
+.pod-nav-controls .cn-back, .pod-sections .choice {
+  min-height: 44px; margin: 0; gap: var(--s1); padding-inline: var(--s2); font-size: var(--t-xs); line-height: 1.25;
+}
+.pod-nav-controls .cn-back .icon { flex: none; }
+.pod-nav-controls .pod-sections { flex: 1; flex-wrap: nowrap; }
+.pod-nav-controls:has(.choice:nth-child(3)) .pod-sections { flex-basis: 100%; }
+.pod-review-tree .cn-row { min-height: 44px; padding-left: var(--s6); }
+.pod-review-tree .cn-row-text { width: 100%; display: flex; align-items: baseline; justify-content: space-between; gap: var(--s2); }
+.pod-review-tree .cn-row-sub { white-space: nowrap; color: var(--muted); font-weight: 400; }
+.pod-has-reviews { color: var(--accent); font-weight: 600; }
 .pod-sections .num { color: inherit; }
-.pod-sections { display: flex; flex-wrap: wrap; gap: var(--s2); margin: 0 0 var(--s5); }
-.pod-sections .choice { display: inline-flex; gap: var(--s2); align-items: center; min-height: 44px; text-decoration: none; }
+.pod-sections .choice { flex: 1 1 auto; justify-content: center; text-align: center; text-decoration: none; }
 .pod-sections .choice[aria-current] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.pod-scope { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s4); justify-content: space-between; }
+.pod-scope p:not(.muted) { font-weight: 600; }
+.pod-scope .link-button { display: inline-flex; align-items: center; gap: var(--s1); min-height: 44px; color: var(--accent); font-weight: 600; }
+.pod-scope .icon { width: var(--s4); height: var(--s4); }
+.pod-archive, .pod-review, .pod-layout .cn-row-title { overflow-wrap: anywhere; }
+.pod-layout :is(.cn-row, summary, .pod-review-title, .pod-covers a) { scroll-margin-block-end: var(--s8); }
+body.pod-docked .pod-layout :is(.cn-row, summary, .pod-review-title, .pod-covers a) { scroll-margin-block-end: calc(3 * var(--s8)); }
+@media (max-width: 900px) {
+  .pod-layout { gap: var(--s3); }
+  .pod-head .cn-all { display: inline-flex; }
+  .pod-head .cn-all[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+  .pod-layout .cn-tree, .pod-layout .cn-main { grid-area: auto; }
+  .pod-layout .cn-tree:not(.expanded) :is(.cn-tree-head, .cn-courses) { display: none; }
+  .pod-layout .cn-tree:not(.expanded) .pod-skip { display: none; }
+  .pod-layout .cn-tree:not(.expanded) .pod-nav-controls { margin: 0; }
+}
+@media (max-width: 430px) {
+  .pod-nav-controls:has(.choice:nth-child(2):last-child) .cn-back { max-width: 34%; text-wrap: balance; }
+  .pod-nav-controls .choice { text-wrap: balance; padding-inline: var(--s1); }
+}
 .pod-archive, .pod-single, .pod-reviews { display: grid; gap: var(--s3); grid-template-columns: minmax(0, 1fr); }
 .pod-archive :is(h2,p), .pod-reviews :is(h2,p) { margin: 0; }
 .pod-archive .choice, .pod-single a, .pod-editions a { min-height: 44px; }
+.pod-archive .choice { min-width: 44px; justify-content: center; }
 .pod-jump { display: flex; align-items: center; gap: var(--s2); min-height: 44px; font: inherit; font-size: var(--t-sm);
   color: var(--accent); background: var(--accent-soft); padding: var(--s2) var(--s3); border: none; border-radius: var(--r-sm);
   text-align: left; cursor: pointer; font-weight: 600; }
@@ -1450,7 +1488,6 @@ a.film-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2p
 .pod-dock .pod-dock-close { min-width: 44px; min-height: 44px; }
 @media (max-width: 760px) {
   .pod-panel { padding: var(--s4); gap: var(--s3); }
-  .pod-sections .choice { padding-inline: var(--s2); font-size: var(--t-xs); }
 }
 .pod-review-list { list-style: none; margin: 8px 0 0; padding: 0; border-top: 1px solid var(--line); }
 .pod-review { display: grid; gap: 2px; padding: 10px 0; border-bottom: 1px solid var(--line); }

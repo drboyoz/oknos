@@ -2243,7 +2243,8 @@ function lessonRing(st, i, size = 40) {
   return ropeRing(frac, st.complete ? "✓" : ringLabel(stageName(st), i + 1), size);
 }
 
-function courseNavigator({ cat, loader, selected, rowLine, levelLine, onSelect, label, lessonBranch, rowLead = (c, st, i) => lessonRing(st, i) }) {
+function courseNavigator({ cat, loader, selected, rowLine, levelLine, onSelect, label, lessonBranch,
+  controls = back => back, rowLead = (c, st, i) => lessonRing(st, i) }) {
   // The tree. `loader(cid)` gives a course's summary (a promise); `rowLine(course, st)` the quiet line
   // under a lesson; `levelLine(course, stages)` the count beside a level; `onSelect(cid, stage, how)`.
   const stored = navOpenStore();
@@ -2318,7 +2319,7 @@ function courseNavigator({ cat, loader, selected, rowLine, levelLine, onSelect, 
   const back = cat.active ? h("button", { type: "button", class: "secondary small-btn cn-back",
     onclick: () => onSelect(cat.active, null, "back") }, icon("target"), t("cn_back_current")) : null;
   fill(nav, h("div", { class: "cn-tree-head" }, h("h2", { id: "cn-tree-title", tabindex: "-1" }, label || t("bk_courses")), collapse),
-    back, h("div", { class: "cn-courses" }, courses));
+    controls(back), h("div", { class: "cn-courses" }, courses));
   return nav;
 }
 
@@ -5051,10 +5052,9 @@ function podEpisodePanel(ep, { eyebrow, bookArg = null, editions = [], covers = 
   ];
 }
 
-function podReviewsFor(cid, stage) {
-  // The personal reviews (daily and weekly) that cover this lesson, newest first.
-  return podState.episodes.filter(e => e.kind !== "chapter"
-    && (e.covers || []).some(c => c.curriculum_id === cid && c.stage_id === stage));
+function podReviewsFor(reviews, cid, stages) {
+  // Match a lesson or a whole level. A review covering two lessons in the level still counts once.
+  return reviews.filter(e => e.covers?.some(c => c.curriculum_id === cid && stages.includes(c.stage_id)));
 }
 
 function podPersonalName(ep) {
@@ -5080,9 +5080,46 @@ function podReviewRow(ep, names, onPick) {
         onclick: () => podPlay(ep) }, icon("play"), podPlayLabel(ep.id))));
 }
 
+function podArchive(entries, reviews, rows, clear) {
+  const title = t(reviews ? "pod_personal" : "pod_other");
+  const heading = h("h2", { tabindex: "-1" }, title);
+  const scope = h("div", { class: "pod-scope", id: "pod-scope" });
+  const group = h("div", { class: "choice-row", role: "group", "aria-label": title });
+  const body = h("div", { "aria-live": "polite" });
+  const kinds = [...new Set(entries.map(e => e.kind))];
+  let scoped = entries;
+  let kind = "";
+  function filter(k) {
+    kind = k;
+    for (const b of group.children) b.setAttribute("aria-pressed", String(b.dataset.kind === kind));
+    const matches = scoped.filter(e => !kind || e.kind === kind);
+    fill(body, matches.length ? rows(matches) :
+      h("p", { class: "muted small" }, t(scoped.length ? "pod_kind_empty" : "pod_reviews_none")));
+    podSyncButtons();
+  }
+  if (kinds.length > 1) {
+    for (const k of ["", ...kinds]) group.append(h("button", { class: "choice", "data-kind": k,
+      onclick: () => filter(k) }, k ? t("pod_kind_" + k) : t("wd_tab_all")));
+  }
+  const section = h("section", { class: "pod-archive" }, heading, reviews ? scope : null, group.childElementCount ? group : null, body);
+  function show(lesson, label) {
+    scoped = lesson ? podReviewsFor(entries, lesson.cid, [lesson.stage]) : entries;
+    if (lesson) {
+      heading.setAttribute("aria-describedby", "pod-scope");
+      fill(scope, h("p", { class: "small" }, label),
+        h("button", { class: "link-button", onclick: clear }, icon("close"), t("pod_all_reviews")));
+    } else if (reviews) {
+      heading.removeAttribute("aria-describedby");
+      fill(scope, h("p", { class: "muted small" }, t("pod_review_help")));
+    }
+    filter(lesson ? kind : "");
+  }
+  return { section, show };
+}
+
 async function renderPodcast(arg) {
   // ?podcast: the current lesson's episode; ?podcast=<course>/<stage>: a lesson's; ?podcast=<episode id>:
-  // that episode (a personal review, or a lesson's in another language). The tree is the Book's.
+  // that episode. ?podcast=reviews/ shows all reviews, reviews/<course>/<stage> just one lesson's.
   resetScreens();
   let cat, pi;
   try {
@@ -5113,8 +5150,9 @@ async function renderPodcast(arg) {
   const other = all.filter(e => e.kind === "chapter" && !names(e.curriculum, e.stage));
   const named = all.find(e => e.id === arg);
   const archive = named ? (named.kind !== "chapter" ? "reviews" : other.includes(named) ? "other" : null)
-    : arg === "reviews/" && personal.length ? "reviews" : arg === "other/" && other.length ? "other"
+    : arg?.startsWith("reviews/") && personal.length ? "reviews" : arg === "other/" && other.length ? "other"
     : courses.length ? null : personal.length ? "reviews" : "other";
+  const reviewing = archive === "reviews";
   const head = h("section", { class: "bk-head cn-head pod-head" }, h("div", {}, h("h1", {}, t("pod_eyebrow"))));
   const switcher = h("div", { class: "pod-sections", role: "group", "aria-label": t("pod_eyebrow") });
   const tab = (section, label, n) => {
@@ -5129,44 +5167,7 @@ async function renderPodcast(arg) {
   const panel = h("section", { class: "cn-panel pod-panel", "aria-live": "polite" });
   const rows = entries => h("ul", { class: "pod-review-list" },
     entries.map(e => podReviewRow(e, names, () => go("podcast", e.id))));
-  const show = body => {
-    fill(app, ...appBar("podcast"), head, switcher.childElementCount > 1 ? switcher : null, body);
-    podSyncButtons();
-  };
-
-  if (archive) {
-    const reviews = archive === "reviews";
-    const entries = reviews ? personal : other;
-    const title = reviews ? t("pod_personal") : t("pod_other");
-    if (named) {
-      fill(panel, ...podEpisodePanel(named, {
-        eyebrow: podPersonalName(named),
-        covers: named.covers?.length ? h("div", { class: "pod-covers-block" },
-          h("p", { class: "small muted" }, t("pod_covered_lessons")), podCoverLinks(named, names)) : null,
-      }).filter(Boolean));
-      return show(h("div", { class: "pod-single" },
-        navLink("podcast", ["← ", title], archive + "/", "tile-link"), panel));
-    }
-    const list = h("section", { class: "pod-archive" }, h("h2", {}, title));
-    if (reviews) list.append(h("p", { class: "muted small" }, t("pod_review_help")));
-    const kinds = [...new Set(entries.map(e => e.kind))];
-    const group = h("div", { class: "choice-row", role: "group", "aria-label": title });
-    const body = h("div");
-    function filter(kind) {
-      for (const b of group.children) b.setAttribute("aria-pressed", String(b.dataset.kind === kind));
-      fill(body, rows(entries.filter(e => !kind || e.kind === kind)));
-      podSyncButtons();
-    }
-    if (kinds.length > 1) {
-      for (const k of ["", ...kinds]) group.append(h("button", { class: "choice", "data-kind": k,
-        onclick: () => filter(k) }, k ? t("pod_kind_" + k) : t("wd_tab_all")));
-      list.append(group);
-    }
-    list.append(body);
-    filter("");
-    return show(list);
-  }
-
+  const tabs = switcher.childElementCount > 1 ? switcher : null;
   let current;
   if (active) {
     try {
@@ -5176,15 +5177,17 @@ async function renderPodcast(arg) {
   }
   const fallback = active || courses[0];
   const requested = named || (!arg && all.find(e => e.id === podDock.ep?.id && e.kind === "chapter"));
-  let want = requested ? { cid: requested.curriculum, stage: requested.stage } : parseLessonArg(arg);
+  let want = archive ? (reviewing && !named ? parseLessonArg(arg?.slice("reviews/".length)) : null)
+    : requested ? { cid: requested.curriculum, stage: requested.stage } : parseLessonArg(arg);
   if (want?.cid === "greek-helper-book") want.cid = "oknos-book";
-  if (!names(want?.cid, want?.stage)) want = { cid: fallback.id, stage: current || lessons[fallback.id][0].id };
+  if (!names(want?.cid, want?.stage)) want = archive ? null : { cid: fallback.id, stage: current || lessons[fallback.id][0].id };
   const linked = h("section", { class: "pod-reviews" });
   const reviewCount = n => t(n === 1 ? "pod_one_review" : "pod_n_reviews", { n });
+  const lessonLabel = (cid, stage) => courseShort(courses.find(c => c.id === cid)) + " · " + names(cid, stage);
   const draw = (cid, stage, edition) => {
     const pod = pi.lesson(cid, stage);
-    const reviews = podReviewsFor(cid, stage);
-    const eyebrow = courseShort(courses.find(c => c.id === cid)) + " · " + names(cid, stage);
+    const reviews = podReviewsFor(personal, cid, [stage]);
+    const eyebrow = lessonLabel(cid, stage);
     const bookArg = lessonArg(cid, stage);
     panel.hidden = !pod;
     linked.hidden = !reviews.length;
@@ -5202,37 +5205,89 @@ async function renderPodcast(arg) {
     }
     podSyncButtons();
   };
+  const main = h("div", { class: "cn-main" });
+  const list = archive && !named ? podArchive(reviewing ? personal : other, reviewing, rows, () => {
+    setScreenArg("podcast", "reviews/");
+    nav.querySelector(".cn-row[aria-current]")?.removeAttribute("aria-current");
+    list.show(null);
+    main.querySelector("h2").focus();
+  }) : null;
+  if (list) {
+    main.append(list.section);
+    list.show(want, want && lessonLabel(want.cid, want.stage));
+  } else if (archive) {
+    fill(panel, ...podEpisodePanel(named, {
+      eyebrow: podPersonalName(named),
+      covers: named.covers?.length ? h("div", { class: "pod-covers-block" },
+        h("p", { class: "small muted" }, t("pod_covered_lessons")), podCoverLinks(named, names)) : null,
+    }).filter(Boolean));
+    main.append(h("div", { class: "pod-single" },
+      navLink("podcast", ["← ", t(reviewing ? "pod_personal" : "pod_other")], archive + "/", "tile-link"), panel));
+  } else {
+    main.append(panel, linked);
+    draw(want.cid, want.stage, named?.id);
+  }
+  if (!courses.length) {
+    fill(app, ...appBar("podcast"), head, tabs, main);
+    return podSyncButtons();
+  }
+
+  const compact = window.matchMedia("(max-width: 900px)");
+  const focusContent = () => {
+    toggleTree(false);
+    const target = !archive && panel.hidden ? linked : main;
+    target.querySelector("h2")?.focus({ preventScroll: true });
+    if (compact.matches || main.getBoundingClientRect().top < 0) window.scrollTo(0, 0);
+  };
   const onSelect = async (cid, id, how) => {
     const stage = id || current;
-    setScreenArg("podcast", lessonArg(cid, stage));
-    draw(cid, stage);
+    const route = (reviewing ? "reviews/" : "") + lessonArg(cid, stage);
+    if (archive && (!reviewing || named)) return go("podcast", route);
+    setScreenArg("podcast", route);
+    if (reviewing) list.show({ cid, stage }, lessonLabel(cid, stage));
+    else draw(cid, stage);
     const row = await navReveal(nav, cid, stage);
-    if (how === "back") row?.scrollIntoView({ block: "nearest" });
-    const target = panel.hidden ? linked : panel;
-    target.querySelector("h2")?.focus({ preventScroll: true });
-    if (PHONE.matches || target.getBoundingClientRect().top < 0) target.scrollIntoView({ block: "start" });
+    if (how === "back" && !compact.matches) row?.scrollIntoView({ block: "nearest" });
+    focusContent();
   };
   const rowLine = (c, st) => {
     const ep = pi.lesson(c.id, st.id)?.ep;
-    const n = podReviewsFor(c.id, st.id).length;
+    const n = podReviewsFor(personal, c.id, [st.id]).length;
+    if (reviewing) return h("span", { class: n ? "pod-has-reviews" : "" }, reviewCount(n));
     return [ep && podStatusSpan(ep), n ? (ep ? " · " : "") + reviewCount(n) : ""];
   };
   const levelLine = (c, stages) => {
-    const eps = stages.map(s => pi.lesson(c.id, s.id)?.ep).filter(Boolean);
+    const eps = reviewing ? [] : stages.map(s => pi.lesson(c.id, s.id)?.ep).filter(Boolean);
     return eps.length ? t("pod_listened_of", { n: eps.filter(ep => podHeard(ep).status === "listened").length, total: eps.length })
-      : reviewCount(new Set(stages.flatMap(st => podReviewsFor(c.id, st.id))).size);
+      : reviewCount(podReviewsFor(personal, c.id, stages.map(st => st.id)).length);
   };
   const nav = courseNavigator({
     cat: { courses, active: current ? active.id : null }, selected: want, onSelect, rowLine, levelLine,
     loader: cid => ({ stages: lessons[cid].map(st => ({ ...st, state: cid === active?.id && st.id === current ? "current" : "" })) }),
-    rowLead: (c, st) => podStatusIcon(pi.lesson(c.id, st.id)?.ep || null),
+    rowLead: (c, st) => reviewing ? null : podStatusIcon(pi.lesson(c.id, st.id)?.ep || null),
+    controls: back => h("div", { class: "pod-nav-controls" }, back, tabs,
+      h("button", { class: "link-button pod-skip", onclick: focusContent }, t("pod_skip_courses"))),
   });
-  head.append(h("button", { type: "button", class: "secondary cn-all", onclick: () => {
-    nav.scrollIntoView({ block: "start" });
-    nav.querySelector("#cn-tree-title")?.focus({ preventScroll: true });
-  } }, icon("lines"), t("cn_all_courses")));
-  draw(want.cid, want.stage, named?.id);
-  show(h("div", { class: "cn-layout pod-layout" }, h("div", { class: "cn-main" }, panel, linked), nav));
+  nav.classList.toggle("pod-review-tree", reviewing);
+  const toggleTree = open => {
+    nav.classList.toggle("expanded", open);
+    toggle.setAttribute("aria-expanded", String(open));
+  };
+  const toggle = h("button", { type: "button", class: "secondary cn-all", "aria-expanded": "false",
+    "aria-controls": "pod-courses", onclick: () => toggleTree(!nav.classList.contains("expanded")) },
+    icon("lines"), t("cn_all_courses"));
+  nav.querySelector(".cn-courses").id = "pod-courses";
+  nav.addEventListener("keydown", e => {
+    if (e.key === "Escape" && compact.matches && nav.classList.contains("expanded")) {
+      toggleTree(false);
+      toggle.focus();
+    }
+  });
+  head.append(toggle);
+  const fromPodcast = app.querySelector(".pod-layout :focus");
+  fill(app, ...appBar("podcast"), head, h("div", { class: "cn-layout pod-layout" }, nav, main));
+  podSyncButtons();
+  if (fromPodcast) focusContent();
 }
 
 // ---------- the films of the Oknos myth (docs/brand/animations/, served at /films/ by src/oknos/films.py) ----------

@@ -83,6 +83,56 @@ def test_a_podcast_plays_only_in_the_dock_at_the_bottom():
     assert re.search(r"\.pod-dock \{ position: fixed;[^}]*bottom: 0", css)
 
 
+def test_podcast_reviews_filter_by_course_and_lesson_then_kind():
+    """Run the archive's actual filters with small stand-ins for the DOM helpers."""
+    import shutil
+    import subprocess
+
+    import pytest
+
+    node = shutil.which("node")
+    if not node:
+        pytest.skip("Node is not installed")
+    js = _js()
+    script = js[js.index("function podReviewsFor("):js.index("async function renderPodcast(")] + """
+    const assert = require("node:assert/strict");
+    const t = key => key, icon = t, podSyncButtons = () => {};
+    function h(tag, props, ...children) {
+      return {children, ...props, dataset: {kind: props["data-kind"]},
+        get childElementCount() {return children.length},
+        append(c) {children.push(c)}, setAttribute(k,v) {this[k]=v}, removeAttribute(k) {delete this[k]}};
+    }
+    function fill(el, ...children) {el.children = children}
+    const cover = (curriculum_id, stage_id) => ({curriculum_id, stage_id});
+    const bridge = cover("book", "bridge");
+    const entries = [
+      {id: 1, kind: "daily", covers: [bridge, cover("book", "intro")]},
+      {id: 2, kind: "weekly", covers: [cover("short", "bridge")]},
+      {id: 3, kind: "weekly", covers: [bridge]},
+      {id: 4, kind: "daily"}
+    ];
+    const ids = episodes => episodes.map(e => e.id);
+    assert.deepEqual(ids(podReviewsFor(entries, "book", ["intro", "bridge"])), [1,3]);
+    const archive = podArchive(entries, true, ids, () => archive.show(null));
+    const [,scope,group,body] = archive.section.children;
+    const results = () => body.children[0];
+    archive.show(null);
+    assert.deepEqual(results(), [1,2,3,4]);
+    archive.show({cid: "book", stage: "bridge"}, "Bridge");
+    assert.deepEqual(results(), [1,3]);
+    group.children.find(b => b.dataset.kind === "weekly").onclick();
+    assert.deepEqual(results(), [3]);
+    archive.show({cid: "book", stage: "intro"}, "Intro");
+    assert.equal(results().children[0], "pod_kind_empty");
+    archive.show({cid: "book", stage: "later"}, "Later");
+    assert.equal(results().children[0], "pod_reviews_none");
+    scope.children.find(b => b.onclick).onclick();
+    assert.deepEqual(results(), [1,2,3,4]);
+    """
+    done = subprocess.run([node], input=script.encode("utf-8"), capture_output=True)
+    assert done.returncode == 0, done.stderr.decode("utf-8", "replace")
+
+
 def test_every_script_parses():
     # 2026-12-07: one extra ")" in coach.js (9ae3896) left the Coach screen blank, and no Python test saw it.
     # Each file is parsed as the module the browser loads, with Node when it is there.
