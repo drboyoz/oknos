@@ -83,8 +83,8 @@ def test_a_podcast_plays_only_in_the_dock_at_the_bottom():
     assert re.search(r"\.pod-dock \{ position: fixed;[^}]*bottom: 0", css)
 
 
-def test_podcast_reviews_filter_by_course_and_lesson_then_kind():
-    """Run the archive's actual filters with small stand-ins for the DOM helpers."""
+def test_podcast_review_rows_are_recordings_ordered_by_coverage():
+    """Exercise the review navigator with small stand-ins for the DOM helpers."""
     import shutil
     import subprocess
 
@@ -94,40 +94,51 @@ def test_podcast_reviews_filter_by_course_and_lesson_then_kind():
     if not node:
         pytest.skip("Node is not installed")
     js = _js()
-    script = js[js.index("function podReviewsFor("):js.index("async function renderPodcast(")] + """
+    script = js[js.index("function podReviewGroups("):js.index("async function renderPodcast(")] + """
     const assert = require("node:assert/strict");
-    const t = key => key, icon = t, podSyncButtons = () => {};
+    const t = key => key, icon = t, fmtDate = t, podTitle = e => e.id, podStatusSpan = () => null;
     function h(tag, props, ...children) {
-      return {children, ...props, dataset: {kind: props["data-kind"]},
-        get childElementCount() {return children.length},
-        append(c) {children.push(c)}, setAttribute(k,v) {this[k]=v}, removeAttribute(k) {delete this[k]}};
+      return {tag, ...props, children: children.flat().filter(Boolean), dataset: {kind: props["data-kind"]},
+        append(c) {this.children.push(c)}, setAttribute(k,v) {this[k]=v}, removeAttribute(k) {delete this[k]}};
     }
-    function fill(el, ...children) {el.children = children}
+    function fill(el, ...children) {el.children = children.flat()}
     const cover = (curriculum_id, stage_id) => ({curriculum_id, stage_id});
-    const bridge = cover("book", "bridge");
     const entries = [
-      {id: 1, kind: "daily", covers: [bridge, cover("book", "intro")]},
-      {id: 2, kind: "weekly", covers: [cover("short", "bridge")]},
-      {id: 3, kind: "weekly", covers: [bridge]},
-      {id: 4, kind: "daily"}
+      {id: "no-links", kind: "daily"},
+      {id: "same-stage", kind: "weekly", covers: [cover("short", "bridge")]},
+      {id: "intro", kind: "daily", covers: [cover("book", "intro")]},
+      {id: "both", kind: "weekly", covers: [cover("book", "intro"), cover("book", "bridge")]},
+      {id: "older", kind: "daily", covers: [cover("book", "bridge")]}
     ];
-    const ids = episodes => episodes.map(e => e.id);
-    assert.deepEqual(ids(podReviewsFor(entries, "book", ["intro", "bridge"])), [1,3]);
-    const archive = podArchive(entries, true, ids, () => archive.show(null));
-    const [,scope,group,body] = archive.section.children;
-    const results = () => body.children[0];
-    archive.show(null);
-    assert.deepEqual(results(), [1,2,3,4]);
-    archive.show({cid: "book", stage: "bridge"}, "Bridge");
-    assert.deepEqual(results(), [1,3]);
-    group.children.find(b => b.dataset.kind === "weekly").onclick();
-    assert.deepEqual(results(), [3]);
-    archive.show({cid: "book", stage: "intro"}, "Intro");
-    assert.equal(results().children[0], "pod_kind_empty");
-    archive.show({cid: "book", stage: "later"}, "Later");
-    assert.equal(results().children[0], "pod_reviews_none");
-    scope.children.find(b => b.onclick).onclick();
-    assert.deepEqual(results(), [1,2,3,4]);
+    const groups = podReviewGroups(entries, "book", "bridge");
+    assert.deepEqual(groups.map(g => g.label), ["pod_for_current", "pod_from_course", "pod_other_courses", "pod_unlinked"]);
+    const picks = [];
+    const nav = podReviewNavigator({groups, selected: entries[3], lessonName: (c,s) => c + "/" + s,
+      onSelect: (ep, focus) => picks.push([ep.id, focus])});
+    function find(el, key) {
+      if (typeof el !== "object") return [];
+      return [el, ...el.children.flatMap(child => find(child, key))].filter(e => e[key] != null);
+    }
+    const rows = () => find(nav, "data-review");
+    const ids = () => rows().map(b => b["data-review"]);
+    const selected = () => rows().filter(b => b["aria-current"]).map(b => b["data-review"]);
+    const filter = k => find(nav, "data-kind").find(b => b.dataset.kind === k).onclick();
+    assert.deepEqual(ids(), ["both","older","intro","same-stage","no-links"]);
+    assert.deepEqual(selected(), ["both"]);
+    function labels(el) {
+      return typeof el === "string" ? [el] : el.children.flatMap(labels);
+    }
+    assert.deepEqual(labels(rows()[0]).filter(s => s.startsWith("book/")), ["book/intro", "book/bridge"]);
+    assert.ok(!labels(rows()[4]).some(s => s.includes("/")));
+    rows()[3].onclick();
+    assert.deepEqual(selected(), ["same-stage"]);
+    filter("daily");
+    assert.deepEqual(ids(), ["older","intro","no-links"]);
+    assert.deepEqual(selected(), ["older"]);
+    filter("");
+    assert.equal(rows().length, 5);
+    assert.deepEqual(picks, [["same-stage", true], ["older", false]]);
+    assert.deepEqual(podReviewGroups([entries[0]], undefined, undefined), [{label: "pod_unlinked", items: [entries[0]]}]);
     """
     done = subprocess.run([node], input=script.encode("utf-8"), capture_output=True)
     assert done.returncode == 0, done.stderr.decode("utf-8", "replace")

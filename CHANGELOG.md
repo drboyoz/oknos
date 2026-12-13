@@ -8,7 +8,7 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ### Changed
 
-- **Podcast has the same course list on Lessons and Your own reviews.** Switch between them beside Back to current lesson. Pick a lesson in Your own reviews to see the recordings that cover it, then use Show all reviews to clear the filters. On a phone, All courses opens the list above the results.
+- **Podcast now lists recordings in Your own reviews.** Reviews covering your current lesson come first. Each recording shows the lessons it covers. Pick one to open its episode, or narrow the list to Daily or Weekly. On a phone, tap Choose review. Switch to Lessons for the course tree and Back to current lesson.
 
 - **Lesson rings show what you have learned.** A lesson's ring, its checkmark and "N of M words and forms learned" now count the words and forms you have learned (secure or known, as Words counts them), not those answered right once; the check appears only when all of them are learned, so a ring may stay short of full after you have moved on. The next lesson still opens as before (80% answered right, or the lesson check), and a lesson you have reached never closes again. On the Book screen, a lesson passed but not fully learned reads "Done · N% learned".
 

@@ -5080,46 +5080,68 @@ function podReviewRow(ep, names, onPick) {
         onclick: () => podPlay(ep) }, icon("play"), podPlayLabel(ep.id))));
 }
 
-function podArchive(entries, reviews, rows, clear) {
-  const title = t(reviews ? "pod_personal" : "pod_other");
-  const heading = h("h2", { tabindex: "-1" }, title);
-  const scope = h("div", { class: "pod-scope", id: "pod-scope" });
-  const group = h("div", { class: "choice-row", role: "group", "aria-label": title });
-  const body = h("div", { "aria-live": "polite" });
-  const kinds = [...new Set(entries.map(e => e.kind))];
-  let scoped = entries;
-  let kind = "";
-  function filter(k) {
-    kind = k;
-    for (const b of group.children) b.setAttribute("aria-pressed", String(b.dataset.kind === kind));
-    const matches = scoped.filter(e => !kind || e.kind === kind);
-    fill(body, matches.length ? rows(matches) :
-      h("p", { class: "muted small" }, t(scoped.length ? "pod_kind_empty" : "pod_reviews_none")));
-    podSyncButtons();
+function podReviewGroups(entries, activeId, current) {
+  // Entries already come newest first. Keep that order within each group, and put a
+  // recording that covers several lessons in its most relevant group only.
+  const groups = new Map(["pod_for_current", "pod_from_course", "pod_other_courses", "pod_unlinked"]
+    .map(label => [label, []]));
+  for (const ep of entries) {
+    const covers = ep.covers || [];
+    const own = covers.filter(c => c.curriculum_id === activeId);
+    const label = current && own.some(c => c.stage_id === current) ? "pod_for_current"
+      : own.length ? "pod_from_course" : covers.length ? "pod_other_courses" : "pod_unlinked";
+    groups.get(label).push(ep);
   }
-  if (kinds.length > 1) {
-    for (const k of ["", ...kinds]) group.append(h("button", { class: "choice", "data-kind": k,
-      onclick: () => filter(k) }, k ? t("pod_kind_" + k) : t("wd_tab_all")));
+  return [...groups].filter(([, items]) => items.length).map(([label, items]) => ({ label, items }));
+}
+
+function podReviewNavigator({ groups, selected, controls, lessonName, onSelect }) {
+  const title = t("pod_reviews_title");
+  const filters = h("div", { class: "choice-row", role: "group", "aria-label": title });
+  const body = h("div", { class: "pod-recordings" });
+  const kinds = new Set(groups.flatMap(group => group.items.map(e => e.kind)));
+  const buttons = new Map();
+  function select(ep, focus) {
+    buttons.get(selected.id)?.removeAttribute("aria-current");
+    selected = ep;
+    buttons.get(ep.id).setAttribute("aria-current", "true");
+    onSelect(ep, focus);
   }
-  const section = h("section", { class: "pod-archive" }, heading, reviews ? scope : null, group.childElementCount ? group : null, body);
-  function show(lesson, label) {
-    scoped = lesson ? podReviewsFor(entries, lesson.cid, [lesson.stage]) : entries;
-    if (lesson) {
-      heading.setAttribute("aria-describedby", "pod-scope");
-      fill(scope, h("p", { class: "small" }, label),
-        h("button", { class: "link-button", onclick: clear }, icon("close"), t("pod_all_reviews")));
-    } else if (reviews) {
-      heading.removeAttribute("aria-describedby");
-      fill(scope, h("p", { class: "muted small" }, t("pod_review_help")));
-    }
-    filter(lesson ? kind : "");
+  function row(ep) {
+    const lessons = (ep.covers || []).map(c => lessonName(c.curriculum_id, c.stage_id)).filter(Boolean);
+    const button = h("button", { type: "button", class: "pod-recording", "data-review": ep.id,
+      "aria-current": ep === selected ? "true" : null, onclick: () => select(ep, true) },
+      h("span", { class: "pod-recording-meta" },
+        h("span", {}, t("pod_kind_" + ep.kind), " · ", fmtDate(ep.date || ep.rendered)), podStatusSpan(ep)),
+      h("strong", {}, podTitle(ep)),
+      lessons.length ? h("span", { class: "pod-recording-lessons" }, icon("book"),
+        h("span", {}, h("span", { class: "sr-only" }, t("pod_covered_lessons") + " "),
+          lessons.map(name => h("span", {}, name)))) : null);
+    buttons.set(ep.id, button);
+    return h("li", {}, button);
   }
-  return { section, show };
+  function filter(kind) {
+    for (const b of filters.children) b.setAttribute("aria-pressed", String(b.dataset.kind === kind));
+    buttons.clear();
+    const visible = groups.map(({ label, items }) => ({ label, items: items.filter(e => !kind || e.kind === kind) }))
+      .filter(group => group.items.length);
+    fill(body, visible.map(({ label, items }) => h("section", {},
+      h("h3", { class: "eyebrow" }, t(label)), h("ul", {}, items.map(row)))));
+    if (!buttons.has(selected.id)) select(visible[0].items[0], false);
+  }
+  if (kinds.size > 1) {
+    for (const k of ["", "daily", "weekly"]) filters.append(h("button", { type: "button", class: "choice",
+      "data-kind": k, onclick: () => filter(k) }, k ? t("pod_kind_" + k) : t("wd_tab_all")));
+  }
+  filter("");
+  return h("nav", { class: "pod-review-nav", "aria-labelledby": "pod-review-title" },
+    h("div", { class: "cn-tree-head" }, h("h2", { id: "pod-review-title" }, title)),
+    controls, h("div", { class: "pod-review-index" }, kinds.size > 1 ? filters : null, body));
 }
 
 async function renderPodcast(arg) {
   // ?podcast: the current lesson's episode; ?podcast=<course>/<stage>: a lesson's; ?podcast=<episode id>:
-  // that episode. ?podcast=reviews/ shows all reviews, reviews/<course>/<stage> just one lesson's.
+  // that episode. ?podcast=reviews/ opens the first review in relevance order.
   resetScreens();
   let cat, pi;
   try {
@@ -5175,10 +5197,69 @@ async function renderPodcast(arg) {
       if (names(active.id, data.current?.id)) current = data.current.id;
     } catch { /* the recordings can still be browsed */ }
   }
+  const main = h("div", { class: "cn-main" });
+  const compact = window.matchMedia("(max-width: 900px)");
+  function focusContent() {
+    main.querySelector("section:not([hidden]) > h2")?.focus({ preventScroll: true });
+    if (compact.matches || main.getBoundingClientRect().top < 0) window.scrollTo(0, 0);
+  }
+  const controls = back => h("div", { class: "pod-nav-controls" }, back, tabs,
+    h("button", { class: "link-button pod-skip", onclick: () => closeList() },
+      t(reviewing ? "pod_skip_reviews" : "pod_skip_courses")));
+  let closeList;
+  function show(nav) {
+    const index = nav.querySelector(reviewing ? ".pod-review-index" : ".cn-courses");
+    index.id = "pod-index";
+    const expand = open => {
+      nav.classList.toggle("expanded", open);
+      toggle.setAttribute("aria-expanded", String(open));
+    };
+    closeList = () => { expand(false); focusContent(); };
+    const toggle = h("button", { type: "button", class: "secondary cn-all", "aria-expanded": "false",
+      "aria-controls": index.id, onclick: () => expand(!nav.classList.contains("expanded")) },
+      icon("lines"), t(reviewing ? "pod_choose_review" : "cn_all_courses"));
+    nav.addEventListener("keydown", e => {
+      if (e.key === "Escape" && compact.matches && nav.classList.contains("expanded")) {
+        expand(false);
+        toggle.focus();
+      }
+    });
+    head.append(toggle);
+    const fromPodcast = app.querySelector(".pod-layout :focus");
+    fill(app, ...appBar("podcast"), head, h("div", { class: "cn-layout pod-layout" }, nav, main));
+    podSyncButtons();
+    if (fromPodcast) focusContent();
+  }
+
+  const drawEpisode = ep => fill(panel, ...podEpisodePanel(ep, {
+    eyebrow: podPersonalName(ep),
+    covers: ep.covers?.length ? h("div", { class: "pod-covers-block" },
+      h("p", { class: "small muted" }, t("pod_covered_lessons")), podCoverLinks(ep, names)) : null,
+  }));
+  if (reviewing) {
+    const groups = podReviewGroups(personal, active?.id, current);
+    // Older lesson-filter bookmarks can still open a matching recording without hiding the others.
+    const old = arg?.startsWith("reviews/") && parseLessonArg(arg.slice("reviews/".length));
+    const match = old && podReviewsFor(personal, old.cid, [old.stage])[0];
+    const selected = named || match || groups[0].items[0];
+    const lessonName = (cid, sid) => {
+      const name = names(cid, sid);
+      if (!name || cid === active?.id) return name;
+      return courseShort(courses.find(c => c.id === cid)) + " · " + name;
+    };
+    main.append(panel);
+    drawEpisode(selected);
+    return show(podReviewNavigator({ groups, selected, controls: controls(null), lessonName,
+      onSelect: (ep, focus) => {
+        setScreenArg("podcast", ep.id);
+        drawEpisode(ep);
+        podSyncButtons();
+        if (focus) closeList();
+      } }));
+  }
   const fallback = active || courses[0];
   const requested = named || (!arg && all.find(e => e.id === podDock.ep?.id && e.kind === "chapter"));
-  let want = archive ? (reviewing && !named ? parseLessonArg(arg?.slice("reviews/".length)) : null)
-    : requested ? { cid: requested.curriculum, stage: requested.stage } : parseLessonArg(arg);
+  let want = requested ? { cid: requested.curriculum, stage: requested.stage } : parseLessonArg(arg);
   if (want?.cid === "greek-helper-book") want.cid = "oknos-book";
   if (!names(want?.cid, want?.stage)) want = archive ? null : { cid: fallback.id, stage: current || lessons[fallback.id][0].id };
   const linked = h("section", { class: "pod-reviews" });
@@ -5205,89 +5286,48 @@ async function renderPodcast(arg) {
     }
     podSyncButtons();
   };
-  const main = h("div", { class: "cn-main" });
-  const list = archive && !named ? podArchive(reviewing ? personal : other, reviewing, rows, () => {
-    setScreenArg("podcast", "reviews/");
-    nav.querySelector(".cn-row[aria-current]")?.removeAttribute("aria-current");
-    list.show(null);
-    main.querySelector("h2").focus();
-  }) : null;
-  if (list) {
-    main.append(list.section);
-    list.show(want, want && lessonLabel(want.cid, want.stage));
-  } else if (archive) {
-    fill(panel, ...podEpisodePanel(named, {
-      eyebrow: podPersonalName(named),
-      covers: named.covers?.length ? h("div", { class: "pod-covers-block" },
-        h("p", { class: "small muted" }, t("pod_covered_lessons")), podCoverLinks(named, names)) : null,
-    }).filter(Boolean));
-    main.append(h("div", { class: "pod-single" },
-      navLink("podcast", ["← ", t(reviewing ? "pod_personal" : "pod_other")], archive + "/", "tile-link"), panel));
+  if (archive) {
+    if (named) {
+      drawEpisode(named);
+      main.append(h("div", { class: "pod-single" },
+        navLink("podcast", ["← ", t("pod_other")], "other/", "tile-link"), panel));
+    } else {
+      main.append(h("section", { class: "pod-archive" }, h("h2", { tabindex: "-1" }, t("pod_other")), rows(other)));
+    }
+    if (!courses.length) {
+      fill(app, ...appBar("podcast"), head, tabs, main);
+      return podSyncButtons();
+    }
   } else {
     main.append(panel, linked);
     draw(want.cid, want.stage, named?.id);
   }
-  if (!courses.length) {
-    fill(app, ...appBar("podcast"), head, tabs, main);
-    return podSyncButtons();
-  }
 
-  const compact = window.matchMedia("(max-width: 900px)");
-  const focusContent = () => {
-    toggleTree(false);
-    const target = !archive && panel.hidden ? linked : main;
-    target.querySelector("h2")?.focus({ preventScroll: true });
-    if (compact.matches || main.getBoundingClientRect().top < 0) window.scrollTo(0, 0);
-  };
   const onSelect = async (cid, id, how) => {
     const stage = id || current;
-    const route = (reviewing ? "reviews/" : "") + lessonArg(cid, stage);
-    if (archive && (!reviewing || named)) return go("podcast", route);
-    setScreenArg("podcast", route);
-    if (reviewing) list.show({ cid, stage }, lessonLabel(cid, stage));
-    else draw(cid, stage);
+    if (archive) return go("podcast", lessonArg(cid, stage));
+    setScreenArg("podcast", lessonArg(cid, stage));
+    draw(cid, stage);
     const row = await navReveal(nav, cid, stage);
     if (how === "back" && !compact.matches) row?.scrollIntoView({ block: "nearest" });
-    focusContent();
+    closeList();
   };
   const rowLine = (c, st) => {
     const ep = pi.lesson(c.id, st.id)?.ep;
     const n = podReviewsFor(personal, c.id, [st.id]).length;
-    if (reviewing) return h("span", { class: n ? "pod-has-reviews" : "" }, reviewCount(n));
     return [ep && podStatusSpan(ep), n ? (ep ? " · " : "") + reviewCount(n) : ""];
   };
   const levelLine = (c, stages) => {
-    const eps = reviewing ? [] : stages.map(s => pi.lesson(c.id, s.id)?.ep).filter(Boolean);
+    const eps = stages.map(s => pi.lesson(c.id, s.id)?.ep).filter(Boolean);
     return eps.length ? t("pod_listened_of", { n: eps.filter(ep => podHeard(ep).status === "listened").length, total: eps.length })
       : reviewCount(podReviewsFor(personal, c.id, stages.map(st => st.id)).length);
   };
   const nav = courseNavigator({
-    cat: { courses, active: current ? active.id : null }, selected: want, onSelect, rowLine, levelLine,
+    cat: { courses, active: current ? active.id : null }, selected: want, onSelect, rowLine, levelLine, controls,
     loader: cid => ({ stages: lessons[cid].map(st => ({ ...st, state: cid === active?.id && st.id === current ? "current" : "" })) }),
-    rowLead: (c, st) => reviewing ? null : podStatusIcon(pi.lesson(c.id, st.id)?.ep || null),
-    controls: back => h("div", { class: "pod-nav-controls" }, back, tabs,
-      h("button", { class: "link-button pod-skip", onclick: focusContent }, t("pod_skip_courses"))),
+    rowLead: (c, st) => podStatusIcon(pi.lesson(c.id, st.id)?.ep || null),
   });
-  nav.classList.toggle("pod-review-tree", reviewing);
-  const toggleTree = open => {
-    nav.classList.toggle("expanded", open);
-    toggle.setAttribute("aria-expanded", String(open));
-  };
-  const toggle = h("button", { type: "button", class: "secondary cn-all", "aria-expanded": "false",
-    "aria-controls": "pod-courses", onclick: () => toggleTree(!nav.classList.contains("expanded")) },
-    icon("lines"), t("cn_all_courses"));
-  nav.querySelector(".cn-courses").id = "pod-courses";
-  nav.addEventListener("keydown", e => {
-    if (e.key === "Escape" && compact.matches && nav.classList.contains("expanded")) {
-      toggleTree(false);
-      toggle.focus();
-    }
-  });
-  head.append(toggle);
-  const fromPodcast = app.querySelector(".pod-layout :focus");
-  fill(app, ...appBar("podcast"), head, h("div", { class: "cn-layout pod-layout" }, nav, main));
-  podSyncButtons();
-  if (fromPodcast) focusContent();
+  show(nav);
 }
 
 // ---------- the films of the Oknos myth (docs/brand/animations/, served at /films/ by src/oknos/films.py) ----------
