@@ -527,6 +527,8 @@
   "films_missing": "Filmler bu bilgisayarda yok.",
   "films_link_coach": "Neden eşek? Filmleri izle",
   "quest_mode": "Görev modu",
+  "quest_mode_note": "kitap bir harita gibi: her seviye bir rota, her ders bir görev.",
+  "quest_mode_open": "Görev modunu aç",
   "films_link_book": "Oknos'un filmleri",
   "welcome_title": "Oknos'a hoş geldin",
   "welcome_line": "Başlamadan önce: adın hikâyesini anlatan kısa bir film.",

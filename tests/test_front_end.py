@@ -158,6 +158,15 @@ def test_every_pod_reviews_for_call_passes_the_reviews_a_course_and_stages():
         assert n == 3, f"podReviewsFor needs (reviews, cid, stages): {call}"
 
 
+def test_quest_mode_is_in_the_menu_and_on_top_of_progress():
+    """The maintainer could not find Quest mode behind a small text link (2026-12-13)."""
+    js = _js()
+    nav = js[js.index("const NAV_GROUPS = ["):js.index("const TAB_ITEMS")]
+    assert '["quest", "quest_mode", "flag", "/quest/"]' in nav
+    progress = js[js.index("async function renderProgress("):]
+    assert 'h("a", { class: "primary", href: "/quest/" }' in progress
+
+
 def test_every_script_parses():
     # 2026-12-07: one extra ")" in coach.js (9ae3896) left the Coach screen blank, and no Python test saw it.
     # Each file is parsed as the module the browser loads, with Node when it is there.

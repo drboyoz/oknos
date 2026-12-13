@@ -438,14 +438,17 @@ function navLink(name, label, arg = null, cls = "") {
 // alone. The chapter reader asks for focus: the sidebar shrinks to its icons and a phone hides the tabs.
 
 const NAV_GROUPS = [
-  ["nav_group_study", [["home", "nav_home", "home"], ["book", "nav_book", "book"], ["practise", "nav_practise_short", "cards"],
+  // An item with a fourth part is a page of its own (Quest mode at /quest/), linked by its address.
+  ["nav_group_study", [["home", "nav_home", "home"], ["book", "nav_book", "book"], ["quest", "quest_mode", "flag", "/quest/"],
+                       ["practise", "nav_practise_short", "cards"],
                        ["podcast", "nav_podcast", "headphones"], ["exam", "nav_exam", "clipboard"], ["coach", "nav_coach", "coach"]]],
   ["nav_group_record", [["words", "nav_words_short", "letters"], ["verbs", "nav_verbs_short", "verb"],
                         ["progress", "nav_progress", "chart"]]],
 ];
 const TAB_ITEMS = ["home", "book", "practise", "podcast"];  // the phone's tab bar; the rest are under "More"
 const SETTINGS_ITEM = ["settings", "nav_settings", "gear"];
-const navItems = () => NAV_GROUPS.flatMap(([, items]) => items).filter(([name]) => name in SCREENS);
+const navShown = ([name, , , href]) => href || name in SCREENS;
+const navItems = () => NAV_GROUPS.flatMap(([, items]) => items).filter(navShown);
 const NARROW = window.matchMedia("(max-width: 1023px)");  // a small laptop or a tablet: the sidebar shows icons
 const PHONE = window.matchMedia("(max-width: 760px)");
 const shell = { active: null, side: null, tabs: null, sheet: null, scrim: null };
@@ -462,8 +465,10 @@ function appBar(active, { focus = false } = {}) {
     navLink("home", wordmark(), null, "home-link"))];
 }
 
-function shellLink([name, key, ic], active, cls) {
-  const a = navLink(name, [icon(ic), h("span", { class: "nav-label" }, t(key))], null, `${cls}${name === active ? " on" : ""}`);
+function shellLink([name, key, ic, href], active, cls) {
+  const label = [icon(ic), h("span", { class: "nav-label" }, t(key))];
+  const a = href ? h("a", { href, class: cls }, label)
+    : navLink(name, label, null, `${cls}${name === active ? " on" : ""}`);
   a.title = t(key);
   if (name === active) a.setAttribute("aria-current", "page");
   return a;
@@ -492,7 +497,7 @@ function mountShell(active) {
     h("div", { class: "side-top" }, navLink("home", wordmark(), null, "home-link side-brand"), collapse),
     h("nav", { class: "side-nav", "aria-label": t("nav_label") },
       NAV_GROUPS.map(([gk, items]) => h("div", { class: "side-group" }, h("p", { class: "side-head" }, t(gk)),
-        items.filter(([name]) => name in SCREENS).map(it => shellLink(it, active, "side-link"))))),
+        items.filter(navShown).map(it => shellLink(it, active, "side-link"))))),
     h("div", { class: "side-foot" }, shellLink(SETTINGS_ITEM, active, "side-link"),
       h("div", { class: "side-tools" }, themeSwitch(), langSwitch())));
   const rest = [...navItems().filter(([name]) => !TAB_ITEMS.includes(name)), SETTINGS_ITEM];
@@ -4432,8 +4437,10 @@ async function renderProgress() {
   paint();
   fill(app, ...appBar("progress"),
     h("section", { class: "pr-head pr-head-row pg-head2" },
-      h("div", {}, h("p", { class: "eyebrow" }, t("nav_group_record")), h("h1", {}, t("nav_progress")),
-        h("a", { class: "tile-link", href: "/quest/" }, t("quest_mode"), icon("arrow"))), head),
+      h("div", {}, h("p", { class: "eyebrow" }, t("nav_group_record")), h("h1", {}, t("nav_progress"))), head),
+    h("div", { class: "cn-note ready pg-quest" },
+      h("p", {}, h("strong", {}, t("quest_mode")), " · ", t("quest_mode_note")),
+      h("a", { class: "primary", href: "/quest/" }, icon("flag"), t("quest_mode_open"), icon("arrow"))),
     p.first ? h("p", { class: "muted pg-first" }, t("pg_sub_first")) : null,
     strip,
     h("div", { class: "pg-top" }, weekBox,

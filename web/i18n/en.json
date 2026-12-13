@@ -527,6 +527,8 @@
   "films_missing": "The films are not on this computer.",
   "films_link_coach": "Why a donkey? Watch the films",
   "quest_mode": "Quest mode",
+  "quest_mode_note": "the book as a map: each level a route, each lesson a quest.",
+  "quest_mode_open": "Open Quest mode",
   "films_link_book": "The films of Oknos",
   "welcome_title": "Welcome to Oknos",
   "welcome_line": "Before you start: a short film about the name.",
