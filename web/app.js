@@ -439,11 +439,10 @@ function navLink(name, label, arg = null, cls = "") {
 
 const NAV_GROUPS = [
   // An item with a fourth part is a page of its own (Quest mode at /quest/), linked by its address.
-  ["nav_group_study", [["home", "nav_home", "home"], ["book", "nav_book", "book"], ["quest", "quest_mode", "flag", "/quest/"],
-                       ["practise", "nav_practise_short", "cards"],
+  ["nav_group_study", [["home", "nav_home", "home"], ["book", "nav_book", "book"], ["practise", "nav_practise_short", "cards"],
                        ["podcast", "nav_podcast", "headphones"], ["exam", "nav_exam", "clipboard"], ["coach", "nav_coach", "coach"]]],
   ["nav_group_record", [["words", "nav_words_short", "letters"], ["verbs", "nav_verbs_short", "verb"],
-                        ["progress", "nav_progress", "chart"]]],
+                        ["progress", "nav_progress", "chart"], ["quest", "quest_mode", "flag", "/quest/"]]],
 ];
 const TAB_ITEMS = ["home", "book", "practise", "podcast"];  // the phone's tab bar; the rest are under "More"
 const SETTINGS_ITEM = ["settings", "nav_settings", "gear"];

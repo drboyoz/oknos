@@ -8,7 +8,7 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ### Added
 
-- **Quest mode** opens from the menu (under Book; on a phone, under More) and from a card at the top of Progress. Choose a course and an island to see its lessons, inspect the eight activities and find what remains for 100%. Finish the chapter, its dialogues, practice and the lesson podcast wherever available. Finished quests stay finished. The rope tracks longer-term recall separately. Play a whole dialogue in Quest or the chapter reader, or mark earlier listens yourself. The verb panel counts answers at each study level.
+- **Quest mode** opens from the menu (under Progress; on a phone, under More beside Progress) and from a card at the top of Progress. Choose a course and an island to see its lessons, inspect the eight activities and find what remains for 100%. Finish the chapter, its dialogues, practice and the lesson podcast wherever available. Finished quests stay finished. The rope tracks longer-term recall separately. Play a whole dialogue in Quest or the chapter reader, or mark earlier listens yourself. The verb panel counts answers at each study level.
 
 ### Changed
 
