@@ -2364,11 +2364,12 @@ async function switchCourse(id, then = null) {
 async function podIndex(required = false) {
   // The chapter episodes by lesson: (course, stage) → the best episode (the learner's explanation language
   // first, then the newest), with the other editions. The server names an episode's course when its
-  // script did not and only one course has that stage. Empty on any error.
+  // script did not and only one course has that stage. `reviews` are the personal (daily and weekly)
+  // episodes, for podReviewsFor. Empty on any error.
   let data;
   try { data = await api("/api/podcasts"); } catch (e) {
     if (required) throw e;
-    return { lesson: () => null, data: { episodes: [], listens: {} } };
+    return { lesson: () => null, reviews: [], data: { episodes: [], listens: {} } };
   }
   const best = new Map();
   for (const e of data.episodes || []) {  // newest first from the server
@@ -2384,7 +2385,8 @@ async function podIndex(required = false) {
   }
   podState.episodes = data.episodes || [];
   podState.listens = data.listens || {};
-  return { data, lesson: (cid, stage) => best.get(lessonArg(cid, stage)) || null };
+  const reviews = podState.episodes.filter(e => e.kind !== "chapter");
+  return { data, reviews, lesson: (cid, stage) => best.get(lessonArg(cid, stage)) || null };
 }
 
 async function renderBook(arg) {
@@ -2480,7 +2482,7 @@ function drawBookPanel(panel, course, data, stageId, pods, cat, select) {
   }
   const pics = (data.pictures?.[st.id] || []).slice(0, 3);
   const pod = pods.lesson(cid, st.id);
-  const reviewsN = podReviewsFor(cid, st.id).length;
+  const reviewsN = podReviewsFor(pods.reviews, cid, [st.id]).length;
   const listen = pod ? navLink("podcast", [icon("headphones"),
     h("span", { class: "cn-listen-text" }, h("span", { class: "cn-listen-title" }, t("cn_listen")),
       h("span", { class: "small muted" }, [podListenLine(pod.ep), reviewsN ? t(reviewsN === 1 ? "pod_one_review" : "pod_n_reviews", { n: reviewsN }) : null]

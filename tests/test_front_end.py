@@ -144,6 +144,20 @@ def test_podcast_review_rows_are_recordings_ordered_by_coverage():
     assert done.returncode == 0, done.stderr.decode("utf-8", "replace")
 
 
+def test_every_pod_reviews_for_call_passes_the_reviews_a_course_and_stages():
+    """podReviewsFor(reviews, cid, stages): the Book once broke on a call left in the old (cid, stage) form."""
+    js = _js()
+    calls = [m.start() for m in re.finditer(r"\bpodReviewsFor\(", js) if not js[:m.start()].endswith("function ")]
+    assert calls
+    for start in calls:
+        call = _call(js, start)
+        args, depth, n = call[call.index("(") + 1:-1], 0, 1
+        for ch in args:
+            depth += {"(": 1, "[": 1, "{": 1, ")": -1, "]": -1, "}": -1}.get(ch, 0)
+            n += ch == "," and depth == 0
+        assert n == 3, f"podReviewsFor needs (reviews, cid, stages): {call}"
+
+
 def test_every_script_parses():
     # 2026-12-07: one extra ")" in coach.js (9ae3896) left the Coach screen blank, and no Python test saw it.
     # Each file is parsed as the module the browser loads, with Node when it is there.
