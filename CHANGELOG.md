@@ -18,6 +18,7 @@ Every change lands on `main` as a commit with its reasons; this file is the shor
 
 ### Fixed
 
+- **The intro's ΚΑΦΕΣ card no longer says capitals never carry the accent mark.** Its explanation now says what the chapter says: a word written all in capitals has no mark, but when only the first letter is a capital and the stress falls on it, the mark stays (*Άννα*).
 - **The Book screen opens again.** The Podcast change above left the Book's lesson panel asking for a lesson's reviews the old way, so the screen stopped with an error. It works again, and "Listen to the lesson" shows how many of your own reviews cover the lesson, as before; a test checks every such call (`tests/test_front_end.py`).
 
 - **The demo learner's week looks real.** Its first tries at the exam-format tasks were all answered on the day it was made, at 40 seconds each, so the public demo and the README's pictures showed about 650 minutes this week against a plan of 120. They are now spread over its past study days, a short session each evening at 6 to 30 seconds an answer: about 20 minutes a day, 121 this week (`scripts/demo_learner.py`).

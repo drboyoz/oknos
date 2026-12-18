@@ -262,8 +262,8 @@
   ],
   "answer": 0,
   "explain": {
-   "en": "Capitals carry no mark. The lowercase word is καφές, stressed on the last syllable: kafés.",
-   "tr": "Büyük harflerde işaret yazılmaz. Küçük harfli yazılış καφές, vurgu son hecede: kafés."
+   "en": "A word written all in capitals carries no mark (only when just the first letter is a capital and the stress falls on it does the mark stay: Άννα). The lowercase word is καφές, stressed on the last syllable: kafés.",
+   "tr": "Tamamı büyük harfle yazılan kelimede işaret yazılmaz (yalnızca ilk harf büyükse ve vurgu ona düşüyorsa işaret kalır: Άννα). Küçük harfli yazılış καφές, vurgu son hecede: kafés."
   },
   "source": {
    "doc": "chapter",
